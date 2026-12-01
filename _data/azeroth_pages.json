@@ -1,0 +1,72 @@
+[
+  {
+    "file": "how-to-read.html",
+    "title": "How to read this book",
+    "kind": "front"
+  },
+  {
+    "file": "before-you-cast.html",
+    "title": "Before you cast",
+    "kind": "front"
+  },
+  {
+    "file": "foundation.html",
+    "title": "The Foundation: the great forces",
+    "kind": "front"
+  },
+  {
+    "file": "arcane.html",
+    "title": "Chapter I · The Arcane",
+    "kind": "chapter"
+  },
+  {
+    "file": "fel.html",
+    "title": "Chapter II · Fel",
+    "kind": "chapter"
+  },
+  {
+    "file": "light.html",
+    "title": "Chapter III · The Light",
+    "kind": "chapter"
+  },
+  {
+    "file": "void.html",
+    "title": "Chapter IV · Shadow and the Void",
+    "kind": "chapter"
+  },
+  {
+    "file": "life.html",
+    "title": "Chapter V · Life and the Wild",
+    "kind": "chapter"
+  },
+  {
+    "file": "death.html",
+    "title": "Chapter VI · Death",
+    "kind": "chapter"
+  },
+  {
+    "file": "elements.html",
+    "title": "Chapter VII · The Elements",
+    "kind": "chapter"
+  },
+  {
+    "file": "spirit.html",
+    "title": "Chapter VIII · Spirit",
+    "kind": "chapter"
+  },
+  {
+    "file": "dragonflights.html",
+    "title": "Chapter IX · The Dragonflights",
+    "kind": "chapter"
+  },
+  {
+    "file": "borrowed-names.html",
+    "title": "Appendix A · Borrowed names",
+    "kind": "back"
+  },
+  {
+    "file": "sources.html",
+    "title": "Appendix B · Sources",
+    "kind": "back"
+  }
+]

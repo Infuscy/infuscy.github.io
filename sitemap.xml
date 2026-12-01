@@ -58,4 +58,10 @@ layout: null
     <loc>{{ site.url }}/old-stillness/{{ pg.file }}</loc>
   </url>
   {%- endfor %}
+  {%- comment %} The Spellbook of Azeroth: likewise, its pages come from scripts/build_azeroth.py {% endcomment %}
+  {%- for pg in site.data.azeroth_pages %}
+  <url>
+    <loc>{{ site.url }}/azeroth/{{ pg.file }}</loc>
+  </url>
+  {%- endfor %}
 </urlset>

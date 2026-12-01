@@ -721,7 +721,8 @@ section.band {
    Fire to Future's cog and flame and part stripe (scripts/build_fire_to_future.py), the
    Old Book of the East's cross-stitch band and emblem (scripts/old_east_stitches.py prints
    both), the Spellbook of Old Stillness's moon over still water (emblem() in
-   scripts/build_old_stillness.py). If a cover changes, change it here too. */
+   scripts/build_old_stillness.py), the Spellbook of Azeroth's wheel of forces (wheel() in
+   scripts/build_azeroth.py). If a cover changes, change it here too. */
 .book-cover {
     position: relative;
     isolation: isolate;
@@ -912,6 +913,45 @@ section.band {
     text-shadow: 0 2px 12px rgba(0, 0, 0, .3);
 }
 
+/* The Spellbook of Azeroth: a dark guild binding with two tooled gilt rules, the wheel of
+   forces (six lit gems around the elements' circle, from wheel() in scripts/build_azeroth.py) */
+.book-cover-azeroth {
+    --bc-binding: #1c1d2c;
+    --bc-binding-mid: #131420;
+    --bc-binding-deep: #0a0a11;
+    background-color: var(--bc-binding-mid);
+    background-image:
+        radial-gradient(ellipse 50% 55% at 50% 32%, rgba(187, 162, 240, .16), transparent 70%),
+        linear-gradient(180deg, var(--bc-binding) 0%, var(--bc-binding-mid) 60%, var(--bc-binding-deep) 100%);
+    color: #f1e8d3;
+    font-family: Cambria, "Noto Serif", "Times New Roman", Times, serif;
+}
+.book-cover-azeroth::before,
+.book-cover-azeroth::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(220, 189, 116, .36);
+    border-radius: 0.3rem;
+}
+.book-cover-azeroth::before { inset: 0.55rem; }
+.book-cover-azeroth::after { inset: 0.85rem; border-color: rgba(220, 189, 116, .16); }
+.book-cover-azeroth .book-cover-emblem { width: 5rem; height: 5rem; }
+.book-cover-azeroth .wh-ring { fill: none; stroke: #dcbd74; stroke-width: 2; }
+.book-cover-azeroth .wh-axis { fill: none; stroke: #dcbd74; stroke-width: 1.2; stroke-dasharray: 2 3; opacity: .55; }
+.book-cover-azeroth .wh-core { fill: #131420; stroke: #dcbd74; stroke-width: 2; }
+.book-cover-azeroth .wh-star { fill: #f1e8d3; }
+.book-cover-azeroth .wh-gem { stroke: #131420; stroke-width: 1.4; stroke-linejoin: round; }
+.book-cover-azeroth .wh-arcane { fill: #e38ed6; }
+.book-cover-azeroth .wh-fel { fill: #a6d867; }
+.book-cover-azeroth .wh-light { fill: #f0d071; }
+.book-cover-azeroth .wh-void { fill: #bba2f0; }
+.book-cover-azeroth .wh-life { fill: #74d1a0; }
+.book-cover-azeroth .wh-death { fill: #92c3ee; }
+.book-cover-azeroth .book-cover-title {
+    font-size: 1.5rem;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, .35);
+}
+
 @media (prefers-color-scheme: dark) {
     .book-cover-novel {
         --bc-glow: #3d2c63;
@@ -930,6 +970,11 @@ section.band {
         --bc-night: #102826;
         --bc-night-mid: #0a1c1b;
         --bc-night-deep: #050f0e;
+    }
+    .book-cover-azeroth {
+        --bc-binding: #181926;
+        --bc-binding-mid: #10111b;
+        --bc-binding-deep: #07070c;
     }
 }
 

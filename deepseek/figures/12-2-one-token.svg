@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 468" width="760" height="468" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 12.2. One token choosing its six experts, with and without the bias</title>
+<desc id="d">One token's scores for 16 of the 384 experts, drawn as bars in two panels, with illustrative numbers. Top, without the bias: the 6 highest scores, for experts 31, 139, 273, 90, 226 and 322, are chosen. Bottom, with the bias: each bar is the score plus the expert's bias, with the part added drawn on top of the bar and the part taken away drawn as an outline. Experts 273 and 322, with biases of −0.25 and −0.10, drop out, and experts 66 and 201, with biases of 0.12 and 0.18, come in. Expert 31 has the most negative bias, −0.30, but stays in. Below, the weights of the 6 chosen experts come from their scores alone, scaled to add up to 1.5: 0.31 for expert 31, 0.29 for 139, 0.26 for 90, 0.24 for 226, 0.21 for 66 and 0.19 for 201.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="468.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<rect x="24.00" y="12.00" width="12.00" height="12.00" fill="#257de0" rx="1.5"/>
+<text x="42" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">chosen</text>
+<rect x="103.60" y="12.00" width="12.00" height="12.00" fill="#c2c2c2" rx="1.5"/>
+<text x="121.6" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">not chosen</text>
+<rect x="209.60" y="12.00" width="12.00" height="12.00" fill="#f47230" rx="1.5"/>
+<text x="227.6" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">bias added</text>
+<rect x="316.35" y="12.75" width="10.50" height="10.50" fill="#ffffff" rx="1.5" stroke="#f47230" stroke-width="1.5"/>
+<text x="333.6" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">bias taken away</text>
+<text x="736" y="22" font-size="11" font-weight="400" fill="#666666" text-anchor="end">illustrative scores and biases</text>
+<line x1="72.00" y1="186.00" x2="736.00" y2="186.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="66" y="190" font-size="11" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="72.00" y1="148.50" x2="736.00" y2="148.50" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="152.5" font-size="11" font-weight="400" fill="#666666" text-anchor="end">0.5</text>
+<line x1="72.00" y1="111.00" x2="736.00" y2="111.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="115" font-size="11" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<line x1="72.00" y1="73.50" x2="736.00" y2="73.50" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="77.5" font-size="11" font-weight="400" fill="#666666" text-anchor="end">1.5</text>
+<text x="24" y="57.5" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Without the bias: the 6 highest scores</text>
+<rect x="84.62" y="139.50" width="24.00" height="46.50" fill="#c2c2c2" rx="2"/>
+<text x="96.625" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<rect x="125.88" y="84.75" width="24.00" height="101.25" fill="#257de0" rx="2"/>
+<text x="137.875" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">31</text>
+<rect x="167.12" y="150.00" width="24.00" height="36.00" fill="#c2c2c2" rx="2"/>
+<text x="179.125" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">47</text>
+<rect x="208.38" y="117.75" width="24.00" height="68.25" fill="#c2c2c2" rx="2"/>
+<text x="220.375" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">66</text>
+<rect x="249.62" y="102.00" width="24.00" height="84.00" fill="#257de0" rx="2"/>
+<text x="261.625" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">90</text>
+<rect x="290.88" y="158.25" width="24.00" height="27.75" fill="#c2c2c2" rx="2"/>
+<text x="302.875" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">112</text>
+<rect x="332.12" y="90.00" width="24.00" height="96.00" fill="#257de0" rx="2"/>
+<text x="344.125" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">139</text>
+<rect x="373.38" y="144.75" width="24.00" height="41.25" fill="#c2c2c2" rx="2"/>
+<text x="385.375" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">158</text>
+<rect x="414.62" y="123.75" width="24.00" height="62.25" fill="#c2c2c2" rx="2"/>
+<text x="426.625" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">201</text>
+<rect x="455.88" y="107.25" width="24.00" height="78.75" fill="#257de0" rx="2"/>
+<text x="467.875" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">226</text>
+<rect x="497.12" y="153.00" width="24.00" height="33.00" fill="#c2c2c2" rx="2"/>
+<text x="509.125" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">250</text>
+<rect x="538.38" y="96.75" width="24.00" height="89.25" fill="#257de0" rx="2"/>
+<text x="550.375" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">273</text>
+<rect x="579.62" y="132.75" width="24.00" height="53.25" fill="#c2c2c2" rx="2"/>
+<text x="591.625" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">301</text>
+<rect x="620.88" y="114.00" width="24.00" height="72.00" fill="#257de0" rx="2"/>
+<text x="632.875" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">322</text>
+<rect x="662.12" y="147.00" width="24.00" height="39.00" fill="#c2c2c2" rx="2"/>
+<text x="674.125" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">350</text>
+<rect x="703.38" y="136.50" width="24.00" height="49.50" fill="#c2c2c2" rx="2"/>
+<text x="715.375" y="201" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">377</text>
+<line x1="72.00" y1="115.88" x2="736.00" y2="115.88" stroke="#191919" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="736" y="110.875" font-size="11" font-weight="400" fill="#191919" text-anchor="end">cut: 6th highest</text>
+<line x1="72.00" y1="382.00" x2="736.00" y2="382.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="66" y="386" font-size="11" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="72.00" y1="344.50" x2="736.00" y2="344.50" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="348.5" font-size="11" font-weight="400" fill="#666666" text-anchor="end">0.5</text>
+<line x1="72.00" y1="307.00" x2="736.00" y2="307.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="311" font-size="11" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<line x1="72.00" y1="269.50" x2="736.00" y2="269.50" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="273.5" font-size="11" font-weight="400" fill="#666666" text-anchor="end">1.5</text>
+<text x="24" y="253.5" font-size="13" font-weight="600" fill="#191919" text-anchor="start">With the bias: the 6 highest of score plus bias</text>
+<rect x="84.62" y="335.50" width="24.00" height="46.50" fill="#c2c2c2" rx="2"/>
+<rect x="84.62" y="328.00" width="24.00" height="5.50" fill="#f47230" rx="2"/>
+<text x="96.625" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<rect x="125.88" y="303.25" width="24.00" height="78.75" fill="#257de0" rx="2"/>
+<rect x="126.62" y="281.50" width="22.50" height="20.00" fill="#ffffff" rx="2" stroke="#f47230" stroke-width="1.5"/>
+<text x="137.875" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">31</text>
+<rect x="167.12" y="346.00" width="24.00" height="36.00" fill="#c2c2c2" rx="2"/>
+<rect x="167.12" y="334.75" width="24.00" height="9.25" fill="#f47230" rx="2"/>
+<text x="179.125" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">47</text>
+<rect x="208.38" y="313.75" width="24.00" height="68.25" fill="#257de0" rx="2"/>
+<rect x="208.38" y="304.75" width="24.00" height="7.00" fill="#f47230" rx="2"/>
+<text x="220.375" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">66</text>
+<text x="220.375" y="412" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">in</text>
+<rect x="249.62" y="298.00" width="24.00" height="84.00" fill="#257de0" rx="2"/>
+<rect x="249.62" y="296.50" width="24.00" height="1.50" fill="#f47230" rx="1"/>
+<text x="261.625" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">90</text>
+<rect x="290.88" y="354.25" width="24.00" height="27.75" fill="#c2c2c2" rx="2"/>
+<rect x="290.88" y="337.75" width="24.00" height="14.50" fill="#f47230" rx="2"/>
+<text x="302.875" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">112</text>
+<rect x="332.12" y="289.75" width="24.00" height="92.25" fill="#257de0" rx="2"/>
+<rect x="332.88" y="286.75" width="22.50" height="1.50" fill="#ffffff" rx="1" stroke="#f47230" stroke-width="1.5"/>
+<text x="344.125" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">139</text>
+<rect x="373.38" y="346.75" width="24.00" height="35.25" fill="#c2c2c2" rx="2"/>
+<rect x="374.12" y="341.50" width="22.50" height="3.50" fill="#ffffff" rx="2" stroke="#f47230" stroke-width="1.5"/>
+<text x="385.375" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">158</text>
+<rect x="414.62" y="319.75" width="24.00" height="62.25" fill="#257de0" rx="2"/>
+<rect x="414.62" y="306.25" width="24.00" height="11.50" fill="#f47230" rx="2"/>
+<text x="426.625" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">201</text>
+<text x="426.625" y="412" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">in</text>
+<rect x="455.88" y="303.25" width="24.00" height="78.75" fill="#257de0" rx="2"/>
+<rect x="455.88" y="299.50" width="24.00" height="1.75" fill="#f47230" rx="1"/>
+<text x="467.875" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">226</text>
+<rect x="497.12" y="349.00" width="24.00" height="33.00" fill="#c2c2c2" rx="2"/>
+<rect x="497.12" y="344.50" width="24.00" height="2.50" fill="#f47230" rx="1"/>
+<text x="509.125" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">250</text>
+<rect x="538.38" y="311.50" width="24.00" height="70.50" fill="#c2c2c2" rx="2"/>
+<rect x="539.12" y="293.50" width="22.50" height="16.25" fill="#ffffff" rx="2" stroke="#f47230" stroke-width="1.5"/>
+<text x="550.375" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">273</text>
+<text x="550.375" y="412" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">out</text>
+<rect x="579.62" y="340.00" width="24.00" height="42.00" fill="#c2c2c2" rx="2"/>
+<rect x="580.38" y="329.50" width="22.50" height="8.75" fill="#ffffff" rx="2" stroke="#f47230" stroke-width="1.5"/>
+<text x="591.625" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">301</text>
+<rect x="620.88" y="317.50" width="24.00" height="64.50" fill="#c2c2c2" rx="2"/>
+<rect x="621.62" y="310.75" width="22.50" height="5.00" fill="#ffffff" rx="2" stroke="#f47230" stroke-width="1.5"/>
+<text x="632.875" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">322</text>
+<text x="632.875" y="412" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">out</text>
+<rect x="662.12" y="343.00" width="24.00" height="39.00" fill="#c2c2c2" rx="2"/>
+<rect x="662.12" y="337.00" width="24.00" height="4.00" fill="#f47230" rx="2"/>
+<text x="674.125" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">350</text>
+<rect x="703.38" y="335.50" width="24.00" height="46.50" fill="#c2c2c2" rx="2"/>
+<rect x="704.12" y="333.25" width="22.50" height="1.50" fill="#ffffff" rx="1" stroke="#f47230" stroke-width="1.5"/>
+<text x="715.375" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">377</text>
+<line x1="72.00" y1="308.88" x2="736.00" y2="308.88" stroke="#191919" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="736" y="303.875" font-size="11" font-weight="400" fill="#191919" text-anchor="end">cut: 6th highest</text>
+<text x="24" y="397" font-size="11" font-weight="400" fill="#666666" text-anchor="start">expert</text>
+<text x="24" y="434" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Weights of the chosen 6, from their scores alone, adding up to 1.5</text>
+<text x="24" y="456" font-size="12" font-weight="400" fill="#191919" text-anchor="start">expert 31: 0.31</text>
+<text x="136" y="456" font-size="12" font-weight="400" fill="#191919" text-anchor="start">expert 139: 0.29</text>
+<text x="248" y="456" font-size="12" font-weight="400" fill="#191919" text-anchor="start">expert 90: 0.26</text>
+<text x="360" y="456" font-size="12" font-weight="400" fill="#191919" text-anchor="start">expert 226: 0.24</text>
+<text x="472" y="456" font-size="12" font-weight="400" fill="#191919" text-anchor="start">expert 66: 0.21</text>
+<text x="584" y="456" font-size="12" font-weight="400" fill="#191919" text-anchor="start">expert 201: 0.19</text>
+</svg>

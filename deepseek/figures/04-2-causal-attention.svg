@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 530" width="760" height="530" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 4.2. Causal attention for three tokens: scores, mask, weights</title>
+<desc id="d">Causal attention for three tokens, with illustrative numbers and dₖ = dᵥ = 2. Across the top are the inputs: q1 = (1, 0), q2 = (0, 1) and q3 = (1, 0); k1 = (2, 0), k2 = (0, 2) and k3 = (1, 1); v1 = (1, 0), v2 = (0, 1) and v3 = (1, 2). Three 3 by 3 grids follow. The first gives the scaled scores qᵢ · kⱼ ÷ √2, each row one query: 1.4142, 0.0000 and 0.7071; 0.0000, 1.4142 and 0.7071; then 1.4142, 0.0000 and 0.7071. The second applies the causal mask, so the cells above the diagonal read −∞ and are shaded orange. The third shows the softmax weights of each row: 1.0000, 0.0000, 0.0000; 0.1956, 0.8044, 0.0000; and 0.5760, 0.1400, 0.2840. A line confirms that each row sums to 1.0000 and the masked weights are exactly zero. The bottom mixes the values: o1 = 1.0000 v1 = (1.0000, 0.0000); o2 = 0.1956 v1 + 0.8044 v2 = (0.1956, 0.8044); and o3 = 0.5760 v1 + 0.1400 v2 + 0.2840 v3 = (0.8600, 0.7080). A footer calls the numbers illustrative and says they are rounded to four decimal places.</desc>
+<rect x="0" y="0" width="760" height="530" fill="#ffffff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#666666"/></marker><marker id="agr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#00b894"/></marker></defs>
+<text x="24" y="28" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Causal attention for three tokens</text>
+<text x="24" y="49" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Illustrative numbers; dₖ = dᵥ = 2; each row is a query; √2 = 1.4142; four decimal places.</text>
+<text x="24" y="82" font-size="12" font-weight="600" fill="#257de0" text-anchor="start">Q:</text>
+<text x="50" y="82" font-size="12" font-weight="400" fill="#191919" text-anchor="start">q₁ = (1, 0)    q₂ = (0, 1)    q₃ = (1, 0)</text>
+<text x="24" y="106" font-size="12" font-weight="600" fill="#257de0" text-anchor="start">K:</text>
+<text x="50" y="106" font-size="12" font-weight="400" fill="#191919" text-anchor="start">k₁ = (2, 0)    k₂ = (0, 2)    k₃ = (1, 1)</text>
+<text x="24" y="130" font-size="12" font-weight="600" fill="#257de0" text-anchor="start">V:</text>
+<text x="50" y="130" font-size="12" font-weight="400" fill="#191919" text-anchor="start">v₁ = (1, 0)    v₂ = (0, 1)    v₃ = (1, 2)</text>
+<text x="736" y="82" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">dₖ = dᵥ = 2; divisor √2 = 1.4142</text>
+<text x="736" y="106" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">mask before softmax: j &gt; i becomes −∞</text>
+<text x="736" y="130" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">softmax: exp(score) ÷ row sum</text>
+<text x="64" y="168" font-size="12" font-weight="600" fill="#191919" text-anchor="start">1. Scaled scores</text>
+<text x="298" y="168" font-size="12" font-weight="600" fill="#191919" text-anchor="start">2. Causal mask</text>
+<text x="532" y="168" font-size="12" font-weight="600" fill="#191919" text-anchor="start">3. Softmax of each row</text>
+<text x="92.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 1</text>
+<text x="148.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 2</text>
+<text x="204.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 3</text>
+<text x="54" y="218.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 1</text>
+<text x="54" y="262.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 2</text>
+<text x="54" y="306.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 3</text>
+<text x="326.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 1</text>
+<text x="382.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 2</text>
+<text x="438.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 3</text>
+<text x="288" y="218.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 1</text>
+<text x="288" y="262.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 2</text>
+<text x="288" y="306.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 3</text>
+<text x="560.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 1</text>
+<text x="616.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 2</text>
+<text x="672.0" y="184" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">key 3</text>
+<text x="522" y="218.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 1</text>
+<text x="522" y="262.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 2</text>
+<text x="522" y="306.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">token 3</text>
+<line x1="64" y1="191" x2="232" y2="191" stroke="#949494" stroke-width="1.0"/>
+<line x1="298" y1="191" x2="466" y2="191" stroke="#949494" stroke-width="1.0"/>
+<line x1="532" y1="191" x2="700" y2="191" stroke="#949494" stroke-width="1.0"/>
+<rect x="64" y="192" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="92.0" y="218.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.4142</text>
+<rect x="298" y="192" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="326.0" y="218.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.4142</text>
+<rect x="532" y="192" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="560.0" y="218.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.0000</text>
+<rect x="120" y="192" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="148.0" y="218.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.0000</text>
+<rect x="354" y="192" width="56" height="44" rx="0" fill="#fdf0e9" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="382.0" y="218.0" font-size="11.5" font-weight="600" fill="#b94a18" text-anchor="middle">−∞</text>
+<rect x="588" y="192" width="56" height="44" rx="0" fill="#fdf0e9" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="616.0" y="218.0" font-size="11.5" font-weight="600" fill="#b94a18" text-anchor="middle">0.0000</text>
+<rect x="176" y="192" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="204.0" y="218.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.7071</text>
+<rect x="410" y="192" width="56" height="44" rx="0" fill="#fdf0e9" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="438.0" y="218.0" font-size="11.5" font-weight="600" fill="#b94a18" text-anchor="middle">−∞</text>
+<rect x="644" y="192" width="56" height="44" rx="0" fill="#fdf0e9" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="672.0" y="218.0" font-size="11.5" font-weight="600" fill="#b94a18" text-anchor="middle">0.0000</text>
+<rect x="64" y="236" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="92.0" y="262.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.0000</text>
+<rect x="298" y="236" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="326.0" y="262.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.0000</text>
+<rect x="532" y="236" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="560.0" y="262.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.1956</text>
+<rect x="120" y="236" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="148.0" y="262.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.4142</text>
+<rect x="354" y="236" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="382.0" y="262.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.4142</text>
+<rect x="588" y="236" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="616.0" y="262.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.8044</text>
+<rect x="176" y="236" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="204.0" y="262.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.7071</text>
+<rect x="410" y="236" width="56" height="44" rx="0" fill="#fdf0e9" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="438.0" y="262.0" font-size="11.5" font-weight="600" fill="#b94a18" text-anchor="middle">−∞</text>
+<rect x="644" y="236" width="56" height="44" rx="0" fill="#fdf0e9" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="672.0" y="262.0" font-size="11.5" font-weight="600" fill="#b94a18" text-anchor="middle">0.0000</text>
+<rect x="64" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="92.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.4142</text>
+<rect x="298" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="326.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.4142</text>
+<rect x="532" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="560.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.5760</text>
+<rect x="120" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="148.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.0000</text>
+<rect x="354" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="382.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.0000</text>
+<rect x="588" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="616.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.1400</text>
+<rect x="176" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="204.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.7071</text>
+<rect x="410" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="438.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.7071</text>
+<rect x="644" y="280" width="56" height="44" rx="0" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="672.0" y="306.0" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.2840</text>
+<text x="24" y="352" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Row sums after softmax: 1.0000; 0.1956 + 0.8044 = 1.0000; 0.5760 + 0.1400 + 0.2840 = 1.0000.</text>
+<text x="24" y="371" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Orange cells are masked (j &gt; i): exp(−∞) = 0, so each carries weight exactly 0.</text>
+<text x="24" y="404" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">4. Mix the values with those weights: oᵢ = Σⱼ aᵢⱼ vⱼ</text>
+<text x="24" y="430" font-size="12" font-weight="400" fill="#191919" text-anchor="start">token 1:  o₁ = 1.0000 v₁ = (1.0000, 0.0000)</text>
+<text x="24" y="454" font-size="12" font-weight="400" fill="#191919" text-anchor="start">token 2:  o₂ = 0.1956 v₁ + 0.8044 v₂ = (0.1956, 0.8044)</text>
+<text x="24" y="478" font-size="12" font-weight="400" fill="#191919" text-anchor="start">token 3:  o₃ = 0.5760 v₁ + 0.1400 v₂ + 0.2840 v₃ = (0.8600, 0.7080)</text>
+<text x="24" y="510" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Illustrative numbers. The weights are rounded to four decimal places; the exact rows sum to 1.</text>
+</svg>

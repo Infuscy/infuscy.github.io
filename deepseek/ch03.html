@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 3 · Predicting the next token — How DeepSeek Works</title>
+<meta name="description" content="A language model writes an answer one token at a time, and every token comes from the same operation: read the text so far, give a probability to every…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch03.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 3 · Predicting the next token — How DeepSeek Works">
+<meta property="og:description" content="A language model writes an answer one token at a time, and every token comes from the same operation: read the text so far, give a probability to every…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch03.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 3 · Predicting the next token — How DeepSeek Works">
+<meta name="twitter:description" content="A language model writes an answer one token at a time, and every token comes from the same operation: read the text so far, give a probability to every…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch02.html">
+<link rel="next" href="ch04.html">
+</head>
+<body class="page-chapter" data-part="foundations">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 3</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-foundations">Part I · Foundations</a></p>
+<h1>Predicting the next token</h1>
+<p class="chapter-facts">3 figures · 25 min read</p>
+</header>
+<p class="chapter-meta"><em>Part I, Foundations. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede">A language model writes an answer one token at a time, and every token comes from the same operation: read the text so far, give a probability to every entry in a fixed vocabulary, choose one, and begin again. This chapter explains how text becomes tokens and numbers, how a network's raw scores become those probabilities, and how one training signal and one score in bits per byte fall out of the same arithmetic. By the end, the reader can cut a toy sentence with a merge list, compute a softmax, and turn three token probabilities into bits per token, bits per byte and perplexity.</p>
+<p><strong>Can you answer these three questions?</strong> If you can, skip this chapter.</p>
+<ol>
+<li>What does a tokeniser do to a sentence, and why can one word become several tokens?</li>
+<li>How does a list of raw scores become a probability for every token in a 129,280-token vocabulary?</li>
+<li>When a model gives a text 2 bits per token, what are its perplexity and its bits per byte, and why is the second number the one to compare across tokenisers?</li>
+</ol>
+<p>If any answer is missing, read on. <a href="ch02.html">Chapter 2</a> builds a small network and its loss by hand, and this chapter recalls each term where it first appears.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-readers-check"><span class="ib-n">03</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-this-chapter-leaves-out"><span class="ib-n">04</span> <span class="ib-name">What this chapter leaves out</span></a></li><li><a href="#sources"><span class="ib-n">05</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>A prompt arrives as text: <code>The capital of France is</code>. A reader expects the next word to be <code>Paris</code>. A model cannot read words. It receives numbers, multiplies them by weights and returns numbers. Something must turn the letters into a list of numbers the arithmetic can use, and something must turn the last numbers back into a choice of text.</p>
+<p>The first object is a <strong>token</strong>: a piece of text that a <strong>tokeniser</strong>, the program that cuts text into pieces, treats as one unit. A token can be a word, part of a word, a punctuation mark, a run of digits or a space attached to the next word. The fixed list of all tokens a model can use is its <strong>vocabulary</strong>, and each token in it has an integer <strong>id</strong>, its row number in that list. DeepSeek-V4.1-Flash-1214, the model this book describes, has 129,280 token ids; <code>vocab_size</code> in <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json">its <code>config.json</code></a> gives that number.</p>
+<p>The second object is a <strong>probability</strong>: a number between 0 and 1 saying how likely the model thinks each candidate continuation is. The model's output at each step is one such number for every token id, all adding to 1. A reader sees only the single token that is chosen. The training signal and the score both come from the whole distribution.</p>
+<p>Training uses the same operation as writing. Take a text that already exists. At every position, ask the model to give probabilities for the token that really comes next, and adjust its weights to give that token more probability. No separate labels are needed: the next token is the answer. Writing then repeats the trained operation: predict, choose one token, append it, predict again.</p>
+<p>Two questions stay alive through the chapter. How does a tokeniser decide where one token ends and the next begins? And how can a score in bits compare models that cut the same text into different numbers of tokens? The answers lead from a sentence to a vector, from a vector to 129,280 scores, and from a score to one chosen token.</p>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>Figure 3.1 follows the sentence <code>DeepSeek predicts the next token.</code> through the four stages the sections below explain. The text becomes eight tokens; each token becomes an id; each id selects a row of an embedding table, which is the token's starting vector. The tokens and ids in the figure come from running the pinned 1214 tokeniser through Hugging Face's <code>tokenizers</code> library, version 1.0.0, on 20 December 2026. The vectors are illustrative sketches, not the model's weights, because each real vector has 5,120 numbers and the figure shows four.</p>
+<figure class="fig" id="fig-03-1"><div class="fig-plate"><img src="figures/03-1-text-tokens-ids-vectors.svg" alt="Figure 3.1. One sentence through four stages, top to bottom. The text row shows the sentence DeepSeek predicts the next token. in a rounded box. The token row cuts it into eight tokens: Deep, Se, ek, Ġpredicts, Ġthe, Ġnext, Ġtoken and ., where Ġ marks a leading space; DeepSeek is three tokens, and the next four word tokens each include the space before the word. The id row gives the 1214 tokeniser's ids: 53091, 4374, 1465, 50635, 270, 2894, 17840 and 16. Tokens and ids are real: they come from running the pinned 1214 tokenizer.json on the sentence, which is 33 UTF-8 bytes. The vector row shows four illustrative numbers beneath each id: Deep +0.2, −0.1, +0.6, +0.3; Se −0.4, +0.2, +0.1, −0.3; ek +0.1, +0.5, −0.2, 0.0; Ġpredicts +0.7, −0.3, +0.4, +0.2; Ġthe 0.0, +0.1, −0.5, +0.1; Ġnext +0.4, +0.2, −0.1, +0.6; Ġtoken +0.3, −0.2, +0.5, −0.4; and . −0.1, 0.0, +0.2, −0.2. Positive cells are blue, negative cells orange and zero cells grey. The vectors are invented sketches, not the model's weights: each real vector has 5,120 numbers, not four. A footer says that each id selects a row of the 129,280 by 5,120 embedding table, 661,913,600 numbers in all (calculated), and that the row is the token's starting vector before later layers mix in earlier tokens; it also notes that the vectors are illustrative and that Ġ marks a leading space." width="760" height="364" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 3.1.</span> One sentence as text, eight tokens, eight ids and eight illustrative vector sketches.</figcaption></figure>
+<h3 id="from-text-to-tokens">From text to tokens</h3>
+<p>A tokeniser does not care about words. In Figure 3.1, <code>DeepSeek</code> is cut into three tokens, <code>Deep</code>, <code>Se</code> and <code>ek</code>, while the string <code>predicts</code> is one token. The leading space is part of that token: <code>tokenizer.json</code> writes the space as <code>Ġ</code>, so its entry is <code>Ġpredicts</code>. With the same rules, <code>tokenisation</code> becomes two tokens, <code>Ġtoken</code> and <code>isation</code>, and a run such as <code>1214</code> is cut into <code>121</code> and <code>4</code> (<a href="ch17.html#the-tokeniser">chapter 17</a> shows these rules and one sentence cut piece by piece). A token is not a word, a character or a syllable. It is whatever the tokeniser's rules make it.</p>
+<p>Subword tokenisation is a compromise between two extremes. A vocabulary of whole words would need an entry for every name, spelling, inflection and code identifier, and would still meet a word it had never seen. A vocabulary of single characters would have no unknown text but would make every sentence long and force the network to build words from letters. A <strong>subword</strong> vocabulary sits between: frequent strings become tokens of their own, while rare words are assembled from shorter pieces the vocabulary already holds. <code>DeepSeek</code> has three learned pieces; <code>tokenisation</code> uses <code>token</code> and <code>isation</code>. The result is a mix of whole words, word pieces, punctuation and bytes, and it matches no dictionary.</p>
+<p>A byte-level tokeniser can write anything it meets. The 1214 tokeniser is a <strong>byte-level BPE</strong> tokeniser: its base symbols are the 256 possible byte values rather than letters. Any UTF-8 text, from English to Chinese, an emoji or a malformed sequence, has a spelling in those symbols. The V3 report calls it a byte-level BPE tokeniser with an extended vocabulary of 128K tokens (<a href="https://arxiv.org/html/2412.19437v2#S4.SS1">V3 report, §4.1</a>). There is no unknown-token entry: <code>unk_token</code> is null in <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer_config.json">the tokeniser's settings</a>. The vocabulary of 128,000 base entries starts with the three special ids 0, 1 and 2, then the 256 single-byte entries at ids 3 to 258; the first merged entry, <code>Ġt</code>, is id 259 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer.json">tokenizer.json</a>). Every later id is a string of two or more bytes, or a special marker added on top.</p>
+<h3 id="byte-pair-encoding-in-miniature">Byte-pair encoding in miniature</h3>
+<p><strong>Byte-pair encoding</strong>, or BPE, is the procedure that builds such a vocabulary. In 2015, Rico Sennrich, Barry Haddow and Alexandra Birch adapted it from data compression to translation: start with a sequence of symbols, find the most frequent adjacent pair, replace every occurrence of that pair with a new symbol, and repeat (<a href="https://arxiv.org/abs/1508.07909">Sennrich et al.</a>). Each replacement is a <strong>merge</strong>. The merges are recorded in order; together with the starting symbols, they define the tokeniser. The learned vocabulary is the starting symbols plus one new symbol per merge.</p>
+<p>Figure 3.2 applies the procedure to a corpus of nine word instances: <code>token</code> four times, <code>tokens</code> three times, <code>tokenise</code> once and <code>tokeniser</code> once. It starts each word as its letters and never merges across a space. At the first count, four pairs tie at nine occurrences: <code>t o</code>, <code>o k</code>, <code>k e</code> and <code>e n</code>. The toy breaks a tie by taking the pair that starts earliest in this word list, which picks <code>t o</code>. That creates <code>to</code> in all nine instances. The next merge <code>to k</code> creates <code>tok</code>, then <code>tok e</code> creates <code>toke</code>, then <code>toke n</code> creates <code>token</code>. After four merges the corpus is <code>token</code> four times, <code>token s</code> three times, <code>tokenise</code> and <code>tokeniser</code>. The fifth merge joins <code>token s</code> in the three copies of <code>tokens</code>. The sixth has three pairs tied at two occurrences; the earliest, <code>token i</code>, wins, then <code>tokeni s</code>, then <code>tokenis e</code>. After eight merges, <code>token</code>, <code>tokens</code> and <code>tokenise</code> are one token each, and <code>tokeniser</code> is <code>tokenise</code> plus <code>r</code>, because no merge for that last pair has been learned. A ninth merge would finish the word.</p>
+<figure class="fig" id="fig-03-2"><div class="fig-plate"><img src="figures/03-2-toy-bpe.svg" alt="Figure 3.2. A toy byte-pair encoder, in three bands. The corpus band lists four words and their counts: token four times, tokens three times, tokenise once and tokeniser once, nine word instances in all. At left, a table lists the eight merges in order, with the pair, its count in the corpus and the new symbol: 1, t o, 9, to; 2, to k, 9, tok; 3, tok e, 9, toke; 4, toke n, 9, token; 5, token s, 3, tokens; 6, token i, 2, tokeni; 7, tokeni s, 2, tokenis; 8, tokenis e, 2, tokenise. At right, a ladder builds the word tokenise, with middle dots separating symbols: start t·o·k·e·n·i·s·e; after merge 1, to·k·e·n·i·s·e; after 2, tok·e·n·i·s·e; after 3, toke·n·i·s·e; after 4, token·i·s·e; after 6, tokeni·s·e; after 7, tokenis·e; after 8, tokenise; merge 5 does not change this word. The bottom band shows the four words after eight merges: token is one token, tokens is one token, tokenise is one token, and tokeniser is two tokens, tokenise and r. Notes say that ties go to the pair that starts earliest in the word list; that this toy starts from letters, with no end marker and no bytes; and that the 1214 tokeniser has 256 single-byte tokens and 127,741 merges. A top-right label says toy, not the DeepSeek tokeniser." width="760" height="460" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 3.2.</span> A toy byte-pair encoder learns eight merges from four words and leaves tokeniser as tokenise plus r.</figcaption></figure>
+<p>Three simplifications make the toy hand-checkable. It starts from letters, not bytes; it has no end-of-word marker and no pre-tokeniser; and it stops at eight merges. Real BPE begins from bytes, pre-splits the text, and records far more merges: 127,741 in the 1214 tokeniser. Its merge list needs a computer, not the back of an envelope. The idea is the same at both scales: frequency chooses a pair, the pair becomes a symbol, and the order of merges is part of the model's interface to text.</p>
+<p>Frequency makes a tokeniser fit the text it was built from. A string that recurs often earns a merge and becomes cheaper in tokens; a rare name splits into pieces. The vocabulary is not neutral: it reflects the languages, scripts and formatting of the corpus and the pre-tokenisation rules. Most entries in DeepSeek's base vocabulary consist of Latin letters or Chinese characters, a mixture that hints at the corpus and is counted in <a href="ch17.html#the-tokeniser">chapter 17</a>. No DeepSeek report gives the counts or corpus from which the merges were learned. The merge list is a record of the result, not a description of the training.</p>
+<h3 id="what-deepseeks-tokeniser-does">What DeepSeek's tokeniser does</h3>
+<p>The tokeniser in the 1214 repository is a BPE tokeniser in the byte-level style that V3 describes. Its <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer.json"><code>tokenizer.json</code></a> holds a model of type <code>BPE</code> with a <code>vocab</code> dictionary of 128,000 entries and a list of 127,741 merges. Above those sit 1,280 added ids, numbered 128,000 to 129,279. The sum is 129,280, the same as <code>vocab_size</code> in <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json">the model's <code>config.json</code></a> and the number of rows in the embedding and the output head (<a href="ch16.html">chapter 16</a>). The added-token list in the file has 1,283 entries, three more than the added ids, because it also repeats the three base special tokens at ids 0, 1 and 2.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">What the 1214 tokeniser holds</th>
+<th scope="col">Count</th>
+<th scope="col">How it is counted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What the 1214 tokeniser holds">Base vocabulary entries</td>
+<td data-label="Count">128,000</td>
+<td data-label="How it is counted">Ids 0 to 127,999 in <code>tokenizer.json</code></td>
+</tr>
+<tr>
+<td data-label="What the 1214 tokeniser holds">Merges</td>
+<td data-label="Count">127,741</td>
+<td data-label="How it is counted">Entries in the model's <code>merges</code> list</td>
+</tr>
+<tr>
+<td data-label="What the 1214 tokeniser holds">Added token ids</td>
+<td data-label="Count">1,280</td>
+<td data-label="How it is counted">Ids 128,000 to 129,279</td>
+</tr>
+<tr>
+<td data-label="What the 1214 tokeniser holds"><strong>All token ids</strong></td>
+<td data-label="Count"><strong>129,280</strong></td>
+<td data-label="How it is counted">128,000 + 1,280, matching <code>vocab_size</code></td>
+</tr>
+<tr>
+<td data-label="What the 1214 tokeniser holds">Single-byte tokens</td>
+<td data-label="Count">256</td>
+<td data-label="How it is counted">Ids 3 to 258</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>In the code, from the pinned 1214 <code>tokenizer.json</code> and <code>config.json</code>; the total is calculated. The file's added-token list has 1,283 entries because it repeats the three base special tokens at ids 0 to 2.</em></p>
+<p>Ids 0, 1 and 2 are the beginning-of-sentence, end-of-sentence and padding tokens; <code>bos_token_id</code>, <code>eos_token_id</code> and <code>pad_token_id</code> in <code>config.json</code> name them. The added ids hold markers for chats, tools, thinking, images, search and more, along with numbered placeholders for future use; <a href="ch22.html">chapter 22</a> explains their roles. The base vocabulary and the merges are the same in V4-Flash and V3.2-Exp as in 1214, while the added ids are not identical across the three (<a href="ch17.html#the-tokeniser">chapter 17</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/tokenizer.json">V4-Flash tokenizer.json</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/194c67e12b1b0d6df0ef373ddcf215bc84027409/tokenizer.json">V3.2-Exp tokenizer.json</a>). V4 says it kept V3's tokeniser and added special tokens for context construction, leaving the vocabulary size at 128K (<a href="https://arxiv.org/html/2606.19348v1#S4.SS1">V4 report, §4.1</a>). The added context tokens are why the total is 129,280 ids, a little above 128,000.</p>
+<p>A <strong>pre-tokeniser</strong> cuts text before the merges run, so no merge crosses its cuts. In the 1214 file, the first rules isolate runs of up to three digits and runs of Chinese characters and Japanese kana; later rules separate words, punctuation and whitespace, keeping a leading space with the word that follows, before each piece becomes byte symbols (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer.json">tokenizer.json</a>; <a href="ch17.html#the-tokeniser">chapter 17</a>). That is why <code>1214</code> is split into <code>121</code> and <code>4</code> rather than one token, and why <code>predicts</code> is a single token. It also means the same letters can be cut differently depending on what surrounds them, such as a leading space or a digit.</p>
+<h3 id="ids-and-embeddings">IDs and embeddings</h3>
+<p>A token's id is a name, not a quantity. <code>Deep</code> is 53091 and <code>Se</code> is 4374 in the 1214 vocabulary; the numbers are the rows used for lookup, and nothing about 53091 says it is larger or closer to 4374. Neighbouring ids have no relation beyond where they happened to be placed in the vocabulary list. The id's only job is to point at one row of a table.</p>
+<p>That table is the <strong>embedding</strong>. It has one row per id: 129,280 rows, each a list of 5,120 numbers. Row 53091 is the vector for <code>Deep</code>. The two dimensions are <code>vocab_size</code> and <code>hidden_size</code> in <code>config.json</code>; 129,280 × 5,120 = 661,913,600 numbers (calculated), the parameter count of the embedding (<a href="ch16.html">chapter 16</a>). The output head has the same shape and its own 661,913,600 numbers (calculated), because <code>tie_word_embeddings</code> is false. A <strong>vector</strong> here is just a list of numbers: 5,120 of them for one token in V4.1. The four numbers under each token in Figure 3.1 stand in for the 5,120; they are made up to show the shape, not read from the weights.</p>
+<p>At the start of a pass, the network looks up one row for each input token. Later layers mix into that vector information from the tokens before it, and positions enter through the mechanism called rotary embeddings (<a href="ch04.html">chapter 4</a>). The embedding row is the token's starting vector, not a finished meaning, and its numbers are learned rather than written: they begin as initial values and change as training lowers the loss. A 5,120-number vector cannot be read like a definition. Its job is to give the network a starting point from which the layers can compute the next-token scores.</p>
+<h3 id="logits-and-softmax">Logits and softmax</h3>
+<p>After the last layer has produced a vector for the final position, the output head turns it into 129,280 numbers, one for each vocabulary entry. These raw scores are called <strong>logits</strong>. A logit can be any real number: 2.3, −7.1 or 0. The largest logit belongs to the model's preferred next token, but logits do not add to 1 and need not be positive. A logit of 6.0 does not make a token six times as likely as a logit of 1.0; the conversion is not linear.</p>
+<p><strong>Softmax</strong> turns the logits into probabilities: raise <em>e</em> to each logit's power, then divide each result by the sum of all of them. The formula, with a temperature <em>T</em> for use later in the chapter, is this:</p>
+<pre><code class="language-text">Softmax, with temperature T
+  z_i                           logit for vocabulary entry i
+  p_i = exp(z_i ÷ T) ÷ Σ_j exp(z_j ÷ T)      over i, j = 1 … V
+</code></pre>
+<p>In the block, <em>i</em> and <em>j</em> run over the <em>V</em> = 129,280 vocabulary entries, <em>z</em>_i is the logit for entry <em>i</em>, <em>p</em>_i is its probability, <code>exp</code> is <em>e</em> raised to the power, <code>Σ</code> adds over all entries and <em>T</em> &gt; 0 is the temperature. With <em>T</em> = 1 the formula is ordinary softmax. A smaller <em>T</em> divides the logits by a smaller number, widening their gaps and sharpening the distribution; a larger <em>T</em> narrows the gaps and flattens it. Only differences between logits matter: adding the same constant to every <em>z</em>_i multiplies every numerator and denominator by the same factor, which cancels. Implementations usually subtract the largest logit before exponentiating, which changes no probability and avoids overflow; the block leaves that step out.</p>
+<p>Three toy candidates make the arithmetic concrete. Suppose the next token must be <code>mat</code>, <code>sofa</code> or <code>roof</code>, with logits 2.0, 1.0 and 0.0 at <em>T</em> = 1. Then exp(2.0) = 7.389, exp(1.0) = 2.718 and exp(0.0) = 1.000, with sum 11.107. Dividing gives 66.5%, 24.5% and 9.0% (calculated). The same step runs over all 129,280 entries in V4.1, not over three; nearly all those probabilities are very small, but none is structurally excluded. These logits are a made-up illustration, not a measurement of DeepSeek-V4.1.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Candidate next token</th>
+<th scope="col">Logit</th>
+<th scope="col">exp(logit)</th>
+<th scope="col">Probability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Candidate next token"><code>mat</code></td>
+<td data-label="Logit">2.0</td>
+<td data-label="exp(logit)">7.389</td>
+<td data-label="Probability">66.5%</td>
+</tr>
+<tr>
+<td data-label="Candidate next token"><code>sofa</code></td>
+<td data-label="Logit">1.0</td>
+<td data-label="exp(logit)">2.718</td>
+<td data-label="Probability">24.5%</td>
+</tr>
+<tr>
+<td data-label="Candidate next token"><code>roof</code></td>
+<td data-label="Logit">0.0</td>
+<td data-label="exp(logit)">1.000</td>
+<td data-label="Probability">9.0%</td>
+</tr>
+<tr>
+<td data-label="Candidate next token"><strong>All three</strong></td>
+<td data-label="Logit"></td>
+<td data-label="exp(logit)"><strong>11.107</strong></td>
+<td data-label="Probability"><strong>100%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Illustrative logits at T = 1. Probabilities are exp(logit) ÷ 11.107, rounded to one decimal place.</em></p>
+<h3 id="training-on-the-next-token">Training on the next token</h3>
+<p>To train, a text is tokenised and divided into positions. At each position the input is the prefix so far and the target is the token that actually comes next. For the sentence in Figure 3.1, the targets are <code>Se</code>, <code>ek</code>, <code>Ġpredicts</code>, <code>Ġthe</code>, <code>Ġnext</code>, <code>Ġtoken</code> and <code>.</code>, one for each of the first seven positions. The eighth position has no next token inside the sentence; in a longer document it would predict the first token after the full stop. The same eight tokens also serve as inputs, shifted by one place: the model at position <em>t</em> is asked to predict the token at position <em>t</em> + 1.</p>
+<p>For each position, the model gives some probability <em>p</em> to the true token. The loss for that position is −log₂ <em>p</em> bits. A high probability costs little; a low probability costs a lot. If the true token has probability 1/2, the loss is 1 bit; at 1/4 it is 2 bits; at 1/1,000 it is 9.97 bits. The table collects a few cases.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Probability given to the true token</th>
+<th scope="col">Loss in bits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Probability given to the true token">1/2</td>
+<td data-label="Loss in bits">1.000</td>
+</tr>
+<tr>
+<td data-label="Probability given to the true token">1/4</td>
+<td data-label="Loss in bits">2.000</td>
+</tr>
+<tr>
+<td data-label="Probability given to the true token">1/10</td>
+<td data-label="Loss in bits">3.322</td>
+</tr>
+<tr>
+<td data-label="Probability given to the true token">1/100</td>
+<td data-label="Loss in bits">6.644</td>
+</tr>
+<tr>
+<td data-label="Probability given to the true token">1/1,000</td>
+<td data-label="Loss in bits">9.966</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated as −log₂ p. Bits are explained in the next section.</em></p>
+<p>The training loss for a text is the average of these values over its positions, and this average is the <strong>cross-entropy</strong> of the model on that text. Training lowers it by gradient descent: the loss depends on the weights through the whole network, and backpropagation gives each weight a direction that would lower it (<a href="ch02.html">chapter 2</a>). The target is free. Every token of every training document supplies one, so the supply of examples is as large as the corpus.</p>
+<p>There is one condition on the input: the prediction at position <em>t</em> must not see the token at position <em>t</em> + 1 or later. Otherwise the target would be visible in the input, and the cheapest way to lower the loss would be to copy it. A <strong>causal mask</strong> enforces the condition inside the network, so that the vector for a position depends only on itself and earlier positions (<a href="ch04.html">chapter 4</a>). At the last position of a prompt, the prediction uses no target; its distribution is used for generation. During training, the model computes a prediction at every position in parallel and compares all of them with the shifted targets.</p>
+<p>The same loss trains the model on more than words. A target can be a subword, a punctuation mark, a digit or a code symbol; all are entries in the vocabulary. Nothing in the objective mentions grammar, truth or helpfulness. It asks only that the true next token receive high probability.</p>
+<h3 id="bits-per-token-bits-per-byte-perplexity">Bits per token, bits per byte, perplexity</h3>
+<p>The loss −log₂ <em>p</em> has units of <strong>bits</strong>. One bit is the information in a fair coin toss: a token given probability 1/2 costs one bit, and a token given probability 1/256 costs eight. Averaged over <em>N</em> tokens, the loss is the cross-entropy in bits per token. <strong>Perplexity</strong> is 2 raised to that average: a model at 2 bits per token has perplexity 2² = 4; at 6.64 bits it has about 100 (calculated). Perplexity names the number of equally likely choices that would produce the same average surprise. A model that chooses uniformly among four tokens has perplexity 4 and 2 bits per token. The quantity is standard in language modelling (<a href="https://web.stanford.edu/~jurafsky/slp3/">Jurafsky and Martin</a>).</p>
+<p>Perplexity and bits per token both depend on the tokeniser. A tokeniser with longer tokens produces fewer, larger units for the same text, so bits per token can rise even when the model predicts the text better. Text has a fixed number of bytes whatever the tokeniser. <strong>Bits per byte</strong>, or BPB, divides the total bits for a text by its number of UTF-8 bytes. The denominator is the same for two tokenisers, so a lower BPB means the model gave the actual text more probability, regardless of how it was cut. A model that gave every true byte probability 1/256 would score −log₂(1/256) = 8 bits per byte, the baseline of a uniform byte guess.</p>
+<p>For a text of <em>N</em> tokens and <em>B</em> bytes, the quantities are:</p>
+<pre><code class="language-text">Cross-entropy, perplexity and bits per byte
+  ℓ_t = −log₂ p(y_t | y_&lt;t)                 bits for the token at position t
+  L   = (1 ÷ N) · Σ_t ℓ_t                   bits per token
+  PPL = 2^L                                 perplexity
+  BPB = (Σ_t ℓ_t) ÷ B = L ÷ (B ÷ N)         bits per byte
+</code></pre>
+<p>In the block, <em>y</em>_t is the true token at position <em>t</em>, <em>y</em>_&lt;t the tokens before it, <em>p</em>(<em>y</em>_t | <em>y</em>_&lt;t) the probability the model gave that token, <em>N</em> the number of tokens, <em>B</em> the number of UTF-8 bytes in the original text, <em>L</em> the average bits per token, <code>PPL</code> the perplexity and <code>BPB</code> the bits per byte. The last equality says BPB is bits per token divided by bytes per token, <em>B</em> ÷ <em>N</em>. The block omits any weight decay or other training term that is not part of this loss; it is the model's prediction loss on one text.</p>
+<p>A pair of toy tokenisers shows why the byte denominator matters. Both encode the same 12-byte text. Tokeniser A makes 3 tokens of 4 bytes each, at 2.4 bits per token; its total is 2.4 × 3 = 7.2 bits, or 0.60 bits per byte. Tokeniser B makes 6 tokens of 2 bytes each, at 1.5 bits per token; its total is 1.5 × 6 = 9.0 bits, or 0.75 bits per byte. B has the lower bits per token but the higher, worse BPB. A's higher bits per token reflect that each of its tokens carries more text, not that A predicts worse.</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 4" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Toy tokeniser</th>
+<th scope="col">Tokens</th>
+<th scope="col">Bytes per token</th>
+<th scope="col">Bits per token</th>
+<th scope="col">Total bits</th>
+<th scope="col">Bits per byte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Toy tokeniser">A</td>
+<td data-label="Tokens">3</td>
+<td data-label="Bytes per token">4</td>
+<td data-label="Bits per token">2.4</td>
+<td data-label="Total bits">7.2</td>
+<td data-label="Bits per byte">0.60</td>
+</tr>
+<tr>
+<td data-label="Toy tokeniser">B</td>
+<td data-label="Tokens">6</td>
+<td data-label="Bytes per token">2</td>
+<td data-label="Bits per token">1.5</td>
+<td data-label="Total bits">9.0</td>
+<td data-label="Bits per byte">0.75</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Illustrative values for the same 12-byte text. Total bits = tokens × bits per token; bits per byte = total bits ÷ 12.</em></p>
+<p>DeepSeek's V4.1 report uses this measure to compare its base models. It says it ran "perplexity tests" on dedicated internal corpora drawn from internal documentation, proprietary code and academic materials, and reports bits per byte in <a href="https://arxiv.org/html/2609.19969v1#S4.F6">Figure 6</a> for DeepSeek-V4.1-Flash-Base, DeepSeek-V4-Flash-Base and DeepSeek-V4-Pro-Base on held-out sets; lower values are better, and V4.1-Flash-Base is lowest on all tasks (<a href="https://arxiv.org/html/2609.19969v1#S4.SS3.SSS2">V4.1 report, §4.3.2</a>). The report does not print its formula or the byte-counting convention, and the internal sets are not released, so the comparison cannot be reproduced from the report alone. The definition above is the standard one used in this book.</p>
+<h3 id="writing-one-token-at-a-time">Writing one token at a time</h3>
+<p>Generation starts from the prompt's token ids. Those ids may include special markers for roles and tools, described in <a href="ch22.html">chapter 22</a>. The prompt is run through the network; at its last position the head produces 129,280 logits, softmax turns them into 129,280 probabilities, and a <strong>decoding rule</strong> chooses one id. Its token is appended to the text so far and the longer sequence is run again. Each new choice is conditional on every token before it, including the ones the model itself produced. Earlier tokens are not revised. Generation stops when the chosen id is the end-of-sentence token (id 1 in <code>config.json</code>) or a length limit is reached (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/generate.py#L78"><code>generate</code></a>).</p>
+<p>The simplest rule is <strong>greedy decoding</strong>: always take the highest-probability id. Another is <strong>sampling</strong>: draw one id at random, with each token's probability as its chance. Sampling can be reshaped by two common settings. <strong>Temperature</strong> divides every logit by <em>T</em> before softmax, as in the formula above. <strong>Top-p</strong>, also called nucleus sampling, sorts the tokens by probability, keeps the smallest set whose cumulative probability reaches <em>p</em>, discards the rest and renormalises the kept probabilities to sum to 1. A token outside the kept set cannot be drawn.</p>
+<p>With the toy logits 2.0, 1.0 and 0.0, temperature 0.5 gives the scores 4.0, 2.0 and 0.0, and softmax gives 86.7%, 11.7% and 1.6% for <code>mat</code>, <code>sofa</code> and <code>roof</code>; temperature 2.0 gives 50.6%, 30.7% and 18.6% (calculated). With <em>T</em> = 1 and top-p 0.9, <code>mat</code> alone has 66.5%, which is below 90%, so <code>sofa</code> is added and the cumulative 91.0% passes the threshold; <code>roof</code> is dropped, and the kept two are renormalised to 73.1% and 26.9% (calculated). Temperature changes how sharply the probabilities are spread; top-p changes how many tokens remain eligible; both precede the draw. They do not change the trained weights. Figure 3.3 draws these three stages of one pass and the loop that appends each chosen token.</p>
+<figure class="fig" id="fig-03-3"><div class="fig-plate"><img src="figures/03-3-logits-to-chosen-token.svg" alt="Figure 3.3. Three panels across the top and a loop underneath, all with toy numbers. Panel 1, headed Logits to probabilities, sets the prompt The cat sat on the ___ and shows three candidate next tokens with their logits and a blue probability bar: mat 2.0 and 66.5%; sofa 1.0 and 24.5%; roof 0.0 and 9.0%. Below, exp(2.0) = 7.389, exp(1.0) = 2.718 and exp(0.0) = 1.000 sum to 11.107, and 66.5% = 7.389 ÷ 11.107. Panel 2, Temperature 0.5, divides each logit by 0.5 to give 4.0, 2.0 and 0.0, and softmax gives mat 86.7%, sofa 11.7% and roof 1.6%; a note says lower temperature sharpens and higher temperature flattens. Panel 3, Top-p 0.9, keeps the smallest set whose cumulative probability reaches 0.9: mat plus sofa is 91.0%, roof is dropped, and the kept two renormalise to mat 73.1% and sofa 26.9%. Under a rule headed The generation loop: one token per pass, with a note toy prompt and draw, four boxes form a cycle: 1, Prompt ids, with the toy prompt The cat sat on the; 2, Model run, with 129,280 logits for the next token; 3, Choose one token, with softmax at T, a top-p cut and a draw, here sofa; and 4, Append and repeat, which shows The cat sat on the sofa and sends the longer prefix back to step 2. Arrows are labelled run the model, scores to draw, append the token and next pass. Text in the centre says to stop at the end-of-sentence token (id 1) or at a length limit, and that each pass adds one token. A footer says the logits, probabilities, draw and prompt are toys, not DeepSeek output, and that temperature and top-p change the draw, not the trained weights; a second line says the vocabulary of 129,280 ids and the end-of-sentence id 1 are from the 1214 config." width="760" height="480" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 3.3.</span> A toy next-token distribution, the temperature and top-p dials, and the loop that appends one token at a time.</figcaption></figure>
+<p>DeepSeek's report names both settings in its evaluation setup. Reasoning tasks use temperature 1.0 and top-p 1.0; code agents use temperature 1.0 and top-p 0.95; visual agent tasks also use 1.0 and 0.95 (<a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS1">V4.1 report, §5.3.1</a>). At temperature 1.0 and top-p 1.0 the distribution is the raw softmax over all 129,280 tokens, so a sampled answer varies only with the random draw. These are settings for reported evaluations, not a claim that every request to the service uses them (<a href="ch29.html">chapter 29</a> collects the evaluation configurations).</p>
+<h3 id="what-the-next-token-objective-teaches">What the next-token objective teaches</h3>
+<p>The objective is simple, but it touches every token. A pre-training run of 45 trillion tokens supplies one target per token, so the model sees an enormous number of small lessons (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">V4.1 report, §4.2.2</a>). To lower the average loss across all of them, it must represent spelling, grammar, facts, arithmetic, code, tones and formats. Any regularity that helps predict the next token can lower the loss. This is why one objective can train a general language model, and why the same machinery is at the centre of every later chapter.</p>
+<p>The distribution is also the interface the rest of the book uses. Prompts, tool calls and chains of reasoning are all token sequences (<a href="ch22.html">chapter 22</a>); post-training changes the probabilities of particular continuations (<a href="ch23.html">chapter 23</a>, <a href="ch24.html">chapter 24</a>); and decoding selects one path through the distribution. The embedding, the softmax and the cross-entropy loss are the fixed parts of that interface. The network between the embedding and the logits is the part that later chapters take apart and change.</p>
+<p>The objective does not make a model truthful or helpful. A likely continuation can be false or harmful; pre-training raises the probability of text like its training data, not of text that is correct by some outside standard. The base models compared by bits per byte in the report have been through pre-training only; an assistant that answers a prompt has also been through post-training (<a href="https://arxiv.org/html/2609.19969v1#S4.SS3.SSS2">V4.1 report, §4.3.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS1">§5.1</a>). Next-token prediction is enough to train a language model; it is not, by itself, enough to make an assistant.</p>
+<p>For a hands-on version, Sebastian Raschka's <a href="https://www.manning.com/books/build-a-large-language-model-from-scratch">Build a Large Language Model (From Scratch)</a> builds the tokeniser, embedding, loss and sampling in code, and Stanford's <a href="https://cs336.stanford.edu">CS336</a> asks students to write a byte-level BPE tokeniser and a language model from scratch.</p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Cut the sentence <code>tokens tokenise tokeniser tokens</code> into tokens with the toy merge list from Figure 3.2. You need:</p>
+<ul>
+<li>The toy corpus and its counts: <code>token</code> four times, <code>tokens</code> three times, <code>tokenise</code> once and <code>tokeniser</code> once.</li>
+<li>The eight merges, applied in this order to every occurrence of the pair among the current symbols: <code>t o</code> → <code>to</code>, <code>to k</code> → <code>tok</code>, <code>tok e</code> → <code>toke</code>, <code>toke n</code> → <code>token</code>, <code>token s</code> → <code>tokens</code>, <code>token i</code> → <code>tokeni</code>, <code>tokeni s</code> → <code>tokenis</code>, <code>tokenis e</code> → <code>tokenise</code>.</li>
+<li>The rule that the toy never merges across a space, and that ties in the corpus go to the pair that starts earliest in the word list. No further frequency count is needed here: the ordered list is enough.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 5" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Word in the sentence</th>
+<th scope="col">After merges 1 to 4</th>
+<th scope="col">After merge 5</th>
+<th scope="col">After merge 6</th>
+<th scope="col">After merge 7</th>
+<th scope="col">After merge 8</th>
+<th scope="col">Tokens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Word in the sentence"><code>tokens</code></td>
+<td data-label="After merges 1 to 4"><code>token s</code></td>
+<td data-label="After merge 5"><code>tokens</code></td>
+<td data-label="After merge 6"><code>tokens</code></td>
+<td data-label="After merge 7"><code>tokens</code></td>
+<td data-label="After merge 8"><code>tokens</code></td>
+<td data-label="Tokens">1</td>
+</tr>
+<tr>
+<td data-label="Word in the sentence"><code>tokenise</code></td>
+<td data-label="After merges 1 to 4"><code>token i s e</code></td>
+<td data-label="After merge 5"><code>token i s e</code></td>
+<td data-label="After merge 6"><code>tokeni s e</code></td>
+<td data-label="After merge 7"><code>tokenis e</code></td>
+<td data-label="After merge 8"><code>tokenise</code></td>
+<td data-label="Tokens">1</td>
+</tr>
+<tr>
+<td data-label="Word in the sentence"><code>tokeniser</code></td>
+<td data-label="After merges 1 to 4"><code>token i s e r</code></td>
+<td data-label="After merge 5"><code>token i s e r</code></td>
+<td data-label="After merge 6"><code>tokeni s e r</code></td>
+<td data-label="After merge 7"><code>tokenis e r</code></td>
+<td data-label="After merge 8"><code>tokenise r</code></td>
+<td data-label="Tokens">2</td>
+</tr>
+<tr>
+<td data-label="Word in the sentence"><code>tokens</code></td>
+<td data-label="After merges 1 to 4"><code>token s</code></td>
+<td data-label="After merge 5"><code>tokens</code></td>
+<td data-label="After merge 6"><code>tokens</code></td>
+<td data-label="After merge 7"><code>tokens</code></td>
+<td data-label="After merge 8"><code>tokens</code></td>
+<td data-label="Tokens">1</td>
+</tr>
+<tr>
+<td data-label="Word in the sentence"><strong>All</strong></td>
+<td data-label="After merges 1 to 4"></td>
+<td data-label="After merge 5"></td>
+<td data-label="After merge 6"></td>
+<td data-label="After merge 7"></td>
+<td data-label="After merge 8"></td>
+<td data-label="Tokens"><strong>5</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Toy merge list and symbols from Figure 3.2, not DeepSeek's tokeniser. Spaces inside a word cell separate symbols, not tokens.</em></p>
+<p>The first and last words become one token each after merge 5. <code>tokenise</code> becomes one token at merge 8. <code>tokeniser</code> stops as <code>tokenise</code> plus <code>r</code>, because the list has no merge for that pair. The sentence therefore has <strong>5 tokens</strong>: <code>tokens</code>, <code>tokenise</code>, <code>tokenise</code>, <code>r</code> and <code>tokens</code>. It has 29 letters, so this toy averages 29 ÷ 5 = 5.8 letters per token. The count is a property of the merge list, not a fact about English: a different list would cut the same sentence differently.</p>
+<p><strong>A second check.</strong> Score the three-token text <code>the cat sat</code>. You need: the text has 11 UTF-8 bytes and is cut into 3 tokens, <code>the</code>, <code>cat</code> and <code>sat</code> (the spaces belong to the last two tokens); the model gives the true tokens probabilities 1/2, 1/4 and 1/8.</p>
+<p>Work out the total bits, the average bits per token, the perplexity and the bits per byte. Then compare with a character-level tokeniser that gives each of the 11 true bytes probability 1/2.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Token</th>
+<th scope="col">Bytes</th>
+<th scope="col">Probability</th>
+<th scope="col">Loss in bits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Token"><code>the</code></td>
+<td data-label="Bytes">3</td>
+<td data-label="Probability">1/2</td>
+<td data-label="Loss in bits">1.000</td>
+</tr>
+<tr>
+<td data-label="Token"><code>cat</code></td>
+<td data-label="Bytes">4</td>
+<td data-label="Probability">1/4</td>
+<td data-label="Loss in bits">2.000</td>
+</tr>
+<tr>
+<td data-label="Token"><code>sat</code></td>
+<td data-label="Bytes">4</td>
+<td data-label="Probability">1/8</td>
+<td data-label="Loss in bits">3.000</td>
+</tr>
+<tr>
+<td data-label="Token"><strong>All</strong></td>
+<td data-label="Bytes"><strong>11</strong></td>
+<td data-label="Probability"></td>
+<td data-label="Loss in bits"><strong>6.000</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Illustrative probabilities, not a model's output. Loss is −log₂ p; bytes are UTF-8 bytes.</em></p>
+<p>The total is 1 + 2 + 3 = 6 bits, so the average is 6 ÷ 3 = 2 bits per token and the perplexity is 2² = 4. Bits per byte is 6 ÷ 11 = <strong>0.545 bits per byte</strong> (0.5455 to four places). The character-level model gives 11 bytes one bit each: 11 bits in total, 11 ÷ 11 = 1 bit per byte and perplexity 2 per character. The word-token model has the higher bits per token (2 against 1) and the lower, better bits per byte (0.545 against 1.000). Only the second comparison is like for like across the two tokenisers. A uniform byte guess would score 8 bits per byte; both toy models do better.</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-this-chapter-leaves-out">
+<h2 id="what-this-chapter-leaves-out">What this chapter leaves out</h2>
+<ul>
+<li><strong>The network that mixes context.</strong> A token vector passes through 40 layers before the head scores the next token; this chapter treats that stack as a box. <a href="ch04.html">Chapter 4</a> derives attention, the causal mask that hides later tokens, rotary positions, normalisation and the KV cache. Later chapters open the actual V4.1 layers.</li>
+<li><strong>How DeepSeek chose its vocabulary and merges.</strong> The released <code>tokenizer.json</code> lists 128,000 base entries, 127,741 merges and 1,280 added ids, but it does not record the corpus or counts the merges were learned from, and the reports do not give them. The script mix of the entries only hints at the corpus (<a href="ch17.html#the-tokeniser">chapter 17</a>). The eight-merge toy in Figure 3.2 is invented for hand calculation, not a fragment of DeepSeek's list.</li>
+<li><strong>The rest of training.</strong> One token's loss, averaged over positions, is the objective used in pre-training, but a real run averages over batches, sequences and documents, masks positions, uses an optimiser and lasts 45 trillion tokens (<a href="ch06.html">chapter 6</a>, <a href="ch18.html">chapter 18</a>, <a href="ch21.html">chapter 21</a>). Post-training, including supervised fine-tuning, reinforcement learning and distillation, changes the distribution further and is the subject of <a href="ch23.html">chapter 23</a> and <a href="ch24.html">chapter 24</a>.</li>
+<li><strong>Decoding beyond two dials.</strong> Temperature and top-p are shown as the usual ways to reshape or truncate a distribution before a draw. Greedy search, beam search, top-k, repetition penalties, forced tokens, seeds and speculative drafting are omitted; <a href="ch28.html">chapter 28</a> covers one speculative method. The report's evaluation settings are not a full account of a serving system's policy (<a href="ch29.html">chapter 29</a>).</li>
+<li><strong>What bits per byte can and cannot say.</strong> The measure is prediction on a particular text, not truthfulness or usefulness. Its value depends on the corpus, and the report's internal evaluation sets are not released, so its Figure 6 comparison cannot be reproduced from the report alone (<a href="https://arxiv.org/html/2609.19969v1#S4.SS3.SSS2">V4.1 report, §4.3.2</a>). Perplexity is per token and not comparable across tokenisers; bits per byte is the cross-tokeniser form. Benchmark scores are <a href="ch29.html">chapter 29</a>'s subject.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>Figure 3.1 ends with a starting vector, not an answer. The next step is the stack that mixes the vectors of earlier tokens into each position before the head scores 129,280 candidates. <a href="ch04.html">Chapter 4</a> opens it: queries, keys and values, the causal mask previewed here, rotary positions, normalisation and the KV cache.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §4.2.2, §4.3.2, §5.1, §5.3.1, Figure 6</td>
+<td data-label="Used for">45 trillion pre-training tokens, base-model bits per byte, post-training, evaluation decoding settings</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §4.1</td>
+<td data-label="Used for">V3 tokeniser kept, added context tokens, 128K estimate</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a>, §4.1</td>
+<td data-label="Used for">Byte-level BPE tokeniser, 128K vocabulary</td>
+<td data-label="Key"><code>deepseek2024v3</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214 repository</a>, <code>tokenizer.json</code>, <code>tokenizer_config.json</code>, <code>config.json</code>, <code>inference/generate.py</code></td>
+<td data-label="Used for">Token strings and ids, vocabulary and merge counts, added tokens, special ids, embedding shape, stop token</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a>, tokenizer.json</td>
+<td data-label="Used for">Same base vocabulary and merges</td>
+<td data-label="Key"><code>deepseek2026v4flash</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp">V3.2-Exp repository</a>, tokenizer.json</td>
+<td data-label="Used for">Same base vocabulary and merges</td>
+<td data-label="Key"><code>deepseek2025v32exp</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://www.manning.com/books/build-a-large-language-model-from-scratch">Build a Large Language Model (From Scratch)</a></td>
+<td data-label="Used for">Teaching reference for tokenisation, next-token training, cross-entropy and sampling</td>
+<td data-label="Key"><code>raschka2024llm</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://web.stanford.edu/~jurafsky/slp3/">Speech and Language Processing</a></td>
+<td data-label="Used for">Teaching reference for tokens, embeddings and language-model evaluation</td>
+<td data-label="Key"><code>jurafsky2026slp3</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://cs336.stanford.edu">Stanford CS336</a></td>
+<td data-label="Used for">Teaching reference for a byte-level BPE tokeniser and a language model from scratch</td>
+<td data-label="Key"><code>hashimoto2026cs336</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/1508.07909">Neural Machine Translation of Rare Words with Subword Units</a></td>
+<td data-label="Used for">BPE adapted to subword units</td>
+<td data-label="Key"><code>sennrich2015bpe</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch02.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 2 · Networks that learn</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch04.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 4 · The Transformer</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

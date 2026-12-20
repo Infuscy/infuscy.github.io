@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 31.3. What a thousandth of the size still tests</title>
+<desc id="d">A scaling map. Two stacked bars drawn to scale show where parameters sit. In the 763,205,315,794-parameter release: routed experts 71.2%, Engram tables 25.8%, all other parts 3.0%. In the illustrative 623,335,264-parameter testbed: routed experts 32.3%, Engram tables 41.1%, all other 26.6%, of which the 129,280-entry embedding and untied head alone are 21.2%. Below, an eight-row matrix compares a smoke test of a few million parameters, the testbed and the release. Tokeniser and prompt format: round-trip, round-trip, released and fixed. Layer map and cache: indices only, 712 bytes/token, 890 bytes/token. mHC, routing and Engram: unit tests, testable, used with recipe missing. Muon, Sinkhorn and AdamW: one step, testable, reported with formats unknown. Long-context sparse quality: no, limited, reported only. FP4 QAT and production kernels: no, matching GPU only, not public. Agent-scale RL: no, no, reported only. The 1214 recipe: no, no, not public. Pale blue cells: usable evidence; pale orange: partial; grey: none. A footer says 712 bytes per token is 80% of 890 despite 1,224 times fewer parameters, because cache size depends on entry width and store count.</desc>
+<rect x="0" y="0" width="760" height="590" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">What a thousandth of the size still tests</text>
+<text x="744" y="26" font-size="9.2" font-weight="400" fill="#666666" text-anchor="end">illustrative testbed, not a release</text>
+<text x="16" y="48" font-size="11.3" font-weight="600" fill="#191919" text-anchor="start">Where the parameters sit</text>
+<text x="16" y="70" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">Release · 763,205,315,794 parameters</text>
+<rect x="16.0" y="74" width="518.5" height="24" fill="#257de0"/>
+<text x="24" y="90" font-size="10.2" font-weight="600" fill="#ffffff" text-anchor="start">Routed experts 71.2%</text>
+<rect x="534.5" y="74" width="187.5" height="24" fill="#f47230"/>
+<text x="542.5073282980284" y="90" font-size="10.2" font-weight="600" fill="#ffffff" text-anchor="start">Engram tables 25.8%</text>
+<rect x="722.1" y="74" width="21.9" height="24" fill="#949494"/>
+<text x="744" y="63" font-size="8.8" font-weight="400" fill="#666666" text-anchor="end">all other 3.0%</text>
+<line x1="724" y1="67" x2="742" y2="74" stroke="#666666" stroke-width="0.8"/>
+<text x="16" y="116" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">Testbed · 623,335,264 parameters</text>
+<rect x="16.0" y="120" width="235.1" height="24" fill="#257de0"/>
+<text x="24" y="136" font-size="10.2" font-weight="600" fill="#ffffff" text-anchor="start">Routed experts 32.3%</text>
+<rect x="251.1" y="120" width="299.0" height="24" fill="#f47230"/>
+<text x="259.13150537236413" y="136" font-size="10.2" font-weight="600" fill="#ffffff" text-anchor="start">Engram tables 41.1%</text>
+<rect x="550.1" y="120" width="193.9" height="24" fill="#949494"/>
+<text x="558.1166755744465" y="136" font-size="10.2" font-weight="600" fill="#ffffff" text-anchor="start">all other 26.6%</text>
+<text x="16" y="160" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">In the testbed, the 129,280-entry embedding and untied head alone take 21.2% of the 623,335,264 parameters.</text>
+<line x1="16" y1="170" x2="744" y2="170" stroke="#c2c2c2" stroke-width="1"/>
+<text x="16" y="188" font-size="11.3" font-weight="600" fill="#191919" text-anchor="start">What each scale can settle</text>
+<text x="16" y="204" font-size="9.4" font-weight="600" fill="#666666" text-anchor="start">Mechanism</text>
+<text x="276" y="204" font-size="9.4" font-weight="600" fill="#666666" text-anchor="start">Smoke test (millions)</text>
+<text x="430" y="204" font-size="9.4" font-weight="600" fill="#666666" text-anchor="start">Testbed (623M)</text>
+<text x="592" y="204" font-size="9.4" font-weight="600" fill="#666666" text-anchor="start">Release (763B)</text>
+<rect x="16" y="212" width="248" height="34" fill="#ffffff"/>
+<rect x="282" y="212" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="288" y="233" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">round-trip</text>
+<rect x="436" y="212" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="442" y="233" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">round-trip</text>
+<rect x="598" y="212" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="604" y="233" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">released; fixed</text>
+<text x="20" y="233" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">Tokeniser and prompt format</text>
+<rect x="16" y="248" width="248" height="34" fill="#f5f8fc"/>
+<rect x="282" y="248" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="288" y="269" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">indices only</text>
+<rect x="436" y="248" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="442" y="269" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">712 bytes/token</text>
+<rect x="598" y="248" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="604" y="269" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">890 bytes/token</text>
+<text x="20" y="269" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">Layer map and cache count</text>
+<rect x="16" y="284" width="248" height="34" fill="#ffffff"/>
+<rect x="282" y="284" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="288" y="305" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">unit tests</text>
+<rect x="436" y="284" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="442" y="305" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">testable</text>
+<rect x="598" y="284" width="140" height="34" rx="2" fill="#fdf0e9"/>
+<text x="604" y="305" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">used; recipe missing</text>
+<text x="20" y="305" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">mHC, routing and Engram</text>
+<rect x="16" y="320" width="248" height="34" fill="#f5f8fc"/>
+<rect x="282" y="320" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="288" y="341" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">one step</text>
+<rect x="436" y="320" width="140" height="34" rx="2" fill="#eef4fc"/>
+<text x="442" y="341" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">testable</text>
+<rect x="598" y="320" width="140" height="34" rx="2" fill="#fdf0e9"/>
+<text x="604" y="341" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">reported; formats unknown</text>
+<text x="20" y="341" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">Muon, Sinkhorn, AdamW</text>
+<rect x="16" y="356" width="248" height="34" fill="#ffffff"/>
+<rect x="282" y="356" width="140" height="34" rx="2" fill="#f3f3f3"/>
+<text x="288" y="377" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">no</text>
+<rect x="436" y="356" width="140" height="34" rx="2" fill="#fdf0e9"/>
+<text x="442" y="377" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">limited</text>
+<rect x="598" y="356" width="140" height="34" rx="2" fill="#fdf0e9"/>
+<text x="604" y="377" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">reported only</text>
+<text x="20" y="377" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">Long-context sparse quality</text>
+<rect x="16" y="392" width="248" height="34" fill="#f5f8fc"/>
+<rect x="282" y="392" width="140" height="34" rx="2" fill="#f3f3f3"/>
+<text x="288" y="413" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">no</text>
+<rect x="436" y="392" width="140" height="34" rx="2" fill="#fdf0e9"/>
+<text x="442" y="413" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">matching GPU only</text>
+<rect x="598" y="392" width="140" height="34" rx="2" fill="#f3f3f3"/>
+<text x="604" y="413" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">not public</text>
+<text x="20" y="413" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">FP4 QAT and production kernels</text>
+<rect x="16" y="428" width="248" height="34" fill="#ffffff"/>
+<rect x="282" y="428" width="140" height="34" rx="2" fill="#f3f3f3"/>
+<text x="288" y="449" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">no</text>
+<rect x="436" y="428" width="140" height="34" rx="2" fill="#f3f3f3"/>
+<text x="442" y="449" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">no</text>
+<rect x="598" y="428" width="140" height="34" rx="2" fill="#fdf0e9"/>
+<text x="604" y="449" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">reported only</text>
+<text x="20" y="449" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">Agent-scale RL</text>
+<rect x="16" y="464" width="248" height="34" fill="#f5f8fc"/>
+<rect x="282" y="464" width="140" height="34" rx="2" fill="#f3f3f3"/>
+<text x="288" y="485" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">no</text>
+<rect x="436" y="464" width="140" height="34" rx="2" fill="#f3f3f3"/>
+<text x="442" y="485" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">no</text>
+<rect x="598" y="464" width="140" height="34" rx="2" fill="#f3f3f3"/>
+<text x="604" y="485" font-size="9.6" font-weight="400" fill="#191919" text-anchor="start">not public</text>
+<text x="20" y="485" font-size="9.8" font-weight="600" fill="#191919" text-anchor="start">The 1214 recipe</text>
+<text x="16" y="536" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">712 bytes per token is 80% of 890, though the testbed holds 1/1,224 of the parameters.</text>
+<text x="16" y="552" font-size="9.6" font-weight="400" fill="#666666" text-anchor="start">Cache size is set by entry width and store count, not by the total parameter count.</text>
+<rect x="16" y="563" width="12" height="12" fill="#eef4fc"/>
+<text x="34" y="573" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">usable at this scale</text>
+<rect x="150" y="563" width="12" height="12" fill="#fdf0e9"/>
+<text x="168" y="573" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">partial</text>
+<rect x="220" y="563" width="12" height="12" fill="#f3f3f3"/>
+<text x="238" y="573" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">no evidence or unknown</text>
+<text x="744" y="573" font-size="8.8" font-weight="400" fill="#666666" text-anchor="end">the testbed is this chapter's design</text>
+</svg>

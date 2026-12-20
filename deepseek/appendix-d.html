@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Appendix D · Symbols and glossary — How DeepSeek Works</title>
+<meta name="description" content="Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-d.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Appendix D · Symbols and glossary — How DeepSeek Works">
+<meta property="og:description" content="Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-d.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Appendix D · Symbols and glossary — How DeepSeek Works">
+<meta name="twitter:description" content="Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="appendix-c.html">
+<link rel="next" href="appendix-e.html">
+</head>
+<body class="page-appendix" data-part="appendices">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Appendix D</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-appendices">Appendices</a></p>
+<h1>Symbols and glossary</h1>
+<p class="chapter-facts">12 min read</p>
+</header>
+<p class="chapter-meta"><em>A reference to the notation and terms used in this book. First draft, 20 December 2026.</em></p>
+<p class="lede">Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and gives short definitions of the technical terms. Each row names the chapter or chapters where the notation is used. Symbols are local to a chapter unless a row says otherwise; page-wide notation is deliberately not imposed where two subjects would collide. For example, <em>b</em> is an effort level in reinforcement learning, a token's position within a block in sparse indexing, and a gate bias in a mixture of experts. The chapter says which one is meant.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#symbols"><span class="ib-n">01</span> <span class="ib-name">Symbols</span></a></li><li><a href="#glossary"><span class="ib-n">02</span> <span class="ib-name">Glossary</span></a></li></ol></nav>
+<section class="chapter-sec sec-other" aria-labelledby="symbols">
+<h2 id="symbols">Symbols</h2>
+<h3 id="shapes-positions-and-data">Shapes, positions and data</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Symbol</th>
+<th scope="col">Meaning</th>
+<th scope="col">Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Symbol"><em>t</em></td>
+<td data-label="Meaning">Position of the token currently being processed, or its index in a sequence</td>
+<td data-label="Used in">7, 8, 9, 10, 13, 14</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>N</em></td>
+<td data-label="Meaning">Number of tokens in the input sequence; in chapter 31, number of GPUs</td>
+<td data-label="Used in">9, 15, 26, 31</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>x</em>, <em>x_t</em></td>
+<td data-label="Meaning">The vector of numbers representing a token or patch; its width is given by the context</td>
+<td data-label="Used in">7, 8, 9, 12, 13, 14, 15</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>d</em></td>
+<td data-label="Meaning">Width of a vector: 5,120 for a residual copy in chapter 13; 2,304 for an expert in chapter 19, where <em>h</em> is 5,120</td>
+<td data-label="Used in">13, 19</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>L</em></td>
+<td data-label="Meaning">Number of layers; 40 in the backbone</td>
+<td data-label="Used in">9, 27</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>L</em>/2</td>
+<td data-label="Meaning">Number of decoder layers: half the layers, 20 when <em>L</em> = 40</td>
+<td data-label="Used in">9, 27</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>n</em>_win, <em>W</em></td>
+<td data-label="Meaning">Width of the short sliding window; 128 tokens</td>
+<td data-label="Used in">8, 9, 27</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>n</em>_h, <em>n</em>_w</td>
+<td data-label="Meaning">Number of image tokens down and across after downsampling</td>
+<td data-label="Used in">15</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>h</em>, <em>w</em></td>
+<td data-label="Meaning">Number of 14-pixel patches down and across an image</td>
+<td data-label="Used in">15</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>T</em></td>
+<td data-label="Meaning">Number of training tokens, or number of sampled tokens in a trajectory, according to context</td>
+<td data-label="Used in">17, 21, 24, 28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>B</em></td>
+<td data-label="Meaning">Training batch in tokens per optimiser step; a set of training effort levels; a verification batch in chapter 28; or bytes in chapter 31. The context distinguishes them</td>
+<td data-label="Used in">21, 24, 28, 31</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>θ</em></td>
+<td data-label="Meaning">Model parameters, or the policy they define</td>
+<td data-label="Used in">18, 24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>G</em></td>
+<td data-label="Meaning">Group size: answers sampled for one prompt in GRPO</td>
+<td data-label="Used in">23, 24, 25</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>M</em>_b</td>
+<td data-label="Meaning">Number of responses sampled for one prompt at effort level <em>b</em></td>
+<td data-label="Used in">24</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="attention-compression-and-the-cache">Attention, compression and the cache</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Symbol</th>
+<th scope="col">Meaning</th>
+<th scope="col">Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Symbol"><em>q</em>, <em>k</em>, <em>v</em></td>
+<td data-label="Meaning">Query, key and value vectors in attention</td>
+<td data-label="Used in">4, 7, 8</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>q_h</em></td>
+<td data-label="Meaning">Query vector of head <em>h</em>; <em>e_j</em> is the stored entry at position <em>j</em></td>
+<td data-label="Used in">7</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>u</em></td>
+<td data-label="Meaning">The compressed query vector before expansion to heads</td>
+<td data-label="Used in">7</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>e_t</em></td>
+<td data-label="Meaning">The 512-number entry a layer stores for token <em>t</em></td>
+<td data-label="Used in">7, 8</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>s_hj</em></td>
+<td data-label="Meaning">Attention score of head <em>h</em> against entry <em>j</em></td>
+<td data-label="Used in">7, 8</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>a_hj</em></td>
+<td data-label="Meaning">Softmax weight that head <em>h</em> gives entry <em>j</em></td>
+<td data-label="Used in">7, 8</td>
+</tr>
+<tr>
+<td data-label="Symbol">sink_h</td>
+<td data-label="Meaning">Per-head attention sink score included in the softmax denominator</td>
+<td data-label="Used in">7, 8</td>
+</tr>
+<tr>
+<td data-label="Symbol">rot(<em>t</em>, <em>v</em>)</td>
+<td data-label="Meaning">Rotate the designated position pairs of vector <em>v</em> by the angles for position <em>t</em></td>
+<td data-label="Used in">7, 8</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>m</em></td>
+<td data-label="Meaning">Compression ratio: tokens per stored entry. Encoder long-range layers use 2, decoder layers 1</td>
+<td data-label="Used in">8, 9, 10, 27</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>c_t</em>, <em>z_t</em></td>
+<td data-label="Meaning">Content and gate vectors made from a token for a compressed entry</td>
+<td data-label="Used in">8</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>j</em>, <em>b</em></td>
+<td data-label="Meaning">Index of a stored entry, or index of a block in a candidate pool; <em>b</em> here is not bias</td>
+<td data-label="Used in">8, 10</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>k_j</em></td>
+<td data-label="Meaning">The 128-number index key stored beside entry <em>j</em></td>
+<td data-label="Used in">8, 10</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>I_l,j</em></td>
+<td data-label="Meaning">Index score that layer <em>l</em> gives entry or block <em>j</em></td>
+<td data-label="Used in">8, 10</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>w_h</em></td>
+<td data-label="Meaning">Scalar weight the indexer gives head <em>h</em></td>
+<td data-label="Used in">8, 10</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>S_l,t</em></td>
+<td data-label="Meaning">The set of 512 entries layer <em>l</em> selects for token <em>t</em></td>
+<td data-label="Used in">8, 10</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>pool_t</em></td>
+<td data-label="Meaning">The candidate pool of 2,048 blocks available to token <em>t</em> in a Reindex layer</td>
+<td data-label="Used in">10</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>b</em>, <em>s_b</em></td>
+<td data-label="Meaning">Block index <em>b</em> covers positions 8<em>b</em> to 8<em>b</em>+7; <em>s_b</em> is the highest layer-20 index score in it</td>
+<td data-label="Used in">10</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>m</em> (in <em>m</em>-HC)</td>
+<td data-label="Meaning">Number of residual copies; 4. Not the compression ratio in the same sentence</td>
+<td data-label="Used in">13</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>X</em>, <em>X[l]</em></td>
+<td data-label="Meaning">The four residual copies, or a single stored entry according to context</td>
+<td data-label="Used in">13</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>a</em>, <em>c</em></td>
+<td data-label="Meaning">Input-mixing weights and output weights of a sublayer</td>
+<td data-label="Used in">13</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>B</em>, <em>z</em></td>
+<td data-label="Meaning">The 4 × 4 residual mixing matrix and the 24 raw coefficients from which <em>a</em>, <em>c</em>, <em>B</em> are made</td>
+<td data-label="Used in">13</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>K</em></td>
+<td data-label="Meaning">Number of draft tokens in one DSpark proposal; 5 in V4.1</td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>p_k^d</em>, <em>p_k^t</em></td>
+<td data-label="Meaning">Draft and target distributions at draft position <em>k</em></td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>U_k</em>, <em>B_k</em></td>
+<td data-label="Meaning">Base logits at draft position <em>k</em>; Markov bias added to them</td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>W</em>₁, <em>W</em>₂</td>
+<td data-label="Meaning">Markov-head embedding table and projection (distinct from the expert matrices)</td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>c_k</em></td>
+<td data-label="Meaning">Predicted confidence at draft position <em>k</em></td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>a_j</em></td>
+<td data-label="Meaning">Prefix survival probability through draft position <em>j</em></td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>ℓ_r</em></td>
+<td data-label="Meaning">Number of draft positions verified for request <em>r</em></td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>τ_r</em></td>
+<td data-label="Meaning">Expected accepted tokens for request <em>r</em></td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>R</em></td>
+<td data-label="Meaning">Number of requests in a verification batch</td>
+<td data-label="Used in">28</td>
+</tr>
+<tr>
+<td data-label="Symbol">SPS(<em>B</em>), Θ</td>
+<td data-label="Meaning">Engine steps per second for verification batch <em>B</em>, and expected token throughput</td>
+<td data-label="Used in">28</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="experts-engram-and-the-token-path">Experts, Engram and the token path</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Symbol</th>
+<th scope="col">Meaning</th>
+<th scope="col">Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Symbol"><em>z_i</em></td>
+<td data-label="Meaning">Gate logit for routed expert <em>i</em></td>
+<td data-label="Used in">12</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>s_i</em></td>
+<td data-label="Meaning">Gate score, √(ln(1 + e^<em>z_i</em>)) in V4.1</td>
+<td data-label="Used in">12</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>b_i</em></td>
+<td data-label="Meaning">Learned or updated correction bias for expert <em>i</em></td>
+<td data-label="Used in">12</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>S</em></td>
+<td data-label="Meaning">The six routed experts chosen for a token</td>
+<td data-label="Used in">12</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>g_i</em></td>
+<td data-label="Meaning">Routing weight of chosen expert <em>i</em>, scaled so the weights sum to 1.5</td>
+<td data-label="Used in">12</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>E_i</em>(<em>x</em>)</td>
+<td data-label="Meaning">Output of expert <em>i</em> on token vector <em>x</em></td>
+<td data-label="Used in">12</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>W</em>_1, <em>W</em>_3, <em>W</em>_2</td>
+<td data-label="Meaning">Gate, linear and down projections of an expert</td>
+<td data-label="Used in">12</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>X</em> (expert count)</td>
+<td data-label="Meaning">Parameters in one expert; three matrices of 5,120 × 2,304</td>
+<td data-label="Used in">16</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>x</em>[<em>t</em>]</td>
+<td data-label="Meaning">Engram's compressed group for token <em>t</em>, one of 99,092</td>
+<td data-label="Used in">14</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>g</em>[<em>k</em>]</td>
+<td data-label="Meaning">Token group at offset <em>k</em> in an n-gram; padding group beyond an edge</td>
+<td data-label="Used in">14</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>m</em>[<em>n</em>]</td>
+<td data-label="Meaning">Hash of the <em>n</em>-gram, for orders 2, 3 and 4</td>
+<td data-label="Used in">14</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>r</em>[<em>n</em>, <em>j</em>]</td>
+<td data-label="Meaning">Row index chosen by order <em>n</em>, head <em>j</em></td>
+<td data-label="Used in">14</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>p</em>[<em>n</em>, <em>j</em>], start[<em>n</em>, <em>j</em>]</td>
+<td data-label="Meaning">Prime number of rows for a hash head, and its starting row in the table</td>
+<td data-label="Used in">14</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>e</em></td>
+<td data-label="Meaning">Concatenation of the 24 looked-up rows, with scales applied</td>
+<td data-label="Used in">14</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>h</em>[<em>c</em>], <em>s</em>[<em>c</em>], <em>a</em>[<em>c</em>]</td>
+<td data-label="Meaning">Residual copy <em>c</em> before the lookup, its Engram gate score, and the resulting gate</td>
+<td data-label="Used in">14</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>V</em></td>
+<td data-label="Meaning">Vocabulary, or the set of token IDs a distribution covers; <em>v</em> is one token in it</td>
+<td data-label="Used in">24</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="learning-optimisation-and-rewards">Learning, optimisation and rewards</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Symbol</th>
+<th scope="col">Meaning</th>
+<th scope="col">Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Symbol"><em>η</em></td>
+<td data-label="Meaning">Learning rate: scale factor on an optimiser step</td>
+<td data-label="Used in">18, 21</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>M</em>, <em>G</em>, <em>X</em>, <em>U</em></td>
+<td data-label="Meaning">Momentum buffer, gradient matrix, Muon's Nesterov-normalised update, and the Sinkhorn update before balancing</td>
+<td data-label="Used in">18</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>m</em>, <em>v</em>, <em>g</em>, <em>w</em></td>
+<td data-label="Meaning">In AdamW's lower-case notation: first moment, second moment, gradient and weight of one element</td>
+<td data-label="Used in">18</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>σ</em></td>
+<td data-label="Meaning">Singular value of a matrix, or sigmoid function; the context distinguishes them</td>
+<td data-label="Used in">13, 18</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>w</em></td>
+<td data-label="Meaning">Weight-decay coefficient, or a scalar weight on a teacher or loss term according to context</td>
+<td data-label="Used in">18, 24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>r</em></td>
+<td data-label="Meaning">Reward of a response; <em>r</em>^len is its length-penalty term</td>
+<td data-label="Used in">23, 24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>b</em></td>
+<td data-label="Meaning">Requested effort level, an integer from 1 to 100</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol">B</td>
+<td data-label="Meaning">The finite set of effort levels used during training</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>b</em>_min</td>
+<td data-label="Meaning">Lowest effort level in B</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol">Δ<em>b</em>̄</td>
+<td data-label="Meaning">Average gap between training effort levels</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>k</em>(<em>b</em>)</td>
+<td data-label="Meaning">Effort-dependent coefficient of the length penalty</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>k</em>₀</td>
+<td data-label="Meaning">Value of <em>k</em>(<em>b</em>) at <em>b</em>_min</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>τ</em>, <em>λ</em></td>
+<td data-label="Meaning">Decay scale of the effort penalty, and the multiplier setting it from Δ<em>b</em>̄</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol">ℓ, ℓ_<em>b,j</em></td>
+<td data-label="Meaning">Number of reasoning tokens in a response</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol">L_norm</td>
+<td data-label="Meaning">Reference reasoning length in the penalty</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol">Cmax</td>
+<td data-label="Meaning">Cap on the length deduction</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol">πθ, πE</td>
+<td data-label="Meaning">The student policy and a teacher policy</td>
+<td data-label="Used in">23, 24</td>
+</tr>
+<tr>
+<td data-label="Symbol">D_KL(πθ ∥ πE)</td>
+<td data-label="Meaning">Reverse Kullback-Leibler divergence, with the student first: Σᵥ πθ(<em>v</em>) log(πθ(<em>v</em>) ÷ πE(<em>v</em>)) at a prefix</td>
+<td data-label="Used in">24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>A</em>_i</td>
+<td data-label="Meaning">Advantage of response <em>i</em> within its group or batch</td>
+<td data-label="Used in">23, 24</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>ρ</em>_i(θ)</td>
+<td data-label="Meaning">Importance ratio between the new and old policy in a policy-gradient step</td>
+<td data-label="Used in">23</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="systems-bandwidth-and-time">Systems, bandwidth and time</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Symbol</th>
+<th scope="col">Meaning</th>
+<th scope="col">Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Symbol"><em>C</em></td>
+<td data-label="Meaning">Arithmetic operations performed for a token, or compute throughput of a device; units are stated locally</td>
+<td data-label="Used in">19, 20</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>ρ</em></td>
+<td data-label="Meaning">Bytes of raw input per token (for example image bytes per text token)</td>
+<td data-label="Used in">20</td>
+</tr>
+<tr>
+<td data-label="Symbol">B_IO, B_GPU</td>
+<td data-label="Meaning">Bandwidth of the file system or input path and of the GPU</td>
+<td data-label="Used in">20</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>P</em></td>
+<td data-label="Meaning">Number of parameters in a model, or a projection matrix according to context</td>
+<td data-label="Used in">15, 20, 21, 31</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>F</em></td>
+<td data-label="Meaning">Delivered FLOP/s per GPU in the cost-plan formula</td>
+<td data-label="Used in">31</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>u</em></td>
+<td data-label="Meaning">Fraction of peak compute sustained in the cost-plan formula</td>
+<td data-label="Used in">31</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>P</em>(V4), <em>P</em>(V4.1)</td>
+<td data-label="Meaning">Persistent cache footprint of a model version, in bytes</td>
+<td data-label="Used in">27</td>
+</tr>
+<tr>
+<td data-label="Symbol"><em>α</em></td>
+<td data-label="Meaning">Share of V4's persistent cache that is short-window KV, about one half in the report</td>
+<td data-label="Used in">27</td>
+</tr>
+<tr>
+<td data-label="Symbol">MFU</td>
+<td data-label="Meaning">Model FLOPs utilisation: useful model arithmetic as a share of peak hardware arithmetic</td>
+<td data-label="Used in">20</td>
+</tr>
+<tr>
+<td data-label="Symbol">PP, EP, CP, TP, DP</td>
+<td data-label="Meaning">Pipeline, expert, context, tensor and data parallelism sizes</td>
+<td data-label="Used in">6, 20</td>
+</tr>
+<tr>
+<td data-label="Symbol">TFLOP/s</td>
+<td data-label="Meaning">Trillions of floating-point operations per second; a throughput, not a capacity</td>
+<td data-label="Used in">5, 19, 20</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="glossary">
+<h2 id="glossary">Glossary</h2>
+<p>The terms below are listed alphabetically. A bold term that appears first in a chapter is defined there; this list is a quick reminder and a pointer.</p>
+<p><strong>Attention.</strong> The operation in which each token forms a query and compares it with keys of tokens it is allowed to see, then collects a weighted sum of their values. The weights come from a softmax of the scores.</p>
+<p><strong>Attention sink.</strong> An extra, learned score per head, included in the softmax but attached to no stored entry. It gives probability mass a place to go when no token is useful. V4 and V4.1 append it to every head's scores: <a href="ch08.html">chapter 8</a>.</p>
+<p><strong>Autoregressive generation.</strong> Writing output one token at a time, each new token conditioned on everything already written. The same mechanism generates a reply and, with speculative decoding, verifies draft tokens.</p>
+<p><strong>Base model.</strong> The model after pre-training, before instruction fine-tuning or reinforcement learning. Its evaluation measures next-token prediction and downstream task ability without chat post-training: <a href="ch21.html">chapters 21</a> and <a href="ch29.html">29</a>.</p>
+<p><strong>BF16.</strong> A 16-bit floating-point format with eight exponent bits and seven fraction bits. It has FP32's range and roughly FP16's storage size, with fewer precision bits than FP16: <a href="appendix-c.html">appendix C</a>.</p>
+<p><strong>Causal Encoder-Decoder (CED).</strong> V4.1's split of its 40 layers into a 20-layer causal encoder and a 20-layer decoder. Long-range decoder entries are projected from the final encoder states, so most prompt tokens need only the encoder: <a href="ch09.html">chapter 9</a>.</p>
+<p><strong>Compressed Sparse Attention 2 (CSA2).</strong> V4.1's attention design: stored entries compressed at rate <em>m</em>, a small indexer chooses the top 512 entries, and layers share stores, index keys or choices in Full, Reindex and Reuse modes: chapters <a href="ch08.html">8</a>, <a href="ch09.html">9</a> and <a href="ch10.html">10</a>.</p>
+<p><strong>Context parallelism (CP).</strong> Splitting a long sequence across GPUs along the token axis. Attention entries made on other GPUs must be exchanged: <a href="ch20.html">chapter 20</a>.</p>
+<p><strong>Decode.</strong> The phase that generates new tokens one at a time. It reads growing caches and relatively few weights per step, so memory bandwidth often dominates: chapters <a href="ch05.html">5</a> and <a href="ch26.html">26</a>.</p>
+<p><strong>DSpark.</strong> V4.1's speculative-decoding drafter: three small Transformer blocks propose five tokens in a parallel pass, a Markov head models dependencies, a confidence head estimates survival, and a scheduler chooses how many to verify: <a href="ch28.html">chapter 28</a>.</p>
+<p><strong>Engram.</strong> A lookup-table memory placed at layers 1 and 14 of V4.1. Hashes of token n-grams select rows from two large tables, and a gate mixes their projected values into the four residual copies: <a href="ch14.html">chapter 14</a>.</p>
+<p><strong>EPD disaggregation.</strong> Separating Encoder, Prefill and Decode work so each can be scaled and scheduled independently: <a href="ch26.html">chapter 26</a>.</p>
+<p><strong>Expert parallelism (EP).</strong> Distributing a mixture-of-experts layer's expert networks across GPUs and sending each token to the GPUs holding its chosen experts: chapters <a href="ch19.html">19</a> and <a href="ch20.html">20</a>.</p>
+<p><strong>FP8 E4M3.</strong> An 8-bit floating-point format with four exponent bits, three fraction bits and a largest finite value of 448. DeepSeek uses it for most weight blocks, activations and short-attention windows: chapter <a href="ch11.html">11</a> and <a href="appendix-c.html">appendix C</a>.</p>
+<p><strong>FP4 E2M1.</strong> A 4-bit floating-point format holding 16 signed values from −6 to 6. With shared scales it reduces the main cache and expert weights: chapter <a href="ch11.html">11</a> and <a href="appendix-c.html">appendix C</a>.</p>
+<p><strong>Gated activation / SwiGLU.</strong> A feed-forward block in which one linear projection gates another through SiLU, then a down projection returns to the model width. V4.1 clamps the gate and linear values at 10: chapter <a href="ch12.html">12</a>.</p>
+<p><strong>GRPO (Group Relative Policy Optimization).</strong> A policy-gradient method that samples several answers per prompt, uses their group mean as the baseline and removes the value network. DeepSeekMath introduced it; R1 used it: <a href="ch23.html">chapter 23</a>.</p>
+<p><strong>HBM (High Bandwidth Memory).</strong> Fast memory on a GPU package. Model weights and active KV caches live here; capacity and bandwidth are separate limits: chapter <a href="ch05.html">5</a>.</p>
+<p><strong>KV cache.</strong> The stored key and value state for every processed token, reused when generating later tokens instead of recomputing earlier layers. V4.1's global cache is 890 bytes per token; short windows add a fixed 2.7 MB: chapters <a href="ch07.html">7</a>, <a href="ch11.html">11</a> and <a href="ch26.html">26</a>.</p>
+<p><strong>MLA (Multi-head Latent Attention).</strong> DeepSeek-V2's compression of keys and values into a small latent vector per token, expanded or folded into queries as needed. V4 keeps one shared 512-number entry for both roles: <a href="ch07.html">chapter 7</a>.</p>
+<p><strong>MoE (Mixture of Experts).</strong> Replacing one large feed-forward network with many smaller expert networks and a gate that activates only a few per token. V4.1 has 384 routed and one shared expert per layer: <a href="ch12.html">chapter 12</a>.</p>
+<p><strong>mHC / Single-Pass mHC.</strong> Manifold-constrained Hyper-Connections: four residual copies, with input, output and mixing weights constrained to behave stably. V4.1 shifts input mixing to use the previous sublayer's coefficients, removing a pass: <a href="ch13.html">chapter 13</a>.</p>
+<p><strong>MTP (multi-token prediction).</strong> V3's and V4's drafting approach: extra heads trained jointly with the backbone to predict several future tokens. DSpark replaces it in V4.1 with a separately trained drafter: <a href="ch28.html">chapter 28</a>.</p>
+<p><strong>On-policy distillation (OPD).</strong> Distilling a teacher into a student on trajectories the student itself generates, usually by matching next-token distributions. V4.1 uses more than 40 teachers: <a href="ch24.html">chapter 24</a>.</p>
+<p><strong>PagedAttention.</strong> Managing the KV cache as fixed-size blocks or pages, as an operating system manages memory, instead of requiring one contiguous allocation per request: <a href="ch26.html">chapter 26</a>.</p>
+<p><strong>Pipeline parallelism (PP).</strong> Assigning consecutive layers to different GPUs and passing activations along stages in micro-batches. Pipeline bubbles are idle periods while a stage waits: chapters <a href="ch06.html">6</a> and <a href="ch20.html">20</a>.</p>
+<p><strong>Prefill.</strong> The parallel pass over the input prompt that fills the cache and, in an encoder-decoder, runs the encoder once. It is compute-heavy and reads the whole prompt: <a href="ch26.html">chapter 26</a>.</p>
+<p><strong>RMSNorm.</strong> A normalisation that divides a vector by the root mean square of its entries and multiplies by a learned weight. It has no mean subtraction: <a href="ch04.html">chapter 4</a>.</p>
+<p><strong>RoPE (rotary position embedding).</strong> Encoding position by rotating pairs of coordinates in queries and keys, so their dot products depend on relative position. V4.1 keeps rotary frequencies separately for compressed entries and stretches context to one million tokens with YaRN: chapters <a href="ch04.html">4</a> and <a href="ch08.html">8</a>.</p>
+<p><strong>Speculative decoding.</strong> A small drafter proposes several tokens, and the main model verifies them in one pass. Tokens matching its own distribution are accepted; the first mismatch is corrected. The output distribution is preserved under the standard rejection-sampling rule: <a href="ch28.html">chapter 28</a>.</p>
+<p><strong>SwiGLU.</strong> See gated activation / SwiGLU.</p>
+<p><strong>SWA (sliding-window attention).</strong> Attention limited to the most recent window of tokens, here 128. V4.1's bounded replay reconstructs the windows approximately from only the last 128 tokens: chapters <a href="ch08.html">8</a>, <a href="ch09.html">9</a> and <a href="ch27.html">27</a>.</p>
+<p><strong>Tensor parallelism (TP).</strong> Splitting individual matrices across GPUs and combining their partial results inside each layer: chapters <a href="ch06.html">6</a> and <a href="ch20.html">20</a>.</p>
+<p><strong>Top-k selection.</strong> Keeping only the <em>k</em> highest-scoring candidates. DeepSeek uses it for sparse attention (512 entries), expert routing (six experts) and the top-k kernel itself: chapters <a href="ch08.html">8</a>, <a href="ch12.html">12</a> and <a href="ch19.html">19</a>.</p>
+<p><strong>YaRN.</strong> A rotary-position scaling method that stretches context windows by adjusting frequencies. The released 1214 configuration applies it with factor 16 from 65,536 positions to 1,048,576; neither model report describes it: <a href="ch08.html">chapter 8</a>.</p>
+<p><strong>ZeRO.</strong> Sharding optimiser states, gradients and optionally parameters across data-parallel replicas to remove redundant memory. Its first stage is what V3 used: chapters <a href="ch06.html">6</a> and <a href="ch20.html">20</a>.</p>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="appendix-c.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Appendix C · Number formats</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="appendix-e.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix E · What isn&#x27;t public</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

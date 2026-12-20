@@ -64,4 +64,10 @@ layout: null
     <loc>{{ site.url }}/azeroth/{{ pg.file }}</loc>
   </url>
   {%- endfor %}
+  {%- comment %} How DeepSeek Works: likewise, its pages come from scripts/build_deepseek.py {% endcomment %}
+  {%- for pg in site.data.deepseek_pages %}
+  <url>
+    <loc>{{ site.url }}/deepseek/{{ pg.file }}</loc>
+  </url>
+  {%- endfor %}
 </urlset>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 378" width="760" height="378" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 17.2. Cutting a stream of documents, and packing them by best fit</title>
+<desc id="d">Six documents, A to F, of 11, 6, 5, 4, 3 and 2 tokens, packed into sequences of 8 tokens in two ways. Joined end to end and cut every 8 tokens, they fill 4 sequences, the last leaving 1 position open for the next document, but A, B and D are cut in two. Packed by best fit, A is first split into pieces of 8 and 3. Then each piece, largest first, goes into the sequence where it leaves the least room: A's 8 alone, B with F, C with the rest of A, and D with E. That also takes 4 sequences, now with 1 position of padding, and only A, which is longer than a sequence, is cut.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="378.00" fill="#ffffff"/>
+<text x="30" y="55" font-size="12" font-weight="400" fill="#666666" text-anchor="start">documents</text>
+<rect x="110.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="127.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="144.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="161.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="178.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="195.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="212.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="229.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="246.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="263.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="280.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="203.5" y="55.5" font-size="12.5" font-weight="700" fill="#191919" text-anchor="middle">A</text>
+<text x="203.5" y="78" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">11 tokens</text>
+<rect x="309.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="326.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="343.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="360.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="377.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="394.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="360" y="55.5" font-size="12.5" font-weight="700" fill="#191919" text-anchor="middle">B</text>
+<text x="360" y="78" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">6 tokens</text>
+<rect x="423.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="440.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="457.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="474.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="491.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="465.5" y="55.5" font-size="12.5" font-weight="700" fill="#191919" text-anchor="middle">C</text>
+<text x="465.5" y="78" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">5 tokens</text>
+<rect x="520.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="537.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="554.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="571.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="554" y="55.5" font-size="12.5" font-weight="700" fill="#191919" text-anchor="middle">D</text>
+<text x="554" y="78" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">4 tokens</text>
+<rect x="600.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="617.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="634.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="625.5" y="55.5" font-size="12.5" font-weight="700" fill="#191919" text-anchor="middle">E</text>
+<text x="625.5" y="78" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<rect x="663.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="680.00" y="40.00" width="17.00" height="22.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1.5"/>
+<text x="680" y="55.5" font-size="12.5" font-weight="700" fill="#191919" text-anchor="middle">F</text>
+<text x="680" y="78" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<text x="70" y="102" font-size="13.5" font-weight="700" fill="#191919" text-anchor="start">Joined end to end, cut every 8</text>
+<text x="70" y="119" font-size="12" font-weight="400" fill="#666666" text-anchor="start">the stream fills each sequence in turn</text>
+<text x="58" y="148" font-size="12" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<rect x="71.00" y="128.00" width="238.00" height="30.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="190" y="147.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">A, 8 of 11</text>
+<text x="58" y="188" font-size="12" font-weight="400" fill="#666666" text-anchor="end">2</text>
+<rect x="71.00" y="168.00" width="88.00" height="30.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="115" y="187.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">A, 3 of 11</text>
+<rect x="161.00" y="168.00" width="148.00" height="30.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="235" y="187.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">B, 5 of 6</text>
+<text x="58" y="228" font-size="12" font-weight="400" fill="#666666" text-anchor="end">3</text>
+<rect x="71.00" y="208.00" width="28.00" height="30.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="85" y="227.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">B</text>
+<rect x="101.00" y="208.00" width="148.00" height="30.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="175" y="227.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">C, all 5</text>
+<rect x="251.00" y="208.00" width="58.00" height="30.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="280" y="227.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">D</text>
+<text x="58" y="268" font-size="12" font-weight="400" fill="#666666" text-anchor="end">4</text>
+<rect x="71.00" y="248.00" width="58.00" height="30.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="100" y="267.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">D</text>
+<rect x="131.00" y="248.00" width="88.00" height="30.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="175" y="267.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">E, all 3</text>
+<rect x="221.00" y="248.00" width="58.00" height="30.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="250" y="267.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">F</text>
+<rect x="281.00" y="248.00" width="28.00" height="30.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="295" y="266" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">...</text>
+<text x="70" y="302" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">4 sequences, 1 open position</text>
+<text x="70" y="319" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">A, B and D are cut</text>
+<text x="70" y="336" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">the last position waits for the next document</text>
+<text x="450" y="102" font-size="13.5" font-weight="700" fill="#191919" text-anchor="start">Best fit</text>
+<text x="450" y="119" font-size="12" font-weight="400" fill="#666666" text-anchor="start">pieces largest first: 8, 6, 5, 4, 3, 3, 2</text>
+<text x="438" y="148" font-size="12" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<rect x="451.00" y="128.00" width="238.00" height="30.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="570" y="147.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">A, 8 of 11</text>
+<text x="438" y="188" font-size="12" font-weight="400" fill="#666666" text-anchor="end">2</text>
+<rect x="451.00" y="168.00" width="178.00" height="30.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="540" y="187.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">B, all 6</text>
+<rect x="631.00" y="168.00" width="58.00" height="30.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="660" y="187.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">F</text>
+<text x="438" y="228" font-size="12" font-weight="400" fill="#666666" text-anchor="end">3</text>
+<rect x="451.00" y="208.00" width="148.00" height="30.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="525" y="227.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">C, all 5</text>
+<rect x="601.00" y="208.00" width="88.00" height="30.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="645" y="227.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">A, 3 of 11</text>
+<text x="438" y="268" font-size="12" font-weight="400" fill="#666666" text-anchor="end">4</text>
+<rect x="451.00" y="248.00" width="118.00" height="30.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="510" y="267.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">D, all 4</text>
+<rect x="571.00" y="248.00" width="88.00" height="30.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="615" y="267.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">E, all 3</text>
+<rect x="661.00" y="248.00" width="28.00" height="30.00" fill="#e7e7e7" rx="3" stroke="#666666" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="675" y="267.5" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<text x="450" y="302" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">4 sequences, 1 position of padding</text>
+<text x="450" y="319" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">only A is cut, as it's longer than 8</text>
+<text x="450" y="336" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">each piece goes where it leaves least room</text>
+<rect x="70.00" y="352.00" width="13.00" height="13.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1.2"/>
+<text x="89" y="363" font-size="12" font-weight="400" fill="#191919" text-anchor="start">whole document</text>
+<rect x="203.20" y="352.00" width="13.00" height="13.00" fill="#fbd4c1" rx="2" stroke="#f47230" stroke-width="1.2"/>
+<text x="222.2" y="363" font-size="12" font-weight="400" fill="#191919" text-anchor="start">piece of a cut document</text>
+<rect x="393.10" y="352.00" width="13.00" height="13.00" fill="#e7e7e7" rx="2" stroke="#666666" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="412.1" y="363" font-size="12" font-weight="400" fill="#191919" text-anchor="start">padding</text>
+</svg>

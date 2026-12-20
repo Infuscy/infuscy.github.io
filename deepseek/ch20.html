@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 20 · Splitting the model across GPUs — How DeepSeek Works</title>
+<meta name="description" content="Chapter 19 followed each step of training down to the kernels that run it on a GPU. DeepSeek-V4.1-Flash-1214 is far too large for one GPU: its 763 billion…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch20.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 20 · Splitting the model across GPUs — How DeepSeek Works">
+<meta property="og:description" content="Chapter 19 followed each step of training down to the kernels that run it on a GPU. DeepSeek-V4.1-Flash-1214 is far too large for one GPU: its 763 billion…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch20.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 20 · Splitting the model across GPUs — How DeepSeek Works">
+<meta name="twitter:description" content="Chapter 19 followed each step of training down to the kernels that run it on a GPU. DeepSeek-V4.1-Flash-1214 is far too large for one GPU: its 763 billion…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch19.html">
+<link rel="next" href="ch21.html">
+</head>
+<body class="page-chapter" data-part="pretraining">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 20</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-pretraining">Part IV · Pre-training</a></p>
+<h1>Splitting the model across GPUs</h1>
+<p class="chapter-facts">3 figures · 29 min read</p>
+</header>
+<p class="chapter-meta"><em>Part IV, Pre-training. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede"><a href="ch19.html">Chapter 19</a> followed each step of training down to the kernels that run it on a GPU. DeepSeek-V4.1-Flash-1214 is far too large for one GPU: its 763 billion parameters fill 510 GB even in the compact formats of the released files (<a href="ch16.html">chapter 16</a>), and training needs several times that. So the model is split across many GPUs, each holding a part and passing its results to the others. This chapter recaps the usual ways to split a model and the arrangement DeepSeek used for V3. It then takes the parts of V4.1 that don't split the usual way, one at a time: Muon's whole matrices, mHC's four copies, layers that share a cache, Engram's tables and the vision encoder. DeepSeek's training code isn't public, so the chapter reads NVIDIA's port of V4.1 as the nearest open version.</p>
+<p><strong>New to this?</strong> Read from the top. <a href="ch06.html">Chapter 6</a> explains in more depth why a model has to be split, and the five ways to do it.</p>
+<p><strong>Already know how a model is split across GPUs?</strong> Start at <a href="#muon-needs-whole-matrices">Muon needs whole matrices</a>, or at <a href="#the-blueprint-page">the blueprint page</a>.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>Three things rule out training V4.1-Flash on one GPU, and the third makes the usual answers harder to apply:</p>
+<ul>
+<li><strong>The training state is too large.</strong> Each parameter needs its weight, its gradient and the optimiser's running averages. NVIDIA's recipe for fine-tuning V4.1-Flash keeps 10 bytes for each parameter it trains, about 117 GB on each of 64 GPUs (<a href="https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V4.1-Flash">NeMo AutoModel</a>). <a href="#the-readers-check">The reader's check</a> works it out.</li>
+<li><strong>The sequences are long.</strong> V4.1 trains on sequences of up to a million tokens (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS1">V4.1 report, §3.1.1</a>). For one such sequence, mHC's four copies of 5,120 numbers per token take 43 GB in BF16 at every layer (calculated).</li>
+<li><strong>Some parts don't split the usual way.</strong> V4 already trained with Muon, which works on whole matrices, and with mHC's four copies (<a href="ch18.html">chapter 18</a>, <a href="ch13.html">chapter 13</a>). V4.1 adds layers that share a cache, 196.6 billion parameters of Engram tables in just two layers, and a vision encoder (<a href="ch10.html">chapter 10</a>, <a href="ch14.html">chapter 14</a>, <a href="ch15.html">chapter 15</a>).</li>
+</ul>
+<p>DeepSeek described V3's arrangement in detail, and V4's training framework is built on it (<a href="https://arxiv.org/html/2606.19348v1#S3.SS4">V4 report, §3.4</a>). For V4.1, the report describes how each new part is trained across GPUs (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1">V4.1 report, §3.1</a>), but gives no sizes and names no hardware. DeepSeek's changelog says only that V4.1-Flash was "jointly trained on NVIDIA and Ascend 950DT GPUs" (<a href="https://api-docs.deepseek.com/updates/">Change Log</a>). The nearest open code is NVIDIA's port of V4.1 to its Megatron-LM framework, an open pull request (<a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM pull request #7224</a>).</p>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<h3 id="five-ways-to-split">Five ways to split</h3>
+<p>Large runs combine several ways of splitting a model. Each lets a GPU hold less, and each adds its own traffic between GPUs.</p>
+<ul>
+<li><strong>Data parallelism.</strong> Each GPU, or group of GPUs, holds a whole <strong>replica</strong> of the model and trains on its own share of the batch. After the backward pass the replicas add up their gradients, so that all of them take the same step.</li>
+<li><strong>Pipeline parallelism.</strong> Runs of consecutive layers go to different GPUs, called <strong>stages</strong>. The batch is cut into <strong>micro-batches</strong> that pass from stage to stage. A stage idles while the first micro-batches fill the pipeline and the last ones drain it, and these idle stretches are called <strong>bubbles</strong>.</li>
+<li><strong>Expert parallelism.</strong> Each GPU holds some of each layer's experts. Every token's numbers travel to the GPUs that hold its experts, and the results travel back (<a href="ch19.html">chapter 19</a>).</li>
+<li><strong>Context parallelism.</strong> Each GPU holds a contiguous stretch of every sequence. Attention reads entries made from earlier tokens, so some of them have to come from other GPUs.</li>
+<li><strong>Tensor parallelism.</strong> Each matrix is split across GPUs, which exchange partial results inside every layer (<a href="https://arxiv.org/abs/1909.08053">Megatron-LM</a>).</li>
+</ul>
+<p><strong>ZeRO</strong> removes the waste of keeping the same state on every replica (<a href="https://arxiv.org/html/1910.02054v3#S1">ZeRO, §1</a>). Its first stage shares out the optimiser's state among the replicas, its second the gradients and its third the parameters. With Adam in mixed precision, the first stage brings that memory down to about a quarter and the second to about an eighth, without adding traffic. The third divides it by the number of replicas, for 50% more traffic. Megatron-LM's authors showed how to combine data, pipeline and tensor parallelism across thousands of GPUs, with an interleaved pipeline schedule that raised throughput by 10% or more (<a href="https://arxiv.org/abs/2104.04473">Narayanan et al.</a>).</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 1" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Way</th>
+<th scope="col">Each GPU holds</th>
+<th scope="col">What travels</th>
+<th scope="col">V3</th>
+<th scope="col">Megatron's V4.1 recipe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Way">Data</td>
+<td data-label="Each GPU holds">A share of the batch</td>
+<td data-label="What travels">Gradients, once a step</td>
+<td data-label="V3">ZeRO's first stage</td>
+<td data-label="Megatron&#x27;s V4.1 recipe">8 replicas, with the optimiser's state shared out</td>
+</tr>
+<tr>
+<td data-label="Way">Pipeline</td>
+<td data-label="Each GPU holds">A run of layers</td>
+<td data-label="What travels">Activations at each cut, for every micro-batch</td>
+<td data-label="V3">16 stages</td>
+<td data-label="Megatron&#x27;s V4.1 recipe">1 stage</td>
+</tr>
+<tr>
+<td data-label="Way">Expert</td>
+<td data-label="Each GPU holds">Some of each layer's experts</td>
+<td data-label="What travels">Tokens to their experts and back, in every layer</td>
+<td data-label="V3">64 GPUs on 8 machines</td>
+<td data-label="Megatron&#x27;s V4.1 recipe">64 GPUs</td>
+</tr>
+<tr>
+<td data-label="Way">Context</td>
+<td data-label="Each GPU holds">A stretch of each sequence</td>
+<td data-label="What travels">Attention entries made on other GPUs</td>
+<td data-label="V3">Not mentioned</td>
+<td data-label="Megatron&#x27;s V4.1 recipe">16 GPUs</td>
+</tr>
+<tr>
+<td data-label="Way">Tensor</td>
+<td data-label="Each GPU holds">A slice of each matrix</td>
+<td data-label="What travels">Partial results, in every layer</td>
+<td data-label="V3">Not used</td>
+<td data-label="Megatron&#x27;s V4.1 recipe">Not used</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>V3's column is reported, in V3 §3.2. Megatron's column is NVIDIA's choice, from its recipe for 128 GB300 GPUs (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/moe_recipes/deepseek_v41_flash/gb300/mxfp8_THD64K_128GPU_TP1PP1EP64CP16.yaml#L332-L337">recipe</a>), where the dense data-parallel axis has 8 replicas of 16 GPUs each; EP64 makes 2 expert replicas and Engram is one 128-way row-sharded replica (calculated).</em></p>
+<h3 id="v3s-arrangement">V3's arrangement</h3>
+<p>V3 trained on 2,048 NVIDIA H800 GPUs, 8 to a machine (<a href="https://arxiv.org/html/2412.19437v2#S3.SS1">V3 report, §3.1</a>). Inside a machine the GPUs share NVLink at 160 GB/s, and machines talk over InfiniBand at 50 GB/s (<a href="https://arxiv.org/html/2412.19437v2#S3.SS2.SSS2">§3.2.2</a>). DeepSeek's own framework, <strong>HAI-LLM</strong>, split the model into 16 pipeline stages, spread each layer's experts over 64 GPUs on 8 machines, and shared out the optimiser's state with ZeRO's first stage (<a href="https://arxiv.org/html/2412.19437v2#S3.SS2">§3.2</a>). It saved enough memory elsewhere to do without tensor parallelism.</p>
+<p>Sending tokens to experts on other machines took about as long as the arithmetic itself (<a href="https://arxiv.org/html/2412.19437v2#S3.SS2.SSS1">§3.2.1</a>). V3 made that affordable in two ways. Its pipeline schedule, <strong>DualPipe</strong>, feeds micro-batches in from both ends of the pipeline at once. Each GPU pairs one micro-batch's forward pass with another's backward pass, so that the traffic of each hides behind the arithmetic of the other. And each token went to at most 4 machines, which bounded the slow traffic between them (<a href="https://arxiv.org/html/2412.19437v2#S3.SS2.SSS2">§3.2.2</a>). V4 removed that limit (<a href="ch12.html">chapter 12</a>).</p>
+<p>DualPipe also leaves shorter bubbles than <strong>1F1B</strong>, the common schedule in which each stage alternates one forward and one backward pass (<a href="https://github.com/deepseek-ai/DualPipe/blob/030ce4325f4ebeb437da4ebc6d00a70469dd58ae/README.md?plain=1#L26-L36">DualPipe</a>). The price is twice the parameters on each GPU, which V3 judged a small cost because its experts were spread over so many GPUs (<a href="https://arxiv.org/html/2412.19437v2#S3.SS2.SSS1">§3.2.1</a>). V4 kept DualPipe and adjusted it for mHC (<a href="https://arxiv.org/html/2606.19348v1#S3.SS4.SSS2">V4 report, §3.4.2</a>).</p>
+<h3 id="muon-needs-whole-matrices">Muon needs whole matrices</h3>
+<p>ZeRO was designed for optimisers like AdamW, which update each number on its own, so a matrix can be cut anywhere and its pieces updated on different GPUs. Muon's update orthogonalises the whole gradient matrix with Newton-Schulz iterations (<a href="ch18.html">chapter 18</a>), so one GPU must hold all of a matrix (<a href="https://arxiv.org/html/2606.19348v1#S3.SS4.SSS1">V4 report, §3.4.1</a>). V4 shares out whole matrices instead, in two ways:</p>
+<ul>
+<li><strong>Dense parameters.</strong> Only a capped number of GPUs share them. A <strong>knapsack algorithm</strong> assigns whole matrices to those GPUs, so that each carries about the same load. Each GPU's bucket is padded to the size of the largest, which keeps the <strong>reduce-scatter</strong>, the step that sums the gradients and hands each GPU its share, regular. With at most five matrices on each GPU, the padding typically costs under 10% more memory. Beyond the cap, the extra data-parallel groups compute the same updates again, spending arithmetic to save memory.</li>
+<li><strong>Experts.</strong> Each expert is optimised on its own. The down matrices of all experts in all layers are laid end to end, then the up matrices, then the gate matrices. The whole is padded so that it divides evenly with no matrix cut in two. There are so many experts that no cap is needed, and the padding is negligible.</li>
+</ul>
+<p>On each GPU, neighbouring matrices of the same shape are merged, so that their Newton-Schulz iterations run as one batch. Those iterations stay stable in BF16, so the experts' gradients are rounded to BF16, stochastically, before they are summed across replicas, which halves their traffic. To avoid adding in low precision, the sum doesn't use the usual tree or ring. An all-to-all hands each GPU the pieces it owns, and each GPU adds them in FP32.</p>
+<p>Megatron-LM's port uses a greedy rule for the knapsack (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/optimizer/layer_wise_optimizer.py#L251-L272">code</a>). It sorts the matrices by the estimated cost of their Newton-Schulz iterations, largest first, and gives each to the GPU with the least work so far. Then it pads every GPU's share to the size of the largest. With size standing in for cost, five matrices of 42, 34, 12, 12 and 12 million numbers on two GPUs split as 42 and 12 against 34, 12 and 12. The first holds 54 million and the second 58, so the first is padded by 4 million, 3.6% of the 112 million (calculated).</p>
+<h3 id="four-copies-at-every-cut">Four copies at every cut</h3>
+<p>mHC keeps four copies of each token's 5,120 numbers (<a href="ch13.html">chapter 13</a>). Wherever the model is cut between pipeline stages, all four must cross: 20,480 numbers per token instead of 5,120, or 40,960 bytes in BF16 (calculated). The copies also add to the activations kept for the backward pass. <a href="ch13.html">Chapter 13</a> described V4's answers, which held mHC's cost to 6.7% of the time of a pipeline stage (<a href="https://arxiv.org/html/2606.19348v1#S3.SS4.SSS2">V4 report, §3.4.2</a>).</p>
+<p>One of those answers is <strong>recomputation</strong>: most states between layers, and all normalised inputs, are worked out again in the backward pass instead of being kept. V4 built a finer tool for choosing what to recompute (<a href="https://arxiv.org/html/2606.19348v1#S3.SS4.SSS4">§3.4.4</a>). Usually a whole module either keeps its outputs or recomputes them. V4's framework lets a developer mark single tensors instead. It traces the whole computation with TorchFX, finds the smallest part of the graph that rebuilds each marked tensor, and runs that part just before the gradient that needs it. The marked tensor's memory is freed, and the rebuilt tensor takes over the same storage, so nothing is copied.</p>
+<p>V4.1's Single-Pass mHC adds a small item at each cut. Each sublayer uses input weights worked out by the sublayer before it, so the first sublayer after a cut needs the 4 weights made before the cut, in FP32: 16 bytes per token. Megatron's port sends exactly these, the copies as one tensor 20,480 numbers wide and the 4 weights beside it (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/models/deepseek_v41/state.py#L243-L249">code</a>, <a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/models/deepseek_v41/state.py#L104-L119">code</a>).</p>
+<h3 id="layers-that-share-a-cache">Layers that share a cache</h3>
+<p>In V4, every layer built its own cache, so no attention state had to cross a cut. In V4.1, a Full layer builds a store and index keys that later layers borrow. A Reindex layer borrows the keys to make its own choice, and a Reuse layer borrows the latest choice (<a href="ch10.html">chapter 10</a>). Wherever a cut falls between a layer and the layer it borrows from, the borrowed state must cross. V4.1 handles this with three designs (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS2">V4.1 report, §3.1.2</a>):</p>
+<ul>
+<li><strong>Shadow indexers.</strong> Every stage that needs a shared indexer gets a light replica that can run, while a single owner keeps the shared parameters, optimises them and saves them in checkpoints. The replicas' parameters are synchronised and their gradients summed, so that all of them stay equal.</li>
+<li><strong>Payload extensions.</strong> When a source and its consumer sit on different stages, the borrowed state rides with the copies on the existing point-to-point path. That includes both tensors to compute with and the integer choices. It is divided among the context-parallel GPUs, so that none of it is duplicated, and its gradients flow back.</li>
+<li><strong>Shared state by micro-batch.</strong> Several micro-batches are in flight at once, each with its own shared state. A runtime tracks each one through the forward pass, recomputation and the backward pass, and frees it once its last consumer is done. It also tells each layer where its sources are, so that attention doesn't depend on the layout of the pipeline.</li>
+</ul>
+<p>The report adds light changes to the optimiser, checkpointing, warm-up and graph tracing, without details. The released weights hint at what a shadow indexer holds. Only the 4 layers that build a store have the weights that make index keys, while the Reindex layers have only their own index queries and head weights (<a href="ch10.html">chapter 10</a>). The report doesn't say which parameters the replicas hold.</p>
+<p>Megatron-LM's port has no shadow indexers. It sends across each cut whatever a later layer still needs, by a rule that looks ahead from the cut (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/models/deepseek_v41/state.py#L62-L82">code</a>). Each layer's sources are the nearest ones at or below it (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/csa2.py#L397-L404">code</a>). For every long-range layer after the cut:</p>
+<ol>
+<li>If the layer that built its store lies before the cut, the store crosses.</li>
+<li>If, in addition, the layer is a Reindex layer, the index keys cross too.</li>
+<li>If the layer whose choice it reuses lies before the cut, that choice crosses.</li>
+<li>If the layer is a Reindex layer and layer 20, which picks the candidate pool, lies before the cut, the pool crosses.</li>
+</ol>
+<p>Up to the last Engram layer, the token numbers cross as well, because Engram hashes them. Gradients flow back through the store, and through the index keys when the indexer has its own loss. The integer choices and pools never carry gradients (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/models/deepseek_v41/state.py#L131-L153">code</a>).</p>
+<p>Figure 20.1 applies the rule to an illustrative split into four stages of 10 layers. After layer 9, layer 8's store and choice cross, with the token numbers for Engram's layer 14: 43,544 bytes per token. After layer 19, only the copies and their weights cross, 40,976 bytes, because layer 20 builds a new store. After layer 29, layer 20's store, keys and pool cross with layer 28's choice, 52,500 bytes (calculated).</p>
+<figure class="fig" id="fig-20-1"><div class="fig-plate"><img src="figures/20-1-cuts.svg" alt="Figure 20.1. The 40 layers of DeepSeek-V4.1-Flash-1214 in an illustrative split into four stages of 10 layers, cut after layers 9, 19 and 29. Layers 0 and 1 keep only a window, layers 2, 8, 14 and 20 are Full, layers 24, 28, 32 and 36 are Reindex and the rest are Reuse, with Engram at layers 1 and 14. Under the layers, a bar for each of the 39 places a cut could fall shows the bytes per token that cross it on top of the copies and input weights: none or almost none after layers 0, 1, 7, 13 and 19, 2,560 or 2,568 after the encoder's other layers, 9,476 to 11,524 after layers 20 to 35, and 3,072 after layers 36 to 38. At the bottom, what crosses each of the three cuts. After layer 9: the 4 copies, the 4 input weights, the token number, layer 8's store and layer 8's choice, 43,544 bytes. After layer 19: the copies and the input weights, 40,976 bytes. After layer 29: the copies, the input weights, layer 20's store, index keys and candidate pool, and layer 28's choice, 52,500 bytes. Floating-point items send gradients back, integers don't." width="760" height="548" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 20.1.</span> What crosses each cut between pipeline stages, in an illustrative split. DeepSeek's own split isn't public.</figcaption></figure>
+<p>Applied at every possible cut, the rule shows where cutting is cheap. Just before a Full layer, at layers 2, 8, 14 and 20, nothing borrowed is still needed. The decoder has no such place after layer 20, and every cut from just after layer 20 to just before layer 36 carries at least 50,452 bytes per token, 23% more than the cut before layer 20 (calculated).</p>
+<p>These sizes assume that the borrowed store is divided among the context-parallel GPUs, as V4.1 describes. Megatron's port does this only with an option that is off by default (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/models/deepseek_v41/config.py#L108-L113">code</a>). Without it, every context-parallel GPU sends the whole store. With it, the store is cut into shards after its last consumer on a stage, and gathered again by its first consumer on the next (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/csa_utils/csa2_shared_state.py#L101-L107">code</a>).</p>
+<h3 id="splitting-long-sequences">Splitting long sequences</h3>
+<p>With context parallelism, each GPU holds a contiguous stretch of s tokens. V4's compressed attention made two problems for it (<a href="https://arxiv.org/html/2606.19348v1#S3.SS4.SSS3">V4 report, §3.4.3</a>). Training sequences are packed from several documents, each compressed on its own in groups of m tokens, and any leftover tokens at a document's end are dropped. So the number of entries varies from GPU to GPU, and is usually below s/m. And a group can straddle two GPUs.</p>
+<p>V4 solves both in two stages, which Figure 20.2 shows with small numbers. First, each GPU sends its last m uncompressed entries to the next GPU. That GPU compresses them with its own s tokens into a fixed s/m + 1 slots, some of them padding, which is the most whole groups that s + m tokens can hold (calculated). Second, an all-gather gives every GPU every slot. A merged select-and-pad step then packs the real entries into <code>cp_size</code> × s/m slots, where <code>cp_size</code> is the number of GPUs, with all the padding at the end. For HCA and for the indexer, which entries each query may see follows from fixed rules. For CSA's sparse attention, the indexer's choice lists them.</p>
+<figure class="fig" id="fig-20-2"><div class="fig-plate"><img src="figures/20-2-context.svg" alt="Figure 20.2. Three GPUs hold 8 tokens each of a packed sequence made of three documents, of 7, 9 and 8 tokens. Each document is compressed on its own in pairs, so tokens 6 and 15 are dropped as leftovers, and the pair of tokens 7 and 8 straddles the first two GPUs. In stage 1, each GPU receives the last 2 tokens of the GPU before it, and each makes a fixed 5 slots, holding 3, 4 and 4 entries and the rest padding. In stage 2, an all-gather gives every GPU all 15 slots, and select-and-pad keeps the 11 entries in order in 12 slots, with the padding at the end." width="760" height="462" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 20.2.</span> V4's two stages of context parallelism for compressed attention, with small illustrative numbers.</figcaption></figure>
+<p>V4.1 changes the numbers. Its encoder's long-range layers compress groups of 2, its decoder's layers keep one entry per token, and groups no longer overlap as they did in V4's CSA (<a href="ch08.html">chapter 8</a>). A decoder entry never straddles two GPUs, but every layer also reads a window of the last 128 tokens, which may lie on the GPU before. Megatron's port sends each GPU the last 128 rows of hidden states from its neighbour, the larger of the window and the span of one group, which covers both needs (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/csa_utils/cp_utils.py#L381-L408">code</a>).</p>
+<p>Long sequences also shift the balance between the ways of splitting. V4 had grown its sequences in steps, from 4K through 16K and 64K to a million tokens (<a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2">V4 report, §4.2.2</a>). V4.1 kept its batch at 100.6 million tokens while its sequences grew from 64K to a million, at 34 trillion tokens into the run (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">V4.1 report, §4.2.2</a>). Taking 64K as 65,536, that is about 1,535 sequences a step at first and about 96 at a million (calculated). If the GPUs and the tokens on each stay the same, each sequence then has to be spread over 16 times as many GPUs (calculated).</p>
+<h3 id="dividing-the-engram-tables">Dividing the Engram tables</h3>
+<p>Engram's two tables hold 196.6 billion parameters, 202.8 GB in FP8 with their scales (<a href="ch14.html">chapter 14</a>). V4.1 splits them by rows across dedicated groups of GPUs, whose size it calls the <strong>engram parallel size</strong> (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">V4.1 report, §3.1.3</a>). The size of the group trades memory on each GPU against how many GPUs each lookup has to reach. Each group holds one replica of the tables, and the optimiser's state for each piece is shared out again among the GPUs that hold replicas of that piece.</p>
+<p>The rows a token needs depend only on the tokens, so they can be fetched early (<a href="ch14.html">chapter 14</a>). Before a pipeline stage starts on the step's micro-batches, it starts fetching the rows for its whole local batch. In the backward pass, the rows' gradients are held until the rest of the model has finished, then sent to the GPUs that own the rows. Both transfers overlap with the vision encoder's work, as Figure 20.3 shows below. Rows travel in FP8 with their scales, which go straight into the next multiplication. Sinkhorn balancing keeps row and column scales across its 11 balancing rounds within one update instead of rewriting the whole normalised table, and one kernel normalises the rows while summing the columns (<a href="ch18.html">chapter 18</a>).</p>
+<p>Each token reads 24 rows from each table, 8 heads times 3 run lengths, of 256 numbers each (<a href="ch14.html">chapter 14</a>). That comes to 12,288 numbers per token for both tables, or 12,672 bytes in FP8 with one scale for every 32 numbers, before repeated rows in a batch are merged (calculated).</p>
+<p>Megatron's recipe shards both tables over all 128 of its GPUs, independently of the 64-way split of the experts, with early fetches and late gradients switched on (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/moe_recipes/deepseek_v41_flash/gb300/engram_config.json#L16-L20">config</a>). Each GPU then holds 1.54 billion of the tables' parameters (calculated). The number of shards must divide the number of GPUs that hold replicas of a stage, and the factor left over is the number of replicas of each table (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L64-L66">README</a>). The early fetch merges repeated requests in each batch (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L79-L80">README</a>), and the late gradients reach the rows' owners before the replicas are summed (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L98-L99">README</a>). The port's static backend, which the recipe doesn't use, sends fixed blocks instead (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L117-L121">README</a>), about (shards + 23)/24 times the rows requested: 1.29 times for 8 shards and 3.6 for 64. The README advises keeping each shard group inside one NVLink domain (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L138-L145">README</a>).</p>
+<p>NVIDIA's fine-tuning recipe gives each table's rows to owners among the same 64 GPUs, never gathers a whole table, and returns each row's gradient to its owner (<a href="https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V4.1-Flash">NeMo AutoModel</a>). With context parallelism, Engram gathers only the integer token history that its hashes need, then looks up the local tokens.</p>
+<h3 id="the-vision-encoders-own-turn">The vision encoder's own turn</h3>
+<p>With a pipeline, the vision encoder would sit on the first stage, next to the embedding. Kimi K2.5's report explains the trouble. Pictures vary in number and size, so that stage's work and memory swing from batch to batch. The usual fix, a custom layout with fewer layers on that stage, rules out reusing the layout tuned for text (<a href="https://arxiv.org/html/2602.02276v2#S4.SS5.SSS1">Kimi K2.5, §4.5.1</a>).</p>
+<p>V4.1 follows recent systems that keep the encoder apart (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS1">V4.1 report, §3.1.1</a>). Its encoder, 411.8 million parameters (<a href="ch15.html">chapter 15</a>), is replicated outside the language model's parameters. Each step then runs in three phases: the encoder's forward pass, the language model's forward and backward passes, and the encoder's backward pass. The pictures' work is balanced across GPUs in the first and last phases, and the middle phase keeps the layout of text-only training. Figure 20.3 shows how V4.1 fills the phases: Engram's rows are fetched during the first, and its gradients sent back during the last (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">§3.1.3</a>).</p>
+<figure class="fig" id="fig-20-3"><div class="fig-plate"><img src="figures/20-3-step.svg" alt="Figure 20.3. Two timelines, not to scale. At the top, one training step in three phases. In the first, the GPUs run the vision encoder's forward pass while the network fetches Engram's rows for the whole batch. In the second, they run the language model's forward and backward passes over all the micro-batches, with the traffic between GPUs hidden behind the arithmetic. In the third, they run the encoder's backward pass while Engram's gradients return to the GPUs that own the rows. At the bottom, the encoder's contrastive stage: the pictures' forward pass, the text's forward pass while the picture features are all-gathered, the text's gradient, the text's backward pass while the text features are all-gathered, the pictures' gradient and their backward pass." width="760" height="374" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 20.3.</span> One training step in three phases, and the encoder's contrastive stage, as V4.1's report describes them.</figcaption></figure>
+<p>Kimi K2.5's version, the <strong>Decoupled Encoder Process</strong>, spreads the pictures' forward pass evenly over all GPUs and keeps only the encoder's outputs, which go to the first pipeline stage. It recomputes the encoder just before its backward pass, and reports multimodal training at 90% of the efficiency of text alone (<a href="https://arxiv.org/html/2602.02276v2#S4.SS5.SSS1">Kimi K2.5, §4.5.1</a>). LongCat-Flash-Omni, which separates its encoders in a similar way, keeps over 90% of text-only throughput (<a href="https://arxiv.org/html/2511.00279v2#S5">LongCat-Flash-Omni, §5</a>). V4.1 cites DistTrain for the mismatch between the encoder and the language model. Its authors saw <strong>MFU</strong>, the share of the GPUs' peak arithmetic doing useful work, as low as 20% when they first trained every part with one layout. Separating the parts took it to 54.7% for a 72B model on 1,172 GPUs (<a href="https://arxiv.org/html/2408.04275v4#S1">DistTrain, §1</a>).</p>
+<p>Before it joins the language model, the encoder is trained with a contrastive loss over a full batch of pictures and captions (<a href="ch15.html">chapter 15</a>). Every GPU then needs the features from every other, so both kinds are all-gathered across the replicas. V4.1 hides both gathers (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS1">§3.1.1</a>). The text's gradient needs only the gathered picture features, and the pictures' gradient only the gathered text features. So the picture features are gathered during the text's forward pass, and the text features during the text's backward pass, as the lower part of Figure 20.3 shows.</p>
+<p>A single long sequence dense with pictures can also exhaust the input, processors and memory of one machine while it loads. So the pictures of each sequence are shared out evenly among the GPUs that hold its parts, and each picture is loaded once. Loading then stays hidden behind the arithmetic whenever ρ &lt; (B_IO/B_GPU)·C, where ρ is the raw bytes per token and C the arithmetic per token. B_IO and B_GPU are the bandwidths of the file system and the GPU, and the length of the sequence cancels out. DeepSeek notes that storage limits only small models with little arithmetic per token, such as those trained for ablations.</p>
+<h3 id="the-nearest-open-version">The nearest open version</h3>
+<p>NVIDIA's port of V4.1 to Megatron-LM is the nearest thing to DeepSeek's training code (<a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM pull request #7224</a>). Its README calls it a draft for training the text model, and it leaves out the vision encoder, the drafter and FP4 training (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L1-L5">README</a>). Its benchmark recipe runs on 128 GB300 GPUs with no pipeline: the dense data-parallel axis has 8 replicas of 16 GPUs each (DP8 × CP16); EP64 creates 2 expert replicas, each holding 6 experts per GPU, and Engram is one 128-way row-sharded replica (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/moe_recipes/deepseek_v41_flash/gb300/mxfp8_THD64K_128GPU_TP1PP1EP64CP16.yaml#L3-L11">recipe</a>). The global batch is 16.8 million tokens, or 2.10 million per dense replica, and each GPU takes 4,096 tokens of each 64K sequence (calculated).</p>
+<p>Each replica runs 32 micro-batches a step, 16.8 million tokens in all. The recipe reports 871.3 TFLOP/s per GPU and 16.186 seconds a step, about 1.04 million tokens a second (calculated), on mock data with the experts forced into balance (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/moe_recipes/deepseek_v41_flash/gb300/mxfp8_THD64K_128GPU_TP1PP1EP64CP16.yaml#L8-L21">recipe</a>). NVIDIA closed its tracking issue for V4 on 15 December 2026, with the core of V4's text training in Megatron-LM's main branch, and vision and FP4 training left as follow-ups (<a href="https://github.com/NVIDIA/Megatron-LM/issues/4468">issue #4468</a>).</p>
+<p>Two of NVIDIA's documentation pages add tested layouts. Megatron Bridge pre-trains V4-Flash, not V4.1, on 64 GB200 GPUs with 4 pipeline stages interleaved 4 ways (<a href="https://docs.nvidia.com/nemo/megatron-bridge/latest/models/deepseek/deepseek-v4.html">Megatron Bridge</a>). NeMo AutoModel fine-tunes V4.1-Flash on 64 GB200 GPUs with the experts split 64 ways. Its page lists pipeline and tensor parallelism and million-token training as unsupported, and says its fine-tuning doesn't reproduce the report's optimiser for Engram (<a href="https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V4.1-Flash">NeMo AutoModel</a>).</p>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers how V4.1-Flash is split for training: the settings that decide what crosses between GPUs, the values DeepSeek reports, the order of steps in one training step, the formulas, what crosses each cut, the open recipes and what changed since V4. DeepSeek's own sizes aren't public, so the recipes are NVIDIA's. The settings come from <code>config.json</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a>).</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>num_hidden_layers</code></td>
+<td data-label="Value">40</td>
+<td data-label="What it sets">Layers to divide among the pipeline stages</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>hidden_size</code></td>
+<td data-label="Value">5120</td>
+<td data-label="What it sets">Numbers in each copy of a token</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>hc_mult</code></td>
+<td data-label="Value">4</td>
+<td data-label="What it sets">Copies that cross every cut, 20,480 numbers per token</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>kv_source_layer_ids</code></td>
+<td data-label="Value">[2, 8, 14, 20]</td>
+<td data-label="What it sets">Layers whose store later layers borrow</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>index_source_layer_ids</code></td>
+<td data-label="Value">[2, 8, 14, 20, 24, 28, 32, 36]</td>
+<td data-label="What it sets">Layers that make a choice. Those not in the list above borrow index keys</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>candidate_source_layer_id</code></td>
+<td data-label="Value">20</td>
+<td data-label="What it sets">The layer whose candidate pool the Reindex layers borrow</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>candidate_topk_blocks</code></td>
+<td data-label="Value">2048</td>
+<td data-label="What it sets">Blocks in each token's pool, 8,192 bytes as 32-bit integers</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>index_topk</code></td>
+<td data-label="Value">512</td>
+<td data-label="What it sets">Entries in each choice, 2,048 bytes per token as 32-bit integers</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>head_dim</code></td>
+<td data-label="Value">512</td>
+<td data-label="What it sets">Numbers in each store entry</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>index_head_dim</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it sets">Numbers in each index key</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>sliding_window</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it sets">The window, so the tokens each GPU needs from the one before</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>max_position_embeddings</code></td>
+<td data-label="Value">1048576</td>
+<td data-label="What it sets">The longest sequence, which context parallelism divides</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>n_routed_experts</code></td>
+<td data-label="Value">384</td>
+<td data-label="What it sets">Experts to divide, 6 per GPU in a 64-way split</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_layer_ids</code></td>
+<td data-label="Value">[1, 14]</td>
+<td data-label="What it sets">Layers that need the token numbers</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_num_embeddings</code></td>
+<td data-label="Value">[384006168, 384016682]</td>
+<td data-label="What it sets">Rows to divide among Engram's GPUs</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>In the code, from <code>text_config</code> in <code>config.json</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json">file</a>). The bytes assume BF16 for floating-point state and 32-bit integers for choices, as in Megatron's port.</em></p>
+<h3 id="values-deepseek-reports">Values DeepSeek reports</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Value</th>
+<th scope="col">Reported</th>
+<th scope="col">Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Value">V3's GPUs</td>
+<td data-label="Reported">2,048 NVIDIA H800s, 8 to a machine</td>
+<td data-label="Where">V3 §3.1</td>
+</tr>
+<tr>
+<td data-label="Value">V3's links</td>
+<td data-label="Reported">NVLink at 160 GB/s inside a machine, InfiniBand at 50 GB/s between machines</td>
+<td data-label="Where">V3 §3.2.2</td>
+</tr>
+<tr>
+<td data-label="Value">V3's split</td>
+<td data-label="Reported">16 pipeline stages, experts over 64 GPUs on 8 machines, ZeRO's first stage, no tensor parallelism</td>
+<td data-label="Where">V3 §3.2</td>
+</tr>
+<tr>
+<td data-label="Value">V3's traffic to experts</td>
+<td data-label="Reported">About as long as the arithmetic, with each token sent to at most 4 machines</td>
+<td data-label="Where">V3 §3.2.1, §3.2.2</td>
+</tr>
+<tr>
+<td data-label="Value">Padding of Muon's buckets</td>
+<td data-label="Reported">Under 10% of memory, with at most 5 matrices on a GPU</td>
+<td data-label="Where">V4 §3.4.1</td>
+</tr>
+<tr>
+<td data-label="Value">Experts' gradients</td>
+<td data-label="Reported">Rounded to BF16 stochastically for half the traffic, and summed in FP32 after an all-to-all</td>
+<td data-label="Where">V4 §3.4.1</td>
+</tr>
+<tr>
+<td data-label="Value">mHC's cost</td>
+<td data-label="Reported">6.7% of the time of an overlapped 1F1B pipeline stage</td>
+<td data-label="Where">V4 §3.4.2</td>
+</tr>
+<tr>
+<td data-label="Value">Batch</td>
+<td data-label="Reported">100.6 million tokens, fixed throughout</td>
+<td data-label="Where">V4.1 §4.2.2</td>
+</tr>
+<tr>
+<td data-label="Value">Sequences</td>
+<td data-label="Reported">64K from the start, a million from 34 trillion tokens</td>
+<td data-label="Where">V4.1 §4.2.2</td>
+</tr>
+<tr>
+<td data-label="Value">Engram's tables</td>
+<td data-label="Reported">Split by rows over groups of the engram parallel size, kept and fetched in FP8</td>
+<td data-label="Where">V4.1 §3.1.3</td>
+</tr>
+<tr>
+<td data-label="Value">Hardware</td>
+<td data-label="Reported">NVIDIA and Ascend 950DT GPUs</td>
+<td data-label="Where">Change Log, 14 December 2026</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: reported, in the sections given. DeepSeek gives no sizes for V4.1's split, no count of GPUs and no measurements of its training framework.</em></p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> the loading of pictures, the three phases and Engram's fetches and returns are reported, in V4.1 §3.1.1 and §3.1.3. The pipeline and the optimiser follow V4 §3.4 and V3 §3.2, and the final sharing of weights follows ZeRO. How V4.1 orders its micro-batches, and when it sums its gradients, aren't stated.</p>
+<ol>
+<li><strong>Load</strong>: share out the pictures of each long sequence evenly among the GPUs that hold its parts, and load each picture once.</li>
+<li><strong>Fetch Engram's rows</strong>: before its micro-batches start, each stage starts fetching the rows for its whole local batch from the GPUs that own them.</li>
+<li><strong>Encoder forward</strong>: run the vision encoder, replicated on every GPU, with the pictures balanced across GPUs. The fetches of step 2 run meanwhile.</li>
+<li><strong>Language model forward and backward</strong>: run the micro-batches through the pipeline with DualPipe's overlap. At each cut, send the copies, the 4 input weights and whatever borrowed state a later stage needs, and send gradients back for the floating-point parts. Inside each stage, send tokens to their experts and back, and pass the edges of each sequence between context-parallel GPUs.</li>
+<li><strong>Hold Engram's gradients</strong>: keep the rows' gradients until the backward pass of the rest of the model ends, then send them to the GPUs that own the rows.</li>
+<li><strong>Encoder backward</strong>: run the encoder's backward pass, while step 5's transfers run.</li>
+<li><strong>Sum the gradients across replicas</strong>: the dense ones into each GPU's bucket of whole matrices, and the experts' in BF16, by an all-to-all and an FP32 sum.</li>
+<li><strong>Update</strong>: run Muon on the matrices each GPU owns, repeated in the groups beyond the cap, and Sinkhorn balancing on the Engram rows. Then share the new weights with every replica.</li>
+</ol>
+<p>The same steps as formulas:</p>
+<pre><code class="language-text">Bytes that cross a cut, for each token (Megatron's port, long sequences):
+copies = 4 × 5,120 × 2 = 40,960                 every cut, BF16
+input weights = 4 × 4 = 16                      every cut, FP32
+token number = 8                                every cut before layer 14, for Engram
+store = 512 × 2 / m                             m = 2 up to layer 19, 1 from layer 20
+index keys = 128 × 2 / m                        if layer 20 is before and a Reindex after
+choice = 512 × 4 = 2,048                        if a Reuse layer past the cut reuses it
+pool = 2,048 × 4 + 4 = 8,196                    if layer 20 is before and a Reindex after
+
+V4's two stages of context parallelism, s tokens a GPU, groups of m:
+slots = s/m + 1                                 the most groups that s + m tokens hold
+gathered = cp_size × (s/m + 1)                  after the all-gather
+kept = cp_size × s/m                            after select-and-pad, padding last
+
+Loading pictures stays hidden while (V4.1 §3.1.1):
+N·ρ/B_IO &lt; N·C/B_GPU                            N tokens of ρ bytes and C arithmetic each
+ρ &lt; (B_IO/B_GPU)·C                              the same, with N cancelled
+
+Pipeline bubbles with PP stages (V3 §3.2.1):
+1F1B:  (PP − 1)·(F + B)                         F, B: forward and backward of a chunk
+DualPipe:  (PP/2 − 1)·(F&amp;B + B − 3W)            W: backward for the weights alone
+
+Training state in NVIDIA's fine-tuning recipe:
+bytes = P × (2 + 2 + 2 × 2 + 2) = 10·P          weight, gradient, 2 moments, remainder
+per GPU = 10 × 748.5 billion / 64               117.0 GB (calculated)
+
+Engram in Megatron's port:
+rows per GPU = rows / shards                    3.0 million of each table for 128
+sent / asked ≈ (shards + 23)/24                 static backend, 24 rows a token a table
+</code></pre>
+<p>F&amp;B is a forward and a backward chunk run overlapped. DualPipe also keeps twice the parameters on each GPU, and activations for PP + 1 micro-batches against 1F1B's PP.</p>
+<h3 id="what-crosses-each-cut">What crosses each cut</h3>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 4" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Crosses, per token</th>
+<th scope="col">After layer 9</th>
+<th scope="col">After layer 19</th>
+<th scope="col">After layer 29</th>
+<th scope="col">Gradient back</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Crosses, per token">4 copies, BF16</td>
+<td data-label="After layer 9">40,960</td>
+<td data-label="After layer 19">40,960</td>
+<td data-label="After layer 29">40,960</td>
+<td data-label="Gradient back">Yes</td>
+</tr>
+<tr>
+<td data-label="Crosses, per token">4 input weights, FP32</td>
+<td data-label="After layer 9">16</td>
+<td data-label="After layer 19">16</td>
+<td data-label="After layer 29">16</td>
+<td data-label="Gradient back">Yes</td>
+</tr>
+<tr>
+<td data-label="Crosses, per token">Token number, for Engram</td>
+<td data-label="After layer 9">8</td>
+<td data-label="After layer 19">0</td>
+<td data-label="After layer 29">0</td>
+<td data-label="Gradient back">No</td>
+</tr>
+<tr>
+<td data-label="Crosses, per token">Store, BF16</td>
+<td data-label="After layer 9">512, layer 8's</td>
+<td data-label="After layer 19">0</td>
+<td data-label="After layer 29">1,024, layer 20's</td>
+<td data-label="Gradient back">Yes</td>
+</tr>
+<tr>
+<td data-label="Crosses, per token">Index keys, BF16</td>
+<td data-label="After layer 9">0</td>
+<td data-label="After layer 19">0</td>
+<td data-label="After layer 29">256, layer 20's</td>
+<td data-label="Gradient back">Only with the indexer's loss</td>
+</tr>
+<tr>
+<td data-label="Crosses, per token">Choice of 512, 32-bit</td>
+<td data-label="After layer 9">2,048, layer 8's</td>
+<td data-label="After layer 19">0</td>
+<td data-label="After layer 29">2,048, layer 28's</td>
+<td data-label="Gradient back">No</td>
+</tr>
+<tr>
+<td data-label="Crosses, per token">Candidate pool and its count, 32-bit</td>
+<td data-label="After layer 9">0</td>
+<td data-label="After layer 19">0</td>
+<td data-label="After layer 29">8,196, layer 20's</td>
+<td data-label="Gradient back">No</td>
+</tr>
+<tr>
+<td data-label="Crosses, per token">Total bytes</td>
+<td data-label="After layer 9">43,544</td>
+<td data-label="After layer 19">40,976</td>
+<td data-label="After layer 29">52,500</td>
+<td data-label="Gradient back"></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated, by Megatron's rule (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/models/deepseek_v41/state.py#L62-L82">code</a>) applied to 1214's layout, for sequences of 16,384 tokens or more, with the store divided among the context-parallel GPUs. The split into four stages of 10 layers is illustrative. Packed sequences also send their offsets, a few numbers for each micro-batch.</em></p>
+<h3 id="the-open-recipes">The open recipes</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Recipe</th>
+<th scope="col">GPUs</th>
+<th scope="col">How it splits</th>
+<th scope="col">What it reports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Recipe">Megatron-LM, V4.1 benchmark</td>
+<td data-label="GPUs">128 GB300</td>
+<td data-label="How it splits">8 replicas, context 16, experts 64, Engram 128, no pipeline, 64K sequences</td>
+<td data-label="What it reports">871.3 TFLOP/s a GPU, 16.186 s a step, on mock data</td>
+</tr>
+<tr>
+<td data-label="Recipe">NeMo AutoModel, V4.1 fine-tuning</td>
+<td data-label="GPUs">64 GB200</td>
+<td data-label="How it splits">Experts 64, Engram rows over 64 owners, dense parameters fully sharded</td>
+<td data-label="What it reports">About 117 GB of training state a GPU</td>
+</tr>
+<tr>
+<td data-label="Recipe">NeMo AutoModel, the same on H100</td>
+<td data-label="GPUs">128 H100</td>
+<td data-label="How it splits">Experts 64, each sharded over 2 GPUs, Engram rows over 128 owners</td>
+<td data-label="What it reports">Peak memory 58.4 GiB a GPU</td>
+</tr>
+<tr>
+<td data-label="Recipe">Megatron Bridge, V4-Flash pre-training</td>
+<td data-label="GPUs">64 GB200</td>
+<td data-label="How it splits">4 pipeline stages interleaved 4 ways, experts 16, 16 dense replicas</td>
+<td data-label="What it reports">189.69 TFLOP/s a GPU, in FP8 MX</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: as each project states it, in the files and pages linked. None of these is DeepSeek's layout.</em></p>
+<h3 id="changed-since-v4">Changed since V4</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">With V4</th>
+<th scope="col">With V4.1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">State at a pipeline cut</td>
+<td data-label="With V4">The 4 copies, since each layer kept its own cache</td>
+<td data-label="With V4.1">Also stores, index keys, choices and pools, with shadow indexers</td>
+</tr>
+<tr>
+<td data-label="">Groups across context-parallel GPUs</td>
+<td data-label="With V4">Groups of 4 in CSA, which overlap, and of 128 in HCA</td>
+<td data-label="With V4.1">Groups of 2 in the encoder and single entries in the decoder, without overlap (<a href="ch08.html">chapter 8</a>)</td>
+</tr>
+<tr>
+<td data-label="">Engram</td>
+<td data-label="With V4">None</td>
+<td data-label="With V4.1">Tables split by rows, fetched early, gradients sent back late, in FP8</td>
+</tr>
+<tr>
+<td data-label="">Vision</td>
+<td data-label="With V4">None</td>
+<td data-label="With V4.1">An encoder kept apart, three phases a step, and hidden gathers in its contrastive stage</td>
+</tr>
+<tr>
+<td data-label="">Pre-training sequences</td>
+<td data-label="With V4">From 4K through 16K and 64K to 1M</td>
+<td data-label="With V4.1">64K from the start, 1M from 34 trillion tokens</td>
+</tr>
+<tr>
+<td data-label="">Muon and mHC</td>
+<td data-label="With V4">Whole-matrix buckets, recomputation and an adjusted DualPipe</td>
+<td data-label="With V4.1">The same, with light changes to the optimiser</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: reported, from V4 §3.4 and §4.2.2 and from V4.1 §3.1 and §4.2.2.</em></p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Work out how much memory each GPU needs for the training state in NVIDIA's fine-tuning recipe for V4.1-Flash, and how many 80 GB GPUs that state alone would fill. You need:</p>
+<ul>
+<li>The recipe trains everything except the drafter and the path for pictures. <a href="ch16.html">Chapter 16</a> counts 763,205,315,794 parameters in all, 14,225,362,530 in the drafter and 485,268,480 in the path for pictures.</li>
+<li>Each trained parameter keeps a BF16 weight, a BF16 gradient, Adam's two moments in BF16, and a 16-bit remainder that gives the weight the precision of FP32.</li>
+<li>The recipe spreads this state evenly over 64 GPUs.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Trained parameters</td>
+<td data-label="Value">748,494,684,784</td>
+</tr>
+<tr>
+<td data-label="">Bytes for each</td>
+<td data-label="Value">2 + 2 + 2 × 2 + 2 = 10</td>
+</tr>
+<tr>
+<td data-label="">Training state</td>
+<td data-label="Value">7.48 TB</td>
+</tr>
+<tr>
+<td data-label="">On each of 64 GPUs</td>
+<td data-label="Value">117.0 GB</td>
+</tr>
+<tr>
+<td data-label="">GPUs of 80 GB, for the state alone</td>
+<td data-label="Value">94</td>
+</tr>
+</tbody>
+</table></div>
+<p>The trained parameters are 763,205,315,794 − 14,225,362,530 − 485,268,480 = 748,494,684,784, the 748 billion NVIDIA reports. At 10 bytes each they take 7,484,946,847,840 bytes, or 7.48 TB, and a 64th of that is 116.95 GB, NVIDIA's figure of about 117 GB (calculated). On 80 GB GPUs, 7.48 TB fills 93.6 of them, so at least 94 are needed before a single activation is stored (calculated). NVIDIA's version for 80 GB H100s uses 128. DeepSeek trains most parameters with optimisers that keep one running average, not Adam's two (<a href="ch18.html">chapter 18</a>), and how it stores its state isn't public.</p>
+<p><strong>A second check.</strong> Apply Megatron's rule to a cut after layer 15, and list what crosses for each token, in bytes. Use the layer map of <a href="ch10.html">chapter 10</a> and the sizes on <a href="#the-blueprint-page">the blueprint page</a>.</p>
+<p>Layers 16 to 19 borrow layer 14's store, which is made in groups of 2, so it crosses at 512 bytes per token. They also reuse layer 14's choice, 2,048 bytes. None of them is a Reindex layer, so no index keys cross, and layer 20 builds a new store, so nothing older is needed beyond it. Engram's last layer is 14, so the token numbers stay behind. With the copies and their weights, the total is 40,960 + 16 + 512 + 2,048 = 43,536 bytes per token, 4.25 times the 10,240 of a single copy (calculated).</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>DeepSeek's training framework.</strong> V3 names HAI-LLM, and the Fire-Flyer paper describes HaiScale, DeepSeek's library for data, pipeline, tensor and expert parallelism (<a href="https://arxiv.org/html/2408.14158v2#S5.SS2">Fire-Flyer, §V-B</a>). Neither has been released. DualPipe is open, but as an example that each model has to adapt (<a href="https://github.com/deepseek-ai/DualPipe/blob/030ce4325f4ebeb437da4ebc6d00a70469dd58ae/README.md?plain=1#L47">DualPipe</a>).</li>
+<li><strong>How V4.1 was split:</strong> how many GPUs hold one replica, the number of pipeline stages, the sizes of the expert, context and Engram groups, the cap on ZeRO for Muon and the micro-batches. The open recipes are NVIDIA's choices for its own hardware, not DeepSeek's.</li>
+<li><strong>The hardware.</strong> The changelog's sentence doesn't say how many GPUs of each kind were used, which work ran on which, or whether a single run used both. <a href="ch21.html">Chapter 21</a> covers the time and the cost, which DeepSeek hasn't published either.</li>
+<li><strong>The shadow indexers:</strong> which parameters they copy, how often their replicas are synchronised and how their gradients are summed. Megatron's port sends the index keys across the cut instead, so no open code shows how shadow indexers work.</li>
+<li><strong>Measurements for V4.1.</strong> The report gives no throughput, utilisation or overhead for any of its additions. The only figures are V4's, 6.7% of a pipeline stage for mHC and under 10% of memory for padding Muon's buckets. The knapsack algorithm and the balancing of pictures are described only in words.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>The split decides what each GPU holds and what it sends. <a href="ch21.html">Chapter 21</a> follows the run itself from the first step to the last: a fixed batch of 100.6 million tokens, sequences that grow from 64K tokens to a million, and the loss spikes that can interrupt a run.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §3.1, §3.1.1, §3.1.2, §3.1.3, §4.2.2</td>
+<td data-label="Used for">The encoder's three phases and hidden gathers, loading pictures, shadow indexers, payload extensions and shared state, Engram's split, and the batch and sequence lengths</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §3.4, §3.4.1, §3.4.2, §3.4.3, §3.4.4, §4.2.2</td>
+<td data-label="Used for">Muon's whole-matrix buckets, mHC's cost, context parallelism for compressed attention, recomputation of single tensors, and V4's sequence lengths</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a>, §3.1, §3.2, §3.2.1, §3.2.2</td>
+<td data-label="Used for">V3's cluster, its split, DualPipe and the limit of 4 machines</td>
+<td data-label="Key"><code>deepseek2024v3</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://api-docs.deepseek.com/updates/">Change Log</a></td>
+<td data-label="Used for">The only statement on the hardware</td>
+<td data-label="Key"><code>deepseek2026changelog</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM pull request #7224</a></td>
+<td data-label="Used for">NVIDIA's open port: the rule for what crosses a cut, sharding by context, the greedy knapsack, the edge exchange, Engram's shards and backends, and the GB300 recipe</td>
+<td data-label="Key"><code>megatron2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/NVIDIA/Megatron-LM/issues/4468">DeepSeek-V4 training support (issue #4468)</a></td>
+<td data-label="Used for">The state of V4's training in Megatron-LM</td>
+<td data-label="Key"><code>megatron2026issue4468</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V4.1-Flash">DeepSeek-V4.1-Flash (NeMo AutoModel documentation)</a></td>
+<td data-label="Used for">The 748 billion trained parameters, 10 bytes each, 117 GB a GPU, Engram's row owners, and what it doesn't support</td>
+<td data-label="Key"><code>nvidia2026automodel</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://docs.nvidia.com/nemo/megatron-bridge/latest/models/deepseek/deepseek-v4.html">DeepSeek V4 (Megatron Bridge documentation)</a></td>
+<td data-label="Used for">A tested pipeline layout for pre-training V4-Flash</td>
+<td data-label="Key"><code>nvidia2026bridge</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DualPipe">DualPipe</a></td>
+<td data-label="Used for">Its bubbles and memory against 1F1B, and the note that each model must adapt it</td>
+<td data-label="Key"><code>deepseek2025dualpipe</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/1910.02054">ZeRO: Memory Optimizations Toward Training Trillion Parameter Models</a>, §1</td>
+<td data-label="Used for">The three stages and what each saves</td>
+<td data-label="Key"><code>rajbhandari2019zero</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/1909.08053">Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism</a></td>
+<td data-label="Used for">Tensor parallelism</td>
+<td data-label="Key"><code>shoeybi2019megatron</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2104.04473">Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM</a></td>
+<td data-label="Used for">Combining the ways of splitting, and the interleaved schedule</td>
+<td data-label="Key"><code>narayanan2021megatron</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2408.14158">Fire-Flyer AI-HPC: A Cost-Effective Software-Hardware Co-Design for Deep Learning</a>, §V-B</td>
+<td data-label="Used for">HaiScale, DeepSeek's earlier library for splitting models</td>
+<td data-label="Key"><code>an2024fireflyer</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2408.04275">DistTrain: Addressing Model and Data Heterogeneity with Disaggregated Training for Multimodal Large Language Models</a>, §1</td>
+<td data-label="Used for">MFU of 20% with one layout, and 54.7% with the parts separated</td>
+<td data-label="Key"><code>zhang2024disttrain</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2511.00279">LongCat-Flash-Omni Technical Report</a>, §5</td>
+<td data-label="Used for">Over 90% of text-only throughput with the encoders separated</td>
+<td data-label="Key"><code>longcat2025omni</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2602.02276">Kimi K2.5: Visual Agentic Intelligence</a>, §4.5.1</td>
+<td data-label="Used for">Why the encoder shouldn't sit on the first stage, the Decoupled Encoder Process and its 90%</td>
+<td data-label="Key"><code>kimi2026k25</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
+<td data-label="Used for"><code>config.json</code></td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch19.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 19 · Kernels</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch21.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 21 · The pre-training run</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

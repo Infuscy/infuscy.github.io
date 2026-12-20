@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 556" width="760" height="556" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 29.2. One checkpoint, eight scaffolds, four versions of one scaffold</title>
+<desc id="d">Two dot-plot panels for the same V4.1-Flash checkpoint at Max effort, with DeepSWE v1.1 in blue and Terminal-Bench v2.1 in orange; each dot is a reported score. Panel A lists eight scaffold configurations from six families. DeepSWE scores: Claude Code v2.1.251 69.8, Codex v0.147.0 65.6, OpenCode v1.18.15 65.5, Pi v0.84.2 66.2, mini-SWE 74.2, DeepSeek Harness Minimal 72.6, Standard 70.5 and PTC 67.6. Terminal-Bench 2.1 scores: 88.0, 84.1, 85.0, 86.1, 90.3, 90.6, 85.8 and 85.8 in the same order. The DeepSWE span from lowest to highest is 8.7 points; the Terminal-Bench span is 6.5 points. Panel B lists four Claude Code versions at Max effort. DeepSWE scores: v2.1.105 68.4, v2.1.238 68.7, v2.1.251 69.8, v2.1.259 68.6, with the report's average 68.9. Terminal-Bench scores: 87.3, 88.4, 88.0, 87.6, with average 87.8. The four-version span is 1.4 points on DeepSWE and 1.1 on Terminal-Bench. A footer gives the shared run settings and notes that no intervals are printed.</desc>
+<rect x="0" y="0" width="760" height="556" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One checkpoint, eight scaffolds, four Claude Code versions</text>
+<text x="16" y="43" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">V4.1-Flash at Max effort (100); the same checkpoint, task sets and decoding in every row.</text>
+<text x="16" y="57" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">DeepSWE v1.1 in blue, Terminal-Bench v2.1 in orange. Each dot is a reported score; no interval is printed.</text>
+<text x="16" y="84" font-size="12.3" font-weight="600" fill="#191919" text-anchor="start">A. Eight scaffold configurations from six families (Table 4)</text>
+<text x="205" y="104" font-size="10.5" font-weight="600" fill="#1c62b4" text-anchor="start">DeepSWE v1.1 (Resolved), %</text>
+<text x="490" y="104" font-size="10.5" font-weight="600" fill="#b8511e" text-anchor="start">Terminal-Bench v2.1 (Pass@1), %</text>
+<line x1="205.0" y1="110" x2="205.0" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="205.0" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">64</text>
+<line x1="244.0909090909091" y1="110" x2="244.0909090909091" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="244.0909090909091" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">66</text>
+<line x1="283.1818181818182" y1="110" x2="283.1818181818182" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="283.1818181818182" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">68</text>
+<line x1="322.27272727272725" y1="110" x2="322.27272727272725" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="322.27272727272725" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">70</text>
+<line x1="361.3636363636364" y1="110" x2="361.3636363636364" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="361.3636363636364" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">72</text>
+<line x1="400.45454545454544" y1="110" x2="400.45454545454544" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="400.45454545454544" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">74</text>
+<line x1="519.375" y1="110" x2="519.375" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="519.375" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">84</text>
+<line x1="578.125" y1="110" x2="578.125" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="578.125" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">86</text>
+<line x1="636.875" y1="110" x2="636.875" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="636.875" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">88</text>
+<line x1="695.625" y1="110" x2="695.625" y2="290" stroke="#ececec" stroke-width="1"/>
+<text x="695.625" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">90</text>
+<line x1="205.0" y1="110" x2="205.0" y2="290" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="490.0" y1="110" x2="490.0" y2="290" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="205.0" y1="290" x2="420.0" y2="290" stroke="#191919" stroke-width="1.2"/>
+<line x1="490.0" y1="290" x2="725.0" y2="290" stroke="#191919" stroke-width="1.2"/>
+<text x="16" y="125.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.251</text>
+<circle cx="318.3636363636363" cy="122" r="4.1" fill="#257de0"/>
+<text x="325.3636363636363" y="125.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">69.8</text>
+<circle cx="636.875" cy="122" r="4.1" fill="#f47230"/>
+<text x="629.875" y="125.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">88.0</text>
+<text x="16" y="147.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">Codex v0.147.0</text>
+<circle cx="236.27272727272717" cy="144" r="4.1" fill="#257de0"/>
+<text x="243.27272727272717" y="147.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">65.6</text>
+<circle cx="522.3124999999998" cy="144" r="4.1" fill="#f47230"/>
+<text x="515.3124999999998" y="147.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">84.1</text>
+<text x="16" y="169.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">OpenCode v1.18.15</text>
+<circle cx="234.3181818181818" cy="166" r="4.1" fill="#257de0"/>
+<text x="241.3181818181818" y="169.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">65.5</text>
+<circle cx="548.75" cy="166" r="4.1" fill="#f47230"/>
+<text x="541.75" y="169.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">85.0</text>
+<text x="16" y="191.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">Pi v0.84.2</text>
+<circle cx="248.00000000000006" cy="188" r="4.1" fill="#257de0"/>
+<text x="255.00000000000006" y="191.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">66.2</text>
+<circle cx="581.0624999999998" cy="188" r="4.1" fill="#f47230"/>
+<text x="574.0624999999998" y="191.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">86.1</text>
+<text x="16" y="213.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">mini-SWE</text>
+<circle cx="404.36363636363643" cy="210" r="4.1" fill="#257de0"/>
+<text x="411.36363636363643" y="213.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">74.2</text>
+<circle cx="704.4374999999999" cy="210" r="4.1" fill="#f47230"/>
+<text x="697.4374999999999" y="213.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">90.3</text>
+<text x="16" y="235.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">DeepSeek Harness Minimal</text>
+<circle cx="373.090909090909" cy="232" r="4.1" fill="#257de0"/>
+<text x="380.090909090909" y="235.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">72.6</text>
+<circle cx="713.2499999999998" cy="232" r="4.1" fill="#f47230"/>
+<text x="706.2499999999998" y="235.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">90.6</text>
+<text x="16" y="257.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">DeepSeek Harness Standard</text>
+<circle cx="332.04545454545456" cy="254" r="4.1" fill="#257de0"/>
+<text x="339.04545454545456" y="257.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">70.5</text>
+<circle cx="572.2499999999999" cy="254" r="4.1" fill="#f47230"/>
+<text x="565.2499999999999" y="257.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">85.8</text>
+<text x="16" y="279.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">DeepSeek Harness PTC</text>
+<circle cx="275.36363636363626" cy="276" r="4.1" fill="#257de0"/>
+<text x="282.36363636363626" y="279.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">67.6</text>
+<circle cx="572.2499999999999" cy="276" r="4.1" fill="#f47230"/>
+<text x="565.2499999999999" y="279.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">85.8</text>
+<text x="16" y="334" font-size="12.3" font-weight="600" fill="#191919" text-anchor="start">B. Four Claude Code versions at Max effort (Table 5)</text>
+<text x="205" y="352" font-size="10.2" font-weight="600" fill="#1c62b4" text-anchor="start">DeepSWE v1.1 (Resolved), %</text>
+<text x="490" y="352" font-size="10.2" font-weight="600" fill="#b8511e" text-anchor="start">Terminal-Bench v2.1 (Pass@1), %</text>
+<line x1="205.0" y1="356" x2="205.0" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="205.0" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">64</text>
+<line x1="244.0909090909091" y1="356" x2="244.0909090909091" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="244.0909090909091" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">66</text>
+<line x1="283.1818181818182" y1="356" x2="283.1818181818182" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="283.1818181818182" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">68</text>
+<line x1="322.27272727272725" y1="356" x2="322.27272727272725" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="322.27272727272725" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">70</text>
+<line x1="361.3636363636364" y1="356" x2="361.3636363636364" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="361.3636363636364" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">72</text>
+<line x1="400.45454545454544" y1="356" x2="400.45454545454544" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="400.45454545454544" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">74</text>
+<line x1="519.375" y1="356" x2="519.375" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="519.375" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">84</text>
+<line x1="578.125" y1="356" x2="578.125" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="578.125" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">86</text>
+<line x1="636.875" y1="356" x2="636.875" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="636.875" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">88</text>
+<line x1="695.625" y1="356" x2="695.625" y2="458" stroke="#ececec" stroke-width="1"/>
+<text x="695.625" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">90</text>
+<line x1="205.0" y1="356" x2="205.0" y2="458" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="490.0" y1="356" x2="490.0" y2="458" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="205.0" y1="458" x2="420.0" y2="458" stroke="#191919" stroke-width="1.2"/>
+<line x1="490.0" y1="458" x2="725.0" y2="458" stroke="#191919" stroke-width="1.2"/>
+<text x="16" y="371.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.105</text>
+<circle cx="291.0000000000001" cy="368" r="3.9" fill="#257de0"/>
+<text x="298.0000000000001" y="371.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">68.4</text>
+<circle cx="616.3124999999999" cy="368" r="3.9" fill="#f47230"/>
+<text x="609.3124999999999" y="371.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">87.3</text>
+<text x="16" y="391.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.238</text>
+<circle cx="296.86363636363643" cy="388" r="3.9" fill="#257de0"/>
+<text x="303.86363636363643" y="391.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">68.7</text>
+<circle cx="648.6250000000002" cy="388" r="3.9" fill="#f47230"/>
+<text x="641.6250000000002" y="391.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">88.4</text>
+<text x="16" y="411.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.251</text>
+<circle cx="318.3636363636363" cy="408" r="3.9" fill="#257de0"/>
+<text x="325.3636363636363" y="411.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">69.8</text>
+<circle cx="636.875" cy="408" r="3.9" fill="#f47230"/>
+<text x="629.875" y="411.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">88.0</text>
+<text x="16" y="431.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.259</text>
+<circle cx="294.90909090909076" cy="428" r="3.9" fill="#257de0"/>
+<text x="301.90909090909076" y="431.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">68.6</text>
+<circle cx="625.1249999999998" cy="428" r="3.9" fill="#f47230"/>
+<text x="618.1249999999998" y="431.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">87.6</text>
+<text x="16" y="451.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Average of four (reported)</text>
+<circle cx="300.77272727272737" cy="448" r="3.9" fill="#257de0"/>
+<text x="307.77272727272737" y="451.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">68.9</text>
+<circle cx="630.9999999999999" cy="448" r="3.9" fill="#f47230"/>
+<text x="623.9999999999999" y="451.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">87.8</text>
+<rect x="16" y="488" width="728" height="52" rx="3" fill="#f6f6f6" stroke="#dcdcdc" stroke-width="1"/>
+<text x="26" y="503" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">All runs: Linux containers, temperature 1.0, top-p 0.95, 1M-token context, at most 500 generation rounds. N = 8 on DeepSWE v1.1 and N = 3 on Terminal-Bench v2.1.</text>
+<text x="26" y="517" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">Terminal-Bench runs without network access; the average is the report's, from unrounded scores; the report prints no intervals for any score.</text>
+<text x="26" y="531" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">Spans: DeepSWE 8.7 points across scaffolds and 1.4 across versions; Terminal-Bench 6.5 and 1.1.</text>
+</svg>

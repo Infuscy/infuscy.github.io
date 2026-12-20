@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 16.3. The work of writing one token, as the context grows</title>
+<desc id="d">Stacked bars of the weighted multiply-adds to write one token, for contexts of 1K to 1M tokens, each step twice the one before. In every bar, the matrices, weighted by format, take 9.1 billion and reading 24,576 entries takes 1.6 billion. Scoring entries in FP4 grows with the context, from under 0.01 billion at 1K to 2.75 billion at 1M. The total is 10.77 billion at 4K and 13.50 billion at 1M, 25% more.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="400.00" fill="#ffffff"/>
+<rect x="24.00" y="12.00" width="12.00" height="12.00" fill="#bed8f6" rx="1.5"/>
+<text x="42" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">matrices, weighted by format</text>
+<rect x="246.80" y="12.00" width="12.00" height="12.00" fill="#257de0" rx="1.5"/>
+<text x="264.8" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">reading 24,576 entries</text>
+<rect x="430.00" y="12.00" width="12.00" height="12.00" fill="#f47230" rx="1.5"/>
+<text x="448" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">scoring entries in FP4</text>
+<line x1="86.00" y1="330.00" x2="736.00" y2="330.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="334" font-size="11" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="86.00" y1="292.86" x2="736.00" y2="292.86" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="296.857" font-size="11" font-weight="400" fill="#666666" text-anchor="end">2</text>
+<line x1="86.00" y1="255.71" x2="736.00" y2="255.71" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="259.714" font-size="11" font-weight="400" fill="#666666" text-anchor="end">4</text>
+<line x1="86.00" y1="218.57" x2="736.00" y2="218.57" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="222.571" font-size="11" font-weight="400" fill="#666666" text-anchor="end">6</text>
+<line x1="86.00" y1="181.43" x2="736.00" y2="181.43" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="185.429" font-size="11" font-weight="400" fill="#666666" text-anchor="end">8</text>
+<line x1="86.00" y1="144.29" x2="736.00" y2="144.29" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="148.286" font-size="11" font-weight="400" fill="#666666" text-anchor="end">10</text>
+<line x1="86.00" y1="107.14" x2="736.00" y2="107.14" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="111.143" font-size="11" font-weight="400" fill="#666666" text-anchor="end">12</text>
+<line x1="86.00" y1="70.00" x2="736.00" y2="70.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="74" font-size="11" font-weight="400" fill="#666666" text-anchor="end">14</text>
+<text x="24" y="52" font-size="11" font-weight="400" fill="#666666" text-anchor="start">billions of weighted multiply-adds</text>
+<rect x="105.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="105.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="105.00" y="130.30" width="34.00" height="0.80" fill="#f47230"/>
+<text x="122" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">1K</text>
+<rect x="163.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="163.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="163.00" y="130.17" width="34.00" height="0.80" fill="#f47230"/>
+<text x="180" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">2K</text>
+<rect x="221.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="221.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="221.00" y="129.92" width="34.00" height="0.80" fill="#f47230"/>
+<text x="238" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">4K</text>
+<rect x="279.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="279.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="279.00" y="129.41" width="34.00" height="1.01" fill="#f47230"/>
+<text x="296" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">8K</text>
+<rect x="337.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="337.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="337.00" y="128.40" width="34.00" height="2.03" fill="#f47230"/>
+<text x="354" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">16K</text>
+<rect x="395.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="395.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="395.00" y="127.62" width="34.00" height="2.80" fill="#f47230"/>
+<text x="412" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">32K</text>
+<rect x="453.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="453.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="453.00" y="126.06" width="34.00" height="4.36" fill="#f47230"/>
+<text x="470" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">64K</text>
+<rect x="511.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="511.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="511.00" y="122.95" width="34.00" height="7.48" fill="#f47230"/>
+<text x="528" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">128K</text>
+<rect x="569.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="569.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="569.00" y="116.72" width="34.00" height="13.71" fill="#f47230"/>
+<text x="586" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">256K</text>
+<rect x="627.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="627.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="627.00" y="104.25" width="34.00" height="26.17" fill="#f47230"/>
+<text x="644" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">512K</text>
+<rect x="685.00" y="160.34" width="34.00" height="168.16" fill="#bed8f6"/>
+<rect x="685.00" y="130.43" width="34.00" height="28.41" fill="#257de0"/>
+<rect x="685.00" y="79.33" width="34.00" height="51.10" fill="#f47230"/>
+<text x="702" y="348" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">1M</text>
+<line x1="86.00" y1="330.00" x2="736.00" y2="330.00" stroke="#666666" stroke-width="1"/>
+<text x="414" y="370" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">tokens of context, each step twice the one before</text>
+<text x="238" y="121.919" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">10.77</text>
+<text x="702" y="71.3267" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">13.50</text>
+<line x1="257.00" y1="129.92" x2="683.00" y2="129.92" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="702" y="57.3267" font-size="12" font-weight="700" fill="#191919" text-anchor="middle">+25%</text>
+</svg>

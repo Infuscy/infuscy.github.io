@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 382" width="760" height="382" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 8.2. Which tokens feed each entry</title>
+<desc id="d">Which tokens feed each entry, for the first 16 tokens of a session. V4.1 with m = 1: one entry per token. V4.1 with m = 2: one entry per pair. V4's CSA, with m = 4: each entry draws on 8 tokens, its own 4 and the 4 before, so neighbouring entries overlap. V4's HCA, with m = 128: one entry for the first 128 tokens, of which 16 are shown. A dot marks the position each entry is given, which is that of the first token in its group.</desc>
+<rect x="0" y="0" width="760" height="382" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Which tokens feed each entry, for the first 16 tokens of a session</text>
+<rect x="16" y="44" width="12" height="12" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="34" y="54" font-size="12" font-weight="400" fill="#666666" text-anchor="start">a token</text>
+<rect x="98" y="46" width="34" height="8" fill="#00b894" rx="2"/>
+<text x="140" y="54" font-size="12" font-weight="400" fill="#666666" text-anchor="start">an entry, spanning the tokens it draws on</text>
+<circle cx="401" cy="50" r="3.6" fill="#191919"/>
+<text x="412" y="54" font-size="12" font-weight="400" fill="#666666" text-anchor="start">the position the entry is given</text>
+<text x="16" y="90" font-size="13" font-weight="600" fill="#191919" text-anchor="start">V4.1, m = 1</text>
+<text x="16" y="106" font-size="12" font-weight="400" fill="#666666" text-anchor="start">one entry per token</text>
+<rect x="214" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="229.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<rect x="247" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="262.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<rect x="280" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="295.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<rect x="313" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="328.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<rect x="346" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="361.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<rect x="379" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="394.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<rect x="412" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="427.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">6</text>
+<rect x="445" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="460.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">7</text>
+<rect x="478" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="493.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">8</text>
+<rect x="511" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="526.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">9</text>
+<rect x="544" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="559.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">10</text>
+<rect x="577" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="592.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">11</text>
+<rect x="610" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="625.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">12</text>
+<rect x="643" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="658.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">13</text>
+<rect x="676" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="691.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">14</text>
+<rect x="709" y="76" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="724.5" y="88" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">15</text>
+<g><title>V4.1, m = 1: entry 0 draws on tokens 0 to 0, position 0</title>
+<rect x="215.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="229.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 1 draws on tokens 1 to 1, position 1</title>
+<rect x="248.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="262.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 2 draws on tokens 2 to 2, position 2</title>
+<rect x="281.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="295.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 3 draws on tokens 3 to 3, position 3</title>
+<rect x="314.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="328.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 4 draws on tokens 4 to 4, position 4</title>
+<rect x="347.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="361.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 5 draws on tokens 5 to 5, position 5</title>
+<rect x="380.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="394.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 6 draws on tokens 6 to 6, position 6</title>
+<rect x="413.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="427.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 7 draws on tokens 7 to 7, position 7</title>
+<rect x="446.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="460.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 8 draws on tokens 8 to 8, position 8</title>
+<rect x="479.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="493.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 9 draws on tokens 9 to 9, position 9</title>
+<rect x="512.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="526.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 10 draws on tokens 10 to 10, position 10</title>
+<rect x="545.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="559.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 11 draws on tokens 11 to 11, position 11</title>
+<rect x="578.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="592.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 12 draws on tokens 12 to 12, position 12</title>
+<rect x="611.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="625.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 13 draws on tokens 13 to 13, position 13</title>
+<rect x="644.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="658.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 14 draws on tokens 14 to 14, position 14</title>
+<rect x="677.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="691.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 1: entry 15 draws on tokens 15 to 15, position 15</title>
+<rect x="710.5" y="100" width="28" height="8" fill="#00b894" rx="2"/>
+<circle cx="724.5" cy="104" r="3.6" fill="#191919"/>
+</g>
+<text x="16" y="156" font-size="13" font-weight="600" fill="#191919" text-anchor="start">V4.1, m = 2</text>
+<text x="16" y="172" font-size="12" font-weight="400" fill="#666666" text-anchor="start">one entry per 2 tokens</text>
+<rect x="214" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="229.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<rect x="247" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="262.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<rect x="280" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="295.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<rect x="313" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="328.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<rect x="346" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="361.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<rect x="379" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="394.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<rect x="412" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="427.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">6</text>
+<rect x="445" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="460.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">7</text>
+<rect x="478" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="493.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">8</text>
+<rect x="511" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="526.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">9</text>
+<rect x="544" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="559.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">10</text>
+<rect x="577" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="592.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">11</text>
+<rect x="610" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="625.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">12</text>
+<rect x="643" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="658.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">13</text>
+<rect x="676" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="691.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">14</text>
+<rect x="709" y="142" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="724.5" y="154" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">15</text>
+<g><title>V4.1, m = 2: entry 0 draws on tokens 0 to 1, position 0</title>
+<rect x="215.5" y="166" width="61" height="8" fill="#00b894" rx="2"/>
+<circle cx="229.5" cy="170" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 2: entry 1 draws on tokens 2 to 3, position 2</title>
+<rect x="281.5" y="166" width="61" height="8" fill="#00b894" rx="2"/>
+<circle cx="295.5" cy="170" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 2: entry 2 draws on tokens 4 to 5, position 4</title>
+<rect x="347.5" y="166" width="61" height="8" fill="#00b894" rx="2"/>
+<circle cx="361.5" cy="170" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 2: entry 3 draws on tokens 6 to 7, position 6</title>
+<rect x="413.5" y="166" width="61" height="8" fill="#00b894" rx="2"/>
+<circle cx="427.5" cy="170" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 2: entry 4 draws on tokens 8 to 9, position 8</title>
+<rect x="479.5" y="166" width="61" height="8" fill="#00b894" rx="2"/>
+<circle cx="493.5" cy="170" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 2: entry 5 draws on tokens 10 to 11, position 10</title>
+<rect x="545.5" y="166" width="61" height="8" fill="#00b894" rx="2"/>
+<circle cx="559.5" cy="170" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 2: entry 6 draws on tokens 12 to 13, position 12</title>
+<rect x="611.5" y="166" width="61" height="8" fill="#00b894" rx="2"/>
+<circle cx="625.5" cy="170" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4.1, m = 2: entry 7 draws on tokens 14 to 15, position 14</title>
+<rect x="677.5" y="166" width="61" height="8" fill="#00b894" rx="2"/>
+<circle cx="691.5" cy="170" r="3.6" fill="#191919"/>
+</g>
+<text x="16" y="222" font-size="13" font-weight="600" fill="#191919" text-anchor="start">V4's CSA, m = 4</text>
+<text x="16" y="238" font-size="12" font-weight="400" fill="#666666" text-anchor="start">each entry draws on 8 tokens</text>
+<rect x="214" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="229.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<rect x="247" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="262.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<rect x="280" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="295.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<rect x="313" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="328.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<rect x="346" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="361.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<rect x="379" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="394.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<rect x="412" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="427.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">6</text>
+<rect x="445" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="460.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">7</text>
+<rect x="478" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="493.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">8</text>
+<rect x="511" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="526.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">9</text>
+<rect x="544" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="559.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">10</text>
+<rect x="577" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="592.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">11</text>
+<rect x="610" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="625.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">12</text>
+<rect x="643" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="658.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">13</text>
+<rect x="676" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="691.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">14</text>
+<rect x="709" y="208" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="724.5" y="220" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">15</text>
+<g><title>V4's CSA, m = 4: entry 0 draws on tokens 0 to 3, position 0</title>
+<rect x="215.5" y="232" width="127" height="8" fill="#00b894" rx="2"/>
+<circle cx="229.5" cy="236" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4's CSA, m = 4: entry 1 draws on tokens 0 to 7, position 4</title>
+<rect x="215.5" y="244" width="259" height="8" fill="#00b894" rx="2"/>
+<circle cx="361.5" cy="248" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4's CSA, m = 4: entry 2 draws on tokens 4 to 11, position 8</title>
+<rect x="347.5" y="232" width="259" height="8" fill="#00b894" rx="2"/>
+<circle cx="493.5" cy="236" r="3.6" fill="#191919"/>
+</g>
+<g><title>V4's CSA, m = 4: entry 3 draws on tokens 8 to 15, position 12</title>
+<rect x="479.5" y="244" width="259" height="8" fill="#00b894" rx="2"/>
+<circle cx="625.5" cy="248" r="3.6" fill="#191919"/>
+</g>
+<text x="16" y="254" font-size="12" font-weight="400" fill="#666666" text-anchor="start">the first has only 4</text>
+<text x="16" y="300" font-size="13" font-weight="600" fill="#191919" text-anchor="start">V4's HCA, m = 128</text>
+<text x="16" y="316" font-size="12" font-weight="400" fill="#666666" text-anchor="start">one entry per 128 tokens</text>
+<rect x="214" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="229.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<rect x="247" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="262.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<rect x="280" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="295.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<rect x="313" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="328.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<rect x="346" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="361.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<rect x="379" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="394.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<rect x="412" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="427.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">6</text>
+<rect x="445" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="460.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">7</text>
+<rect x="478" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="493.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">8</text>
+<rect x="511" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="526.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">9</text>
+<rect x="544" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="559.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">10</text>
+<rect x="577" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="592.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">11</text>
+<rect x="610" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="625.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">12</text>
+<rect x="643" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="658.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">13</text>
+<rect x="676" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="691.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">14</text>
+<rect x="709" y="286" width="31" height="16" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="724.5" y="298" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">15</text>
+<g><title>V4's HCA, m = 128: entry 0 draws on tokens 0 to 127, position 0</title>
+<rect x="215.5" y="310" width="523" height="8" fill="#00b894" rx="2"/>
+<circle cx="229.5" cy="314" r="3.6" fill="#191919"/>
+</g>
+<text x="740" y="334" font-size="12" font-weight="400" fill="#666666" text-anchor="end">and on, to token 127</text>
+<text x="16" y="368" font-size="12" font-weight="400" fill="#666666" text-anchor="start">V4's CSA gives each token two candidates: one for its own group's entry, one for the next. V4.1 has no overlap.</text>
+</svg>

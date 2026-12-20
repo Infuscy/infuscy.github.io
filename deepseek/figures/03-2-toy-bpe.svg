@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 3.2. A toy byte-pair encoding: eight merges on four words</title>
+<desc id="d">A toy byte-pair encoder, in three bands. The corpus band lists four words and their counts: token four times, tokens three times, tokenise once and tokeniser once, nine word instances in all. At left, a table lists the eight merges in order, with the pair, its count in the corpus and the new symbol: 1, t o, 9, to; 2, to k, 9, tok; 3, tok e, 9, toke; 4, toke n, 9, token; 5, token s, 3, tokens; 6, token i, 2, tokeni; 7, tokeni s, 2, tokenis; 8, tokenis e, 2, tokenise. At right, a ladder builds the word tokenise, with middle dots separating symbols: start t·o·k·e·n·i·s·e; after merge 1, to·k·e·n·i·s·e; after 2, tok·e·n·i·s·e; after 3, toke·n·i·s·e; after 4, token·i·s·e; after 6, tokeni·s·e; after 7, tokenis·e; after 8, tokenise; merge 5 does not change this word. The bottom band shows the four words after eight merges: token is one token, tokens is one token, tokenise is one token, and tokeniser is two tokens, tokenise and r. Notes say that ties go to the pair that starts earliest in the word list; that this toy starts from letters, with no end marker and no bytes; and that the 1214 tokeniser has 256 single-byte tokens and 127,741 merges. A top-right label says toy, not the DeepSeek tokeniser.</desc>
+<rect x="0" y="0" width="760" height="460" fill="#ffffff"/>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker>
+</defs>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">A toy tokeniser: eight merges learned from four words</text>
+<text x="744" y="26" font-size="10.2" font-weight="600" fill="#666666" text-anchor="end">Toy, not the DeepSeek tokeniser</text>
+<text x="16" y="50" font-size="11.4" font-weight="600" fill="#191919" text-anchor="start">Corpus: four words, nine word instances</text>
+<rect x="16" y="58" width="172" height="36" fill="#f3f3f3" rx="4"/>
+<text x="28" y="82" font-size="14" font-weight="600" fill="#191919" text-anchor="start">token</text>
+<text x="176" y="81" font-size="11.6" font-weight="600" fill="#666666" text-anchor="end">×4</text>
+<rect x="200" y="58" width="172" height="36" fill="#f3f3f3" rx="4"/>
+<text x="212" y="82" font-size="14" font-weight="600" fill="#191919" text-anchor="start">tokens</text>
+<text x="360" y="81" font-size="11.6" font-weight="600" fill="#666666" text-anchor="end">×3</text>
+<rect x="384" y="58" width="172" height="36" fill="#f3f3f3" rx="4"/>
+<text x="396" y="82" font-size="14" font-weight="600" fill="#191919" text-anchor="start">tokenise</text>
+<text x="544" y="81" font-size="11.6" font-weight="600" fill="#666666" text-anchor="end">×1</text>
+<rect x="568" y="58" width="172" height="36" fill="#f3f3f3" rx="4"/>
+<text x="580" y="82" font-size="14" font-weight="600" fill="#191919" text-anchor="start">tokeniser</text>
+<text x="728" y="81" font-size="11.6" font-weight="600" fill="#666666" text-anchor="end">×1</text>
+<text x="16" y="110" font-size="10.3" font-weight="400" fill="#666666" text-anchor="start">Each word starts as its letters. A merge replaces every occurrence of one adjacent pair with a new symbol.</text>
+<line x1="16" y1="144" x2="438" y2="144" stroke="#c2c2c2" stroke-width="1"/>
+<text x="28" y="136" font-size="10.2" font-weight="600" fill="#666666" text-anchor="start">#</text>
+<text x="66" y="136" font-size="10.2" font-weight="600" fill="#666666" text-anchor="start">Pair</text>
+<text x="204" y="136" font-size="10.2" font-weight="600" fill="#666666" text-anchor="end">Count</text>
+<text x="236" y="136" font-size="10.2" font-weight="600" fill="#666666" text-anchor="start">New symbol</text>
+<rect x="16" y="145" width="422" height="22" fill="#f8f8f8" rx="2"/>
+<text x="28" y="160" font-size="11.2" font-weight="600" fill="#666666" text-anchor="start">1</text>
+<text x="66" y="160" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">t o</text>
+<text x="204" y="160" font-size="11.4" font-weight="400" fill="#191919" text-anchor="end">9</text>
+<text x="236" y="160" font-size="11.8" font-weight="600" fill="#1c62b4" text-anchor="start">to</text>
+<text x="28" y="183" font-size="11.2" font-weight="600" fill="#666666" text-anchor="start">2</text>
+<text x="66" y="183" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">to k</text>
+<text x="204" y="183" font-size="11.4" font-weight="400" fill="#191919" text-anchor="end">9</text>
+<text x="236" y="183" font-size="11.8" font-weight="600" fill="#1c62b4" text-anchor="start">tok</text>
+<rect x="16" y="191" width="422" height="22" fill="#f8f8f8" rx="2"/>
+<text x="28" y="206" font-size="11.2" font-weight="600" fill="#666666" text-anchor="start">3</text>
+<text x="66" y="206" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">tok e</text>
+<text x="204" y="206" font-size="11.4" font-weight="400" fill="#191919" text-anchor="end">9</text>
+<text x="236" y="206" font-size="11.8" font-weight="600" fill="#1c62b4" text-anchor="start">toke</text>
+<text x="28" y="229" font-size="11.2" font-weight="600" fill="#666666" text-anchor="start">4</text>
+<text x="66" y="229" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">toke n</text>
+<text x="204" y="229" font-size="11.4" font-weight="400" fill="#191919" text-anchor="end">9</text>
+<text x="236" y="229" font-size="11.8" font-weight="600" fill="#1c62b4" text-anchor="start">token</text>
+<rect x="16" y="237" width="422" height="22" fill="#f8f8f8" rx="2"/>
+<text x="28" y="252" font-size="11.2" font-weight="600" fill="#666666" text-anchor="start">5</text>
+<text x="66" y="252" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">token s</text>
+<text x="204" y="252" font-size="11.4" font-weight="400" fill="#191919" text-anchor="end">3</text>
+<text x="236" y="252" font-size="11.8" font-weight="600" fill="#1c62b4" text-anchor="start">tokens</text>
+<text x="28" y="275" font-size="11.2" font-weight="600" fill="#666666" text-anchor="start">6</text>
+<text x="66" y="275" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">token i</text>
+<text x="204" y="275" font-size="11.4" font-weight="400" fill="#191919" text-anchor="end">2</text>
+<text x="236" y="275" font-size="11.8" font-weight="600" fill="#1c62b4" text-anchor="start">tokeni</text>
+<rect x="16" y="283" width="422" height="22" fill="#f8f8f8" rx="2"/>
+<text x="28" y="298" font-size="11.2" font-weight="600" fill="#666666" text-anchor="start">7</text>
+<text x="66" y="298" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">tokeni s</text>
+<text x="204" y="298" font-size="11.4" font-weight="400" fill="#191919" text-anchor="end">2</text>
+<text x="236" y="298" font-size="11.8" font-weight="600" fill="#1c62b4" text-anchor="start">tokenis</text>
+<text x="28" y="321" font-size="11.2" font-weight="600" fill="#666666" text-anchor="start">8</text>
+<text x="66" y="321" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">tokenis e</text>
+<text x="204" y="321" font-size="11.4" font-weight="400" fill="#191919" text-anchor="end">2</text>
+<text x="236" y="321" font-size="11.8" font-weight="600" fill="#1c62b4" text-anchor="start">tokenise</text>
+<line x1="16" y1="336" x2="438" y2="336" stroke="#c2c2c2" stroke-width="1"/>
+<text x="462" y="136" font-size="10.8" font-weight="600" fill="#666666" text-anchor="start">Building tokenise, symbol by symbol</text>
+<text x="462" y="160" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">start</text>
+<text x="522" y="160" font-size="11.6" font-weight="600" fill="#191919" text-anchor="start">t·o·k·e·n·i·s·e</text>
+<text x="462" y="183" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">merge 1</text>
+<text x="522" y="183" font-size="11.6" font-weight="600" fill="#191919" text-anchor="start">to·k·e·n·i·s·e</text>
+<text x="462" y="206" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">merge 2</text>
+<text x="522" y="206" font-size="11.6" font-weight="600" fill="#191919" text-anchor="start">tok·e·n·i·s·e</text>
+<text x="462" y="229" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">merge 3</text>
+<text x="522" y="229" font-size="11.6" font-weight="600" fill="#191919" text-anchor="start">toke·n·i·s·e</text>
+<text x="462" y="252" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">merge 4</text>
+<text x="522" y="252" font-size="11.6" font-weight="600" fill="#191919" text-anchor="start">token·i·s·e</text>
+<text x="462" y="275" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">merge 6</text>
+<text x="522" y="275" font-size="11.6" font-weight="600" fill="#191919" text-anchor="start">tokeni·s·e</text>
+<text x="462" y="298" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">merge 7</text>
+<text x="522" y="298" font-size="11.6" font-weight="600" fill="#191919" text-anchor="start">tokenis·e</text>
+<text x="462" y="321" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">merge 8</text>
+<text x="522" y="321" font-size="11.6" font-weight="600" fill="#191919" text-anchor="start">tokenise</text>
+<text x="462" y="338" font-size="9.6" font-weight="400" fill="#666666" text-anchor="start">Merge 5 changes tokens, not this word.</text>
+<text x="16" y="360" font-size="11.4" font-weight="600" fill="#191919" text-anchor="start">After eight merges</text>
+<rect x="16" y="368" width="172" height="40" fill="#c4efe4" rx="4"/>
+<text x="26" y="386" font-size="11.4" font-weight="600" fill="#191919" text-anchor="start">token → token</text>
+<text x="26" y="400" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">1 token</text>
+<rect x="200" y="368" width="172" height="40" fill="#c4efe4" rx="4"/>
+<text x="210" y="386" font-size="11.4" font-weight="600" fill="#191919" text-anchor="start">tokens → tokens</text>
+<text x="210" y="400" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">1 token</text>
+<rect x="384" y="368" width="172" height="40" fill="#c4efe4" rx="4"/>
+<text x="394" y="386" font-size="11.4" font-weight="600" fill="#191919" text-anchor="start">tokenise → tokenise</text>
+<text x="394" y="400" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">1 token</text>
+<rect x="568" y="368" width="172" height="40" fill="#c4efe4" rx="4"/>
+<text x="578" y="386" font-size="11.4" font-weight="600" fill="#191919" text-anchor="start">tokeniser → tokenise · r</text>
+<text x="578" y="400" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">2 tokens</text>
+<line x1="16" y1="420" x2="744" y2="420" stroke="#c2c2c2" stroke-width="1"/>
+<text x="16" y="436" font-size="9.7" font-weight="400" fill="#666666" text-anchor="start">Counts are occurrences in the word list; ties go to the pair that starts earliest in the word list.</text>
+<text x="16" y="449" font-size="9.7" font-weight="400" fill="#666666" text-anchor="start">This toy starts from letters, with no end marker and no bytes; the 1214 tokeniser has 256 single-byte tokens and 127,741 merges.</text>
+</svg>

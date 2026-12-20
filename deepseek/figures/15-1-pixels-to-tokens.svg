@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 15.1. From pixels, to patches, to image tokens</title>
+<desc id="d">The path of a phone photo of 4,032 by 3,024 pixels, 36.6 million numbers, into the prompt. Scaled by 0.375, it becomes 1,512 by 1,134 pixels, drawn as a grid of 36 by 27 blocks, each of 3 by 3 patches. One block is enlarged: 9 patches, each 14 by 14 pixels and 588 numbers. Below, the steps in order: the patch embedding turns each of the 8,748 patches into 1,024 numbers, DeepSeek-ViT's 32 blocks let every patch attend to every other, the merge lays each block's 9 vectors end to end as 9,216 numbers, and the projector maps them through 5,120 to 5,120, giving 972 image tokens. At the bottom, the span in the prompt: a start marker, then 27 rows, each of 36 image tokens and a line break, then an end marker, 27 times 37 plus 2 equals 1,001 positions, every one carrying token 129,264. A note says that the image tokens fill their positions in reading order and that each marker gets a learned vector of its own.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="540.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<rect x="24.00" y="12.00" width="12.00" height="12.00" fill="#bed8f6" rx="1.5" stroke="#257de0" stroke-width="1.2"/>
+<text x="42" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">patches and their vectors</text>
+<rect x="229.00" y="12.00" width="12.00" height="12.00" fill="#fbd4c1" rx="1.5" stroke="#f47230" stroke-width="1.2"/>
+<text x="247" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">image tokens</text>
+<rect x="348.20" y="12.00" width="12.00" height="12.00" fill="#e7e7e7" rx="1.5"/>
+<text x="366.2" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">markers</text>
+<text x="736" y="22" font-size="11" font-weight="400" fill="#666666" text-anchor="end">a phone photo, boxes not to scale</text>
+<rect x="24.00" y="51.00" width="208.00" height="156.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="128" y="133" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">photo</text>
+<text x="128" y="230" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">4,032 × 3,024 pixels</text>
+<text x="128" y="246" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">36.6 million numbers</text>
+<line x1="236.00" y1="129.00" x2="270.00" y2="129.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="253" y="120" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">× 0.375</text>
+<rect x="276.00" y="55.00" width="198.00" height="148.50" fill="#bed8f6"/>
+<line x1="281.50" y1="55.00" x2="281.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="287.00" y1="55.00" x2="287.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="292.50" y1="55.00" x2="292.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="298.00" y1="55.00" x2="298.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="303.50" y1="55.00" x2="303.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="309.00" y1="55.00" x2="309.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="314.50" y1="55.00" x2="314.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="320.00" y1="55.00" x2="320.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="325.50" y1="55.00" x2="325.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="331.00" y1="55.00" x2="331.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="336.50" y1="55.00" x2="336.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="342.00" y1="55.00" x2="342.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="347.50" y1="55.00" x2="347.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="353.00" y1="55.00" x2="353.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="358.50" y1="55.00" x2="358.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="364.00" y1="55.00" x2="364.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="369.50" y1="55.00" x2="369.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="375.00" y1="55.00" x2="375.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="380.50" y1="55.00" x2="380.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="386.00" y1="55.00" x2="386.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="391.50" y1="55.00" x2="391.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="397.00" y1="55.00" x2="397.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="402.50" y1="55.00" x2="402.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="408.00" y1="55.00" x2="408.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="413.50" y1="55.00" x2="413.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="419.00" y1="55.00" x2="419.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="424.50" y1="55.00" x2="424.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="430.00" y1="55.00" x2="430.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="435.50" y1="55.00" x2="435.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="441.00" y1="55.00" x2="441.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="446.50" y1="55.00" x2="446.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="452.00" y1="55.00" x2="452.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="457.50" y1="55.00" x2="457.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="463.00" y1="55.00" x2="463.00" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="468.50" y1="55.00" x2="468.50" y2="203.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="60.50" x2="474.00" y2="60.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="66.00" x2="474.00" y2="66.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="71.50" x2="474.00" y2="71.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="77.00" x2="474.00" y2="77.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="82.50" x2="474.00" y2="82.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="88.00" x2="474.00" y2="88.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="93.50" x2="474.00" y2="93.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="99.00" x2="474.00" y2="99.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="104.50" x2="474.00" y2="104.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="110.00" x2="474.00" y2="110.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="115.50" x2="474.00" y2="115.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="121.00" x2="474.00" y2="121.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="126.50" x2="474.00" y2="126.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="132.00" x2="474.00" y2="132.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="137.50" x2="474.00" y2="137.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="143.00" x2="474.00" y2="143.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="148.50" x2="474.00" y2="148.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="154.00" x2="474.00" y2="154.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="159.50" x2="474.00" y2="159.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="165.00" x2="474.00" y2="165.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="170.50" x2="474.00" y2="170.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="176.00" x2="474.00" y2="176.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="181.50" x2="474.00" y2="181.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="187.00" x2="474.00" y2="187.00" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="192.50" x2="474.00" y2="192.50" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="276.00" y1="198.00" x2="474.00" y2="198.00" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="468.50" y="55.00" width="5.50" height="5.50" fill="#257de0"/>
+<text x="375" y="230" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">1,512 × 1,134 pixels</text>
+<text x="375" y="246" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">36 × 27 blocks of 3 × 3 patches</text>
+<line x1="474.00" y1="55.00" x2="560.00" y2="66.00" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="474.00" y1="60.50" x2="560.00" y2="186.00" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="560.00" y="66.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<rect x="600.00" y="66.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<rect x="640.00" y="66.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<rect x="560.00" y="106.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<rect x="600.00" y="106.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<rect x="640.00" y="106.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<rect x="560.00" y="146.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<rect x="600.00" y="146.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<rect x="640.00" y="146.00" width="40.00" height="40.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.2"/>
+<text x="620" y="58" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">one block, enlarged</text>
+<text x="620" y="212" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">9 patches, each 14 × 14 pixels</text>
+<text x="620" y="228" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">3 × 14 × 14 = 588 numbers each</text>
+<polyline points="375.00,256.00 375.00,270.00 90.00,270.00 90.00,290.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24.00" y="292.00" width="132.00" height="52.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="90" y="314" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">patch embedding</text>
+<text x="90" y="331" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">588 to 1,024</text>
+<text x="90" y="362" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">8,748 patches</text>
+<line x1="158.00" y1="318.00" x2="170.00" y2="318.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="172.00" y="292.00" width="168.00" height="52.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="256" y="314" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">DeepSeek-ViT</text>
+<text x="256" y="331" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">32 blocks, 2D RoPE</text>
+<text x="256" y="362" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">every patch attends to every other</text>
+<line x1="342.00" y1="318.00" x2="354.00" y2="318.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="356.00" y="292.00" width="132.00" height="52.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="422" y="314" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">merge 3 × 3</text>
+<text x="422" y="331" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">9 × 1,024 = 9,216</text>
+<text x="422" y="362" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">972 blocks</text>
+<line x1="490.00" y1="318.00" x2="502.00" y2="318.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="504.00" y="292.00" width="176.00" height="52.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="592" y="314" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">projector</text>
+<text x="592" y="331" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">9,216 to 5,120 to 5,120</text>
+<text x="592" y="362" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">972 image tokens</text>
+<polyline points="592.00,370.00 592.00,386.00 499.00,386.00 499.00,402.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="24" y="484" font-size="12" font-weight="600" fill="#191919" text-anchor="start">the span in the prompt: 27 × 37 + 2 = 1,001 positions, each carrying token 129,264</text>
+<rect x="24.00" y="404.00" width="50.00" height="28.00" fill="#e7e7e7" rx="3"/>
+<text x="49" y="422" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">start</text>
+<rect x="78.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="104.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="130.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="156.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="192" y="422" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">…</text>
+<rect x="206.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="232.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="258.00" y="404.00" width="72.00" height="28.00" fill="#e7e7e7" rx="3"/>
+<text x="294" y="422" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">line break</text>
+<rect x="334.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="360.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="386.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="412.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="448" y="422" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">…</text>
+<rect x="462.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="488.00" y="404.00" width="22.00" height="28.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<rect x="514.00" y="404.00" width="72.00" height="28.00" fill="#e7e7e7" rx="3"/>
+<text x="550" y="422" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">line break</text>
+<text x="611" y="422" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">…</text>
+<rect x="636.00" y="404.00" width="50.00" height="28.00" fill="#e7e7e7" rx="3"/>
+<text x="661" y="422" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">end</text>
+<polyline points="78.00,436.00 78.00,440.00 330.00,440.00 330.00,436.00" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="334.00,436.00 334.00,440.00 586.00,440.00 586.00,436.00" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round"/>
+<text x="204" y="456" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">row 1: 36 image tokens, then a line break</text>
+<text x="460" y="456" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">row 2</text>
+<text x="611" y="456" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">25 rows more</text>
+<text x="24" y="508" font-size="12" font-weight="400" fill="#191919" text-anchor="start">The 972 image tokens fill their positions in reading order, and each marker gets a learned vector of its own.</text>
+<text x="24" y="526" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Each image token stands for 42 × 42 pixels of the planned picture: 3 × 3 patches of 14 × 14.</text>
+</svg>

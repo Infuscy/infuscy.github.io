@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 454" width="760" height="454" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 28.3. What a longer verification buys, and when load changes the choice</title>
+<desc id="d">Two panels of illustrative scheduler arithmetic, not measurements. The left panel plots expected tokens per round, 1 + the sum of prefix survival probabilities, against draft positions verified from 0 to 5: a steady acceptance of 0.9 ends at 4.69 tokens at position 5, the confidence profile of Figure 28.1 ends at 3.56, and a steady 0.6 ends at 2.38. The right panel plots expected throughput, total expected accepted tokens times engine steps per second, for 32 identical requests with the Figure 28.1 profile. The x-axis is the verification batch B from 32 to 192 tokens, with the per-request length ℓ from 0 to 5 below it. A solid blue busy-engine curve assumes SPS 2.0, 2.0, 1.9, 1.7, 1.4 and 1.0 steps per second and peaks at 180.5 tokens per second at B = 128 (ℓ = 3); a dashed green light-load curve with SPS 2.0 throughout reaches 228.1 at B = 192 (ℓ = 5). The SPS values are assumptions, not measurements.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#666666"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f3f3f3"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="454" fill="#ffffff"/>
+<text x="16" y="27" font-size="14" font-weight="600" fill="#191919" text-anchor="start">What a longer verification buys, and when load changes the choice</text>
+<text x="744" y="27" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">illustrative values; not measurements</text>
+<text x="16" y="58" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Expected tokens per round</text>
+<line x1="64" y1="100.0" x2="308" y2="100.0" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="64" y1="156.5" x2="308" y2="156.5" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="64" y1="213.0" x2="308" y2="213.0" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="64" y1="269.5" x2="308" y2="269.5" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="64" y1="326.0" x2="308" y2="326.0" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="64" y1="100" x2="64" y2="326" stroke="#949494" stroke-width="1.1"/>
+<line x1="64" y1="326" x2="308" y2="326" stroke="#949494" stroke-width="1.1"/>
+<text x="64.0" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<text x="112.8" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<text x="161.6" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<text x="210.4" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<text x="259.2" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<text x="308.0" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<text x="57" y="329.3" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<text x="57" y="272.8" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">2</text>
+<text x="57" y="216.3" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">3</text>
+<text x="57" y="159.8" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">4</text>
+<text x="57" y="103.3" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">5</text>
+<text x="186.0" y="361" font-size="10.2" font-weight="400" fill="#666666" text-anchor="middle">draft positions verified, ℓ</text>
+<polyline points="64.0,326.0 112.8,275.1 161.6,229.4 210.4,188.2 259.2,151.1 308.0,117.8" fill="none" stroke="#257de0" stroke-width="2.1"/>
+<circle cx="64.0" cy="326.0" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="112.8" cy="275.15" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="161.6" cy="229.385" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="210.4" cy="188.1965" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="259.2" cy="151.12685" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="308.0" cy="117.76416499999999" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<text x="315.0" y="120.26416499999999" font-size="9.8" font-weight="600" fill="#257de0" text-anchor="start">p = 0.9</text>
+<polyline points="64.0,326.0 112.8,272.3 161.6,224.0 210.4,195.0 259.2,183.4 308.0,181.1" fill="none" stroke="#00b894" stroke-width="2.1"/>
+<circle cx="64.0" cy="326.0" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="112.8" cy="272.325" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="161.6" cy="224.0175" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="210.4" cy="195.033" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="259.2" cy="183.4392" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="308.0" cy="181.12044" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<text x="315.0" y="183.62044" font-size="9.6" font-weight="600" fill="#00b894" text-anchor="start">Figure 28.1 profile</text>
+<polyline points="64.0,326.0 112.8,292.1 161.6,271.8 210.4,259.6 259.2,252.2 308.0,247.8" fill="none" stroke="#f47230" stroke-width="2.1"/>
+<circle cx="64.0" cy="326.0" r="2.5" fill="#f47230" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="112.8" cy="292.1" r="2.5" fill="#f47230" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="161.6" cy="271.76" r="2.5" fill="#f47230" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="210.4" cy="259.556" r="2.5" fill="#f47230" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="259.2" cy="252.2336" r="2.5" fill="#f47230" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="308.0" cy="247.84016000000003" r="2.5" fill="#f47230" stroke="#ffffff" stroke-width="0.8"/>
+<text x="315.0" y="250.34016000000003" font-size="9.8" font-weight="600" fill="#f47230" text-anchor="start">p = 0.6</text>
+<text x="420" y="58" font-size="12" font-weight="600" fill="#191919" text-anchor="start">System throughput at two engine loads</text>
+<line x1="420" y1="75" x2="444" y2="75" stroke="#257de0" stroke-width="2.0"/>
+<text x="450" y="79" font-size="10" font-weight="400" fill="#666666" text-anchor="start">busy engine</text>
+<line x1="560" y1="75" x2="584" y2="75" stroke="#00b894" stroke-width="2.0" stroke-dasharray="4 3"/>
+<text x="590" y="79" font-size="10" font-weight="400" fill="#666666" text-anchor="start">light engine</text>
+<line x1="456" y1="100.0" x2="724" y2="100.0" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="456" y1="156.5" x2="724" y2="156.5" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="456" y1="213.0" x2="724" y2="213.0" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="456" y1="269.5" x2="724" y2="269.5" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="456" y1="326.0" x2="724" y2="326.0" stroke="#e7e7e7" stroke-width="0.9"/>
+<line x1="456" y1="100" x2="456" y2="326" stroke="#949494" stroke-width="1.1"/>
+<line x1="456" y1="326" x2="724" y2="326" stroke="#949494" stroke-width="1.1"/>
+<text x="456.0" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">32</text>
+<text x="509.6" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">64</text>
+<text x="563.2" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">96</text>
+<text x="616.8" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">128</text>
+<text x="670.4" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">160</text>
+<text x="724.0" y="343" font-size="9.4" font-weight="400" fill="#666666" text-anchor="middle">192</text>
+<text x="456.0" y="356" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">ℓ = 0</text>
+<text x="509.6" y="356" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">ℓ = 1</text>
+<text x="563.2" y="356" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">ℓ = 2</text>
+<text x="616.8" y="356" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">ℓ = 3</text>
+<text x="670.4" y="356" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">ℓ = 4</text>
+<text x="724.0" y="356" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">ℓ = 5</text>
+<text x="449" y="329.3" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<text x="449" y="272.8" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">60</text>
+<text x="449" y="216.3" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">120</text>
+<text x="449" y="159.8" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">180</text>
+<text x="449" y="103.3" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">240</text>
+<text x="590.0" y="374" font-size="10.2" font-weight="400" fill="#666666" text-anchor="middle">batch tokens B; below: drafts verified per request ℓ</text>
+<polyline points="456.0,265.7 509.6,208.5 563.2,157.0 616.8,126.0 670.4,113.7 724.0,111.2" fill="none" stroke="#00b894" stroke-width="2.0" stroke-dasharray="6 4"/>
+<polyline points="456.0,265.7 509.6,208.5 563.2,165.4 616.8,156.0 670.4,177.4 724.0,218.6" fill="none" stroke="#257de0" stroke-width="2.2"/>
+<circle cx="456.0" cy="265.73333333333335" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="509.6" cy="208.48000000000002" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="563.2" cy="156.95200000000003" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="616.8" cy="126.03519999999997" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="670.4" cy="113.66847999999999" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="724.0" cy="111.19513599999999" r="2.5" fill="#00b894" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="456.0" cy="265.73333333333335" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="509.6" cy="208.48000000000002" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="563.2" cy="165.4044" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="616.8" cy="156.02992" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="670.4" cy="177.36793600000001" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="724.0" cy="218.597568" r="2.5" fill="#257de0" stroke="#ffffff" stroke-width="0.8"/>
+<line x1="616.8" y1="326" x2="616.8" y2="156.02992" stroke="#949494" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="616.8" y="146.02992" font-size="9.6" font-weight="600" fill="#257de0" text-anchor="middle">busy peak: 180.5 at ℓ = 3</text>
+<text x="720.0" y="102.19513599999999" font-size="9.6" font-weight="600" fill="#00b894" text-anchor="end">light peak: 228.1 at ℓ = 5</text>
+<line x1="16" y1="392" x2="744" y2="392" stroke="#e7e7e7" stroke-width="1"/>
+<text x="16" y="409" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">Assumptions, illustrative only: 32 identical requests with confidences 0.95, 0.90, 0.60, 0.40, 0.20;</text>
+<text x="16" y="424" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">SPS in steps/s: 2.0, 2.0, 1.9, 1.7, 1.4, 1.0 for the busy engine at B = 32 to 192, and 2.0 throughout for the light one.</text>
+<text x="16" y="439" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">Throughput = total expected accepted tokens × SPS(B). The profile's prefix survivals give the green curve on the left.</text>
+</svg>

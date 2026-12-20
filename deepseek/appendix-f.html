@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Appendix F · Outside evaluations on 20 December — How DeepSeek Works</title>
+<meta name="description" content="The first review described two outside evaluations of DeepSeek-V4.1-Flash-1214: Artificial Analysis and Bug Hunt Bench. A fresh check on 20 December 2026…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-f.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Appendix F · Outside evaluations on 20 December — How DeepSeek Works">
+<meta property="og:description" content="The first review described two outside evaluations of DeepSeek-V4.1-Flash-1214: Artificial Analysis and Bug Hunt Bench. A fresh check on 20 December 2026…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-f.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Appendix F · Outside evaluations on 20 December — How DeepSeek Works">
+<meta name="twitter:description" content="The first review described two outside evaluations of DeepSeek-V4.1-Flash-1214: Artificial Analysis and Bug Hunt Bench. A fresh check on 20 December 2026…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="appendix-e.html">
+</head>
+<body class="page-appendix" data-part="appendices">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Appendix F</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-appendices">Appendices</a></p>
+<h1>Outside evaluations on 20 December</h1>
+<p class="chapter-facts">3 min read</p>
+</header>
+<p class="chapter-meta"><em>Part VII reference table. First draft, 20 December 2026.</em></p>
+<p class="lede">The first review described two outside evaluations of DeepSeek-V4.1-Flash-1214: Artificial Analysis and Bug Hunt Bench. A fresh check on 20 December 2026 found four more independent publishers with 1214 results. This appendix records the six directly verified sets. It is a snapshot, not a ranking: the evaluators use different tasks, harnesses and dates, and none reproduces DeepSeek's benchmark rows.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-six-directly-verified-sets"><span class="ib-n">01</span> <span class="ib-name">The six directly verified sets</span></a></li><li><a href="#what-the-additional-results-do-and-do-not-show"><span class="ib-n">02</span> <span class="ib-name">What the additional results do and do not show</span></a></li><li><a href="#provenance"><span class="ib-n">03</span> <span class="ib-name">Provenance</span></a></li><li><a href="#sources"><span class="ib-n">04</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-other" aria-labelledby="the-six-directly-verified-sets">
+<h2 id="the-six-directly-verified-sets">The six directly verified sets</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Publisher</th>
+<th scope="col">1214 result</th>
+<th scope="col">Does it show 1017?</th>
+<th scope="col">Method and main caveat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Publisher"><a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">Artificial Analysis</a></td>
+<td data-label="1214 result">Intelligence Index v5.1 <strong>38 at max</strong>, 36 at high; 16.4 minutes and $0.97 per task at max</td>
+<td data-label="Does it show 1017?">Yes: 1017 max <strong>31</strong>, 11.7 minutes, $0.69</td>
+<td data-label="Method and main caveat">Nine-evaluation composite on its own harness. No interval printed in the snapshot.</td>
+</tr>
+<tr>
+<td data-label="Publisher"><a href="https://github.com/phuryn/bug-hunt-bench/tree/24a4f04a6e08d4220d90500e23fb2738ad7870dd">Bug Hunt Bench</a></td>
+<td data-label="1214 result"><strong>49.0 of 105</strong> planted bugs at max, mean of 3 runs; 47.3 high, 46.3 low</td>
+<td data-label="Does it show 1017?">Yes: 1017 max <strong>42.7</strong>, mean of 7 runs; high 39.2, low 34.8</td>
+<td data-label="Method and main caveat">Private, single-maintainer set of two TypeScript repositories; blind judge. Models ran through DeepSeek Harness and API; the harness versions differ.</td>
+</tr>
+<tr>
+<td data-label="Publisher"><a href="https://livebench.ai/">LiveBench 2.0</a></td>
+<td data-label="1214 result">Overall <strong>70.2</strong> in the 16 December release; suite scores 45.8 agentic, 77.3 design, 67.3 coding, 70.8 browser, 79.4 data, 82.4 research, 91.1 reasoning</td>
+<td data-label="Does it show 1017?">Yes: 1017 overall <strong>67.6</strong> in the same table</td>
+<td data-label="Method and main caveat">Own long-horizon suites and grading; each suite score is from a single run. Sponsored by Abacus.AI. The weighted mean from the displayed scores is 70.24.</td>
+</tr>
+<tr>
+<td data-label="Publisher"><a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">Vals AI</a></td>
+<td data-label="1214 result">Vals Index <strong>61.46% ± 1.30</strong> across 10 benchmarks; $0.872 per test</td>
+<td data-label="Does it show 1017?">No 1017 result on the 1214 page</td>
+<td data-label="Method and main caveat">Its own finance, legal, coding and tax benchmark suite; the page was modified on 19 December.</td>
+</tr>
+<tr>
+<td data-label="Publisher"><a href="https://arcprize.org/results/deepseek-v4-1-flash-1214">ARC Prize</a></td>
+<td data-label="1214 result">At max: <strong>95.5%</strong> on ARC-AGI-1 ($0.04/task), <strong>80.8%</strong> on ARC-AGI-2 ($0.11/task); 16.1% on ARC-AGI-3 with the DeepSeek provider adapter, 1.2% with the standard harness</td>
+<td data-label="Does it show 1017?">Its chart data include 1017, but no 1017 headline is given here</td>
+<td data-label="Method and main caveat">Semi-private sets; five harness configurations. The adapter difference on ARC-AGI-3 is larger than most quoted gaps and shows how much harness choice matters.</td>
+</tr>
+<tr>
+<td data-label="Publisher"><a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare">MathArena</a></td>
+<td data-label="1214 result"><strong>50.70% ± 7.89</strong> on ArXivMath</td>
+<td data-label="Does it show 1017?">No 1017 result on the 1214 page</td>
+<td data-label="Method and main caveat">Recent competition mathematics with a reported 95% interval; added on 15 December.</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="what-the-additional-results-do-and-do-not-show">
+<h2 id="what-the-additional-results-do-and-do-not-show">What the additional results do and do not show</h2>
+<p>The same direction appears in the sets that place both weights together: Artificial Analysis 38 to 31, LiveBench 70.2 to 67.6 and Bug Hunt Bench 49.0 to 42.7. The other three describe 1214 alone. ARC Prize's high numbers are on its own semi-private reasoning puzzles, Vals AI's percentage is on its finance- and law-heavy index, and MathArena's interval is wide on a deliberately hard mathematics suite. None can be substituted for a DeepSeek table row, and their percentages cannot be ranked against one another as though they measured one quantity.</p>
+<p>Three cautions apply to all six. First, an outside organisation can still use the vendor's API, and Bug Hunt Bench explicitly runs in DeepSeek Harness; independence of the task and grading is not independence of the harness. Second, a published score may have no interval, one run or a selected configuration. LiveBench reports one run per suite, Vals AI gives an interval, and ARC Prize reports the adapter and standard-harness outcomes separately. Third, these pages are date-bound. Scores can be revised as tasks, harnesses or leaderboard rules change.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="provenance">
+<h2 id="provenance">Provenance</h2>
+<p>Artificial Analysis and Bug Hunt Bench were copied as on 20 December 2026 at the snapshots named in <a href="ch29.html">chapter 29</a>. The four additional sets were fetched on the same day: LiveBench's release selector and its data files identify release <code>20261216</code> (16 December 2026); Vals AI's page gives <code>dateModified</code> 19 December 2026; ARC Prize's model page is dated 14 December 2026; and MathArena's home page announces the addition on 15 December 2026. The surrounding evidence and review method are recorded in the project's second-review notes.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Pages were read on 20 December 2026.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">Artificial Analysis</a></td>
+<td data-label="Used for">Intelligence Index v5.1, time, cost, nine-evaluation composition</td>
+<td data-label="Key"><code>artificialanalysis2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/phuryn/bug-hunt-bench/tree/24a4f04a6e08d4220d90500e23fb2738ad7870dd">Bug Hunt Bench</a></td>
+<td data-label="Used for">Planted-bug score, run counts, harness and limits</td>
+<td data-label="Key"><code>huryn2026bughunt</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://livebench.ai/">LiveBench 2.0</a></td>
+<td data-label="Used for">Release 20261216 overall and seven suite scores, 1214 and 1017</td>
+<td data-label="Key"><code>livebench2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">Vals AI</a></td>
+<td data-label="Used for">Vals Index and interval, benchmark scope</td>
+<td data-label="Key"><code>valsai2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arcprize.org/results/deepseek-v4-1-flash-1214">ARC Prize</a></td>
+<td data-label="Used for">ARC-AGI-1, -2 and -3 scores and harness configurations</td>
+<td data-label="Key"><code>arcprize2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare">MathArena</a></td>
+<td data-label="Used for">ArXivMath score and interval, addition date</td>
+<td data-label="Key"><code>matharena2026v41flash1214</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="appendix-e.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Appendix E · What isn&#x27;t public</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <span class="pager-next pager-empty"></span>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

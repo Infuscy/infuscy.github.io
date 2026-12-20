@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 21.1. The whole run on one timeline</title>
+<desc id="d">The main pre-training run of DeepSeek-V4.1-Flash on one horizontal token axis from 0 to 45 trillion tokens, with the learning rate above to scale. The curve starts at the end of the 2,000-step warm-up, at 0.2012 trillion tokens; the starting rate is not reported. It holds at 2.6 × 10⁻⁴ to 28 trillion tokens, falls along a cosine to 2.6 × 10⁻⁵ at 40 trillion, and stays there to 45 trillion. Dashed lines mark 28, 34 and 40 trillion; a dot at 34 trillion, halfway through the decay, is labelled 1.43 × 10⁻⁴. Below, three lanes share the axis. The sequence lane shows 64K, 1,535 sequences a step, to 34 trillion tokens in light blue, then 1M, 96 a step, in pale orange. The encoder-blocks lane shows the 32 blocks frozen in grey to 28 trillion, then training in light blue at a smaller rate. The thin green lane shows the final normalisation layer and vision-language projector training throughout. Notes give the shares: 0.45% warm-up, 62.2% frozen, 75.6% at 64K and 24.4% at 1M. An inset not to scale shows the encoder's earlier stages: contrastive SigLIP training on about 47 billion image-text pairs at up to 224 × 224 pixels, then autoregressive training of a 4-billion-parameter mixture-of-experts language model on 236 billion tokens at 544 × 544 to 1,344 × 1,344 pixels, after which that model is discarded. The drawing shows the reported schedule, not a measured loss curve.</desc>
+<rect x="0" y="0" width="760" height="590" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#f47230" stroke-width="1.2" opacity="0.55"/></pattern></defs>
+<text x="16.00" y="26.00" font-size="14" font-weight="600" fill="#191919" text-anchor="start">The main run: 45 trillion tokens, 100.6 million a step</text>
+<text x="744.00" y="26.00" font-size="10" font-weight="400" fill="#666666" text-anchor="end">axes to scale; the encoder's first two stages are not</text>
+<line x1="92.00" y1="70.00" x2="92.00" y2="244.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="92.00" y1="244.00" x2="732.00" y2="244.00" stroke="#191919" stroke-width="1"/>
+<line x1="92.00" y1="163.21" x2="732.00" y2="163.21" stroke="#e7e7e7" stroke-width="1"/>
+<text x="86.00" y="167.21" font-size="10" font-weight="400" fill="#666666" text-anchor="end">1.3 × 10⁻⁴</text>
+<line x1="92.00" y1="82.43" x2="732.00" y2="82.43" stroke="#e7e7e7" stroke-width="1"/>
+<text x="86.00" y="86.43" font-size="10" font-weight="400" fill="#666666" text-anchor="end">2.6 × 10⁻⁴</text>
+<text x="86.00" y="248.00" font-size="10" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<text x="92.00" y="59.00" font-size="11" font-weight="400" fill="#666666" text-anchor="start">learning rate</text>
+<line x1="490.22" y1="70.00" x2="490.22" y2="410.00" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="575.56" y1="70.00" x2="575.56" y2="410.00" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="660.89" y1="70.00" x2="660.89" y2="410.00" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M 94.86 82.43 L 490.22 82.43 L 491.64 82.45 L 493.07 82.53 L 494.49 82.65 L 495.91 82.83 L 497.33 83.05 L 498.76 83.32 L 500.18 83.65 L 501.60 84.02 L 503.02 84.44 L 504.44 84.91 L 505.87 85.42 L 507.29 85.99 L 508.71 86.60 L 510.13 87.26 L 511.56 87.96 L 512.98 88.71 L 514.40 89.51 L 515.82 90.35 L 517.24 91.24 L 518.67 92.17 L 520.09 93.14 L 521.51 94.16 L 522.93 95.22 L 524.36 96.31 L 525.78 97.45 L 527.20 98.63 L 528.62 99.85 L 530.04 101.10 L 531.47 102.40 L 532.89 103.72 L 534.31 105.09 L 535.73 106.49 L 537.16 107.92 L 538.58 109.38 L 540.00 110.87 L 541.42 112.40 L 542.84 113.95 L 544.27 115.54 L 545.69 117.15 L 547.11 118.78 L 548.53 120.44 L 549.96 122.13 L 551.38 123.83 L 552.80 125.56 L 554.22 127.31 L 555.64 129.08 L 557.07 130.87 L 558.49 132.67 L 559.91 134.49 L 561.33 136.32 L 562.76 138.16 L 564.18 140.02 L 565.60 141.89 L 567.02 143.76 L 568.44 145.65 L 569.87 147.54 L 571.29 149.43 L 572.71 151.33 L 574.13 153.23 L 575.56 155.14 L 576.98 157.04 L 578.40 158.94 L 579.82 160.84 L 581.24 162.74 L 582.67 164.63 L 584.09 166.51 L 585.51 168.39 L 586.93 170.25 L 588.36 172.11 L 589.78 173.95 L 591.20 175.79 L 592.62 177.60 L 594.04 179.41 L 595.47 181.19 L 596.89 182.96 L 598.31 184.71 L 599.73 186.44 L 601.16 188.14 L 602.58 189.83 L 604.00 191.49 L 605.42 193.13 L 606.84 194.73 L 608.27 196.32 L 609.69 197.87 L 611.11 199.40 L 612.53 200.89 L 613.96 202.36 L 615.38 203.79 L 616.80 205.18 L 618.22 206.55 L 619.64 207.88 L 621.07 209.17 L 622.49 210.42 L 623.91 211.64 L 625.33 212.82 L 626.76 213.96 L 628.18 215.06 L 629.60 216.11 L 631.02 217.13 L 632.44 218.10 L 633.87 219.03 L 635.29 219.92 L 636.71 220.76 L 638.13 221.56 L 639.56 222.31 L 640.98 223.01 L 642.40 223.67 L 643.82 224.28 L 645.24 224.85 L 646.67 225.37 L 648.09 225.83 L 649.51 226.25 L 650.93 226.63 L 652.36 226.95 L 653.78 227.22 L 655.20 227.44 L 656.62 227.62 L 658.04 227.74 L 659.47 227.82 L 660.89 227.84 L 660.89 227.84 L 732.00 227.84" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="575.56" cy="155.14" r="3" fill="#191919"/>
+<text x="104.00" y="77.43" font-size="11" font-weight="400" fill="#191919" text-anchor="start">2.6 × 10⁻⁴</text>
+<text x="728.00" y="222.84" font-size="11" font-weight="400" fill="#191919" text-anchor="end">2.6 × 10⁻⁵</text>
+<text x="583.56" y="149.14" font-size="11" font-weight="400" fill="#191919" text-anchor="start">1.43 × 10⁻⁴ at 34T</text>
+<line x1="92.00" y1="244.00" x2="92.00" y2="249.00" stroke="#191919" stroke-width="1"/>
+<text x="92.00" y="263.00" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<line x1="490.22" y1="244.00" x2="490.22" y2="249.00" stroke="#191919" stroke-width="1"/>
+<text x="490.22" y="263.00" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">28</text>
+<line x1="575.56" y1="244.00" x2="575.56" y2="249.00" stroke="#191919" stroke-width="1"/>
+<text x="575.56" y="263.00" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">34</text>
+<line x1="660.89" y1="244.00" x2="660.89" y2="249.00" stroke="#191919" stroke-width="1"/>
+<text x="660.89" y="263.00" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">40</text>
+<line x1="732.00" y1="244.00" x2="732.00" y2="249.00" stroke="#191919" stroke-width="1"/>
+<text x="732.00" y="263.00" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">45</text>
+<text x="412.00" y="278.00" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">trillions of tokens in the main run</text>
+<text x="92.00" y="292.00" font-size="11" font-weight="400" fill="#666666" text-anchor="start">sequences</text>
+<rect x="92.00" y="298.00" width="483.56" height="24.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1.2"/>
+<rect x="575.56" y="298.00" width="156.44" height="24.00" fill="#fbd4c1" rx="2" stroke="#f47230" stroke-width="1.2"/>
+<text x="333.78" y="314.00" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">64K · 1,535 sequences a step</text>
+<text x="653.78" y="314.00" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">1M · 96 a step</text>
+<text x="92.00" y="340.00" font-size="11" font-weight="400" fill="#666666" text-anchor="start">encoder blocks</text>
+<rect x="92.00" y="346.00" width="398.22" height="24.00" fill="#e7e7e7" rx="2"/>
+<rect x="490.22" y="346.00" width="241.78" height="24.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1.2"/>
+<text x="291.11" y="362.00" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">frozen</text>
+<text x="611.11" y="362.00" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">trains at a smaller learning rate</text>
+<text x="92.00" y="387.00" font-size="11" font-weight="400" fill="#666666" text-anchor="start">encoder final norm and vision-language projector</text>
+<rect x="92.00" y="394.00" width="640.00" height="16.00" fill="#c4efe4" rx="2" stroke="#00b894" stroke-width="1.2"/>
+<text x="412.00" y="406.00" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">train throughout</text>
+<text x="16.00" y="433.00" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Warm-up: the first 2,000 steps, too narrow to see, end at 0.2012T tokens (0.45% of the run); its starting rate isn't reported.</text>
+<text x="16.00" y="449.00" font-size="11" font-weight="400" fill="#666666" text-anchor="start">64K holds for 34T tokens (75.6%), 1M for the last 11T (24.4%). The encoder blocks are frozen for 28T tokens (62.2%).</text>
+<text x="16.00" y="477.00" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Before the run: the encoder's two stages, not to scale</text>
+<rect x="16.00" y="486.00" width="334.00" height="72.00" fill="#eef4fc" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="28.00" y="505.00" font-size="12" font-weight="600" fill="#191919" text-anchor="start">1. contrastive</text>
+<text x="28.00" y="523.00" font-size="11" font-weight="400" fill="#191919" text-anchor="start">SigLIP's sigmoid loss on about 47 billion image-text pairs</text>
+<text x="28.00" y="539.00" font-size="11" font-weight="400" fill="#191919" text-anchor="start">pictures up to 224 × 224 pixels</text>
+<line x1="352.00" y1="522.00" x2="372.00" y2="522.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="376.00" y="486.00" width="368.00" height="72.00" fill="#eef4fc" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="388.00" y="505.00" font-size="12" font-weight="600" fill="#191919" text-anchor="start">2. autoregressive</text>
+<text x="388.00" y="523.00" font-size="11" font-weight="400" fill="#191919" text-anchor="start">a 4-billion-parameter mixture-of-experts language model,</text>
+<text x="388.00" y="539.00" font-size="11" font-weight="400" fill="#191919" text-anchor="start">236 billion tokens, pictures 544 × 544 to 1,344 × 1,344;</text>
+<text x="388.00" y="554.00" font-size="11" font-weight="400" fill="#191919" text-anchor="start">then the language model is discarded.</text>
+<text x="16.00" y="578.00" font-size="11" font-weight="400" fill="#666666" text-anchor="start">The 45 trillion tokens of the main run do not include these two stages.</text>
+</svg>

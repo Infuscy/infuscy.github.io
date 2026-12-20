@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 385" width="760" height="385" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 22.1. One conversation on two tracks</title>
+<desc id="d">One conversation on two tracks, using an encoder-generated example. The upper panel, headed What the user sees, shows three API messages: System You are a helpful assistant., User What is 2+2?, and Assistant with a pale orange reasoning pill Simple arithmetic. and a pale blue answer pill 2 + 2 = 4. Below, the line encode_messages(messages, thinking_mode="thinking", reasoning_effort=42) introduces the exact prompt, headed What the encoder writes and labelled 56 tokens, 245 characters and 273 UTF-8 bytes. It is drawn as consecutive chips in a light grey panel: blue control-token chips carry names and IDs from tokenizer.json (BOS 0, System 128799, User 128803, Assistant 128804, think 128821, /think 128822, EOS 1); white chips carry literal text, including the effort line Reasoning Effort: 42 (range 1-100, the higher the value, the more thorough the reasoning), You are a helpful assistant., What is 2+2?, Simple arithmetic. and 2 + 2 = 4. An orange chip with two return arrows stands for the two newline bytes between the effort line and the system text. A note says boxes are consecutive and gaps are drawing only; rows wrap for layout. The footer legend identifies control tokens, literal text and real newlines and notes no trailing newline.</desc>
+<rect x="0" y="0" width="760" height="385" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One conversation on two tracks</text>
+<text x="744" y="26" font-size="11.5" font-weight="400" fill="#666666" text-anchor="end">thinking mode, effort 42</text>
+<text x="16" y="50" font-size="13" font-weight="600" fill="#191919" text-anchor="start">What the user sees</text>
+<rect x="16.00" y="58.00" width="728.00" height="140.00" fill="#f3f3f3" rx="4"/>
+<rect x="28.00" y="70.00" width="66.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="61" y="85" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">System</text>
+<text x="104" y="85.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">You are a helpful assistant.</text>
+<rect x="28.00" y="98.00" width="66.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="61" y="113" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">User</text>
+<text x="104" y="113.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">What is 2+2?</text>
+<rect x="28.00" y="126.00" width="84.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="70" y="141" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">Assistant</text>
+<rect x="120.00" y="126.00" width="162.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="201" y="141.5" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">reasoning: Simple arithmetic.</text>
+<rect x="290.00" y="126.00" width="134.00" height="22.00" fill="#eef4fc" rx="2"/>
+<text x="357" y="141.5" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">answer: 2 + 2 = 4.</text>
+<text x="440" y="141.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">three API messages, in order</text>
+<text x="16" y="222" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start" font-family="Consolas, 'Courier New', monospace">encode_messages(messages, thinking_mode="thinking", reasoning_effort=42)</text>
+<text x="744" y="222" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">boxes are consecutive; gaps are drawing only</text>
+<text x="16" y="250" font-size="13" font-weight="600" fill="#191919" text-anchor="start">What the encoder writes</text>
+<text x="744" y="250" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">56 tokens · 245 characters · 273 UTF-8 bytes</text>
+<rect x="16.00" y="256.00" width="728.00" height="79.00" fill="#f3f3f3" rx="4"/>
+<rect x="16.00" y="262.00" width="38.00" height="30.00" fill="#bed8f6" rx="2"/>
+<text x="35" y="275.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">BOS</text>
+<text x="35" y="286.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">0</text>
+<rect x="59.00" y="262.00" width="51.50" height="30.00" fill="#bed8f6" rx="2"/>
+<text x="84.748" y="275.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">System</text>
+<text x="84.748" y="286.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128799</text>
+<rect x="115.50" y="262.00" width="457.23" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="121.496" y="280" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">Reasoning Effort: 42 (range 1-100, the higher the value, the more thorough the reasoning)</text>
+<rect x="577.73" y="262.00" width="34.00" height="28.00" fill="#fdf0e9" rx="2" stroke="#f47230" stroke-width="1"/>
+<text x="594.73" y="280.5" font-size="11" font-weight="600" fill="#a84310" text-anchor="middle">↵↵</text>
+<rect x="616.73" y="262.00" width="98.48" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="622.73" y="280" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">You are a helpful </text>
+<rect x="16.00" y="297.00" width="56.75" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="22" y="315" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">assistant.</text>
+<rect x="77.75" y="297.00" width="38.00" height="30.00" fill="#bed8f6" rx="2"/>
+<text x="96.75" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">User</text>
+<text x="96.75" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128803</text>
+<rect x="120.75" y="297.00" width="76.50" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="126.75" y="315" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">What is 2+2?</text>
+<rect x="202.25" y="297.00" width="60.00" height="30.00" fill="#bed8f6" rx="2"/>
+<text x="232.25" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">Assistant</text>
+<text x="232.25" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128804</text>
+<rect x="267.25" y="297.00" width="41.25" height="30.00" fill="#bed8f6" rx="2"/>
+<text x="287.875" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">think</text>
+<text x="287.875" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128821</text>
+<rect x="313.50" y="297.00" width="101.25" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="319.5" y="315" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">Simple arithmetic.</text>
+<rect x="419.75" y="297.00" width="46.00" height="30.00" fill="#bed8f6" rx="2"/>
+<text x="442.75" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">/think</text>
+<text x="442.75" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128822</text>
+<rect x="470.75" y="297.00" width="60.00" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="476.75" y="315" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">2 + 2 = 4.</text>
+<rect x="535.75" y="297.00" width="38.00" height="30.00" fill="#bed8f6" rx="2"/>
+<text x="554.75" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">EOS</text>
+<text x="554.75" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">1</text>
+<rect x="16.00" y="349.00" width="13.00" height="13.00" fill="#bed8f6" rx="2"/>
+<text x="35" y="360" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">control token, with its ID</text>
+<rect x="205.00" y="349.00" width="13.00" height="13.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="224" y="360" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">literal text</text>
+<rect x="320.00" y="349.00" width="13.00" height="13.00" fill="#fdf0e9" rx="2" stroke="#f47230" stroke-width="1"/>
+<text x="339" y="360" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">real newline; two arrows mean two</text>
+<text x="744" y="360" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">no trailing newline</text>
+</svg>

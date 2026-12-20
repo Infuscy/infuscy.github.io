@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 22 · What the model reads and writes — How DeepSeek Works</title>
+<meta name="description" content="A chat is a list of messages to a person and one long run of tokens to the model. Every system prompt, reasoning trace, tool call, tool result and image…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch22.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 22 · What the model reads and writes — How DeepSeek Works">
+<meta property="og:description" content="A chat is a list of messages to a person and one long run of tokens to the model. Every system prompt, reasoning trace, tool call, tool result and image…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch22.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 22 · What the model reads and writes — How DeepSeek Works">
+<meta name="twitter:description" content="A chat is a list of messages to a person and one long run of tokens to the model. Every system prompt, reasoning trace, tool call, tool result and image…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch21.html">
+<link rel="next" href="ch23.html">
+</head>
+<body class="page-chapter" data-part="posttraining">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 22</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-posttraining">Part V · Post-training</a></p>
+<h1>What the model reads and writes</h1>
+<p class="chapter-facts">3 figures · 29 min read</p>
+</header>
+<p class="chapter-meta"><em>Part V, Post-training. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede">A chat is a list of messages to a person and one long run of tokens to the model. Every system prompt, reasoning trace, tool call, tool result and image reaches DeepSeek-V4.1-Flash-1214 through one text encoder, and every later post-training stage inherits what that encoder writes. This chapter reads the released format from the 1214 repository's reference implementation, its README, tests and five golden prompt pairs, and compares it with the V4 report and the V4.1 report's effort section. It ends with an exact prompt rebuilt by hand from a repository fixture.</p>
+<p><strong>New to this?</strong> Read from the top. <a href="ch03.html">Chapter 3</a> explains tokens and <a href="ch04.html">chapter 4</a> the context they enter; this chapter recalls each term where it's first needed.</p>
+<p><strong>Already know prompt formats?</strong> Start at <a href="#safe-tokenisation">Safe tokenisation</a>, or at <a href="#the-blueprint-page">the blueprint page</a>. The shortcut shows why the same spelling can be a control token in one place and ordinary text in another.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>An agent is three tool calls into fixing a bug. Its request carries a system prompt, two tool schemas, the user's question, two rounds of reasoning and calls, and two tool results. Before the model sees any of it, a program flattens it into one string and then into token IDs. The model has no separate role channel and no JSON envelope: every boundary it can recognise is a token or a newline in that run. A wrong control token or a dropped newline changes the next-token distribution before the agent has done anything.</p>
+<p>The released test enforces that interface byte for byte: <code>assert prompt == output_file.read_text()</code> against each checked-in prompt (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L496-L508">test_encoding.py</a>). There is no whitespace normalisation. Control tokens are Unicode spellings such as <code>&lt;｜begin▁of▁sentence｜&gt;</code> and <code>&lt;｜User｜&gt;</code>, with a fullwidth vertical bar U+FF5C and the lower one-eighth block U+2581 in the first; each is a single added token in <code>tokenizer.json</code>, not typography.</p>
+<p>The format is also the bridge to post-training. Supervised examples are written in it, RL rollouts are parsed back from it, and tool results re-enter through it. A student model learns the distribution of prompts this encoder produces; a serving stack that produces a different distribution is off the training path. User content is the other half: if a user types <code>&lt;think&gt;</code> or a DSML tag, it must stay text, or the user could inject a role marker. The encoder therefore has two jobs: render the template, and decide which occurrences of a control spelling are control tokens.</p>
+<p>Three properties make the format fragile:</p>
+<ul>
+<li><strong>The visible transcript is not the prompt.</strong> UI role labels and the message dictionary become a flat sequence with BOS, role tokens, newlines and EOS.</li>
+<li><strong>The format changed between V4 and V4.1.</strong> V4 wrote unspaced DSML tags such as <code>&lt;｜DSML｜tool_calls&gt;</code>; V4.1 writes <code>&lt;｜DSML｜ calls&gt;</code>, replaces named effort modes with a numeric budget, and adds the <code>&lt;｜System｜&gt;</code> token. The V4.1 parser rejects the V4 tags (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L369-L375">test</a>).</li>
+<li><strong>A typed spelling must not become a control token.</strong> If a user types <code>&lt;think&gt;</code> and a naive tokenizer matches it to token 128821, user text changes the structure. The encoder keeps template markers separate from literal text and admits a genuine image placeholder only from an image block.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>Figure 22.1 shows the whole transformation on a three-message conversation. The upper track is what the user and API see; the lower track is the prompt that <code>encode_messages()</code> returns in thinking mode with effort 42.</p>
+<figure class="fig" id="fig-22-1"><div class="fig-plate"><img src="figures/22-1-two-tracks.svg" alt="Figure 22.1. One conversation on two tracks, using an encoder-generated example. The upper panel, headed What the user sees, shows three API messages: System You are a helpful assistant., User What is 2+2?, and Assistant with a pale orange reasoning pill Simple arithmetic. and a pale blue answer pill 2 + 2 = 4. Below, the line encode_messages(messages, thinking_mode=&quot;thinking&quot;, reasoning_effort=42) introduces the exact prompt, headed What the encoder writes and labelled 56 tokens, 245 characters and 273 UTF-8 bytes. It is drawn as consecutive chips in a light grey panel: blue control-token chips carry names and IDs from tokenizer.json (BOS 0, System 128799, User 128803, Assistant 128804, think 128821, /think 128822, EOS 1); white chips carry literal text, including the effort line Reasoning Effort: 42 (range 1-100, the higher the value, the more thorough the reasoning), You are a helpful assistant., What is 2+2?, Simple arithmetic. and 2 + 2 = 4. An orange chip with two return arrows stands for the two newline bytes between the effort line and the system text. A note says boxes are consecutive and gaps are drawing only; rows wrap for layout. The footer legend identifies control tokens, literal text and real newlines and notes no trailing newline." width="760" height="385" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 22.1.</span> One conversation on two tracks: the turns a user sees and the exact 56-token prompt the encoder writes in thinking mode at effort 42.</figcaption></figure>
+<h3 id="one-conversation-one-sequence-of-tokens">One conversation, one sequence of tokens</h3>
+<p>The prompt below is the exact value behind Figure 22.1. For a system message "You are a helpful assistant.", a user message "What is 2+2?", and an assistant message with reasoning "Simple arithmetic." and content "2 + 2 = 4.", with <code>thinking_mode="thinking"</code> and <code>reasoning_effort=42</code>, the reference encoder at commit <code>1589ebaad349c28fa53ee02584ff0b48c1728522</code> returns it (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L946-L980"><code>encode_messages</code></a>). It is 273 UTF-8 bytes (245 characters) and has no trailing newline; the three lines are real bytes, and the two characters <code>\n</code> do not appear in it.</p>
+<pre><code class="language-text">&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;Reasoning Effort: 42 (range 1-100, the higher the value, the more thorough the reasoning)
+
+You are a helpful assistant.&lt;｜User｜&gt;What is 2+2?&lt;｜Assistant｜&gt;&lt;think&gt;Simple arithmetic.&lt;/think&gt;2 + 2 = 4.&lt;｜end▁of▁sentence｜&gt;
+</code></pre>
+<p>Reading left to right: BOS 0, <code>&lt;｜System｜&gt;</code> 128799, the effort sentence, two newlines, the system text, <code>&lt;｜User｜&gt;</code> 128803, the user text, <code>&lt;｜Assistant｜&gt;</code> 128804, <code>&lt;think&gt;</code> 128821, the reasoning, <code>&lt;/think&gt;</code> 128822, the answer, EOS 1. Nothing separates the system text from <code>&lt;｜User｜&gt;</code> or the answer from EOS. <code>encode_messages</code> returns a <code>str</code> subclass whose <code>special_spans</code> record ranges that are template control tokens (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L56-L92"><code>_Prompt</code></a>). <code>tokenize_prompt</code> maps marked spans to added-token IDs and encodes the remaining slices without added tokens, leaving the displayed text unchanged (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L57-L66">README</a>).</p>
+<p>The vocabulary has 129,280 entries: 128,000 base byte-pair entries plus 1,283 added entries, of which 3 share IDs 0 to 2 with base entries (calculated from <code>tokenizer.json</code>; <code>text_config.vocab_size</code> is 129280 in <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L24"><code>config.json</code></a>). Many control spellings, including <code>&lt;｜System｜&gt;</code>, <code>&lt;｜User｜&gt;</code>, <code>&lt;｜Assistant｜&gt;</code>, <code>&lt;think&gt;</code>, <code>｜DSML｜</code>, the task tokens and <code>&lt;｜deepseek_image｜&gt;</code>, are added tokens marked <code>special: false</code>; their status as boundaries comes from the encoder's spans, not that flag. The eight grounding tokens are marked <code>special: true</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer.json"><code>tokenizer.json</code></a>).</p>
+<h3 id="chat-mode-and-thinking-mode">Chat mode and thinking mode</h3>
+<p><code>thinking_mode</code> is either <code>chat</code> or <code>thinking</code>; <code>encode_messages</code> has no default for it (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L946-L980">function</a>). In chat mode the model is expected to answer without a reasoning block. After each user turn the encoder appends <code>&lt;｜Assistant｜&gt;&lt;/think&gt;</code>, closing an empty reasoning slot; reasoning fields in the history are ignored. With <code>[{"role": "user", "content": "hello"}]</code>, chat mode and <code>reasoning_effort="max"</code>, the whole prompt is 71 bytes and one line: <code>&lt;｜begin▁of▁sentence｜&gt;&lt;｜User｜&gt;hello&lt;｜Assistant｜&gt;&lt;/think&gt;</code>. The <code>max</code> setting does nothing in chat mode, and no <code>&lt;｜System｜&gt;</code> appears because there is no system message and no effort line.</p>
+<p>In thinking mode the assistant header opens <code>&lt;think&gt;</code>, followed by the reasoning, <code>&lt;/think&gt;</code> and the answer. The opening belongs to the preceding header; the closing is emitted with the historical assistant message, and new output continues from the open <code>&lt;think&gt;</code>. A thinking conversation therefore ends its first user turn with <code>&lt;｜Assistant｜&gt;&lt;think&gt;</code>; with a system prompt the effort line and <code>&lt;｜System｜&gt;</code> come first.</p>
+<p><code>drop_thinking</code> defaults to true (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L174-L182">README</a>). In thinking mode without a tools declaration, it removes <code>reasoning_content</code> from assistant messages before the last user-starting turn, so only the current turn keeps its reasoning. A user message consisting only of tool results does not start a turn, so reasoning survives across the tool calls of one user request; a mid-conversation system message does start a turn in V4.1. If any message declares <code>tools</code>, the encoder turns drop thinking off and keeps every reasoning block (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L921-L924">code</a>).</p>
+<p>The V4 report's §5.1.1 describes the same split for V4's interleaved thinking: tool-calling keeps all reasoning, while general chat discards earlier reasoning when a new user message arrives (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>). In <code>test_v41_drop_thinking_without_tools</code>, first-turn reasoning is absent, second-turn reasoning survives across a tool result, and a third user question removes that reasoning too (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L421-L456">test</a>).</p>
+<h3 id="the-effort-number">The effort number</h3>
+<p>DeepSeek-V4.1-Flash-1214 replaces V4's three named reasoning modes with a scalar budget. V4.1's report prepends an effort line for a level <em>b</em> in {1, …, 100} to the system prompt and uses it as explicit conditioning during reinforcement learning, for single-turn and multi-turn agentic tasks (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">V4.1 report, §5.1.4</a>). Responses at each <em>b</em> form a subgroup, rewards are mean-centred within it, and the length penalty's coefficient falls exponentially with <em>b</em>. At deployment, intermediate values interpolate between trained levels, and the public API maps low, high and max to 50, 75 and 100 (<a href="https://arxiv.org/html/2609.19969v1#S5.T2">Table 2</a>).</p>
+<p>The report's evaluation of the September model shows why the scale matters: raising effort from 25 to 100 lifts average Pass@1 on eight reasoning benchmarks from 67.1% to 76.3%, at roughly 2.5 times the output tokens. The gains are front-loaded; 60 to 80 recovers most of the accuracy at less than half the token budget, while the step to 100 lengthens agent trajectories by 1.6 to 1.8 times for only a marginal improvement (<a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS2">§5.3.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS3">§5.3.3</a>).</p>
+<p>The encoder implements the scalar. <code>render_reasoning_effort</code> maps <code>"low"</code> to 50, <code>"high"</code> to 75, <code>"max"</code> to 100, treats <code>None</code> as <code>"high"</code>, accepts integers from 1 to 100, and rejects other strings, floats and booleans (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L584-L610">code</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L193-L268">test</a>). It emits the line only when <code>index == 0</code> and thinking mode is <code>thinking</code>. For <code>[{"role": "user", "content": "question"}]</code> with effort unset, the reference encoder at commit <code>1589ebaad349c28fa53ee02584ff0b48c1728522</code> returns the 178-byte prompt below; it has no trailing newline, and its three lines are real bytes.</p>
+<pre><code class="language-text">&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;Reasoning Effort: 75 (range 1-100, the higher the value, the more thorough the reasoning)
+
+&lt;｜User｜&gt;question&lt;｜Assistant｜&gt;&lt;think&gt;
+</code></pre>
+<p>The prefix begins with <code>&lt;｜System｜&gt;</code> even without a system message and ends with two newlines before the next content. In chat mode the same call with <code>reasoning_effort="max"</code> gives no line, as the 71-byte prompt showed. The report's wording differs from the encoder's exact string; <a href="#where-the-sources-differ">Where the sources differ</a> records it, and the code is authoritative for bytes.</p>
+<h3 id="tool-declarations-and-dsml-calls">Tool declarations and DSML calls</h3>
+<p>Tools are defined on a <code>system</code> message in OpenAI-compatible form (<code>{"type": "function", "function": {...}}</code>). When a system message carries tools, the encoder appends two newlines and a fixed instruction block to the system content, starting <code>## Tools</code>, then one JSON schema per line under <code>### Available Tool Schemas</code>, then a final instruction line (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L184-L216">README</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L617-L657"><code>render_tools</code></a>).</p>
+<p>After the model emits a call, the tool call is rendered as a DSML block. V4.1's tag names have a leading space: <code>&lt;｜DSML｜ calls&gt;</code>, <code>&lt;｜DSML｜ invoke name="..."&gt;</code>, <code>&lt;｜DSML｜ parameter name="..." string="true|false"&gt;</code>, and the closing forms <code>&lt;/｜DSML｜ parameter&gt;</code>, <code>&lt;/｜DSML｜ invoke&gt;</code>, <code>&lt;/｜DSML｜ calls&gt;</code>. The space is inside the tag name, after the <code>｜DSML｜</code> token; the closing tag puts the slash first (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L562-L573">code</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L8-L15">README</a>). V4 wrote the same names without the space (<a href="https://arxiv.org/html/2606.19348v1#S5.T4">V4 report, Table 4</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/encoding/README.md#L75-L116">V4-Flash encoding README</a>), and the V4.1 parser rejects them (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L369-L375">test</a>).</p>
+<p>For the two-message exchange of <code>make_tool_call_messages()</code> (user "question"; assistant reasoning "  reason  ", content "summary", one <code>lookup</code> call with arguments <code>{"query":"value","limit":2}</code>), thinking mode at default effort makes the reference encoder at commit <code>1589ebaad349c28fa53ee02584ff0b48c1728522</code> return the prompt below. It is 478 UTF-8 bytes (418 characters), has no trailing newline, and the line breaks are real bytes (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L62-L79"><code>make_tool_call_messages</code></a>).</p>
+<pre><code class="language-text">&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;Reasoning Effort: 75 (range 1-100, the higher the value, the more thorough the reasoning)
+
+&lt;｜User｜&gt;question&lt;｜Assistant｜&gt;&lt;think&gt;  reason  &lt;/think&gt;summary
+
+&lt;｜DSML｜ calls&gt;
+&lt;｜DSML｜ invoke name=&quot;lookup&quot;&gt;
+&lt;｜DSML｜ parameter name=&quot;query&quot; string=&quot;true&quot;&gt;value&lt;/｜DSML｜ parameter&gt;
+&lt;｜DSML｜ parameter name=&quot;limit&quot; string=&quot;false&quot;&gt;2&lt;/｜DSML｜ parameter&gt;
+&lt;/｜DSML｜ invoke&gt;
+&lt;/｜DSML｜ calls&gt;&lt;｜end▁of▁sentence｜&gt;
+</code></pre>
+<p>The reasoning keeps its two leading and two trailing spaces because <code>reasoning_content</code> is copied as given. After <code>summary</code> come two newlines before the call block, and the closing <code>&lt;/｜DSML｜ calls&gt;</code> touches <code>&lt;｜end▁of▁sentence｜&gt;</code> with nothing between. Each parameter uses the type of its value: <code>query</code> is a string, so <code>string="true"</code> and the value is raw text; <code>limit</code> is an integer, so <code>string="false"</code> and the value is JSON, here <code>2</code>. Arrays and objects are JSON on one line with <code>json.dumps</code>' default spaces; strings are written as is, so they need no JSON quoting. Parameters follow the order of the arguments object (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L660-L691"><code>encode_arguments_to_dsml</code></a>).</p>
+<p>Figure 22.2 puts the block beside the result that comes back and compares the V4 tag names with V4.1's.</p>
+<figure class="fig" id="fig-22-2"><div class="fig-plate"><img src="figures/22-2-dsml-round-trip.svg" alt="Figure 22.2. A DSML tool-call round trip drawn from a generated prompt. Panel 1, headed The assistant turn: reasoning, then a call block, shows monospaced prompt lines in a light grey panel: the user text Find the weather in Beijing., the Assistant token, the think token, the reasoning I should call lookup., the closing think token, and the content Let me check. An orange marker shows two newline bytes before the exact call block: &lt;｜DSML｜ calls&gt;, &lt;｜DSML｜ invoke name=&quot;lookup&quot;&gt;, a query parameter with string=&quot;true&quot; and weather in Beijing, a limit parameter with string=&quot;false&quot; and 2, &lt;/｜DSML｜ invoke&gt;, and &lt;/｜DSML｜ calls&gt;&lt;｜end▁of▁sentence｜&gt;. Right-hand notes say each tag name has a leading space, the query value is raw text, the limit value is JSON, arguments keep their order, and EOS follows the block immediately. Panel 2 shows the result turn &lt;｜User｜&gt;&lt;tool_result&gt;{&quot;temperature&quot;: 22, &quot;condition&quot;: &quot;sunny&quot;}&lt;/tool_result&gt;&lt;｜Assistant｜&gt;&lt;think&gt;; a note says several results become one user turn, separated by two newlines and sorted by call order. Panel 3 compares the orange V4 tags &lt;｜DSML｜tool_calls&gt;, &lt;｜DSML｜invoke&gt;, &lt;｜DSML｜parameter&gt; with the blue V4.1 tags &lt;｜DSML｜ calls&gt;, &lt;｜DSML｜ invoke&gt;, &lt;｜DSML｜ parameter&gt;, which have a leading space. A footer says the V4.1 parser rejects the V4 spellings." width="760" height="552" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 22.2.</span> A DSML tool call and result round trip: the assistant's call block, the user-turn result, and the V4 to V4.1 tag change.</figcaption></figure>
+<p>A single assistant turn may hold several tool calls. Each becomes its own <code>&lt;｜DSML｜ invoke&gt;</code> group, joined by one newline inside one <code>&lt;｜DSML｜ calls&gt;</code> block (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L568-L573">templates</a>). The parser reads the block back into tool calls; a test parses and re-encodes with the same preceding user message to reproduce the completion exactly (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L344-L366">test</a>). The README warns that the parser handles well-formed output only; it asserts on missing <code>&lt;/think&gt;</code> or EOS and does not recover malformed text (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L68-L71">README</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L1082-L1126"><code>parse_message_from_completion_text</code></a>).</p>
+<h3 id="tool-results-and-namespaces">Tool results and namespaces</h3>
+<p>Tool results return as user turns. <code>merge_tool_messages()</code> converts a <code>tool</code> message into a user message with a <code>tool_result</code> content block; consecutive results join the same user message, and consecutive user messages merge unless the previous one carries a <code>task</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L320-L366">code</a>). <code>sort_tool_results_by_call_order()</code> reorders tool-result blocks to match the preceding assistant's <code>tool_calls</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L369-L402">code</a>). In the first golden fixture, the result follows the assistant EOS as <code>&lt;｜User｜&gt;&lt;tool_result&gt;{"temperature": 22, "condition": "sunny", "humidity": 45}&lt;/tool_result&gt;</code> and the next assistant turn resumes with <code>&lt;think&gt;</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/tests/test_output_1.txt">fixture</a>). Because that system message declares tools, neither reasoning block was dropped.</p>
+<p>With assistant calls <code>call_a</code> then <code>call_b</code> and tool messages for <code>call_b</code> then <code>call_a</code>, the prompt suffix, with newlines escaped, is <code>&lt;｜User｜&gt;&lt;tool_result&gt;result a&lt;/tool_result&gt;\n\n&lt;tool_result&gt;result b&lt;/tool_result&gt;&lt;｜Assistant｜&gt;&lt;think&gt;</code>. The blocks are reordered and separated by two newlines; after <code>&lt;｜User｜&gt;</code>, a single <code>tool_result</code> has no separator.</p>
+<p>Tools may carry a namespace, as a string or an object with <code>name</code> and optional <code>description</code>. The schema name and DSML invocation use <code>namespace::name</code>, and a namespace description is prepended to the function description with a newline (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L239-L269">README</a>). The code accepts it beside <code>function</code>, inside <code>function</code>, or as a qualified <code>function.name</code>; conflicting or repeated <code>::</code> fails an assertion (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L220-L257">code</a>). The parser returns the bare function name and a separate <code>namespace</code>, so its output passes straight back to <code>encode_messages()</code>; the test round-trips <code>lookup</code>, <code>search::lookup</code> and <code>files::lookup</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L381-L419">test</a>). A schema line contains <code>"name": "search::lookup"</code> and the call contains <code>&lt;｜DSML｜ invoke name="search::lookup"&gt;</code>.</p>
+<h3 id="mid-conversation-system-messages-and-reminders">Mid-conversation system messages and reminders</h3>
+<p>V4.1 adds <code>&lt;｜System｜&gt;</code> token 128799 for system messages anywhere (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L25-L27">README</a>). At index 0 it appears in thinking mode or when the first message is a system message; a later system message gets it too and behaves like a user turn: it triggers a new <code>&lt;｜Assistant｜&gt;</code> header, starts a turn for reasoning dropping, and can carry tools (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L750-L765"><code>render_message</code></a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L698-L718"><code>find_last_user_index</code></a>). In the pinned test <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L289-L307"><code>test_v41_mid_conversation_system_message</code></a>, system "sys", user "q1", assistant reasoning "r1" content "a1", then system "mid sys", at effort 88 give the 250-byte prompt below; it has no trailing newline and the line breaks are real bytes.</p>
+<pre><code class="language-text">&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;Reasoning Effort: 88 (range 1-100, the higher the value, the more thorough the reasoning)
+
+sys&lt;｜User｜&gt;q1&lt;｜Assistant｜&gt;&lt;/think&gt;a1&lt;｜end▁of▁sentence｜&gt;&lt;｜System｜&gt;mid sys&lt;｜Assistant｜&gt;&lt;think&gt;
+</code></pre>
+<p>The earlier reasoning <code>r1</code> is absent because there are no tools and <code>drop_thinking</code> is true; the earlier assistant message is reduced to <code>&lt;/think&gt;a1</code>. The mid-system content <code>mid sys</code> follows the same <code>&lt;｜System｜&gt;</code> token and a new <code>&lt;｜Assistant｜&gt;&lt;think&gt;</code> header.</p>
+<p>The README's special-token table describes <code>&lt;｜System｜&gt;</code> only as a mid-conversation prefix, and its basic-chat template omits it before <code>{system_prompt}</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L118-L150">README</a>); the code and <code>test_v41_leading_system_message_uses_system_token</code> put it before a leading system message too, and golden fixtures 2 and 4 begin <code>&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L275-L286">test</a>). The code settles the bytes.</p>
+<p><code>latest_reminder</code> is a separate role, rendered as <code>&lt;｜latest_reminder｜&gt;</code> 128828 followed directly by its content, with no extra newline (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L132-L140">README</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L795-L796">code</a>). It is context, not a turn: unless the next message is an assistant or latest_reminder message, no <code>&lt;｜Assistant｜&gt;</code> header follows. Fixture 3 begins <code>&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;该助手为DeepSeek，由深度求索公司创造。&lt;｜latest_reminder｜&gt;2026-02-21,星期六,广州,App,中文&lt;｜System｜&gt;CITATION FORMAT: 【{cursor_id}†L{start_line_id}(-L{end_line_id})?】</code> before the tools block; fixture 4 puts a reminder between the system message and the first user message with no separator besides the token itself (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/tests/test_output_3.txt">test_output_3.txt</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/tests/test_output_4.txt">test_output_4.txt</a>).</p>
+<h3 id="images-and-placeholders">Images and placeholders</h3>
+<p>A user or assistant content list may mix text blocks and image blocks (<code>image</code> or <code>image_url</code>; <code>parse_tagged_text</code> turns compact <code>&lt;image&gt;path&lt;/image&gt;</code> text into the same blocks). Each image block becomes a <code>&lt;｜deepseek_image｜&gt;</code> placeholder; text and image parts are joined by two newlines in order (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L73-L103">README</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L506-L532"><code>process_image_messages</code></a>).</p>
+<p>The fifth golden fixture exercises two images, thinking mode and effort max. Its 408-byte prompt has no trailing newline; the line breaks below are real bytes, and the text is <code>test_output_5.txt</code> for <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/tests/test_input_5.json"><code>test_input_5.json</code></a>.</p>
+<pre><code class="language-text">&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;Reasoning Effort: 100 (range 1-100, the higher the value, the more thorough the reasoning)
+
+You are a helpful vision assistant.&lt;｜User｜&gt;请按“第一张、第二张”的顺序回答：第一张图
+
+&lt;｜deepseek_image｜&gt;
+
+和第二张图
+
+&lt;｜deepseek_image｜&gt;
+
+中分别是什么食材？它们通常食用的部位分别是什么？&lt;｜Assistant｜&gt;&lt;think&gt;
+</code></pre>
+<p>Both placeholders are token 129264; the tokenizer gives the prompt 74 tokens, including two image tokens (calculated). <code>media["images"]</code> lists carrots then corn in prompt order; fixture 5 confirms that order; the test covers synthetic images (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L121-L187">test</a>). Tool-result images that arrive out of order are sorted with their <code>tool_result</code> blocks first and only then collected, so the media list follows the final prompt order (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L964-L969">code</a>).</p>
+<p>A placeholder typed into text is not a way to add an image. The encoder rejects it in <code>content</code> and <code>reasoning_content</code> before merging, and in text blocks (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L108-L114">test</a>). Other string-valued tool-result content is not checked but stays ordinary text, not an image token. A genuine placeholder comes only from an image block. After tokenisation, <code>prepare_vl_inputs()</code> replaces each placeholder token with an image span whose tokens all carry <code>image_token_id</code> 129264, with token types marking start, image, newline and end (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/image_processor.py#L140-L176"><code>image_processor.py</code></a>). The span length is <code>n_llm_h × (n_llm_w + 1) + 2</code>, and the config caps an image at 1,024 tokens (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/image_processor.py#L35-L36"><code>num_image_tokens</code></a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L166"><code>config.json</code></a>).</p>
+<h3 id="quick-instruction-tokens">Quick instruction tokens</h3>
+<p>Quick Instruction appends a control token to a message so one prefill can answer an auxiliary question without a second model. V4's report lists action, title, query, authority, domain and read_url, reusing the KV cache so tasks such as search queries, authority and domain can run in parallel (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>). The 1214 encoder maps the <code>task</code> field to six tokens: <code>&lt;｜action｜&gt;</code> 128829, <code>&lt;｜query｜&gt;</code> 128830, <code>&lt;｜authority｜&gt;</code> 128831, <code>&lt;｜domain｜&gt;</code> 128832, <code>&lt;｜title｜&gt;</code> 128836 and <code>&lt;｜read_url｜&gt;</code> 128845 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L44-L53">code</a>). <code>extracted_url</code> is not a V4.1 task control, though <code>tokenizer.json</code> still carries its spelling at ID 128844 as an ordinary added token.</p>
+<p>The rules depend on the task. For <code>query</code>, <code>authority</code>, <code>domain</code> and <code>read_url</code>, the token is appended directly after the message; no assistant header is added. <code>[{"role": "user", "content": "classify me", "task": "query"}]</code> in chat mode therefore encodes to the 65-byte prompt <code>&lt;｜begin▁of▁sentence｜&gt;&lt;｜User｜&gt;classify me&lt;｜query｜&gt;</code>. For <code>action</code>, the encoder adds <code>&lt;｜Assistant｜&gt;</code> and a thinking delimiter before <code>&lt;｜action｜&gt;</code>: <code>&lt;think&gt;</code> in thinking mode, <code>&lt;/think&gt;</code> in chat mode. The fourth golden fixture, in chat mode, ends <code>&lt;｜User｜&gt;世界著名温泉有哪些&lt;｜Assistant｜&gt;&lt;/think&gt;&lt;｜action｜&gt;Search&lt;｜end▁of▁sentence｜&gt;</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/tests/test_output_4.txt">test_output_4.txt</a>). A <code>title</code> task on an assistant message appends <code>&lt;｜title｜&gt;</code> after its EOS; the next assistant message is the generated title and gets no thinking block (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L294-L302">README</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L824-L878">code</a>).</p>
+<p>The README's task table shows <code>&lt;｜Assistant｜&gt;&lt;think&gt;&lt;｜action｜&gt;</code> for action without a mode (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L285-L298">README</a>). The code branches on thinking mode, and the chat-mode golden uses <code>&lt;/think&gt;</code>; the blueprint table gives both forms.</p>
+<h3 id="safe-tokenisation">Safe tokenisation</h3>
+<p>The encoder's second job is to keep literal text literal. A prompt is a <code>_Prompt</code>, a <code>str</code> subclass whose <code>special_spans</code> record ranges for template control tokens and for the eight grounding tokens when the assistant writes them (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L56-L127">code</a>). <code>tokenize_prompt()</code> accepts only an intact <code>_Prompt</code> and a fast tokenizer. It clones the tokenizer without added tokens for ordinary slices, maps each marked span to its added-token ID, and refuses any span the tokenizer does not define (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L143-L187">code</a>). It disables padding and truncation on the clone and leaves the caller's tokenizer untouched (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L584-L596">test</a>).</p>
+<p>For example, the 110-byte prompt for chat mode and user content <code>Explain &lt;think&gt;, ｜DSML｜ and &lt;｜ref｜&gt;.</code> is <code>&lt;｜begin▁of▁sentence｜&gt;&lt;｜User｜&gt;Explain &lt;think&gt;, ｜DSML｜ and &lt;｜ref｜&gt;.&lt;｜Assistant｜&gt;&lt;/think&gt;</code> (86 characters). With <code>tokenizer.json</code> it is 19 tokens: 0, 128803, 65106, 818, 37947, 27594, 223, 28217, 10525, 7398, 28217, 305, 818, 28217, 5044, 28217, 43386, 128804, 128822 (calculated). The literal <code>&lt;think&gt;</code> occupies the ordinary pieces 818, 37947 and 27594 (they include the surrounding space and comma); literal <code>｜DSML｜</code> is four pieces, 28217, 10525, 7398 and 28217; literal <code>&lt;｜ref｜&gt;</code> is five, 818, 28217, 5044, 28217 and 43386. None of the control IDs 128821, 128825 or 129278 occurs, and the test asserts those counts and a decode round trip back to the exact prompt (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L571-L582">test</a>).</p>
+<p>Eight grounding tokens have a different rule: <code>&lt;｜ref｜&gt;</code> 129278 and <code>&lt;｜/ref｜&gt;</code> 129277, <code>&lt;｜box｜&gt;</code> 129276 and <code>&lt;｜/box｜&gt;</code> 129275, <code>&lt;｜point｜&gt;</code> 129274 and <code>&lt;｜/point｜&gt;</code> 129273, <code>&lt;｜polygon｜&gt;</code> 129272 and <code>&lt;｜/polygon｜&gt;</code> 129271. They stay control tokens only in assistant content, reasoning content, and tool-call argument values; the same spellings in user text or tool results are ordinary text (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L57-L66">README</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L110-L127"><code>_assistant_content</code></a>). The test writes <code>&lt;｜ref｜&gt;item&lt;｜/ref｜&gt; &lt;think&gt; ｜DSML｜</code> in user text, assistant content <code>&lt;｜box｜&gt;1,2&lt;｜/box｜&gt;</code>, the same text inside a tool-call argument, and the same text in a tool result. Each of the four box and ref IDs appears once, <code>&lt;think&gt;</code> 128821 appears zero times, and the generated DSML delimiters still use 128825 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L618-L647">test</a>).</p>
+<p>A whole previous prompt pasted into a user message stays literal too: <code>test_previous_prompt_can_be_inspected_as_literal_input</code> gets exactly one BOS (the template's), two User tokens from the two template turns, two Assistant tokens, and no new control tokens from the quoted prompt (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L599-L615">test</a>). A real image placeholder is the exception handled by the encoder: it is generated from an image block, marked special, and kept as ID 129264 in the token stream, while the same spelling in text is rejected before tokenisation (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L650-L677">test</a>).</p>
+<p>The reason is visible in <code>tokenizer.json</code>. The spelling <code>&lt;think&gt;</code> is an added token with ID 128821, and many structural spellings including <code>&lt;｜User｜&gt;</code>, <code>&lt;｜Assistant｜&gt;</code> and <code>｜DSML｜</code> are added tokens marked <code>special: false</code>; calling the tokenizer on the finished string matches those spellings wherever they occur (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer.json"><code>tokenizer.json</code></a>). The spans, not the tokenizer's flags, decide which occurrences are structure. The README therefore says not to convert the <code>_Prompt</code> to a plain <code>str</code>, serialise it, or call <code>tokenizer.encode()</code> before inference; the text and multimodal paths use it directly or via the image processor (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L57-L66">README</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/generate.py#L158-L162"><code>generate.py</code> text path</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/image_processor.py#L152-L157">image processor</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/generate.py#L97-L115"><code>generate.py</code> multimodal path</a>).</p>
+<h3 id="parsing-a-reply-back">Parsing a reply back</h3>
+<p>The reverse path turns a completion into the message dictionary appended to history. <code>parse_message_from_completion_text(text, thinking_mode)</code> returns role <code>assistant</code>, <code>reasoning_content</code>, <code>content</code> and <code>tool_calls</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L1082-L1126">code</a>). In thinking mode it reads up to <code>&lt;/think&gt;</code> as reasoning; in chat mode it treats everything before the end as content. It then reads content up to EOS or the <code>\n\n&lt;｜DSML｜ calls</code> block, parses the calls, and requires EOS after them. The README says it handles well-formed output only and does not recover malformed output (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L68-L71">README</a>). The round-trip test parses its tool-call output, checks reasoning, content, call name and arguments, then re-encodes the parsed message with the original user turn as context to obtain the same string (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L344-L366">test</a>).</p>
+<p>A V4-spelled tool call fails the parser: the test replaces the spaced tags with V4's unspaced forms and expects an assertion (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L369-L375">test</a>). For post-training, this parser is the door back from sampled tokens to messages: rollouts are parsed into messages and stored for the next update.</p>
+<p>Figure 22.3 gathers the choices into one map: reading mode, effort, reasoning retention, tools, images and quick tasks.</p>
+<figure class="fig" id="fig-22-3"><div class="fig-plate"><img src="figures/22-3-decision-map.svg" alt="Figure 22.3. Decision map for the 1214 reference encoder, not to scale. A grey start box, messages plus thinking_mode, forks into a blue thinking branch and an orange chat branch. In thinking mode the encoder writes BOS, always begins with the System token, adds the effort line once at index 0, and maps low, high, max or an integer in 1 to 100 to a budget. It keeps all reasoning if any tools are declared or drop_thinking is false; otherwise it drops reasoning before the last user-starting turn, where a mid-conversation system starts a turn and a tool-result-only user message does not. The header is Assistant then think; earlier turns use closing think. In chat mode there is no effort line and max is ignored, System appears only when message 0 is a system message, reasoning is never rendered, and the header is Assistant then closing think. BOS starts and EOS ends assistant turns in both modes. A lower panel, headed Both modes: content rules, lists three rules. Tools: declared on a system message, the schema block follows two newlines; calls use the spaced DSML tags; string true is raw text and string false is JSON; results are user-turn tool_result blocks sorted by call order, and namespaces use ns::name. Images: each image block becomes the deepseek_image placeholder, parts are joined by two newlines, media follow prompt order, a typed placeholder is rejected, and prepare_vl_inputs expands the placeholder to an image span with ID 129264. Quick tasks: action adds Assistant then think in thinking mode or closing think in chat mode before the action token; query, authority, domain and read_url append directly; title follows EOS." width="760" height="704" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 22.3.</span> A decision map for mode, effort, reasoning retention, tools, images and quick tasks in the 1214 reference encoder.</figcaption></figure>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers the prompt format of DeepSeek-V4.1-Flash-1214: the token IDs, the settings that fix them, the encoding steps, the templates and the differences between the released sources. The reference is <code>encoding/encoding.py</code> at commit <code>1589ebaad349c28fa53ee02584ff0b48c1728522</code> in the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a>, with its README, tests, five golden pairs, <code>tokenizer.json</code>, <code>config.json</code> and <code>chat_template.jinja</code>.</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<p>The model and tokeniser files fix the outer tokens.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>bos_token_id</code></td>
+<td data-label="Value">0</td>
+<td data-label="What it sets">Sequence start; the encoder adds it once because <code>add_bos_token</code> is false</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>eos_token_id</code></td>
+<td data-label="Value">1</td>
+<td data-label="What it sets">End of each assistant turn; also the tokenizer's pad spelling</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>pad_token_id</code></td>
+<td data-label="Value">2</td>
+<td data-label="What it sets">ID of <code>&lt;｜▁pad▁｜&gt;</code> in <code>tokenizer.json</code>; never written into prompts</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>image_token_id</code></td>
+<td data-label="Value">129264</td>
+<td data-label="What it sets"><code>&lt;｜deepseek_image｜&gt;</code> and every token of an expanded image span</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>text_config.vocab_size</code></td>
+<td data-label="Value">129280</td>
+<td data-label="What it sets">Rows in the token embedding</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>vision_config.max_image_tokens</code></td>
+<td data-label="Value">1024</td>
+<td data-label="What it sets">Most tokens one image may occupy after expansion</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>In the code, from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L8-L24"><code>config.json</code></a> and its vision block. The vocabulary count is calculated from <code>tokenizer.json</code>: 128,000 base entries plus 1,283 added entries, less 3 overlaps at IDs 0 to 2, gives 129,280. <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer_config.json#L1-L34"><code>tokenizer_config.json</code></a> sets <code>add_bos_token</code> and <code>add_eos_token</code> to false, <code>model_max_length</code> to 1048576, and names <code>&lt;｜end▁of▁sentence｜&gt;</code> as <code>pad_token</code>; the encoder adds BOS and EOS itself, pads nothing, and <code>tokenize_prompt</code> disables padding and truncation on its cloned backend.</em></p>
+<h3 id="special-tokens-and-roles">Special tokens and roles</h3>
+<p>These are the control spellings the encoder can mark, with their IDs in <code>tokenizer.json</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Token</th>
+<th scope="col">ID</th>
+<th scope="col">What the encoder does with it</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Token"><code>&lt;｜begin▁of▁sentence｜&gt;</code></td>
+<td data-label="ID">0</td>
+<td data-label="What the encoder does with it">Starts every prompt once; BOS</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜end▁of▁sentence｜&gt;</code></td>
+<td data-label="ID">1</td>
+<td data-label="What the encoder does with it">Ends each assistant turn; <code>wo_eos</code> suppresses it</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜System｜&gt;</code></td>
+<td data-label="ID">128799</td>
+<td data-label="What the encoder does with it">Leads index 0 in thinking mode or before a leading system message; prefixes later system messages</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜User｜&gt;</code></td>
+<td data-label="ID">128803</td>
+<td data-label="What the encoder does with it">Starts each user turn, including merged tool-result turns</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜Assistant｜&gt;</code></td>
+<td data-label="ID">128804</td>
+<td data-label="What the encoder does with it">Starts each assistant turn and the generation header after user or mid-system messages</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;think&gt;</code></td>
+<td data-label="ID">128821</td>
+<td data-label="What the encoder does with it">Opens the reasoning slot after a thinking-mode generation header</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;/think&gt;</code></td>
+<td data-label="ID">128822</td>
+<td data-label="What the encoder does with it">Closes the reasoning slot; chat mode writes it immediately after the header, and earlier turns get it too</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>｜DSML｜</code></td>
+<td data-label="ID">128825</td>
+<td data-label="What the encoder does with it">Starts tool-call markup; V4.1 tag names append a leading space, as in <code>calls</code>, <code>invoke</code>, <code>parameter</code></td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜latest_reminder｜&gt;</code></td>
+<td data-label="ID">128828</td>
+<td data-label="What the encoder does with it">Prefixes a <code>latest_reminder</code> message's content</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜action｜&gt;</code>, <code>&lt;｜query｜&gt;</code>, <code>&lt;｜authority｜&gt;</code>, <code>&lt;｜domain｜&gt;</code></td>
+<td data-label="ID">128829 to 128832</td>
+<td data-label="What the encoder does with it">Quick-instruction tokens for those four <code>task</code> values</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜title｜&gt;</code>, <code>&lt;｜read_url｜&gt;</code></td>
+<td data-label="ID">128836, 128845</td>
+<td data-label="What the encoder does with it">Quick-instruction tokens for those two <code>task</code> values</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜deepseek_image｜&gt;</code></td>
+<td data-label="ID">129264</td>
+<td data-label="What the encoder does with it">One per image content block; also <code>image_token_id</code> and the expanded image span</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Token"><code>&lt;｜/polygon｜&gt;</code> to <code>&lt;｜ref｜&gt;</code></td>
+<td data-label="ID">129271 to 129278</td>
+<td data-label="What the encoder does with it">Eight grounding markers, control only in assistant content, reasoning and tool arguments</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>In the code: constants in <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L31-L52"><code>encoding.py</code></a> and ID matches in <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer.json"><code>tokenizer.json</code></a>. The eight grounding tokens are marked <code>special: true</code>; many role and task tokens are not. <code>tokenize_prompt</code> uses the added-token table for both.</em></p>
+<p>The accepted roles are <code>system</code>, <code>user</code>, <code>assistant</code>, <code>tool</code> and <code>latest_reminder</code>; a <code>tool</code> message must pass through <code>merge_tool_messages()</code>, and any other role raises <code>NotImplementedError</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L132-L140">README</a>).</p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> in the code, from <code>encode_messages</code>, <code>merge_tool_messages</code>, <code>sort_tool_results_by_call_order</code>, <code>process_image_messages</code>, <code>_encode_messages_text</code>, <code>_drop_thinking_messages</code> and <code>render_message</code> in <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py"><code>encoding.py</code></a>. The tokenisation step is in <code>tokenize_prompt</code>.</p>
+<ol>
+<li><strong>Validate image spellings.</strong> Reject <code>&lt;｜deepseek_image｜&gt;</code> in any content or reasoning string before merging, and in text blocks while processing images.</li>
+<li><strong>Merge tool and user messages.</strong> Turn each <code>tool</code> message into a <code>user</code> message with a <code>tool_result</code> block, merging it into a directly preceding user message when one exists; merge consecutive user messages unless the previous one has a <code>task</code>.</li>
+<li><strong>Sort tool results.</strong> Reorder <code>tool_result</code> blocks inside each user message to match the IDs and order of the assistant's preceding <code>tool_calls</code>; leave the positions of other blocks unchanged.</li>
+<li><strong>Replace images and collect media.</strong> Replace each image block with a text block holding <code>&lt;｜deepseek_image｜&gt;</code>, recurse into list-valued tool-result content, join text blocks of a message with two newlines, and append image records in final prompt order.</li>
+<li><strong>Drop earlier reasoning if required.</strong> In thinking mode with <code>drop_thinking</code> true and no <code>tools</code> anywhere, copy the messages and remove <code>reasoning_content</code> from assistant messages before the last user-starting turn.</li>
+<li><strong>Render the turns.</strong> Start with BOS; at index 0 write <code>&lt;｜System｜&gt;</code> when thinking mode or a leading system message requires it, and the effort line in thinking mode; then render each role, joining content blocks with two newlines and inserting tool blocks and generation headers.</li>
+<li><strong>Mark control spans.</strong> Build the result as a <code>_Prompt</code>, wrapping generated control tokens and assistant grounding tokens in spans; plain input text stays unmarked.</li>
+<li><strong>Tokenise without flattening.</strong> Pass the intact <code>_Prompt</code> to <code>tokenize_prompt</code>, encode plain slices with a clone that has no added tokens, and emit each marked span as its single added-token ID.</li>
+</ol>
+<p>The same steps as formulas, with <code>·</code> for concatenation, <code>\n</code> for one newline and <code>…</code> for repetition; <code>header</code> is the mode's <code>&lt;｜Assistant｜&gt;</code> plus <code>&lt;think&gt;</code> or <code>&lt;/think&gt;</code>, and <code>EOS</code> is <code>&lt;｜end▁of▁sentence｜&gt;</code>:</p>
+<pre><code class="language-text">Effort: low 50 · high 75 (default) · max 100 · integer b in [1, 100]
+effort line = &quot;Reasoning Effort: &quot; · b · &quot; (range 1-100, &quot; · &quot;the higher the value, &quot;
+              · &quot;the more thorough the reasoning)&quot; · &quot;\n\n&quot;       thinking, index 0 only
+
+Chat turn:     &lt;｜User｜&gt; · text · &lt;｜Assistant｜&gt; · &lt;/think&gt; · content · EOS
+Thinking turn: &lt;｜User｜&gt; · text · &lt;｜Assistant｜&gt; · &lt;think&gt; · reasoning · &lt;/think&gt; · content · EOS
+
+System turn:   &lt;｜System｜&gt; · content · [ &quot;\n\n&quot; · tools_block ] · [ &quot;\n\n&quot; · response_format ]
+Tool result:   &lt;｜User｜&gt; · &lt;tool_result&gt; · result · &lt;/tool_result&gt; · [ &quot;\n\n&quot; · more ] · header
+
+Call block:    content · &quot;\n\n&quot; · &lt;｜DSML｜ calls&gt; · &quot;\n&quot; · invoke_1 · &quot;\n&quot; · …
+               · &quot;\n&quot; · &lt;/｜DSML｜ calls&gt; · EOS
+Invoke:        &lt;｜DSML｜ invoke name=&quot;NAME&quot;&gt; · &quot;\n&quot; · param_1 · &quot;\n&quot; · … · &quot;&lt;/｜DSML｜ invoke&gt;&quot;
+String value:  &lt;｜DSML｜ parameter name=&quot;K&quot; string=&quot;true&quot;&gt;V&lt;/｜DSML｜ parameter&gt;      V is raw text
+Other value:   &lt;｜DSML｜ parameter name=&quot;K&quot; string=&quot;false&quot;&gt;V&lt;/｜DSML｜ parameter&gt;     V is JSON
+
+Image part:    text · &quot;\n\n&quot; · &lt;｜deepseek_image｜&gt; · &quot;\n\n&quot; · text             one token 129264
+Image span:    n_llm_h × (n_llm_w + 1) + 2 tokens, all ID 129264, after prepare_vl_inputs
+
+Drop reasoning (thinking, no tools, drop_thinking = true): all assistant reasoning before
+the last user-starting turn is removed; a mid-system message starts a turn, a tool-result-only
+user turn does not. Any tools present, or drop_thinking = false: every reasoning block stays.
+</code></pre>
+<p>The block summarises <code>render_message</code> and its preprocessors; it omits tool-schema JSON serialisation and the mid-system reset of the last-user index.</p>
+<h3 id="effort-dsml-and-quick-tasks">Effort, DSML and quick tasks</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Effort argument</th>
+<th scope="col">Budget in the prompt</th>
+<th scope="col">Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Effort argument"><code>"low"</code></td>
+<td data-label="Budget in the prompt">50</td>
+<td data-label="Note">Public API tier</td>
+</tr>
+<tr>
+<td data-label="Effort argument"><code>"high"</code> or <code>None</code></td>
+<td data-label="Budget in the prompt">75</td>
+<td data-label="Note">Default when effort is unset</td>
+</tr>
+<tr>
+<td data-label="Effort argument"><code>"max"</code></td>
+<td data-label="Budget in the prompt">100</td>
+<td data-label="Note">Public API tier</td>
+</tr>
+<tr>
+<td data-label="Effort argument">Integer 1 to 100</td>
+<td data-label="Budget in the prompt">The integer</td>
+<td data-label="Note">Intermediate values are accepted</td>
+</tr>
+<tr>
+<td data-label="Effort argument">Any other value</td>
+<td data-label="Budget in the prompt">None</td>
+<td data-label="Note">The encoder raises an assertion; <code>"medium"</code> and <code>"xhigh"</code> are rejected</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>In the code and tests, from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L579-L610"><code>render_reasoning_effort</code></a> and <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L193-L268"><code>test_encoding.py</code></a>; tiers reported in <a href="https://arxiv.org/html/2609.19969v1#S5.T2">Table 2 of the V4.1 report</a>.</em></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Element</th>
+<th scope="col">V4.1 spelling</th>
+<th scope="col">V4 spelling</th>
+<th scope="col">Difference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Element">Calls block</td>
+<td data-label="V4.1 spelling"><code>&lt;｜DSML｜ calls&gt;</code></td>
+<td data-label="V4 spelling"><code>&lt;｜DSML｜tool_calls&gt;</code></td>
+<td data-label="Difference">Leading space added</td>
+</tr>
+<tr>
+<td data-label="Element">Invoke</td>
+<td data-label="V4.1 spelling"><code>&lt;｜DSML｜ invoke name="…"&gt;</code></td>
+<td data-label="V4 spelling"><code>&lt;｜DSML｜invoke name="…"&gt;</code></td>
+<td data-label="Difference">Leading space added</td>
+</tr>
+<tr>
+<td data-label="Element">Parameter open</td>
+<td data-label="V4.1 spelling"><code>&lt;｜DSML｜ parameter name="…" string="…"&gt;</code></td>
+<td data-label="V4 spelling"><code>&lt;｜DSML｜parameter name="…" string="…"&gt;</code></td>
+<td data-label="Difference">Leading space added</td>
+</tr>
+<tr>
+<td data-label="Element">Parameter close</td>
+<td data-label="V4.1 spelling"><code>&lt;/｜DSML｜ parameter&gt;</code></td>
+<td data-label="V4 spelling"><code>&lt;/｜DSML｜parameter&gt;</code></td>
+<td data-label="Difference">Leading space added</td>
+</tr>
+<tr>
+<td data-label="Element">Invoke close</td>
+<td data-label="V4.1 spelling"><code>&lt;/｜DSML｜ invoke&gt;</code></td>
+<td data-label="V4 spelling"><code>&lt;/｜DSML｜invoke&gt;</code></td>
+<td data-label="Difference">Leading space added</td>
+</tr>
+<tr>
+<td data-label="Element">Calls close</td>
+<td data-label="V4.1 spelling"><code>&lt;/｜DSML｜ calls&gt;</code></td>
+<td data-label="V4 spelling"><code>&lt;/｜DSML｜tool_calls&gt;</code></td>
+<td data-label="Difference">Leading space added</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>In the code and tests; V4 spellings from <a href="https://arxiv.org/html/2606.19348v1#S5.T4">V4 report, Table 4</a> and <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/encoding/README.md#L75-L116">V4-Flash encoding README</a>. The V4.1 parser rejects the V4 forms.</em></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"><code>task</code> value</th>
+<th scope="col">Token</th>
+<th scope="col">What the encoder writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="task value"><code>action</code></td>
+<td data-label="Token"><code>&lt;｜action｜&gt;</code></td>
+<td data-label="What the encoder writes"><code>&lt;｜Assistant｜&gt;</code> then <code>&lt;think&gt;</code> (thinking) or <code>&lt;/think&gt;</code> (chat), then the token; no separate turn</td>
+</tr>
+<tr>
+<td data-label="task value"><code>query</code></td>
+<td data-label="Token"><code>&lt;｜query｜&gt;</code></td>
+<td data-label="What the encoder writes">Token directly after the message content</td>
+</tr>
+<tr>
+<td data-label="task value"><code>authority</code></td>
+<td data-label="Token"><code>&lt;｜authority｜&gt;</code></td>
+<td data-label="What the encoder writes">Token directly after the message content</td>
+</tr>
+<tr>
+<td data-label="task value"><code>domain</code></td>
+<td data-label="Token"><code>&lt;｜domain｜&gt;</code></td>
+<td data-label="What the encoder writes">Token directly after the message content</td>
+</tr>
+<tr>
+<td data-label="task value"><code>read_url</code></td>
+<td data-label="Token"><code>&lt;｜read_url｜&gt;</code></td>
+<td data-label="What the encoder writes">Token directly after the message content</td>
+</tr>
+<tr>
+<td data-label="task value"><code>title</code></td>
+<td data-label="Token"><code>&lt;｜title｜&gt;</code></td>
+<td data-label="What the encoder writes">Token immediately after the assistant's EOS; the next assistant message is the title output</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>In the code, from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L44-L53"><code>DS_TASK_SP_TOKENS</code></a> and the transition branches in <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L848-L878"><code>render_message</code></a>. Any other <code>task</code> raises an assertion; V4's <code>extracted_url</code> is not in the V4.1 table.</em></p>
+<h3 id="where-the-sources-differ">Where the sources differ</h3>
+<p>The model card makes the rule explicit: <code>encoding</code> is authoritative in any discrepancy with <code>chat_template.jinja</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L65-L69">model README</a>). The table lists the differences this chapter found; the chapter follows the encoder, tests and goldens.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source says</th>
+<th scope="col">What the code, tests or goldens show</th>
+<th scope="col">Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source says">README calls <code>&lt;｜System｜&gt;</code> a mid-conversation prefix and its basic-chat template puts <code>{system_prompt}</code> directly after BOS</td>
+<td data-label="What the code, tests or goldens show">Index 0 gets <code>&lt;｜System｜&gt;</code> when thinking mode is on or the first message is a system message; both leading-system goldens begin <code>&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;</code></td>
+<td data-label="Where"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L118-L150">README</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L750-L765">code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L275-L286">test</a></td>
+</tr>
+<tr>
+<td data-label="Source says">README's action row shows <code>&lt;｜Assistant｜&gt;&lt;think&gt;&lt;｜action｜&gt;</code></td>
+<td data-label="What the code, tests or goldens show">The code writes <code>&lt;/think&gt;</code> in chat mode; the chat-mode fourth golden ends <code>&lt;｜Assistant｜&gt;&lt;/think&gt;&lt;｜action｜&gt;Search…</code></td>
+<td data-label="Where"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L285-L298">README</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L862-L865">code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/tests/test_output_4.txt">fixture</a></td>
+</tr>
+<tr>
+<td data-label="Source says">README and encoder print <code>Reasoning Effort: 75 (range 1-100, the higher the value, the more thorough the reasoning)</code></td>
+<td data-label="What the code, tests or goldens show">The V4.1 report prints <code>Reasoning Effort: {effort} (range 1--100; higher values request more thorough reasoning)</code> as a description of the instruction</td>
+<td data-label="Where"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L271-L277">README</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L579-L582">code</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">report</a></td>
+</tr>
+<tr>
+<td data-label="Source says"><code>config.json</code> gives <code>pad_token_id</code> 2; <code>tokenizer.json</code> has <code>&lt;｜▁pad▁｜&gt;</code> at ID 2</td>
+<td data-label="What the code, tests or goldens show"><code>tokenizer_config.json</code> names <code>&lt;｜end▁of▁sentence｜&gt;</code> (ID 1) as <code>pad_token</code>; the prompt encoder never writes a pad token</td>
+<td data-label="Where"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L8-L11">config</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer_config.json#L23-L30">tokenizer_config</a></td>
+</tr>
+<tr>
+<td data-label="Source says"><code>chat_template.jinja</code> accepts <code>none</code>, <code>minimal</code>, <code>medium</code> and <code>xhigh</code> efforts, attaches top-level tools to a system message, and requires tool-call arguments to be dicts</td>
+<td data-label="What the code, tests or goldens show"><code>encoding.py</code> accepts only <code>low</code>, <code>high</code>, <code>max</code> or integers 1 to 100, reads tools only from a system message, and tolerates JSON-string arguments</td>
+<td data-label="Where"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/chat_template.jinja#L10-L34">template</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L248-L268">test</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L669-L680">code</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: in the code, tests and fixtures; the encoder is authoritative (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L65-L69">model README</a>).</em></p>
+<h3 id="changed-since-v4">Changed since V4</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">V4</th>
+<th scope="col">V4.1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">DSML tag names</td>
+<td data-label="V4"><code>&lt;｜DSML｜tool_calls&gt;</code>, <code>&lt;｜DSML｜invoke&gt;</code>, <code>&lt;｜DSML｜parameter&gt;</code>, without a leading space</td>
+<td data-label="V4.1"><code>&lt;｜DSML｜ calls&gt;</code>, <code>&lt;｜DSML｜ invoke&gt;</code>, <code>&lt;｜DSML｜ parameter&gt;</code>, with a leading space; the V4 spelling is rejected</td>
+</tr>
+<tr>
+<td data-label="">Reasoning effort</td>
+<td data-label="V4">Three named modes, Non-think, Think High and Think Max; Think Max prepends a long instruction beginning "Reasoning Effort: Absolute maximum with no shortcuts permitted." (<code>max</code> also had a prefix in the V4 encoder)</td>
+<td data-label="V4.1">One numeric budget from 1 to 100 in the effort line; low, high and max map to 50, 75 and 100; unset is 75; intermediate values interpolate</td>
+</tr>
+<tr>
+<td data-label="">System token</td>
+<td data-label="V4">No <code>&lt;｜System｜&gt;</code> token; the V4 quick start puts the system prompt straight after BOS</td>
+<td data-label="V4.1"><code>&lt;｜System｜&gt;</code> 128799 precedes a leading system message and the effort line in thinking mode, and introduces mid-conversation system messages</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: reported, in the code and in the tests. V4 details from <a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a> and its <a href="https://arxiv.org/html/2606.19348v1#S5.T2">Table 2</a>, <a href="https://arxiv.org/html/2606.19348v1#S5.T3">Table 3</a>, <a href="https://arxiv.org/html/2606.19348v1#S5.T4">Table 4</a>, the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/encoding/README.md#L17-L18">V4-Flash encoding README</a> and <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/encoding/encoding_dsv4.py#L17-L26">V4 encoder</a>; V4.1 details from <a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a> and the 1214 tests.</em></p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Rebuild DeepSeek's second golden prompt, from <code>test_input_2.json</code> to <code>test_output_2.txt</code>, in chat mode. You need:</p>
+<ul>
+<li>The five messages, in order: system "You are a helpful assistant."; user "Hello"; assistant with reasoning "The user said hello, I should greet back." and content "Hi there! How can I help you?"; user "What is the capital of France?"; assistant with reasoning "The user asks about the capital of France. It is Paris." and content "The capital of France is Paris." (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/tests/test_input_2.json">input</a>).</li>
+<li>The golden harness encodes the case with <code>thinking_mode="chat"</code> and compares the result to the checked-in text without normalising whitespace (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L496-L508">test</a>).</li>
+<li>In chat mode there is no effort line, reasoning fields are not rendered, and every user turn is followed by <code>&lt;｜Assistant｜&gt;&lt;/think&gt;</code>.</li>
+<li>A system message at index 0 gets <code>&lt;｜System｜&gt;</code> before its content even in chat mode; BOS is prepended once, and every assistant turn ends with EOS (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L275-L286">test</a>).</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">Message</th>
+<th scope="col">Text appended to the prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Step">1</td>
+<td data-label="Message">start</td>
+<td data-label="Text appended to the prompt"><code>&lt;｜begin▁of▁sentence｜&gt;</code></td>
+</tr>
+<tr>
+<td data-label="Step">2</td>
+<td data-label="Message">system</td>
+<td data-label="Text appended to the prompt"><code>&lt;｜System｜&gt;You are a helpful assistant.</code></td>
+</tr>
+<tr>
+<td data-label="Step">3</td>
+<td data-label="Message">user 1</td>
+<td data-label="Text appended to the prompt"><code>&lt;｜User｜&gt;Hello</code></td>
+</tr>
+<tr>
+<td data-label="Step">4</td>
+<td data-label="Message">after user 1</td>
+<td data-label="Text appended to the prompt"><code>&lt;｜Assistant｜&gt;&lt;/think&gt;</code></td>
+</tr>
+<tr>
+<td data-label="Step">5</td>
+<td data-label="Message">assistant 1</td>
+<td data-label="Text appended to the prompt"><code>Hi there! How can I help you?&lt;｜end▁of▁sentence｜&gt;</code></td>
+</tr>
+<tr>
+<td data-label="Step">6</td>
+<td data-label="Message">user 2</td>
+<td data-label="Text appended to the prompt"><code>&lt;｜User｜&gt;What is the capital of France?</code></td>
+</tr>
+<tr>
+<td data-label="Step">7</td>
+<td data-label="Message">after user 2</td>
+<td data-label="Text appended to the prompt"><code>&lt;｜Assistant｜&gt;&lt;/think&gt;</code></td>
+</tr>
+<tr>
+<td data-label="Step">8</td>
+<td data-label="Message">assistant 2</td>
+<td data-label="Text appended to the prompt"><code>The capital of France is Paris.&lt;｜end▁of▁sentence｜&gt;</code></td>
+</tr>
+<tr>
+<td data-label="Step"><strong>All 8</strong></td>
+<td data-label="Message"><strong>concatenated</strong></td>
+<td data-label="Text appended to the prompt"><strong>the 294-byte prompt below</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: in the code, from <code>test_input_2.json</code>, <code>test_output_2.txt</code> and the chat-mode branch of <code>render_message</code>. Bytes: calculated from the UTF-8 encoding.</em></p>
+<p>Concatenating the eight rows gives the golden prompt. The reference encoder at commit <code>1589ebaad349c28fa53ee02584ff0b48c1728522</code> returns it exactly for <code>test_input_2.json</code> in chat mode; the file is 294 bytes (250 characters), has no trailing newline, and its single line is the whole prompt.</p>
+<pre><code class="language-text">&lt;｜begin▁of▁sentence｜&gt;&lt;｜System｜&gt;You are a helpful assistant.&lt;｜User｜&gt;Hello&lt;｜Assistant｜&gt;&lt;/think&gt;Hi there! How can I help you?&lt;｜end▁of▁sentence｜&gt;&lt;｜User｜&gt;What is the capital of France?&lt;｜Assistant｜&gt;&lt;/think&gt;The capital of France is Paris.&lt;｜end▁of▁sentence｜&gt;
+</code></pre>
+<p>The test asserts equality itself: one changed byte makes it fail (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L503-L508">test</a>). The tokenizer gives the prompt 40 tokens from <code>tokenizer.json</code>: BOS one, <code>&lt;｜System｜&gt;</code> one, <code>&lt;｜User｜&gt;</code> two, <code>&lt;｜Assistant｜&gt;</code> two, <code>&lt;/think&gt;</code> two, EOS two, and 30 ordinary text tokens (calculated). The SHA-256 of the 294 bytes is <code>9fa162587b73ab9b315be5c88d433f9e0e681b4b36926952f289099ed9bc1dab</code>; all five golden files match their checked-in outputs in the <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/scripts/verify_encoding.py">verification script</a>, at 2,476, 294, 2,481, 574 and 408 bytes. The 47-test suite passes under pinned Python 3.12.14 in UTF-8 mode with pytest 9.2.0 and tokenizers 0.22.1; tokenizers 1.0.0 lacks methods the encoder calls, and cp1252 cannot read the Chinese fixtures.</p>
+<p><strong>A second check.</strong> Answer four questions with the same encoder and tokenizer, then check the control IDs from <code>tokenizer.json</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Question</th>
+<th scope="col">Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Question">Thinking mode, <code>[{"role": "user", "content": "question"}]</code>, effort unset</td>
+<td data-label="Answer">Budget 75; the 178-byte prompt above, ending <code>&lt;｜Assistant｜&gt;&lt;think&gt;</code></td>
+</tr>
+<tr>
+<td data-label="Question">Chat mode, <code>[{"role": "user", "content": "hello"}]</code>, <code>reasoning_effort="max"</code></td>
+<td data-label="Answer">No effort line and no <code>&lt;｜System｜&gt;</code>; 71 bytes: <code>&lt;｜begin▁of▁sentence｜&gt;&lt;｜User｜&gt;hello&lt;｜Assistant｜&gt;&lt;/think&gt;</code></td>
+</tr>
+<tr>
+<td data-label="Question">In the tool-call prompt above, which parameter is <code>string="true"</code> and which <code>string="false"</code>?</td>
+<td data-label="Answer"><code>query</code> is <code>string="true"</code> with raw value <code>value</code>; <code>limit</code> is <code>string="false"</code> with JSON value <code>2</code></td>
+</tr>
+<tr>
+<td data-label="Question">Control IDs in that prompt</td>
+<td data-label="Answer">BOS 0, EOS 1, System 128799, User 128803, Assistant 128804, think 128821, <code>/think</code> 128822, DSML 128825; no image ID (text-only)</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the literal-text check, encoding <code>[{"role": "user", "content": "Explain &lt;think&gt;, ｜DSML｜ and &lt;｜ref｜&gt;."}]</code> in chat mode gives the 110-byte prompt quoted in <a href="#safe-tokenisation">Safe tokenisation</a>. <code>tokenize_prompt</code> returns 19 tokens; the literal <code>&lt;think&gt;</code>, <code>｜DSML｜</code> and <code>&lt;｜ref｜&gt;</code> occupy the ordinary pieces listed there, none of the control IDs 128821, 128825 or 129278 appears, and decoding the IDs returns the prompt exactly (calculated from <code>tokenizer.json</code>).</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>The production prompt policy.</strong> The released files define the encoder, not the prompts the DeepSeek API sends. The model card calls the Jinja template a reference only and the encoder authoritative, but it does not publish the public API's system prompts, reminder text, tool schemas, default effort or preprocessing (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L65-L69">model README</a>).</li>
+<li><strong>The effort levels used in training.</strong> V4.1 §5.1.4 samples <em>M_b</em> responses at each level in a set ℬ for each prompt, but it does not list ℬ, the number of samples, the constants in the exponential length penalty, or how broad the set was for the 1214 update (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>).</li>
+<li><strong>What the 1214 update trained on.</strong> The 1214 repository has no technical report. Its model card describes benchmark changes and says parallel tool calling shortened round trips, but not whether post-training used this exact encoder, which fields or quick tasks appeared in its data, or which September or December rendering it used (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L41-L57">model README</a>). The format is the released inference contract, not a published account of its training distribution.</li>
+<li><strong>How production keeps the format in step.</strong> The model card points production users to <code>deepseek-recipe</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L69">model README</a>); no code in the 1214 repository shows the server that uses it. <code>chat_template.jinja</code> is a reference port and already differs on effort aliases and tool attachment.</li>
+<li><strong>The undocumented switches.</strong> <code>encoding.py</code> reads <code>context</code>, <code>add_default_bos_token</code>, <code>wo_eos</code> and <code>response_format</code>, and keeps <code>direct_search_results</code> in its reasoning-drop path, but the README does not describe them (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L885-L903">code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L764-L765">response format</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L833-L844"><code>wo_eos</code></a>).</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>The encoder fixes the prompt and the parser reads the reply. <a href="ch23.html">Chapter 23</a> turns to how the post-trained model learns which replies are better, from supervised examples to rewards and GRPO. Every rollout there begins and ends in the format shown in this chapter.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §5.1.4, §5.3.2, §5.3.3, Table 2</td>
+<td data-label="Used for">Scalar effort, tiers and measured results</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §5.1.1, Tables 2 to 5</td>
+<td data-label="Used for">V4 reasoning modes, tool schema, interleaved thinking and quick tokens</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
+<td data-label="Used for">Encoder, tests, golden pairs, token IDs, config and image expansion</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">DeepSeek-V4-Flash</a></td>
+<td data-label="Used for">V4 encoding README and code for the changed-since comparison</td>
+<td data-label="Key"><code>deepseek2026v4flash</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/deepseek-recipe">deepseek-recipe</a></td>
+<td data-label="Used for">Production prompt-format toolkit named by the model card</td>
+<td data-label="Key"><code>deepseek2026recipe</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch21.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 21 · The pre-training run</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch23.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 23 · Learning from rewards</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

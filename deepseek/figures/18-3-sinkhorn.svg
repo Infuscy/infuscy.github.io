@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 18.3. Sinkhorn balancing of a small update</title>
+<desc id="d">A small update for six tokens and four features, before and after Sinkhorn balancing. Before, the row of the common token 'the' has a root mean square of 5.48, and that of the rare token 'zebra' 0.031. The row of 'aardvark', a token not seen for many steps, is shorter than 10⁻³ of the average row and is masked to zero. After 11 divisions, by rows and columns in turn, and scaling by √4 = 2, every other row, and every column over the five rows left, has a root mean square of 1.00.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="370.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker></defs>
+<text x="90" y="32" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Before: the momentum update</text>
+<text x="90" y="50" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Rows are tokens, columns are features</text>
+<text x="128" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">feature 1</text>
+<text x="184" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">feature 2</text>
+<text x="240" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">feature 3</text>
+<text x="296" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">feature 4</text>
+<text x="354" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">row RMS</text>
+<rect x="100.00" y="84.00" width="56.00" height="30.00" fill="#5e9fe7" stroke="#ffffff" stroke-width="2"/>
+<text x="128" y="103.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">8</text>
+<rect x="156.00" y="84.00" width="56.00" height="30.00" fill="#62a1e8" stroke="#ffffff" stroke-width="2"/>
+<text x="184" y="103.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−6</text>
+<rect x="212.00" y="84.00" width="56.00" height="30.00" fill="#68a5e9" stroke="#ffffff" stroke-width="2"/>
+<text x="240" y="103.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">4</text>
+<rect x="268.00" y="84.00" width="56.00" height="30.00" fill="#72abea" stroke="#ffffff" stroke-width="2"/>
+<text x="296" y="103.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<text x="354" y="103.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">5.48</text>
+<rect x="100.00" y="114.00" width="56.00" height="30.00" fill="#7cb1ec" stroke="#ffffff" stroke-width="2"/>
+<text x="128" y="133.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="156.00" y="114.00" width="56.00" height="30.00" fill="#86b7ed" stroke="#ffffff" stroke-width="2"/>
+<text x="184" y="133.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.5</text>
+<rect x="212.00" y="114.00" width="56.00" height="30.00" fill="#86b7ed" stroke="#ffffff" stroke-width="2"/>
+<text x="240" y="133.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−0.5</text>
+<rect x="268.00" y="114.00" width="56.00" height="30.00" fill="#93beef" stroke="#ffffff" stroke-width="2"/>
+<text x="296" y="133.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.2</text>
+<text x="354" y="133.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.62</text>
+<rect x="100.00" y="144.00" width="56.00" height="30.00" fill="#7fb2ec" stroke="#ffffff" stroke-width="2"/>
+<text x="128" y="163.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−0.8</text>
+<rect x="156.00" y="144.00" width="56.00" height="30.00" fill="#83b5ed" stroke="#ffffff" stroke-width="2"/>
+<text x="184" y="163.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.6</text>
+<rect x="212.00" y="144.00" width="56.00" height="30.00" fill="#8dbbee" stroke="#ffffff" stroke-width="2"/>
+<text x="240" y="163.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.3</text>
+<rect x="268.00" y="144.00" width="56.00" height="30.00" fill="#9dc4f1" stroke="#ffffff" stroke-width="2"/>
+<text x="296" y="163.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−0.1</text>
+<text x="354" y="163.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.52</text>
+<rect x="100.00" y="174.00" width="56.00" height="30.00" fill="#86b7ed" stroke="#ffffff" stroke-width="2"/>
+<text x="128" y="193.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.5</text>
+<rect x="156.00" y="174.00" width="56.00" height="30.00" fill="#89b8ee" stroke="#ffffff" stroke-width="2"/>
+<text x="184" y="193.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−0.4</text>
+<rect x="212.00" y="174.00" width="56.00" height="30.00" fill="#83b5ed" stroke="#ffffff" stroke-width="2"/>
+<text x="240" y="193.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.6</text>
+<rect x="268.00" y="174.00" width="56.00" height="30.00" fill="#8dbbee" stroke="#ffffff" stroke-width="2"/>
+<text x="296" y="193.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.3</text>
+<text x="354" y="193.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.46</text>
+<rect x="100.00" y="204.00" width="56.00" height="30.00" fill="#a6caf2" stroke="#ffffff" stroke-width="2"/>
+<text x="128" y="223.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.05</text>
+<rect x="156.00" y="204.00" width="56.00" height="30.00" fill="#b4d2f4" stroke="#ffffff" stroke-width="2"/>
+<text x="184" y="223.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.02</text>
+<rect x="212.00" y="204.00" width="56.00" height="30.00" fill="#aecef3" stroke="#ffffff" stroke-width="2"/>
+<text x="240" y="223.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−0.03</text>
+<rect x="268.00" y="204.00" width="56.00" height="30.00" fill="#bdd8f5" stroke="#ffffff" stroke-width="2"/>
+<text x="296" y="223.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.01</text>
+<text x="354" y="223.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.031</text>
+<rect x="100.00" y="234.00" width="56.00" height="30.00" fill="#f5f9fe" stroke="#ffffff" stroke-width="2"/>
+<text x="128" y="253.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.0002</text>
+<rect x="156.00" y="234.00" width="56.00" height="30.00" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="184" y="253.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−0.0001</text>
+<rect x="212.00" y="234.00" width="56.00" height="30.00" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="240" y="253.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.0001</text>
+<rect x="268.00" y="234.00" width="56.00" height="30.00" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="296" y="253.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0</text>
+<text x="354" y="253.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.0001</text>
+<text x="438" y="32" font-size="13" font-weight="600" fill="#191919" text-anchor="start">After balancing</text>
+<text x="438" y="50" font-size="12" font-weight="400" fill="#666666" text-anchor="start">11 divisions, then × √4 = 2</text>
+<text x="466" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">feature 1</text>
+<text x="522" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">feature 2</text>
+<text x="578" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">feature 3</text>
+<text x="634" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">feature 4</text>
+<text x="692" y="76" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">row RMS</text>
+<rect x="438.00" y="84.00" width="56.00" height="30.00" fill="#7cb1ec" stroke="#ffffff" stroke-width="2"/>
+<text x="466" y="103.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.96</text>
+<rect x="494.00" y="84.00" width="56.00" height="30.00" fill="#7aafeb" stroke="#ffffff" stroke-width="2"/>
+<text x="522" y="103.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−1.16</text>
+<rect x="550.00" y="84.00" width="56.00" height="30.00" fill="#7eb2ec" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="103.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.85</text>
+<rect x="606.00" y="84.00" width="56.00" height="30.00" fill="#7cb1ec" stroke="#ffffff" stroke-width="2"/>
+<text x="634" y="103.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">1.01</text>
+<text x="692" y="103.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<rect x="438.00" y="114.00" width="56.00" height="30.00" fill="#7ab0ec" stroke="#ffffff" stroke-width="2"/>
+<text x="466" y="133.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">1.13</text>
+<rect x="494.00" y="114.00" width="56.00" height="30.00" fill="#7db1ec" stroke="#ffffff" stroke-width="2"/>
+<text x="522" y="133.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.91</text>
+<rect x="550.00" y="114.00" width="56.00" height="30.00" fill="#7cb1ec" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="133.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−1.00</text>
+<rect x="606.00" y="114.00" width="56.00" height="30.00" fill="#7db1ec" stroke="#ffffff" stroke-width="2"/>
+<text x="634" y="133.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.95</text>
+<text x="692" y="133.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<rect x="438.00" y="144.00" width="56.00" height="30.00" fill="#7ab0ec" stroke="#ffffff" stroke-width="2"/>
+<text x="466" y="163.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−1.12</text>
+<rect x="494.00" y="144.00" width="56.00" height="30.00" fill="#77aeeb" stroke="#ffffff" stroke-width="2"/>
+<text x="522" y="163.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">1.35</text>
+<rect x="550.00" y="144.00" width="56.00" height="30.00" fill="#80b3ec" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="163.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.75</text>
+<rect x="606.00" y="144.00" width="56.00" height="30.00" fill="#83b5ed" stroke="#ffffff" stroke-width="2"/>
+<text x="634" y="163.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−0.59</text>
+<text x="692" y="163.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<rect x="438.00" y="174.00" width="56.00" height="30.00" fill="#84b6ed" stroke="#ffffff" stroke-width="2"/>
+<text x="466" y="193.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.55</text>
+<rect x="494.00" y="174.00" width="56.00" height="30.00" fill="#81b4ed" stroke="#ffffff" stroke-width="2"/>
+<text x="522" y="193.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−0.70</text>
+<rect x="550.00" y="174.00" width="56.00" height="30.00" fill="#7aafeb" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="193.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">1.16</text>
+<rect x="606.00" y="174.00" width="56.00" height="30.00" fill="#77aeeb" stroke="#ffffff" stroke-width="2"/>
+<text x="634" y="193.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">1.37</text>
+<text x="692" y="193.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<rect x="438.00" y="204.00" width="56.00" height="30.00" fill="#7ab0ec" stroke="#ffffff" stroke-width="2"/>
+<text x="466" y="223.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">1.11</text>
+<rect x="494.00" y="204.00" width="56.00" height="30.00" fill="#81b3ed" stroke="#ffffff" stroke-width="2"/>
+<text x="522" y="223.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.71</text>
+<rect x="550.00" y="204.00" width="56.00" height="30.00" fill="#79afeb" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="223.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">−1.18</text>
+<rect x="606.00" y="204.00" width="56.00" height="30.00" fill="#7db1ec" stroke="#ffffff" stroke-width="2"/>
+<text x="634" y="223.5" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">0.93</text>
+<text x="692" y="223.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<rect x="438.00" y="234.00" width="56.00" height="30.00" fill="#f0f0f0" stroke="#ffffff" stroke-width="2"/>
+<text x="466" y="253.5" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<rect x="494.00" y="234.00" width="56.00" height="30.00" fill="#f0f0f0" stroke="#ffffff" stroke-width="2"/>
+<text x="522" y="253.5" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<rect x="550.00" y="234.00" width="56.00" height="30.00" fill="#f0f0f0" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="253.5" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<rect x="606.00" y="234.00" width="56.00" height="30.00" fill="#f0f0f0" stroke="#ffffff" stroke-width="2"/>
+<text x="634" y="253.5" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<text x="692" y="253.5" font-size="11.5" font-weight="600" fill="#666666" text-anchor="middle">0</text>
+<text x="716" y="253.5" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">masked</text>
+<text x="90" y="103.5" font-size="12" font-weight="400" fill="#191919" text-anchor="end">the</text>
+<text x="90" y="133.5" font-size="12" font-weight="400" fill="#191919" text-anchor="end">cat</text>
+<text x="90" y="163.5" font-size="12" font-weight="400" fill="#191919" text-anchor="end">sat</text>
+<text x="90" y="193.5" font-size="12" font-weight="400" fill="#191919" text-anchor="end">mat</text>
+<text x="90" y="223.5" font-size="12" font-weight="400" fill="#191919" text-anchor="end">zebra</text>
+<text x="90" y="253.5" font-size="12" font-weight="400" fill="#191919" text-anchor="end">aardvark</text>
+<text x="90" y="286" font-size="11" font-weight="400" fill="#666666" text-anchor="end">column RMS</text>
+<text x="128" y="286" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">3.63</text>
+<text x="184" y="286" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">2.71</text>
+<text x="240" y="286" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.83</text>
+<text x="296" y="286" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">0.91</text>
+<text x="466" y="286" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<text x="522" y="286" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<text x="578" y="286" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<text x="634" y="286" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">1.00</text>
+<line x1="388.00" y1="174.00" x2="428.00" y2="174.00" stroke="#666666" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="40" y="322" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">Column RMS is over the five rows left after masking. The row of aardvark is shorter than 10⁻³ of the</text>
+<text x="40" y="339" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">average row, 2.37 × 10⁻³, so it is masked. Shading grows with each number's size.</text>
+</svg>

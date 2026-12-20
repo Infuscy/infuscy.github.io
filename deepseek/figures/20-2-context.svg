@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 462" width="760" height="462" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 20.2. V4's two stages of context parallelism for compressed attention</title>
+<desc id="d">Three GPUs hold 8 tokens each of a packed sequence made of three documents, of 7, 9 and 8 tokens. Each document is compressed on its own in pairs, so tokens 6 and 15 are dropped as leftovers, and the pair of tokens 7 and 8 straddles the first two GPUs. In stage 1, each GPU receives the last 2 tokens of the GPU before it, and each makes a fixed 5 slots, holding 3, 4 and 4 entries and the rest padding. In stage 2, an all-gather gives every GPU all 15 slots, and select-and-pad keeps the 11 entries in order in 12 slots, with the padding at the end.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="462.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="24" y="24" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Context parallelism for compressed attention, drawn small</text>
+<text x="24" y="44" font-size="12" font-weight="400" fill="#666666" text-anchor="start">3 GPUs hold 8 tokens each of one packed sequence. Its documents, of 7, 9 and 8 tokens, are compressed on their own, in pairs.</text>
+<text x="142.5" y="76" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">GPU 1</text>
+<text x="386.5" y="76" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">GPU 2</text>
+<text x="630.5" y="76" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">GPU 3</text>
+<rect x="40.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="51.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">0</text>
+<rect x="66.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="77.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="92.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="103.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="118.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="129.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">3</text>
+<rect x="144.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="155.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">4</text>
+<rect x="170.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="181.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">5</text>
+<rect x="196.00" y="84.00" width="23.00" height="22.00" fill="url(#idle)" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="207.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">6</text>
+<rect x="222.00" y="84.00" width="23.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="233.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">7</text>
+<rect x="284.00" y="84.00" width="23.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="295.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">8</text>
+<rect x="310.00" y="84.00" width="23.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="321.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">9</text>
+<rect x="336.00" y="84.00" width="23.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="347.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">10</text>
+<rect x="362.00" y="84.00" width="23.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="373.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">11</text>
+<rect x="388.00" y="84.00" width="23.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="399.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">12</text>
+<rect x="414.00" y="84.00" width="23.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="425.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">13</text>
+<rect x="440.00" y="84.00" width="23.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="451.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">14</text>
+<rect x="466.00" y="84.00" width="23.00" height="22.00" fill="url(#idle)" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="477.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">15</text>
+<rect x="528.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="539.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">16</text>
+<rect x="554.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="565.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">17</text>
+<rect x="580.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="591.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">18</text>
+<rect x="606.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="617.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">19</text>
+<rect x="632.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="643.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">20</text>
+<rect x="658.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="669.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">21</text>
+<rect x="684.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="695.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">22</text>
+<rect x="710.00" y="84.00" width="23.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="721.5" y="99" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">23</text>
+<path d="M 42.00 110 L 42.00 115 L 87.00 115 L 87.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 94.00 110 L 94.00 115 L 139.00 115 L 139.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 146.00 110 L 146.00 115 L 191.00 115 L 191.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 224.00 110 L 224.00 115 L 305.00 115 L 305.00 110" fill="none" stroke="#257de0" stroke-width="1.6"/>
+<path d="M 312.00 110 L 312.00 115 L 357.00 115 L 357.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 364.00 110 L 364.00 115 L 409.00 115 L 409.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 416.00 110 L 416.00 115 L 461.00 115 L 461.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 530.00 110 L 530.00 115 L 575.00 115 L 575.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 582.00 110 L 582.00 115 L 627.00 115 L 627.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 634.00 110 L 634.00 115 L 679.00 115 L 679.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<path d="M 686.00 110 L 686.00 115 L 731.00 115 L 731.00 110" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="129.5" y="132" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Document 1, 7 tokens</text>
+<text x="355.5" y="132" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Document 2, 9 tokens</text>
+<text x="630.5" y="132" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Document 3, 8 tokens</text>
+<text x="263" y="148" font-size="11" font-weight="600" fill="#257de0" text-anchor="middle">This pair straddles GPUs 1 and 2</text>
+<text x="733" y="148" font-size="11" font-weight="400" fill="#666666" text-anchor="end">Hatched: leftover tokens, dropped</text>
+<text x="24" y="182" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Stage 1. Each GPU receives the last 2 tokens of the GPU before it, and makes a fixed 5 slots</text>
+<rect x="96.00" y="212.00" width="27.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="109.5" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">0,1</text>
+<rect x="125.00" y="212.00" width="27.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="138.5" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">2,3</text>
+<rect x="154.00" y="212.00" width="27.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="167.5" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">4,5</text>
+<rect x="183.00" y="212.00" width="27.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="196.5" y="227" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<rect x="212.00" y="212.00" width="27.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="225.5" y="227" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<text x="167.5" y="250" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">3 entries, 2 padding</text>
+<rect x="284.00" y="212.00" width="18.00" height="22.00" fill="url(#idle)" rx="2" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="293" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">6</text>
+<rect x="305.00" y="212.00" width="18.00" height="22.00" fill="#fbd4c1" rx="2" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="314" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">7</text>
+<line x1="325.00" y1="223.00" x2="337.00" y2="223.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="284" y="205" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Last 2 tokens of GPU 1</text>
+<rect x="340.00" y="212.00" width="27.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="353.5" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">7,8</text>
+<rect x="369.00" y="212.00" width="27.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="382.5" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">9,10</text>
+<rect x="398.00" y="212.00" width="27.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="411.5" y="227" font-size="9" font-weight="400" fill="#191919" text-anchor="middle">11,12</text>
+<rect x="427.00" y="212.00" width="27.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="440.5" y="227" font-size="9" font-weight="400" fill="#191919" text-anchor="middle">13,14</text>
+<rect x="456.00" y="212.00" width="27.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="469.5" y="227" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<text x="411.5" y="250" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">4 entries, 1 padding</text>
+<rect x="528.00" y="212.00" width="18.00" height="22.00" fill="#fbd4c1" rx="2" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="537" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">14</text>
+<rect x="549.00" y="212.00" width="18.00" height="22.00" fill="url(#idle)" rx="2" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="558" y="227" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">15</text>
+<line x1="569.00" y1="223.00" x2="581.00" y2="223.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="528" y="205" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Last 2 tokens of GPU 2</text>
+<rect x="584.00" y="212.00" width="27.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="597.5" y="227" font-size="9" font-weight="400" fill="#191919" text-anchor="middle">16,17</text>
+<rect x="613.00" y="212.00" width="27.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="626.5" y="227" font-size="9" font-weight="400" fill="#191919" text-anchor="middle">18,19</text>
+<rect x="642.00" y="212.00" width="27.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="655.5" y="227" font-size="9" font-weight="400" fill="#191919" text-anchor="middle">20,21</text>
+<rect x="671.00" y="212.00" width="27.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="684.5" y="227" font-size="9" font-weight="400" fill="#191919" text-anchor="middle">22,23</text>
+<rect x="700.00" y="212.00" width="27.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="713.5" y="227" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<text x="655.5" y="250" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">4 entries, 1 padding</text>
+<text x="24" y="282" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Stage 2. An all-gather gives every GPU all 15 slots. Select-and-pad keeps the 11 entries in order, padding last</text>
+<rect x="40.00" y="300.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="61" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">0,1</text>
+<rect x="86.00" y="300.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="107" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">2,3</text>
+<rect x="132.00" y="300.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="153" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">4,5</text>
+<rect x="178.00" y="300.00" width="42.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="199" y="315" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<rect x="224.00" y="300.00" width="42.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="245" y="315" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<rect x="270.00" y="300.00" width="42.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="291" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">7,8</text>
+<rect x="316.00" y="300.00" width="42.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="337" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">9,10</text>
+<rect x="362.00" y="300.00" width="42.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="383" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">11,12</text>
+<rect x="408.00" y="300.00" width="42.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="429" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">13,14</text>
+<rect x="454.00" y="300.00" width="42.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="475" y="315" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<rect x="500.00" y="300.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="521" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">16,17</text>
+<rect x="546.00" y="300.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="567" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">18,19</text>
+<rect x="592.00" y="300.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="613" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">20,21</text>
+<rect x="638.00" y="300.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="659" y="315" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">22,23</text>
+<rect x="684.00" y="300.00" width="42.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="705" y="315" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<line x1="40.00" y1="328.00" x2="266.00" y2="328.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="153" y="342" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">from GPU 1</text>
+<line x1="270.00" y1="328.00" x2="496.00" y2="328.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="383" y="342" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">from GPU 2</text>
+<line x1="500.00" y1="328.00" x2="726.00" y2="328.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="613" y="342" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">from GPU 3</text>
+<line x1="52.00" y1="350.00" x2="52.00" y2="387.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="62" y="378" font-size="11" font-weight="400" fill="#666666" text-anchor="start">select and pad</text>
+<rect x="40.00" y="392.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="61" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">0,1</text>
+<rect x="86.00" y="392.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="107" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">2,3</text>
+<rect x="132.00" y="392.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="153" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">4,5</text>
+<rect x="178.00" y="392.00" width="42.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="199" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">7,8</text>
+<rect x="224.00" y="392.00" width="42.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="245" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">9,10</text>
+<rect x="270.00" y="392.00" width="42.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="291" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">11,12</text>
+<rect x="316.00" y="392.00" width="42.00" height="22.00" fill="#fbd4c1" rx="2"/>
+<text x="337" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">13,14</text>
+<rect x="362.00" y="392.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="383" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">16,17</text>
+<rect x="408.00" y="392.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="429" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">18,19</text>
+<rect x="454.00" y="392.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="475" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">20,21</text>
+<rect x="500.00" y="392.00" width="42.00" height="22.00" fill="#bed8f6" rx="2"/>
+<text x="521" y="407" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">22,23</text>
+<rect x="546.00" y="392.00" width="42.00" height="22.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="567" y="407" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">pad</text>
+<text x="600" y="401" font-size="11" font-weight="600" fill="#191919" text-anchor="start">12 slots:</text>
+<text x="600" y="416" font-size="11" font-weight="400" fill="#666666" text-anchor="start">3 GPUs × 4 entries</text>
+<text x="24" y="448" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Slots are labelled with the two tokens each entry compresses. Outlined slots are padding.</text>
+</svg>

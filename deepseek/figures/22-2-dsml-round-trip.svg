@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 552" width="760" height="552" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 22.2. Anatomy of a DSML tool round trip</title>
+<desc id="d">A DSML tool-call round trip drawn from a generated prompt. Panel 1, headed The assistant turn: reasoning, then a call block, shows monospaced prompt lines in a light grey panel: the user text Find the weather in Beijing., the Assistant token, the think token, the reasoning I should call lookup., the closing think token, and the content Let me check. An orange marker shows two newline bytes before the exact call block: &lt;｜DSML｜ calls&gt;, &lt;｜DSML｜ invoke name="lookup"&gt;, a query parameter with string="true" and weather in Beijing, a limit parameter with string="false" and 2, &lt;/｜DSML｜ invoke&gt;, and &lt;/｜DSML｜ calls&gt;&lt;｜end▁of▁sentence｜&gt;. Right-hand notes say each tag name has a leading space, the query value is raw text, the limit value is JSON, arguments keep their order, and EOS follows the block immediately. Panel 2 shows the result turn &lt;｜User｜&gt;&lt;tool_result&gt;{"temperature": 22, "condition": "sunny"}&lt;/tool_result&gt;&lt;｜Assistant｜&gt;&lt;think&gt;; a note says several results become one user turn, separated by two newlines and sorted by call order. Panel 3 compares the orange V4 tags &lt;｜DSML｜tool_calls&gt;, &lt;｜DSML｜invoke&gt;, &lt;｜DSML｜parameter&gt; with the blue V4.1 tags &lt;｜DSML｜ calls&gt;, &lt;｜DSML｜ invoke&gt;, &lt;｜DSML｜ parameter&gt;, which have a leading space. A footer says the V4.1 parser rejects the V4 spellings.</desc>
+<rect x="0" y="0" width="760" height="552" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Anatomy of a DSML tool round trip</text>
+<text x="744" y="26" font-size="11.5" font-weight="400" fill="#666666" text-anchor="end">four-message exchange · thinking mode, effort 75</text>
+<text x="16" y="50" font-size="13" font-weight="600" fill="#191919" text-anchor="start">1. The assistant turn: reasoning, then a call block</text>
+<rect x="16.00" y="60.00" width="728.00" height="174.00" fill="#f3f3f3" rx="4"/>
+<text x="28" y="82" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜User｜&gt;Find the weather in Beijing.&lt;｜Assistant｜&gt;&lt;think&gt;I should call lookup.&lt;/think&gt;Let me check.</text>
+<rect x="28.00" y="91.00" width="30.00" height="14.00" fill="#fdf0e9" rx="2" stroke="#f47230" stroke-width="1"/>
+<text x="43" y="101.5" font-size="9.5" font-weight="600" fill="#a84310" text-anchor="middle">↵↵</text>
+<text x="64" y="102" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">two newline bytes</text>
+<text x="28" y="120" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜ calls&gt;</text>
+<text x="28" y="138" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜ invoke name="lookup"&gt;</text>
+<text x="28" y="156" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜ parameter name="query" string="true"&gt;weather in Beijing&lt;/｜DSML｜ parameter&gt;</text>
+<text x="28" y="174" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜ parameter name="limit" string="false"&gt;2&lt;/｜DSML｜ parameter&gt;</text>
+<text x="28" y="192" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;/｜DSML｜ invoke&gt;</text>
+<text x="28" y="210" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;/｜DSML｜ calls&gt;&lt;｜end▁of▁sentence｜&gt;</text>
+<line x1="530" y1="124" x2="560" y2="124" stroke="#949494" stroke-width="0.9"/>
+<text x="566" y="120" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start">leading space in</text>
+<text x="566" y="131" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start">each tag name</text>
+<text x="566" y="157" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start">string="true": raw text</text>
+<text x="566" y="175" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start">string="false": JSON value</text>
+<text x="566" y="193" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start">arguments keep their order</text>
+<text x="566" y="211" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start">then EOS, with no newline</text>
+<text x="16" y="264" font-size="13" font-weight="600" fill="#191919" text-anchor="start">2. The tool result returns as a new user turn</text>
+<rect x="16.00" y="274.00" width="728.00" height="82.00" fill="#f3f3f3" rx="4"/>
+<text x="28" y="298" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜User｜&gt;&lt;tool_result&gt;{"temperature": 22, "condition": "sunny"}&lt;/tool_result&gt;&lt;｜Assistant｜&gt;&lt;think&gt;</text>
+<text x="28" y="320" font-size="10.5" font-weight="400" fill="#555555" text-anchor="start">The assistant EOS token precedes the User token immediately. With several calls, one tool_result</text>
+<text x="28" y="337" font-size="10.5" font-weight="400" fill="#555555" text-anchor="start">block per call sits in one user turn, separated by two newlines and sorted by the assistant's call order.</text>
+<text x="16" y="384" font-size="13" font-weight="600" fill="#191919" text-anchor="start">3. Tag names: V4 and V4.1</text>
+<rect x="16.00" y="394.00" width="350.00" height="92.00" fill="#fdf0e9" rx="4"/>
+<text x="28" y="414" font-size="11.5" font-weight="600" fill="#a84310" text-anchor="start">V4, no leading space</text>
+<text x="28" y="434" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜tool_calls&gt;</text>
+<text x="28" y="451" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜invoke&gt;</text>
+<text x="28" y="468" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜parameter&gt;</text>
+<rect x="382.00" y="394.00" width="362.00" height="92.00" fill="#eef4fc" rx="4"/>
+<text x="394" y="414" font-size="11.5" font-weight="600" fill="#1e5fa8" text-anchor="start">V4.1, leading space</text>
+<text x="394" y="434" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜ calls&gt;</text>
+<text x="394" y="451" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜ invoke&gt;</text>
+<text x="394" y="468" font-size="10" font-weight="400" fill="#191919" text-anchor="start" font-family="Consolas, 'Courier New', monospace">&lt;｜DSML｜ parameter&gt;</text>
+<text x="16" y="512" font-size="10.5" font-weight="400" fill="#555555" text-anchor="start">The V4.1 parser rejects the V4 spellings (test_v41_parse_rejects_unspaced_v4_dsml).</text>
+<text x="16" y="530" font-size="10.5" font-weight="400" fill="#555555" text-anchor="start">The call block follows the assistant content after two newlines; the snippets above are exact prompt bytes.</text>
+</svg>

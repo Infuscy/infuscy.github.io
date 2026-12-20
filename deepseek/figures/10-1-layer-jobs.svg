@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 562" width="760" height="562" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 10.1. The job of each of V4.1's 40 layers</title>
+<desc id="d">The job of each of V4.1's 40 layers, drawn as a column of 40 rows with layer 0 at the bottom. Layers 0 and 1 keep only a window. In the encoder, layers 2, 8 and 14 are Full: each builds a store with an entry for every 2 tokens and makes its own choice, and the 5 layers above each of them reuse both. In the decoder, layer 20 is Full and builds a store with an entry for every token, which all 20 decoder layers read. Layers 24, 28, 32 and 36 are Reindex: each makes a choice of its own from layer 20's store, scoring only the candidate pool that layer 20 builds. In the decoder, the 3 layers above each Full or Reindex layer reuse its choice. In all, 2 layers keep only a window, 4 are Full, 4 are Reindex and 30 are Reuse.</desc>
+<rect x="0" y="0" width="760" height="562" fill="#ffffff"/>
+<text x="24" y="28" font-size="14" font-weight="600" fill="#191919" text-anchor="start">What each of the 40 layers does</text>
+<text x="736" y="28" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Layer 0 at the bottom</text>
+<rect x="24" y="46" width="12" height="12" fill="#257de0" rx="1.5"/>
+<text x="30" y="55" font-size="8.5" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="42" y="56" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Full</text>
+<rect x="90.4" y="46" width="12" height="12" fill="#f47230" rx="1.5"/>
+<text x="96.4" y="55" font-size="8.5" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="108.4" y="56" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Reindex</text>
+<rect x="176.6" y="46" width="12" height="12" fill="#bed8f6" rx="1.5"/>
+<text x="182.6" y="55" font-size="8.5" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="194.6" y="56" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Reuse</text>
+<rect x="249.6" y="46" width="12" height="12" fill="#9a9a9a" rx="1.5"/>
+<text x="255.6" y="55" font-size="8.5" font-weight="600" fill="#191919" text-anchor="middle">W</text>
+<text x="267.6" y="56" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Window only</text>
+<text x="400" y="56" font-size="12" font-weight="400" fill="#666666" text-anchor="start">A dot marks the layer that makes the store or choice</text>
+<text x="172" y="88" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Job</text>
+<text x="232" y="88" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Store it reads</text>
+<text x="486" y="88" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Choice it uses</text>
+<text x="142" y="512.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<rect x="150" y="505.5" width="44" height="8.5" fill="#9a9a9a" rx="1.5"/>
+<text x="172" y="512.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">W</text>
+<text x="142" y="502.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<rect x="150" y="495" width="44" height="8.5" fill="#9a9a9a" rx="1.5"/>
+<text x="172" y="502.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">W</text>
+<text x="142" y="491.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">2</text>
+<rect x="150" y="484.5" width="44" height="8.5" fill="#257de0" rx="1.5"/>
+<text x="172" y="491.75" font-size="8" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="142" y="481.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">3</text>
+<rect x="150" y="474" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="481.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="470.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">4</text>
+<rect x="150" y="463.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="470.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="460.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">5</text>
+<rect x="150" y="453" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="460.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="449.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">6</text>
+<rect x="150" y="442.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="449.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="439.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">7</text>
+<rect x="150" y="432" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="439.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="428.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">8</text>
+<rect x="150" y="421.5" width="44" height="8.5" fill="#257de0" rx="1.5"/>
+<text x="172" y="428.75" font-size="8" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="142" y="418.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">9</text>
+<rect x="150" y="411" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="418.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="407.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">10</text>
+<rect x="150" y="400.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="407.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="397.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">11</text>
+<rect x="150" y="390" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="397.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="386.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">12</text>
+<rect x="150" y="379.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="386.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="376.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">13</text>
+<rect x="150" y="369" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="376.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="365.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">14</text>
+<rect x="150" y="358.5" width="44" height="8.5" fill="#257de0" rx="1.5"/>
+<text x="172" y="365.75" font-size="8" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="142" y="355.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">15</text>
+<rect x="150" y="348" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="355.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="344.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">16</text>
+<rect x="150" y="337.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="344.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="334.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">17</text>
+<rect x="150" y="327" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="334.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="323.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">18</text>
+<rect x="150" y="316.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="323.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="313.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">19</text>
+<rect x="150" y="306" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="313.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="302.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">20</text>
+<rect x="150" y="295.5" width="44" height="8.5" fill="#257de0" rx="1.5"/>
+<text x="172" y="302.75" font-size="8" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="142" y="292.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">21</text>
+<rect x="150" y="285" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="292.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="281.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">22</text>
+<rect x="150" y="274.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="281.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="271.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">23</text>
+<rect x="150" y="264" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="271.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="260.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">24</text>
+<rect x="150" y="253.5" width="44" height="8.5" fill="#f47230" rx="1.5"/>
+<text x="172" y="260.75" font-size="8" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="142" y="250.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">25</text>
+<rect x="150" y="243" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="250.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="239.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">26</text>
+<rect x="150" y="232.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="239.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="229.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">27</text>
+<rect x="150" y="222" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="229.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="218.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">28</text>
+<rect x="150" y="211.5" width="44" height="8.5" fill="#f47230" rx="1.5"/>
+<text x="172" y="218.75" font-size="8" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="142" y="208.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">29</text>
+<rect x="150" y="201" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="208.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="197.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">30</text>
+<rect x="150" y="190.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="197.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="187.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">31</text>
+<rect x="150" y="180" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="187.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="176.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">32</text>
+<rect x="150" y="169.5" width="44" height="8.5" fill="#f47230" rx="1.5"/>
+<text x="172" y="176.75" font-size="8" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="142" y="166.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">33</text>
+<rect x="150" y="159" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="166.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="155.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">34</text>
+<rect x="150" y="148.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="155.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="145.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">35</text>
+<rect x="150" y="138" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="145.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="134.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">36</text>
+<rect x="150" y="127.5" width="44" height="8.5" fill="#f47230" rx="1.5"/>
+<text x="172" y="134.75" font-size="8" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="142" y="124.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">37</text>
+<rect x="150" y="117" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="124.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="113.95" font-size="9" font-weight="400" fill="#666666" text-anchor="end">38</text>
+<rect x="150" y="106.5" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="113.75" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="142" y="103.45" font-size="9" font-weight="400" fill="#666666" text-anchor="end">39</text>
+<rect x="150" y="96" width="44" height="8.5" fill="#bed8f6" rx="1.5"/>
+<text x="172" y="103.25" font-size="8" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<polyline points="107,306 102,306 102,514 107,514" fill="none" stroke="#666666" stroke-width="1.2"/>
+<polyline points="107,96 102,96 102,304 107,304" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="96" y="414" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Encoder</text>
+<text x="96" y="204" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Decoder</text>
+<line x1="124" y1="305" x2="736" y2="305" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="235" y="432" width="6" height="61" fill="#bed8f6" rx="3"/>
+<circle cx="238" cy="488.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="250" y="460.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 2's</text>
+<text x="250" y="473.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">an entry per 2 tokens</text>
+<rect x="235" y="369" width="6" height="61" fill="#bed8f6" rx="3"/>
+<circle cx="238" cy="425.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="250" y="397.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 8's</text>
+<text x="250" y="410.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">an entry per 2 tokens</text>
+<rect x="235" y="306" width="6" height="61" fill="#bed8f6" rx="3"/>
+<circle cx="238" cy="362.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="250" y="334.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 14's</text>
+<text x="250" y="347.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">an entry per 2 tokens</text>
+<rect x="235" y="96" width="6" height="208" fill="#bed8f6" rx="3"/>
+<circle cx="238" cy="299.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="250" y="198" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 20's, read by all 20 decoder layers</text>
+<text x="250" y="211" font-size="11" font-weight="400" fill="#666666" text-anchor="start">an entry per token, from layer 19's output</text>
+<rect x="489" y="432" width="6" height="61" fill="#fbd4c1" rx="3"/>
+<circle cx="492" cy="488.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="504" y="460.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 2's</text>
+<text x="504" y="473.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">from its whole store</text>
+<rect x="489" y="369" width="6" height="61" fill="#fbd4c1" rx="3"/>
+<circle cx="492" cy="425.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="504" y="397.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 8's</text>
+<text x="504" y="410.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">from its whole store</text>
+<rect x="489" y="306" width="6" height="61" fill="#fbd4c1" rx="3"/>
+<circle cx="492" cy="362.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="504" y="334.5" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 14's</text>
+<text x="504" y="347.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">from its whole store</text>
+<rect x="489" y="264" width="6" height="40" fill="#fbd4c1" rx="3"/>
+<circle cx="492" cy="299.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="504" y="282" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 20's</text>
+<text x="504" y="295" font-size="11" font-weight="400" fill="#666666" text-anchor="start">from its whole store, and builds the pool</text>
+<rect x="489" y="222" width="6" height="40" fill="#fbd4c1" rx="3"/>
+<circle cx="492" cy="257.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="504" y="240" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 24's</text>
+<text x="504" y="253" font-size="11" font-weight="400" fill="#666666" text-anchor="start">from layer 20's pool only</text>
+<rect x="489" y="180" width="6" height="40" fill="#fbd4c1" rx="3"/>
+<circle cx="492" cy="215.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="504" y="198" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 28's</text>
+<text x="504" y="211" font-size="11" font-weight="400" fill="#666666" text-anchor="start">from layer 20's pool only</text>
+<rect x="489" y="138" width="6" height="40" fill="#fbd4c1" rx="3"/>
+<circle cx="492" cy="173.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="504" y="156" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 32's</text>
+<text x="504" y="169" font-size="11" font-weight="400" fill="#666666" text-anchor="start">from layer 20's pool only</text>
+<rect x="489" y="96" width="6" height="40" fill="#fbd4c1" rx="3"/>
+<circle cx="492" cy="131.75" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="504" y="114" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Layer 36's</text>
+<text x="504" y="127" font-size="11" font-weight="400" fill="#666666" text-anchor="start">from layer 20's pool only</text>
+<text x="235" y="508.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">None, window only</text>
+<text x="24" y="544" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">2 window only, 4 Full, 4 Reindex and 30 Reuse: 4 stores and 8 choices for each token</text>
+</svg>

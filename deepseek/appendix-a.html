@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Appendix A · config.json, field by field — How DeepSeek Works</title>
+<meta name="description" content="This appendix lists every value in the model&#x27;s config.json , grouped by what it controls. The file is small enough to read in full, but its field names…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-a.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Appendix A · config.json, field by field — How DeepSeek Works">
+<meta property="og:description" content="This appendix lists every value in the model&#x27;s config.json , grouped by what it controls. The file is small enough to read in full, but its field names…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-a.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Appendix A · config.json, field by field — How DeepSeek Works">
+<meta name="twitter:description" content="This appendix lists every value in the model&#x27;s config.json , grouped by what it controls. The file is small enough to read in full, but its field names…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch31.html">
+<link rel="next" href="appendix-b.html">
+</head>
+<body class="page-appendix" data-part="appendices">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Appendix A</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-appendices">Appendices</a></p>
+<h1>config.json, field by field</h1>
+<p class="chapter-facts">8 min read</p>
+</header>
+<p class="chapter-meta"><em>A reference to the released DeepSeek-V4.1-Flash-1214 configuration. First draft, 20 December 2026.</em></p>
+<p class="lede">This appendix lists every value in the model's <code>config.json</code>, grouped by what it controls. The file is small enough to read in full, but its field names are not all self-explanatory, and a few mean less than they appear to: they are instructions to a loading library rather than settings that the reference implementation reads. The tables state each value exactly as found, give its meaning, and point to the chapter that uses it.</p>
+<p>The snapshot is the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json">1214 repository at commit <code>1589ebaa</code></a>. The same file is byte-identical in the September and October repositories (<a href="ch30.html">chapter 30</a>). It has <strong>11 top-level fields</strong>, including the quantisation block, the 59-key <code>text_config</code> object (five of them inside <code>rope_scaling</code>) and the 11-field <code>vision_config</code> object. Counting every leaf gives <strong>87 field-value pairs</strong> in the tables below. Every leaf appears once.</p>
+<p>The status is <strong class="ev ev-code">in the code</strong> throughout. A rounded value printed in a report is not substituted for the exact value in this file.</p>
+<h3 id="top-level">Top level</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>architectures</code></td>
+<td data-label="Value"><code>["DeepseekV41ForCausalLM"]</code></td>
+<td data-label="Meaning">Library class named by the checkpoint</td>
+<td data-label="Read with">16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>model_type</code></td>
+<td data-label="Value"><code>deepseek_v41</code></td>
+<td data-label="Meaning">Identifier selecting this model family in libraries</td>
+<td data-label="Read with">16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>dtype</code></td>
+<td data-label="Value"><code>bfloat16</code></td>
+<td data-label="Meaning">Declared default floating-point type; the weights themselves use several formats</td>
+<td data-label="Read with">11, 16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>transformers_version</code></td>
+<td data-label="Value"><code>5.6.0</code></td>
+<td data-label="Meaning">Version of the Transformers library for which the config was written</td>
+<td data-label="Read with">16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>bos_token_id</code></td>
+<td data-label="Value"><code>0</code></td>
+<td data-label="Meaning">Beginning-of-sequence token ID</td>
+<td data-label="Read with">17, 22</td>
+</tr>
+<tr>
+<td data-label="Field"><code>eos_token_id</code></td>
+<td data-label="Value"><code>1</code></td>
+<td data-label="Meaning">End-of-sequence token ID</td>
+<td data-label="Read with">17, 22</td>
+</tr>
+<tr>
+<td data-label="Field"><code>pad_token_id</code></td>
+<td data-label="Value"><code>2</code></td>
+<td data-label="Meaning">Padding token ID used by libraries; the prompt encoder adds no padding</td>
+<td data-label="Read with">22</td>
+</tr>
+<tr>
+<td data-label="Field"><code>image_token_id</code></td>
+<td data-label="Value"><code>129264</code></td>
+<td data-label="Meaning">Token ID standing for one merged image position in the prompt</td>
+<td data-label="Read with">15, 22</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="quantisation">Quantisation</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>quantization_config.quant_method</code></td>
+<td data-label="Value"><code>fp8</code></td>
+<td data-label="Meaning">Main checkpoint quantisation scheme (FP8, with the FP4 expert exception below)</td>
+<td data-label="Read with">11</td>
+</tr>
+<tr>
+<td data-label="Field"><code>quantization_config.activation_scheme</code></td>
+<td data-label="Value"><code>dynamic</code></td>
+<td data-label="Meaning">Activations are quantised dynamically at run time</td>
+<td data-label="Read with">11</td>
+</tr>
+<tr>
+<td data-label="Field"><code>quantization_config.weight_block_size</code></td>
+<td data-label="Value"><code>[32, 32]</code></td>
+<td data-label="Meaning">One shared E8M0 scale for each 32 × 32 block of FP8 weights</td>
+<td data-label="Read with">11</td>
+</tr>
+<tr>
+<td data-label="Field"><code>quantization_config.scale_fmt</code></td>
+<td data-label="Value"><code>ue8m0</code></td>
+<td data-label="Meaning">Shared weight and activation scales are E8M0 powers of two</td>
+<td data-label="Read with">11, C</td>
+</tr>
+<tr>
+<td data-label="Field"><code>quantization_config.expert_dtype</code></td>
+<td data-label="Value"><code>fp4</code></td>
+<td data-label="Meaning">Routed expert weights are stored as MXFP4</td>
+<td data-label="Read with">11</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="text-model-type-size-and-token-ids">Text model: type, size and token IDs</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>text_config.model_type</code></td>
+<td data-label="Value"><code>deepseek_v41_text</code></td>
+<td data-label="Meaning">Identifier for the text backbone</td>
+<td data-label="Read with">16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.vocab_size</code></td>
+<td data-label="Value"><code>129280</code></td>
+<td data-label="Meaning">Number of token IDs, including special tokens and unallocated holders</td>
+<td data-label="Read with">16, 17</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.hidden_size</code></td>
+<td data-label="Value"><code>5120</code></td>
+<td data-label="Meaning">Numbers in a token's vector and in each residual copy</td>
+<td data-label="Read with">7, 13, 16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.moe_intermediate_size</code></td>
+<td data-label="Value"><code>2304</code></td>
+<td data-label="Meaning">Middle width of each expert network</td>
+<td data-label="Read with">12, 16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.num_hidden_layers</code></td>
+<td data-label="Value"><code>40</code></td>
+<td data-label="Meaning">Transformer blocks: 20 encoder layers followed by 20 decoder layers</td>
+<td data-label="Read with">9, 16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.num_attention_heads</code></td>
+<td data-label="Value"><code>64</code></td>
+<td data-label="Meaning">Query heads in each attention layer</td>
+<td data-label="Read with">7, 16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.num_key_value_heads</code></td>
+<td data-label="Value"><code>1</code></td>
+<td data-label="Meaning">One shared stored entry per layer and token, read by all query heads</td>
+<td data-label="Read with">7</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.head_dim</code></td>
+<td data-label="Value"><code>512</code></td>
+<td data-label="Meaning">Numbers in each query head and in each stored entry</td>
+<td data-label="Read with">7</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.hidden_act</code></td>
+<td data-label="Value"><code>silu</code></td>
+<td data-label="Meaning">Activation function on the gate half of SwiGLU</td>
+<td data-label="Read with">12</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.swiglu_limit</code></td>
+<td data-label="Value"><code>10.0</code></td>
+<td data-label="Meaning">Clamp: gate upper bound 10, linear component between −10 and 10</td>
+<td data-label="Read with">12, 21</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.rms_norm_eps</code></td>
+<td data-label="Value"><code>1e-20</code></td>
+<td data-label="Meaning">Small stabiliser added inside RMSNorm, and in the mixing computation</td>
+<td data-label="Read with">13, 16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.attention_bias</code></td>
+<td data-label="Value"><code>false</code></td>
+<td data-label="Meaning">False: attention projections have no learned bias</td>
+<td data-label="Read with">16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.attention_dropout</code></td>
+<td data-label="Value"><code>0.0</code></td>
+<td data-label="Meaning">Zero: no dropout is applied in attention</td>
+<td data-label="Read with">16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.initializer_range</code></td>
+<td data-label="Value"><code>0.02</code></td>
+<td data-label="Meaning">Starting-weight spread for libraries that create a model; unused by the released inference code</td>
+<td data-label="Read with">16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.use_cache</code></td>
+<td data-label="Value"><code>true</code></td>
+<td data-label="Meaning">Library flag to keep KV entries between generation steps</td>
+<td data-label="Read with">16</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.tie_word_embeddings</code></td>
+<td data-label="Value"><code>false</code></td>
+<td data-label="Meaning">False: input embedding and output head are separate matrices</td>
+<td data-label="Read with">16, 18</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.max_position_embeddings</code></td>
+<td data-label="Value"><code>1048576</code></td>
+<td data-label="Meaning">Maximum sequence length, one million tokens (2²⁰)</td>
+<td data-label="Read with">8, 16</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="text-model-attention-compression-and-indexing">Text model: attention compression and indexing</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>text_config.qk_rope_head_dim</code></td>
+<td data-label="Value"><code>64</code></td>
+<td data-label="Meaning">Last numbers of each query and entry rotated for position</td>
+<td data-label="Read with">7, 8</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.q_lora_rank</code></td>
+<td data-label="Value"><code>1280</code></td>
+<td data-label="Meaning">Narrow middle through which queries are formed</td>
+<td data-label="Read with">7</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.o_lora_rank</code></td>
+<td data-label="Value"><code>1024</code></td>
+<td data-label="Meaning">Width of each output group's compressed result</td>
+<td data-label="Read with">7</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.o_groups</code></td>
+<td data-label="Value"><code>8</code></td>
+<td data-label="Meaning">Groups into which the 64 query heads are gathered at the output projection</td>
+<td data-label="Read with">7</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.rope_theta</code></td>
+<td data-label="Value"><code>10000</code></td>
+<td data-label="Meaning">Base for positions in the two window-only layers (0 and 1)</td>
+<td data-label="Read with">8</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.rope_scaling.rope_type</code></td>
+<td data-label="Value"><code>yarn</code></td>
+<td data-label="Meaning">Rotary extension type: YaRN</td>
+<td data-label="Read with">8</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.rope_scaling.factor</code></td>
+<td data-label="Value"><code>16</code></td>
+<td data-label="Meaning">Stretch factor from 65,536 to 1,048,576 positions</td>
+<td data-label="Read with">8</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.rope_scaling.beta_fast</code></td>
+<td data-label="Value"><code>32</code></td>
+<td data-label="Meaning">YaRN's fast-rotation boundary parameter</td>
+<td data-label="Read with">8</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.rope_scaling.beta_slow</code></td>
+<td data-label="Value"><code>1</code></td>
+<td data-label="Meaning">YaRN's slow-rotation boundary parameter</td>
+<td data-label="Read with">8</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.rope_scaling.original_max_position_embeddings</code></td>
+<td data-label="Value"><code>65536</code></td>
+<td data-label="Meaning">Unstretched rotary training window before extension</td>
+<td data-label="Read with">8</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.sliding_window</code></td>
+<td data-label="Value"><code>128</code></td>
+<td data-label="Meaning">Length of the short attention window in every layer</td>
+<td data-label="Read with">8, 9</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.compress_ratios</code></td>
+<td data-label="Value"><code>43 values: [0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1 …  1, 1, 1, 1, 0, 0, 0]</code></td>
+<td data-label="Meaning">Per-layer long-range compression m: 0 window only, 2 one entry per two tokens, 1 one per token; 40 layer values plus 3 drafter entries</td>
+<td data-label="Read with">9, 10, 28</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.compress_rope_theta</code></td>
+<td data-label="Value"><code>160000</code></td>
+<td data-label="Meaning">Rotary frequency base for every long-range layer, merged or not, including its queries and window entries</td>
+<td data-label="Read with">8</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.kv_source_layer_ids</code></td>
+<td data-label="Value"><code>[2, 8, 14, 20]</code></td>
+<td data-label="Meaning">Full layers whose long-range store later sharing layers read</td>
+<td data-label="Read with">10</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.index_source_layer_ids</code></td>
+<td data-label="Value"><code>[2, 8, 14, 20, 24, 28, 32, 36]</code></td>
+<td data-label="Meaning">Full and Reindex layers that compute their own index queries and top-k choice</td>
+<td data-label="Read with">10</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.index_n_heads</code></td>
+<td data-label="Value"><code>32</code></td>
+<td data-label="Meaning">Query heads of the sparse-attention indexer</td>
+<td data-label="Read with">8, 10</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.index_head_dim</code></td>
+<td data-label="Value"><code>128</code></td>
+<td data-label="Meaning">Width of each index query key and value</td>
+<td data-label="Read with">8, 10</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.index_topk</code></td>
+<td data-label="Value"><code>512</code></td>
+<td data-label="Meaning">Past entries selected for each sparse-attention query</td>
+<td data-label="Read with">8, 10</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.candidate_source_layer_id</code></td>
+<td data-label="Value"><code>20</code></td>
+<td data-label="Meaning">Layer 20 builds the coarse candidate pool borrowed by later Reindex layers</td>
+<td data-label="Read with">10</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.candidate_topk_blocks</code></td>
+<td data-label="Value"><code>2048</code></td>
+<td data-label="Meaning">Blocks kept in that candidate pool</td>
+<td data-label="Read with">10</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.candidate_block_size</code></td>
+<td data-label="Value"><code>8</code></td>
+<td data-label="Meaning">Consecutive positions represented by one candidate block</td>
+<td data-label="Read with">10</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="text-model-mixture-of-experts">Text model: mixture of experts</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>text_config.n_routed_experts</code></td>
+<td data-label="Value"><code>384</code></td>
+<td data-label="Meaning">Routed expert networks in each mixture-of-experts layer</td>
+<td data-label="Read with">12</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.n_shared_experts</code></td>
+<td data-label="Value"><code>1</code></td>
+<td data-label="Meaning">Always-active shared expert in each layer</td>
+<td data-label="Read with">12</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.num_experts_per_tok</code></td>
+<td data-label="Value"><code>6</code></td>
+<td data-label="Meaning">Routed experts activated for each token</td>
+<td data-label="Read with">12</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.scoring_func</code></td>
+<td data-label="Value"><code>sqrtsoftplus</code></td>
+<td data-label="Meaning">Gate score: square root of softplus of the logit</td>
+<td data-label="Read with">12</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.topk_method</code></td>
+<td data-label="Value"><code>noaux_tc</code></td>
+<td data-label="Meaning">Auxiliary-loss-free top-k selection using correction biases</td>
+<td data-label="Read with">12</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.norm_topk_prob</code></td>
+<td data-label="Value"><code>true</code></td>
+<td data-label="Meaning">True: normalise the six selected routing weights before use</td>
+<td data-label="Read with">12</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.routed_scaling_factor</code></td>
+<td data-label="Value"><code>1.5</code></td>
+<td data-label="Meaning">Multiplier applied to the combined routed-expert output</td>
+<td data-label="Read with">12</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="text-model-residual-mixing-mhc">Text model: residual mixing (mHC)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>text_config.hc_mult</code></td>
+<td data-label="Value"><code>4</code></td>
+<td data-label="Meaning">Copies of the residual stream in multi-head Hyper-Connections</td>
+<td data-label="Read with">13</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.hc_sinkhorn_iters</code></td>
+<td data-label="Value"><code>20</code></td>
+<td data-label="Meaning">Sinkhorn balancing rounds used to turn raw mixes into doubly stochastic weights</td>
+<td data-label="Read with">13</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.hc_eps</code></td>
+<td data-label="Value"><code>1e-06</code></td>
+<td data-label="Meaning">Small constant added to input weights and in each Sinkhorn round</td>
+<td data-label="Read with">13</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="text-model-engram">Text model: Engram</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>text_config.engram_layer_ids</code></td>
+<td data-label="Value"><code>[1, 14]</code></td>
+<td data-label="Meaning">Zero-indexed layers at which an Engram lookup table sits</td>
+<td data-label="Read with">14</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.engram_num_embeddings</code></td>
+<td data-label="Value"><code>[384006168, 384016682]</code></td>
+<td data-label="Meaning">Row counts of the two Engram tables, selected as sums of distinct primes</td>
+<td data-label="Read with">14</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.engram_max_ngram_size</code></td>
+<td data-label="Value"><code>4</code></td>
+<td data-label="Meaning">Largest token run hashed for a lookup; orders 2, 3 and 4 are used</td>
+<td data-label="Read with">14</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.engram_vocab_size</code></td>
+<td data-label="Value"><code>16000000</code></td>
+<td data-label="Meaning">Base size from which each hash head's prime row count is chosen</td>
+<td data-label="Read with">14</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.engram_n_heads</code></td>
+<td data-label="Value"><code>8</code></td>
+<td data-label="Meaning">Hash heads per n-gram order</td>
+<td data-label="Read with">14</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.engram_head_dim</code></td>
+<td data-label="Value"><code>256</code></td>
+<td data-label="Meaning">Numbers in each looked-up row; also the width of a hash head</td>
+<td data-label="Read with">14</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.engram_pad_token_id</code></td>
+<td data-label="Value"><code>2</code></td>
+<td data-label="Meaning">Token ID used for positions before the sequence starts or beyond an image</td>
+<td data-label="Read with">14</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.engram_compressed_vocab_size</code></td>
+<td data-label="Value"><code>99092</code></td>
+<td data-label="Meaning">Size of the tokeniser-compressed ID alphabet used by Engram hashes</td>
+<td data-label="Read with">14</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="text-model-dspark">Text model: DSpark</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>text_config.num_nextn_predict_layers</code></td>
+<td data-label="Value"><code>3</code></td>
+<td data-label="Meaning">Three DSpark drafter blocks, stored under the mtp namespace</td>
+<td data-label="Read with">28</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.dspark_block_size</code></td>
+<td data-label="Value"><code>5</code></td>
+<td data-label="Meaning">Number of draft tokens proposed together in one DSpark block</td>
+<td data-label="Read with">28</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.dspark_noise_token_id</code></td>
+<td data-label="Value"><code>128799</code></td>
+<td data-label="Meaning">Placeholder token ID filling future draft slots in the drafter input</td>
+<td data-label="Read with">28</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.dspark_target_layer_ids</code></td>
+<td data-label="Value"><code>[37, 38, 39]</code></td>
+<td data-label="Meaning">Main-backbone layers whose states condition the drafter</td>
+<td data-label="Read with">28</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.dspark_markov_rank</code></td>
+<td data-label="Value"><code>256</code></td>
+<td data-label="Meaning">Embedding and output rank of the lightweight Markov correction head</td>
+<td data-label="Read with">28</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.dspark_n_routed_experts</code></td>
+<td data-label="Value"><code>128</code></td>
+<td data-label="Meaning">Routed expert networks in each DSpark block</td>
+<td data-label="Read with">12, 28</td>
+</tr>
+<tr>
+<td data-label="Field"><code>text_config.dspark_num_experts_per_tok</code></td>
+<td data-label="Value"><code>3</code></td>
+<td data-label="Meaning">Routed experts active per draft position</td>
+<td data-label="Read with">12, 28</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="vision-encoder">Vision encoder</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Value</th>
+<th scope="col">Meaning</th>
+<th scope="col">Read with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Field"><code>vision_config.model_type</code></td>
+<td data-label="Value"><code>deepseek_v41_vision</code></td>
+<td data-label="Meaning">Identifier for the DeepSeek-ViT encoder</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.num_hidden_layers</code></td>
+<td data-label="Value"><code>32</code></td>
+<td data-label="Meaning">Vision transformer blocks</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.hidden_size</code></td>
+<td data-label="Value"><code>1024</code></td>
+<td data-label="Meaning">Width of a vision patch vector</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.num_attention_heads</code></td>
+<td data-label="Value"><code>16</code></td>
+<td data-label="Meaning">Attention heads in each vision block</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.intermediate_size</code></td>
+<td data-label="Value"><code>2816</code></td>
+<td data-label="Meaning">Hidden width of each vision MLP</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.patch_size</code></td>
+<td data-label="Value"><code>14</code></td>
+<td data-label="Meaning">Pixels along each side of a square image patch</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.rope_theta</code></td>
+<td data-label="Value"><code>10000</code></td>
+<td data-label="Meaning">Rotary frequency base for the vision encoder's 2D positions</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.downsample_ratio</code></td>
+<td data-label="Value"><code>3</code></td>
+<td data-label="Meaning">3 × 3 patches are merged into one image position</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.max_image_tokens</code></td>
+<td data-label="Value"><code>1024</code></td>
+<td data-label="Meaning">Full span of positions allowed for one picture, row and boundary markers included</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.min_pixels</code></td>
+<td data-label="Value"><code>295936</code></td>
+<td data-label="Meaning">Lower pixel-area bound used when planning an image size</td>
+<td data-label="Read with">15</td>
+</tr>
+<tr>
+<td data-label="Field"><code>vision_config.max_wh_ratio</code></td>
+<td data-label="Value"><code>null</code></td>
+<td data-label="Meaning">Null: no maximum width-to-height ratio beyond the other size rules</td>
+<td data-label="Read with">15</td>
+</tr>
+</tbody>
+</table></div>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#fields-that-are-easy-to-misread"><span class="ib-n">01</span> <span class="ib-name">Fields that are easy to misread</span></a></li><li><a href="#sources"><span class="ib-n">02</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-other" aria-labelledby="fields-that-are-easy-to-misread">
+<h2 id="fields-that-are-easy-to-misread">Fields that are easy to misread</h2>
+<ul>
+<li><strong><code>dtype</code> is not a description of every weight.</strong> It says <code>bfloat16</code>, and that is the default dtype for tensors a library creates. The released checkpoint mixes BF16, FP32, FP8 E4M3, FP8 E8M0 scales and packed FP4 E2M1 experts, as <a href="ch11.html">chapter 11</a> counts. Read <code>dtype</code> as a library default, not as a format inventory.</li>
+<li><strong><code>vocab_size</code> is not the number of reserved named tokens.</strong> It is 129,280. The underlying vocabulary has 128,000 entries; special and added tokens occupy the remaining IDs, including numbered holders that have no individual name. <a href="ch17.html">Chapter 17</a> separates the counts.</li>
+<li><strong><code>num_key_value_heads</code> says 1, but not everything stored is a key/value pair.</strong> V4.1 stores one 512-number latent entry per token, shared by the query heads, and rotates part of the entry itself (<a href="ch07.html">chapter 7</a>). The field survives because this is the Multi-Query-style interface that loading libraries expect.</li>
+<li><strong><code>compress_ratios</code> has 43 entries, not 40.</strong> The first 40 map to the backbone layers: 0 for window-only layers 0 and 1, 2 for encoder layers 2 to 19, and 1 for decoder layers 20 to 39. Three further zeros account for the drafter's three blocks, stored under the <code>mtp.*</code> namespace (<a href="ch09.html">chapter 9</a>, <a href="ch28.html">chapter 28</a>).</li>
+<li><strong><code>rope_scaling</code> is YaRN, reported nowhere in the two papers.</strong> The configuration says <code>yarn</code>, factor 16, original window 65,536 and boundary parameters 32 and 1; neither the V4 nor the V4.1 report describes applying YaRN (<a href="ch08.html">chapter 8</a>).</li>
+<li><strong><code>attention_dropout: 0.0</code> and <code>use_cache: true</code> are runtime hints.</strong> Dropout is a training regulariser and is off for inference; <code>use_cache</code> tells a generation library to retain the KV state. Neither is a claim about how DeepSeek trained the model.</li>
+<li><strong><code>initializer_range: 0.02</code> is not a disclosed initialisation recipe.</strong> It is the conventional spread stored for libraries that create random weights. The report does not say how V4.1's weights were initialised, and the released inference code never reads the setting (<a href="ch16.html">chapter 16</a>).</li>
+<li><strong><code>max_image_tokens: 1024</code> includes the markers.</strong> The count is n_h × (n_w + 1) + 2 positions: n_h rows of n_w image tokens, a marker after each row, and two boundary markers. A 32 × 32 grid of image tokens would therefore take 1,058 positions and not fit; the largest square is 31 × 31 image tokens, from a 1,302 × 1,302 pixel image, at 994 positions (<a href="ch15.html">chapter 15</a>).</li>
+<li><strong><code>dspark_noise_token_id: 128799</code> is not text the model sees.</strong> It fills the future draft slots of the drafter's own input so that one forward pass can propose several positions. The main tokenizer and prompt format are unaffected (<a href="ch28.html">chapter 28</a>).</li>
+</ul>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214 (model repository)</a></td>
+<td data-label="Used for">The complete <code>config.json</code> at the pinned commit, all values and field names</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2, §4.2.1</td>
+<td data-label="Used for">The architecture and settings that explain the fields</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a></td>
+<td data-label="Used for">V4 settings that the changed-since comparisons in the chapters use</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">September V4.1-Flash repository</a></td>
+<td data-label="Used for">Confirmation that <code>config.json</code> is unchanged between releases</td>
+<td data-label="Key"><code>deepseek2026v41flashrepo</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch31.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 31 · The build plan</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="appendix-b.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix B · Worked numbers</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

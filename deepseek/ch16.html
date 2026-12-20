@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 16 · The whole model, counted — How DeepSeek Works</title>
+<meta name="description" content="Chapters 7 to 15 took DeepSeek-V4.1-Flash-1214 apart, one piece at a time. This chapter puts it back together. It follows one token of a prompt and one…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch16.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 16 · The whole model, counted — How DeepSeek Works">
+<meta property="og:description" content="Chapters 7 to 15 took DeepSeek-V4.1-Flash-1214 apart, one piece at a time. This chapter puts it back together. It follows one token of a prompt and one…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch16.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 16 · The whole model, counted — How DeepSeek Works">
+<meta name="twitter:description" content="Chapters 7 to 15 took DeepSeek-V4.1-Flash-1214 apart, one piece at a time. This chapter puts it back together. It follows one token of a prompt and one…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch15.html">
+<link rel="next" href="ch17.html">
+</head>
+<body class="page-chapter" data-part="network">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 16</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-network">Part III · The rest of the network</a></p>
+<h1>The whole model, counted</h1>
+<p class="chapter-facts">3 figures · 20 min read</p>
+</header>
+<p class="chapter-meta"><em>Part III, The rest of the network. First draft, 18 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede">Chapters 7 to 15 took DeepSeek-V4.1-Flash-1214 apart, one piece at a time. This chapter puts it back together. It follows one token of a prompt and one token of an answer through the whole network, and reads the settings in <code>config.json</code> from the top. Then it counts every parameter in the 48 released weight files until the total matches the 763,205,315,794 that Hugging Face shows, and every byte until it matches the files. Last, it counts what a token costs: the parameters it uses, and the work of writing it with a long context behind it.</p>
+<p><strong>New to this?</strong> Read from the top. Each part of the model gets a paragraph here and a chapter of its own earlier, linked where it comes up. <a href="ch04.html">Chapter 4</a> explains the Transformer that all of it is built on.</p>
+<p><strong>Already know the parts?</strong> Start at <a href="#counting-the-parameters">Counting the parameters</a>, or at <a href="#the-blueprint-page">the blueprint page</a>.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>DeepSeek gives the model's size in round numbers. The V4.1 report says it has 552 billion <strong>backbone</strong> parameters and 196 billion in Engram, and that a token uses 8 billion of them when it's read and 16 billion when it's written (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">V4.1 report, §2.1</a>). Hugging Face counts 763 billion in the released files (<a href="https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214/revision/1589ebaad349c28fa53ee02584ff0b48c1728522">Hugging Face's record</a>). A builder needs exact figures, and these leave three problems:</p>
+<ul>
+<li><strong>What each number covers.</strong> The report doesn't say which parts make up the backbone. Its two figures add up to 748 billion, so about 15 billion of the parameters in the files belong to neither.</li>
+<li><strong>Parameters aren't bytes.</strong> The weights are stored in four formats, from 4 to 32 bits a number, with scales beside them in a fifth that don't count as parameters. Hugging Face lists 557 billion parameters as I8, 8-bit integers, but the files hold only 279 billion bytes of them.</li>
+<li><strong>Parameters aren't work.</strong> What a token costs depends on whether it's read or written, on the length of the context behind it, and on the formats its multiplications run in.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>The model has five parts, drawn together in Figure 16.1. The <strong>embedding</strong> turns each token into a vector. Then come 40 layers, and the <strong>head</strong>, which scores every token in the vocabulary as the next one. Beside them sit the <strong>drafter</strong>, which guesses a few tokens ahead, and the path that turns pictures into tokens. The sections below follow a token through these parts, read the settings, and then count.</p>
+<figure class="fig" id="fig-16-1"><div class="fig-plate"><img src="figures/16-1-the-whole-model.svg" alt="Figure 16.1. The whole of DeepSeek-V4.1-Flash-1214, drawn from the token numbers at the bottom to the scores at the top, with boxes not to scale. Token numbers from 0 to 129,279 pick rows of the embedding, 129,280 by 5,120, 661.9 million parameters, and a path for pictures of 485.3 million puts image tokens in the places of embedding rows. Each vector is copied 4 times and passes up through 40 layers, drawn as a stack of rows, 550.2 billion parameters in all. Layers 0 to 19 are the encoder, run on every token of a prompt. Layers 20 to 39 are the decoder, run on the last 128 tokens of a prompt and on every token written. Layers 0 and 1 read only a window of the last 128 tokens. Layers 2, 8 and 14 make entries of 2 tokens each and choose 512, for themselves and the 5 layers above each. Layer 20 makes an entry for every token from layer 19's output and picks 2,048 blocks of 8 entries, and layers 24, 28, 32 and 36 choose 512 of its entries in those blocks, for themselves and the 3 layers above each. Engram, 196.9 billion parameters, 196.6 billion of them in 2 tables, is added before layers 1 and 14. The drafter, 3 layers with 128 experts each and 14.2 billion parameters, takes the inputs of layers 37, 38 and 39 and shares the embedding and head. A panel shows the inside of every layer, from the bottom up: the 4 copies mixed into 1, RMSNorm and attention of 126.6 million parameters, a mix back into 4 copies, then the same around RMSNorm, a gate of 2.0 million, and 6 of 384 experts plus 1 shared, 35.4 million each. The mixing holds 1.0 million parameters and the norms 10,240. Attention reads a window of 128, and from layer 2 up 512 entries more. A layer holds 13.75 billion parameters, of which a token uses 377.3 million. At the top, the 4 copies are mixed into 1 and normalised, and the head, 129,280 by 5,120, 661.9 million parameters, gives a score for each of 129,280 tokens." width="760" height="800" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 16.1.</span> DeepSeek-V4.1-Flash-1214, every part in place.</figcaption></figure>
+<h3 id="one-token-read">One token, read</h3>
+<p>Take a token in the middle of a long prompt. The tokeniser has turned the text into token numbers from 0 to 129,279, one of the subjects of <a href="ch22.html">chapter 22</a>. The token's number picks a row of the embedding, a table of 129,280 rows of 5,120 numbers, and that row becomes its vector (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1256">code</a>). The vector is copied 4 times, because the residual stream of <a href="ch13.html">chapter 13</a> is 4 copies of 5,120 numbers (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1261">code</a>).</p>
+<p>The token then passes through layers 0 to 19, the encoder of <a href="ch09.html">chapter 9</a>. Every layer follows the same plan. It mixes the 4 copies into one input, normalises it, runs attention and mixes the result back into the copies. Then it does the same around the experts. Attention reads a window of the last 128 tokens and, from layer 2 on, 512 entries chosen from a store (<a href="ch08.html">chapter 8</a>). In layers 2 to 19, each stored entry merges 2 tokens. Only layers 2, 8 and 14 make entries and choose among them, and the layers above each one reuse its entries and its choices (<a href="ch10.html">chapter 10</a>). The experts' half sends the token through 6 experts chosen from 384, and through 1 shared expert (<a href="ch12.html">chapter 12</a>). Before layers 1 and 14, Engram adds rows that it looks up for the runs of 2, 3 and 4 tokens ending at this one (<a href="ch14.html">chapter 14</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1265-L1266">code</a>).</p>
+<p>Layer 20 begins the decoder. It takes layer 19's output and makes the decoder's stored entry for the token, with the key its indexer will score. That's where a prompt token stops, unless it's one of the last 128 (<a href="ch09.html">chapter 9</a>). Read this way, a token uses 7.9 billion parameters (calculated), the report's 8 billion.</p>
+<h3 id="one-token-written">One token, written</h3>
+<p>A token of the answer goes all the way. After layers 0 to 19, it passes through layers 20 to 39. Each of them reads its own window of 128 and 512 entries from the store that layer 20 makes. Layer 20's indexer also picks the 2,048 most promising blocks of 8 entries, and the indexers of layers 24, 28, 32 and 36 choose only within them (<a href="ch10.html">chapter 10</a>). At the inputs of layers 37, 38 and 39, the code keeps the average of the 4 copies for the drafter (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1268-L1269">code</a>).</p>
+<p>After layer 39, the copies are mixed into one and normalised, then multiplied by the head, a matrix of 129,280 × 5,120 kept apart from the embedding's. The result is a score in FP32 for each token in the vocabulary, and the next token is drawn from these scores (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1271-L1273">code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1007-L1008">code</a>). Written this way, a token uses 16.1 billion parameters (calculated), the report's 16 billion.</p>
+<p>The drafter, DSpark, guesses the next few tokens so that the model can check several of them in one step (<a href="ch28.html">chapter 28</a>). It has 3 layers built like the main ones, with windows but no stores. Each has 128 routed experts, 3 of them chosen for a token, and a shared one. It borrows the main embedding and head (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1212-L1216">code</a>). DeepSeek trained it separately, after the backbone's pre-training (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">§2.1</a>).</p>
+<p>A picture enters the prompt as image tokens, which take the places of embedding rows (<a href="ch15.html">chapter 15</a>). From there it's read like text, except that it gets nothing from Engram and its tokens choose experts with biases of their own.</p>
+<h3 id="the-settings-from-the-top">The settings, from the top</h3>
+<p><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json"><code>config.json</code></a> has 11 entries at its top level. Eight are single settings. Four of them name the model, its default format and a library version, and the other four give the token numbers for the start and end of a text, for padding and for pictures, which <a href="ch22.html">chapter 22</a> explains. Three are blocks: <code>quantization_config</code>, the formats of <a href="ch11.html">chapter 11</a>, <code>vision_config</code>, the encoder of <a href="ch15.html">chapter 15</a>, and <code>text_config</code>, the language model. Its 59 settings come in this order:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Settings of <code>text_config</code>, in order</th>
+<th scope="col">What they set</th>
+<th scope="col">Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Settings of text_config , in order"><code>model_type</code></td>
+<td data-label="What they set">The name of the text model's type</td>
+<td data-label="Chapter">16</td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>vocab_size</code>, <code>hidden_size</code>, <code>moe_intermediate_size</code>, <code>num_hidden_layers</code></td>
+<td data-label="What they set">The vocabulary, the width, an expert's width and the layers</td>
+<td data-label="Chapter">16 and <a href="ch12.html">12</a></td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>num_attention_heads</code> to <code>o_groups</code>, 7 settings</td>
+<td data-label="What they set">The heads, the one key they share, and the squeezed queries and outputs</td>
+<td data-label="Chapter"><a href="ch07.html">7</a> and <a href="ch08.html">8</a></td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>hidden_act</code>, <code>swiglu_limit</code>, <code>rms_norm_eps</code></td>
+<td data-label="What they set">The experts' function and clamps, and the norms</td>
+<td data-label="Chapter"><a href="ch12.html">12</a> and <a href="ch13.html">13</a></td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>attention_bias</code> to <code>tie_word_embeddings</code>, 5 settings</td>
+<td data-label="What they set">Flags for libraries that load the model</td>
+<td data-label="Chapter">16</td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>max_position_embeddings</code>, <code>rope_theta</code>, <code>rope_scaling</code></td>
+<td data-label="What they set">The longest context, and positions</td>
+<td data-label="Chapter"><a href="ch08.html">8</a></td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>n_routed_experts</code> to <code>routed_scaling_factor</code>, 7 settings</td>
+<td data-label="What they set">The experts and how they're chosen</td>
+<td data-label="Chapter"><a href="ch12.html">12</a></td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>sliding_window</code> to <code>candidate_block_size</code>, 11 settings</td>
+<td data-label="What they set">Windows, stores and indexers</td>
+<td data-label="Chapter"><a href="ch08.html">8</a> and <a href="ch10.html">10</a></td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>hc_mult</code>, <code>hc_sinkhorn_iters</code>, <code>hc_eps</code></td>
+<td data-label="What they set">The copies of the residual stream</td>
+<td data-label="Chapter"><a href="ch13.html">13</a></td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>engram_layer_ids</code> to <code>engram_compressed_vocab_size</code>, 8 settings</td>
+<td data-label="What they set">Engram</td>
+<td data-label="Chapter"><a href="ch14.html">14</a></td>
+</tr>
+<tr>
+<td data-label="Settings of text_config , in order"><code>num_nextn_predict_layers</code>, and 6 settings that begin with <code>dspark_</code></td>
+<td data-label="What they set">The drafter</td>
+<td data-label="Chapter"><a href="ch28.html">28</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>This chapter's own settings are listed on <a href="#settings">the blueprint page</a>. Three of them set the size: <code>vocab_size</code> is 129,280, <code>hidden_size</code> 5,120 and <code>num_hidden_layers</code> 40. <code>tie_word_embeddings</code> is false, so the head has its own matrix rather than reusing the embedding's, and each holds 661,913,600 parameters. The reference code takes its settings from a file of its own, <code>inference/config.json</code>, rather than from <code>config.json</code>. It holds the same values under shorter names, such as <code>dim</code> for <code>hidden_size</code> and <code>n_mtp_layers</code> for <code>num_nextn_predict_layers</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/generate.py#L123-L124">code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/config.json">settings</a>).</p>
+<h3 id="counting-the-parameters">Counting the parameters</h3>
+<p>Each of the 48 files begins with a header that lists its tensors, with the name, format and shape of each (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model.safetensors.index.json">index</a>). Together they list 96,085 tensors. Leave out the scales, count each byte of FP4 as two numbers, and the tensors hold 763,205,315,794 parameters, exactly Hugging Face's count (calculated). The table groups them, largest first:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Parameters</th>
+<th scope="col">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Routed experts, 384 in each of 40 layers</td>
+<td data-label="Parameters">543,581,798,400</td>
+<td data-label="Share">71.22%</td>
+</tr>
+<tr>
+<td data-label="Part">Engram's tables, before layers 1 and 14</td>
+<td data-label="Parameters">196,613,849,600</td>
+<td data-label="Share">25.76%</td>
+</tr>
+<tr>
+<td data-label="Part">Drafter, 3 layers</td>
+<td data-label="Parameters">14,225,362,530</td>
+<td data-label="Share">1.86%</td>
+</tr>
+<tr>
+<td data-label="Part">Attention in 40 layers, with 4 compressors and 8 indexers</td>
+<td data-label="Parameters">5,126,564,864</td>
+<td data-label="Share">0.67%</td>
+</tr>
+<tr>
+<td data-label="Part">Shared experts, 1 in each layer</td>
+<td data-label="Parameters">1,415,577,600</td>
+<td data-label="Share">0.19%</td>
+</tr>
+<tr>
+<td data-label="Part">Embedding, and the head with its norm</td>
+<td data-label="Parameters">1,323,832,320</td>
+<td data-label="Share">0.17%</td>
+</tr>
+<tr>
+<td data-label="Part">Path for pictures</td>
+<td data-label="Parameters">485,268,480</td>
+<td data-label="Share">0.06%</td>
+</tr>
+<tr>
+<td data-label="Part">Engram's projections</td>
+<td data-label="Parameters">314,654,720</td>
+<td data-label="Share">0.04%</td>
+</tr>
+<tr>
+<td data-label="Part">Gates, mHC and norms</td>
+<td data-label="Parameters">118,407,280</td>
+<td data-label="Share">0.02%</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>In all</strong></td>
+<td data-label="Parameters"><strong>763,205,315,794</strong></td>
+<td data-label="Share"><strong>100%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from the 48 shard headers. The blueprint page breaks each row down.</em></p>
+<p>Two parts hold 97% of the parameters: the routed experts and Engram's tables. The parts that every written token passes through hold about 1%: attention, the shared experts, the embedding, the head, the gates, mHC and Engram's projections. The September release has the same tensors and the same count (<a href="https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash/revision/314113f8a7dadb388215396ba5fbee2c610a04d6">its record</a>): 1214 changed the weights, not their shapes.</p>
+<p>Hugging Face's count by format hides two things. It lists 557,171,343,360 parameters as I8, but the files hold half as many bytes in that format, 278,585,671,680, because each byte packs two FP4 numbers (<a href="ch11.html">chapter 11</a>). And it leaves out the 23,563,015,184 scales, stored as E8M0, which aren't parameters.</p>
+<h3 id="what-the-reports-figures-count">What the report's figures count</h3>
+<p>Take away Engram, which holds 196,928,504,320 parameters with its projections, the drafter and the path for pictures. Then 551,566,180,464 remain: the embedding, the 40 layers and the head (calculated). That's 552 billion to the nearest billion, the report's backbone. The report doesn't define the word, though. With the path for pictures kept in, the count is 552,051,448,944, also 552 billion, so the figure can't tell whether the path for pictures counts. It does rule out the drafter, which would add 14 billion.</p>
+<p>The report's 196 billion for Engram is a little low by either count. Its tables hold 196.6 billion parameters, and its projections 0.3 billion more.</p>
+<h3 id="counting-the-bytes">Counting the bytes</h3>
+<p>The 48 files hold 510,296,712,944 bytes (<a href="https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522">file list</a>). Each starts with 8 bytes that give the length of its header, then the header, then the tensors' data, end to end with no gaps. The headers and their lengths take 10,689,944 bytes, and the data 510,286,023,000 (calculated). The data is each format's parameters times its size, plus the scales:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Format</th>
+<th scope="col">Parameters</th>
+<th scope="col">Bytes each</th>
+<th scope="col">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Format">BF16</td>
+<td data-label="Parameters">1,976,441,856</td>
+<td data-label="Bytes each">2</td>
+<td data-label="Bytes">3,952,883,712</td>
+</tr>
+<tr>
+<td data-label="Format">FP32</td>
+<td data-label="Parameters">42,307,282</td>
+<td data-label="Bytes each">4</td>
+<td data-label="Bytes">169,229,128</td>
+</tr>
+<tr>
+<td data-label="Format">FP8, E4M3</td>
+<td data-label="Parameters">204,015,223,296</td>
+<td data-label="Bytes each">1</td>
+<td data-label="Bytes">204,015,223,296</td>
+</tr>
+<tr>
+<td data-label="Format">FP4, E2M1, two to a byte</td>
+<td data-label="Parameters">557,171,343,360</td>
+<td data-label="Bytes each">0.5</td>
+<td data-label="Bytes">278,585,671,680</td>
+</tr>
+<tr>
+<td data-label="Format">Scales, E8M0</td>
+<td data-label="Parameters"></td>
+<td data-label="Bytes each">1</td>
+<td data-label="Bytes">23,563,015,184</td>
+</tr>
+<tr>
+<td data-label="Format"><strong>In all</strong></td>
+<td data-label="Parameters"><strong>763,205,315,794</strong></td>
+<td data-label="Bytes each"></td>
+<td data-label="Bytes"><strong>510,286,023,000</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from the shard headers. The parameters in each format are exactly Hugging Face's, with I8 read as FP4.</em></p>
+<p>The scales are of three kinds (<a href="ch11.html">chapter 11</a>). There's one for every 32 FP4 numbers, 17,411,604,480 in all, and one for every 32 numbers in Engram's tables, 6,144,182,800. The other FP8 matrices have one for each block of 32 × 32, 7,227,904 in all. On average a parameter takes 5.35 bits (calculated).</p>
+<p>The formats shift the shares, as Figure 16.2 shows. The routed experts hold 71.2% of the parameters but 56.6% of the bytes, and Engram's tables 25.8% of the parameters but 39.7% of the bytes.</p>
+<figure class="fig" id="fig-16-2"><div class="fig-plate"><img src="figures/16-2-parameters-and-bytes.svg" alt="Figure 16.2. Two bars, each divided by part. The top bar is the 763.2 billion parameters: routed experts, stored in FP4, 71.2%, Engram's tables, stored in FP8, 25.8%, the drafter 1.9% and everything else 1.2%. The bottom bar is the 510.3 billion bytes of data: routed experts 56.6%, Engram's tables 39.7%, the drafter 1.6% and everything else 2.1%. Dashed lines join the boundaries between parts in the two bars. FP4 takes 17/32 of a byte for each parameter, its scales included, and FP8 takes 33/32, so the experts' share shrinks and the tables' share grows." width="760" height="350" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 16.2.</span> Where the parameters and the bytes are.</figcaption></figure>
+<h3 id="the-parameters-a-token-uses">The parameters a token uses</h3>
+<p>A layer holds 13,754,511,990 parameters, most of them in its 384 routed experts, but a token uses only 377,303,286 of them (calculated). They're attention's 126,617,408, seven experts at 35,389,440 each, the gate's 1,966,464, mHC's 983,094 and the two norms' 10,240. Layers that make entries or choose them add 5 to 11 million each. Adding the rest gives both of the report's figures:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">A token read</th>
+<th scope="col">A token written</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Embedding, one row</td>
+<td data-label="A token read">5,120</td>
+<td data-label="A token written">5,120</td>
+</tr>
+<tr>
+<td data-label="">Engram, its projections and 24 rows in each of 2 layers</td>
+<td data-label="A token read">314,667,008</td>
+<td data-label="A token written">314,667,008</td>
+</tr>
+<tr>
+<td data-label="">Layers 0 to 19, with 10,715,776 more in each of layers 2, 8 and 14</td>
+<td data-label="A token read">7,578,213,048</td>
+<td data-label="A token written">7,578,213,048</td>
+</tr>
+<tr>
+<td data-label="">Layer 20</td>
+<td data-label="A token read">2,692,736, for its stored entry</td>
+<td data-label="A token written">385,397,622</td>
+</tr>
+<tr>
+<td data-label="">Layers 21 to 39, with 5,406,720 more in each of layers 24, 28, 32 and 36</td>
+<td data-label="A token read"></td>
+<td data-label="A token written">7,190,389,314</td>
+</tr>
+<tr>
+<td data-label="">Final norm and head</td>
+<td data-label="A token read"></td>
+<td data-label="A token written">661,918,720</td>
+</tr>
+<tr>
+<td data-label=""><strong>In all</strong></td>
+<td data-label="A token read"><strong>7,895,577,912</strong></td>
+<td data-label="A token written"><strong>16,130,590,832</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from the shard headers, for a token of text. The gate's count includes its 384 biases for text.</em></p>
+<p>The report doesn't list the parts it counted. These counts include the head, which writing needs and reading doesn't. Without its 661.9 million, writing would use 15.5 billion.</p>
+<h3 id="the-work-of-writing-a-token">The work of writing a token</h3>
+<p>Each multiplication a token needs comes with an addition, and the pair is a <strong>multiply-add</strong>, two floating-point operations or FLOPs. Almost every parameter a written token uses sits in a matrix and takes part in one multiply-add, so its matrices cost 16.1 billion (calculated). Attention adds two kinds of work that depend on the context. Reading an entry costs 2 × 64 × 512 = 65,536 multiply-adds, since each of the 64 heads compares its query with the entry and then collects it (<a href="ch08.html">chapter 8</a>). Once the context reaches 1,024 tokens, the 40 layers read 24,576 entries, 1.6 billion multiply-adds, however long it grows.</p>
+<p>Choosing does grow. Each of the 8 indexers scores entries with 32 heads of 128 numbers, 4,096 multiply-adds an entry. At 4,096 tokens the indexers score 26,624 entries. At 1,048,576 they score 2,686,976: every entry stored by layers 2, 8, 14 and 20, and for the other four indexers only those in layer 20's 2,048 blocks (<a href="ch10.html">chapter 10</a>). That's 0.1 billion multiply-adds at 4,096 tokens and 11.0 billion at a million (calculated). Norms, the mixing of the 4 copies and the weighing of the indexer heads' scores are left out, as they add under 1%.</p>
+<p>So the work grows from 17.8 billion multiply-adds at 4,096 tokens to 28.7 billion at a million, by 61% (calculated). The report counts in a different way. It weights each operation by its format, BF16 by 1, FP8 by 0.5 and FP4 by 0.25, and finds that a context 256 times as long "increases its Decode FLOPs by only 1/4" (<a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>). Weighted the same way, this count grows by 25%, from 10.77 billion to 13.50 billion (calculated). Figure 16.3 shows how. The weights follow the code:</p>
+<ul>
+<li><strong>Matrices in FP8</strong> count 0.5. They multiply inputs rounded to FP8 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L181-L207">code</a>).</li>
+<li><strong>The experts</strong> count 0.5 as well. Their weights are FP4, but the kernel turns them into FP8 and multiplies in FP8 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/kernel.py#L486-L497">code</a>).</li>
+<li><strong><code>wo_a</code></strong> counts 1. It's stored in FP8 but turned back into BF16 before use (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L784-L789">code</a>), like the indexers' head weights and layer 20's compressor, which are stored in BF16.</li>
+<li><strong>Matrices in FP32</strong> count 1 too, since the report gives FP32 no weight. The code runs the head (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1014">code</a>), the gates (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L813">code</a>), mHC (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L954-L956">code</a>) and the compressors of layers 2, 8 and 14 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L444-L448">code</a>) in FP32.</li>
+<li><strong>Reading entries</strong> counts 1. Attention takes the stored entries in BF16 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/kernel.py#L328-L331">code</a>).</li>
+<li><strong>Scoring</strong> counts 0.25. Index queries and keys are rounded to FP4 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L551-L557">code</a>) and multiplied in FP4 (<a href="ch11.html">chapter 11</a>).</li>
+</ul>
+<figure class="fig" id="fig-16-3"><div class="fig-plate"><img src="figures/16-3-work-per-token.svg" alt="Figure 16.3. Stacked bars of the weighted multiply-adds to write one token, for contexts of 1K to 1M tokens, each step twice the one before. In every bar, the matrices, weighted by format, take 9.1 billion and reading 24,576 entries takes 1.6 billion. Scoring entries in FP4 grows with the context, from under 0.01 billion at 1K to 2.75 billion at 1M. The total is 10.77 billion at 4K and 13.50 billion at 1M, 25% more." width="760" height="400" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 16.3.</span> The work of writing one token, as the context grows.</figcaption></figure>
+<p>Three things keep the growth near a quarter. Reading stops growing at 1,024 tokens. The pool of blocks caps what four of the indexers score: without it they would score every entry, and the total would grow by 65%. And scoring runs in FP4: counted at BF16's weight, the growth would be 100%. Other readings of the code move the result less. Counting the experts at 0.25, as FP4, gives 31%. Counting <code>wo_a</code> at 0.5, as stored, gives 27%, and so does reading at 0.5, as if in FP8. Counting FP32 at 2 gives 24%, and the three lower weights together give 38%. The report doesn't say which operations it counted, so the 25% here is a reconstruction, not DeepSeek's own working.</p>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers DeepSeek-V4.1-Flash-1214 as a whole: the settings this chapter explains, the order of steps for a token, the counts as formulas, what the model holds and what changed since V4-Flash. The code is <code>Transformer</code> in <code>inference/model.py</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a>).</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>architectures</code></td>
+<td data-label="Value">DeepseekV41ForCausalLM</td>
+<td data-label="What it sets">The model's class, for libraries that load models by name</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>model_type</code></td>
+<td data-label="Value">deepseek_v41</td>
+<td data-label="What it sets">Its type, for the same libraries. The text model's is deepseek_v41_text</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>dtype</code></td>
+<td data-label="Value">bfloat16</td>
+<td data-label="What it sets">The format of weights not rounded to FP8 or FP4, apart from a few in FP32</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>transformers_version</code></td>
+<td data-label="Value">5.6.0</td>
+<td data-label="What it sets">A version of Hugging Face's Transformers library</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>vocab_size</code></td>
+<td data-label="Value">129280</td>
+<td data-label="What it sets">Tokens in the vocabulary: rows of the embedding and of the head</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>hidden_size</code></td>
+<td data-label="Value">5120</td>
+<td data-label="What it sets">Numbers in a token's vector, and in each copy of the stream</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>num_hidden_layers</code></td>
+<td data-label="Value">40</td>
+<td data-label="What it sets">Layers, counted from 0 to 39</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>attention_bias</code></td>
+<td data-label="Value">false</td>
+<td data-label="What it sets">Attention's projections have no biases</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>attention_dropout</code></td>
+<td data-label="Value">0.0</td>
+<td data-label="What it sets">No dropout in attention</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>initializer_range</code></td>
+<td data-label="Value">0.02</td>
+<td data-label="What it sets">The spread of random starting weights, for libraries that create them</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>use_cache</code></td>
+<td data-label="Value">true</td>
+<td data-label="What it sets">Keep entries between steps, for libraries that run the model</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>tie_word_embeddings</code></td>
+<td data-label="Value">false</td>
+<td data-label="What it sets">The head has its own matrix, apart from the embedding's</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>The first four sit at the top level of <code>config.json</code>, the rest in <code>text_config</code>. The report gives the layers and the width (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>). Of the five flags, only <code>attention_bias</code> and <code>tie_word_embeddings</code> describe the released weights, which have no biases in attention and a separate head. The other three matter only to libraries that train the model or run it.</p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> in the code, from <code>Transformer.forward</code>, <code>Block.forward</code> and <code>ParallelHead</code> in <code>inference/model.py</code>, except step 5, which follows the report as <a href="ch09.html">chapter 9</a> explains.</p>
+<ol>
+<li><strong>Tokenise</strong> the text into numbers from 0 to 129,279.</li>
+<li><strong>Embed.</strong> Take each token's row of the embedding, 5,120 numbers. A picture's span takes image vectors instead (<a href="ch15.html">chapter 15</a>).</li>
+<li><strong>Copy</strong> each vector 4 times, for mHC.</li>
+<li><strong>Run layers 0 to 39.</strong> Before layers 1 and 14, add Engram's lookup. In each layer, mix the copies into one input, apply RMSNorm and attention, and mix the result back. Then do the same around the experts.</li>
+<li><strong>Read a prompt</strong> through layers 0 to 19 and the entries of layer 20, except for its last 128 tokens, which pass through all 40 layers.</li>
+<li><strong>Keep</strong> the inputs of layers 37, 38 and 39, averaged over the 4 copies, for the drafter.</li>
+<li><strong>Score.</strong> After layer 39, mix the copies into one, apply RMSNorm, and multiply by the head: 129,280 scores in FP32.</li>
+<li><strong>Choose</strong> the next token from the scores, and feed it back in at step 1.</li>
+</ol>
+<p>The same counts as formulas:</p>
+<pre><code class="language-text">X       = 3 × 5,120 × 2,304 = 35,389,440                one expert: w1, w2, w3
+A       = 126,617,408                                   attention, in each layer
+layer   = A + 385·X + 1,966,848 + 983,094 + 10,240      = 13,754,511,990
+P       = 661,913,600 + 40·layer + 61,868,544           embedding, layers, compressors
+          + 661,918,720                                 and indexers, head: 551,566,180,464
+          + 196,928,504,320 + 14,225,362,530            Engram, drafter
+          + 485,268,480                                 pictures: 763,205,315,794 in all
+
+bytes   = 2·BF16 + 4·FP32 + FP8 + FP4/2 + scales        = 510,286,023,000
+scales  = FP4/32 + T/32 + (FP8 − T)/1,024               T = Engram's tables
+
+used    = A + 7·X + 1,966,464 + 983,094 + 10,240        = 377,303,286 in a layer
+read    = 20·used + 3 × 10,715,776 + 314,667,008        = 7,895,577,912
+          + 2,692,736 + 5,120
+write   = 40·used + 61,868,544 + 314,667,008            = 16,130,590,832
+          + 661,918,720 + 5,120
+
+work(n) = M + 65,536·R + 0.25 × 4,096·S(n)              weighted multiply-adds
+M       = 0.5 × 13,988,003,840 + 2,141,716,480          matrices in FP8, then BF16 and FP32
+R       = 2 × 128 + 38 × (128 + 512) = 24,576           entries read, once n ≥ 1,024
+S(n)    = 3·n/2 + n + 4·min(n, 16,384)                  entries scored
+</code></pre>
+<h3 id="what-the-model-holds">What the model holds</h3>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 6" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Shape</th>
+<th scope="col">Parameters</th>
+<th scope="col">Stored as</th>
+<th scope="col">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Embedding</td>
+<td data-label="Shape">129,280 × 5,120</td>
+<td data-label="Parameters">661,913,600</td>
+<td data-label="Stored as">BF16</td>
+<td data-label="Bytes">1,323,827,200</td>
+</tr>
+<tr>
+<td data-label="Part">Attention, 40 layers</td>
+<td data-label="Shape">126,617,408 each (<a href="ch07.html">chapter 7</a>)</td>
+<td data-label="Parameters">5,064,696,320</td>
+<td data-label="Stored as">FP8, norms in BF16, sinks in FP32</td>
+<td data-label="Bytes">5,069,721,600</td>
+</tr>
+<tr>
+<td data-label="Part">Compressors, 4, and indexers, 8</td>
+<td data-label="Shape">7 of 512 × 5,120, 8 of 4,096 × 1,280, 8 of 32 × 5,120, 4 of 128 × 512, and norms</td>
+<td data-label="Parameters">61,868,544</td>
+<td data-label="Stored as">BF16, index queries in FP8</td>
+<td data-label="Bytes">81,835,008</td>
+</tr>
+<tr>
+<td data-label="Part">Routed experts, 40 × 384</td>
+<td data-label="Shape">35,389,440 each</td>
+<td data-label="Parameters">543,581,798,400</td>
+<td data-label="Stored as">FP4</td>
+<td data-label="Bytes">288,777,830,400</td>
+</tr>
+<tr>
+<td data-label="Part">Shared experts, 40</td>
+<td data-label="Shape">35,389,440 each</td>
+<td data-label="Parameters">1,415,577,600</td>
+<td data-label="Stored as">FP8</td>
+<td data-label="Bytes">1,416,960,000</td>
+</tr>
+<tr>
+<td data-label="Part">Gates, 40</td>
+<td data-label="Shape">384 × 5,120, and 2 sets of 384 biases</td>
+<td data-label="Parameters">78,673,920</td>
+<td data-label="Stored as">BF16, biases in FP32</td>
+<td data-label="Bytes">157,409,280</td>
+</tr>
+<tr>
+<td data-label="Part">Norms, 2 in each layer</td>
+<td data-label="Shape">5,120</td>
+<td data-label="Parameters">409,600</td>
+<td data-label="Stored as">BF16</td>
+<td data-label="Bytes">819,200</td>
+</tr>
+<tr>
+<td data-label="Part">mHC, 2 in each layer</td>
+<td data-label="Shape">24 × 20,480, 24 and 3</td>
+<td data-label="Parameters">39,323,760</td>
+<td data-label="Stored as">FP32</td>
+<td data-label="Bytes">157,295,040</td>
+</tr>
+<tr>
+<td data-label="Part">Engram's tables, 2</td>
+<td data-label="Shape">384,006,168 and 384,016,682 rows of 256</td>
+<td data-label="Parameters">196,613,849,600</td>
+<td data-label="Stored as">FP8</td>
+<td data-label="Bytes">202,758,032,400</td>
+</tr>
+<tr>
+<td data-label="Part">Engram's projections, 2</td>
+<td data-label="Shape">25,600 × 6,144, and 2 of 4 × 5,120</td>
+<td data-label="Parameters">314,654,720</td>
+<td data-label="Stored as">FP8, BF16</td>
+<td data-label="Bytes">315,043,840</td>
+</tr>
+<tr>
+<td data-label="Part">Final norm and head</td>
+<td data-label="Shape">5,120, and 129,280 × 5,120</td>
+<td data-label="Parameters">661,918,720</td>
+<td data-label="Stored as">BF16</td>
+<td data-label="Bytes">1,323,837,440</td>
+</tr>
+<tr>
+<td data-label="Part">Drafter, 3 layers</td>
+<td data-label="Shape">Each like a main layer with 128 experts, plus 5,120 × 15,360 to join the 3 inputs, a head of 2 × 129,280 × 256 of its own, and a few small parts</td>
+<td data-label="Parameters">14,225,362,530</td>
+<td data-label="Stored as">FP4 experts, the rest FP8, BF16 and FP32</td>
+<td data-label="Bytes">7,932,874,632</td>
+</tr>
+<tr>
+<td data-label="Part">Path for pictures</td>
+<td data-label="Shape"><a href="ch15.html">Chapter 15</a></td>
+<td data-label="Parameters">485,268,480</td>
+<td data-label="Stored as">BF16</td>
+<td data-label="Bytes">970,536,960</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>In all</strong></td>
+<td data-label="Shape"></td>
+<td data-label="Parameters"><strong>763,205,315,794</strong></td>
+<td data-label="Stored as"></td>
+<td data-label="Bytes"><strong>510,286,023,000</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from the shard headers, where the parts are <code>embed</code>, <code>layers.0</code> to <code>layers.39</code>, <code>norm</code> and <code>head</code>, then <code>mtp.0</code> to <code>mtp.2</code>, <code>vision</code>, <code>aligner</code> and the 3 markers. The bytes include each part's scales.</em></p>
+<h3 id="changed-since-v4-flash">Changed since V4-Flash</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">V4-Flash</th>
+<th scope="col">V4.1-Flash-1214</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Layers</td>
+<td data-label="V4-Flash">43 of 4,096 numbers</td>
+<td data-label="V4.1-Flash-1214">40 of 5,120 numbers</td>
+</tr>
+<tr>
+<td data-label="">Routed experts</td>
+<td data-label="V4-Flash">256 in a layer, 2,048 wide, 6 chosen</td>
+<td data-label="V4.1-Flash-1214">384 in a layer, 2,304 wide, 6 chosen</td>
+</tr>
+<tr>
+<td data-label="">Experts of layers 0 to 2</td>
+<td data-label="V4-Flash">Chosen by token number</td>
+<td data-label="V4.1-Flash-1214">Chosen by the gate, as in every layer</td>
+</tr>
+<tr>
+<td data-label="">Stores</td>
+<td data-label="V4-Flash">4 or 128 tokens to an entry, in alternate layers</td>
+<td data-label="V4.1-Flash-1214">2 tokens in layers 2 to 19, 1 in layers 20 to 39</td>
+</tr>
+<tr>
+<td data-label="">Index heads</td>
+<td data-label="V4-Flash">64</td>
+<td data-label="V4.1-Flash-1214">32</td>
+</tr>
+<tr>
+<td data-label="">Engram</td>
+<td data-label="V4-Flash">None</td>
+<td data-label="V4.1-Flash-1214">2 tables, 196.6 billion parameters</td>
+</tr>
+<tr>
+<td data-label="">Pictures</td>
+<td data-label="V4-Flash">In a separate model, Vision-Exp</td>
+<td data-label="V4.1-Flash-1214">Built in, 485 million parameters</td>
+</tr>
+<tr>
+<td data-label="">Drafter</td>
+<td data-label="V4-Flash">1 layer</td>
+<td data-label="V4.1-Flash-1214">3 layers</td>
+</tr>
+<tr>
+<td data-label="">FP8 blocks</td>
+<td data-label="V4-Flash">128 × 128</td>
+<td data-label="V4.1-Flash-1214">32 × 32</td>
+</tr>
+<tr>
+<td data-label="">Size, reported</td>
+<td data-label="V4-Flash">284 billion, 13 billion active</td>
+<td data-label="V4.1-Flash-1214">552 billion and 196 billion in Engram, 8 or 16 billion active</td>
+</tr>
+<tr>
+<td data-label="">Parameters in the files</td>
+<td data-label="V4-Flash">290,944,616,402</td>
+<td data-label="V4.1-Flash-1214">763,205,315,794</td>
+</tr>
+<tr>
+<td data-label="">Bytes in the weight files</td>
+<td data-label="V4-Flash">159,622,520,421</td>
+<td data-label="V4.1-Flash-1214">510,296,712,944</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: in the code, from V4-Flash's <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/config.json">settings</a> and <a href="https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Flash/revision/60d8d70770c6776ff598c94bb586a859a38244f1">Hugging Face's record</a> of it, and from 1214's files as counted above. The sizes are reported in the <a href="https://arxiv.org/html/2606.19348v1#S1">V4 report, §1</a>, and in the V4.1 report, §2.1.</em></p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Show that the 763,205,315,794 parameters and 510,286,023,000 bytes of data follow from the settings. Start with the two parts that hold 97% of the parameters. You need:</p>
+<ul>
+<li>An expert holds three matrices of 5,120 × 2,304 numbers. Each of the 40 layers has 384 routed experts, and each of the drafter's 3 layers has 128.</li>
+<li>Engram's two tables have 384,006,168 and 384,016,682 rows of 256 numbers (<a href="ch14.html">chapter 14</a>).</li>
+<li>The routed experts are stored in FP4, half a byte a number, and the tables in FP8, a byte a number. Both have a 1-byte scale for every 32 numbers.</li>
+<li>Everything else, from the table on the blueprint page: 9,420,122,834 parameters in 11,530,714,440 bytes.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Parameters</th>
+<th scope="col">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Routed experts, 15,744 × 35,389,440</td>
+<td data-label="Parameters">557,171,343,360</td>
+<td data-label="Bytes">× 17/32 = 295,997,276,160</td>
+</tr>
+<tr>
+<td data-label="">Engram's tables, 768,022,850 × 256</td>
+<td data-label="Parameters">196,613,849,600</td>
+<td data-label="Bytes">× 33/32 = 202,758,032,400</td>
+</tr>
+<tr>
+<td data-label="">Everything else</td>
+<td data-label="Parameters">9,420,122,834</td>
+<td data-label="Bytes">11,530,714,440</td>
+</tr>
+<tr>
+<td data-label=""><strong>In all</strong></td>
+<td data-label="Parameters"><strong>763,205,315,794</strong></td>
+<td data-label="Bytes"><strong>510,286,023,000</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The routed experts, the main model's and the drafter's together, are exactly the 557,171,343,360 parameters that Hugging Face lists as I8 (calculated). So that figure counts FP4 numbers, two to a byte. The files add 10,689,944 bytes of headers, for 510,296,712,944 in all.</p>
+<p><strong>A second check.</strong> Count the parameters a written token uses, and how the work of writing it grows from 4,096 tokens of context to 1,048,576. A layer gives it 126,617,408 + 7 × 35,389,440 + 1,966,464 + 983,094 + 10,240 = 377,303,286 parameters. Forty layers, the 61,868,544 of the compressors and indexers, Engram's 314,667,008, the head's 661,918,720 and one row of the embedding make 16,130,590,832 (calculated), the report's 16 billion. In weighted multiply-adds, the matrices cost 9,135,718,400, and reading 24,576 entries costs 1,610,612,736 at any context of 1,024 tokens or more. Scoring costs 0.25 × 4,096 × 26,624 = 27,262,976 at 4,096 tokens and 0.25 × 4,096 × 2,686,976 = 2,751,463,424 at 1,048,576. The total grows from 10,773,594,112 to 13,497,794,560, by 25% (calculated). That's the report's quarter, and it rests on the pool and on scoring in FP4: with scoring counted in BF16, the total would double instead.</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>What the backbone includes.</strong> The report doesn't define it. The model without Engram, the drafter and the path for pictures comes to 551.6 billion parameters, and to 552.1 billion with the path, so 552 billion fits either way.</li>
+<li><strong>How the report counted the work:</strong> which operations its Figure 2 includes, and the format it gives each. The 25% here rests on this chapter's reading of the code, and other readings give between 24% and 38%.</li>
+<li><strong>What the 8 and 16 billion include.</strong> The report doesn't list the parts it counted. The counts here reach 16 billion for writing only with the head, which reading doesn't use.</li>
+<li><strong>How the weights were first set.</strong> <code>initializer_range</code> is 0.02, but the V4.1 report doesn't say how the starting weights were drawn, and the reference code never reads the setting.</li>
+<li><strong>What training held in memory.</strong> The files hold the weights as served. Apart from Engram's tables, kept in FP8, the V4.1 report doesn't give the formats that training kept the weights and the optimiser's state in, so the memory training needed can't be counted from the files (<a href="ch11.html">chapter 11</a>).</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>Part III ends here, with every parameter of DeepSeek-V4.1-Flash-1214 in its place: 763.2 billion of them in 510.3 billion bytes, 8 billion used for each token read and 16 billion for each token written. Part IV turns from what the model is to how it was made. <a href="ch17.html">Chapter 17</a> starts with the data it was trained on.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §1, §2.1, §4.2.1</td>
+<td data-label="Used for">The 552 and 196 billion, the 8 and 16 billion, the drafter trained apart, the layers and width, the quarter more work at a million tokens and the weights by format</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §1</td>
+<td data-label="Used for">V4-Flash's 284 and 13 billion</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></td>
+<td data-label="Used for"><code>config.json</code>, <code>inference/config.json</code>, <code>inference/model.py</code>, <code>inference/kernel.py</code> and <code>inference/generate.py</code>, the shard headers and index, Hugging Face's counts and the file sizes</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">September repository</a></td>
+<td data-label="Used for">The same tensors and count in September's release</td>
+<td data-label="Key"><code>deepseek2026v41flashrepo</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a></td>
+<td data-label="Used for">V4-Flash's settings, parameters and file sizes</td>
+<td data-label="Key"><code>deepseek2026v4flash</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch15.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 15 · Images: DeepSeek-ViT</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch17.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 17 · Data</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

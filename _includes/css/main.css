@@ -722,7 +722,8 @@ section.band {
    Old Book of the East's cross-stitch band and emblem (scripts/old_east_stitches.py prints
    both), the Spellbook of Old Stillness's moon over still water (emblem() in
    scripts/build_old_stillness.py), the Spellbook of Azeroth's wheel of forces (wheel() in
-   scripts/build_azeroth.py). If a cover changes, change it here too. */
+   scripts/build_azeroth.py), How DeepSeek Works' drawn grid with its one orange unit square
+   (emblem() in scripts/build_deepseek.py). If a cover changes, change it here too. */
 .book-cover {
     position: relative;
     isolation: isolate;
@@ -952,6 +953,46 @@ section.band {
     text-shadow: 0 2px 12px rgba(0, 0, 0, .35);
 }
 
+/* How DeepSeek Works: a dark blueprint sheet with a fine drawing grid and the book's own
+   emblem (emblem() in scripts/build_deepseek.py): a five-by-five grid of outlined cells in
+   sky blue, with the one orange unit square at its centre — "one square = 890 bytes",
+   Figure 1.1. Title in the book's Segoe UI cover face, blue on deep navy. */
+.book-cover-deepseek {
+    --bc-binding: #102a44;
+    --bc-binding-mid: #0b2036;
+    --bc-binding-deep: #071728;
+    background-color: var(--bc-binding-mid);
+    background-image:
+        linear-gradient(rgba(143, 192, 247, .085) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(143, 192, 247, .085) 1px, transparent 1px),
+        radial-gradient(ellipse 55% 55% at 50% 35%, rgba(127, 184, 245, .16), transparent 72%),
+        linear-gradient(180deg, var(--bc-binding) 0%, var(--bc-binding-mid) 58%, var(--bc-binding-deep) 100%);
+    background-size: 1.35rem 1.35rem, 1.35rem 1.35rem, auto, auto;
+    color: #edf4fc;
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+.book-cover-deepseek::before,
+.book-cover-deepseek::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    border-radius: 0.25rem;
+}
+.book-cover-deepseek::before { inset: 0.5rem; border: 1px solid rgba(143, 192, 247, .35); }
+.book-cover-deepseek::after { inset: 0.72rem; border: 1px solid rgba(143, 192, 247, .14); }
+.book-cover-deepseek .book-cover-emblem { width: 4.25rem; height: 4.25rem; color: #8fc0f7; overflow: visible; }
+.book-cover-deepseek .ds-frame { fill: rgba(127, 184, 245, .04); stroke: #8fc0f7; stroke-width: 1.6; }
+.book-cover-deepseek .ds-grid { fill: none; stroke: #8fc0f7; stroke-width: 1; opacity: .42; }
+.book-cover-deepseek .ds-tick { fill: none; stroke: #8fc0f7; stroke-width: 1.4; opacity: .5; }
+.book-cover-deepseek .ds-unit { fill: #ff8a4c; }
+.book-cover-deepseek .book-cover-kicker { color: #8fc0f7; font-weight: 600; }
+.book-cover-deepseek .book-cover-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -.015em;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, .4);
+}
+
 @media (prefers-color-scheme: dark) {
     .book-cover-novel {
         --bc-glow: #3d2c63;
@@ -975,6 +1016,11 @@ section.band {
         --bc-binding: #181926;
         --bc-binding-mid: #10111b;
         --bc-binding-deep: #07070c;
+    }
+    .book-cover-deepseek {
+        --bc-binding: #0e243b;
+        --bc-binding-mid: #091a2c;
+        --bc-binding-deep: #06121f;
     }
 }
 

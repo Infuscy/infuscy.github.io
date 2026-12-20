@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 426" width="760" height="426" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 26.1. One request's path through the service.</title>
+<desc id="d">One request's path through the V4.1 service, drawn as four horizontal bands and not to scale. Across the top, a request with prompt tokens and images passes through an entrypoint, a prefill pool and a decode pool, then out as streamed tokens. Prefill is labelled EP2 to EP8 and DP2 to DP8; decode EP64 to EP128 and DP64 to DP128. A double arrow links prefill to a vision encoder under it, one GPU per instance, with images going in and embeddings returning. A dashed arrow labelled prefix match (metadata) goes from the entrypoint to the 3FS block KV store. Its box gives 890 B per token, 1M tokens at 933,232,640 B, a 128-token block at 113,920 B, about 100 PiB of SSD, 10+2 erasure coding, time to live 3 days for agent traffic and 7 days for chatbot traffic. The local host memory box gives SWA window state of 20 layers × 134 × 528 B = 1,415,040 B per sequence, minutes of time to live, fetched block KV in shared memory, GDR swap-in to HBM, windows over a 400G VLAN and Engram tables at 1/ENP per rank. An up arrow labelled swap-in to HBM links host memory to decode. Footer notes give the phase split, the 1M cache and 40-window arithmetic, and what is not drawn: load balancers, entrypoint internals, the fetch process and DSpark drafts.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#666666"/></marker></defs>
+<rect x="0" y="0" width="760" height="426" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One request's path through the V4.1 service</text>
+<text x="744" y="26" font-size="10" font-weight="400" fill="#666666" text-anchor="end">reference architecture; not to scale</text>
+<rect x="16" y="42" width="116" height="66" rx="2" fill="#f3f3f3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="26" y="62" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Request</text>
+<text x="26" y="79" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">prompt tokens</text>
+<text x="26" y="93" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">and images</text>
+<rect x="152" y="42" width="180" height="66" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<text x="162" y="62" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Entrypoint</text>
+<text x="162" y="79" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">tokenise; match prefix</text>
+<text x="162" y="93" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">metadata, then route</text>
+<rect x="350" y="42" width="138" height="66" rx="2" fill="#eef4fc" stroke="#96b5da" stroke-width="1"/>
+<text x="360" y="62" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Prefill pool</text>
+<text x="360" y="79" font-size="9.3" font-weight="400" fill="#191919" text-anchor="start">EP2 to EP8, DP2 to DP8</text>
+<text x="360" y="93" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">prompt in, first token out</text>
+<rect x="502" y="42" width="172" height="66" rx="2" fill="#fdf0e9" stroke="#e4b08f" stroke-width="1"/>
+<text x="512" y="62" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Decode pool</text>
+<text x="512" y="79" font-size="9.3" font-weight="400" fill="#191919" text-anchor="start">EP64 to EP128, DP64 to DP128</text>
+<text x="512" y="93" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">Wide-EP; one token a step</text>
+<line x1="132" y1="75" x2="150" y2="75" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="332" y1="75" x2="348" y2="75" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="488" y1="75" x2="500" y2="75" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="674" y1="75" x2="686" y2="75" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="690" y="70" font-size="9.6" font-weight="600" fill="#191919" text-anchor="start">streamed</text>
+<text x="690" y="84" font-size="9.6" font-weight="600" fill="#191919" text-anchor="start">tokens</text>
+<rect x="350" y="126" width="138" height="66" rx="2" fill="#e6f7f1" stroke="#9ed3c5" stroke-width="1"/>
+<text x="360" y="146" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Vision encoder</text>
+<text x="360" y="162" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">one GPU per instance</text>
+<text x="360" y="176" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">images to embeddings</text>
+<line x1="419" y1="110" x2="419" y2="124" stroke="#666666" stroke-width="1.2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="608" y="146" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">Images to the encoder;</text>
+<text x="608" y="159" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">embeddings return.</text>
+<rect x="16" y="224" width="350" height="128" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<text x="26" y="244" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">3FS block KV store (dedicated cluster)</text>
+<text x="26" y="261" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">main KV + indexer K: 890 B per token</text>
+<text x="26" y="275" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">1M tokens: 933,232,640 B</text>
+<text x="26" y="289" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">one 128-token block: 113,920 B</text>
+<text x="26" y="307" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">about 100 PiB SSD; 10+2 erasure coding</text>
+<text x="26" y="320" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">TTL 3 days agent, 7 days chatbot</text>
+<text x="26" y="333" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">hash-chain prefix match over metadata</text>
+<text x="26" y="346" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">write-back after prefill and decode</text>
+<rect x="390" y="224" width="354" height="128" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<text x="400" y="244" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">Local host memory</text>
+<text x="400" y="261" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">SWA window state: 20 layers × 134 × 528 B</text>
+<text x="400" y="275" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">= 1,415,040 B per sequence; TTL minutes</text>
+<text x="400" y="291" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">Fetched block KV waits in shared memory;</text>
+<text x="400" y="304" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">GDR swap-in to HBM, layer by layer</text>
+<text x="400" y="317" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">Cross-machine windows pulled over 400G VLAN</text>
+<text x="400" y="333" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">Engram tables also live in host DRAM,</text>
+<text x="400" y="346" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">1/ENP per rank, fetched by RDMA</text>
+<line x1="280" y1="110" x2="280" y2="222" stroke="#666666" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<text x="288" y="158" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">prefix match</text>
+<text x="288" y="171" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">(metadata only)</text>
+<line x1="368" y1="288" x2="388" y2="288" stroke="#666666" stroke-width="1.2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<line x1="600" y1="224" x2="600" y2="112" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="606" y="210" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">swap-in to HBM</text>
+<text x="16" y="374" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">Plan: prefill runs encoder layers on all new tokens and decoder layers on a short tail; decode runs one token per request per step.</text>
+<text x="16" y="390" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">Sizes: 890 B per token × 1,048,576 = 933,232,640 B; 40 active windows add 40 × 128 × 528 = 2,703,360 B. Counts are calculated from reported inputs.</text>
+<text x="16" y="406" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">Not drawn: load balancers for prefill, decode, vision and experts; entrypoint internals; the 3FS fetch process; DSpark drafts.</text>
+<text x="16" y="420" font-size="9.0" font-weight="400" fill="#666666" text-anchor="start">Sources: V4.1 report §3.2 and §3.2.1; DeepInfer deployment Q&amp;A.</text>
+</svg>

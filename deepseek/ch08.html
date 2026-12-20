@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 8 · Fewer entries: compressed sparse attention — How DeepSeek Works</title>
+<meta name="description" content="Chapter 7 made each entry small. This chapter makes entries fewer, and lets each new token read only a few hundred of them. It follows DeepSeek from…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch08.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 8 · Fewer entries: compressed sparse attention — How DeepSeek Works">
+<meta property="og:description" content="Chapter 7 made each entry small. This chapter makes entries fewer, and lets each new token read only a few hundred of them. It follows DeepSeek from…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch08.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 8 · Fewer entries: compressed sparse attention — How DeepSeek Works">
+<meta name="twitter:description" content="Chapter 7 made each entry small. This chapter makes entries fewer, and lets each new token read only a few hundred of them. It follows DeepSeek from…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch07.html">
+<link rel="next" href="ch09.html">
+</head>
+<body class="page-chapter" data-part="memory">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 8</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-memory">Part II · A smaller memory</a></p>
+<h1>Fewer entries: compressed sparse attention</h1>
+<p class="chapter-facts">3 figures · 22 min read</p>
+</header>
+<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede"><a href="ch07.html">Chapter 7</a> made each entry small. This chapter makes entries fewer, and lets each new token read only a few hundred of them. It follows DeepSeek from sparse attention built into training from the start (NSA), through a small scorer that picks which tokens to read (V3.2), to V4, which merges neighbouring tokens into one entry before anything is stored. It ends with DeepSeek-V4.1-Flash-1214, where a new token reads at most 640 entries in each layer, whether its session holds a thousand tokens or a million.</p>
+<p><strong>New to this?</strong> Read from the top. The chapter uses entries, heads and RoPE from <a href="ch07.html">chapter 7</a> and <a href="ch04.html">chapter 4</a>, and recalls each one where it's first needed.</p>
+<p><strong>Already know DSA and V4's compressed attention?</strong> Start at <a href="#the-blueprint-page">the blueprint page</a>. It lists what V4.1 simplified, and a position setting that V4.1's code applies more widely than its own comment explains.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>At the end of chapter 7, V4.1's entry was down to 512 numbers. Two costs were left, and both grow with the session.</p>
+<p>The first is storage. If every layer stored an entry for every token, a session of 1,048,576 tokens, the longest V4.1 accepts, would take 21.5 GB, even at 1 byte per number.</p>
+<p>The second is reading. To write its next token, the model compares the query of each of its 64 heads with every stored entry, then adds up the entries it wants (chapter 7, steps 6 to 8). Comparing a query with an entry takes 512 multiplications, so one entry costs 64 × 512 = 32,768 multiplications to compare and as many again to collect. In a session of 100,000 tokens, that's 6.6 billion multiplications per layer, and 262 billion across the 40 layers, for every token written.</p>
+<p>The rest of the model costs far less. V4.1 uses 16 billion of its parameters for each token it writes (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">V4.1 report, §4.2.1</a>), and each of them takes part in one multiplication. So at 100,000 tokens, attention would cost 16 times as much as everything else. At a million tokens, it would take 2.7 trillion multiplications, about 170 times as much. The problem was already serious at shorter lengths. The authors of NSA, which comes up below, estimated that at 64K tokens attention takes 70 to 80% of the time spent writing each token (<a href="https://arxiv.org/html/2502.11089v2#S1">§1</a>).</p>
+<p>Both costs have the same way out. A token rarely needs every earlier token: attention tends to give most of its weight to a few entries, and that is NSA's starting point. This chapter covers three ways to use it:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Idea</th>
+<th scope="col">What a new token reads</th>
+<th scope="col">What it saves</th>
+<th scope="col">Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Idea">A window</td>
+<td data-label="What a new token reads">The most recent tokens only</td>
+<td data-label="What it saves">Storage and reading, but it forgets the rest</td>
+<td data-label="Used in">NSA, V4, V4.1</td>
+</tr>
+<tr>
+<td data-label="Idea">Choosing</td>
+<td data-label="What a new token reads">The entries a small scorer rates highest</td>
+<td data-label="What it saves">Reading</td>
+<td data-label="Used in">NSA, V3.2, V4, V4.1</td>
+</tr>
+<tr>
+<td data-label="Idea">Merging</td>
+<td data-label="What a new token reads">Entries that each stand for several tokens</td>
+<td data-label="What it saves">Storage and reading</td>
+<td data-label="Used in">NSA, V4, V4.1</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>NSA is DeepSeek's research design from February 2025. The other three are released models.</em></p>
+<p>V4.1 uses all three, and the rest of this chapter takes them in that order.</p>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>Figure 8.1 shows where this section ends up: what one new token reads in one layer of V4.1. The squares stand for a session of only 40 tokens, so that each one can be seen.</p>
+<figure class="fig" id="fig-08-1"><div class="fig-plate"><img src="figures/08-1-what-one-token-reads.svg" alt="Figure 8.1. What one new token reads in a V4.1 layer that merges pairs of tokens, not to scale. A row of 40 tokens stands for the session, with the new token last. Above it, 20 merged entries each cover 2 tokens, and the indexer gives each one a score, drawn as a bar. The 4 entries with the highest scores are chosen, standing for 512. The last 8 tokens stand for the window of 128, which is read in full. The new token reads the window and the chosen entries, 640 entries in the real model." width="760" height="302" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 8.1.</span> What one new token reads, with 4 chosen entries standing for 512 and 8 window tokens for 128.</figcaption></figure>
+<h3 id="keeping-the-last-few-tokens">Keeping the last few tokens</h3>
+<p>The simplest way to read less is to forget. In a <strong>sliding window</strong>, each layer looks at only the last W tokens. Mistral 7B, published in 2023, used a window of 4,096 (<a href="https://arxiv.org/html/2310.06825v1#S2">§2</a>). Its cache never holds more than W entries per layer. The entry for token i goes into slot i mod W, the remainder when i is divided by W, and overwrites the entry from W tokens earlier. On sequences of 32K tokens, the authors report a cache 8 times smaller with no loss in quality.</p>
+<p>Older tokens aren't entirely lost. Each layer passes on what it has read, so information can travel another W tokens with every layer. Across Mistral's 32 layers, that's up to 131,072 tokens in theory. But it's a relay, and each step can drop details.</p>
+<p>V4.1 keeps a window in every layer, but a short one: the last 128 tokens. It isn't there to reach far. It gives each token its close neighbours in full detail, while the other two ideas reach further back. The windows of all 40 layers take a fixed 2.7 MB for each session, however long it is.</p>
+<h3 id="choosing-what-to-read">Choosing what to read</h3>
+<p><strong>Sparse attention</strong> means that each new token reads only some of the stored entries. The hard part is deciding which ones, cheaply, before reading them.</p>
+<p>DeepSeek's first published design was NSA, Native Sparse Attention, from February 2025. It gives each head three branches, and mixes their results with weights worked out from the token (<a href="https://arxiv.org/html/2502.11089v2#S3.SS2">§3.2</a>):</p>
+<ul>
+<li>a compressed branch, where each block of 32 tokens, with a new block starting every 16, is summarised into one key and one value, for an overview of the whole session</li>
+<li>a selected branch, which reads 16 blocks of 64 tokens in full: the first block, the 2 latest, and the 13 that score highest in the compressed branch</li>
+<li>a window branch, over the last 512 tokens</li>
+</ul>
+<p>"Native" means trained that way from the start. Earlier methods made a finished model sparse afterwards, and NSA's authors argue that this pulls a model away from what it learned (<a href="https://arxiv.org/html/2502.11089v2#S2.SS2">§2.2</a>). Their model, with 27 billion parameters and trained with NSA from the start, matched or beat the same model with full attention on average across their tests. At 64K tokens, its attention ran 9.0 times faster when processing a sequence and 6.0 times faster when learning from one, and writing a token needed 11.6 times less data from memory (<a href="https://arxiv.org/html/2502.11089v2#S5">§5</a>).</p>
+<p>NSA's authors also explain why the window gets a branch of its own. Recent tokens are the easiest thing to learn from. Mixed in with the rest, they can take over, and the other branches never learn (<a href="https://arxiv.org/html/2502.11089v2#S3.SS3.SSS3">§3.3.3</a>).</p>
+<p>DeepSeek-V3.2 took a simpler route, and later models build on it. Its DeepSeek Sparse Attention, or DSA, keeps an entry for every token and adds a small scorer, the <strong>lightning indexer</strong>. For each new token, the indexer gives every earlier token a score, and the main attention reads only the 2,048 entries with the highest scores (<a href="https://arxiv.org/html/2512.02556v1#S2.SS1">V3.2 report, §2.1</a>).</p>
+<p>The indexer is a cut-down attention of its own. It has 64 heads, each with a query of 128 numbers, and every token stores an <strong>index key</strong> of 128 numbers for it. To score an earlier token, each head compares its query with that token's index key. Negative results are set to zero, a step called ReLU that V3.2 chose for speed. Each head's result is then multiplied by a weight that the new token sets for that head, and the heads are added up.</p>
+<p>That's 64 × 128 = 8,192 multiplications per earlier token. V3.2's main attention has 128 heads, which each compare 576 numbers and collect 512, so reading one entry takes 139,264. Scoring a token costs 17 times less than reading it, and the indexer works in FP8, at 1 byte per number (<a href="ch05.html">chapter 5</a>).</p>
+<h3 id="teaching-the-indexer">Teaching the indexer</h3>
+<p>Choosing the top 2,048 is a yes-or-no decision for each token. The usual training signal, how wrong the model's prediction of the next token was, can't tell the indexer which of the tokens it left out it should have chosen. So V3.2 trains the indexer separately, to predict where the main attention puts its weight (<a href="https://arxiv.org/html/2512.02556v1#S2.SS1.SSS1">§2.1.1</a>).</p>
+<p>V3.2 started from a finished model, DeepSeek-V3.1-Terminus, and added the indexer in two stages:</p>
+<ol>
+<li><strong>Warm-up.</strong> Attention stays full, and everything except the indexer is frozen. For each token, the main attention's weights are added up over all its heads and scaled to add up to 1. That gives a target: how much this token draws on each earlier one. The indexer's scores, turned into weights by softmax, are trained to match it, with the gap measured by a quantity called KL divergence. This took 1,000 steps of 16 sequences of 128K tokens, 2.1 billion tokens in all.</li>
+<li><strong>Sparse training.</strong> The main attention switches to the 2,048 chosen entries, and the whole model trains. The indexer keeps learning towards the same target, now only over the entries it chose. Its loss trains only the indexer, and the usual loss trains only the rest. This took 15,000 steps of 480 sequences of 128K tokens, 943.7 billion tokens.</li>
+</ol>
+<p>V4 and V4.1 don't say how their indexers learn (<a href="#what-isnt-public">What isn't public</a>).</p>
+<h3 id="merging-neighbours">Merging neighbours</h3>
+<p>V3.2 reads 2,048 entries per token, but it still stores one for every token, and its indexer still scores them all. DeepSeek-V4 cuts both by merging: every m tokens become one entry before anything is stored (<a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS1">V4 report, §2.3.1</a>). The report calls this compression, and m is the <strong>compression ratio</strong>.</p>
+<p>A merge is a weighted average, with a separate set of weights for each of the 512 numbers. Each token makes two lists of 512 from its vector: a candidate entry, and a list of scores. For each of the 512 numbers, softmax turns the m tokens' scores into weights that add up to 1, and the merged entry takes that mixture of their candidates. Here is a small example, with m = 2 and lists of 3 numbers:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Number 1</th>
+<th scope="col">Number 2</th>
+<th scope="col">Number 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Token A's candidate</td>
+<td data-label="Number 1">6</td>
+<td data-label="Number 2">0</td>
+<td data-label="Number 3">4</td>
+</tr>
+<tr>
+<td data-label="">Token B's candidate</td>
+<td data-label="Number 1">2</td>
+<td data-label="Number 2">8</td>
+<td data-label="Number 3">0</td>
+</tr>
+<tr>
+<td data-label="">Weights for A and B</td>
+<td data-label="Number 1">¾ and ¼</td>
+<td data-label="Number 2">¼ and ¾</td>
+<td data-label="Number 3">½ and ½</td>
+</tr>
+<tr>
+<td data-label="">Merged entry</td>
+<td data-label="Number 1">5</td>
+<td data-label="Number 2">6</td>
+<td data-label="Number 3">2</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Softmax turns two scores that differ by about 1.1 into weights of ¾ and ¼.</em></p>
+<p>The first number comes mostly from token A and the second mostly from token B. So the merged entry can keep, from each token, the parts that its scores mark as worth keeping. In V4.1 the candidates and the scores come from two matrices of 5,120 × 512 numbers, learned with the rest of the model. The merged entry is then normalised with RMSNorm, like any other entry.</p>
+<p>V4 merges in two kinds of layer (<a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS1">§2.3.1</a>, <a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS2">§2.3.2</a>):</p>
+<ul>
+<li><strong>Compressed Sparse Attention</strong>, or CSA, merges every 4 tokens and then uses a lightning indexer to choose 512 entries. Each token makes two candidates and two lists of scores: one pair for the entry of its own group, the other for the entry after it. So each entry draws on 8 tokens, its own 4 and the 4 before. The indexer's keys come from a second, smaller merge of the same kind.</li>
+<li><strong>Heavily Compressed Attention</strong>, or HCA, merges every 128 tokens, without overlap, and doesn't choose. Every entry is read. Even a million tokens make only 8,192 of them.</li>
+</ul>
+<p>In both, each place in a group also has a learned bias, added to its scores: 8 places in CSA and 128 in HCA.</p>
+<p>Figure 8.2 shows which tokens feed each entry, in V4 and in V4.1.</p>
+<figure class="fig" id="fig-08-2"><div class="fig-plate"><img src="figures/08-2-which-tokens-feed-an-entry.svg" alt="Figure 8.2. Which tokens feed each entry, for the first 16 tokens of a session. V4.1 with m = 1: one entry per token. V4.1 with m = 2: one entry per pair. V4's CSA, with m = 4: each entry draws on 8 tokens, its own 4 and the 4 before, so neighbouring entries overlap. V4's HCA, with m = 128: one entry for the first 128 tokens, of which 16 are shown. A dot marks the position each entry is given, which is that of the first token in its group." width="760" height="382" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 8.2.</span> Which tokens feed each entry.</figcaption></figure>
+<p>Both kinds of layer also keep the window of the last 128 tokens. A merged entry can only be read once all its tokens have arrived, so without a window a token couldn't see its own neighbours. vLLM's write-up on V4 gives an example: in an HCA layer, the token at position 100 can't see any merged entry at all, because the first one covers positions 0 to 127 (<a href="https://vllm.ai/blog/2026-04-24-deepseek-v4#implementation-details-why-the-short-sliding-window-is-needed">vLLM</a>). The V4 report adds that recent tokens usually matter most (<a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS3">§2.3.3</a>).</p>
+<p>DeepSeek-V4-Flash has 43 layers. The first 2 have only a window (<a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS1">§4.2.1</a>). The other 41, called long-range layers in this book, alternate, starting with CSA, which makes 21 CSA layers and 20 HCA layers (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/config.json"><code>config.json</code></a>).</p>
+<h3 id="v41-smaller-groups-simpler-merges">V4.1: smaller groups, simpler merges</h3>
+<p>V4.1 keeps the shape of CSA and drops HCA. Its version, CSA2, merges fewer tokens and merges them more simply (<a href="https://arxiv.org/html/2609.19969v1#S2.SS3">V4.1 report, §2.3</a>):</p>
+<ul>
+<li>Every long-range layer reads 512 chosen entries. No layer reads a whole store.</li>
+<li>The 18 long-range layers in the first half of the network merge every 2 tokens. The 20 in the second half don't merge at all: m = 1, one entry per token (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>).</li>
+<li>Groups no longer overlap, and the learned biases for places in a group are gone.</li>
+<li>Index keys no longer come from a second merge. Each is worked out from its merged entry, with 512 numbers squeezed to 128.</li>
+<li>The indexer has 32 heads instead of 64.</li>
+</ul>
+<p>The report gives one reason for the changes to the merge and the index keys: they make the model simpler to build and faster to train.</p>
+<p>Merging fewer tokens keeps more detail, but stores more entries. V4.1 makes up the difference elsewhere. Only 4 of its 40 layers build a store, which the others share (<a href="ch10.html">chapter 10</a>), and the stores are kept in FP4, at half a byte per number (<a href="ch11.html">chapter 11</a>).</p>
+<h3 id="what-one-new-token-reads">What one new token reads</h3>
+<p>Back to Figure 8.1. In a V4.1 layer that merges pairs, a new token reads two sets of entries: the last 128 tokens from the window, each in full, and the 512 merged entries that the indexer scores highest. One softmax runs over all 640 of them, together with the sink described below. How much that saves depends on the length of the session:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Session</th>
+<th scope="col">1,000 tokens</th>
+<th scope="col">100,000 tokens</th>
+<th scope="col">1,048,576 tokens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Session">Entries in the store</td>
+<td data-label="1,000 tokens">500</td>
+<td data-label="100,000 tokens">50,000</td>
+<td data-label="1,048,576 tokens">524,288</td>
+</tr>
+<tr>
+<td data-label="Session">Entries the indexer scores</td>
+<td data-label="1,000 tokens">500</td>
+<td data-label="100,000 tokens">50,000</td>
+<td data-label="1,048,576 tokens">524,288</td>
+</tr>
+<tr>
+<td data-label="Session">Entries read</td>
+<td data-label="1,000 tokens">628</td>
+<td data-label="100,000 tokens">640</td>
+<td data-label="1,048,576 tokens">640</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated, for one layer with m = 2. A short session has fewer than 512 merged entries, and all of them are read.</em></p>
+<p>The reading stops growing. The scoring doesn't. The indexer spends 32 heads × 128 = 4,096 multiplications on each entry, 16 times less than reading it. But at a million tokens it scores all 524,288 entries: 2.1 billion multiplications, 51 times what the main attention spends on its 640. In a layer that doesn't merge, scoring costs twice as much again. Chapter 10 shows how V4.1 brings that down: most layers reuse another layer's choice, and later layers search only where an earlier one found something.</p>
+<h3 id="the-sink">The sink</h3>
+<p>With only 640 entries in view, a head may find nothing it needs. But softmax weights always add up to 1, so the head has to take something anyway.</p>
+<p>StreamingLLM, a study from 2023, found how trained models deal with this. They park unneeded weight on the first few tokens of the text, which every later token can see (<a href="https://arxiv.org/html/2309.17453v4#S3.SS1">§3.1</a>). A window that drops those tokens breaks the model, and keeping just 4 of them beside the window repairs it. The authors call these tokens <strong>attention sinks</strong>.</p>
+<p>V4 builds the sink in. Each head has one learned score, its sink, which joins the softmax as if it were one more entry, but nothing is collected from it (<a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS3">V4 report, §2.3.3</a>). The weight the sink takes is dropped. So a head's weights on real entries can add up to less than 1, even close to 0. The report credits both StreamingLLM and OpenAI's gpt-oss models for the idea. In V4.1, the sinks are 64 numbers per layer, the <code>attn_sink</code> of chapter 7.</p>
+<h3 id="positions-for-merged-entries">Positions for merged entries</h3>
+<p>Chapter 7 put position into the last 64 of the 512 numbers, with RoPE. A merged entry stands for several tokens, so which position does it get? V4 and V4.1 give it the position of the first token in its group: entry j gets position j × m (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L753">code</a>). The merge happens before the rotation, so the candidates carry no position of their own. In V4, the learned biases told the merge where each token sat in its group. V4.1 does without them.</p>
+<h3 id="positions-up-to-a-million-tokens">Positions up to a million tokens</h3>
+<p>RoPE rotates the 64 position numbers as 32 pairs, each at its own speed (<a href="ch04.html">chapter 4</a>). The fastest pair turns a full circle every 6.3 tokens, and each pair after it turns more slowly than the one before, by a factor set by a value called the base. In V4.1's long-range layers the base is 160,000, so each pair turns about 1.45 times more slowly than the one before, and the slowest takes 691,307 tokens to turn once.</p>
+<p>A model only learns the angles it meets in training. V4.1 trained on sequences of 64K tokens for most of its pre-training, and moved to a million only for the last 11T of its 45T tokens (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>). In 65,536 tokens, the slowest pair turns less than a tenth of a circle. Positions further on would show the model angles it had rarely or never seen.</p>
+<p><strong>YaRN</strong>, published in 2023, is a standard way to handle this (<a href="https://arxiv.org/html/2309.00071v2#S3.SS2">§3.2</a>). It looks at how many times each pair turns within the training length:</p>
+<ul>
+<li>Pairs that turn more than 32 times have met every angle many times over, so they keep their speed.</li>
+<li>Pairs that turn less than once are slowed by a fixed factor, here 16. A million tokens then turns them no further than 65,536 tokens did before.</li>
+<li>Pairs in between get a blend of the two.</li>
+</ul>
+<p>In V4.1's long-range layers, that leaves 16 pairs as they were, slows 7 by 16 times and blends 9 (Figure 8.3). And 65,536 × 16 = 1,048,576, exactly the longest session V4.1 accepts.</p>
+<figure class="fig" id="fig-08-3"><div class="fig-plate"><img src="figures/08-3-position-pairs.svg" alt="Figure 8.3. How many tokens each of the 32 position pairs in V4.1's long-range layers takes to turn once, on a log scale. Before YaRN, this runs from 6.3 tokens for pair 0 to 691,307 for pair 31. Pairs 0 to 15 turn more than 32 times within the training length of 65,536 tokens and are left as they were. Pairs 25 to 31 turn less than once and are slowed 16 times, so the slowest takes 11 million tokens per turn. Pairs 16 to 24 are blended." width="760" height="432" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 8.3.</span> The 32 position pairs before and after YaRN.</figcaption></figure>
+<p>YaRN has a second part, a temperature that scales up every score before the softmax (<a href="https://arxiv.org/html/2309.00071v2#S3.SS4">§3.4</a>). DeepSeek-V3.2's code applies it, which with V3.2's factor of 40 multiplies the scores by 1.87 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/194c67e12b1b0d6df0ef373ddcf215bc84027409/inference/model.py#L536">code</a>). The code of V4 and V4.1 leaves it out. Neither report mentions YaRN at all. It appears only in the settings and the code.</p>
+<p>The base differs between layers. The 2 layers with only a window use 10,000 and no YaRN, since they never look more than 128 tokens back. Every long-range layer uses 160,000, set by <code>compress_rope_theta</code>. The code gives a reason in a comment: a merged entry stands for several tokens, so the positions of merged entries are further apart (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L85">code</a>). But V4.1 also uses 160,000 in the 20 layers that don't merge. And in every long-range layer, the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L681">code</a> uses it for the queries and the window entries as well, not only for merged entries.</p>
+<h3 id="training-with-sparse-attention">Training with sparse attention</h3>
+<p>V4 began with full attention for its first 1T tokens. It switched to sparse attention once its training sequences reached 64K tokens, after a short stage to warm up the indexer (<a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2">V4 report, §4.2.2</a>). V4.1 trained with sparse attention from its first step, at 64K tokens, with no stage of full attention at all (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">V4.1 report, §4.2.2</a>). That is the idea behind NSA, applied to a run of 45T tokens. <a href="ch21.html">Chapter 21</a> covers the run.</p>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers the long-range parts of one attention layer of DeepSeek-V4.1-Flash-1214: the window, the merge and the indexer. Chapter 7's blueprint page covers the query, the entry and the output. Which layers build a store and which borrow one is in <a href="ch10.html">chapter 10</a>, and the number formats are in <a href="ch11.html">chapter 11</a>.</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>sliding_window</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it sets">Tokens each layer keeps in full</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>index_n_heads</code></td>
+<td data-label="Value">32</td>
+<td data-label="What it sets">Heads of the indexer</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>index_head_dim</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it sets">Numbers in each indexer query and index key</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>index_topk</code></td>
+<td data-label="Value">512</td>
+<td data-label="What it sets">Merged entries each token reads</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>qk_rope_head_dim</code></td>
+<td data-label="Value">64</td>
+<td data-label="What it sets">Numbers that carry position in each entry, query and index key</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>rope_theta</code></td>
+<td data-label="Value">10,000</td>
+<td data-label="What it sets">Base for positions in the 2 window-only layers</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>compress_rope_theta</code></td>
+<td data-label="Value">160,000</td>
+<td data-label="What it sets">Base for positions in every long-range layer</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>max_position_embeddings</code></td>
+<td data-label="Value">1,048,576</td>
+<td data-label="What it sets">Longest session</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>The reported values are in <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">V4.1 §4.2.1</a>, which also gives each layer its compression ratio. The setting <code>compress_ratios</code> lists them:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Layers</th>
+<th scope="col">Compression ratio</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Layers">0 and 1</td>
+<td data-label="Compression ratio">None: a window only</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Layers">2 to 19</td>
+<td data-label="Compression ratio">2</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Layers">20 to 39</td>
+<td data-label="Compression ratio">1</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Layers">The 3 blocks of the drafting module</td>
+<td data-label="Compression ratio">None: a window only</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>The drafting module is in <a href="ch28.html">chapter 28</a>. YaRN's settings sit together in <code>rope_scaling</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>rope_scaling</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in rope_scaling"><code>rope_type</code></td>
+<td data-label="Value">yarn</td>
+<td data-label="What it sets">The method</td>
+</tr>
+<tr>
+<td data-label="Setting in rope_scaling"><code>original_max_position_embeddings</code></td>
+<td data-label="Value">65,536</td>
+<td data-label="What it sets">The training length the stretch starts from</td>
+</tr>
+<tr>
+<td data-label="Setting in rope_scaling"><code>factor</code></td>
+<td data-label="Value">16</td>
+<td data-label="What it sets">How much the slowest pairs are slowed</td>
+</tr>
+<tr>
+<td data-label="Setting in rope_scaling"><code>beta_fast</code></td>
+<td data-label="Value">32</td>
+<td data-label="What it sets">Pairs that turn more often than this within 65,536 tokens keep their speed</td>
+</tr>
+<tr>
+<td data-label="Setting in rope_scaling"><code>beta_slow</code></td>
+<td data-label="Value">1</td>
+<td data-label="What it sets">Pairs that turn less often than this are slowed in full</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: in the code. The 2 window-only layers don't use YaRN.</em></p>
+<h3 id="weights">Weights</h3>
+<p>These are the weights of layer 2, which merges pairs, builds its own store and runs its own indexer.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Weight</th>
+<th scope="col">From and to</th>
+<th scope="col">Numbers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Weight"><code>compressor.wkv</code></td>
+<td data-label="From and to">5,120 → 512</td>
+<td data-label="Numbers">2,621,440</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>compressor.wgate</code></td>
+<td data-label="From and to">5,120 → 512</td>
+<td data-label="Numbers">2,621,440</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>compressor.norm</code></td>
+<td data-label="From and to">512</td>
+<td data-label="Numbers">512</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>indexer.wq_b</code></td>
+<td data-label="From and to">1,280 → 32 × 128</td>
+<td data-label="Numbers">5,242,880</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>indexer.weights_proj</code></td>
+<td data-label="From and to">5,120 → 32</td>
+<td data-label="Numbers">163,840</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>indexer.wk</code></td>
+<td data-label="From and to">512 → 128</td>
+<td data-label="Numbers">65,536</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>indexer.k_norm</code></td>
+<td data-label="From and to">128</td>
+<td data-label="Numbers">128</td>
+</tr>
+<tr>
+<td data-label="Weight"><strong>Total</strong></td>
+<td data-label="From and to"></td>
+<td data-label="Numbers"><strong>10,715,776</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Names and shapes: in the code. Counts: calculated.</em></p>
+<p>That adds 8% to the 126.6 million weights in chapter 7's table. <code>compressor.wkv</code> makes the candidates and <code>compressor.wgate</code> the scores. Layer 20, which doesn't merge, has no scores to make and no <code>compressor.wgate</code>, so it has 8,094,336. The indexer's queries start from the same 1,280 numbers as the main queries, so the indexer needs no narrow middle of its own.</p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> in the code, from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L429"><code>Compressor</code></a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L488"><code>Indexer</code></a> and <code>Attention</code> in <code>inference/model.py</code>. The steps are for one token at position <em>t</em> in layer 2, where m = 2. They start from its vector <em>x</em>, 5,120 numbers, and from <em>u</em>, the 1,280 numbers of chapter 7's step 1.</p>
+<ol>
+<li><strong>Window.</strong> Make the token's entry and put it in slot <em>t</em> mod 128 of the window (chapter 7, steps 4 and 5).</li>
+<li><strong>Candidate and scores.</strong> Multiply <em>x</em> by <code>compressor.wkv</code> to get a candidate of 512 numbers, and by <code>compressor.wgate</code> to get 512 scores. If <em>t</em> is the first token of its pair, hold both and go to step 6.</li>
+<li><strong>Merge.</strong> The pair is complete. It becomes entry <em>j</em>, where <em>j</em> is <em>t</em> ÷ 2 rounded down, covering tokens 2<em>j</em> and 2<em>j</em> + 1. For each of the 512 numbers, apply softmax to the pair's two scores and mix the two candidates with the weights. Apply RMSNorm (<code>compressor.norm</code>).</li>
+<li><strong>Index key.</strong> Multiply the merged entry by <code>indexer.wk</code> to get 128 numbers, apply RMSNorm (<code>indexer.k_norm</code>), rotate the last 64 for position 2<em>j</em> and store the key in FP4.</li>
+<li><strong>Store the entry.</strong> Rotate the last 64 numbers of the merged entry for position 2<em>j</em> and store it in FP4. Step 4 comes first because the index key is made from the entry before it's rotated.</li>
+<li><strong>Index queries.</strong> Multiply <em>u</em> by <code>indexer.wq_b</code> to get 32 queries of 128. Rotate the last 64 of each for position <em>t</em> and round them to FP4.</li>
+<li><strong>Head weights.</strong> Multiply <em>x</em> by <code>indexer.weights_proj</code> to get one weight per indexer head, and divide them by 64, which is √128 × √32.</li>
+<li><strong>Score.</strong> For every entry whose pair is complete, take each head's dot product of its query with the entry's index key, set it to 0 if it's negative, and multiply it by the head's weight. Add up over the 32 heads.</li>
+<li><strong>Choose.</strong> Keep the 512 entries with the highest scores, or all of them if there are fewer.</li>
+<li><strong>Attend.</strong> Run chapter 7's steps 6 to 10 over the window's entries and the chosen ones together, with one softmax that includes each head's sink.</li>
+</ol>
+<p>In layer 20, where m = 1, step 2 makes only the candidate and step 3 only normalises it. The same steps as formulas, where <code>*</code> multiplies two lists number by number, <code>rot(t, v)</code> rotates the last 64 numbers of <code>v</code> for position <code>t</code>, and <code>round4</code> rounds to FP4:</p>
+<pre><code class="language-text">c_t   = x_t · Wc,   z_t = x_t · Wg                     512 each
+e_j   = RMSNorm(Σ softmax(z) * c)                      over tokens 2j and 2j+1
+k_j   = round4(rot(2j, RMSNorm(e_j · Wk)))             128, stored
+ê_j   = round4(rot(2j, e_j))                           512, stored
+
+q_h   = round4(rot(t, (u · WqI)_h))                    32 × 128
+w_h   = (x_t · Ww)_h / 64                              32
+I_j   = Σ_h w_h · max(0, q_h · k_j)                    every j with 2j + 1 ≤ t
+S_t   = the 512 values of j with the highest I_j
+view  = window entries of tokens t − 127 to t, and ê_j for every j in S_t
+</code></pre>
+<h3 id="what-is-stored">What is stored</h3>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 8" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Layer type</th>
+<th scope="col">Model</th>
+<th scope="col">Compression ratio</th>
+<th scope="col">Bytes per entry, with index key</th>
+<th scope="col">Bytes per token</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Layer type">Every token, with indexer</td>
+<td data-label="Model">V3.2</td>
+<td data-label="Compression ratio">1</td>
+<td data-label="Bytes per entry, with index key">656 + 132</td>
+<td data-label="Bytes per token">788</td>
+</tr>
+<tr>
+<td data-label="Layer type">CSA</td>
+<td data-label="Model">V4-Flash</td>
+<td data-label="Compression ratio">4</td>
+<td data-label="Bytes per entry, with index key">584 + 68</td>
+<td data-label="Bytes per token">163</td>
+</tr>
+<tr>
+<td data-label="Layer type">HCA</td>
+<td data-label="Model">V4-Flash</td>
+<td data-label="Compression ratio">128</td>
+<td data-label="Bytes per entry, with index key">584</td>
+<td data-label="Bytes per token">4.6</td>
+</tr>
+<tr>
+<td data-label="Layer type">CSA2, m = 2</td>
+<td data-label="Model">V4.1-Flash</td>
+<td data-label="Compression ratio">2</td>
+<td data-label="Bytes per entry, with index key">288 + 68</td>
+<td data-label="Bytes per token">178</td>
+</tr>
+<tr>
+<td data-label="Layer type">CSA2, m = 1</td>
+<td data-label="Model">V4.1-Flash</td>
+<td data-label="Compression ratio">1</td>
+<td data-label="Bytes per entry, with index key">288 + 68</td>
+<td data-label="Bytes per token">356</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Layouts: in the code, and in <a href="https://github.com/deepseek-ai/FlashMLA/blob/ba89a3466e9470ad08ab39738d4e7bb66989e1e7/README.md?plain=1#L137">FlashMLA's notes</a> for V4-Flash's 584 bytes. Bytes per token: calculated, for one layer that stores. Each window adds a fixed 128 entries per layer: 584 bytes each in V4-Flash, 528 in V4.1.</em></p>
+<p>The index keys are 128 numbers. V3.2 stores them in FP8 with one 4-byte scale, 132 bytes. V4-Flash and V4.1 store them in FP4, which is 64 bytes, with a 1-byte scale for every run of 32, which makes 68.</p>
+<h3 id="changed-since-v4">Changed since V4</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">V4-Flash</th>
+<th scope="col">V4.1-Flash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Layers that read a long-range store</td>
+<td data-label="V4-Flash">41 of 43</td>
+<td data-label="V4.1-Flash">38 of 40</td>
+</tr>
+<tr>
+<td data-label="">Compression ratios</td>
+<td data-label="V4-Flash">4 and 128</td>
+<td data-label="V4.1-Flash">2 and 1</td>
+</tr>
+<tr>
+<td data-label="">Tokens feeding each entry</td>
+<td data-label="V4-Flash">8 in CSA, overlapping, and 128 in HCA</td>
+<td data-label="V4.1-Flash">2 or 1, no overlap</td>
+</tr>
+<tr>
+<td data-label="">Learned biases for places in a group</td>
+<td data-label="V4-Flash">Yes</td>
+<td data-label="V4.1-Flash">No</td>
+</tr>
+<tr>
+<td data-label="">Index keys made from</td>
+<td data-label="V4-Flash">A second merge of the token vectors</td>
+<td data-label="V4.1-Flash">The merged entry</td>
+</tr>
+<tr>
+<td data-label="">Indexer heads</td>
+<td data-label="V4-Flash">64</td>
+<td data-label="V4.1-Flash">32</td>
+</tr>
+<tr>
+<td data-label="">Layers that read every entry in their store</td>
+<td data-label="V4-Flash">20</td>
+<td data-label="V4.1-Flash">None</td>
+</tr>
+<tr>
+<td data-label="">Sparse attention in pre-training</td>
+<td data-label="V4-Flash">After 1T tokens of full attention</td>
+<td data-label="V4.1-Flash">From the first step</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: in the code, except the last row, which is reported.</em></p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Rebuild the cache of DeepSeek-V4-Flash, in bytes per token. It takes three facts from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L279">its released files</a>:</p>
+<ul>
+<li>Of its 43 layers, 2 keep only a window, which has a fixed size and doesn't count here. Of the other 41, 21 merge every 4 tokens and 20 merge every 128.</li>
+<li>Each merged entry holds 448 numbers in FP8, at 1 byte each, with a 1-byte scale for every run of 64. The other 64 numbers, which carry position, are in BF16, at 2 bytes each.</li>
+<li>The 21 layers that merge 4 tokens also store an index key: 128 numbers in FP4, at half a byte each, with a 1-byte scale for every run of 32.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Working</th>
+<th scope="col">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Entry</td>
+<td data-label="Working">448 + 448 ÷ 64 + 64 × 2</td>
+<td data-label="Bytes">583</td>
+</tr>
+<tr>
+<td data-label="Part">Index key</td>
+<td data-label="Working">128 ÷ 2 + 128 ÷ 32</td>
+<td data-label="Bytes">68</td>
+</tr>
+<tr>
+<td data-label="Part">21 layers, one entry per 4 tokens</td>
+<td data-label="Working">21 × (583 + 68) ÷ 4</td>
+<td data-label="Bytes">3,417.75</td>
+</tr>
+<tr>
+<td data-label="Part">20 layers, one entry per 128 tokens</td>
+<td data-label="Working">20 × 583 ÷ 128</td>
+<td data-label="Bytes">91.09</td>
+</tr>
+<tr>
+<td data-label="Part">All 41</td>
+<td data-label="Working"></td>
+<td data-label="Bytes"><strong>3,508.84</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 of the V4.1 report</a> gives 3,514 bytes per token, about 5 more. The gap is in how an entry is laid out in memory. DeepSeek's notes for FlashMLA, its attention code for GPUs, give V4's entry as 584 bytes: the 7 scales are stored in 8 bytes, and the eighth is padding (<a href="https://github.com/deepseek-ai/FlashMLA/blob/ba89a3466e9470ad08ab39738d4e7bb66989e1e7/README.md?plain=1#L137">FlashMLA</a>). With 584:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Working</th>
+<th scope="col">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">21 layers</td>
+<td data-label="Working">21 × (584 + 68) ÷ 4</td>
+<td data-label="Bytes">3,423</td>
+</tr>
+<tr>
+<td data-label="Part">20 layers</td>
+<td data-label="Working">20 × 584 ÷ 128</td>
+<td data-label="Bytes">91.25</td>
+</tr>
+<tr>
+<td data-label="Part">All 41</td>
+<td data-label="Working"></td>
+<td data-label="Bytes"><strong>3,514.25</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>That matches the published 3,514.</p>
+<p><strong>Where the saving came from.</strong> V4-Flash's cache is 13.7 times smaller than V3.2's, and merging did most of it:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">From V3.2 to V4-Flash</th>
+<th scope="col">Effect on the cache</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="From V3.2 to V4-Flash">Entries stored per token, over all layers, 61 to 5.41</td>
+<td data-label="Effect on the cache">÷ 11.3</td>
+</tr>
+<tr>
+<td data-label="From V3.2 to V4-Flash">Bytes per stored entry with its index key, 788 to 650</td>
+<td data-label="Effect on the cache">÷ 1.21</td>
+</tr>
+<tr>
+<td data-label="From V3.2 to V4-Flash">Together</td>
+<td data-label="Effect on the cache">÷ 13.7</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated. 5.41 is 21 ÷ 4 + 20 ÷ 128, and 650 is 3,514.25 ÷ 5.41.</em></p>
+<p><strong>A second check.</strong> The V4 report says that at a million tokens, V4's cache is about 2% of the cache of a common design: grouped-query attention with 8 groups, heads of 128 numbers and BF16 (<a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS4">§2.3.4</a>). With V4-Flash's 43 layers, that design stores 43 × 8 × 2 × 128 × 2 = 176,128 bytes per token. And 3,514 is 2.0% of it.</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>Why the long-range layers use a base of 160,000</strong>, and why V4.1 also uses it in layers that don't merge. The code's comment explains it only for merged entries.</li>
+<li><strong>How YaRN fits into training.</strong> Neither report mentions it. V4.1 trained at 64K tokens and moved to a million at 34T tokens, which matches a factor of 16, but the report doesn't say when the stretch was switched on, or why YaRN's temperature was left out.</li>
+<li><strong>How V4 and V4.1 train their indexers.</strong> Only V3.2 describes a method. V4's report mentions a warm-up stage for the indexer without saying how it works, and V4.1's says only that sparse attention was trained from the start.</li>
+<li><strong>How the sizes were chosen:</strong> the window of 128, the 512 entries read, merging 2 tokens and 1 after V4's 4 and 128, and the indexer's 32 heads.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>A new token now reads at most 640 entries in each layer, however long the session. But every token of a prompt still has to pass through all 40 layers, and an agent reads far more than it writes. <a href="ch09.html">Chapter 9</a> shows how V4.1 reads most of a prompt with half of its layers.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §2.3.1 to §2.3.4, §4.2.1, §4.2.2</td>
+<td data-label="Used for">CSA, HCA, the window, the sink, the 2% comparison, training</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.3, §4.2.1, §4.2.2, Figure 1</td>
+<td data-label="Used for">CSA2, V4.1's sizes and training, V4-Flash's cache</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></td>
+<td data-label="Used for">Settings, weights, order of steps</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a></td>
+<td data-label="Used for">V4's layers and merge, for the comparison and the reader's check</td>
+<td data-label="Key"><code>deepseek2026v4flash</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/FlashMLA">FlashMLA</a></td>
+<td data-label="Used for">V4's entry of 584 bytes</td>
+<td data-label="Key"><code>deepseek2025flashmla</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2 report</a>, §2.1</td>
+<td data-label="Used for">DSA and how its indexer was trained</td>
+<td data-label="Key"><code>deepseek2025v32</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp">V3.2-Exp repository</a></td>
+<td data-label="Used for">YaRN's temperature in V3.2</td>
+<td data-label="Key"><code>deepseek2025v32exp</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2502.11089">Native Sparse Attention</a></td>
+<td data-label="Used for">Sparse attention trained from the start</td>
+<td data-label="Key"><code>yuan2025nsa</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://vllm.ai/blog/2026-04-24-deepseek-v4">DeepSeek V4 in vLLM</a></td>
+<td data-label="Used for">Why the window is needed</td>
+<td data-label="Key"><code>vllm2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2310.06825">Mistral 7B</a></td>
+<td data-label="Used for">The sliding window</td>
+<td data-label="Key"><code>jiang2023mistral</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2309.17453">StreamingLLM</a></td>
+<td data-label="Used for">Attention sinks</td>
+<td data-label="Key"><code>xiao2023streaming</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2309.00071">YaRN</a></td>
+<td data-label="Used for">Stretching positions</td>
+<td data-label="Key"><code>peng2023yarn</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch07.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 7 · Smaller entries: from multi-query attention to MLA</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch09.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 9 · Reading with half the network: the Causal Encoder-Decoder</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

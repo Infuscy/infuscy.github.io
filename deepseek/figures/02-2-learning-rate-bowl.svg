@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 462" width="760" height="462" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 2.2. Learning rate on a one-weight loss bowl</title>
+<desc id="d">Two panels compare learning rates for a one-weight model: prediction w × x, input x = 1, target t = 1 and loss L(w) = ½(w − 1)², starting from w = 0. The left panel plots the bowl-shaped loss curve for w from −1.6 to 4.7 and L from 0 to 6.2. A dashed vertical line marks the minimum at w = 1, L = 0. Orange numbered points joined by arrows follow learning rate 2.5: from w = 0, L = 0.5 to w = 2.5, L = 1.125, then w = −1.25, L = 2.531, then w = 4.375, L = 5.695, bouncing across the bowl and upward. The right panel is a table for five learning rates, giving the weight after step 1, the weight after step 2, the loss after step 2 and the outcome: 0.5 gives 0.50, 0.75, loss 0.0313 and converges; 1.0 gives 1.00, 1.00, loss 0 and reaches the minimum in one step; 1.5 gives 1.50, 0.75, loss 0.0313 and overshoots, then converges; 2.0 gives 2.00, 0.00, loss 0.5000 and oscillates; 2.5 gives 2.50, −1.25, loss 2.5313 and diverges. A footer gives the update w ← w − η(w − 1), says that the error w − 1 is multiplied by 1 − η each step, and notes that the numbers are illustrative and belong to this one-weight model, not the nine-parameter network of Figure 2.1.</desc>
+<rect x="0" y="0" width="760" height="462" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><marker id="arrowG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#00b894"/></marker></defs>
+<text x="16.00" y="26.00" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One weight, five learning rates</text>
+<text x="16.00" y="44.00" font-size="10.8" font-weight="400" fill="#666666" text-anchor="start">prediction w·x, with x = 1, target t = 1, loss L(w) = ½(w − 1)², start w = 0</text>
+<line x1="62.00" y1="308.45" x2="438.00" y2="308.45" stroke="#e7e7e7" stroke-width="1"/>
+<text x="55.00" y="311.95" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<line x1="62.00" y1="264.90" x2="438.00" y2="264.90" stroke="#e7e7e7" stroke-width="1"/>
+<text x="55.00" y="268.40" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">2</text>
+<line x1="62.00" y1="221.35" x2="438.00" y2="221.35" stroke="#e7e7e7" stroke-width="1"/>
+<text x="55.00" y="224.85" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">3</text>
+<line x1="62.00" y1="177.81" x2="438.00" y2="177.81" stroke="#e7e7e7" stroke-width="1"/>
+<text x="55.00" y="181.31" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">4</text>
+<line x1="62.00" y1="134.26" x2="438.00" y2="134.26" stroke="#e7e7e7" stroke-width="1"/>
+<text x="55.00" y="137.76" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">5</text>
+<line x1="62.00" y1="90.71" x2="438.00" y2="90.71" stroke="#e7e7e7" stroke-width="1"/>
+<text x="55.00" y="94.21" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">6</text>
+<line x1="97.81" y1="82.00" x2="97.81" y2="352.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="97.81" y="367.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">−1</text>
+<line x1="157.49" y1="82.00" x2="157.49" y2="352.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="157.49" y="367.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<line x1="217.17" y1="82.00" x2="217.17" y2="352.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="217.17" y="367.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<line x1="276.86" y1="82.00" x2="276.86" y2="352.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="276.86" y="367.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<line x1="336.54" y1="82.00" x2="336.54" y2="352.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="336.54" y="367.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<line x1="396.22" y1="82.00" x2="396.22" y2="352.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="396.22" y="367.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<line x1="62.00" y1="352.00" x2="438.00" y2="352.00" stroke="#666666" stroke-width="1.1"/>
+<line x1="62.00" y1="82.00" x2="62.00" y2="352.00" stroke="#666666" stroke-width="1.1"/>
+<text x="250.00" y="383.00" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">weight w</text>
+<text x="62.00" y="72.00" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">loss L</text>
+<line x1="217.17" y1="98.00" x2="217.17" y2="352.00" stroke="#257de0" stroke-width="1.1" stroke-dasharray="4 4"/>
+<text x="223.17" y="110.00" font-size="9.5" font-weight="400" fill="#257de0" text-anchor="start">minimum: w = 1, L = 0</text>
+<path d="M 62.00 204.81 L 63.19 207.06 L 64.39 209.30 L 65.58 211.52 L 66.77 213.73 L 67.97 215.91 L 69.16 218.08 L 70.36 220.23 L 71.55 222.37 L 72.74 224.48 L 73.94 226.58 L 75.13 228.66 L 76.32 230.73 L 77.52 232.77 L 78.71 234.80 L 79.90 236.81 L 81.10 238.81 L 82.29 240.79 L 83.49 242.75 L 84.68 244.69 L 85.87 246.61 L 87.07 248.52 L 88.26 250.41 L 89.45 252.28 L 90.65 254.14 L 91.84 255.98 L 93.03 257.80 L 94.23 259.60 L 95.42 261.38 L 96.62 263.15 L 97.81 264.90 L 99.00 266.64 L 100.20 268.35 L 101.39 270.05 L 102.58 271.73 L 103.78 273.40 L 104.97 275.04 L 106.17 276.67 L 107.36 278.28 L 108.55 279.88 L 109.75 281.45 L 110.94 283.01 L 112.13 284.55 L 113.33 286.08 L 114.52 287.58 L 115.71 289.07 L 116.91 290.54 L 118.10 292.00 L 119.30 293.44 L 120.49 294.86 L 121.68 296.26 L 122.88 297.64 L 124.07 299.01 L 125.26 300.36 L 126.46 301.69 L 127.65 303.01 L 128.84 304.31 L 130.04 305.59 L 131.23 306.85 L 132.43 308.09 L 133.62 309.32 L 134.81 310.53 L 136.01 311.73 L 137.20 312.90 L 138.39 314.06 L 139.59 315.20 L 140.78 316.33 L 141.97 317.43 L 143.17 318.52 L 144.36 319.59 L 145.56 320.65 L 146.75 321.68 L 147.94 322.70 L 149.14 323.70 L 150.33 324.69 L 151.52 325.65 L 152.72 326.60 L 153.91 327.53 L 155.10 328.45 L 156.30 329.35 L 157.49 330.23 L 158.69 331.09 L 159.88 331.93 L 161.07 332.76 L 162.27 333.57 L 163.46 334.36 L 164.65 335.14 L 165.85 335.90 L 167.04 336.64 L 168.23 337.36 L 169.43 338.06 L 170.62 338.75 L 171.82 339.42 L 173.01 340.08 L 174.20 340.71 L 175.40 341.33 L 176.59 341.93 L 177.78 342.52 L 178.98 343.08 L 180.17 343.63 L 181.37 344.16 L 182.56 344.68 L 183.75 345.17 L 184.95 345.65 L 186.14 346.11 L 187.33 346.56 L 188.53 346.98 L 189.72 347.39 L 190.91 347.78 L 192.11 348.16 L 193.30 348.52 L 194.50 348.86 L 195.69 349.18 L 196.88 349.48 L 198.08 349.77 L 199.27 350.04 L 200.46 350.29 L 201.66 350.53 L 202.85 350.75 L 204.04 350.95 L 205.24 351.13 L 206.43 351.29 L 207.63 351.44 L 208.82 351.57 L 210.01 351.69 L 211.21 351.78 L 212.40 351.86 L 213.59 351.92 L 214.79 351.97 L 215.98 351.99 L 217.17 352.00 L 218.37 351.99 L 219.56 351.97 L 220.76 351.92 L 221.95 351.86 L 223.14 351.78 L 224.34 351.69 L 225.53 351.57 L 226.72 351.44 L 227.92 351.29 L 229.11 351.13 L 230.30 350.95 L 231.50 350.75 L 232.69 350.53 L 233.89 350.29 L 235.08 350.04 L 236.27 349.77 L 237.47 349.48 L 238.66 349.18 L 239.85 348.86 L 241.05 348.52 L 242.24 348.16 L 243.43 347.78 L 244.63 347.39 L 245.82 346.98 L 247.02 346.56 L 248.21 346.11 L 249.40 345.65 L 250.60 345.17 L 251.79 344.68 L 252.98 344.16 L 254.18 343.63 L 255.37 343.08 L 256.57 342.52 L 257.76 341.93 L 258.95 341.33 L 260.15 340.71 L 261.34 340.08 L 262.53 339.42 L 263.73 338.75 L 264.92 338.06 L 266.11 337.36 L 267.31 336.64 L 268.50 335.90 L 269.70 335.14 L 270.89 334.36 L 272.08 333.57 L 273.28 332.76 L 274.47 331.93 L 275.66 331.09 L 276.86 330.23 L 278.05 329.35 L 279.24 328.45 L 280.44 327.53 L 281.63 326.60 L 282.83 325.65 L 284.02 324.69 L 285.21 323.70 L 286.41 322.70 L 287.60 321.68 L 288.79 320.65 L 289.99 319.59 L 291.18 318.52 L 292.37 317.43 L 293.57 316.33 L 294.76 315.20 L 295.96 314.06 L 297.15 312.90 L 298.34 311.73 L 299.54 310.53 L 300.73 309.32 L 301.92 308.09 L 303.12 306.85 L 304.31 305.59 L 305.50 304.31 L 306.70 303.01 L 307.89 301.69 L 309.09 300.36 L 310.28 299.01 L 311.47 297.64 L 312.67 296.26 L 313.86 294.86 L 315.05 293.44 L 316.25 292.00 L 317.44 290.54 L 318.63 289.07 L 319.83 287.58 L 321.02 286.08 L 322.22 284.55 L 323.41 283.01 L 324.60 281.45 L 325.80 279.88 L 326.99 278.28 L 328.18 276.67 L 329.38 275.04 L 330.57 273.40 L 331.77 271.73 L 332.96 270.05 L 334.15 268.35 L 335.35 266.64 L 336.54 264.90 L 337.73 263.15 L 338.93 261.38 L 340.12 259.60 L 341.31 257.80 L 342.51 255.98 L 343.70 254.14 L 344.90 252.28 L 346.09 250.41 L 347.28 248.52 L 348.48 246.61 L 349.67 244.69 L 350.86 242.75 L 352.06 240.79 L 353.25 238.81 L 354.44 236.81 L 355.64 234.80 L 356.83 232.77 L 358.03 230.73 L 359.22 228.66 L 360.41 226.58 L 361.61 224.48 L 362.80 222.37 L 363.99 220.23 L 365.19 218.08 L 366.38 215.91 L 367.57 213.73 L 368.77 211.52 L 369.96 209.30 L 371.16 207.06 L 372.35 204.81 L 373.54 202.53 L 374.74 200.24 L 375.93 197.93 L 377.12 195.61 L 378.32 193.27 L 379.51 190.91 L 380.70 188.53 L 381.90 186.13 L 383.09 183.72 L 384.29 181.29 L 385.48 178.84 L 386.67 176.38 L 387.87 173.90 L 389.06 171.40 L 390.25 168.88 L 391.45 166.34 L 392.64 163.79 L 393.83 161.22 L 395.03 158.64 L 396.22 156.03 L 397.42 153.41 L 398.61 150.77 L 399.80 148.12 L 401.00 145.44 L 402.19 142.75 L 403.38 140.04 L 404.58 137.32 L 405.77 134.57 L 406.97 131.81 L 408.16 129.03 L 409.35 126.24 L 410.55 123.42 L 411.74 120.59 L 412.93 117.74 L 414.13 114.88 L 415.32 112.00 L 416.51 109.10 L 417.71 106.18 L 418.90 103.24 L 420.10 100.29 L 421.29 97.32 L 422.48 94.33 L 423.68 91.33 L 424.87 88.31 L 426.06 85.27 L 427.26 82.21" fill="none" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 157.49 330.23 L 306.70 303.01 L 82.89 241.77 L 418.60 103.98" fill="none" stroke="#f47230" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="157.49" cy="330.23" r="4.6" fill="#ffffff" stroke="#f47230" stroke-width="1.8"/>
+<text x="157.49" y="333.23" font-size="8" font-weight="600" fill="#f47230" text-anchor="middle">0</text>
+<circle cx="306.70" cy="303.01" r="4.6" fill="#ffffff" stroke="#f47230" stroke-width="1.8"/>
+<text x="306.70" y="306.01" font-size="8" font-weight="600" fill="#f47230" text-anchor="middle">1</text>
+<circle cx="82.89" cy="241.77" r="4.6" fill="#ffffff" stroke="#f47230" stroke-width="1.8"/>
+<text x="82.89" y="244.77" font-size="8" font-weight="600" fill="#f47230" text-anchor="middle">2</text>
+<circle cx="418.60" cy="103.98" r="4.6" fill="#ffffff" stroke="#f47230" stroke-width="1.8"/>
+<text x="418.60" y="106.98" font-size="8" font-weight="600" fill="#f47230" text-anchor="middle">3</text>
+<text x="165.49" y="350.23" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">start</text>
+<text x="316.70" y="293.01" font-size="9.5" font-weight="400" fill="#f47230" text-anchor="start">step 1: 2.5</text>
+<text x="90.89" y="231.77" font-size="9.5" font-weight="400" fill="#f47230" text-anchor="start">step 2: −1.25</text>
+<text x="414.60" y="90.98" font-size="9.5" font-weight="400" fill="#f47230" text-anchor="end">step 3: 4.375</text>
+<text x="438.00" y="76.00" font-size="10.5" font-weight="600" fill="#f47230" text-anchor="end">Orange: first three steps at η = 2.5</text>
+<text x="468.00" y="82.00" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">Learning rate and the first two steps</text>
+<rect x="468.00" y="89.00" width="276.00" height="21.00" fill="#f3f3f3" rx="2"/>
+<text x="468.00" y="103.00" font-size="9.5" font-weight="600" fill="#666666" text-anchor="start">η</text>
+<text x="502.00" y="103.00" font-size="9.5" font-weight="600" fill="#666666" text-anchor="start">w₁</text>
+<text x="544.00" y="103.00" font-size="9.5" font-weight="600" fill="#666666" text-anchor="start">w₂</text>
+<text x="586.00" y="103.00" font-size="9.5" font-weight="600" fill="#666666" text-anchor="start">L₂</text>
+<text x="632.00" y="103.00" font-size="9.5" font-weight="600" fill="#666666" text-anchor="start">outcome</text>
+<text x="468.00" y="127.00" font-size="10.5" font-weight="600" fill="#257de0" text-anchor="start">0.5</text>
+<text x="502.00" y="127.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">0.50</text>
+<text x="544.00" y="127.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">0.75</text>
+<text x="586.00" y="127.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">0.0313</text>
+<text x="632.00" y="127.00" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">converges</text>
+<line x1="468.00" y1="138.00" x2="744.00" y2="138.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="468.00" y="154.00" font-size="10.5" font-weight="600" fill="#00b894" text-anchor="start">1.0</text>
+<text x="502.00" y="154.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">1.00</text>
+<text x="544.00" y="154.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">1.00</text>
+<text x="586.00" y="154.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">0</text>
+<text x="632.00" y="154.00" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">minimum in one step</text>
+<line x1="468.00" y1="165.00" x2="744.00" y2="165.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="468.00" y="181.00" font-size="10.5" font-weight="600" fill="#f47230" text-anchor="start">1.5</text>
+<text x="502.00" y="181.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">1.50</text>
+<text x="544.00" y="181.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">0.75</text>
+<text x="586.00" y="181.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">0.0313</text>
+<text x="632.00" y="181.00" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">overshoots, converges</text>
+<line x1="468.00" y1="192.00" x2="744.00" y2="192.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="468.00" y="208.00" font-size="10.5" font-weight="600" fill="#666666" text-anchor="start">2.0</text>
+<text x="502.00" y="208.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">2.00</text>
+<text x="544.00" y="208.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">0.00</text>
+<text x="586.00" y="208.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">0.5000</text>
+<text x="632.00" y="208.00" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">oscillates</text>
+<rect x="468.00" y="221.50" width="276.00" height="24.00" fill="#fdf0e9" rx="2"/>
+<line x1="468.00" y1="219.00" x2="744.00" y2="219.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="468.00" y="235.00" font-size="10.5" font-weight="600" fill="#f47230" text-anchor="start">2.5</text>
+<text x="502.00" y="235.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">2.50</text>
+<text x="544.00" y="235.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">−1.25</text>
+<text x="586.00" y="235.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">2.5313</text>
+<text x="632.00" y="235.00" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">diverges</text>
+<line x1="468.00" y1="249.00" x2="744.00" y2="249.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="468.00" y="270.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">w₁, w₂: weight after step 1 and step 2. L₂: loss after step 2.</text>
+<text x="468.00" y="294.00" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Start: w = 0 and L = 0.5.</text>
+<text x="468.00" y="312.00" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">The error e = w − 1 is multiplied by 1 − η each step.</text>
+<text x="468.00" y="330.00" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Rate 2.0: 0 → 2 → 0, with L always 0.5.</text>
+<text x="468.00" y="354.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">Illustrative one-weight model; it is not the nine-parameter</text>
+<text x="468.00" y="368.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">network of Figure 2.1. Values are rounded.</text>
+<text x="16.00" y="426.00" font-size="10.3" font-weight="400" fill="#666666" text-anchor="start">Update: w ← w − η(w − 1). For this bowl, positive rates below 2 converge, rate 2 oscillates, and other rates diverge; the boundary is particular to the bowl.</text>
+</svg>

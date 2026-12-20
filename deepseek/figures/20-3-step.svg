@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 374" width="760" height="374" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 20.3. One training step in three phases, and the encoder's contrastive stage</title>
+<desc id="d">Two timelines, not to scale. At the top, one training step in three phases. In the first, the GPUs run the vision encoder's forward pass while the network fetches Engram's rows for the whole batch. In the second, they run the language model's forward and backward passes over all the micro-batches, with the traffic between GPUs hidden behind the arithmetic. In the third, they run the encoder's backward pass while Engram's gradients return to the GPUs that own the rows. At the bottom, the encoder's contrastive stage: the pictures' forward pass, the text's forward pass while the picture features are all-gathered, the text's gradient, the text's backward pass while the text features are all-gathered, the pictures' gradient and their backward pass.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="374.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="24" y="24" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One training step in three phases</text>
+<text x="204" y="54" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">1. Encoder forward</text>
+<text x="430" y="54" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">2. Language model, forward and backward</text>
+<text x="655" y="54" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">3. Encoder backward</text>
+<text x="24" y="86" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Arithmetic</text>
+<text x="24" y="132" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Transfers</text>
+<line x1="290.00" y1="42.00" x2="290.00" y2="154.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<line x1="570.00" y1="42.00" x2="570.00" y2="154.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="121.00" y="66.00" width="166.00" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="204" y="81" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Vision encoder, pictures</text>
+<text x="204" y="95" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">balanced over the GPUs</text>
+<rect x="293.00" y="66.00" width="32.25" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="309.125" y="88" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">F</text>
+<rect x="327.25" y="66.00" width="32.25" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="343.375" y="88" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">F</text>
+<rect x="361.50" y="66.00" width="32.25" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="377.625" y="88" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">F+B</text>
+<rect x="395.75" y="66.00" width="32.25" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="411.875" y="88" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">F+B</text>
+<rect x="430.00" y="66.00" width="32.25" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="446.125" y="88" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">F+B</text>
+<rect x="464.25" y="66.00" width="32.25" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="480.375" y="88" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">F+B</text>
+<rect x="498.50" y="66.00" width="32.25" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="514.625" y="88" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">B</text>
+<rect x="532.75" y="66.00" width="32.25" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="548.875" y="88" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">B</text>
+<rect x="573.00" y="66.00" width="164.00" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="655" y="81" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Vision encoder, pictures</text>
+<text x="655" y="95" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">balanced over the GPUs</text>
+<rect x="121.00" y="112.00" width="166.00" height="36.00" fill="#fbd4c1" rx="3"/>
+<text x="204" y="127" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Fetch Engram rows for</text>
+<text x="204" y="141" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">the whole local batch</text>
+<rect x="293.00" y="112.00" width="274.00" height="36.00" fill="#fbd4c1" rx="3"/>
+<text x="430" y="127" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Pipeline, expert and context</text>
+<text x="430" y="141" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">traffic, hidden behind the arithmetic</text>
+<rect x="573.00" y="112.00" width="164.00" height="36.00" fill="#fbd4c1" rx="3"/>
+<text x="655" y="127" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Send Engram gradients</text>
+<text x="655" y="141" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">to the rows' owners</text>
+<text x="430" y="168" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">F: a forward chunk. B: a backward chunk. F+B: one of each, overlapped.</text>
+<text x="24" y="206" font-size="14" font-weight="600" fill="#191919" text-anchor="start">The encoder's contrastive stage</text>
+<text x="24" y="242" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Arithmetic</text>
+<text x="24" y="288" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Transfers</text>
+<rect x="120.00" y="222.00" width="106.00" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="173" y="237" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Pictures</text>
+<text x="173" y="251" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">forward</text>
+<rect x="230.00" y="222.00" width="124.00" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="292" y="237" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Text</text>
+<text x="292" y="251" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">forward</text>
+<rect x="358.00" y="222.00" width="80.00" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="398" y="237" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Text</text>
+<text x="398" y="251" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">gradient</text>
+<rect x="442.00" y="222.00" width="124.00" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="504" y="237" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Text</text>
+<text x="504" y="251" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">backward</text>
+<rect x="570.00" y="222.00" width="80.00" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="610" y="237" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Picture</text>
+<text x="610" y="251" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">gradient</text>
+<rect x="654.00" y="222.00" width="84.00" height="36.00" fill="#bed8f6" rx="3"/>
+<text x="696" y="237" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Pictures</text>
+<text x="696" y="251" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">backward</text>
+<rect x="230.00" y="268.00" width="124.00" height="36.00" fill="#fbd4c1" rx="3"/>
+<text x="292" y="283" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Gather picture</text>
+<text x="292" y="297" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">features</text>
+<path d="M 354.00 286.00 L 366.00 286.00 L 366.00 261.00" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="442.00" y="268.00" width="124.00" height="36.00" fill="#fbd4c1" rx="3"/>
+<text x="504" y="283" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">Gather text</text>
+<text x="504" y="297" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">features</text>
+<path d="M 566.00 286.00 L 578.00 286.00 L 578.00 261.00" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="118" y="326" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">The text's gradient needs the gathered picture features, and the pictures' gradient the gathered text features.</text>
+<rect x="24.00" y="351.00" width="10.00" height="10.00" fill="#bed8f6" rx="1.5"/>
+<text x="39" y="360" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Arithmetic on the GPUs</text>
+<rect x="200.00" y="351.00" width="10.00" height="10.00" fill="#fbd4c1" rx="1.5"/>
+<text x="215" y="360" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Transfers between GPUs</text>
+<text x="740" y="360" font-size="11.5" font-weight="400" fill="#666666" text-anchor="end">Not to scale</text>
+</svg>

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 9 · Reading with half the network: the Causal Encoder-Decoder — How DeepSeek Works</title>
+<meta name="description" content="Chapter 8 put a ceiling on what each new token reads. This chapter turns to the prompt. Before a model can write anything, it has to read the whole…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch09.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 9 · Reading with half the network: the Causal Encoder-Decoder — How DeepSeek Works">
+<meta property="og:description" content="Chapter 8 put a ceiling on what each new token reads. This chapter turns to the prompt. Before a model can write anything, it has to read the whole…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch09.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 9 · Reading with half the network: the Causal Encoder-Decoder — How DeepSeek Works">
+<meta name="twitter:description" content="Chapter 8 put a ceiling on what each new token reads. This chapter turns to the prompt. Before a model can write anything, it has to read the whole…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch08.html">
+<link rel="next" href="ch10.html">
+</head>
+<body class="page-chapter" data-part="memory">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 9</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-memory">Part II · A smaller memory</a></p>
+<h1>Reading with half the network: the Causal Encoder-Decoder</h1>
+<p class="chapter-facts">3 figures · 19 min read</p>
+</header>
+<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede"><a href="ch08.html">Chapter 8</a> put a ceiling on what each new token reads. This chapter turns to the prompt. Before a model can write anything, it has to read the whole prompt, and in an ordinary network every prompt token passes through every layer. The chapter starts with YOCO, a 2024 design in which the top half of the network stores nothing of its own, so that a prompt can skip it. It ends with DeepSeek-V4.1-Flash-1214, which keeps most of that saving but lets each upper layer keep its own short window. The price is a small approximation, made on purpose.</p>
+<p><strong>New to this?</strong> Read from the top. The chapter uses windows and long-range stores from <a href="ch08.html">chapter 8</a>, and layers and the residual stream from <a href="ch04.html">chapter 4</a>.</p>
+<p><strong>Already know YOCO?</strong> Start at <a href="#what-v41-changed">What V4.1 changed</a>, or at <a href="#the-blueprint-page">the blueprint page</a>. It shows how the split into two halves follows from settings that never mention an encoder.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>A model answers in two phases. First it reads the prompt, all of its tokens at once, which is called <strong>prefill</strong>. Then it writes the answer one token at a time, which is called <strong>decode</strong>. <a href="ch07.html">Chapter 7</a> and <a href="ch08.html">chapter 8</a> were about decode: what each new token has to read. This chapter is about prefill.</p>
+<p>Agents shift the work towards prefill. An agent calls tools, and every result it gets back is more text to read. V4's report compared two ways of answering search questions with V4-Pro (<a href="https://arxiv.org/html/2606.19348v1#A2.T10">Table 10</a>). With agentic search, an answer took 16.2 tool calls on average, read 13,649 tokens and wrote 1,526. That's about 9 tokens read for every token written. V4.1's report starts from the same point: tool calls generate many prefill requests, and each one is expensive when the cache misses (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>).</p>
+<p>To count the cost, this chapter uses <strong>layer steps</strong>: one layer run on one token. V4.1 has 40 layers (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>). In an ordinary network of that depth, reading a prompt of N tokens takes 40 × N layer steps, because every token passes through every layer. A prompt of 100,000 tokens takes 4 million.</p>
+<p>Most of that work produces nothing the model looks at directly. A token's output from the last layer is a guess at the next token, and inside a prompt the next token is already known, except after the last one. What reading leaves behind are the entries each layer stores for later tokens to read (chapter 7). So the real question is which entries writing needs, and whether they can be made without running every layer on every token.</p>
+<p>In an ordinary network, they can't. Each layer makes its entries from its own input, which is the output of the layer below. A token's entry in layer 39 exists only once the token has passed through layers 0 to 38. Writing reads those entries for every token of the prompt, so every token has to pass through every layer.</p>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>Figure 9.1 shows where this section ends up. Each cell is one layer step. The prompt is drawn as 20 columns, far fewer than a real prompt.</p>
+<figure class="fig" id="fig-09-1"><div class="fig-plate"><img src="figures/09-1-which-layers-run.svg" alt="Figure 9.1. Which layers run for which tokens, in an ordinary 40-layer network and in V4.1, not to scale. Each panel is a grid with a row for each layer, layer 0 at the bottom, and a column for each token. 20 columns stand for a prompt, and the last 2 of them for its last 128 tokens. Then 4 columns stand for an answer being written. In the ordinary network, every cell is filled. In V4.1, layers 0 to 19 run on every prompt token. For most of the prompt, layer 20 only makes its store entries, and layers 21 to 39 don't run at all. Layers 20 to 39 run in full only on the last 128 tokens. Every token of the answer runs through all 40 layers in both networks." width="760" height="440" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 9.1.</span> Which layers run for which tokens, while reading a prompt and then while writing.</figcaption></figure>
+<h3 id="one-store-for-the-top-half-yoco">One store for the top half: YOCO</h3>
+<p>YOCO, short for You Only Cache Once, was published in May 2024 by researchers at Microsoft Research and Tsinghua University (<a href="https://arxiv.org/html/2405.05254v2#S2">§2</a>). It splits a network of L layers into two halves. The lower half, the <strong>self-decoder</strong>, uses only attention with a cache of fixed size, such as a sliding window. Its output is turned, once, into a single set of keys and values for the whole sequence. Each layer of the upper half, the <strong>cross-decoder</strong>, reads that one set with queries of its own, and stores nothing. In both halves, each token sees only the tokens before it.</p>
+<p>That saves memory. A Transformer stores entries for every token in every layer. YOCO stores one set for the whole upper half, plus the lower half's windows, whose size doesn't grow with the sequence. The paper puts the saving at roughly L times (<a href="https://arxiv.org/html/2405.05254v2#S2.SS3">§2.3</a>).</p>
+<p>It also changes reading. The upper half's keys and values depend only on the lower half's output. So reading can stop at the end of the lower half, which the paper calls an <strong>early exit</strong>. The shared keys and values are made from the lower half's output, and only the last token goes on through the upper half, to predict the first token of the answer. The result is exactly what a full run would give. That alone halves the work of reading a long prompt, and YOCO saves more because the lower half's attention doesn't grow with the prompt. For a prompt of 512K tokens, YOCO's prefill took under 6 seconds, where the Transformer it was compared with took about 180. At 32K tokens it was about 3 times as fast (<a href="https://arxiv.org/html/2405.05254v2#S2.SS3">§2.3</a>).</p>
+<p>The name is worth a note. The original Transformer, built for translation, had an encoder, which read the input with every token seeing every other, and a decoder, which wrote the output one token at a time (<a href="ch04.html">chapter 4</a>). Both of YOCO's halves work like that decoder, so the paper calls the design a decoder-decoder. V4.1 calls its version a <strong>Causal Encoder-Decoder</strong>, or CED. The lower half encodes the prompt for the upper half, and <em>causal</em> says that, unlike the original encoder, each token still sees only the ones before it.</p>
+<h3 id="what-v41-changed">What V4.1 changed</h3>
+<p>V4.1's report names YOCO as its inspiration and describes what it changed as improvements to the store's capacity and to the depth of the computation behind its entries (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>). The bottom 20 of V4.1's 40 layers form the <strong>encoder</strong> and the top 20 the <strong>decoder</strong> (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>). Figure 9.2 compares the two designs layer by layer, drawing YOCO with 40 layers too.</p>
+<figure class="fig" id="fig-09-2"><div class="fig-plate"><img src="figures/09-2-where-keys-come-from.svg" alt="Figure 9.2. Where each layer's long-range keys and values come from, in YOCO and in V4.1, both drawn with 40 layers, layer 0 at the bottom. In YOCO, layers 0 to 19 keep only a window, and layers 20 to 39 keep nothing of their own. They all read one set of keys and values made from the output of layer 19. In V4.1, every layer keeps its own window. Layers 2, 8 and 14 build stores that layers 2 to 7, 8 to 13 and 14 to 19 read. Layer 20 builds a store from the output of layer 19, and layers 20 to 39 read it." width="760" height="402" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 9.2.</span> Windows and stores, layer by layer, in YOCO and in V4.1.</figcaption></figure>
+<p>Three things differ from YOCO.</p>
+<p><strong>The encoder reads long-range stores too.</strong> YOCO's lower half has only its windows. In V4.1, 18 of the 20 encoder layers also read one of chapter 8's long-range stores, with an entry for every 2 tokens. Layers 2, 8 and 14 build them, and each store is read by the layers up to the next one (<a href="ch10.html">chapter 10</a> covers this sharing). So the encoder's output for a token draws on the whole prompt, not just on the 128 tokens before it.</p>
+<p><strong>The decoder's store is made from the encoder's output.</strong> Layer 20, the first decoder layer, builds a store with one entry per token, and layers 20 to 39 all read it. Its entries are made from layer 20's input, which is the encoder's output. The report's equation 1 puts it generally: a decoder layer's entries are the hidden state after the first L/2 layers, multiplied by weights that belong to that decoder layer (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>). In V4.1-Flash, layer 20 is the only decoder layer with such weights. The index keys that the decoder's indexers score against come from layer 20 as well: in the code, only a layer that builds a store makes index keys, and the others read that layer's (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L498"><code>Indexer</code></a>). The one store costs 356 bytes per token (chapter 8) and serves all 20 decoder layers. Each decoder layer still makes its own queries from its own input, but a query is needed only for the token being processed, and nothing is stored from it.</p>
+<p><strong>Each decoder layer keeps its own window.</strong> This is the real departure. YOCO's upper layers store nothing. Each of V4.1's decoder layers keeps a window of the last 128 tokens, made from its own input, exactly as in chapter 8. The report says this "effectively increases the computational depth of local KV generation" (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>). In YOCO, every upper layer sees the recent tokens only as the lower half left them. In V4.1, layer 30 sees the last 128 tokens as layer 29 left them, so the nearest tokens, often the ones that matter most for the next token, get the full depth of the network.</p>
+<p>The window breaks YOCO's exact early exit. Before writing the first token, each decoder layer needs window entries for the last 127 tokens of the prompt, and those entries are made from the layer below's output at those tokens. So the decoder has to run on the end of the prompt.</p>
+<h3 id="what-an-exact-rebuild-costs">What an exact rebuild costs</h3>
+<p>Start at the top and work down. To predict the first token of the answer, layer 39 needs its output for the last prompt token. That output reads layer 39's window: entries for the last 128 tokens, made from layer 38's outputs at those tokens. So layer 38 has to run on the last 128 tokens. Each of them reads its own window of 128, and together they reach 127 tokens further back, so layer 37 has to run on the last 255. Every layer further down needs 127 more than the one above. Layer 20 runs on the last 2,414 tokens and reads the encoder's output for the last 2,541.</p>
+<p>An exact rebuild is a staircase (Figure 9.3), and it adds up to 24,150 layer steps. The report states the same rebuild more simply: run the 20 decoder layers over the last 20 × 128 = 2,560 tokens (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>). That would be 51,200 layer steps, but each layer can stop where the staircase says.</p>
+<figure class="fig" id="fig-09-3"><div class="fig-plate"><img src="figures/09-3-exact-rebuild.svg" alt="Figure 9.3. The tokens each decoder layer must run on before writing, counted back from the end of the prompt. For an exact rebuild, layer 39 runs on the last token, layer 38 on the last 128, and each layer below on 127 more than the one above, down to 2,414 for layer 20. Layer 20 reads the encoder's output for the last 2,541 tokens. In all, that's 24,150 layer steps. Bounded replay runs every decoder layer on the last 128 tokens, 2,560 layer steps. A dashed outline shows the report's simpler estimate: all 20 decoder layers over the last 2,560 tokens." width="760" height="477" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 9.3.</span> An exact rebuild of the decoder's windows, against bounded replay.</figcaption></figure>
+<p>Is 24,150 a lot? Next to a prompt of 100,000 tokens, which takes 2 million layer steps in the encoder, it's 1.2%. But agents rarely send one long prompt and stop. They work in many turns, each adding a tool result to a conversation whose earlier parts are already cached. The report points out that for many turns with short prompts, this cost is no longer small (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>). A turn shorter than 2,541 tokens makes it worse: the rebuild needs the encoder's output for tokens from earlier turns, and a cache keeps entries, not layer outputs. The other exact option, keeping the decoder's windows from the last turn and running the decoder on every new token, saves nothing at all.</p>
+<h3 id="bounded-replay">Bounded replay</h3>
+<p>V4.1 takes a cheaper route, which the report calls <strong>Decoder SWA Bounded Replay</strong>. SWA stands for sliding-window attention. The decoder runs only on the last 128 tokens of the prompt, and every decoder window is cut at the start of that stretch: if the stretch starts at token s, token i sees window entries from max(s, i − 127) to i (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>). That's 20 × 128 = 2,560 layer steps, whatever the prompt's length, and about a ninth of the staircase.</p>
+<p>The windows this leaves for writing are not the ones a full run would leave. In each decoder window, the first token of the stretch sees only itself, the second sees two tokens, and only the last sees all 128. Their outputs make the next layer's window entries, so the difference carries upwards. Only layer 20's window entries are exact, because they're made straight from the encoder's output. DeepSeek accepts this. The report says plainly that the replay doesn't give the same result as a full run, and that its effect on quality is negligible (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>).</p>
+<h3 id="why-the-error-can-stay-small">Why the error can stay small</h3>
+<p>Three things limit the damage.</p>
+<p><strong>The cut affects only the windows.</strong> The encoder still runs on every token, so layer 20's store holds an exact entry for every token of the prompt. A token near the start of the stretch loses its neighbours from its window, but their store entries are still there for the indexers to choose.</p>
+<p><strong>Windows relay less than they seem to.</strong> Chapter 8 noted that information can travel another window's length with each layer, but that each step can drop details. PowerAttention, published in March 2025 by Lida Chen and colleagues at Fudan University and elsewhere, measured how much. They took a 28-layer model and trained it further to use a window of about 2K tokens, so information could in theory travel about 56K tokens. The model found a hidden passkey reliably only up to about 12K tokens, and the authors estimate that information fades to almost nothing after 6 layers (<a href="https://arxiv.org/html/2503.03588v1#S4.SS3">§4.3</a>). V4.1's report cites this result: the window's effective reach is much smaller than its theoretical 128 × 20 (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>).</p>
+<p><strong>The model is trained for it.</strong> The same replay is simulated during post-training, so the model learns to work with the cut windows (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>).</p>
+<p>DeepSeek publishes no measurements of the error. Two outside teams have measured it. The SGLang team ran AIME 2026 on four GB300 GPUs with the replay off and on, and got 453 of 480 answers right both times (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>). The vLLM team saw no meaningful difference on GSM8K and GPQA, with gaps within about 1.5 standard errors (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>).</p>
+<h3 id="where-the-replay-fits">Where the replay fits</h3>
+<p>The replayed windows are used only to write the answer. They never go into the <strong>prefix cache</strong>, which keeps the entries of earlier prompts so that a later request starting with the same tokens can skip reading them (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>). This shapes what a service keeps between turns. The decoder's windows are rebuilt for every prompt, so only the encoder's windows are worth keeping. DeepSeek's deployment notes say its service stores the windows of the first 20 layers only: 20 layers × 134 tokens × 528 bytes = 1,415,040 bytes per session (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L223">deployment Q&amp;A</a>). All 40 windows would take 2.7 MB (chapter 8). How long they're kept is <a href="ch27.html">chapter 27</a>'s subject.</p>
+<p>The replay also sets a minimum. The decoder needs the encoder's output for the last 128 tokens of the prompt, and the cache holds entries, not layer outputs. So those tokens pass through the encoder on every turn, even when they were cached. DeepSeek's service never counts the last 134 tokens of a prompt as cached: 128 for the window and 6 for speculative decoding, which sometimes has to take back tokens it has written (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L245">deployment Q&amp;A</a>).</p>
+<p>So for a turn that adds n new tokens, with n at least 128, reading costs 20 × n + 2,560 layer steps. An ordinary network that kept all 40 of its windows would need 40 × n. The two are equal at 128 tokens:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">New tokens in the turn</th>
+<th scope="col">Ordinary network, all windows kept</th>
+<th scope="col">V4.1, bounded replay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="New tokens in the turn">50</td>
+<td data-label="Ordinary network, all windows kept">2,000</td>
+<td data-label="V4.1, bounded replay">5,120</td>
+</tr>
+<tr>
+<td data-label="New tokens in the turn">128</td>
+<td data-label="Ordinary network, all windows kept">5,120</td>
+<td data-label="V4.1, bounded replay">5,120</td>
+</tr>
+<tr>
+<td data-label="New tokens in the turn">500</td>
+<td data-label="Ordinary network, all windows kept">20,000</td>
+<td data-label="V4.1, bounded replay">12,560</td>
+</tr>
+<tr>
+<td data-label="New tokens in the turn">2,000</td>
+<td data-label="Ordinary network, all windows kept">80,000</td>
+<td data-label="V4.1, bounded replay">42,560</td>
+</tr>
+<tr>
+<td data-label="New tokens in the turn">10,000</td>
+<td data-label="Ordinary network, all windows kept">400,000</td>
+<td data-label="V4.1, bounded replay">202,560</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated, in layer steps. V4.1's encoder always runs on at least the last 128 tokens.</em></p>
+<p>A turn of 50 tokens costs more than twice as much as in the ordinary network. From about 2,000 tokens up, V4.1 needs little more than half.</p>
+<h3 id="what-it-saves-and-what-it-doesnt">What it saves, and what it doesn't</h3>
+<p>For a long prompt, the decoder's fixed 2,560 layer steps hardly count, and reading costs half as much as in an ordinary network. The report puts this as prefill falling from O(NL) to about O(NL/2), for N tokens and L layers (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>). In parameters, V4.1 uses 8 billion for each token it reads and 16 billion for each token it writes (<a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>). Writing gains nothing: each new token still runs through all 40 layers.</p>
+<p>Measured gains are smaller than 2 times. With batches of eight prompts of 8K tokens, the SGLang team measured 1.56 times the prefill throughput on eight H200 GPUs and 1.37 times on four GB300s. The vLLM team measured 30 to 40% less prefill time, but only once the shortened layers were captured in CUDA graphs. Without them, the cost of launching many small tasks on the GPU outweighed the saving on short prompts, and a prompt of 1K tokens took up to 12% longer than with the replay off.</p>
+<p>There are two other costs. Pre-training gains nothing: every token's output is compared with the token that follows, so every token needs all 40 layers. And a service can no longer report how likely the model found each prompt token, which some evaluations use, because the decoder never runs on most of them. SGLang's version of the replay doesn't support these input log-probabilities.</p>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers how DeepSeek-V4.1-Flash-1214 splits into an encoder and a decoder, and what changes when it reads a prompt. The windows and stores themselves are in <a href="ch08.html">chapter 8</a>, and which layers build a store is in <a href="ch10.html">chapter 10</a>.</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<p>Neither <code>config.json</code> nor <code>inference/model.py</code> mentions an encoder or a decoder. The split follows from where the stores are built. Layer 20 is the last layer that builds one, every layer above it reads that store, and its entries are made from layer 20's input, which is layer 19's output. DeepInfer, DeepSeek's inference engine, finds the split the same way: its rule is the first layer that stores one entry per token (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/hugging_face/config.py#L162"><code>config.py</code></a>).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it means here</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>num_hidden_layers</code></td>
+<td data-label="Value">40</td>
+<td data-label="What it means here">20 layers in the encoder and 20 in the decoder</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>sliding_window</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it means here">Each layer's window, and the length of the replay</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>compress_ratios</code></td>
+<td data-label="Value">0 for layers 0 and 1, 2 for 2 to 19, 1 for 20 to 39</td>
+<td data-label="What it means here">A store entry for every 2 tokens in the encoder, for every token in the decoder</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>kv_source_layer_ids</code></td>
+<td data-label="Value">2, 8, 14, 20</td>
+<td data-label="What it means here">Layers that build a store. Layer 20 is the only one in the decoder</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>index_source_layer_ids</code></td>
+<td data-label="Value">2, 8, 14, 20, 24, 28, 32, 36</td>
+<td data-label="What it means here">Layers that run their own indexer. The decoder's 5 all use layer 20's index keys</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_layer_ids</code></td>
+<td data-label="Value">1, 14</td>
+<td data-label="What it means here">Both in the encoder (<a href="ch14.html">chapter 14</a>)</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>dspark_target_layer_ids</code></td>
+<td data-label="Value">37, 38, 39</td>
+<td data-label="What it means here">Layers whose inputs the drafting module reads, all in the decoder (<a href="ch28.html">chapter 28</a>)</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><em><code>compress_ratios</code> has 3 more values, for the drafting module (chapter 8).</em></p>
+<p>The report's equation 1 also gives each decoder layer weights for the scores that decide how tokens are merged. V4.1-Flash's decoder store doesn't merge, so layer 20 has no such weights (chapter 8).</p>
+<h3 id="layer-by-layer">Layer by layer</h3>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 3" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Layers</th>
+<th scope="col">Half</th>
+<th scope="col">Window</th>
+<th scope="col">Long-range store it reads</th>
+<th scope="col">While reading a prompt, runs on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Layers">0 and 1</td>
+<td data-label="Half">Encoder</td>
+<td data-label="Window">Its own</td>
+<td data-label="Long-range store it reads">None</td>
+<td data-label="While reading a prompt, runs on">Every token</td>
+</tr>
+<tr>
+<td data-label="Layers">2 to 7</td>
+<td data-label="Half">Encoder</td>
+<td data-label="Window">Its own</td>
+<td data-label="Long-range store it reads">Layer 2's</td>
+<td data-label="While reading a prompt, runs on">Every token</td>
+</tr>
+<tr>
+<td data-label="Layers">8 to 13</td>
+<td data-label="Half">Encoder</td>
+<td data-label="Window">Its own</td>
+<td data-label="Long-range store it reads">Layer 8's</td>
+<td data-label="While reading a prompt, runs on">Every token</td>
+</tr>
+<tr>
+<td data-label="Layers">14 to 19</td>
+<td data-label="Half">Encoder</td>
+<td data-label="Window">Its own</td>
+<td data-label="Long-range store it reads">Layer 14's</td>
+<td data-label="While reading a prompt, runs on">Every token</td>
+</tr>
+<tr>
+<td data-label="Layers">20</td>
+<td data-label="Half">Decoder</td>
+<td data-label="Window">Its own</td>
+<td data-label="Long-range store it reads">Its own, built from the encoder's output</td>
+<td data-label="While reading a prompt, runs on">Every token for its store entries, the last 128 for the rest</td>
+</tr>
+<tr>
+<td data-label="Layers">21 to 39</td>
+<td data-label="Half">Decoder</td>
+<td data-label="Window">Its own</td>
+<td data-label="Long-range store it reads">Layer 20's</td>
+<td data-label="While reading a prompt, runs on">The last 128 tokens</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: the halves and the last column are reported, the rest is in the code. The reference code in the 1214 repository runs every layer on every prompt token (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1264">the loop in <code>Transformer.forward</code></a>), so it gives the exact results that the replay approximates.</em></p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> reported in <a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a> and <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>, with the details of step 2 from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L970"><code>Block.forward</code></a> and <code>Attention</code> in <code>inference/model.py</code>. The steps are for one prompt of N tokens, with N at least 128, and s = N − 128.</p>
+<ol>
+<li><strong>Encoder.</strong> Run layers 0 to 19 over all N tokens, as in any network. Their windows and stores fill as in chapter 8, and layers 1 and 14 make their Engram lookups.</li>
+<li><strong>The decoder's store.</strong> For every token, form layer 20's input from layer 19's output: mix the 4 copies of the residual stream into one (<a href="ch13.html">chapter 13</a>), then apply layer 20's RMSNorm. Make the token's store entry and index key from that input, as in chapter 8's steps 2 to 5 with m = 1.</li>
+<li><strong>Replay.</strong> Run layers 20 to 39 over tokens s to N − 1 only. In every decoder window, token i sees entries from max(s, i − 127) to i. Reading layer 20's store doesn't change: the indexers may still choose any entry up to each token's own position.</li>
+<li><strong>First token.</strong> Layer 39's output for token N − 1 predicts the first token of the answer.</li>
+<li><strong>Writing.</strong> Keep the decoder's windows from step 3 and start writing. Every new token runs through all 40 layers, and its entries go into the windows and stores as usual.</li>
+<li><strong>Caching.</strong> The stores, layer 20's included, can be kept for later requests (<a href="ch27.html">chapter 27</a>). The decoder's windows from step 3 never are.</li>
+</ol>
+<p>The same steps as formulas, where <code>mix</code> combines the 4 copies of the residual stream and <code>Wc</code> is layer 20's <code>compressor.wkv</code>. Each entry is then rotated and stored in FP4, as in chapter 8.</p>
+<pre><code class="language-text">x_t   = RMSNorm(mix(h_t))            h_t: layer 19's output for token t, every t
+c_t   = RMSNorm(x_t · Wc)            layer 20's entry, read by layers 20 to 39
+
+replay, layers 20 to 39, tokens s to N − 1, where s = N − 128:
+window(i) = entries of tokens max(s, i − 127) to i
+
+reading N tokens, in layer steps:
+ordinary network       40 × N
+exact rebuild          20 × N + 24,150
+bounded replay         20 × N + 2,560
+</code></pre>
+<h3 id="what-the-engines-do">What the engines do</h3>
+<p>The 1214 repository has no replay, so the engines that serve V4.1 each build their own. Each runs the encoder on the whole prompt and the decoder on its end, but they cut in slightly different places:</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 4" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Engine</th>
+<th scope="col">Runs on every prompt token</th>
+<th scope="col">Runs on the end only</th>
+<th scope="col">Tokens at the end</th>
+<th scope="col">On unless switched off</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Engine">DeepInfer</td>
+<td data-label="Runs on every prompt token">Layers 0 to 19, and layer 20's store</td>
+<td data-label="Runs on the end only">Layers 20 to 39</td>
+<td data-label="Tokens at the end">140</td>
+<td data-label="On unless switched off">No</td>
+</tr>
+<tr>
+<td data-label="Engine">SGLang</td>
+<td data-label="Runs on every prompt token">Layers 0 to 20</td>
+<td data-label="Runs on the end only">Layers 21 to 39</td>
+<td data-label="Tokens at the end">128 at most</td>
+<td data-label="On unless switched off">No</td>
+</tr>
+<tr>
+<td data-label="Engine">vLLM</td>
+<td data-label="Runs on every prompt token">Layers 0 to 20</td>
+<td data-label="Runs on the end only">Layers 21 to 39</td>
+<td data-label="Tokens at the end">128</td>
+<td data-label="On unless switched off">Yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: DeepInfer in the code, SGLang and vLLM reported in their posts (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>).</em></p>
+<p>DeepInfer cuts inside layer 20. It forms layer 20's input for every token, keeps that for the store, and passes only the last tokens on (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/decoder_layer.py#L137"><code>decoder_layer.py</code></a>). The other two run layer 20 in full on every token, which costs one more layer step per token. DeepInfer's README gives 140 tokens for V4.1: the window, plus room for speculative decoding to take back tokens (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/README.md?plain=1#L25">README</a>). Its code refuses any number smaller than the window plus that room (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/csrc/engine/input_metadata/prepare_tensor_input_v4.cpp#L382"><code>prepare_tensor_input_v4.cpp</code></a>). Its <code>mask</code> mode keeps all queries while narrowing the sliding window in the same way (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/environ.py#L207"><code>environ.py</code></a>).</p>
+<h3 id="changed-from-yoco">Changed from YOCO</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">YOCO</th>
+<th scope="col">V4.1-Flash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Lower half's attention</td>
+<td data-label="YOCO">A window, or another kind with a cache of fixed size</td>
+<td data-label="V4.1-Flash">A window in every layer, and a long-range store in 18 of 20</td>
+</tr>
+<tr>
+<td data-label="">Upper half's long-range keys and values</td>
+<td data-label="YOCO">One set, made from the lower half's output</td>
+<td data-label="V4.1-Flash">One store, made from the encoder's output in layer 20</td>
+</tr>
+<tr>
+<td data-label="">Upper half's own window</td>
+<td data-label="YOCO">None</td>
+<td data-label="V4.1-Flash">In every layer, made from its own input</td>
+</tr>
+<tr>
+<td data-label="">Upper half while reading</td>
+<td data-label="YOCO">The last token</td>
+<td data-label="V4.1-Flash">The last 128 tokens</td>
+</tr>
+<tr>
+<td data-label="">Same result as a full run</td>
+<td data-label="YOCO">Yes</td>
+<td data-label="V4.1-Flash">No: the windows are cut at the start of the 128</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: YOCO from its <a href="https://arxiv.org/html/2405.05254v2#S2">§2</a> and <a href="https://arxiv.org/html/2405.05254v2#S2.SS3">§2.3</a>. V4.1 reported, and in the code.</em></p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Count the layer steps for reading a prompt of 100,000 tokens, in an ordinary 40-layer network and in V4.1 with bounded replay. Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Network</th>
+<th scope="col">Working</th>
+<th scope="col">Layer steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Network">Ordinary</td>
+<td data-label="Working">100,000 × 40</td>
+<td data-label="Layer steps">4,000,000</td>
+</tr>
+<tr>
+<td data-label="Network">V4.1, encoder</td>
+<td data-label="Working">100,000 × 20</td>
+<td data-label="Layer steps">2,000,000</td>
+</tr>
+<tr>
+<td data-label="Network">V4.1, decoder</td>
+<td data-label="Working">128 × 20</td>
+<td data-label="Layer steps">2,560</td>
+</tr>
+<tr>
+<td data-label="Network">V4.1, in all</td>
+<td data-label="Working"></td>
+<td data-label="Layer steps"><strong>2,002,560</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>That's 50.06% of the ordinary network's work, which is what the report means by nearly half. With layer 20 run in full on every token, as SGLang and vLLM do, it's 100,000 × 21 + 128 × 19 = 2,102,432.</p>
+<p><strong>A second check.</strong> Add up the staircase of an exact rebuild. Layer 39 runs on 1 token, layer 38 on 128, and each layer below on 127 more than the one above.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Layers</th>
+<th scope="col">Working</th>
+<th scope="col">Layer steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Layers">39</td>
+<td data-label="Working">1</td>
+<td data-label="Layer steps">1</td>
+</tr>
+<tr>
+<td data-label="Layers">38 down to 20</td>
+<td data-label="Working">19 × 128 + 127 × (1 + 2 + … + 18) = 2,432 + 127 × 171</td>
+<td data-label="Layer steps">24,149</td>
+</tr>
+<tr>
+<td data-label="Layers">All 20</td>
+<td data-label="Working"></td>
+<td data-label="Layer steps"><strong>24,150</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>That's 9.4 times the 2,560 of bounded replay, and 47% of the report's simpler estimate of 51,200.</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>How CED compares with an ordinary network.</strong> The report says CED performs comparably to the baseline, but gives no numbers, and doesn't say what the baseline was.</li>
+<li><strong>How large the replay's error is.</strong> DeepSeek calls it negligible without publishing measurements. The outside tests cover only a few benchmarks.</li>
+<li><strong>How the replay was simulated in post-training:</strong> which examples, where the stretch was cut, and how much training it took.</li>
+<li><strong>How the split was chosen:</strong> why half and half, as in YOCO; and why the replay covers exactly one window's worth rather than a measured multiple, with no ablation.</li>
+<li><strong>A variant that DeepInfer can run.</strong> DeepInfer has a setting, <code>yoco_swa_share_hidden</code>, under which the decoder's windows are made from the encoder's output too (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/v4_modules/yoco.py#L28"><code>yoco.py</code></a>). That would make the early exit exact again. It's off for V4.1's checkpoints (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/hugging_face/config.py#L48"><code>config.py</code></a>), and neither report mentions such a model.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>All 20 decoder layers read one store, built in layer 20, and the encoder's 18 long-range layers share three. <a href="ch10.html">Chapter 10</a> explains how V4.1 decides which layers build a store, which search one, and which reuse an earlier search, and how the decoder's searches are kept from growing with the context.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §1, §2.2, §3.2.2, §4.2.1</td>
+<td data-label="Used for">CED, bounded replay, the 8 and 16 billion parameters, the 20 and 20 layers</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, Table 10</td>
+<td data-label="Used for">How much an agent reads and writes</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></td>
+<td data-label="Used for">Settings, and where the decoder's entries and index keys come from</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2405.05254">YOCO</a></td>
+<td data-label="Used for">The design CED builds on</td>
+<td data-label="Key"><code>sun2024yoco</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2503.03588">PowerAttention</a></td>
+<td data-label="Used for">How far a window really reaches</td>
+<td data-label="Key"><code>chen2025powerattention</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></td>
+<td data-label="Used for">How DeepSeek's engine finds the split and cuts the decoder's work</td>
+<td data-label="Key"><code>deepseek2026deepinfer</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">Deployment Q&amp;A</a></td>
+<td data-label="Used for">The replay in DeepSeek's service, the windows it keeps, the cap on cache hits</td>
+<td data-label="Key"><code>deepseek2026deployqa</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">SGLang and Miles Add Day-0 Support for DeepSeek-V4.1</a></td>
+<td data-label="Used for">Measured speed and accuracy, input log-probabilities</td>
+<td data-label="Key"><code>lmsys2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">DeepSeek-V4.1-Flash on vLLM</a></td>
+<td data-label="Used for">Measured speed and accuracy</td>
+<td data-label="Key"><code>vllm2026v41</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch08.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 8 · Fewer entries: compressed sparse attention</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch10.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 10 · Fewer layers that store: CSA2</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

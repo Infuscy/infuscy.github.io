@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 618" width="760" height="618" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 31.2. Choices the record cannot settle</title>
+<desc id="d">An eight-row decision matrix for choices DeepSeek has not disclosed, rows alternating white and pale blue. Columns: choice and evidence grade, options ranked by evidence, the public record, and the cheapest test. Its rows cover data mixes, width and depth, optimiser state format, parallel layout, stabilisers, FP4 training, post-training data and the undisclosed 1214 recipe. Each row ranks the candidate options, records what the public evidence establishes, and proposes a discriminating test. A footer says the ranking and tests are the chapter's.</desc>
+<rect x="0" y="0" width="760" height="618" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Where the record stops: choices, evidence, tests</text>
+<text x="744" y="26" font-size="9.2" font-weight="400" fill="#666666" text-anchor="end">options ranked by evidence, not by expected score</text>
+<line x1="16" y1="40" x2="744" y2="40" stroke="#c2c2c2" stroke-width="1"/>
+<text x="16" y="56" font-size="9.4" font-weight="600" fill="#666666" text-anchor="start">Choice and grade</text>
+<text x="178" y="56" font-size="9.4" font-weight="600" fill="#666666" text-anchor="start">Options, strongest first</text>
+<text x="400" y="56" font-size="9.4" font-weight="600" fill="#666666" text-anchor="start">What the record gives</text>
+<text x="562" y="56" font-size="9.4" font-weight="600" fill="#666666" text-anchor="start">Cheapest discriminating test</text>
+<line x1="16" y1="64" x2="744" y2="64" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="16" y="70" width="728" height="64" fill="#ffffff"/>
+<line x1="16" y1="134" x2="744" y2="134" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="87" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">Data shares and filters</text>
+<text x="20" y="101" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Not public beyond the ratio</text>
+<text x="178" y="86" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">7:1 anchor with open corpora;</text>
+<text x="178" y="99" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">an ablated mix;</text>
+<text x="178" y="112" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">an unmeasured web mix</text>
+<text x="400" y="86" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Ratio only. No shares,</text>
+<text x="400" y="99" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">thresholds or epochs.</text>
+<text x="562" y="86" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Small runs: held-out bits per</text>
+<text x="562" y="99" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">byte by domain.</text>
+<rect x="16" y="134" width="728" height="64" fill="#f5f8fc"/>
+<line x1="16" y1="198" x2="744" y2="198" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="151" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">Width and depth</text>
+<text x="20" y="165" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Ladder named, not reported</text>
+<text x="178" y="150" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Copy 40 layers of 5,120;</text>
+<text x="178" y="163" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">fit a scaling law;</text>
+<text x="178" y="176" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">shrink by guess</text>
+<text x="400" y="150" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Final shapes only. The ladder</text>
+<text x="400" y="163" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">is named, not reported.</text>
+<text x="562" y="150" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Three small sizes on a token grid;</text>
+<text x="562" y="163" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">loss against compute.</text>
+<rect x="16" y="198" width="728" height="64" fill="#ffffff"/>
+<line x1="16" y1="262" x2="744" y2="262" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="215" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">Optimiser state format</text>
+<text x="20" y="229" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Partial; comparable recipe</text>
+<text x="178" y="214" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">BF16 states, FP32 masters, clip 1.0;</text>
+<text x="178" y="227" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">all FP32 states; no clipping.</text>
+<text x="400" y="214" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Algorithms and rates; formats</text>
+<text x="400" y="227" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">absent. NeMo: 10 B a parameter.</text>
+<text x="562" y="214" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Bytes per rank first; then loss</text>
+<text x="562" y="227" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">and stability on a short run.</text>
+<rect x="16" y="262" width="728" height="64" fill="#f5f8fc"/>
+<line x1="16" y1="326" x2="744" y2="326" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="279" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">Parallel layout</text>
+<text x="20" y="293" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Comparable only</text>
+<text x="178" y="278" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">EP64/CP16/Engram128 on 128 GB300s;</text>
+<text x="178" y="291" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">DualPipe stages; one node.</text>
+<text x="400" y="278" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">NVIDIA's recipe, measured.</text>
+<text x="400" y="291" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">DeepSeek's split not public.</text>
+<text x="562" y="278" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Same-weight loss and gradients;</text>
+<text x="562" y="291" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">then step time and memory.</text>
+<rect x="16" y="326" width="728" height="64" fill="#ffffff"/>
+<line x1="16" y1="390" x2="744" y2="390" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="343" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">Stabilisers</text>
+<text x="20" y="357" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">V4 reported; V4.1 silent</text>
+<text x="178" y="342" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Clamp 10 and monitor;</text>
+<text x="178" y="355" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">add Anticipatory Routing;</text>
+<text x="178" y="368" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">or a rollback plan.</text>
+<text x="400" y="342" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Clamp 10 in report and code.</text>
+<text x="400" y="355" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">V4: routing and rollback.</text>
+<text x="400" y="368" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">V4.1: no instability;</text>
+<text x="400" y="381" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">routing not mentioned.</text>
+<text x="562" y="342" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Longest affordable run with</text>
+<text x="562" y="355" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">loss, gradient and update monitors.</text>
+<rect x="16" y="390" width="728" height="64" fill="#f5f8fc"/>
+<line x1="16" y1="454" x2="744" y2="454" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="407" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">FP4 training path</text>
+<text x="20" y="421" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Reported in outline</text>
+<text x="178" y="406" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">QAT as V4 plus stored entries;</text>
+<text x="178" y="419" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">FP8 then quantise; BF16.</text>
+<text x="400" y="406" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">FP4 in the checkpoint. V4 QAT</text>
+<text x="400" y="419" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">described. Out of the port's scope.</text>
+<text x="562" y="406" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Short-run loss and evaluation</text>
+<text x="562" y="419" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">after quantisation, against BF16.</text>
+<rect x="16" y="454" width="728" height="64" fill="#ffffff"/>
+<line x1="16" y1="518" x2="744" y2="518" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="471" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">Post-training data</text>
+<text x="20" y="485" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Partial, September only</text>
+<text x="178" y="470" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Reported SFT → RL → OPD;</text>
+<text x="178" y="483" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">V4 specialist route; off-the-shelf RL.</text>
+<text x="400" y="470" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Objectives, effort reward, 40+</text>
+<text x="400" y="483" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">teachers. Data and settings absent.</text>
+<text x="562" y="470" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Held-out agent tasks and effort</text>
+<text x="562" y="483" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">curves on your own harness.</text>
+<rect x="16" y="518" width="728" height="64" fill="#f5f8fc"/>
+<line x1="16" y1="582" x2="744" y2="582" stroke="#e7e7e7" stroke-width="1"/>
+<text x="20" y="535" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">The 1214 recipe</text>
+<text x="20" y="549" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">None</text>
+<text x="178" y="534" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Retrain the September blueprint;</text>
+<text x="178" y="547" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">wait for a report.</text>
+<text x="400" y="534" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Weight hashes and encoder changed.</text>
+<text x="400" y="547" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">No report.</text>
+<text x="562" y="534" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">None. The artefact does not</text>
+<text x="562" y="547" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">contain the recipe.</text>
+<line x1="16" y1="584" x2="744" y2="584" stroke="#c2c2c2" stroke-width="1"/>
+<text x="16" y="602" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">The ranking and the tests are this chapter's. Grades follow the evidence ladder: Reported, In the code, Comparable, Not public.</text>
+</svg>

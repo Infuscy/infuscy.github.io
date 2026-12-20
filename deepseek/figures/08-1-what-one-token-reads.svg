@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 302" width="760" height="302" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 8.1. What one new token reads in a V4.1 layer that merges pairs, not to scale</title>
+<desc id="d">What one new token reads in a V4.1 layer that merges pairs of tokens, not to scale. A row of 40 tokens stands for the session, with the new token last. Above it, 20 merged entries each cover 2 tokens, and the indexer gives each one a score, drawn as a bar. The 4 entries with the highest scores are chosen, standing for 512. The last 8 tokens stand for the window of 128, which is read in full. The new token reads the window and the chosen entries, 640 entries in the real model.</desc>
+<rect x="0" y="0" width="760" height="302" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">What the newest token reads, in a V4.1 layer that merges pairs</text>
+<text x="744" y="26" font-size="12" font-weight="400" fill="#666666" text-anchor="end">40 tokens drawn, not to scale</text>
+<rect x="16" y="44" width="12" height="12" fill="#00b894" rx="2"/>
+<text x="34" y="54" font-size="12" font-weight="400" fill="#666666" text-anchor="start">read by the newest token</text>
+<rect x="202" y="44" width="12" height="12" fill="#c4efe4" rx="2"/>
+<text x="220" y="54" font-size="12" font-weight="400" fill="#666666" text-anchor="start">stored, not read</text>
+<rect x="338" y="44" width="12" height="12" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="356" y="54" font-size="12" font-weight="400" fill="#666666" text-anchor="start">token, not read</text>
+<rect x="472" y="42" width="5" height="14" fill="#c2c2c2"/>
+<text x="484" y="54" font-size="12" font-weight="400" fill="#666666" text-anchor="start">indexer score</text>
+<text x="16" y="118" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Indexer score</text>
+<text x="16" y="134" font-size="12" font-weight="400" fill="#666666" text-anchor="start">one per merged entry</text>
+<text x="16" y="160" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Store</text>
+<text x="16" y="176" font-size="12" font-weight="400" fill="#666666" text-anchor="start">one entry per 2 tokens</text>
+<text x="16" y="208" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Session</text>
+<text x="16" y="224" font-size="12" font-weight="400" fill="#666666" text-anchor="start">one square per token</text>
+<g><title>Entry 0, tokens 0 and 1: not chosen</title>
+<rect x="197" y="124.4" width="7" height="15.6" fill="#c2c2c2"/>
+<rect x="188" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 1, tokens 2 and 3: not chosen</title>
+<rect x="223" y="128.56" width="7" height="11.44" fill="#c2c2c2"/>
+<rect x="214" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 2, tokens 4 and 5: chosen</title>
+<rect x="249" y="95.28" width="7" height="44.72" fill="#191919"/>
+<rect x="240" y="148" width="24" height="16" fill="#00b894" rx="2"/>
+</g>
+<g><title>Entry 3, tokens 6 and 7: not chosen</title>
+<rect x="275" y="132.2" width="7" height="7.8" fill="#c2c2c2"/>
+<rect x="266" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 4, tokens 8 and 9: not chosen</title>
+<rect x="301" y="121.8" width="7" height="18.2" fill="#c2c2c2"/>
+<rect x="292" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 5, tokens 10 and 11: not chosen</title>
+<rect x="327" y="125.44" width="7" height="14.56" fill="#c2c2c2"/>
+<rect x="318" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 6, tokens 12 and 13: chosen</title>
+<rect x="353" y="99.44" width="7" height="40.56" fill="#191919"/>
+<rect x="344" y="148" width="24" height="16" fill="#00b894" rx="2"/>
+</g>
+<g><title>Entry 7, tokens 14 and 15: chosen</title>
+<rect x="379" y="92.16" width="7" height="47.84" fill="#191919"/>
+<rect x="370" y="148" width="24" height="16" fill="#00b894" rx="2"/>
+</g>
+<g><title>Entry 8, tokens 16 and 17: not chosen</title>
+<rect x="405" y="130.64" width="7" height="9.36" fill="#c2c2c2"/>
+<rect x="396" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 9, tokens 18 and 19: not chosen</title>
+<rect x="431" y="119.2" width="7" height="20.8" fill="#c2c2c2"/>
+<rect x="422" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 10, tokens 20 and 21: not chosen</title>
+<rect x="457" y="127" width="7" height="13" fill="#c2c2c2"/>
+<rect x="448" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 11, tokens 22 and 23: chosen</title>
+<rect x="483" y="103.6" width="7" height="36.4" fill="#191919"/>
+<rect x="474" y="148" width="24" height="16" fill="#00b894" rx="2"/>
+</g>
+<g><title>Entry 12, tokens 24 and 25: not chosen</title>
+<rect x="509" y="122.84" width="7" height="17.16" fill="#c2c2c2"/>
+<rect x="500" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 13, tokens 26 and 27: not chosen</title>
+<rect x="535" y="133.76" width="7" height="6.24" fill="#c2c2c2"/>
+<rect x="526" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 14, tokens 28 and 29: not chosen</title>
+<rect x="561" y="116.6" width="7" height="23.4" fill="#c2c2c2"/>
+<rect x="552" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 15, tokens 30 and 31: not chosen</title>
+<rect x="587" y="120.24" width="7" height="19.76" fill="#c2c2c2"/>
+<rect x="578" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 16, tokens 32 and 33: not chosen</title>
+<rect x="613" y="129.6" width="7" height="10.4" fill="#c2c2c2"/>
+<rect x="604" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 17, tokens 34 and 35: not chosen</title>
+<rect x="639" y="114" width="7" height="26" fill="#c2c2c2"/>
+<rect x="630" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 18, tokens 36 and 37: not chosen</title>
+<rect x="665" y="125.96" width="7" height="14.04" fill="#c2c2c2"/>
+<rect x="656" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<g><title>Entry 19, tokens 38 and 39: not chosen</title>
+<rect x="691" y="121.28" width="7" height="18.72" fill="#c2c2c2"/>
+<rect x="682" y="148" width="24" height="16" fill="#c4efe4" rx="2"/>
+</g>
+<rect x="188" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="201" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="214" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="227" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="240" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="253" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="266" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="279" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="292" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="305" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="318" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="331" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="344" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="357" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="370" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="383" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="396" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="409" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="422" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="435" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="448" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="461" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="474" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="487" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="500" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="513" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="526" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="539" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="552" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="565" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="578" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="591" y="198" width="11" height="11" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="604" y="198" width="11" height="11" fill="#00b894" rx="2"/>
+<rect x="617" y="198" width="11" height="11" fill="#00b894" rx="2"/>
+<rect x="630" y="198" width="11" height="11" fill="#00b894" rx="2"/>
+<rect x="643" y="198" width="11" height="11" fill="#00b894" rx="2"/>
+<rect x="656" y="198" width="11" height="11" fill="#00b894" rx="2"/>
+<rect x="669" y="198" width="11" height="11" fill="#00b894" rx="2"/>
+<rect x="682" y="198" width="11" height="11" fill="#00b894" rx="2"/>
+<rect x="695" y="198" width="11" height="11" fill="#00b894" rx="2"/>
+<rect x="693.5" y="196.5" width="14" height="14" fill="none" rx="3" stroke="#191919" stroke-width="1.6"/>
+<text x="706" y="190" font-size="12" font-weight="400" fill="#666666" text-anchor="end">newest token</text>
+<polyline points="604,214 604,219 706,219 706,214" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="706" y="237" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Window: the last 8 tokens here, 128 in V4.1, each read in full</text>
+<text x="188" y="78" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Chosen: the entries with the 4 highest scores here, 512 in V4.1</text>
+<line x1="16" y1="262" x2="744" y2="262" stroke="#e7e7e7" stroke-width="1"/>
+<text x="16" y="286" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Here the newest token reads 8 + 4 = 12 entries. In V4.1 it reads 128 + 512 = 640, however long the session.</text>
+</svg>

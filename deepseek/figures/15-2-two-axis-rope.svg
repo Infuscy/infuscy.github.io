@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 414" width="760" height="414" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 15.2. How 2D RoPE splits a head between rows and columns</title>
+<desc id="d">The 64 numbers of one head of DeepSeek-ViT, in a query or a key, drawn as a bar. Numbers 0 to 15 and 32 to 47 are turned by the patch's row, and numbers 16 to 31 and 48 to 63 by its column. Arcs join two of the 32 pairs, number 0 with number 32, turned by the row, and number 16 with number 48, turned by the column. Below, on the left, a grid of patches with two marked, a and b, 3 rows and 4 columns apart, with a note that the score between them depends only on that offset. On the right, the 16 speeds on a log scale, from 1 radian a patch down to 1.8 times 10 to the minus 4th, each 0.562 times the one before. The same 16 speeds serve rows and columns.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="414.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<rect x="24.00" y="12.00" width="12.00" height="12.00" fill="#bed8f6" rx="1.5" stroke="#257de0" stroke-width="1.2"/>
+<text x="42" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">turned by the row</text>
+<rect x="176.20" y="12.00" width="12.00" height="12.00" fill="#fbd4c1" rx="1.5" stroke="#f47230" stroke-width="1.2"/>
+<text x="194.2" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">turned by the column</text>
+<text x="736" y="22" font-size="11" font-weight="400" fill="#666666" text-anchor="end">one head of 64 numbers, in each query and key</text>
+<rect x="56.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="66.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="76.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="86.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="96.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="106.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="116.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="126.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="136.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="146.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="156.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="166.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="176.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="186.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="196.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="206.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="216.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="226.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="236.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="246.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="256.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="266.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="276.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="286.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="296.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="306.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="316.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="326.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="336.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="346.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="356.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="366.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="376.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="386.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="396.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="406.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="416.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="426.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="436.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="446.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="456.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="466.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="476.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="486.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="496.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="506.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="516.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="526.00" y="70.00" width="10.00" height="24.00" fill="#bed8f6" stroke="#ffffff" stroke-width="1"/>
+<rect x="536.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="546.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="556.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="566.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="576.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="586.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="596.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="606.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="616.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="626.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="636.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="646.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="656.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="666.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="676.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<rect x="686.00" y="70.00" width="10.00" height="24.00" fill="#fbd4c1" stroke="#ffffff" stroke-width="1"/>
+<text x="136" y="62" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">numbers 0 to 15</text>
+<text x="296" y="62" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">16 to 31</text>
+<text x="456" y="62" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">32 to 47</text>
+<text x="616" y="62" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">48 to 63</text>
+<line x1="376.00" y1="66.00" x2="376.00" y2="98.00" stroke="#191919" stroke-width="1.4"/>
+<path d="M 61.00 96.00 Q 221.00 154.00 381.00 96.00" fill="none" stroke="#257de0" stroke-width="1.6"/>
+<path d="M 221.00 96.00 Q 381.00 194.00 541.00 96.00" fill="none" stroke="#f47230" stroke-width="1.6"/>
+<circle cx="61" cy="96" r="2.5" fill="#257de0" stroke="#257de0" stroke-width="1"/>
+<circle cx="381" cy="96" r="2.5" fill="#257de0" stroke="#257de0" stroke-width="1"/>
+<circle cx="221" cy="96" r="2.5" fill="#f47230" stroke="#f47230" stroke-width="1"/>
+<circle cx="541" cy="96" r="2.5" fill="#f47230" stroke="#f47230" stroke-width="1"/>
+<text x="56" y="162" font-size="11" font-weight="400" fill="#191919" text-anchor="start">pair 0: numbers 0 and 32,</text>
+<text x="56" y="176" font-size="11" font-weight="400" fill="#191919" text-anchor="start">turned by the row</text>
+<text x="696" y="162" font-size="11" font-weight="400" fill="#191919" text-anchor="end">pair 16: numbers 16 and 48,</text>
+<text x="696" y="176" font-size="11" font-weight="400" fill="#191919" text-anchor="end">turned by the column</text>
+<text x="56" y="206" font-size="12" font-weight="400" fill="#191919" text-anchor="start">32 pairs in all: pair k joins numbers k and k + 32. Pairs 0 to 15 turn by the row, pairs 16 to 31 by the column.</text>
+<rect x="80.00" y="236.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="104.00" y="236.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="128.00" y="236.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="152.00" y="236.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="176.00" y="236.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="200.00" y="236.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="224.00" y="236.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="248.00" y="236.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="80.00" y="260.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="104.00" y="260.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="128.00" y="260.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="152.00" y="260.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="176.00" y="260.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="200.00" y="260.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="224.00" y="260.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="248.00" y="260.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="80.00" y="284.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="104.00" y="284.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="128.00" y="284.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="152.00" y="284.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="176.00" y="284.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="200.00" y="284.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="224.00" y="284.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="248.00" y="284.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="80.00" y="308.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="104.00" y="308.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="128.00" y="308.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="152.00" y="308.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="176.00" y="308.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="200.00" y="308.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="224.00" y="308.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="248.00" y="308.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="80.00" y="332.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="104.00" y="332.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="128.00" y="332.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="152.00" y="332.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="176.00" y="332.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="200.00" y="332.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="224.00" y="332.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="248.00" y="332.00" width="24.00" height="24.00" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="116.00" y1="248.00" x2="116.00" y2="320.00" stroke="#257de0" stroke-width="2.2"/>
+<line x1="116.00" y1="320.00" x2="212.00" y2="320.00" stroke="#f47230" stroke-width="2.2"/>
+<rect x="106.00" y="238.00" width="20.00" height="20.00" fill="#ffffff" rx="2" stroke="#191919" stroke-width="1.4"/>
+<text x="116" y="252.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">a</text>
+<rect x="202.00" y="310.00" width="20.00" height="20.00" fill="#ffffff" rx="2" stroke="#191919" stroke-width="1.4"/>
+<text x="212" y="324.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">b</text>
+<text x="74" y="288" font-size="11" font-weight="400" fill="#191919" text-anchor="end">3 rows</text>
+<text x="164" y="372" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">4 columns</text>
+<text x="344" y="246" font-size="11" font-weight="400" fill="#666666" text-anchor="start">the 16 speeds, in radians a patch, on a log scale</text>
+<line x1="352.00" y1="302.00" x2="688.00" y2="302.00" stroke="#666666" stroke-width="1"/>
+<line x1="352.00" y1="302.00" x2="352.00" y2="307.00" stroke="#666666" stroke-width="1"/>
+<text x="352" y="321" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">10⁻⁴</text>
+<line x1="436.00" y1="302.00" x2="436.00" y2="307.00" stroke="#666666" stroke-width="1"/>
+<text x="436" y="321" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">10⁻³</text>
+<line x1="520.00" y1="302.00" x2="520.00" y2="307.00" stroke="#666666" stroke-width="1"/>
+<text x="520" y="321" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">0.01</text>
+<line x1="604.00" y1="302.00" x2="604.00" y2="307.00" stroke="#666666" stroke-width="1"/>
+<text x="604" y="321" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">0.1</text>
+<line x1="688.00" y1="302.00" x2="688.00" y2="307.00" stroke="#666666" stroke-width="1"/>
+<text x="688" y="321" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<circle cx="688" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="667" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="646" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="625" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="604" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="583" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="562" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="541" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="520" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="499" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="478" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="457" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="436" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="415" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="394" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<circle cx="373" cy="290" r="4" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="688" y="276" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<text x="373" y="276" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">1.8 × 10⁻⁴</text>
+<text x="344" y="344" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Each speed is 0.562 times the one before. Pairs k and k + 16 share a speed.</text>
+<text x="56" y="400" font-size="11" font-weight="400" fill="#666666" text-anchor="start">The score between a and b depends only on how far apart they are, 3 rows and 4 columns, so the same weights serve every size of picture.</text>
+</svg>

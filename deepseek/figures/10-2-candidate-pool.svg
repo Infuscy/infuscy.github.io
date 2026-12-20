@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 10.2. Building the candidate pool and searching it</title>
+<desc id="d">How the candidate pool is built, drawn small: 93 positions in 12 blocks of 8, the last only partly filled, a pool of 4 blocks and choices of 4 positions, where a session of a million tokens has 131,072 blocks, a pool of 2,048 and choices of 512. Top row: layer 20 scores every position, darker for a higher score, and chooses its 4 best. Middle row: each block gets the score of its best position, and the pool keeps the newest block and the 3 other blocks with the highest scores. Bottom row: layer 24 scores only the positions in the pool, with queries of its own, and chooses its own 4. Two of them match layer 20's choice, and two don't.</desc>
+<rect x="0" y="0" width="760" height="372" fill="#ffffff"/>
+<text x="24" y="28" font-size="14" font-weight="600" fill="#191919" text-anchor="start">How the decoder's later indexers search a pool</text>
+<text x="736" y="28" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Drawn small: 93 positions, a pool of 4 blocks, choices of 4</text>
+<text x="24" y="62" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">1. Layer 20 scores every position of its store, and chooses its best 4</text>
+<rect x="40" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="46.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="53" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="59.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="66" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="72.5" y="72" width="5.5" height="24" fill="#a9ccf2" rx="1"/>
+<rect x="79" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="85.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="97" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="103.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="110" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="116.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="123" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="129.5" y="72" width="5.5" height="24" fill="#257de0" rx="1"/>
+<rect x="136" y="72" width="5.5" height="24" fill="#257de0" rx="1"/>
+<rect x="142.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="154" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="160.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="167" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="173.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="180" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="186.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="193" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="199.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="211" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="217.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="224" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="230.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="237" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="243.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="250" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="256.5" y="72" width="5.5" height="24" fill="#a9ccf2" rx="1"/>
+<rect x="268" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="274.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="281" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="287.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="294" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="300.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="307" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="313.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="325" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="331.5" y="72" width="5.5" height="24" fill="#a9ccf2" rx="1"/>
+<rect x="338" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="344.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="351" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="357.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="364" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="370.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="382" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="388.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="395" y="72" width="5.5" height="24" fill="#257de0" rx="1"/>
+<rect x="401.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="408" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="414.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="421" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="427.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="439" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="445.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="452" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="458.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="465" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="471.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="478" y="72" width="5.5" height="24" fill="#a9ccf2" rx="1"/>
+<rect x="484.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="496" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="502.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="509" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="515.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="522" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="528.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="535" y="72" width="5.5" height="24" fill="#a9ccf2" rx="1"/>
+<rect x="541.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="553" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="559.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="566" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="572.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="579" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="585.5" y="72" width="5.5" height="24" fill="#6ea8e8" rx="1"/>
+<rect x="592" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="598.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="610" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="616.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="623" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="629.5" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="636" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="642.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="649" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="655.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="667" y="72" width="5.5" height="24" fill="#d4e5f9" rx="1"/>
+<rect x="673.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="680" y="72" width="5.5" height="24" fill="#257de0" rx="1"/>
+<rect x="686.5" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<rect x="693" y="72" width="5.5" height="24" fill="#eef4fc" rx="1"/>
+<polygon points="132.2,100.0 128.2,106.0 136.2,106.0" fill="#191919"/>
+<polygon points="138.8,100.0 134.8,106.0 142.8,106.0" fill="#191919"/>
+<polygon points="397.8,100.0 393.8,106.0 401.8,106.0" fill="#191919"/>
+<polygon points="682.8,100.0 678.8,106.0 686.8,106.0" fill="#191919"/>
+<text x="706.5" y="88" font-size="11" font-weight="400" fill="#666666" text-anchor="start">newest</text>
+<text x="24" y="122" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">Darker bars score higher. Triangles mark the 4 positions layer 20 chooses for itself.</text>
+<text x="24" y="160" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">2. Each block of 8 takes the score of its best position. The pool keeps the newest block and the 3 best others</text>
+<rect x="40" y="170" width="51" height="24" fill="#a9ccf2" rx="1.5"/>
+<rect x="97" y="170" width="51" height="24" fill="#257de0" rx="1.5"/>
+<rect x="94.5" y="167.5" width="56" height="29" fill="none" rx="3" stroke="#191919" stroke-width="2"/>
+<rect x="154" y="170" width="51" height="24" fill="#d4e5f9" rx="1.5"/>
+<rect x="211" y="170" width="51" height="24" fill="#a9ccf2" rx="1.5"/>
+<rect x="268" y="170" width="51" height="24" fill="#d4e5f9" rx="1.5"/>
+<rect x="325" y="170" width="51" height="24" fill="#a9ccf2" rx="1.5"/>
+<rect x="382" y="170" width="51" height="24" fill="#257de0" rx="1.5"/>
+<rect x="379.5" y="167.5" width="56" height="29" fill="none" rx="3" stroke="#191919" stroke-width="2"/>
+<rect x="439" y="170" width="51" height="24" fill="#a9ccf2" rx="1.5"/>
+<rect x="496" y="170" width="51" height="24" fill="#a9ccf2" rx="1.5"/>
+<rect x="553" y="170" width="51" height="24" fill="#6ea8e8" rx="1.5"/>
+<rect x="550.5" y="167.5" width="56" height="29" fill="none" rx="3" stroke="#191919" stroke-width="2"/>
+<rect x="610" y="170" width="51" height="24" fill="#d4e5f9" rx="1.5"/>
+<rect x="667" y="170" width="31.5" height="24" fill="#257de0" rx="1.5"/>
+<rect x="699.5" y="170" width="18.5" height="24" fill="#ffffff" rx="1" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="664.5" y="167.5" width="56" height="29" fill="none" rx="3" stroke="#191919" stroke-width="2"/>
+<text x="669" y="214" font-size="11" font-weight="400" fill="#666666" text-anchor="start">newest block,</text>
+<text x="669" y="227" font-size="11" font-weight="400" fill="#666666" text-anchor="start">always kept</text>
+<text x="24" y="214" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">Outlined: the 4 blocks in the pool. They hold all 4 of layer 20's choices.</text>
+<text x="24" y="260" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">3. Layer 24 scores only the pool, with queries of its own, and chooses its own 4</text>
+<rect x="40" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="46.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="53" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="59.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="66" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="72.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="79" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="85.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="97" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="103.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="110" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="116.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="123" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="129.5" y="270" width="5.5" height="24" fill="#f9b896" rx="1"/>
+<rect x="136" y="270" width="5.5" height="24" fill="#f47230" rx="1"/>
+<rect x="142.5" y="270" width="5.5" height="24" fill="#fcdccc" rx="1"/>
+<rect x="154" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="160.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="167" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="173.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="180" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="186.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="193" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="199.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="211" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="217.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="224" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="230.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="237" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="243.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="250" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="256.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="268" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="274.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="281" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="287.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="294" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="300.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="307" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="313.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="325" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="331.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="338" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="344.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="351" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="357.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="364" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="370.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="382" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="388.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="395" y="270" width="5.5" height="24" fill="#f9b896" rx="1"/>
+<rect x="401.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="408" y="270" width="5.5" height="24" fill="#f47230" rx="1"/>
+<rect x="414.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="421" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="427.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="439" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="445.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="452" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="458.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="465" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="471.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="478" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="484.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="496" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="502.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="509" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="515.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="522" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="528.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="535" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="541.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="553" y="270" width="5.5" height="24" fill="#fcdccc" rx="1"/>
+<rect x="559.5" y="270" width="5.5" height="24" fill="#fcdccc" rx="1"/>
+<rect x="566" y="270" width="5.5" height="24" fill="#fcdccc" rx="1"/>
+<rect x="572.5" y="270" width="5.5" height="24" fill="#f47230" rx="1"/>
+<rect x="579" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="585.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="592" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="598.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="610" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="616.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="623" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="629.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="636" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="642.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="649" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="655.5" y="270" width="5.5" height="24" fill="#f3f3f3" rx="1"/>
+<rect x="667" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="673.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="680" y="270" width="5.5" height="24" fill="#f47230" rx="1"/>
+<rect x="686.5" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<rect x="693" y="270" width="5.5" height="24" fill="#fdf0e9" rx="1"/>
+<polygon points="138.8,298.0 134.8,304.0 142.8,304.0" fill="#191919"/>
+<polygon points="410.8,298.0 406.8,304.0 414.8,304.0" fill="#191919"/>
+<polygon points="575.2,298.0 571.2,304.0 579.2,304.0" fill="#191919"/>
+<polygon points="682.8,298.0 678.8,304.0 686.8,304.0" fill="#191919"/>
+<text x="24" y="320" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">Grey positions are never scored. Two of layer 24's choices are also layer 20's, and two are not.</text>
+<text x="24" y="356" font-size="12" font-weight="400" fill="#191919" text-anchor="start">At a million tokens: 131,072 blocks, a pool of 2,048 blocks or 16,384 positions, and choices of 512.</text>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 736" width="760" height="736" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 17.1. The text and image pipelines, side by side</title>
+<desc id="d">The data pipelines of DeepSeek-V4.1-Flash, as DeepSeek's reports describe them, with a comparable open dataset under each step. Text alone, of web pages, maths, code and long documents, has text from templates and weaker models filtered out, and is deduplicated and scored. Images with text are collected by a crawler bootstrapped again from Common Crawl. Pairs of images and alt text are kept if the text is relevant. Documents with images are checked before and after their images are fetched, then scored by SmolVLM, and data for particular skills is added. Each corpus is tokenised, and the two are joined, a document in both keeping its version with images, into 45 trillion tokens: 39.4 trillion of text alone and 5.6 trillion of mixed data. Then come splitting very long documents, assigning samples to steps, packing by best fit and masking each document.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="736.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<rect x="30.00" y="22.00" width="14.00" height="14.00" fill="#257de0" rx="2"/>
+<text x="52" y="34" font-size="15" font-weight="700" fill="#191919" text-anchor="start">Text alone</text>
+<rect x="390.00" y="22.00" width="14.00" height="14.00" fill="#f47230" rx="2"/>
+<text x="412" y="34" font-size="15" font-weight="700" fill="#191919" text-anchor="start">Images with text</text>
+<rect x="30.00" y="58.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="30.00" y="58.00" width="6.00" height="44.00" fill="#257de0"/>
+<text x="46" y="76" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Collect</text>
+<text x="46" y="93" font-size="12" font-weight="400" fill="#191919" text-anchor="start">web pages, maths, code, long documents</text>
+<text x="46" y="116" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: FineWeb, 96 snapshots of Common Crawl</text>
+<rect x="30.00" y="132.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="30.00" y="132.00" width="6.00" height="44.00" fill="#257de0"/>
+<text x="46" y="150" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Filter</text>
+<text x="46" y="167" font-size="12" font-weight="400" fill="#191919" text-anchor="start">text from templates and weaker models out</text>
+<text x="46" y="190" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: FineWeb, 3 rules learnt from the data</text>
+<line x1="200.00" y1="122.00" x2="200.00" y2="131.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="30.00" y="206.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="30.00" y="206.00" width="6.00" height="44.00" fill="#257de0"/>
+<text x="46" y="224" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Remove duplicates</text>
+<text x="46" y="241" font-size="12" font-weight="400" fill="#191919" text-anchor="start">methods not given</text>
+<text x="46" y="264" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: FineWeb, MinHash with 14 buckets of 8</text>
+<line x1="200.00" y1="196.00" x2="200.00" y2="205.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="30.00" y="280.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="30.00" y="280.00" width="6.00" height="44.00" fill="#257de0"/>
+<text x="46" y="298" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Score</text>
+<text x="46" y="315" font-size="12" font-weight="400" fill="#191919" text-anchor="start">quality measures set with domain experts</text>
+<text x="46" y="338" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: DataComp-LM, fastText, top 10% kept</text>
+<line x1="200.00" y1="270.00" x2="200.00" y2="279.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="390.00" y="58.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="390.00" y="58.00" width="6.00" height="44.00" fill="#f47230"/>
+<text x="406" y="76" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Collect</text>
+<text x="406" y="93" font-size="12" font-weight="400" fill="#191919" text-anchor="start">crawler bootstrapped again from Common Crawl</text>
+<text x="406" y="116" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: OBELICS, 41.2 billion pages to start</text>
+<rect x="390.00" y="132.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="390.00" y="132.00" width="6.00" height="44.00" fill="#f47230"/>
+<text x="406" y="150" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Pairs</text>
+<text x="406" y="167" font-size="12" font-weight="400" fill="#191919" text-anchor="start">relevant alt text, images deduplicated</text>
+<text x="406" y="190" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: LAION-5B, CLIP scores of 0.28 and 0.26</text>
+<line x1="560.00" y1="122.00" x2="560.00" y2="131.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="390.00" y="206.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="390.00" y="206.00" width="6.00" height="44.00" fill="#f47230"/>
+<text x="406" y="224" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Documents, before images</text>
+<text x="406" y="241" font-size="12" font-weight="400" fill="#191919" text-anchor="start">text filtered and scored, then images fetched</text>
+<text x="406" y="264" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: OBELICS, 1.1 billion documents kept</text>
+<line x1="560.00" y1="196.00" x2="560.00" y2="205.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="390.00" y="280.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="390.00" y="280.00" width="6.00" height="44.00" fill="#f47230"/>
+<text x="406" y="298" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Documents, with images</text>
+<text x="406" y="315" font-size="12" font-weight="400" fill="#191919" text-anchor="start">checked again with images, scored by SmolVLM</text>
+<text x="406" y="338" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: OBELICS, 141 million documents released</text>
+<line x1="560.00" y1="270.00" x2="560.00" y2="279.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="390.00" y="354.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="390.00" y="354.00" width="6.00" height="44.00" fill="#f47230"/>
+<text x="406" y="372" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Particular skills</text>
+<text x="406" y="389" font-size="12" font-weight="400" fill="#191919" text-anchor="start">grounding, text in images, code, computer use</text>
+<text x="406" y="412" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">comparable: FineVision, 24 million samples</text>
+<line x1="560.00" y1="344.00" x2="560.00" y2="353.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="200.00" y1="346.00" x2="200.00" y2="427.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="560.00" y1="418.00" x2="560.00" y2="427.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="30.00" y="428.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="30.00" y="428.00" width="6.00" height="44.00" fill="#257de0"/>
+<text x="46" y="446" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Tokenise</text>
+<text x="46" y="463" font-size="12" font-weight="400" fill="#191919" text-anchor="start">pieces, then merges, 128,000 entries</text>
+<rect x="390.00" y="428.00" width="340.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="390.00" y="428.00" width="6.00" height="44.00" fill="#f47230"/>
+<text x="406" y="446" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Tokenise</text>
+<text x="406" y="463" font-size="12" font-weight="400" fill="#191919" text-anchor="start">pieces, then merges, 128,000 entries</text>
+<line x1="200.00" y1="473.00" x2="200.00" y2="493.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="560.00" y1="473.00" x2="560.00" y2="493.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="30.00" y="494.00" width="700.00" height="44.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="46" y="512" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Join</text>
+<text x="46" y="529" font-size="12" font-weight="400" fill="#191919" text-anchor="start">a document in both keeps its version with images, and the larger of its two epoch counts</text>
+<text x="30" y="566" font-size="13" font-weight="600" fill="#191919" text-anchor="start">45 trillion tokens, 7 of text alone to 1 of mixed data</text>
+<rect x="30.00" y="578.00" width="611.50" height="30.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1.2"/>
+<rect x="643.50" y="578.00" width="86.50" height="30.00" fill="#fbd4c1" rx="2" stroke="#f47230" stroke-width="1.2"/>
+<text x="336.25" y="598" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">text alone: 39.4 trillion, 7/8</text>
+<text x="686.25" y="598" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">5.6 trillion</text>
+<text x="730" y="626" font-size="11.5" font-weight="400" fill="#666666" text-anchor="end" font-style="italic">mixed data: 1/8, calculated if the ratio held throughout</text>
+<line x1="111.50" y1="611.00" x2="111.50" y2="647.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="30.00" y="648.00" width="163.00" height="58.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="111.5" y="666" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Split</text>
+<text x="111.5" y="683" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">very long documents,</text>
+<text x="111.5" y="698" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">before mixing</text>
+<rect x="209.00" y="648.00" width="163.00" height="58.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="290.5" y="666" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Assign</text>
+<text x="290.5" y="683" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">samples to steps,</text>
+<text x="290.5" y="698" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">both stages together</text>
+<line x1="194.00" y1="677.00" x2="207.00" y2="677.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="388.00" y="648.00" width="163.00" height="58.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="469.5" y="666" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Pack</text>
+<text x="469.5" y="683" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">by best fit,</text>
+<text x="469.5" y="698" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">≤ 0.01% padding</text>
+<line x1="373.00" y1="677.00" x2="386.00" y2="677.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="567.00" y="648.00" width="163.00" height="58.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="648.5" y="666" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Mask</text>
+<text x="648.5" y="683" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">each document</text>
+<text x="648.5" y="698" font-size="11.5" font-weight="400" fill="#191919" text-anchor="middle">sees only itself</text>
+<line x1="552.00" y1="677.00" x2="565.00" y2="677.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="30" y="724" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start" font-style="italic">Steps as DeepSeek's reports describe them. The open datasets show comparable steps, not DeepSeek's own.</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 388" width="760" height="388" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 7.2. Two routes to the same score</title>
+<desc id="d">Two routes to the same score. Route 1 expands the entry (2, 1) into the key (2, 7, 2) and compares it with the query (1, 1, 2), giving 13. This has to be repeated for every stored entry. Route 2 folds the matrix into the query, giving (4, 5), and compares that with the entry (2, 1), also giving 13. The folding is done once for each new token.</desc>
+<rect x="0" y="0" width="760" height="388" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Route 1: expand the entry</text>
+<text x="43" y="75" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">entry</text>
+<rect x="16" y="83" width="26" height="26" fill="#c4efe4" rx="3"/>
+<text x="29" y="100.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<rect x="44" y="83" width="26" height="26" fill="#c4efe4" rx="3"/>
+<text x="57" y="100.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<polyline points="76,96 130,96" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round"/><polygon points="129,92 129,100 136,96" fill="#666666"/>
+<text x="169" y="50" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">matrix</text>
+<rect x="144" y="58" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="156" y="74.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="170" y="58" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="182" y="74.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">0</text>
+<rect x="144" y="84" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="156" y="100.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">3</text>
+<rect x="170" y="84" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="182" y="100.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="144" y="110" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="156" y="126.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">0</text>
+<rect x="170" y="110" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="182" y="126.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<polyline points="200,96 230,96" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round"/><polygon points="229,92 229,100 236,96" fill="#666666"/>
+<text x="285" y="75" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">key</text>
+<rect x="244" y="83" width="26" height="26" fill="#cce3fd" rx="3"/>
+<text x="257" y="100.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<rect x="272" y="83" width="26" height="26" fill="#cce3fd" rx="3"/>
+<text x="285" y="100.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">7</text>
+<rect x="300" y="83" width="26" height="26" fill="#cce3fd" rx="3"/>
+<text x="313" y="100.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<text x="352" y="101" font-size="12" font-weight="400" fill="#666666" text-anchor="start">compare with</text>
+<text x="477" y="75" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">query</text>
+<rect x="436" y="83" width="26" height="26" fill="#efefef" rx="3"/>
+<text x="449" y="100.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<rect x="464" y="83" width="26" height="26" fill="#efefef" rx="3"/>
+<text x="477" y="100.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<rect x="492" y="83" width="26" height="26" fill="#efefef" rx="3"/>
+<text x="505" y="100.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<polyline points="524,96 591.5,96" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round"/><polygon points="590.5,92 590.5,100 597.5,96" fill="#666666"/>
+<text x="718" y="101" font-size="13" font-weight="400" fill="#191919" text-anchor="end">1×2 + 1×7 + 2×2 =</text>
+<text x="744" y="102" font-size="18" font-weight="600" fill="#191919" text-anchor="end">13</text>
+<polyline points="16,144 16,150 326,150 326,144" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="171" y="167" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">again for every stored entry</text>
+<line x1="16" y1="194" x2="744" y2="194" stroke="#e7e7e7" stroke-width="1"/>
+<text x="16" y="226" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Route 2: fold the matrix into the query</text>
+<text x="57" y="275" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">query</text>
+<rect x="16" y="283" width="26" height="26" fill="#efefef" rx="3"/>
+<text x="29" y="300.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<rect x="44" y="283" width="26" height="26" fill="#efefef" rx="3"/>
+<text x="57" y="300.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<rect x="72" y="283" width="26" height="26" fill="#efefef" rx="3"/>
+<text x="85" y="300.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<polyline points="104,296 130,296" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round"/><polygon points="129,292 129,300 136,296" fill="#666666"/>
+<text x="169" y="250" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">matrix</text>
+<rect x="144" y="258" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="156" y="274.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="170" y="258" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="182" y="274.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">0</text>
+<rect x="144" y="284" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="156" y="300.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">3</text>
+<rect x="170" y="284" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="182" y="300.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="144" y="310" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="156" y="326.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">0</text>
+<rect x="170" y="310" width="24" height="24" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1"/>
+<text x="182" y="326.5" font-size="13" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<polyline points="200,296 230,296" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round"/><polygon points="229,292 229,300 236,296" fill="#666666"/>
+<text x="271" y="275" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">folded query</text>
+<rect x="244" y="283" width="26" height="26" fill="#efefef" rx="3"/>
+<text x="257" y="300.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4</text>
+<rect x="272" y="283" width="26" height="26" fill="#efefef" rx="3"/>
+<text x="285" y="300.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">5</text>
+<text x="352" y="301" font-size="12" font-weight="400" fill="#666666" text-anchor="start">compare with</text>
+<text x="463" y="275" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">entry</text>
+<rect x="436" y="283" width="26" height="26" fill="#c4efe4" rx="3"/>
+<text x="449" y="300.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<rect x="464" y="283" width="26" height="26" fill="#c4efe4" rx="3"/>
+<text x="477" y="300.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<polyline points="496,296 630.5,296" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round"/><polygon points="629.5,292 629.5,300 636.5,296" fill="#666666"/>
+<text x="718" y="301" font-size="13" font-weight="400" fill="#191919" text-anchor="end">4×2 + 5×1 =</text>
+<text x="744" y="302" font-size="18" font-weight="600" fill="#191919" text-anchor="end">13</text>
+<polyline points="16,344 16,350 298,350 298,344" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="157" y="367" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">once for each new token</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 598" width="760" height="598" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 24.3. The effort dial: exponential price and capped length penalty</title>
+<desc id="d">Two stacked plots drawn from the report's equations with illustrative constants, not reported settings: bmin = 25, τ = 25, k0 = 0.5, Lnorm = 10,000 tokens and Cmax = 2 reward points. Panel A plots the normalised token-price coefficient k(b)/k0 from 0 to 1 against requested effort b from 25 to 100. A green curve falls from 1.000 at b = 25 to labelled values 0.368 at b = 50, 0.135 at b = 75 and 0.0498 at b = 100. A note says each step of τ multiplies k by 1/e; τ is 25 here. The API tiers low, high and max sit beneath b = 50, 75 and 100. Panel B plots the length deduction from 0 to 2 against reasoning tokens from 0 to 120k. Four rising lines then flatten at the dashed cap Cmax = 2: b = 25 in orange reaches the cap at 40k tokens, b = 50 in blue at 108.7k, while b = 75 in green and b = 100 in grey stay below the cap over the plotted range. A footer repeats the deduction formula, the uncapped local-model result that preferred length is affine in b with slope sx/τ, and the 1/e relation. The curves are equations, not measured model behaviour.</desc>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="#666666"/></marker></defs>
+<rect x="0" y="0" width="760" height="598" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">The effort dial: exponential price and capped penalty</text>
+<text x="16" y="43" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">Curves from the report's equations with illustrative constants, not reported settings.</text>
+<text x="16" y="57" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">Used here: bmin = 25, τ = 25, k0 = 0.5, Lnorm = 10,000 tokens, Cmax = 2 reward points.</text>
+<text x="16" y="82" font-size="12.3" font-weight="600" fill="#191919" text-anchor="start">A. Token-price coefficient k(b)/k0 against effort b</text>
+<line x1="64.0" y1="244.0" x2="720.0" y2="244.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="247.2" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="64.0" y1="208.5" x2="720.0" y2="208.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="211.7" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">0.25</text>
+<line x1="64.0" y1="173.0" x2="720.0" y2="173.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="176.2" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">0.5</text>
+<line x1="64.0" y1="137.5" x2="720.0" y2="137.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="140.7" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">0.75</text>
+<line x1="64.0" y1="102.0" x2="720.0" y2="102.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="105.2" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">1.0</text>
+<line x1="64.0" y1="102.0" x2="64.0" y2="244.0" stroke="#ececec" stroke-width="1"/>
+<text x="64.0" y="260" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">25</text>
+<text x="64.0" y="274" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">bmin</text>
+<line x1="282.66666666666663" y1="102.0" x2="282.66666666666663" y2="244.0" stroke="#ececec" stroke-width="1"/>
+<text x="282.66666666666663" y="260" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">50</text>
+<text x="282.66666666666663" y="274" font-size="9.0" font-weight="400" fill="#b8511e" text-anchor="middle">low</text>
+<line x1="501.3333333333333" y1="102.0" x2="501.3333333333333" y2="244.0" stroke="#ececec" stroke-width="1"/>
+<text x="501.3333333333333" y="260" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">75</text>
+<text x="501.3333333333333" y="274" font-size="9.0" font-weight="400" fill="#b8511e" text-anchor="middle">high</text>
+<line x1="720.0" y1="102.0" x2="720.0" y2="244.0" stroke="#ececec" stroke-width="1"/>
+<text x="720.0" y="260" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">100</text>
+<text x="720.0" y="274" font-size="9.0" font-weight="400" fill="#b8511e" text-anchor="middle">max</text>
+<line x1="64.0" y1="244.0" x2="720.0" y2="244.0" stroke="#191919" stroke-width="1.2"/>
+<line x1="64.0" y1="102.0" x2="64.0" y2="244.0" stroke="#191919" stroke-width="1.2"/>
+<text x="392.0" y="291" font-size="10.0" font-weight="400" fill="#191919" text-anchor="middle">requested effort b (API tier in orange)</text>
+<polyline points="64.0,102.0 72.75,107.57 81.49,112.92 90.24,118.06 98.99,123.0 107.73,127.74 116.48,132.3 125.23,136.68 133.97,140.89 142.72,144.93 151.47,148.81 160.21,152.55 168.96,156.13 177.71,159.58 186.45,162.89 195.2,166.07 203.95,169.12 212.69,172.06 221.44,174.88 230.19,177.59 238.93,180.2 247.68,182.7 256.43,185.1 265.17,187.41 273.92,189.63 282.67,191.76 291.41,193.81 300.16,195.78 308.91,197.67 317.65,199.48 326.4,201.23 335.15,202.91 343.89,204.52 352.64,206.07 361.39,207.55 370.13,208.98 378.88,210.36 387.63,211.68 396.37,212.94 405.12,214.16 413.87,215.33 422.61,216.45 431.36,217.53 440.11,218.57 448.85,219.57 457.6,220.53 466.35,221.45 475.09,222.33 483.84,223.18 492.59,224.0 501.33,224.78 510.08,225.54 518.83,226.26 527.57,226.96 536.32,227.62 545.07,228.27 553.81,228.88 562.56,229.48 571.31,230.05 580.05,230.59 588.8,231.12 597.55,231.62 606.29,232.11 615.04,232.57 623.79,233.02 632.53,233.45 641.28,233.87 650.03,234.26 658.77,234.65 667.52,235.01 676.27,235.36 685.01,235.7 693.76,236.03 702.51,236.34 711.25,236.64 720.0,236.93" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="64.0" cy="102.0" r="3.4" fill="#0a7a63"/>
+<text x="72.0" y="96.0" font-size="9.6" font-weight="600" fill="#0a6c58" text-anchor="start">1.000</text>
+<circle cx="282.66666666666663" cy="191.7611193536552" r="3.4" fill="#0a7a63"/>
+<text x="290.66666666666663" y="185.7611193536552" font-size="9.6" font-weight="600" fill="#0a6c58" text-anchor="start">0.368</text>
+<circle cx="501.3333333333333" cy="224.782389780401" r="3.4" fill="#0a7a63"/>
+<text x="509.3333333333333" y="218.782389780401" font-size="9.6" font-weight="600" fill="#0a6c58" text-anchor="start">0.135</text>
+<circle cx="720.0" cy="236.93023629176332" r="3.4" fill="#0a7a63"/>
+<text x="712.0" y="229.93023629176332" font-size="9.6" font-weight="600" fill="#0a6c58" text-anchor="end">0.0498</text>
+<text x="716" y="116" font-size="10.4" font-weight="600" fill="#0a6c58" text-anchor="end">each +τ: k → k/e</text>
+<text x="716" y="130" font-size="9.6" font-weight="400" fill="#666666" text-anchor="end">τ = 25 here</text>
+<text x="16" y="316" font-size="12.3" font-weight="600" fill="#191919" text-anchor="start">B. Length deduction against reasoning tokens, with cap</text>
+<line x1="64.0" y1="478.0" x2="720.0" y2="478.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="481.2" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="64.0" y1="442.5" x2="720.0" y2="442.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="445.7" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">0.5</text>
+<line x1="64.0" y1="407.0" x2="720.0" y2="407.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="410.2" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">1.0</text>
+<line x1="64.0" y1="371.5" x2="720.0" y2="371.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="374.7" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">1.5</text>
+<line x1="64.0" y1="336.0" x2="720.0" y2="336.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="339.2" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">2.0</text>
+<line x1="64.0" y1="336.0" x2="64.0" y2="478.0" stroke="#ececec" stroke-width="1"/>
+<text x="64.0" y="494" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">0</text>
+<line x1="228.0" y1="336.0" x2="228.0" y2="478.0" stroke="#ececec" stroke-width="1"/>
+<text x="228.0" y="494" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">30k</text>
+<line x1="392.0" y1="336.0" x2="392.0" y2="478.0" stroke="#ececec" stroke-width="1"/>
+<text x="392.0" y="494" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">60k</text>
+<line x1="556.0" y1="336.0" x2="556.0" y2="478.0" stroke="#ececec" stroke-width="1"/>
+<text x="556.0" y="494" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">90k</text>
+<line x1="720.0" y1="336.0" x2="720.0" y2="478.0" stroke="#ececec" stroke-width="1"/>
+<text x="720.0" y="494" font-size="9.2" font-weight="400" fill="#191919" text-anchor="middle">120k</text>
+<line x1="64.0" y1="478.0" x2="720.0" y2="478.0" stroke="#191919" stroke-width="1.2"/>
+<line x1="64.0" y1="336.0" x2="64.0" y2="478.0" stroke="#191919" stroke-width="1.2"/>
+<text x="392.0" y="510" font-size="10.0" font-weight="400" fill="#191919" text-anchor="middle">reasoning tokens ℓ (thousands; illustrative scale)</text>
+<line x1="64.0" y1="336.0" x2="720.0" y2="336.0" stroke="#b03a2e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="72" y="349" font-size="9.4" font-weight="400" fill="#a33a2e" text-anchor="start">Cmax = 2 (cap)</text>
+<circle cx="282.66666666666663" cy="336.0" r="3.2" fill="#b03a2e"/>
+<text x="282.66666666666663" y="331" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">40k</text>
+<polyline points="64.0,478.0 67.64,475.63 71.29,473.27 74.93,470.9 78.58,468.53 82.22,466.17 85.87,463.8 89.51,461.43 93.16,459.07 96.8,456.7 100.44,454.33 104.09,451.97 107.73,449.6 111.38,447.23 115.02,444.87 118.67,442.5 122.31,440.13 125.96,437.77 129.6,435.4 133.24,433.03 136.89,430.67 140.53,428.3 144.18,425.93 147.82,423.57 151.47,421.2 155.11,418.83 158.76,416.47 162.4,414.1 166.04,411.73 169.69,409.37 173.33,407.0 176.98,404.63 180.62,402.27 184.27,399.9 187.91,397.53 191.56,395.17 195.2,392.8 198.84,390.43 202.49,388.07 206.13,385.7 209.78,383.33 213.42,380.97 217.07,378.6 220.71,376.23 224.36,373.87 228.0,371.5 231.64,369.13 235.29,366.77 238.93,364.4 242.58,362.03 246.22,359.67 249.87,357.3 253.51,354.93 257.16,352.57 260.8,350.2 264.44,347.83 268.09,345.47 271.73,343.1 275.38,340.73 279.02,338.37 282.67,336.0 720.0,336.0" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="148.53333333333333" y="420.3" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="start">b = 25</text>
+<circle cx="658.3976264897112" cy="336.0" r="3.2" fill="#b03a2e"/>
+<text x="658.3976264897112" y="331" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">108.7k</text>
+<polyline points="64.0,478.0 73.91,475.63 83.81,473.27 93.72,470.9 103.63,468.53 113.53,466.17 123.44,463.8 133.35,461.43 143.25,459.07 153.16,456.7 163.07,454.33 172.97,451.97 182.88,449.6 192.79,447.23 202.69,444.87 212.6,442.5 222.51,440.13 232.41,437.77 242.32,435.4 252.23,433.03 262.13,430.67 272.04,428.3 281.95,425.93 291.85,423.57 301.76,421.2 311.67,418.83 321.57,416.47 331.48,414.1 341.39,411.73 351.29,409.37 361.2,407.0 371.11,404.63 381.01,402.27 390.92,399.9 400.83,397.53 410.73,395.17 420.64,392.8 430.55,390.43 440.45,388.07 450.36,385.7 460.27,383.33 470.17,380.97 480.08,378.6 489.98,376.23 499.89,373.87 509.8,371.5 519.7,369.13 529.61,366.77 539.52,364.4 549.42,362.03 559.33,359.67 569.24,357.3 579.14,354.93 589.05,352.57 598.96,350.2 608.86,347.83 618.77,345.47 628.68,343.1 638.58,340.73 648.49,338.37 658.4,336.0 720.0,336.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="301.6" y="415.14917532133796" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">b = 50</text>
+<polyline points="64.0,478.0 74.93,477.04 85.87,476.08 96.8,475.12 107.73,474.16 118.67,473.2 129.6,472.23 140.53,471.27 151.47,470.31 162.4,469.35 173.33,468.39 184.27,467.43 195.2,466.47 206.13,465.51 217.07,464.55 228.0,463.59 238.93,462.63 249.87,461.67 260.8,460.7 271.73,459.74 282.67,458.78 293.6,457.82 304.53,456.86 315.47,455.9 326.4,454.94 337.33,453.98 348.27,453.02 359.2,452.06 370.13,451.1 381.07,450.13 392.0,449.17 402.93,448.21 413.87,447.25 424.8,446.29 435.73,445.33 446.67,444.37 457.6,443.41 468.53,442.45 479.47,441.49 490.4,440.53 501.33,439.56 512.27,438.6 523.2,437.64 534.13,436.68 545.07,435.72 556.0,434.76 566.93,433.8 577.87,432.84 588.8,431.88 599.73,430.92 610.67,429.96 621.6,429.0 632.53,428.03 643.47,427.07 654.4,426.11 665.33,425.15 676.27,424.19 687.2,423.23 698.13,422.27 709.07,421.31 720.0,420.35" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="553.0666666666666" y="427.7212575168822" font-size="9.6" font-weight="600" fill="#007c66" text-anchor="start">b = 75</text>
+<polyline points="64.0,478.0 74.93,477.65 85.87,477.29 96.8,476.94 107.73,476.59 118.67,476.23 129.6,475.88 140.53,475.53 151.47,475.17 162.4,474.82 173.33,474.47 184.27,474.11 195.2,473.76 206.13,473.4 217.07,473.05 228.0,472.7 238.93,472.34 249.87,471.99 260.8,471.64 271.73,471.28 282.67,470.93 293.6,470.58 304.53,470.22 315.47,469.87 326.4,469.52 337.33,469.16 348.27,468.81 359.2,468.46 370.13,468.1 381.07,467.75 392.0,467.4 402.93,467.04 413.87,466.69 424.8,466.33 435.73,465.98 446.67,465.63 457.6,465.27 468.53,464.92 479.47,464.57 490.4,464.21 501.33,463.86 512.27,463.51 523.2,463.15 534.13,462.8 545.07,462.45 556.0,462.09 566.93,461.74 577.87,461.39 588.8,461.03 599.73,460.68 610.67,460.33 621.6,459.97 632.53,459.62 643.47,459.27 654.4,458.91 665.33,458.56 676.27,458.2 687.2,457.85 698.13,457.5 709.07,457.14 720.0,456.79" fill="none" stroke="#949494" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="553.0666666666666" y="454.4465198418793" font-size="9.6" font-weight="600" fill="#6c6c6c" text-anchor="start">b = 100</text>
+<rect x="16" y="524" width="728" height="62" fill="#f6f6f6" rx="3" stroke="#dcdcdc" stroke-width="1"/>
+<text x="26" y="541" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">r^len(ℓ,b) = −min{Cmax, k(b)·ℓ/Lnorm} (Eq. 11). Rising slope is k(b)/Lnorm; once capped, the deduction is flat.</text>
+<text x="26" y="556" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">Appendix C, interior and uncapped: ℓ*_x(b) ≈ Cx − sx log k0 + (sx/τ)(b − bmin) (Eq. 16); slope sx/τ.</text>
+<text x="26" y="571" font-size="9.4" font-weight="400" fill="#191919" text-anchor="start">k(b+τ)/k(b) = e^−1 = 0.3679 (Eq. 10). Curves are not measurements; reported endpoints are in the chapter's table.</text>
+</svg>

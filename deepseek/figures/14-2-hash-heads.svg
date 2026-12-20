@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 14.2. How one layer's table is divided between run lengths and heads</title>
+<desc id="d">Layer 1's table, worked out with the released code's method for the text of Alexander the Great. At the top, the three runs that end at Great, each with its groups and its mix: the Great, groups 237 and 2,049, mix 155,879,025,071,873,224, then Alexander the Great and of Alexander the Great. Below, the table drawn as a bar of 384,006,168 rows split into 24 ranges: 8 heads for runs of 2, 8 for runs of 3 and 8 for runs of 4. Each run's mix fans out to 8 marks, one row in each of its 8 ranges. Below that, the first range enlarged, head 0 for runs of 2, with 16,000,057 rows, a prime number. The mix of the Great divided by 16,000,057 leaves 10,824,761, the row it reads there. Each range starts where the one before it ends, and the 24 primes run from 16,000,057 to 16,000,463. A note says that two runs of the same length with different mixes share at most 2 of their 8 rows, because any 3 of the primes multiply to more than 4 times 10 to the 21st, while two mixes, both below 2 to the 63rd, differ by less than 9.3 times 10 to the 18th.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="430.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<rect x="24.00" y="12.00" width="12.00" height="12.00" fill="#e7e7e7" rx="1.5"/>
+<text x="42" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">a head's range of rows</text>
+<rect x="209.20" y="12.00" width="12.00" height="12.00" fill="#257de0" rx="1.5"/>
+<text x="227.2" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">the row a run reads</text>
+<text x="736" y="22" font-size="11" font-weight="400" fill="#666666" text-anchor="end">layer 1, worked out with the code's method</text>
+<text x="142.667" y="48" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">8 heads for runs of 2</text>
+<rect x="30.00" y="56.00" width="225.33" height="62.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="40" y="74" font-size="12" font-weight="600" fill="#191919" text-anchor="start">the Great</text>
+<text x="40" y="90" font-size="11" font-weight="400" fill="#666666" text-anchor="start">groups 237, 2,049</text>
+<text x="40" y="108" font-size="11" font-weight="400" fill="#191919" text-anchor="start">mix 155,879,025,071,873,224</text>
+<line x1="142.67" y1="118.00" x2="44.07" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="142.67" y1="118.00" x2="81.45" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="142.67" y1="118.00" x2="87.60" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="142.67" y1="118.00" x2="137.13" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="142.67" y1="118.00" x2="153.16" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="142.67" y1="118.00" x2="178.57" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="142.67" y1="118.00" x2="221.00" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="142.67" y1="118.00" x2="235.22" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="380" y="48" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">8 heads for runs of 3</text>
+<rect x="267.33" y="56.00" width="225.33" height="62.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="277.333" y="74" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Alexander the Great</text>
+<text x="277.333" y="90" font-size="11" font-weight="400" fill="#666666" text-anchor="start">groups 15,695, 237, 2,049</text>
+<text x="277.333" y="108" font-size="11" font-weight="400" fill="#191919" text-anchor="start">mix 431,448,553,835,705,555</text>
+<line x1="380.00" y1="118.00" x2="264.79" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="380.00" y1="118.00" x2="310.01" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="380.00" y1="118.00" x2="333.52" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="380.00" y1="118.00" x2="378.74" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="380.00" y1="118.00" x2="409.53" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="380.00" y1="118.00" x2="426.28" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="380.00" y1="118.00" x2="453.09" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="380.00" y1="118.00" x2="485.22" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="617.333" y="48" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">8 heads for runs of 4</text>
+<rect x="504.67" y="56.00" width="225.33" height="62.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="514.667" y="74" font-size="12" font-weight="600" fill="#191919" text-anchor="start">of Alexander the Great</text>
+<text x="514.667" y="90" font-size="11" font-weight="400" fill="#666666" text-anchor="start">groups 251, 15,695, 237, 2,049</text>
+<text x="514.667" y="108" font-size="11" font-weight="400" fill="#191919" text-anchor="start">mix 413,533,178,520,095,774</text>
+<line x1="617.33" y1="118.00" x2="520.01" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="617.33" y1="118.00" x2="542.73" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="617.33" y1="118.00" x2="559.64" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="617.33" y1="118.00" x2="598.08" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="617.33" y1="118.00" x2="623.83" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="617.33" y1="118.00" x2="662.63" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="617.33" y1="118.00" x2="705.73" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="617.33" y1="118.00" x2="724.91" y2="189.00" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="24.50" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="54.17" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="83.83" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="113.50" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="143.17" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="172.83" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="202.50" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="232.16" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="261.83" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="291.50" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="321.16" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="350.83" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="380.50" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="410.16" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="439.83" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="469.50" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="499.16" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="528.83" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="558.50" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="588.17" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="617.83" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="647.50" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="677.17" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="706.83" y="190.00" width="28.67" height="28.00" fill="#e7e7e7" rx="1"/>
+<rect x="42.82" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="80.20" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="86.35" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="135.88" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="151.91" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="177.32" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="219.75" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="233.97" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="263.54" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="308.76" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="332.27" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="377.49" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="408.28" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="425.03" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="451.84" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="483.97" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="518.76" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="541.48" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="558.39" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="596.83" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="622.58" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="661.38" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="704.48" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<rect x="723.66" y="190.00" width="2.50" height="28.00" fill="#257de0"/>
+<line x1="261.33" y1="184.00" x2="261.33" y2="224.00" stroke="#191919" stroke-width="1.4"/>
+<line x1="498.66" y1="184.00" x2="498.66" y2="224.00" stroke="#191919" stroke-width="1.4"/>
+<text x="736" y="236" font-size="11" font-weight="400" fill="#666666" text-anchor="end">384,006,168 rows in all</text>
+<rect x="24.50" y="190.00" width="28.67" height="28.00" fill="none" rx="1" stroke="#191919" stroke-width="1.4"/>
+<line x1="24.50" y1="218.00" x2="24.50" y2="268.00" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="53.17" y1="218.00" x2="735.50" y2="268.00" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="24.00" y="268.00" width="712.00" height="28.00" fill="#e7e7e7" rx="2"/>
+<rect x="504.20" y="268.00" width="3.00" height="28.00" fill="#257de0"/>
+<text x="34" y="286" font-size="12" font-weight="600" fill="#191919" text-anchor="start">head 0 for runs of 2, enlarged: 16,000,057 rows, a prime number</text>
+<text x="505.7" y="312" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">row 10,824,761</text>
+<text x="24" y="312" font-size="11" font-weight="400" fill="#666666" text-anchor="start">row 0</text>
+<text x="736" y="312" font-size="11" font-weight="400" fill="#666666" text-anchor="end">row 16,000,056</text>
+<text x="24" y="338" font-size="12" fill="#191919">155,879,025,071,873,224 divided by 16,000,057 leaves 10,824,761, so <tspan font-style="italic">the Great</tspan> reads row 10,824,761 here.</text>
+<text x="24" y="356" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Each range starts where the one before it ends. The 24 primes run from 16,000,057 to 16,000,463.</text>
+<text x="24" y="386" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Two runs of the same length with different mixes share at most 2 of their 8 rows. Sharing a row</text>
+<text x="24" y="400" font-size="11" font-weight="400" fill="#666666" text-anchor="start">in a head means their mixes differ by a multiple of its prime, any 3 of the primes multiply to more</text>
+<text x="24" y="414" font-size="11" font-weight="400" fill="#666666" text-anchor="start">than 4 × 10²¹, and two mixes, both below 2⁶³, differ by less than 9.3 × 10¹⁸.</text>
+</svg>

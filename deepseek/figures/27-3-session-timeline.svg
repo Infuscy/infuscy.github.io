@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 402" width="760" height="402" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 27.3. An agent session across days</title>
+<desc id="d">An illustrative five-visit agent session runs left to right, with times t = 0, t = 2 min, t = 25 min, t = 18 h and t = 90 h. Turn 1, a new prompt, runs full prefill, writes global KV to SSD and the first 20 SWA layers to the host pool, and runs decoder replay. Turn 2, at 2 minutes, hits global KV and the host SWA pool and reads only the new suffix; decoder replay still runs. Turn 3, at 25 minutes, hits global KV on SSD but misses the host window, so encoder replay rebuilds the last 128 tokens of the hit prefix and decoder replay runs. Next morning, global KV is still on SSD within 72 hours, but host windows are gone, so both 128-token replays run. On day 4, at 90 hours, the example is past the Q&amp;A's 3-day agent TTL; global KV may be reclaimed, and full prefill rebuilds both tiers. Below, a pale orange band shows host SWA alive at turn 2 and gone by turn 3; a blue band shows global KV on SSD through next morning, dashed past the agent TTL. Notes call the timings illustrative; the report gives no numeric host TTL and the example assumes expiry or another machine; decoder SWA is rebuilt every prefill and never cached.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#666666"/></marker></defs>
+<rect x="0" y="0" width="760" height="402" fill="#ffffff"/>
+<text x="16" y="25" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One agent session across days: hits, misses and the fallback</text>
+<text x="744" y="25" font-size="10.2" font-weight="400" fill="#666666" text-anchor="end">Illustrative times, not measurements</text>
+<text x="82" y="49" font-size="10.6" font-weight="600" fill="#666666" text-anchor="middle">t = 0</text>
+<rect x="16" y="62" width="132" height="158" rx="4" fill="#f3f3f3" stroke="#949494" stroke-width="1.2"/>
+<text x="25" y="82" font-size="11.0" font-weight="600" fill="#191919" text-anchor="start">Turn 1: new prompt</text>
+<line x1="25" y1="89" x2="139" y2="89" stroke="#949494" stroke-width="0.8"/>
+<text x="25" y="106" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Full prefill</text>
+<text x="25" y="121" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Write global KV to SSD</text>
+<text x="25" y="136" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Write 20 SWA layers</text>
+<text x="25" y="151" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">to the host pool</text>
+<text x="25" y="166" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Decoder replay runs</text>
+<text x="231" y="49" font-size="10.6" font-weight="600" fill="#666666" text-anchor="middle">t = 2 min</text>
+<rect x="165" y="62" width="132" height="158" rx="4" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="174" y="82" font-size="11.0" font-weight="600" fill="#191919" text-anchor="start">Turn 2: both hit</text>
+<line x1="174" y1="89" x2="288" y2="89" stroke="#257de0" stroke-width="0.8"/>
+<text x="174" y="106" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Global KV hit</text>
+<text x="174" y="121" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">SWA hit in host pool</text>
+<text x="174" y="136" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Read only the suffix</text>
+<text x="174" y="151" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Decoder replay runs</text>
+<text x="380" y="49" font-size="10.6" font-weight="600" fill="#666666" text-anchor="middle">t = 25 min</text>
+<rect x="314" y="62" width="132" height="158" rx="4" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2"/>
+<text x="323" y="82" font-size="11.0" font-weight="600" fill="#191919" text-anchor="start">Turn 3: window miss</text>
+<line x1="323" y1="89" x2="437" y2="89" stroke="#f47230" stroke-width="0.8"/>
+<text x="323" y="106" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Global KV hit on SSD</text>
+<text x="323" y="121" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">SWA window expired</text>
+<text x="323" y="136" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Encoder replay:</text>
+<text x="323" y="151" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">last 128 of the prefix</text>
+<text x="323" y="166" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Decoder replay runs</text>
+<text x="529" y="49" font-size="10.6" font-weight="600" fill="#666666" text-anchor="middle">t = 18 h</text>
+<rect x="463" y="62" width="132" height="158" rx="4" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="472" y="82" font-size="11.0" font-weight="600" fill="#191919" text-anchor="start">Next morning</text>
+<line x1="472" y1="89" x2="586" y2="89" stroke="#257de0" stroke-width="0.8"/>
+<text x="472" y="106" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Global KV still there</text>
+<text x="472" y="121" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Host windows gone</text>
+<text x="472" y="136" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Encoder replay 128</text>
+<text x="472" y="151" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Decoder replay 128</text>
+<text x="678" y="49" font-size="10.6" font-weight="600" fill="#666666" text-anchor="middle">t = 90 h</text>
+<rect x="612" y="62" width="132" height="158" rx="4" fill="#f3f3f3" stroke="#949494" stroke-width="1.2"/>
+<text x="621" y="82" font-size="11.0" font-weight="600" fill="#191919" text-anchor="start">Day 4: past TTL</text>
+<line x1="621" y1="89" x2="735" y2="89" stroke="#949494" stroke-width="0.8"/>
+<text x="621" y="106" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Past the 3-day TTL</text>
+<text x="621" y="121" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Global KV may be gone</text>
+<text x="621" y="136" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">Full prefill rebuilds</text>
+<text x="621" y="151" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">global and windows</text>
+<line x1="150" y1="142" x2="162" y2="142" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="299" y1="142" x2="311" y2="142" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="448" y1="142" x2="460" y2="142" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="597" y1="142" x2="609" y2="142" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="16" y="246" font-size="10.8" font-weight="600" fill="#191919" text-anchor="start">Host DRAM, SWA windows: minutes; alive at turn 2, gone by turn 3 in this example</text>
+<rect x="16" y="253" width="280" height="18" rx="2" fill="#fbd4c1" stroke="#f47230" stroke-width="1"/>
+<text x="24" y="266" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">kept for minutes</text>
+<text x="304" y="266" font-size="9.6" font-weight="400" fill="#666666" text-anchor="start">expired, or another machine</text>
+<line x1="304" y1="258" x2="446" y2="258" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="16" y="296" font-size="10.8" font-weight="600" fill="#191919" text-anchor="start">SSD, global KV: guaranteed at least 72 hours; Q&amp;A TTLs 3 days (agent) and 7 days (chatbot)</text>
+<rect x="16" y="303" width="579" height="18" rx="2" fill="#bed8f6" stroke="#257de0" stroke-width="1"/>
+<text x="24" y="316" font-size="9.8" font-weight="400" fill="#191919" text-anchor="start">still on SSD through the next morning</text>
+<rect x="595" y="303" width="149" height="18" rx="2" fill="#ffffff" stroke="#666666" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="602" y="316" font-size="9.6" font-weight="400" fill="#666666" text-anchor="start">past TTL: may be gone</text>
+<text x="16" y="341" font-size="9.9" font-weight="400" fill="#666666" text-anchor="start">The host bar ends after turn 2 because the example assumes the window's minutes-scale TTL has expired, or that the request moved to another machine.</text>
+<text x="16" y="356" font-size="9.9" font-weight="400" fill="#666666" text-anchor="start">The report gives no numeric host TTL. The 3-day agent TTL and 7-day chatbot TTL are the deployment Q&amp;A's; the report's floor is at least 72 hours.</text>
+<text x="16" y="371" font-size="9.9" font-weight="400" fill="#666666" text-anchor="start">Decoder SWA is rebuilt by bounded replay at every prefill and never cached. Encoder replay runs only when a global hit lacks its stored window.</text>
+<text x="16" y="386" font-size="9.9" font-weight="400" fill="#666666" text-anchor="start">Mechanics: V4.1 §3.2.1, §3.2.2 and the deployment Q&amp;A. Times are chosen for the example and are not measured service data.</text>
+</svg>

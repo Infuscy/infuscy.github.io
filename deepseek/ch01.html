@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 1 · The model you&#x27;re going to build — How DeepSeek Works</title>
+<meta name="description" content="DeepSeek-V4.1-Flash-1214 is a language model that reads text and pictures, writes text, and can hold 1,048,576 tokens in mind at once. It has 40 layers…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch01.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 1 · The model you&#x27;re going to build — How DeepSeek Works">
+<meta property="og:description" content="DeepSeek-V4.1-Flash-1214 is a language model that reads text and pictures, writes text, and can hold 1,048,576 tokens in mind at once. It has 40 layers…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch01.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 1 · The model you&#x27;re going to build — How DeepSeek Works">
+<meta name="twitter:description" content="DeepSeek-V4.1-Flash-1214 is a language model that reads text and pictures, writes text, and can hold 1,048,576 tokens in mind at once. It has 40 layers…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="next" href="ch02.html">
+</head>
+<body class="page-chapter" data-part="start">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 1</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-start">Start</a></p>
+<h1>The model you&#x27;re going to build</h1>
+<p class="chapter-facts">3 figures · 27 min read</p>
+</header>
+<p class="chapter-meta"><em>Start, First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede">DeepSeek-V4.1-Flash-1214 is a language model that reads text and pictures, writes text, and can hold 1,048,576 tokens in mind at once. It has 40 layers, 384 experts in each, and 763.2 billion parameters; for every token it reads or writes, it uses only a small part of them. This chapter is the front door to the book. It says what the model is, why 890 bytes per token lies at the centre of its design, which release the evidence describes, and how to tell a reported fact from a calculation. It ends with a map of the model and the route ahead.</p>
+<p><strong>New to this?</strong> Read from the top. No previous machine learning is assumed: tokens, parameters, layers and the cache are explained where they first matter, and the foundation chapters <a href="ch02.html">2</a> to <a href="ch06.html">6</a> build the rest from simple arithmetic and recall each term where it's first needed.</p>
+<p><strong>Already know how large language models work?</strong> Start at <a href="#the-blueprint-page">the blueprint page</a>, or at <a href="#the-route-through-the-book">the route through the book</a>. The first gathers the headline settings and counts; the second shows where each mechanism is explained.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>An agent is fixing a bug in a codebase it has never seen. It reads the issue, opens a dozen files, runs the tests and studies the output. By the time it writes the one-line fix, the conversation may hold 100,000 <strong>tokens</strong>, the words and pieces of words a model reads and writes.</p>
+<p>To choose its next token, the model has to take all of that in. It doesn't read the session again for every token. When a token first arrives, each of its 40 <strong>layers</strong>, the blocks of arithmetic that act on a token one after another, works out two lists of numbers for it, a <strong>key</strong> and a <strong>value</strong>, and keeps them in a store called the <strong>KV cache</strong>. A later token compares its own list, a <strong>query</strong>, with the stored keys, and collects the values that matter. In this book, what one layer stores for one token is one <strong>entry</strong>.</p>
+<p>Entries add up. In DeepSeek-V1 67B, an early DeepSeek model from 2023, the cache takes 389,120 bytes for each token it has read. That makes the agent's 100,000-token session 38.9 GB (calculated). In DeepSeek-V4.1-Flash-1214 it takes 890 bytes, so the same session is 89 MB (calculated). The report puts the reduction at 437-fold (<a href="https://arxiv.org/html/2609.19969v1#S0.F1">V4.1 report, Figure 1</a>). Much of the design of V4.1 follows from one aim: make that store smaller, cheaper to read and cheaper to move, without losing the model's grip on the session.</p>
+<p>The cache is a cost in three places at once. It sits in <strong>high-bandwidth memory</strong>, or HBM, the fast memory attached to the graphics processing unit (GPU) that runs the model. Serving systems also save parts of it to ordinary memory and solid-state disks, and copy them between machines. The V4.1 report counts computation, storage and data movement as the three demands that limit long-context deployment, and calls input-heavy agent workloads the reason for its design (<a href="https://arxiv.org/html/2609.19969v1">abstract</a>, <a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>).</p>
+<p>The cache is only one of the numbers that describe the model. V4.1 is a <strong>mixture of experts</strong>, or MoE, a network whose layers contain many small feed-forward networks, called experts, of which a token uses only a few. It is a <strong>Causal Encoder-Decoder</strong>, or CED, a network whose 40 layers are split into a lower half that reads the prompt and an upper half that writes the answer. It carries four copies of each token's vector through its layers, looks up rows in two huge tables, reads images through a separate encoder and drafts text ahead with a small helper network.</p>
+<p>Three things make the description harder than a list of parts:</p>
+<ul>
+<li><strong>Which numbers count what.</strong> A <strong>parameter</strong> is a number the model learns from data. The V4.1 report gives 552 billion <strong>backbone</strong> parameters and 196 billion in Engram; the released weight files hold 763.2 billion. The report also says that about 8 billion parameters are used for each token read and 16 billion for each token written. Each figure is right for its own set of parts; none replaces the others.</li>
+<li><strong>Which release is being described.</strong> V4.1-Flash, V4.1-Flash-1017 and V4.1-Flash-1214 share one design, and the book's count of layers, shapes and settings comes from files that are the same in all three. December's release has new weights and a changed prompt encoder. A sentence true of the report's September model is not automatically a measurement of 1214.</li>
+<li><strong>What the evidence settles.</strong> DeepSeek's benchmark tables are its own runs. By 20 December 2026 at least six independent publishers had posted 1214 results. In the sets that place both weights together, Artificial Analysis gives 1214 38 against 1017's 31, LiveBench 2.0 gives 70.2 against 67.6, and Bug Hunt Bench gives 49.0 of 105 against 42.7. ARC Prize scores 1214 at 95.5% on ARC-AGI-1 and 80.8% on ARC-AGI-2; Vals AI at 61.46% ± 1.30; MathArena at 50.70% ± 7.89 on ArXivMath. They use their own tasks and harnesses, some run through DeepSeek Harness and API, and none reproduces the vendor's tables (<a href="appendix-f.html">appendix F</a>). None of this evidence says how the December weights were trained, and DeepSeek hasn't published that.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>Figure 1.1 begins with the measurement this book returns to. Each square is 890 bytes. The four grids show the cache that four DeepSeek models keep for one token.</p>
+<h3 id="the-cache-is-the-centre-of-the-story">The cache is the centre of the story</h3>
+<p>Figure 1.1 draws the four cache sizes to one scale. Each square stands for 890 bytes, so V4.1-Flash's 890 bytes is a single orange square. V4-Flash's 3,514 bytes is four squares. V3.2's 48,068 bytes is 54 squares, and V1 67B's 389,120 bytes is 437 squares, arranged in a 23 by 19 block. The report gives the four counts in <a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 of the V4.1 report</a>; the squares are the nearest whole number to a division by 890.</p>
+<figure class="fig" id="fig-01-1"><div class="fig-plate"><img src="figures/01-1-cache-to-scale.svg" alt="Figure 1.1. Four grids of equal squares compare four DeepSeek models' global KV cache for one token. Each square is 890 bytes, and each grid uses the nearest whole number of squares. At left, DeepSeek-V1 67B of 2023 holds 389,120 bytes per token, drawn as 437 light blue squares in a grid of 23 columns and 19 rows. At upper right, DeepSeek-V3.2 of 2025 holds 48,068 bytes, drawn as 54 light blue squares in 9 columns and 6 rows. Below it, DeepSeek-V4-Flash of April 2026 holds 3,514 bytes, drawn as 4 light blue squares in a 2 by 2 grid. Below that, DeepSeek-V4.1-Flash of September 2026 holds 890 bytes, drawn as one orange square, the unit of all four grids. Two lines below the small grids give the divisions: V1 67B against V4.1-Flash is 389,120 ÷ 890 = 437.2; V4-Flash against V4.1-Flash is 3,514 ÷ 890 = 3.95. A footer says these are global KV cache bytes per token in HBM; the 40 sliding windows add 2.7 MB per session and are not drawn; and the grids use the nearest whole square: 437 × 890 = 388,930, 54 × 890 = 48,060 and 4 × 890 = 3,560." width="760" height="524" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 1.1.</span> Four caches per token, drawn to one scale: one square stands for 890 bytes.</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Model</th>
+<th scope="col">Cache per token</th>
+<th scope="col">At 1,048,576 tokens</th>
+<th scope="col">What got smaller</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Model">DeepSeek-V1 67B, 2023</td>
+<td data-label="Cache per token">389,120 bytes</td>
+<td data-label="At 1,048,576 tokens">408 GB</td>
+<td data-label="What got smaller">The starting point</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V3.2, 2025</td>
+<td data-label="Cache per token">48,068 bytes</td>
+<td data-label="At 1,048,576 tokens">50.4 GB</td>
+<td data-label="What got smaller">Each stored entry</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V4-Flash, April 2026</td>
+<td data-label="Cache per token">3,514 bytes</td>
+<td data-label="At 1,048,576 tokens">3.7 GB</td>
+<td data-label="What got smaller">The number of entries</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V4.1-Flash, September 2026</td>
+<td data-label="Cache per token">890 bytes</td>
+<td data-label="At 1,048,576 tokens">933 MB</td>
+<td data-label="What got smaller">The layers that store, then the bits per number</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Bytes per token reported in <a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 of the V4.1 report</a>. The million-token totals are calculated (bytes × 1,048,576, shown in GB of 10⁹ bytes or MB of 10⁶); the stages follow <a href="ch07.html">chapters 7</a> to <a href="ch11.html">11</a>.</em></p>
+<p>Each count is the product of four things: the layers that store entries, the entries each token adds, the numbers in each entry and the bytes each number takes. V1 67B stores 2,048 numbers in every one of its 95 layers. V4.1 has four storing layers rather than 40: layers 2, 8 and 14 each keep one entry for every two tokens, and layer 20 keeps one for every token, which comes to 2.5 entries per token. An entry is 512 numbers plus a 128-number search key. Those 640 numbers are held as 4-bit FP4 codes, with an 8-bit scale beside each small group; over 2.5 entries, the codes and scales come to 890 bytes. The windows are separate and sit in 8-bit FP8, outside the 890. <a href="ch07.html">Chapters 7</a> to <a href="ch11.html">11</a> take the factors one at a time: the entry, the entries a token reads, the layers that share a store, and the bits.</p>
+<p>The report calls the machinery that shares stores and selections <strong>Compressed Sparse Attention 2</strong>, or CSA2 (<a href="https://arxiv.org/html/2609.19969v1#S2.SS3">§2.3</a>). Four of the 40 layers build a store. Layers 2, 8, 14 and 20 also have an <strong>indexer</strong>, a small scorer that chooses 512 entries for a layer to read beyond its window; so do layers 24, 28, 32 and 36. The other 30 long-range layers reuse a store and a choice already made.</p>
+<p>The 890 bytes is the <strong>global</strong> KV cache, the part DeepSeek says is always in HBM. Every layer also keeps a window of the last 128 tokens in full; the 40 windows add 2.7 MB per session, fixed and not in the 890 (<a href="ch08.html">chapter 8</a>). A serving system further keeps a <strong>persistent</strong> cache on SSD or in host memory, so a later request with the same prefix can skip the work. The report puts that persistent footprint at roughly one eighth of V4-Flash's, through a method called SWA Bounded Replay (<a href="https://arxiv.org/html/2609.19969v1">abstract</a>, <a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>). <a href="ch27.html">Chapter 27</a> treats it separately.</p>
+<h3 id="a-reader-and-a-writer">A reader and a writer</h3>
+<p>A model does two kinds of work. <strong>Prefill</strong> is reading a prompt: the tokens are already known, so they can be handled together. <strong>Decode</strong> is writing the answer: one token at a time, each fed back as the next input. This book also calls them reading and writing. The report says the model uses about 8 billion parameters for each token read and 16 billion for each token written (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">V4.1 report, §2.1</a>). The parameters a token actually uses are called <strong>active</strong> for that token.</p>
+<p>A parameter is one number the model learned. In an ordinary dense network every token passes through every layer, so it uses every parameter. V4.1 instead gives each of its 40 layers 384 routed experts and one shared expert; a token uses 6 of the 384 and the shared one (<a href="ch12.html">chapter 12</a>). That is why a model with 763.2 billion released parameters can be used with about 8 or 16 billion for a single token.</p>
+<p>The second saving is reading less of the network. The report splits the 40 layers into 20 encoder and 20 decoder layers (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>). The decoder's global keys and values are projected from the encoder's output at layer 19, not built by each decoder layer from its own input (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>). So most prompt tokens pass through layers 0 to 19 and layer 20's store, and stop before layer 21. The decoder still keeps a window of its own; making those windows is why the last 128 prompt tokens run through all 40 layers, as every answer token does. The report calls this nearly half of prefill computation (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>). <a href="ch09.html">Chapter 9</a> follows the saving and the small approximation it accepts.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Reading a prompt (prefill)</th>
+<th scope="col">Writing an answer (decode)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">A typical token</td>
+<td data-label="Reading a prompt (prefill)">A prompt token before the last 128</td>
+<td data-label="Writing an answer (decode)">A token of the answer</td>
+</tr>
+<tr>
+<td data-label="">Layers run</td>
+<td data-label="Reading a prompt (prefill)">0 to 19, and layer 20's store</td>
+<td data-label="Writing an answer (decode)">All 40</td>
+</tr>
+<tr>
+<td data-label="">Parameters used for a text token</td>
+<td data-label="Reading a prompt (prefill)">7,895,577,912</td>
+<td data-label="Writing an answer (decode)">16,130,590,832</td>
+</tr>
+<tr>
+<td data-label="">Report's rounded figure</td>
+<td data-label="Reading a prompt (prefill)">8B</td>
+<td data-label="Writing an answer (decode)">16B</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Active counts for a text token, calculated in <a href="ch16.html">chapter 16</a>; the rounded figures reported in <a href="https://arxiv.org/html/2609.19969v1#S2.SS1">§2.1</a>. The last 128 prompt tokens run through all 40 layers. Engram's projections and rows are counted in both columns.</em></p>
+<p>The report gives 8B and 16B as round figures and doesn't list the parts it included. The counts above are the book's reconstruction from the shard headers (calculated); they reach 16 billion for writing only by counting the head, the 129,280 by 5,120 matrix that turns a token's vector into one score for each vocabulary entry. Without the head, writing would use 15.5 billion. <a href="#what-isnt-public">What isn't public</a> sets out the choices.</p>
+<p>Reading cheaply per token is not cheap overall: a long prompt has many tokens, and an agent adds more every turn. The report calls the workload input-heavy (<a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>). The 20-layer encoder and the shrunken store are the two answers.</p>
+<h3 id="three-sizes-of-one-model">Three sizes of one model</h3>
+<p>Three counts are in play. The first is the <strong>backbone</strong>: the embedding, the 40 layers and the head, leaving aside the path for pictures. The report puts it at 552 billion parameters (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">§2.1</a>). The second is the <strong>released model</strong>, everything in the repository: the backbone, <strong>Engram</strong>'s two lookup tables before layers 1 and 14 with their projections (196 billion by the report, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>), the DSpark drafter trained after pre-training, and the path for pictures. Its count is 763,205,315,794 parameters, the number Hugging Face shows and the sum of the 48 shard headers (calculated, <a href="ch16.html">chapter 16</a>).</p>
+<p>The gap is where most mistakes happen. 552 plus 196 is 748; the difference from 763.2 is mostly the 14.2-billion drafter and the 0.5-billion path for pictures, with about 0.5 billion from rounding. The exact parts are 551,566,180,464; Engram with its projections at 196,928,504,320; the drafter at 14,225,362,530; and the path for pictures at 485,268,480: 763,205,315,794 in all (calculated, <a href="ch16.html">chapter 16</a>). The report's 552B rounds the backbone; its 196B Engram figure is a little low against 196.9B. Its word "backbone" is not defined, though: without the picture path the backbone is 551.6 billion, with it 552.1 billion, and both round to 552 billion.</p>
+<p>Parameters are not bytes. A parameter is a number learned; a byte is what storage charges for it. The released tensors use several formats: the routed experts are 4-bit FP4, attention matrices mostly 8-bit FP8, and a few smaller matrices sit in BF16 or FP32. In all, the weights and their scales occupy 510,286,023,000 bytes of tensor data (calculated, <a href="ch16.html">chapter 16</a>); the 48 files come to 510,296,712,944 bytes with their headers. On average a parameter takes 5.35 bits: the 4-bit numbers are packed, and the scales take space of their own. <a href="ch11.html">Chapter 11</a> explains the formats.</p>
+<p>The <strong>active</strong> count is about 8 billion parameters for a token read and 16 billion for one written. It is not a fraction of the file size or of the whole backbone; it is the part of the network that does the arithmetic for one token, and it changes with the direction of the pass.</p>
+<h3 id="the-1214-release">The 1214 release</h3>
+<p>Names in this release carry dates. V4.1 is the architecture and training method described by the technical report released on 10 September 2026. V4.1-Flash-1017, released on 17 October, and V4.1-Flash-1214, released on 14 December, are updates under one API name, <code>deepseek-flash</code> (<a href="https://api-docs.deepseek.com/updates/">changelog</a>). Each came with its own Hugging Face repository and model card. The book's architecture chapters use the 1214 files; where a number comes from the report, it describes September.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Release</th>
+<th scope="col">Date</th>
+<th scope="col">What the files show</th>
+<th scope="col">What DeepSeek says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Release">V4.1-Flash</td>
+<td data-label="Date">10 September 2026</td>
+<td data-label="What the files show">First files of the design: 40 layers, four copies, 384 routed experts in each layer, two Engram tables and three DSpark blocks</td>
+<td data-label="What DeepSeek says">A multimodal model with 8B active parameters for input and 16B for output; one quarter of V4-Flash's HBM cache and one eighth of its SSD cache (<a href="https://api-docs.deepseek.com/news/news260910/">announcement</a>)</td>
+</tr>
+<tr>
+<td data-label="Release">V4.1-Flash-1017</td>
+<td data-label="Date">17 October 2026</td>
+<td data-label="What the files show">Chosen settings and model code the same as September's; template changed; weight shards differ from December's</td>
+<td data-label="What DeepSeek says">A minor update with benchmark gains and shorter outputs; project development improved with "reinforcement learning with self-feedback" (<a href="https://api-docs.deepseek.com/news/news261017/">announcement</a>)</td>
+</tr>
+<tr>
+<td data-label="Release">V4.1-Flash-1214</td>
+<td data-label="Date">14 December 2026</td>
+<td data-label="What the files show">New weights in all 48 shards; settings and model, kernel, vision and Engram code unchanged; new prompt encoder; tokenizer unchanged</td>
+<td data-label="What DeepSeek says">Higher scores than 1017 on five benchmarks; shorter task time through parallel tool calls; no new technical report (<a href="https://api-docs.deepseek.com/updates/">changelog</a>, <a href="https://api-docs.deepseek.com/news/news261214/">announcement</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: in the code and repository metadata for "what the files show"; reported for "what DeepSeek says". The file comparison is <a href="ch30.html">chapter 30</a>'s. "Chosen" files are its eleven code and settings files. Chapter 30 also defines a 30-file working subset of the 84 files common to the three trees: seven files in that subset change, including the encoder, two inference callers and the template as well as documentation and tests.</em></p>
+<p>Three kinds of change are easy to blur. <strong>New weights</strong>: all 48 shard identifiers differ between September and December, and between October and December, while the September and December index files agree on tensor names, shapes, count and total. <strong>New prompt handling</strong>: December's encoder returns a <code>_Prompt</code> recording which ranges are template controls, and <code>tokenize_prompt</code> encodes the rest without looking up special tokens; a <code>&lt;｜Assistant｜&gt;</code> typed in a user message then stays ordinary text (<a href="ch30.html">chapter 30</a>, <a href="ch22.html">chapter 22</a>). <strong>Same design</strong>: configuration, model, kernel, vision and Engram files are byte-identical in all three releases. "Upgraded" on the card describes the weights and behaviour, not a new architecture.</p>
+<p>DeepSeek's December card reports higher scores than 1017 on five benchmarks. The first is Terminal-Bench 4.1, at 61.1 against 39.2. Those are DeepSeek's own runs, with named harnesses and, for OSWorld, an offline subset of 82 tasks (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L45-L57">model card</a>). The card also claims shorter task time through parallel tool calls at comparable output length; it comes with no new technical report.</p>
+<p>Outside evidence is broader than the two studies detailed here. Artificial Analysis, using nine tests of its own, gives 1214 an Intelligence Index v5.1 score of 38 at max effort against 31 for 1017, and 16.4 minutes per index task against 11.7 (<a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">Artificial Analysis</a>). Bug Hunt Bench, which plants 105 bugs in two withheld production TypeScript repositories and runs the models in DeepSeek Harness through the DeepSeek API, reports 49.0 bugs fixed on average over three runs at max effort for 1214, against 42.7 over seven runs for 1017; it is a private, single-maintainer benchmark (<a href="https://github.com/phuryn/bug-hunt-bench/tree/24a4f04a6e08d4220d90500e23fb2738ad7870dd">Bug Hunt Bench</a>). Both compare 1214 with 1017, not with September, on their own tasks and grading; neither reproduces DeepSeek's benchmark suites. LiveBench 2.0's 16 December release separately puts 1214 at overall 70.2 against 67.6 for 1017, and four more independent publishers are listed in <a href="appendix-f.html">appendix F</a>. They support a direction of improvement, not a cause.</p>
+<h3 id="how-the-book-marks-what-it-knows">How the book marks what it knows</h3>
+<p>Evidence about this model comes in five kinds: DeepSeek's words, DeepSeek's files, arithmetic from those, other people's stand-ins, and silence. A sentence can sound equally confident in all five. The book therefore attaches a label to every claim, and uses the labels the same way throughout.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Label</th>
+<th scope="col">What it means</th>
+<th scope="col">Example here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Label"><strong class="ev ev-reported">reported</strong></td>
+<td data-label="What it means">DeepSeek states it in a report, model card or announcement</td>
+<td data-label="Example here">552B backbone parameters; 890 bytes per token</td>
+</tr>
+<tr>
+<td data-label="Label"><strong class="ev ev-code">in the code</strong></td>
+<td data-label="What it means">Read from a released file, such as <code>config.json</code></td>
+<td data-label="Example here">40 layers, width 5,120, 384 experts</td>
+</tr>
+<tr>
+<td data-label="Label"><strong class="ev ev-calculated">calculated</strong></td>
+<td data-label="What it means">Derived here from stated inputs, with the working shown</td>
+<td data-label="Example here">763,205,315,794 released parameters; 16,130,590,832 used for a token written</td>
+</tr>
+<tr>
+<td data-label="Label"><strong class="ev ev-comparable">comparable</strong></td>
+<td data-label="What it means">Another model, method or open recipe standing in for a step DeepSeek hasn't described</td>
+<td data-label="Example here">An open training recipe used in a later chapter for an undisclosed stage</td>
+</tr>
+<tr>
+<td data-label="Label"><strong class="ev ev-gap">not public</strong></td>
+<td data-label="What it means">DeepSeek withholds it</td>
+<td data-label="Example here">The data, optimiser and post-training recipe behind 1214</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>The first three are the legend printed on every blueprint page. <code>comparable</code> is introduced in <a href="ch17.html">chapter 17</a>; gaps appear under the heading What isn't public in every chapter.</em></p>
+<p>The labels often describe the same object in different ways. A count can be reported and in the code at once; a sum can be calculated from reported inputs. The label says what kind of support a sentence has, not how important it is. A calculated number is only as good as its inputs and conventions, which is why its route is shown.</p>
+<p>Labels also keep disagreements visible. The report calls Engram 196 billion parameters; the released tensors give 196.9 billion, so the round figure is a little low. The report says 552 billion backbone parameters but does not define "backbone"; <a href="ch16.html">chapter 16</a> finds 551.6 billion without the picture path and 552.1 billion with it. This book prints both and says what remains unsettled. Whenever the evidence runs out, the chapter says so under <a href="#what-isnt-public">What isn't public</a> rather than filling the gap with a plausible guess.</p>
+<h3 id="the-route-through-the-book">The route through the book</h3>
+<p>Figure 1.2 maps the way. The book has a Start chapter, seven numbered parts and 31 chapters.</p>
+<figure class="fig" id="fig-01-2"><div class="fig-plate"><img src="figures/01-2-route-through-the-book.svg" alt="Figure 1.2. An eight-box map of the book in reading order, not to scale. The top row holds Start, chapter 1, The model you're going to build; Part I, Foundations, chapters 2 to 6; Part II, A smaller memory, chapters 7 to 11; and Part III, The rest of the network, chapters 12 to 16. An arrow loops from the top row down and back to the left into the bottom row. It holds Part IV, Pre-training, chapters 17 to 21; Part V, Post-training, chapters 22 to 25; Part VI, Serving, chapters 26 to 28; and Part VII, The 1214 release, chapters 29 to 31. Each box has a gloss. Start: the cache, the map, and how to read the book. Foundations: networks, tokens, attention, machines and parallelism. A smaller memory: smaller entries, fewer entries, half the network, shared stores, fewer bits. The rest of the network: experts, the four-copy stream, Engram, images and the count. Pre-training: data, optimisers, kernels, many GPUs, the 45T-token run. Post-training: prompt format, rewards, the post-training recipe, agents at scale. Serving: request path, persistent cache, DSpark drafting ahead. The 1214 release: measuring, what changed, the build plan. Foundations boxes are grey, the model design boxes blue, the training boxes green, and the service and release boxes pale orange; Start is white with an orange outline. A footer says a reader who knows Transformers can skip chapters 2 to 6 and 23, and that the design-only route takes chapters 7 to 16." width="760" height="454" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 1.2.</span> Seven parts, from a token to the training run, the service and the evidence, not to scale.</figcaption></figure>
+<p>Part I, Foundations (chapters 2 to 6), teaches what a network is, how text becomes tokens, what a Transformer layer does, how a GPU's memory works and how training is split across machines. Part II, A smaller memory (7 to 11), takes the four factors behind 890 bytes one at a time. Part III, The rest of the network (12 to 16), adds the experts, the four copies of the residual stream, Engram, the vision encoder and the count of the whole model.</p>
+<p>Part IV, Pre-training (17 to 21), covers data, optimiser, kernels, the parallel split and the 45-trillion-token run. Part V, Post-training (22 to 25), covers conversation encoding, learning from rewards, the V4.1 recipe and agent training. Part VI, Serving (26 to 28), follows a request, the cache over days and DSpark. Part VII, The 1214 release (29 to 31), measures the model, compares the releases and turns the blueprint pages into a build plan.</p>
+<p>Three routes are possible. A reader new to machine learning can read straight through; one who already knows Transformers can skip chapters 2 to 6 and 23; one who wants only the design can read chapters 7 to 16 after this one.</p>
+<p>The chapters share a shape: a problem, an explanation through three figures, a blueprint page of settings, steps and formulas, a reader's check, what isn't public and sources. The foundation chapters swap the blueprint for what they leave out and open with three questions. This Start chapter has a blueprint of headline facts, not the settings of one mechanism.</p>
+<p>The nearest existing book is <a href="https://www.manning.com/books/build-a-deepseek-model-from-scratch">Build a DeepSeek Model (From Scratch)</a> (2026), by Raj Abhijit Dandekar, Rajat Dandekar, Sreedath Panat and Naman Dwivedi. It builds DeepSeek's earlier ideas in code: multi-head latent attention, mixture of experts, multi-token prediction, FP8, GRPO and distillation. This book is complementary. It takes the V4.1-Flash-1214 design, including the V4 and V4.1 changes that book does not cover, marks what is reported and what is counted, and ends with a build plan. It contains no runnable training code.</p>
+<h3 id="the-model-at-a-glance">The model at a glance</h3>
+<p>Figure 1.3 is the hand-off map. It shows where the parts sit, what is new beside the stack, and which chapter takes up each piece.</p>
+<figure class="fig" id="fig-01-3"><div class="fig-plate"><img src="figures/01-3-model-at-a-glance.svg" alt="Figure 1.3. A not-to-scale schematic of DeepSeek-V4.1-Flash-1214 with the chapter for each part attached. Forty layer columns run left to right. Layers 0 to 19 are the encoder: 0 and 1 are white and read only a 128-token window each, while 2 to 19 are light blue and also read a store; 2, 8 and 14 are dark blue because each builds one. Layers 20 to 39 are the decoder in pale orange; layer 20 is dark orange and builds the fourth store. Small orange ticks above layers 24, 28, 32 and 36 mark the later indexers. Two boxes above layers 1 and 14 say Engram, chapter 14, before layer 1 and before layer 14. A box above layers 37 to 39 says DSpark, chapter 28, a three-layer drafter with five drafts that reads the inputs of those layers. Under the strip, the layers are numbered 0 to 39, and four store boxes name layers 2, 8, 14 and 20: the first three one entry per two tokens, the last one entry per token. Three summary lines say that layers 0 and 1 read only their 128-token window while 2 to 39 also read a store; that four stores, eight indexers at layers 2, 8, 14, 20, 24, 28, 32 and 36, 2.5 entries per token of 640 numbers each, the layout and 4- and 8-bit formats make 890 bytes per token (chapters 7 to 11); and that the 40 windows add a fixed 2.7 MB not in the 890. A bottom panel, Inside every layer, has three boxes in a row: mHC, four copies of the stream, chapter 13; attention, a 128-token window plus 512 chosen entries, chapters 7 to 11; and a gate and experts, 6 of 384 routed plus 1 shared, chapter 12. A footer puts text tokens and DeepSeek-ViT image tokens at the input and the head's 129,280 scores at the output, and assigns training and post-training to 17 to 25, serving to 26 to 28, and measurement, the December change and the build plan to 29 to 31." width="760" height="564" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 1.3.</span> The model at a glance: 40 layers in two halves, four stores, three extensions and the chapters that explain them.</figcaption></figure>
+<p>The strip is 40 equal columns: layers 0 to 19 are the encoder and 20 to 39 the decoder. Layers 0 and 1 read only their 128-token window; layers 2 to 39 also read a store. Layers 2, 8 and 14 build three stores, one entry per two tokens, and layer 20 builds the fourth, one per token. Eight layers run indexers; 30 reuse another layer's store and selection. Every layer keeps its own window (<a href="ch07.html">chapters 7</a> to <a href="ch11.html">11</a>, <a href="ch13.html">13</a>, <a href="ch16.html">16</a>).</p>
+<p>Three extensions stand beside that stack:</p>
+<ul>
+<li><strong>Engram</strong> is the pair of large lookup tables, one before layer 1 and one before layer 14, that turns runs of 2, 3 and 4 tokens into rows of 256 numbers and adds what it finds to the four copies of the stream, through a gate for each; its tables and projections hold 196.9 billion parameters, though each text token reads only 48 rows (<a href="ch14.html">chapter 14</a>).</li>
+<li><strong>DeepSeek-ViT</strong> is the 32-block vision encoder that cuts a picture into 14 × 14 pixel patches, merges each 3 × 3 block of patches into an image token and inserts those tokens in the prompt for the 40 layers to read (<a href="ch15.html">chapter 15</a>).</li>
+<li><strong>DSpark</strong> is the three-layer drafter, with 128 experts in each layer and 14.2 billion parameters, that takes the inputs of layers 37, 38 and 39 and proposes five tokens at a time for the main network to check in one pass; DeepSeek trained it in a separate stage after the backbone's pre-training, with the backbone frozen (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">§2.4.3</a>, <a href="ch28.html">chapter 28</a>).</li>
+</ul>
+<p>Read the figure as a table of contents, not a count: the column widths carry no numbers and every count has its own chapter.</p>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers DeepSeek-V4.1-Flash-1214 at a glance: the settings a newcomer should know, the headline counts and what each includes, the order in which the parts meet a token, and what changed since September. Each value is derived and checked in the chapter named beside it.</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>architectures</code></td>
+<td data-label="Value"><code>DeepseekV41ForCausalLM</code></td>
+<td data-label="What it sets">The class a library loads</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>num_hidden_layers</code></td>
+<td data-label="Value">40</td>
+<td data-label="What it sets">Layers, in two halves of 20</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>hidden_size</code></td>
+<td data-label="Value">5,120</td>
+<td data-label="What it sets">Numbers in a token's vector</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>vocab_size</code></td>
+<td data-label="Value">129,280</td>
+<td data-label="What it sets">Token numbers 0 to 129,279; embedding rows and head scores</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>max_position_embeddings</code></td>
+<td data-label="Value">1,048,576</td>
+<td data-label="What it sets">Longest context, in tokens</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>n_routed_experts</code></td>
+<td data-label="Value">384</td>
+<td data-label="What it sets">Routed experts in each layer</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>num_experts_per_tok</code></td>
+<td data-label="Value">6</td>
+<td data-label="What it sets">Routed experts chosen for a token</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>n_shared_experts</code></td>
+<td data-label="Value">1</td>
+<td data-label="What it sets">Expert every token uses</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>sliding_window</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it sets">Most recent tokens each layer reads in full</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_layer_ids</code></td>
+<td data-label="Value">[1, 14]</td>
+<td data-label="What it sets">Layers before which Engram adds its lookup</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>num_nextn_predict_layers</code></td>
+<td data-label="Value">3</td>
+<td data-label="What it sets">Transformer blocks in DSpark's drafter</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>In the code, from the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json">1214 <code>config.json</code></a>. The layer count, width, context, expert counts, window, Engram layer positions and the three DSpark blocks are also reported in <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a> and <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">§2.4.3</a>.</em></p>
+<h3 id="the-headline-counts">The headline counts</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Quantity</th>
+<th scope="col">Value</th>
+<th scope="col">What it counts</th>
+<th scope="col">Derivation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Quantity">Backbone parameters</td>
+<td data-label="Value">551,566,180,464</td>
+<td data-label="What it counts">Embedding, 40 layers, compressors and indexers, head</td>
+<td data-label="Derivation"><a href="ch16.html">Chapter 16</a>; report's 552B</td>
+</tr>
+<tr>
+<td data-label="Quantity">Engram, with projections</td>
+<td data-label="Value">196,928,504,320</td>
+<td data-label="What it counts">Two tables before layers 1 and 14, plus their projections</td>
+<td data-label="Derivation"><a href="ch14.html">Chapter 14</a>; report's 196B</td>
+</tr>
+<tr>
+<td data-label="Quantity">DSpark drafter</td>
+<td data-label="Value">14,225,362,530</td>
+<td data-label="What it counts">Three layers and small heads; shares the embedding and head</td>
+<td data-label="Derivation"><a href="ch16.html">Chapter 16</a></td>
+</tr>
+<tr>
+<td data-label="Quantity">Path for pictures</td>
+<td data-label="Value">485,268,480</td>
+<td data-label="What it counts">DeepSeek-ViT, its projector and three markers</td>
+<td data-label="Derivation"><a href="ch15.html">Chapter 15</a></td>
+</tr>
+<tr>
+<td data-label="Quantity"><strong>Released parameters</strong></td>
+<td data-label="Value"><strong>763,205,315,794</strong></td>
+<td data-label="What it counts"><strong>The four rows above, from 48 shard headers</strong></td>
+<td data-label="Derivation"><a href="ch16.html">Chapter 16</a></td>
+</tr>
+<tr>
+<td data-label="Quantity">Weight data</td>
+<td data-label="Value">510,286,023,000 bytes</td>
+<td data-label="What it counts">Tensors and scales; headers add 10,689,944 bytes</td>
+<td data-label="Derivation"><a href="ch16.html">Chapter 16</a></td>
+</tr>
+<tr>
+<td data-label="Quantity">Used for a token read</td>
+<td data-label="Value">7,895,577,912</td>
+<td data-label="What it counts">Encoder layers 0 to 19, layer 20's store, Engram, embedding</td>
+<td data-label="Derivation"><a href="ch16.html">Chapter 16</a>; report's 8B</td>
+</tr>
+<tr>
+<td data-label="Quantity">Used for a token written</td>
+<td data-label="Value">16,130,590,832</td>
+<td data-label="What it counts">All 40 layers, Engram, embedding and head</td>
+<td data-label="Derivation"><a href="ch16.html">Chapter 16</a>; report's 16B</td>
+</tr>
+<tr>
+<td data-label="Quantity">Global cache</td>
+<td data-label="Value">890 bytes per token</td>
+<td data-label="What it counts">2.5 entries at 640 numbers each, in 4-bit codes with 8-bit scales</td>
+<td data-label="Derivation"><a href="ch11.html">Chapters 7 to 11</a>; reported</td>
+</tr>
+<tr>
+<td data-label="Quantity">Pre-training tokens</td>
+<td data-label="Value">45 trillion</td>
+<td data-label="What it counts">Multimodal text and images</td>
+<td data-label="Derivation"><a href="ch21.html">Chapter 21</a>; reported, §1</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from the 48 shard headers, as chapter 16 shows, for the first eight rows. The 890 bytes is reported in <a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 of the V4.1 report</a> and rebuilt in chapters 7 to 11; the 45 trillion is reported in <a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>. The report's round figures 552B, 196B, 8B and 16B are quoted beside the exact counts; the 551,566,180,464 excludes the 485,268,480 picture path, and with the path the backbone is 552,051,448,944, still 552B.</em></p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> in the code, from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1246-L1275"><code>Transformer.forward</code></a> in <code>inference/model.py</code>, for the order of embedding, copies, Engram, drafter taps and head; the split into two halves and the early stop of prompt tokens follow the report's <a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a> and <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>.</p>
+<ol>
+<li><strong>Tokenise and embed.</strong> Text becomes token numbers from 0 to 129,279, and each picks a row of 5,120 numbers. A picture becomes image tokens through DeepSeek-ViT and its projector (chapters 3, 15 and 22).</li>
+<li><strong>Copy four times.</strong> Single-Pass mHC carries four copies of the vector (chapter 13).</li>
+<li><strong>Encode the prompt.</strong> Layers 0 to 19 run on every prompt token. Layers 2, 8 and 14 build three stores, each with one entry per two tokens. Every layer reads its own 128-token window and, from layer 2 on, 512 entries chosen by an indexer. Before layers 1 and 14, Engram adds its lookup (chapters 7 to 14).</li>
+<li><strong>Make the decoder's store and stop early.</strong> Layer 20 builds the fourth store, one entry per token, from layer 19's output. Most prompt tokens stop there; the last 128 go on (chapters 9 and 10).</li>
+<li><strong>Decode.</strong> Layers 20 to 39 run on those last 128 prompt tokens and on every token written. DSpark reads the inputs of layers 37 to 39 and proposes five draft tokens (chapters 9 and 28).</li>
+<li><strong>Score and choose.</strong> The four copies mix into one, and the head returns 129,280 scores. One token is chosen and fed back (chapter 16).</li>
+</ol>
+<p>The same counts as formulas:</p>
+<pre><code class="language-text">backbone = embedding + 40 × layer + compressors and indexers + head
+         = 661,913,600 + 40 × 13,754,511,990 + 61,868,544 + 661,918,720
+         = 551,566,180,464
+released = backbone + Engram + drafter + pictures
+         = 551,566,180,464 + 196,928,504,320 + 14,225,362,530 + 485,268,480
+         = 763,205,315,794
+weights  = 510,286,023,000 bytes
+
+read     = 7,895,577,912        reported as about 8B
+write    = 16,130,590,832       reported as about 16B
+cache    = 890 bytes per token, global KV in HBM
+
+V1 ÷ V4.1       = 389,120 ÷ 890 = 437.2
+V4-Flash ÷ V4.1 = 3,514 ÷ 890   = 3.95
+</code></pre>
+<p>The block is a summary, not a proof. The first sum is <a href="ch16.html">chapter 16</a>'s: 13,754,511,990 is one layer's parameter count, and 61,868,544 covers four compressors and eight indexers. Engram's row includes its projections; the drafter's includes its three layers and small heads; the picture path includes the vision encoder, its projector and three markers. The read and write counts are chapter 16's, rounded to 8B and 16B. The block leaves out everything that changes with context length: the entries read and candidates scored (<a href="ch16.html">chapter 16</a>).</p>
+<p>The counts are a reading guide. <a href="ch07.html">Chapters 7</a> to <a href="ch11.html">11</a> take the 890 bytes apart: the entry, the entries a token reads, the layers that share a store and the bits. <a href="ch12.html">Chapters 12</a> to <a href="ch16.html">16</a> take the 552-billion backbone and the 763-billion total. Chapters 17 to 21 turn to the 45-trillion-token run, 22 to 25 to the prompt format and post-training, 26 to 28 to serving and DSpark, and 29 to 31 to measurement, the December changes and the build plan.</p>
+<h3 id="changed-since-september">Changed since September</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">September V4.1-Flash</th>
+<th scope="col">December V4.1-Flash-1214</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Configuration and model code</td>
+<td data-label="September V4.1-Flash">40 layers, width 5,120, four copies, 384 experts; model, kernel, vision and Engram code</td>
+<td data-label="December V4.1-Flash-1214">Byte-identical files and values</td>
+</tr>
+<tr>
+<td data-label="">Weights</td>
+<td data-label="September V4.1-Flash">96,085 tensors in 48 shards; index total 510,286,023,000 bytes</td>
+<td data-label="December V4.1-Flash-1214">Same names, shapes, count and total; all 48 shard object identifiers differ (new contents)</td>
+</tr>
+<tr>
+<td data-label="">Prompt path</td>
+<td data-label="September V4.1-Flash"><code>encode_messages</code> returns a plain string; tokenizer sees flat text</td>
+<td data-label="December V4.1-Flash-1214"><code>_Prompt</code> records control spans; <code>tokenize_prompt</code> keeps typed control-like text literal in user and tool text; two callers changed</td>
+</tr>
+<tr>
+<td data-label="">Template</td>
+<td data-label="September V4.1-Flash">Reference Jinja template; encoder authoritative</td>
+<td data-label="December V4.1-Flash-1214">Template changed in October and December; encoder still authoritative</td>
+</tr>
+<tr>
+<td data-label="">Report</td>
+<td data-label="September V4.1-Flash">V4.1 technical report, describing the September model</td>
+<td data-label="December V4.1-Flash-1214">No new report; <a href="https://api-docs.deepseek.com/updates/">changelog</a> says V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs</td>
+</tr>
+<tr>
+<td data-label="">Evidence</td>
+<td data-label="September V4.1-Flash">Report's own benchmark tables</td>
+<td data-label="December V4.1-Flash-1214">Model card's own scores; outside evaluations test 1214 against 1017 (<a href="ch29.html">chapter 29</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: in the code and repository metadata for the first four rows, from the pinned files in <a href="ch30.html">chapter 30</a>; reported for the last two. October's release sits between the columns: its code matches September's except the template, and its weight shards differ from December's. The comparison excludes READMEs, tests and examples. Within the 30-file working subset defined in chapter 30, 23 files are unchanged and seven changed; across all 84 files common to the three trees, 58 changed.</em></p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Work out how many times smaller V4.1-Flash's cache per token is than V1 67B's and V4-Flash's, and how much memory V1's rate and V4.1's need at a million tokens. You need:</p>
+<ul>
+<li>The bytes per token: V1 67B, 389,120; V4-Flash, 3,514; V4.1-Flash, 890 (<a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 of the V4.1 report</a>).</li>
+<li>One million tokens is 1,048,576 tokens.</li>
+<li>The book counts a GB as 10⁹ bytes and an MB as 10⁶ bytes.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Quantity</th>
+<th scope="col">Working</th>
+<th scope="col">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Quantity">V1 67B against V4.1-Flash</td>
+<td data-label="Working">389,120 ÷ 890</td>
+<td data-label="Result">437.2, about 437×</td>
+</tr>
+<tr>
+<td data-label="Quantity">V4-Flash against V4.1-Flash</td>
+<td data-label="Working">3,514 ÷ 890</td>
+<td data-label="Result">3.95, about 4×</td>
+</tr>
+<tr>
+<td data-label="Quantity">V1 67B at 1,048,576 tokens</td>
+<td data-label="Working">389,120 × 1,048,576</td>
+<td data-label="Result">408,021,893,120 bytes = 408 GB</td>
+</tr>
+<tr>
+<td data-label="Quantity"><strong>V4.1-Flash at 1,048,576 tokens</strong></td>
+<td data-label="Working"><strong>890 × 1,048,576</strong></td>
+<td data-label="Result"><strong>933,232,640 bytes = 933 MB</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The divisions match the report's "approximately 4-fold and 437-fold reductions" (<a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 caption</a>): 437.2 rounds to 437, and 3.95 rounds to 4. At a million tokens, V4.1's global cache is 933 MB and V1's rate would be 408 GB (calculated). These totals cover the 890 bytes per token only: they leave out each layer's fixed 128-token window, which adds 2.7 MB per session.</p>
+<p><strong>A second check.</strong> Split the 763,205,315,794 released parameters into four parts. Add the backbone's 551,566,180,464; Engram's 196,928,504,320 with its projections; the drafter's 14,225,362,530; and the 485,268,480 for the path of pictures. The sum is 551,566,180,464 + 196,928,504,320 + 14,225,362,530 + 485,268,480 = 763,205,315,794 (calculated). That is exactly the count from the 48 shard headers. The report rounds the first part to 552B and the second to 196B; the exact parts add to the exact total. If the picture path is added to the backbone, it comes to 552,051,448,944, still 552B to the nearest billion.</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>How the 1214 weights were trained.</strong> 1214 came without a technical report. Its card and <a href="https://api-docs.deepseek.com/news/news261214/">December announcement</a> report scores, examples and capabilities; the <a href="https://api-docs.deepseek.com/updates/">changelog</a> says only that V4.1 Flash was "jointly trained on NVIDIA and Ascend 950DT GPUs". It gives no data, optimiser, post-training stages, accelerator counts or training dates. The October announcement's "reinforcement learning with self-feedback" refers to 1017, not 1214 (<a href="ch30.html">chapter 30</a>), so the architecture can be rebuilt from files but the recipe cannot.</li>
+<li><strong>What the 552-billion backbone includes.</strong> The report doesn't define backbone. The embedding, 40 layers, compressors and indexers and head come to 551,566,180,464; adding the path for pictures gives 552,051,448,944. Both round to 552B. Only the files' total, 763,205,315,794, fixes what the release contains (<a href="ch16.html">chapter 16</a>).</li>
+<li><strong>How the 8 and 16 billion were counted.</strong> The report gives the approximate figures and no list of the parts. <a href="ch16.html">Chapter 16</a>'s reconstruction reaches 7,895,577,912 for a token read and 16,130,590,832 for one written. The writing total includes the head, 661.9 million parameters, which reading doesn't use; without it, writing would be 15.5 billion. The two counts are a scale, not line-item budgets DeepSeek published.</li>
+<li><strong>What the base model was, and what it scored before post-training.</strong> The report's <a href="https://arxiv.org/html/2609.19969v1#S4.T1">Table 1</a> gives base-model results for DeepSeek-V4.1-Flash-Base. No base weights for V4.1 are released, and no base state for 1214 is named. The report's base scores therefore measure the September starting point, not the state from which 1214's post-training began.</li>
+<li><strong>A like-for-like comparison of 1214 with September.</strong> The December card compares 1214 with 1017, and the report's tables measure the September model; no public table puts 1214 and September through the same harness. Some outside evaluations put both weights on the same test: <a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">Artificial Analysis</a> reports 38 against 31 on its Intelligence Index v5.1 using its own harness; <a href="https://github.com/phuryn/bug-hunt-bench/tree/24a4f04a6e08d4220d90500e23fb2738ad7870dd">Bug Hunt Bench</a> reports 49.0 of 105 against 42.7 at max effort using its own bug tasks and grading while running the models in DeepSeek Harness through the API; and LiveBench 2.0 reports 70.2 against 67.6. They support a direction of improvement over 1017 without replicating DeepSeek's table or measuring September. Four further independent publishers had posted 1214 results by the same date; <a href="appendix-f.html">appendix F</a> records all six sets. The size of any change against September, and its cause, are not established.</li>
+<li><strong>Why the widths were chosen.</strong> The report gives 40 layers, a width of 5,120 and 384 routed experts with 6 chosen. It doesn't explain these values or give ablations. A builder can copy the settings but cannot tell from the report which of them matter, or by how much.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>DeepSeek-V4.1-Flash-1214 is now on the table: 763.2 billion released parameters, 40 layers in two halves and a global cache of 890 bytes per token, 437 times smaller than V1's. None of those numbers means much without the machinery beneath them. <a href="ch02.html">Chapter 2</a> starts at the bottom, with a network of a few numbers that learns from its mistakes.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, abstract, §1, §2.1, §2.2, §2.3, §2.4.2, §2.4.3, §4.2.1, Figure 1</td>
+<td data-label="Used for">552B and 196B counts, 8B and 16B active, 890 bytes, 1M context, CED, CSA2, Engram, DSpark, 45T tokens</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214 repository</a></td>
+<td data-label="Used for"><code>config.json</code>, model card, prompt encoder, README, weights index</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">DeepSeek-V4.1-Flash repository</a></td>
+<td data-label="Used for">September design, repository and report</td>
+<td data-label="Key"><code>deepseek2026v41flashrepo</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017">DeepSeek-V4.1-Flash-1017 repository</a></td>
+<td data-label="Used for">October weights, template and model card</td>
+<td data-label="Key"><code>deepseek2026v41flash1017</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://api-docs.deepseek.com/updates/">Change Log</a></td>
+<td data-label="Used for">Release dates, API name, hardware, scores and parallel tool calls</td>
+<td data-label="Key"><code>deepseek2026changelog</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://api-docs.deepseek.com/news/news261214/">V4.1-Flash-1214: More Autonomy, Less Effort</a></td>
+<td data-label="Used for">December release and its claims</td>
+<td data-label="Key"><code>deepseek2026news1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://api-docs.deepseek.com/news/news261017/">V4.1-Flash-1017: Wish-Driven Programming Made Real</a></td>
+<td data-label="Used for">October release and the self-feedback hint</td>
+<td data-label="Key"><code>deepseek2026news1017</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://api-docs.deepseek.com/news/news260910/">DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient</a></td>
+<td data-label="Used for">September release, 8B and 16B active, cache ratios</td>
+<td data-label="Key"><code>deepseek2026news0910</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">Artificial Analysis</a></td>
+<td data-label="Used for">Independent Intelligence Index result for 1214 against 1017</td>
+<td data-label="Key"><code>artificialanalysis2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/phuryn/bug-hunt-bench">Bug Hunt Bench</a></td>
+<td data-label="Used for">Third-party 105-bug result for 1214 against 1017, run in DeepSeek Harness and API; snapshot at commit 24a4f04a</td>
+<td data-label="Key"><code>huryn2026bughunt</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://www.manning.com/books/build-a-deepseek-model-from-scratch">Build a DeepSeek Model (From Scratch)</a></td>
+<td data-label="Used for">The nearest existing book and its scope</td>
+<td data-label="Key"><code>dandekar2026deepseek</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <span class="pager-prev pager-empty"></span>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch02.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 2 · Networks that learn</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

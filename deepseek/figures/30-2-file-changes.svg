@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" width="760" height="506" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 30.2. Eleven code and settings files across three snapshots</title>
+<desc id="d">A three-column comparison matrix for eleven code and settings files at the September, October and December snapshots. Each cell shows the first eight hex digits of the file&#x27;s SHA-256 hash. Seven rows, for config.json, inference/config.json, inference/model.py, inference/kernel.py, inference/vision.py, inference/engram.py and tokenizer_config.json, have the same hash in all three columns. chat_template.jinja has three different hashes: d959d804 in September, 95b7033a in October and fdcec095 in December. inference/generate.py, inference/image_processor.py and encoding/encoding.py match between September and October and get new hashes in December: 6ebc1484, a7879f4e and bd194ea0 respectively. A summary at the bottom reads seven files unchanged and four changed by December.</desc>
+<rect x="0" y="0" width="760" height="506" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Code and settings files: seven identical, four changed</text>
+<text x="744" y="26" font-size="9.2" font-weight="400" fill="#666666" text-anchor="end">SHA-256 prefixes, first 8 hex digits</text>
+<text x="28" y="59" font-size="10.5" font-weight="600" fill="#102a43" text-anchor="start">File</text>
+<text x="386.0" y="59" font-size="10.5" font-weight="600" fill="#102a43" text-anchor="middle">September</text>
+<text x="530.0" y="59" font-size="10.5" font-weight="600" fill="#102a43" text-anchor="middle">October 1017</text>
+<text x="674.0" y="59" font-size="10.5" font-weight="600" fill="#102a43" text-anchor="middle">December 1214</text>
+<rect x="24" y="68" width="712" height="27" fill="#ffffff"/>
+<text x="31" y="86" font-size="10.2" font-weight="400" fill="#191919" text-anchor="start">config.json</text>
+<rect x="322" y="71" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="386.0" y="86" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">8be45ce0</text>
+<rect x="466" y="71" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="530.0" y="86" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">8be45ce0</text>
+<rect x="610" y="71" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="674.0" y="86" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">8be45ce0</text>
+<line x1="24" y1="95" x2="736" y2="95" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="97" width="712" height="27" fill="#f8fafc"/>
+<text x="31" y="115" font-size="10.2" font-weight="400" fill="#191919" text-anchor="start">inference/config.json</text>
+<rect x="322" y="100" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="386.0" y="115" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">2e84f45c</text>
+<rect x="466" y="100" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="530.0" y="115" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">2e84f45c</text>
+<rect x="610" y="100" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="674.0" y="115" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">2e84f45c</text>
+<line x1="24" y1="124" x2="736" y2="124" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="126" width="712" height="27" fill="#ffffff"/>
+<text x="31" y="144" font-size="10.2" font-weight="400" fill="#191919" text-anchor="start">inference/model.py</text>
+<rect x="322" y="129" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="386.0" y="144" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">e5decd76</text>
+<rect x="466" y="129" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="530.0" y="144" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">e5decd76</text>
+<rect x="610" y="129" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="674.0" y="144" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">e5decd76</text>
+<line x1="24" y1="153" x2="736" y2="153" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="155" width="712" height="27" fill="#f8fafc"/>
+<text x="31" y="173" font-size="10.2" font-weight="400" fill="#191919" text-anchor="start">inference/kernel.py</text>
+<rect x="322" y="158" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="386.0" y="173" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">1236c350</text>
+<rect x="466" y="158" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="530.0" y="173" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">1236c350</text>
+<rect x="610" y="158" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="674.0" y="173" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">1236c350</text>
+<line x1="24" y1="182" x2="736" y2="182" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="184" width="712" height="27" fill="#ffffff"/>
+<text x="31" y="202" font-size="10.2" font-weight="400" fill="#191919" text-anchor="start">inference/vision.py</text>
+<rect x="322" y="187" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="386.0" y="202" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">5d49edc1</text>
+<rect x="466" y="187" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="530.0" y="202" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">5d49edc1</text>
+<rect x="610" y="187" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="674.0" y="202" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">5d49edc1</text>
+<line x1="24" y1="211" x2="736" y2="211" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="213" width="712" height="27" fill="#f8fafc"/>
+<text x="31" y="231" font-size="10.2" font-weight="400" fill="#191919" text-anchor="start">inference/engram.py</text>
+<rect x="322" y="216" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="386.0" y="231" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">11f35ecb</text>
+<rect x="466" y="216" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="530.0" y="231" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">11f35ecb</text>
+<rect x="610" y="216" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="674.0" y="231" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">11f35ecb</text>
+<line x1="24" y1="240" x2="736" y2="240" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="242" width="712" height="27" fill="#ffffff"/>
+<text x="31" y="260" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">inference/generate.py</text>
+<rect x="322" y="245" width="128" height="21" rx="3" fill="#d4e5f9"/>
+<text x="386.0" y="260" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">8668d67f</text>
+<rect x="466" y="245" width="128" height="21" rx="3" fill="#d4e5f9"/>
+<text x="530.0" y="260" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">8668d67f</text>
+<rect x="610" y="245" width="128" height="21" rx="3" fill="#fbd4c1"/>
+<text x="674.0" y="260" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">6ebc1484</text>
+<line x1="24" y1="269" x2="736" y2="269" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="271" width="712" height="27" fill="#f8fafc"/>
+<text x="31" y="289" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">inference/image_processor.py</text>
+<rect x="322" y="274" width="128" height="21" rx="3" fill="#d4e5f9"/>
+<text x="386.0" y="289" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">482759e3</text>
+<rect x="466" y="274" width="128" height="21" rx="3" fill="#d4e5f9"/>
+<text x="530.0" y="289" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">482759e3</text>
+<rect x="610" y="274" width="128" height="21" rx="3" fill="#fbd4c1"/>
+<text x="674.0" y="289" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">a7879f4e</text>
+<line x1="24" y1="298" x2="736" y2="298" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="300" width="712" height="27" fill="#ffffff"/>
+<text x="31" y="318" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">encoding/encoding.py</text>
+<rect x="322" y="303" width="128" height="21" rx="3" fill="#d4e5f9"/>
+<text x="386.0" y="318" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">13231c59</text>
+<rect x="466" y="303" width="128" height="21" rx="3" fill="#d4e5f9"/>
+<text x="530.0" y="318" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">13231c59</text>
+<rect x="610" y="303" width="128" height="21" rx="3" fill="#fbd4c1"/>
+<text x="674.0" y="318" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">bd194ea0</text>
+<line x1="24" y1="327" x2="736" y2="327" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="329" width="712" height="27" fill="#f8fafc"/>
+<text x="31" y="347" font-size="10.2" font-weight="400" fill="#191919" text-anchor="start">tokenizer_config.json</text>
+<rect x="322" y="332" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="386.0" y="347" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">6ac8c8dc</text>
+<rect x="466" y="332" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="530.0" y="347" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">6ac8c8dc</text>
+<rect x="610" y="332" width="128" height="21" rx="3" fill="#eaf1f8"/>
+<text x="674.0" y="347" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">6ac8c8dc</text>
+<line x1="24" y1="356" x2="736" y2="356" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="358" width="712" height="27" fill="#ffffff"/>
+<text x="31" y="376" font-size="10.2" font-weight="600" fill="#191919" text-anchor="start">chat_template.jinja</text>
+<rect x="322" y="361" width="128" height="21" rx="3" fill="#d4e5f9"/>
+<text x="386.0" y="376" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">d959d804</text>
+<rect x="466" y="361" width="128" height="21" rx="3" fill="#fbd4c1"/>
+<text x="530.0" y="376" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">95b7033a</text>
+<rect x="610" y="361" width="128" height="21" rx="3" fill="#fbd4c1"/>
+<text x="674.0" y="376" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">fdcec095</text>
+<line x1="24" y1="385" x2="736" y2="385" stroke="#d9e0e8" stroke-width="0.7"/>
+<rect x="24" y="405" width="340" height="54" rx="6" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="40" y="427" font-size="14" font-weight="600" fill="#1767b5" text-anchor="start">7 files never changed</text>
+<text x="40" y="446" font-size="10" font-weight="400" fill="#333333" text-anchor="start">identical SHA-256 in all three snapshots</text>
+<rect x="396" y="405" width="340" height="54" rx="6" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2"/>
+<text x="412" y="427" font-size="14" font-weight="600" fill="#c14d14" text-anchor="start">4 files changed by December</text>
+<text x="412" y="446" font-size="10" font-weight="400" fill="#333333" text-anchor="start">three in December only; the template in October too</text>
+<text x="24" y="479" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start">The set is the eleven code and settings files named in the outline check. READMEs and tests are excluded.</text>
+<text x="24" y="495" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">Blue cells share a hash with September; orange cells differ from September; the October template is blue against itself only.</text>
+</svg>

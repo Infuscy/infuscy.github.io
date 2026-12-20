@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 556" width="760" height="556" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 2.3. Forward and backward computation graph</title>
+<desc id="d">A forward and backward computation graph for the example network, with x = (1, 2) and t = 1; all numbers are illustrative. The top light blue panel, headed Forward, runs left to right: an input box with x1 = 1 and x2 = 2 feeds two hidden-unit boxes. The first computes z1 = 1.00·1 − 0.50·2 + 0.00 = 0.00 and a1 = σ(0.00) = 0.500; the second computes z2 = −1.00·1 + 1.00·2 − 1.00 = 0.00 and a2 = σ(0.00) = 0.500. Both feed an output box, y = 0.80·0.500 − 0.40·0.500 + 0.20 = 0.40, which feeds a loss box, t = 1 and L = 0.18. The lower pale orange panel, headed Backward, repeats the starting gradient ∂L/∂y = −0.60 on three lanes that run right to left. In the first lane, multiplying by v1 = 0.80 gives ∂L/∂a1 = −0.480, then by σ′(0) = 0.250 gives ∂L/∂z1 = −0.120, then by x1 = 1, x2 = 2 and 1 gives w11 = −0.120, w12 = −0.240 and b1 = −0.120. In the second lane, multiplying by v2 = −0.40 gives ∂L/∂a2 = +0.240, then by 0.250 gives ∂L/∂z2 = +0.060, then w21 = +0.060, w22 = +0.120 and b2 = +0.060. The third lane, for the output parameters, gives ∂L/∂v1 = −0.60 × 0.50 = −0.30, ∂L/∂v2 = −0.30 and ∂L/∂c = −0.60 × 1 = −0.60. A note says each gradient is the local slope on an arrow multiplied by the gradient in the box it leaves, and that a shared gradient is computed once and reused.</desc>
+<rect x="0" y="0" width="760" height="556" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><marker id="arrowG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#00b894"/></marker></defs>
+<text x="16.00" y="26.00" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Forward values, then backward slopes</text>
+<text x="744.00" y="26.00" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">x = (1, 2), target t = 1; illustrative numbers</text>
+<rect x="10.00" y="40.00" width="740.00" height="168.00" fill="#eef4fc" rx="5"/>
+<text x="22.00" y="60.00" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">FORWARD: values travel left to right</text>
+<rect x="24.00" y="84.00" width="96.00" height="52.00" fill="#ffffff" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="72.00" y="105.00" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">x₁ = 1</text>
+<text x="72.00" y="123.00" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">x₂ = 2</text>
+<rect x="150.00" y="74.00" width="232.00" height="48.00" fill="#ffffff" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<rect x="150.00" y="132.00" width="232.00" height="48.00" fill="#ffffff" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="266.00" y="94.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">z₁ = 1.00·1 − 0.50·2 + 0.00 = 0.00</text>
+<text x="266.00" y="111.00" font-size="10.8" font-weight="600" fill="#191919" text-anchor="middle">a₁ = σ(0.00) = 0.500</text>
+<text x="266.00" y="152.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">z₂ = −1.00·1 + 1.00·2 − 1.00 = 0.00</text>
+<text x="266.00" y="169.00" font-size="10.8" font-weight="600" fill="#191919" text-anchor="middle">a₂ = σ(0.00) = 0.500</text>
+<rect x="432.00" y="88.00" width="194.00" height="60.00" fill="#ffffff" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="529.00" y="112.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">y = 0.80·0.500 − 0.40·0.500 + 0.20</text>
+<text x="529.00" y="135.00" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">y = 0.40</text>
+<rect x="648.00" y="88.00" width="90.00" height="60.00" fill="#ffffff" rx="3" stroke="#257de0" stroke-width="1.2"/>
+<text x="693.00" y="112.00" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">t = 1</text>
+<text x="693.00" y="135.00" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">L = 0.18</text>
+<line x1="120.00" y1="103.00" x2="150.00" y2="104.00" stroke="#257de0" stroke-width="1.25" marker-end="url(#arrowB)"/>
+<line x1="120.00" y1="118.00" x2="150.00" y2="149.00" stroke="#257de0" stroke-width="1.25" marker-end="url(#arrowB)"/>
+<line x1="382.00" y1="98.00" x2="432.00" y2="116.00" stroke="#257de0" stroke-width="1.25" marker-end="url(#arrowB)"/>
+<line x1="382.00" y1="156.00" x2="432.00" y2="122.00" stroke="#257de0" stroke-width="1.25" marker-end="url(#arrowB)"/>
+<line x1="626.00" y1="118.00" x2="648.00" y2="118.00" stroke="#257de0" stroke-width="1.25" marker-end="url(#arrowB)"/>
+<rect x="10.00" y="220.00" width="740.00" height="326.00" fill="#fdf0e9" rx="5"/>
+<text x="22.00" y="240.00" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">BACKWARD: each local slope multiplies the gradient arriving from the right</text>
+<text x="22.00" y="257.00" font-size="10" font-weight="400" fill="#666666" text-anchor="start">Start with ∂L/∂L = 1. The same ∂L/∂y = −0.60 starts each lane.</text>
+<rect x="600.00" y="285.00" width="144.00" height="42.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="672.00" y="303.00" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">∂L/∂y = −0.60</text>
+<text x="672.00" y="319.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">y − t</text>
+<rect x="356.00" y="285.00" width="182.00" height="42.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="447.00" y="303.00" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">∂L/∂a₁ = −0.48</text>
+<text x="447.00" y="319.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">−0.60 × 0.80</text>
+<rect x="152.00" y="285.00" width="160.00" height="42.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="232.00" y="303.00" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">∂L/∂z₁ = −0.12</text>
+<text x="232.00" y="319.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">−0.48 × 0.25</text>
+<rect x="16.00" y="279.00" width="100.00" height="54.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="66.00" y="294.00" font-size="10.3" font-weight="600" fill="#191919" text-anchor="middle">w₁₁: −0.12</text>
+<text x="66.00" y="309.00" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">w₁₂: −0.24</text>
+<text x="66.00" y="324.00" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">b₁: −0.12</text>
+<text x="66.00" y="274.00" font-size="9.3" font-weight="400" fill="#666666" text-anchor="middle">× x₁, × x₂, × 1</text>
+<line x1="600.00" y1="306.00" x2="538.00" y2="306.00" stroke="#f47230" stroke-width="1.4" marker-end="url(#arrowO)"/>
+<text x="569.00" y="299.00" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">× 0.80</text>
+<line x1="356.00" y1="306.00" x2="312.00" y2="306.00" stroke="#f47230" stroke-width="1.4" marker-end="url(#arrowO)"/>
+<text x="334.00" y="299.00" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">× 0.25</text>
+<line x1="152.00" y1="306.00" x2="116.00" y2="306.00" stroke="#f47230" stroke-width="1.4" marker-end="url(#arrowO)"/>
+<rect x="600.00" y="353.00" width="144.00" height="42.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="672.00" y="371.00" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">∂L/∂y = −0.60</text>
+<text x="672.00" y="387.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">y − t</text>
+<rect x="356.00" y="353.00" width="182.00" height="42.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="447.00" y="371.00" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">∂L/∂a₂ = +0.24</text>
+<text x="447.00" y="387.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">−0.60 × (−0.40)</text>
+<rect x="152.00" y="353.00" width="160.00" height="42.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="232.00" y="371.00" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">∂L/∂z₂ = +0.06</text>
+<text x="232.00" y="387.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">+0.24 × 0.25</text>
+<rect x="16.00" y="347.00" width="100.00" height="54.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="66.00" y="362.00" font-size="10.3" font-weight="600" fill="#191919" text-anchor="middle">w₂₁: +0.06</text>
+<text x="66.00" y="377.00" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">w₂₂: +0.12</text>
+<text x="66.00" y="392.00" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">b₂: +0.06</text>
+<text x="66.00" y="342.00" font-size="9.3" font-weight="400" fill="#666666" text-anchor="middle">× x₁, × x₂, × 1</text>
+<line x1="600.00" y1="374.00" x2="538.00" y2="374.00" stroke="#f47230" stroke-width="1.4" marker-end="url(#arrowO)"/>
+<text x="569.00" y="367.00" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">× −0.40</text>
+<line x1="356.00" y1="374.00" x2="312.00" y2="374.00" stroke="#f47230" stroke-width="1.4" marker-end="url(#arrowO)"/>
+<text x="334.00" y="367.00" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">× 0.25</text>
+<line x1="152.00" y1="374.00" x2="116.00" y2="374.00" stroke="#f47230" stroke-width="1.4" marker-end="url(#arrowO)"/>
+<rect x="600.00" y="435.00" width="144.00" height="42.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="672.00" y="453.00" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">∂L/∂y = −0.60</text>
+<text x="672.00" y="469.00" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">y − t</text>
+<rect x="280.00" y="429.00" width="248.00" height="54.00" fill="#ffffff" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="404.00" y="447.00" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">∂L/∂v₁ = −0.60 × 0.50 = −0.30</text>
+<text x="404.00" y="464.00" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">∂L/∂v₂ = −0.60 × 0.50 = −0.30</text>
+<text x="404.00" y="481.00" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">∂L/∂c = −0.60 × 1 = −0.60</text>
+<line x1="600.00" y1="456.00" x2="528.00" y2="456.00" stroke="#f47230" stroke-width="1.4" marker-end="url(#arrowO)"/>
+<text x="564.00" y="449.00" font-size="10" font-weight="400" fill="#191919" text-anchor="middle">× a₁, a₂, 1</text>
+<text x="22.00" y="518.00" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">Each gradient is the local slope on the arrow times the gradient in the box it leaves.</text>
+<text x="22.00" y="533.00" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">The gradient arriving at a shared box is computed once and reused along every branch.</text>
+</svg>

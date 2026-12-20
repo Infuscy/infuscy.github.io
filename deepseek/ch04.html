@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 4 · The Transformer — How DeepSeek Works</title>
+<meta name="description" content="A language model has to decide, for every token it writes, which earlier tokens matter and how much. This chapter explains the arithmetic that makes that…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch04.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 4 · The Transformer — How DeepSeek Works">
+<meta property="og:description" content="A language model has to decide, for every token it writes, which earlier tokens matter and how much. This chapter explains the arithmetic that makes that…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch04.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 4 · The Transformer — How DeepSeek Works">
+<meta name="twitter:description" content="A language model has to decide, for every token it writes, which earlier tokens matter and how much. This chapter explains the arithmetic that makes that…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch03.html">
+<link rel="next" href="ch05.html">
+</head>
+<body class="page-chapter" data-part="foundations">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 4</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-foundations">Part I · Foundations</a></p>
+<h1>The Transformer</h1>
+<p class="chapter-facts">3 figures · 24 min read</p>
+</header>
+<p class="chapter-meta"><em>Part I, Foundations. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede">A language model has to decide, for every token it writes, which earlier tokens matter and how much. This chapter explains the arithmetic that makes that choice: queries, keys and values, scaled dot products, a causal mask and a softmax. It then adds the pieces around attention that DeepSeek-V4.1 uses: rotary positions, RMSNorm, gated activations and the residual stream. It ends with the KV cache, the stored keys and values that every later token reads, and with the 389,120 bytes per token that DeepSeek-V1 67B needs for it. That number is the starting point for Part II.</p>
+<p><strong>Can you answer these three questions?</strong> If you can, skip this chapter.</p>
+<ol>
+<li>How does attention turn queries, keys and values into a new vector for a token, and what does the causal mask keep out?</li>
+<li>How do the residual stream, pre-norm, RMSNorm, RoPE and SwiGLU fit around attention inside a Transformer layer?</li>
+<li>What is the KV cache, and why does DeepSeek-V1 67B need 389,120 bytes for every token?</li>
+</ol>
+<p>If any answer is no, read from the top. The chapter assumes the next-token setting and token vectors of <a href="ch03.html">chapter 3</a> and the network arithmetic of <a href="ch02.html">chapter 2</a>, and recalls each term where it is first needed.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-readers-check"><span class="ib-n">03</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-this-chapter-leaves-out"><span class="ib-n">04</span> <span class="ib-name">What this chapter leaves out</span></a></li><li><a href="#sources"><span class="ib-n">05</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>The prompt ends with "The capital of France is". The next token is likely "Paris". Nothing in the word "is" says so; the answer is spread across the words before it. A language model writes the next token from a vector of numbers that stands for the last position, and for that vector to be useful it has to have collected what "capital" and "France" say.</p>
+<p>A Transformer does this in <strong>layers</strong>. Each layer receives one vector per token. It contains two blocks: <strong>attention</strong>, which lets a token take in information from other tokens, and a <strong>feed-forward network</strong>, which processes each token's vector on its own. Both add their output to the vector that entered, the <strong>residual stream</strong>, so the vector leaves with its old contents plus the additions.</p>
+<p>Attention has to be selective. One option is to average all earlier token vectors. Then every query gets the same mixture, and a pronoun such as "it" cannot pick out the word it refers to. Another option is to compare the current token with each earlier token afresh, but attention needs an efficient and learnable form of comparison.</p>
+<p>The mechanism is a list of numbers for each role: a <strong>query</strong> for what the current token is looking for, a <strong>key</strong> for what each token offers, and a <strong>value</strong> for what it passes on if chosen. A token's query is compared with its own key and the keys before it; the comparisons become weights; the weights take a mixture of the values. The weights come from a <strong>softmax</strong>, so they are positive and add to 1. A <strong>causal mask</strong> keeps a token from reading anything later than itself. That lets training and prompt reading compute every position at once, because no position sees information that would not yet exist when it is written.</p>
+<p>There is a price, and it is storage. Once a token has passed through a layer, its key and value in that layer are fixed; later tokens only read them. They are kept in the <strong>KV cache</strong>. In the plain design the cache grows by two lists per head for every token and every layer. DeepSeek-V1 67B, with 95 layers, is where the book takes its measure: 389,120 bytes per token. At its 4,096-token context that is 1.59 GB for one session (calculated). The rest of Part II exists to shrink that number.</p>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>Figure 4.1 is the map for this chapter. It reads from the bottom up: a token's vector enters, takes a branch through attention, returns, takes a branch through the feed-forward network, returns, and leaves for the next layer. The colour of each part names the chapters that replace it in DeepSeek-V4.1-Flash-1214. The arithmetic inside each block is the baseline that all those chapters assume. The next sections build that baseline, from scores to heads, positions, the stream, the norms, the feed-forward network, the experts and the cache.</p>
+<figure class="fig" id="fig-04-1"><div class="fig-plate"><img src="figures/04-1-one-transformer-layer.svg" alt="Figure 4.1. One Transformer layer as a map, not to scale, with the token's residual stream running up the left and two sublayers branching to the right. The stream enters at the bottom as a vector x of 5,120 numbers. At the lower branch a copy passes through an RMSNorm box into the attention block, which lists queries, keys and values; RoPE; scores divided by √dₖ; a causal softmax; the values mixed; and an output projection. A box beside it says the keys and values are kept for every token, the KV cache. The block's output returns to the stream at a plus sign. At the upper branch the stream is normalised and enters the feed-forward block, a SwiGLU network. The text says V4.1 replaces it with 384 routed experts and 1 shared expert, of which 6 plus 1 run for each token. The output returns to the stream at a second plus sign, and the stream leaves at the top for the next layer. The colour legend marks attention and the cache in blue, chapters 7 to 11; the feed-forward block in orange, chapter 12; and the residual stream in green, chapter 13. A note at the bottom right says one layer is repeated 40 times in V4.1." width="760" height="600" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 4.1.</span> One Transformer layer, with the chapters that change each block.</figcaption></figure>
+<h3 id="one-layer-two-jobs">One layer, two jobs</h3>
+<p>The Transformer was published in 2017 by Ashish Vaswani and colleagues as a translation model (<a href="https://arxiv.org/html/1706.03762#S3.SS1">Transformer paper, §3.1</a>). Its base version stacked six identical layers on the encoder side and six on the decoder side, each 512 numbers wide. The encoder read the input; the decoder wrote the output and attended to the encoder's result as well as to its own earlier positions. Language models of the kind this book builds keep the decoder's masked self-attention layer and stack it. This chapter calls that stack the Transformer.</p>
+<p>Each layer has two sublayers, with the same width entering and leaving. <strong>Self-attention</strong> reads all positions and mixes their vectors. A feed-forward network then treats each position separately. A residual connection carries the input around each sublayer and adds the sublayer's result to it, so the sublayer's output is a change to the stream rather than a replacement. The width is 512 in the 2017 base model; it is 5,120 in DeepSeek-V4.1-Flash-1214, whose 40 layers repeat the structure (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L25-L27"><code>config.json</code></a>; <a href="ch16.html">chapter 16</a>).</p>
+<p>The 2017 paper ended each sublayer with a layer normalisation after the addition. The baseline of this chapter uses the later arrangement: normalisation before each sublayer, inside the branch. It is the dense decoder layer as it had settled by 2023: the 2017 attention and feed-forward network, with RoPE, pre-norm RMSNorm and SwiGLU. The sections that follow add the pieces in the order a newcomer needs them, and Figure 4.1 marks where each one sits.</p>
+<h3 id="queries-keys-and-values">Queries, keys and values</h3>
+<p>Attention begins with three learned matrices per head: <em>W_Q</em>, <em>W_K</em> and <em>W_V</em>. Multiplying a token's vector <em>x</em> by each gives its query <em>q</em>, key <em>k</em> and value <em>v</em>. Queries and keys have <em>d_k</em> numbers, values have <em>d_v</em>. In the 2017 base model <em>d_k</em> and <em>d_v</em> are both 64 (<a href="https://arxiv.org/html/1706.03762#S3.SS2.SSS2">Transformer paper, §3.2.2</a>). A useful picture is a library. The query is the request brought to the desk. Each stored key is a label on a book's spine. The value is the contents of the book. The request is compared with the labels; a score says how well each label fits; the contents of the best-fitting books are blended in proportion to their scores.</p>
+<p>In self-attention the queries, keys and values all come from the same sequence: each token supplies all three lists, through three different matrices. Attention can also run from one sequence to another, as in the encoder-decoder attention of the original paper. The masked self-attention is the part a decoder-only language model needs (<a href="https://arxiv.org/html/1706.03762#S3.SS2.SSS3">Transformer paper, §3.2.3</a>).</p>
+<p>The comparison is a <strong>dot product</strong>. For a query <em>q_i</em> and a key <em>k_j</em> it is <em>q_i</em> · <em>k_j</em> = Σ_a <em>q_i,a</em> <em>k_j,a</em>: multiply the numbers in matching positions and add. A large positive result means the two lists point in similar directions; a negative one means they disagree. With <em>n</em> tokens there are <em>n</em> rows and <em>n</em> columns of scores, one for each ordered pair: <em>n</em>² entries. For 100,000 tokens that is 10,000,000,000 entries per head (calculated). The causal mask roughly halves it, and later chapters avoid computing most of the rest.</p>
+<p>Those raw scores grow with <em>d_k</em>. The paper's footnote makes the case with a simple assumption: if the entries of <em>q</em> and <em>k</em> are independent random numbers with mean 0 and variance 1, their dot product has variance <em>d_k</em>. With <em>d_k</em> = 64 its standard deviation is √64 = 8 (calculated). The softmax that follows would then receive large numbers, sit near 0 or 1, and have tiny gradients. Dividing each score by √<em>d_k</em> puts that standard deviation back near 1. V4.1 uses the same rule with <em>d_k</em> = 512, dividing by √512 ≈ 22.63 (<a href="ch07.html">chapter 7</a>). The scaled score is <em>s_ij</em> = <em>q_i</em> · <em>k_j</em> ÷ √<em>d_k</em>.</p>
+<h3 id="the-causal-mask-and-softmax">The causal mask and softmax</h3>
+<p>The softmax turns a row of scores into weights. For scores <em>s_i1</em>, …, <em>s_in</em>, weight <em>j</em> is exp(<em>s_ij</em>) ÷ Σ_m exp(<em>s_im</em>). The exponential makes every weight positive; the division makes the row add to 1. The operation is applied to each row separately, so the row for token <em>i</em> has one weight for every key <em>j</em> it is allowed to see. When one score is large relative to the others, its weight approaches 1; when the scores are equal, the weights are equal.</p>
+<p>A decoder-only model predicts token <em>t</em> + 1 from tokens up to <em>t</em>. When it processes position <em>i</em>, the later positions do not exist yet. The causal mask enforces that in every layer by setting the score of every pair with <em>j</em> &gt; <em>i</em> to −∞ before the softmax (<a href="https://arxiv.org/html/1706.03762#S3.SS2.SSS3">Transformer paper, §3.2.3</a>). exp(−∞) is 0, so those keys receive no weight. Setting the weights to zero after the softmax would not do: the future keys would already have been counted in the denominator, and the weights on the legal keys would add to less than 1. The mask goes on before the exponential. It also lets a training run process a whole sequence in parallel, because every row gets the answer it would have had if the tokens had been generated one at a time.</p>
+<p>The same steps as formulas, for a head whose queries and keys have <em>d_k</em> numbers:</p>
+<pre><code class="language-text">s_ij = q_i · k_j / √d_k                       for each query i and key j
+m_ij = s_ij if j ≤ i, and −∞ if j &gt; i          causal mask
+a_ij = exp(m_ij) / Σ_{r=1…i} exp(m_ir)        softmax over keys 1 to i
+o_i  = Σ_{j=1…i} a_ij v_j                     mixture of the values
+</code></pre>
+<p>Here <em>a_ij</em> is the weight that query <em>i</em> gives to key <em>j</em>, and <em>o_i</em> is the resulting vector for token <em>i</em>, of the same width as a value. The weights in each row add to 1, because the softmax divides by their sum. The next example puts numbers on every line.</p>
+<p>Three tokens, two-number queries and keys, two-number values:</p>
+<ul>
+<li><strong>Queries:</strong> <em>q₁</em> = (1, 0), <em>q₂</em> = (0, 1), <em>q₃</em> = (1, 0).</li>
+<li><strong>Keys:</strong> <em>k₁</em> = (2, 0), <em>k₂</em> = (0, 2), <em>k₃</em> = (1, 1).</li>
+<li><strong>Values:</strong> <em>v₁</em> = (1, 0), <em>v₂</em> = (0, 1), <em>v₃</em> = (1, 2).</li>
+</ul>
+<p>The divisor is √2 ≈ 1.4142. Figure 4.2 shows the same numbers, from the vectors to the weighted values.</p>
+<figure class="fig" id="fig-04-2"><div class="fig-plate"><img src="figures/04-2-causal-attention.svg" alt="Figure 4.2. Causal attention for three tokens, with illustrative numbers and dₖ = dᵥ = 2. Across the top are the inputs: q1 = (1, 0), q2 = (0, 1) and q3 = (1, 0); k1 = (2, 0), k2 = (0, 2) and k3 = (1, 1); v1 = (1, 0), v2 = (0, 1) and v3 = (1, 2). Three 3 by 3 grids follow. The first gives the scaled scores qᵢ · kⱼ ÷ √2, each row one query: 1.4142, 0.0000 and 0.7071; 0.0000, 1.4142 and 0.7071; then 1.4142, 0.0000 and 0.7071. The second applies the causal mask, so the cells above the diagonal read −∞ and are shaded orange. The third shows the softmax weights of each row: 1.0000, 0.0000, 0.0000; 0.1956, 0.8044, 0.0000; and 0.5760, 0.1400, 0.2840. A line confirms that each row sums to 1.0000 and the masked weights are exactly zero. The bottom mixes the values: o1 = 1.0000 v1 = (1.0000, 0.0000); o2 = 0.1956 v1 + 0.8044 v2 = (0.1956, 0.8044); and o3 = 0.5760 v1 + 0.1400 v2 + 0.2840 v3 = (0.8600, 0.7080). A footer calls the numbers illustrative and says they are rounded to four decimal places." width="760" height="530" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 4.2.</span> Causal attention for three tokens: scaled scores, the mask, and softmax weights.</figcaption></figure>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 1" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Query at</th>
+<th scope="col">Raw <em>q_i</em> · <em>k_j</em> for keys 1, 2, 3</th>
+<th scope="col">Divided by √2</th>
+<th scope="col">After the mask</th>
+<th scope="col">After softmax</th>
+<th scope="col">Row sum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Query at">token 1</td>
+<td data-label="Raw q_i · k_j for keys 1, 2, 3">2, 0, 1</td>
+<td data-label="Divided by √2">1.4142, 0.0000, 0.7071</td>
+<td data-label="After the mask">1.4142, −∞, −∞</td>
+<td data-label="After softmax">1.0000, 0.0000, 0.0000</td>
+<td data-label="Row sum">1.0000</td>
+</tr>
+<tr>
+<td data-label="Query at">token 2</td>
+<td data-label="Raw q_i · k_j for keys 1, 2, 3">0, 2, 1</td>
+<td data-label="Divided by √2">0.0000, 1.4142, 0.7071</td>
+<td data-label="After the mask">0.0000, 1.4142, −∞</td>
+<td data-label="After softmax">0.1956, 0.8044, 0.0000</td>
+<td data-label="Row sum">1.0000</td>
+</tr>
+<tr>
+<td data-label="Query at">token 3</td>
+<td data-label="Raw q_i · k_j for keys 1, 2, 3">2, 0, 1</td>
+<td data-label="Divided by √2">1.4142, 0.0000, 0.7071</td>
+<td data-label="After the mask">1.4142, 0.0000, 0.7071</td>
+<td data-label="After softmax">0.5760, 0.1400, 0.2840</td>
+<td data-label="Row sum">1.0000</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Illustrative numbers, calculated. Weights are rounded to four decimal places. Masked scores are −∞ and their weights are exactly 0; the exact rows sum to 1 and the rounded rows above sum to 1.0000.</em></p>
+<p>Multiplying each value by its row's weights gives the new vector for each token: <em>o₁</em> = 1.0000 × (1, 0) = (1.0000, 0.0000); <em>o₂</em> = 0.1956 × (1, 0) + 0.8044 × (0, 1) = (0.1956, 0.8044); <em>o₃</em> = 0.5760 × (1, 0) + 0.1400 × (0, 1) + 0.2840 × (1, 2) = (0.8600, 0.7080). The first row can read only token 1, so its output is exactly <em>v₁</em>. The second puts about four fifths of its weight on token 2. The third reads all three, with weights that add to 1. The zeros above the diagonal are the mask: no future token contributes to an earlier output.</p>
+<h3 id="many-heads-at-once">Many heads at once</h3>
+<p><strong>Multi-head attention</strong> runs <em>h</em> of these operations side by side with different learned projections. The 2017 base model uses <em>h</em> = 8 heads, each with <em>d_k</em> = <em>d_v</em> = 64. The 512 numbers of a token are projected to eight sets of 64 by <em>W_Q</em>, and likewise for keys and values. Each head compares, weights and mixes on its own. Its 64-number output is put end to end with the others' outputs, giving 512 numbers again, and a learned <strong>output projection</strong> <em>W_O</em> mixes those 512 numbers back into the stream (<a href="https://arxiv.org/html/1706.03762#S3.SS2.SSS2">Transformer paper, §3.2.2</a>).</p>
+<p>More than one head lets the layer look for several kinds of relation in the same pass: one head can specialise in a nearby token, another in a name from earlier, another in a repeated pattern. The paper puts it as attending "to information from different representation subspaces at different positions" (<a href="https://arxiv.org/html/1706.03762#S3.SS2.SSS2">§3.2.2</a>). With a single head, it argues, averaging inhibits this. Its test agrees: a single head scored 0.9 BLEU lower than the best setting, and too many heads also lost quality (<a href="https://arxiv.org/html/1706.03762#S6.T3">Table 3</a>).</p>
+<p>Four 512 × 512 matrices for <em>W_Q</em>, <em>W_K</em>, <em>W_V</em> and <em>W_O</em> hold 4 × 512 × 512 = 1,048,576 weights in each layer (calculated), apart from biases. V4.1 changes this picture at every point. It has 64 query heads of 512 numbers each and one 512-number entry shared by all of them, and it projects the heads back in eight groups of eight (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L28-L31"><code>config.json</code></a>; <a href="ch07.html">chapter 7</a>). Its attention is the first thing Part II takes apart. The baseline keeps the general multi-head form: <em>h</em> sets of queries, keys and values, then an output projection.</p>
+<h3 id="position-through-rotation">Position through rotation</h3>
+<p>Attention as written so far has no sense of order. Its scores depend only on the contents of <em>q</em> and <em>k</em>; move a token, and only the causal mask's pattern of allowed pairs records the move. The original Transformer added <strong>positional encodings</strong> to the token embeddings at the bottom of the stack, sine and cosine waves of different frequencies (<a href="https://arxiv.org/html/1706.03762#S3.SS5">Transformer paper, §3.5</a>). Modern DeepSeek models use a different mechanism, rotary position embedding, or <strong>RoPE</strong>.</p>
+<p>RoPE, published by Jianlin Su and colleagues in 2021, rotates queries and keys by an angle that depends on the token's position (<a href="https://arxiv.org/html/2104.09864#S3.SS2">RoFormer, §3.2</a>). Take the <em>d</em> numbers of a query or key in pairs: (<em>a</em>, <em>b</em>) for pair <em>i</em>. At position <em>m</em>, pair <em>i</em> is turned through the angle <em>mθᵢ</em>, so it becomes (<em>a</em> cos <em>mθᵢ</em> − <em>b</em> sin <em>mθᵢ</em>, <em>a</em> sin <em>mθᵢ</em> + <em>b</em> cos <em>mθᵢ</em>). The angle increment <em>θᵢ</em> is 10,000 raised to the power −2<em>i</em>/<em>d</em>, with <em>i</em> running from 0 to <em>d</em>/2 − 1. The first pair turns fastest and later pairs slower. A token at position <em>m</em> uses its own angle; a token at position <em>n</em> uses another.</p>
+<p>When <em>q</em> is rotated by <em>m</em> and <em>k</em> by <em>n</em>, their dot product depends only on the difference <em>m</em> − <em>n</em>. The rotations are orthogonal, so a common rotation leaves every length and every dot product alone: <em>R</em>(<em>m</em>)ᵀ<em>R</em>(<em>n</em>) = <em>R</em>(<em>n</em> − <em>m</em>). The paper gives this identity (<a href="https://arxiv.org/html/2104.09864#S3.SS2.SSS2">§3.2.2</a>) and shows that with these angles the inner product has a long-term decay property as the distance grows (<a href="https://arxiv.org/html/2104.09864#S3.SS3">§3.3</a>). It also notes that a rotation preserves the norm of each vector, a property the reader's check uses. In plain attention this is the whole position mechanism: the positions are inside the queries and keys when they meet.</p>
+<p>V4.1 keeps RoPE but applies it to only 64 of the 512 numbers in each query and each stored entry (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L30-L31"><code>config.json</code></a>; <a href="ch07.html">chapter 7</a>). Its two window-only layers use <code>rope_theta</code> 10,000. The long-range layers use <code>compress_rope_theta</code> 160,000, and a YaRN scaling rule extends positions to 1,048,576 (<a href="ch08.html">chapter 8</a>). Chapter 7 then shows how that small rotated part survives the compression of the entry.</p>
+<h3 id="the-residual-stream-and-normalisation">The residual stream and normalisation</h3>
+<p>Each sublayer is wrapped in a <strong>residual connection</strong>. Instead of replacing the stream with its output, the sublayer adds its output to the stream. With <em>x</em> the input and <em>f</em> the sublayer, the new value is <em>x</em> + <em>f</em>(<em>x</em>). This gives the original token vector a path through every layer without multiplication: the stream at any point is the sum of the token's embedding and all the earlier sublayer outputs. It is called the residual stream, and every part of a Transformer reads from it or adds to it (<a href="https://arxiv.org/html/1706.03762#S3.SS1">Transformer paper, §3.1</a>; <a href="ch13.html">chapter 13</a>).</p>
+<p>The original paper normalised after this addition: LayerNorm(<em>x</em> + Sublayer(<em>x</em>)). Most modern models normalise before the sublayer, inside the branch: <em>x</em> + Sublayer(Norm(<em>x</em>)). This is <strong>pre-norm</strong>. It leaves the stream itself unnormalised, so the addition that joins it to a change is untouched by any rescaling; the normaliser sees only the copy that is about to enter the sublayer. Figure 4.3's top panel compares the two. DeepSeek-V1 67B uses a pre-norm structure with RMSNorm (<a href="https://arxiv.org/html/2401.02954#S2.SS2">V1 report, §2.2</a>), and V4.1's code normalises before both attention and the expert layer (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L986-L994"><code>Block</code></a>).</p>
+<p><strong>RMSNorm</strong> is a simpler layer normalisation, introduced by Biao Zhang and Rico Sennrich in 2019 (<a href="https://arxiv.org/html/1910.07467#S4">RMSNorm paper, §4</a>). LayerNorm subtracts the mean of a vector, divides by its standard deviation, then multiplies by a learned scale and adds a learned shift. RMSNorm drops the mean subtraction and the shift. It divides each entry <em>aᵢ</em> by the root mean square of the vector, RMS(<em>a</em>) = √((1/<em>n</em>) Σ <em>aᵢ</em>²), and multiplies by a learned weight <em>gᵢ</em>. For the vector (3, 4), the mean square is (9 + 16) ÷ 2 = 12.5, the RMS is √12.5 ≈ 3.5355, and the result before the learned weights is (0.8485, 1.1314) (calculated). The paper's argument is that the benefit of layer normalisation comes from re-scaling, not from re-centring; in its tests RMSNorm matched LayerNorm while cutting running time by 7% to 64%.</p>
+<p>V4.1 adds <code>rms_norm_eps</code> 10⁻²⁰ to the mean square before taking its reciprocal square root (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L288-L293">code</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L37"><code>config.json</code></a>). Each of its 40 layers has two block-level RMSNorm weight vectors of 5,120 numbers, one before attention and one before the expert layer (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L935-L936">code</a>; <a href="ch16.html">chapter 16</a>). The baseline has the same norm before each of its two sublayers. V4.1 widens the stream itself from one vector to four and mixes the copies with weights that add to one (<a href="ch13.html">chapter 13</a>).</p>
+<h3 id="the-feed-forward-network">The feed-forward network</h3>
+<p>The second sublayer of each layer works on each position by itself. The 2017 version is a two-matrix network with a <strong>ReLU</strong> between: FFN(<em>x</em>) = max(0, <em>xW₁</em> + <em>b₁</em>)<em>W₂</em> + <em>b₂</em>. It first widens the 512-number vector to 2,048, applies max(0, ·), then projects back to 512 (<a href="https://arxiv.org/html/1706.03762#S3.SS3">Transformer paper, §3.3</a>). The same weights are used at every position. Its job is to transform what attention has gathered; it never compares one token with another.</p>
+<p><strong>SwiGLU</strong>, one of the gated linear units tested by Noam Shazeer in 2020, replaces the first matrix and the activation with two matrices and a product (<a href="https://arxiv.org/html/2002.05202#S2">GLU Variants, §2</a>). One branch is passed through the <strong>SiLU</strong> function, also called Swish: SiLU(<em>t</em>) = <em>t</em> ÷ (1 + exp(−<em>t</em>)). The other branch is left as it is, and the two are multiplied entry by entry. A third matrix projects the product back to the original width: SwiGLU(<em>z</em>) = (SiLU(<em>zW_g</em>) ⊙ (<em>zW_u</em>))<em>W_d</em>. Here <em>W_g</em> and <em>W_u</em> map the width <em>d</em> to a hidden width <em>m</em>, <em>W_d</em> maps <em>m</em> back to <em>d</em>, and ⊙ multiplies matching entries. A gated network has three matrices and so 3<em>dm</em> weights, against 2<em>dm</em> for the dense ReLU network. To keep the count equal, the paper set the hidden width to two thirds of the dense network's. In its T5 test, SwiGLU and GEGLU gave the best held-out log-perplexity: SwiGLU scored 1.944 against 1.997 for the ReLU baseline after 65,536 training steps, and 1.636 against 1.677 after 524,288 (<a href="https://arxiv.org/html/2002.05202#S3.T1">Table 1</a>).</p>
+<p>V4.1 sets <code>hidden_act</code> to <code>silu</code> and uses a SwiGLU expert with a hidden width of 2,304 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L26-L35"><code>config.json</code></a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L832-L852"><code>Expert</code></a>). With its width of 5,120, one such expert holds 3 × 5,120 × 2,304 = 35,389,440 parameters (calculated). V4.1 also caps the branch that goes through SiLU at 10 and holds the other between −10 and 10 before the product; <a href="ch12.html">chapter 12</a> gives the reason recorded in the code and the evidence from training.</p>
+<p>The layer so far, as formulas, with <em>x</em> a token's vector and every Norm an RMSNorm:</p>
+<pre><code class="language-text">u = x + Attn(Norm(x))                         pre-norm residual
+y = u + MLP(Norm(u))                          second residual
+
+RMSNorm(a) = a / RMS(a) · g                   g is learned, one weight per entry
+RMS(a)     = √((1/n) Σ_i a_i²)
+
+SwiGLU(z)  = (SiLU(z W_g) ⊙ (z W_u)) W_d      three matrices
+SiLU(t)    = t / (1 + e^−t)
+
+RoPE at position m, pair i of d numbers:
+(a, b) → (a cos mθᵢ − b sin mθᵢ,  a sin mθᵢ + b cos mθᵢ),  θᵢ = 10000^(−2i/d)
+</code></pre>
+<p>Here <em>u</em> and <em>y</em> are stream vectors, <em>n</em> is the number of numbers passed to RMSNorm, and <em>g</em> has one weight per entry. The block summarises one layer for one token; the causal mask and the many heads are still doing their work inside Attn.</p>
+<h3 id="from-one-network-to-many-experts">From one network to many experts</h3>
+<p>The feed-forward network is the natural place to add parameters without adding proportional work. A <strong>mixture of experts</strong> replaces the single network with many small feed-forward networks, called <strong>experts</strong>, and a <strong>gate</strong> that chooses a few experts for each token. The gate is a small learned matrix; it scores the experts for the token and keeps the best few. Each chosen expert runs and its output is weighted and added. Only the chosen experts do work for that token, though all of them occupy memory. Chapter 12 describes the routing and the balancing that keep the load spread.</p>
+<p>In V4.1, every one of the 40 layers has a gate with 384 routed experts plus one shared expert. A token runs 6 of the 384 routed experts, chosen by the gate, and the shared expert runs for every token; each expert has hidden width 2,304 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L52-L54"><code>config.json</code></a>; <a href="ch12.html">chapter 12</a>). The shared expert gives common knowledge a place of its own, so it need not be copied across the routed ones. For this chapter the point is structural: the feed-forward block of Figure 4.1 is still one block on the residual stream, but inside it are hundreds of SwiGLU networks and a choice. The dense network of the 2017 paper has been replaced; the rest of the layer is unchanged.</p>
+<h3 id="the-kv-cache">The KV cache</h3>
+<p>So far the chapter has followed one token's vector through one layer. With many tokens, attention adds a second use of the same keys and values. For a token at position <em>j</em>, its key <em>k_j</em> and value <em>v_j</em> in a layer depend only on that token's vector and the matrices of the layer. They do not change when later tokens arrive. Every later query that reads them gets the same lists. So the layer can compute them once and store them: the KV cache. Each later token computes only its own query, key and value, compares the query with the stored keys, and mixes the stored values. This book calls what one layer stores for one token an <strong>entry</strong>.</p>
+<p>A query is not stored: it is used once by the token that made it. For each layer that stores entries, the cache adds two lists per key-value group for every token: one key and one value. DeepSeek-V1 67B has 64 query heads in 8 key-value groups. Each group's key, and each group's value, has 128 numbers, and each number takes 2 bytes. One layer adds 8 × 128 × 2 × 2 = 4,096 bytes per token (calculated). Across all 95 layers that is 95 × 4,096 = 389,120 bytes per token (calculated). The full calculation is in <a href="#the-readers-check">the reader's check</a>.</p>
+<p>Storage grows in two directions: every new token adds a column of entries in every layer, and every layer adds a row of entries for every token. Figure 4.3's bottom panel draws this for six tokens. Reading prompt tokens in one pass fills the cache; each new answer token appends one column (<a href="ch26.html">chapter 26</a>). The work of reading also grows, because a new query is compared with every entry the layer reads, but that cost can be reduced by reading fewer entries.</p>
+<figure class="fig" id="fig-04-3"><div class="fig-plate"><img src="figures/04-3-stream-and-cache.svg" alt="Figure 4.3. Two panels. The top panel compares where normalisation goes. In the original post-norm lane, the input x passes through a sublayer, is added to x, and the sum then passes through LayerNorm: LayerNorm(x + Sublayer(x)). In the pre-norm lane, x is copied; the copy is normalised and enters the sublayer, and the sublayer's output is added to the unnormalised x: x + Sublayer(RMSNorm(x)). A note says V4.1 keeps four copies of the stream, mixes them with weights that add to one, and normalises before attention and before the expert layer. The bottom panel is a schematic cache table: six token columns and rows for layers 0, 1, 2 and 94 of DeepSeek-V1 67B's 95 layers. Each cell stands for one layer's key and value for one token; the sixth column is orange and marked as the new token whose entries are appended. A calculation beside the table says one cell is 8 groups × 128 numbers × 2 (key and value) × 2 bytes = 4,096 bytes, and all 95 layers give 95 × 4,096 = 389,120 bytes per token. A footer says the drawing is not to scale, that every layer of this baseline stores an entry for every token, and that V4.1 stores far less in four of its 40 layers." width="760" height="560" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 4.3.</span> Where the norm sits around the residual stream, and how the cache grows with layers and tokens.</figcaption></figure>
+<p>Four numbers set the size: the <strong>layers that store</strong>, the <strong>entries per token</strong>, the <strong>numbers per entry</strong> and the <strong>bytes per number</strong>. Part II takes them one at a time. In V4.1 the product is 890 bytes per token, 437 times smaller than V1 67B's 389,120 (<a href="https://arxiv.org/html/2609.19969v1#S0.F1">V4.1 report, Figure 1</a>; calculated: 389,120 ÷ 890 = 437.2). That is the destination of chapters 7 to 11.</p>
+<h3 id="what-each-later-chapter-changes">What each later chapter changes</h3>
+<p>DeepSeek-V4.1-Flash-1214 is 40 layers, each 5,120 numbers wide, with 64 attention heads of 512 numbers (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L25-L31"><code>config.json</code></a>). The baseline of this chapter would be 40 copies of the same layer, with the same two residual updates. V4.1 keeps that frame and changes what is inside each block and how much is stored. The table lists each change and the chapter that explains it. Every entry is a pointer, not a claim that the mechanism has been taught here.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Chapter</th>
+<th scope="col">What it changes in the baseline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Chapter"><a href="ch07.html">7</a></td>
+<td data-label="What it changes in the baseline">The attention entry. One 512-number entry shared by the 64 query heads replaces a key and a value for every head.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch08.html">8</a></td>
+<td data-label="What it changes in the baseline">Which entries are read. Every token keeps a 128-token window; from layer 2 on, 512 entries are chosen from a store. Merged entries and position scaling also come here.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch09.html">9</a></td>
+<td data-label="What it changes in the baseline">Which layers run. Most prompt tokens pass through the first 20 layers only; the last 128 prompt tokens and every written token pass through all 40.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch10.html">10</a></td>
+<td data-label="What it changes in the baseline">Which layers store. Four of the 40 keep a long-range store; the other long-range layers search an earlier store or reuse a choice already made.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch11.html">11</a></td>
+<td data-label="What it changes in the baseline">The number format of stored entries: FP8 for the windows and FP4 for the long-range store, with shared scales.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch12.html">12</a></td>
+<td data-label="What it changes in the baseline">The feed-forward block: 384 routed experts and 1 shared, with 6 plus 1 run for each token.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch13.html">13</a></td>
+<td data-label="What it changes in the baseline">The residual stream: four copies of 5,120 numbers, mixed by weights that add to one.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch14.html">14</a></td>
+<td data-label="What it changes in the baseline">Extra inputs: looked-up Engram rows, added before layers 1 and 14.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch15.html">15</a></td>
+<td data-label="What it changes in the baseline">Extra inputs: a vision encoder supplies image tokens alongside the text tokens.</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch16.html">16</a></td>
+<td data-label="What it changes in the baseline">Everything counted: 763,205,315,794 released parameters and 510,286,023,000 bytes of weights.</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>V4.1 values: in the code (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L25-L54"><code>config.json</code></a>) and the V4.1 report (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>); each change is described in the chapter named. The parameter total and weight bytes are calculated in <a href="ch16.html">chapter 16</a>.</em></p>
+<p>Read in order, the table is the outline of Part II and the technical core of Part III. <a href="ch07.html">Chapter 7</a> takes the first row, and the reader's check of this chapter is its starting point; <a href="ch16.html">chapter 16</a> adds the parts back up. A reader who has followed the layer in Figure 4.1 can follow any of them: each changes one part while keeping the residual stream, the two sublayers and the causal rule.</p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Rebuild the KV cache of DeepSeek-V1 67B, in bytes per token. You need:</p>
+<ul>
+<li>95 layers, each with a key and a value for every token and every key-value group (<a href="https://arxiv.org/html/2401.02954#S2.T2">V1 report, Table 2</a>).</li>
+<li>64 query heads in 8 key-value groups, so each group stores one shared key and one shared value per token (<a href="https://arxiv.org/html/2401.02954#S2.T2">Table 2</a>; <a href="https://arxiv.org/html/2401.02954#S2.SS2">§2.2</a>).</li>
+<li>A head width of 128 numbers: the model is 8,192 numbers wide and has 64 heads, and 8,192 ÷ 64 = 128.</li>
+<li>Each stored number takes 2 bytes, as in BF16.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Working</th>
+<th scope="col">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">One key or value, one group</td>
+<td data-label="Working">128 × 2</td>
+<td data-label="Bytes">256</td>
+</tr>
+<tr>
+<td data-label="Part">One group, key and value</td>
+<td data-label="Working">256 × 2</td>
+<td data-label="Bytes">512</td>
+</tr>
+<tr>
+<td data-label="Part">One layer, 8 groups</td>
+<td data-label="Working">8 × 512</td>
+<td data-label="Bytes">4,096</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>All 95 layers</strong></td>
+<td data-label="Working"><strong>95 × 4,096</strong></td>
+<td data-label="Bytes"><strong>389,120</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Layout: V1 report, §2.2 and Table 2. Byte count: calculated.</em></p>
+<p>The whole product is 95 × 8 × 128 × 2 × 2 = 389,120 bytes per token (calculated). <a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 of the V4.1 report</a> gives the same number for DeepSeek-V1 67B, and <a href="ch07.html">chapter 7</a> rebuilds it from the same facts. The match is exact. One layer stores 4,096 bytes for each token; 95 layers multiply that by 95. At the model's 4,096-token context length (<a href="https://arxiv.org/html/2401.02954#S2.T2">V1 report, Table 2</a>), a full session's cache is 389,120 × 4,096 = 1,593,835,520 bytes, about 1.59 GB (calculated).</p>
+<p><strong>A second check.</strong> RoPE should leave the length of a pair unchanged, and a common rotation should leave a dot product unchanged. Take a query pair <em>q</em> = (1, 2) and a key pair <em>k</em> = (2, 1), and an illustrative rotation with cos = 3/5 and sin = 4/5. Rotating <em>q</em> gives ((1 × 3/5) − (2 × 4/5), (1 × 4/5) + (2 × 3/5)) = (−1, 2). Its squared length is 1² + 2² = 5 before and (−1)² + 2² = 5 after. The pair <em>k</em>, rotated by the same angle, becomes (2/5, 11/5); its dot product with the rotated query is (−1) × (2/5) + 2 × (11/5) = 4, the same as (1, 2) · (2, 1) = 4. Rotate both pairs alike and nothing changes; tokens at different positions keep only the difference of their angles.</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-this-chapter-leaves-out">
+<h2 id="what-this-chapter-leaves-out">What this chapter leaves out</h2>
+<ul>
+<li><strong>The whole of V4.1.</strong> The chapter defines a baseline: multi-head attention, a dense feed-forward network, one residual vector per token, RoPE, RMSNorm and 2-byte keys and values. V4.1 replaces or extends each of these. The table at the end of How it works names each replacement and the chapter that explains it; none of the later mechanisms is derived here.</li>
+<li><strong>Training and the backward pass.</strong> The chapter follows numbers forward through a layer. How gradients are computed, how the model is spread across many GPUs and how these operations are fused into kernels are left to <a href="ch18.html">chapter 18</a>, <a href="ch19.html">chapter 19</a> and <a href="ch20.html">chapter 20</a>. No gradient is derived.</li>
+<li><strong>Exact arithmetic.</strong> The attention and rotation examples use rounded numbers and leave out dropout, bias and low-precision rounding. Real V4.1 layers run parts of their arithmetic in FP8 and FP4 (<a href="ch11.html">chapter 11</a>); the examples are illustrative and their rows are exact only at full precision.</li>
+<li><strong>The encoder-decoder and the 2017 choices.</strong> The 2017 paper had an encoder and a decoder, joined by attention from the decoder to the encoder. This book's language models are decoder-only. The other half and the original sinusoidal position encodings appear here only where they explain an idea.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>The baseline cache is a real cost: 389,120 bytes for each token, and 1.59 GB for one 4,096-token session (calculated). Before Part II shrinks it, <a href="ch05.html">chapter 5</a> follows the numbers into the hardware: what a GPU can calculate, what memory it can reach and how long moving bytes takes. That grounding makes the cache's cost concrete.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.4.1, §4.2.1, Figure 1</td>
+<td data-label="Used for">V4.1 widths, heads and layers; the 890-byte cache; four copies of the stream</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214 repository</a></td>
+<td data-label="Used for"><code>config.json</code> settings; <code>RMSNorm</code>, <code>Block</code> and <code>Expert</code> in <code>inference/model.py</code></td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2401.02954">DeepSeek-V1 report</a>, §2.2, Table 2</td>
+<td data-label="Used for">67B layers, heads, key-value groups, width and context length; pre-norm, RMSNorm, SwiGLU and RoPE</td>
+<td data-label="Key"><code>deepseek2024llm</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a>, §3.1 to §3.3, §3.5, Table 3</td>
+<td data-label="Used for">Scaled dot-product attention, multi-head attention, causal mask, feed-forward network, residual stream, positional encodings</td>
+<td data-label="Key"><code>vaswani2017attention</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2002.05202">GLU Variants Improve Transformer</a>, §2, §3, Table 1</td>
+<td data-label="Used for">SwiGLU formula, its parameter count and the perplexity comparison</td>
+<td data-label="Key"><code>shazeer2020glu</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/1910.07467">Root Mean Square Layer Normalization</a>, §4</td>
+<td data-label="Used for">RMSNorm formula, its argument and its measured speed</td>
+<td data-label="Key"><code>zhang2019rmsnorm</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2104.09864">RoFormer: Enhanced Transformer with Rotary Position Embedding</a>, §3.2, §3.3</td>
+<td data-label="Used for">RoPE rotation, the relative-position identity and norm preservation</td>
+<td data-label="Key"><code>su2021rope</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch03.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 3 · Predicting the next token</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch05.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 5 · The machine</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

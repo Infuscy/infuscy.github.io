@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 7 · Smaller entries: from multi-query attention to MLA — How DeepSeek Works</title>
+<meta name="description" content="As a model reads, it stores a record of every token, and in a long session that record can outgrow the GPU it runs on. This chapter is about the size of…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch07.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 7 · Smaller entries: from multi-query attention to MLA — How DeepSeek Works">
+<meta property="og:description" content="As a model reads, it stores a record of every token, and in a long session that record can outgrow the GPU it runs on. This chapter is about the size of…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch07.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 7 · Smaller entries: from multi-query attention to MLA — How DeepSeek Works">
+<meta name="twitter:description" content="As a model reads, it stores a record of every token, and in a long session that record can outgrow the GPU it runs on. This chapter is about the size of…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch06.html">
+<link rel="next" href="ch08.html">
+</head>
+<body class="page-chapter" data-part="memory">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 7</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-memory">Part II · A smaller memory</a></p>
+<h1>Smaller entries: from multi-query attention to MLA</h1>
+<p class="chapter-facts">3 figures · 19 min read</p>
+</header>
+<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede">As a model reads, it stores a record of every token, and in a long session that record can outgrow the GPU it runs on. This chapter is about the size of one entry in that record. It follows DeepSeek from 2,048 numbers per entry in DeepSeek-V1 67B to 512 in DeepSeek-V4.1-Flash-1214, and shows what each step saves and what it costs.</p>
+<p><strong>New to this?</strong> Read from the top. The chapter uses queries, keys and values from <a href="ch04.html">chapter 4</a> and number formats from <a href="ch05.html">chapter 5</a>, and recalls each one where it's first needed.</p>
+<p><strong>Already know MLA?</strong> Start at <a href="#the-blueprint-page">the blueprint page</a>. It flags a step that V4's report describes and V4.1's code leaves out.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>An agent is fixing a bug. It has opened source files, run the tests and read the logs, and its session now holds 100,000 tokens, about the length of a short novel. To write its next word, the model has to take all of that into account.</p>
+<p>It doesn't read the session again for every word. When a token first arrives, each layer of the network works out two lists of numbers for it:</p>
+<ul>
+<li>a <strong>key</strong>, which later tokens compare themselves with to decide how much this token matters to them</li>
+<li>a <strong>value</strong>, which is what they take from this token if it does</li>
+</ul>
+<p>Each new token brings a third list, its <strong>query</strong>, and compares it with the keys of the tokens before it. A token's key and value never change once they've been worked out, so the model stores them and looks them up. That store is the <strong>KV cache</strong>: K for keys, V for values. In this book, what one layer stores for one token is called an <strong>entry</strong>.</p>
+<p>Entries add up. DeepSeek-V1 67B, where this story starts, stores 389,120 bytes for each token, counted over all 95 of its layers. At that rate the agent's session takes 38.9 GB. An H100, a common data-centre GPU, has <a href="https://jax-ml.github.io/scaling-book/gpus/#summary-of-gpu-specs">80 GB of memory</a>. Two such sessions would nearly fill it, with the model itself still to load.</p>
+<p>Later DeepSeek models need far less:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Model</th>
+<th scope="col">Cache per token</th>
+<th scope="col">100,000 tokens</th>
+<th scope="col">1,048,576 tokens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Model">DeepSeek-V1 67B, 2023</td>
+<td data-label="Cache per token">389,120 bytes</td>
+<td data-label="100,000 tokens">38.9 GB</td>
+<td data-label="1,048,576 tokens">408 GB</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V3.2, 2025</td>
+<td data-label="Cache per token">48,068 bytes</td>
+<td data-label="100,000 tokens">4.8 GB</td>
+<td data-label="1,048,576 tokens">50.4 GB</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V4-Flash, April 2026</td>
+<td data-label="Cache per token">3,514 bytes</td>
+<td data-label="100,000 tokens">351 MB</td>
+<td data-label="1,048,576 tokens">3.7 GB</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V4.1-Flash, September 2026</td>
+<td data-label="Cache per token">890 bytes</td>
+<td data-label="100,000 tokens">89 MB</td>
+<td data-label="1,048,576 tokens">933 MB</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>The bytes per token are reported, in <a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 of the V4.1 report</a>. The totals are calculated. Some of them show what a layout would need, not a session anyone could run: V1 stopped at 4,096 tokens, and of these four only V4 and V4.1 accept a million.</em></p>
+<p>On V4.1-Flash the agent's session fits in 89 MB. This chapter and the four after it explain how.</p>
+<h3 id="why-storage-now-matters-more-than-calculation">Why storage now matters more than calculation</h3>
+<p>Holding the cache in GPU memory is only the first cost. Caches are also saved to ordinary memory and SSDs, so that the next request in a session doesn't have to read everything again, and they are moved between machines. The V4.1 report counts all of these as limits on what a system can serve: GPU memory for the caches in use, SSDs and ordinary memory for the saved ones, and the links between them for moving caches around (<a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>).</p>
+<p>Calculation used to be the bigger worry, because every new token was compared with every earlier one. Sparse attention, the subject of <a href="ch08.html">chapter 8</a>, removed most of those comparisons. The storage stayed.</p>
+<h3 id="four-numbers-to-multiply">Four numbers to multiply</h3>
+<p>The cache needed for each token of a session is a product of four numbers:</p>
+<blockquote>
+<p><strong>layers that store</strong> × <strong>entries per token</strong> × <strong>numbers per entry</strong> × <strong>bytes per number</strong></p>
+</blockquote>
+<p>For V1 67B that's 95 × 1 × 2,048 × 2 = 389,120 bytes.</p>
+<p>Because the four multiply, so do the savings: halve any two, and the cache shrinks to a quarter. The V4.1 report names the first three as the directions open to a designer (<a href="https://arxiv.org/html/2609.19969v1#S2.SS3">§2.3</a>) and deals with number formats separately (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">§2.4.4</a>). Part II takes them one at a time:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">V1 67B</th>
+<th scope="col">V4.1-Flash</th>
+<th scope="col">Covered in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Numbers per entry</td>
+<td data-label="V1 67B">2,048</td>
+<td data-label="V4.1-Flash">512</td>
+<td data-label="Covered in">This chapter</td>
+</tr>
+<tr>
+<td data-label="">Entries per token</td>
+<td data-label="V1 67B">1</td>
+<td data-label="V4.1-Flash">0.625 on average: 0.5 in three storing layers, 1 in the fourth</td>
+<td data-label="Covered in">Chapter <a href="ch08.html">8</a></td>
+</tr>
+<tr>
+<td data-label="">Layers that store</td>
+<td data-label="V1 67B">All 95</td>
+<td data-label="V4.1-Flash">4 of 40</td>
+<td data-label="Covered in">Chapters <a href="ch09.html">9</a> and <a href="ch10.html">10</a></td>
+</tr>
+<tr>
+<td data-label="">Bytes per number</td>
+<td data-label="V1 67B">2</td>
+<td data-label="V4.1-Flash">Just over ½</td>
+<td data-label="Covered in">Chapter <a href="ch11.html">11</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>V4.1's four numbers give 720 bytes. The other 170 of its 890 are a small search key stored with each entry (chapter 8). All 40 of its layers also keep the last 128 tokens in full. That takes a fixed 2.7 MB, however long the session gets, so it isn't part of the 890.</em></p>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>Figure 7.1 shows the whole route. One square stands for 64 numbers, and each group of squares is one entry: everything that one layer stores for one token.</p>
+<figure class="fig" id="fig-07-1"><div class="fig-plate"><img src="figures/07-1-entry-sizes.svg" alt="Figure 7.1. One entry under five designs, drawn to scale with one square for every 64 numbers. A key and value per head: 256 squares. Shared in 8 groups, as in DeepSeek-V1 67B: 32 squares. Shared by all heads: 4 squares. MLA, as in DeepSeek-V2, V3 and V3.2: 9 squares, one of them a separate position key. One entry for both jobs, as in DeepSeek-V4 and V4.1: 8 squares, with position inside the last one." width="760" height="398" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 7.1.</span> One entry under each design, to scale.</figcaption></figure>
+<h3 id="a-key-and-a-value-for-every-head">A key and a value for every head</h3>
+<p>Attention is divided into <strong>heads</strong> that work side by side. Each has its own queries, keys and values, so each can learn to look for something different. V1 67B has 64 heads, and each of its queries, keys and values is 128 numbers long.</p>
+<p>In the plainest design, <strong>multi-head attention</strong>, every head stores its own key and value. One entry is then 64 heads × 2 lists × 128 numbers = 16,384 numbers, the large block in Figure 7.1. In BF16, a format that uses 2 bytes per number, that's 32,768 bytes per token in every layer.</p>
+<h3 id="sharing-keys-and-values">Sharing keys and values</h3>
+<p>V1 67B doesn't store that much, because its heads share. Noam Shazeer proposed the extreme version of this in 2019: keep all the queries, but let every head use the same key and the same value (<a href="https://arxiv.org/html/1911.02150v1#S3">§3</a>). This is <strong>multi-query attention</strong>. The heads still ask different questions, but they all read the same notes. An entry drops to 256 numbers, 64 times smaller.</p>
+<p>The cost is quality. Shazeer's own tests showed a slight loss. DeepSeek found a larger one when it trained three models of about 7 billion parameters. They were alike except for this choice and the number of layers, which was adjusted to keep their sizes equal (<a href="https://arxiv.org/html/2405.04434v5#A4.SS1">V2 report, Appendix D.1</a>):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Test, % correct</th>
+<th scope="col">One key and value for all heads</th>
+<th scope="col">One for each of 8 groups</th>
+<th scope="col">One for every head</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Test, % correct">BBH</td>
+<td data-label="One key and value for all heads">33.2</td>
+<td data-label="One for each of 8 groups">35.6</td>
+<td data-label="One for every head">37.0</td>
+</tr>
+<tr>
+<td data-label="Test, % correct">MMLU</td>
+<td data-label="One key and value for all heads">37.9</td>
+<td data-label="One for each of 8 groups">41.2</td>
+<td data-label="One for every head">45.2</td>
+</tr>
+<tr>
+<td data-label="Test, % correct">C-Eval</td>
+<td data-label="One key and value for all heads">30.0</td>
+<td data-label="One for each of 8 groups">37.7</td>
+<td data-label="One for every head">42.9</td>
+</tr>
+<tr>
+<td data-label="Test, % correct">CMMLU</td>
+<td data-label="One key and value for all heads">34.6</td>
+<td data-label="One for each of 8 groups">38.4</td>
+<td data-label="One for every head">43.5</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Four sets of test questions. <a href="ch29.html">Chapter 29</a> covers what such scores can and can't show.</em></p>
+<p>The middle column is <strong>grouped-query attention</strong>, a compromise published in 2023 (<a href="https://arxiv.org/html/2305.13245v3#S2.SS2">§2.2</a>). The heads are split into groups, and each group shares one key and one value. Its authors found quality close to the full design. In DeepSeek's test it lands about halfway.</p>
+<p>V1 67B uses 8 groups of 8 heads, so its entry is 8 groups × 2 lists × 128 numbers = 2,048 numbers. That's the 2,048 in the formula above and the second row of Figure 7.1.</p>
+<p>Sharing is a straight trade. The fewer keys and values a model keeps, the smaller its cache and the weaker its results.</p>
+<h3 id="storing-a-summary-instead">Storing a summary instead</h3>
+<p>DeepSeek-V2 found a way around that trade in 2024, with <strong>Multi-head Latent Attention</strong>, or MLA.</p>
+<p>Start with how much a key and a value can say. V2 has 128 heads, so a full set of keys and values for one token is 32,768 numbers in each layer. But every one of them is calculated from the same 5,120 numbers: the token's vector, the list that stands for the token as it enters the layer. The matrices that do this are the same for every token. (A matrix is a grid of learned numbers that turns one list into another.) So the 32,768 numbers can't say anything about the token that wasn't already in the 5,120. Storing the vector itself, and working out keys and values from it when they're needed, would already be 6.4 times smaller.</p>
+<p>MLA goes further. It squeezes the 5,120 numbers to 512 and stores only those (<a href="https://arxiv.org/html/2405.04434v5#S2.SS1.SSS2">V2 report, §2.1.2</a>). Three matrices do the work:</p>
+<ol>
+<li><strong>Squeeze.</strong> The token's vector, 5,120 numbers, becomes the entry, 512 numbers. Only this is stored.</li>
+<li><strong>Expand to keys.</strong> The entry becomes a key of 128 numbers for each of the 128 heads.</li>
+<li><strong>Expand to values.</strong> The entry becomes a value of 128 numbers for each head.</li>
+</ol>
+<p>The matrices are learned along with the rest of the model, so training decides what the 512 numbers keep. The paper calls the squeezed list a <em>latent</em> vector, which is where the name comes from.</p>
+<p>The difference from multi-query attention is that each head still gets a key and a value of its own. They just have to come from the same 512 numbers.</p>
+<h3 id="leaving-it-packed">Leaving it packed</h3>
+<p>An entry stored this way is small, but it has to be expanded before it can be used. For each new token, that would mean expanding the entries of all 100,000 tokens before it, in every layer. For the keys of one head in one layer, that's 512 × 128 = 65,536 multiplications per entry, or 6.6 billion to get through the session once. The next token would need all of it again.</p>
+<p>Changing the order of the multiplications avoids all of it. A small example shows how. Say an entry holds 2 numbers, (2, 1), and a matrix with the rows (1, 0), (3, 1) and (0, 2) expands it to a key of 3 numbers. The new token's query is (1, 1, 2). To compare two lists, multiply them number by number and add up the results. This is called a dot product, and the total is the score.</p>
+<figure class="fig" id="fig-07-2"><div class="fig-plate"><img src="figures/07-2-two-routes.svg" alt="Figure 7.2. Two routes to the same score. Route 1 expands the entry (2, 1) into the key (2, 7, 2) and compares it with the query (1, 1, 2), giving 13. This has to be repeated for every stored entry. Route 2 folds the matrix into the query, giving (4, 5), and compares that with the entry (2, 1), also giving 13. The folding is done once for each new token." width="760" height="388" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 7.2.</span> Two routes to the same score.</figcaption></figure>
+<ul>
+<li><strong>Route 1: expand the entry.</strong> Each row of the matrix is compared with the entry, which gives the key (2, 7, 2). Comparing that with the query gives 1×2 + 1×7 + 2×2 = 13.</li>
+<li><strong>Route 2: fold the matrix into the query.</strong> The query is compared with each column of the matrix, which gives (4, 5). Comparing that with the entry as it was stored gives 4×2 + 5×1 = 13.</li>
+</ul>
+<p>The two always agree, because in a chain of matrix multiplications it doesn't matter which neighbouring pair is done first. What differs is the work. Route 1 expands every stored entry again for each new token. Route 2 folds once per new token, then uses the entries exactly as they're stored.</p>
+<p>Values get the same treatment at the other end. Instead of adding up expanded values, each head adds up the entries themselves and expands the total once.</p>
+<p>Route 2 isn't free. Each comparison now covers 512 numbers rather than 128, four times as many. So the better route depends on the job. A model that writes one token at a time is far better off folding. A model that reads a whole prompt at once can expand each entry a single time and use it for every token that follows, so there route 1 does less work. DeepSeek-V3.1-Terminus switched between them: route 1 for training and for reading prompts, route 2 for writing (<a href="https://arxiv.org/html/2512.02556v1#A1">V3.2 report, Appendix A</a>).</p>
+<p>Route 2 also shows what MLA comes down to. Every head compares its query with the same 512 numbers and collects the same 512 numbers. That's multi-query attention again, with one wider entry for all the heads to share. DeepSeek calls it the multi-query mode of MLA.</p>
+<p>This time quality held up. DeepSeek trained two pairs of models, of about 16 and 250 billion parameters. In each pair, one model used MLA and the other had a separate key and value for every head. MLA scored higher in 7 of the 8 comparisons, and in the larger pair it did so with 4% of the cache (<a href="https://arxiv.org/html/2405.04434v5#A4.SS2">V2 report, Appendix D.2</a>).</p>
+<h3 id="where-position-goes">Where position goes</h3>
+<p>One part of the key can't be folded. <a href="ch04.html">Chapter 4</a> introduced rotary position embedding, or <strong>RoPE</strong>: before a query meets a key, pairs of numbers in both are rotated by an angle that depends on the token's position, so that the comparison reflects how far apart the two tokens are. The rotation applies to the finished key, so it comes after the expansion, and it's different for every stored token. Folding it into the query would give a different query for each entry, and the saving would be gone.</p>
+<p>So MLA handles position separately (<a href="https://arxiv.org/html/2405.04434v5#S2.SS1.SSS3">V2 report, §2.1.3</a>). Each token gets a second, small key of 64 numbers, calculated straight from its vector, rotated once and stored that way. All the heads share it. Each head then makes two comparisons, one with the entry and one with the position key, and adds the two scores.</p>
+<p>That brings an MLA entry to 512 + 64 = 576 numbers, the fourth row of Figure 7.1. V3 uses the same layout, which gives a first published number to rebuild: 61 layers × 576 numbers × 2 bytes = 70,272 bytes per token. DeepSeek's paper on V3's hardware lists <a href="https://arxiv.org/html/2505.09343v2#S2.T1">70.272 KB</a>.</p>
+<h3 id="one-entry-for-both-jobs">One entry for both jobs</h3>
+<p>DeepSeek-V4 makes route 2 the design itself. If a folded query can work directly with the entry, the matrices that expand entries into keys and values can be left out from the start. In V4, each head's query is 512 numbers long, the same as the entry, and is compared with the entry as it is. What the head collects is a mixture of those same entries. One list of 512 numbers is both key and value, for every head (<a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS1">V4 report, §2.3.1</a>).</p>
+<p>Seeing this as MLA with the expansion taken out is this book's reading. The V4 report calls it multi-query attention with a shared key and value, and never mentions MLA. But <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L437">V4-Flash's code</a> describes the layer as Multi-head Latent Attention, and the V4.1 report calls the 512 numbers a latent (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">§2.4.4</a>).</p>
+<p>Position now fits inside the entry. With no matrix between the query and the entry, the entry itself can be rotated, so the separate position key isn't needed any more. V4 rotates the last 64 of the 512 numbers before storing them and leaves the other 448 alone (<a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS3">V4 report, §2.3.3</a>). That's the last row of Figure 7.1.</p>
+<p>This has a side effect. Since the entry is also the value, whatever a head collects includes numbers that were rotated to match the position of the token they came from. V4 corrects for this afterwards, by rotating the last 64 numbers of each head's result backwards by the position of the token that is asking. An entry stored at position 90 and read from position 100 ends up rotated by −10. Only the distance is left, which is what RoPE is there to provide.</p>
+<h3 id="what-the-small-entry-costs">What the small entry costs</h3>
+<p>The price is paid in the parts that aren't stored. With 64 heads of 512 numbers, the queries for one token come to 32,768 numbers, and the results that the heads bring back come to another 32,768. Each is 6.4 times as wide as the token's own vector, which is 5,120 numbers in V4.1. Converting between the two with a single matrix would take 168 million weights in each direction, in every layer.</p>
+<p>V4 and V4.1 bring that down in two ways. The figures here are V4.1's:</p>
+<ul>
+<li><strong>Queries go through a narrow middle.</strong> The token's vector is squeezed to 1,280 numbers, and those are expanded to the full 32,768. That takes 48 million weights, 29% of the single matrix. MLA has done this since V2, where the aim was to save memory during training.</li>
+<li><strong>Results are projected in groups.</strong> The 64 heads form 8 groups of 8. Each group has its own matrix, which squeezes the group's 4,096 numbers to 1,024. The 8 × 1,024 = 8,192 numbers are then combined into 5,120. That takes 75 million weights, 45% of the single matrix. Without the groups, the first of these two steps would need 268 million on its own.</li>
+</ul>
+<p>Figure 7.3 puts the whole step together, with every width to scale. The entries in view are the stored ones that this token is allowed to look at, which <a href="ch08.html">chapter 8</a> covers. Everything in grey is gone once the token has been processed. All that stays is the thin green strip on the right.</p>
+<figure class="fig" id="fig-07-3"><div class="fig-plate"><img src="figures/07-3-attention-step.svg" alt="Figure 7.3. V4.1's attention step for one token, with widths to scale. The token's vector, 5,120 numbers, is squeezed to 1,280 and expanded to 64 queries of 512, or 32,768 numbers. Separately, the same vector becomes one entry of 512 numbers, which is stored. The queries are compared with the stored entries, and the heads bring back 64 results of 512, again 32,768 numbers. These are squeezed in 8 groups to 8,192 numbers and combined into 5,120." width="760" height="486" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 7.3.</span> V4.1's attention step for one token, to scale.</figcaption></figure>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers one attention layer of DeepSeek-V4.1-Flash-1214. All 40 layers have these shapes, and so do the 3 blocks of its drafting module (<a href="ch28.html">chapter 28</a>).</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>hidden_size</code></td>
+<td data-label="Value">5,120</td>
+<td data-label="What it sets">Numbers in a token's vector</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>num_attention_heads</code></td>
+<td data-label="Value">64</td>
+<td data-label="What it sets">Query heads</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>num_key_value_heads</code></td>
+<td data-label="Value">1</td>
+<td data-label="What it sets">One entry, shared by all the heads</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>head_dim</code></td>
+<td data-label="Value">512</td>
+<td data-label="What it sets">Numbers in the entry, and in each head's query and result</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>qk_rope_head_dim</code></td>
+<td data-label="Value">64</td>
+<td data-label="What it sets">How many of the 512 carry position (<a href="ch08.html">chapter 8</a>)</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>q_lora_rank</code></td>
+<td data-label="Value">1,280</td>
+<td data-label="What it sets">Narrow middle for the queries</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>o_groups</code></td>
+<td data-label="Value">8</td>
+<td data-label="What it sets">Groups of heads in the output</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>o_lora_rank</code></td>
+<td data-label="Value">1,024</td>
+<td data-label="What it sets">Numbers per group after the squeeze</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>The reported values are in <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">V4.1 §4.2.1</a>. Don't work out the head width by dividing the hidden size by the number of heads, as is often done. That gives 80 here.</p>
+<h3 id="weights">Weights</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Weight</th>
+<th scope="col">From and to</th>
+<th scope="col">Numbers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Weight"><code>wq_a</code></td>
+<td data-label="From and to">5,120 → 1,280</td>
+<td data-label="Numbers">6,553,600</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>q_norm</code></td>
+<td data-label="From and to">1,280</td>
+<td data-label="Numbers">1,280</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>wq_b</code></td>
+<td data-label="From and to">1,280 → 64 × 512</td>
+<td data-label="Numbers">41,943,040</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>wkv</code></td>
+<td data-label="From and to">5,120 → 512</td>
+<td data-label="Numbers">2,621,440</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>kv_norm</code></td>
+<td data-label="From and to">512</td>
+<td data-label="Numbers">512</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>attn_sink</code></td>
+<td data-label="From and to">One per head (<a href="ch08.html">chapter 8</a>)</td>
+<td data-label="Numbers">64</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>wo_a</code></td>
+<td data-label="From and to">8 × (4,096 → 1,024)</td>
+<td data-label="Numbers">33,554,432</td>
+</tr>
+<tr>
+<td data-label="Weight"><code>wo_b</code></td>
+<td data-label="From and to">8,192 → 5,120</td>
+<td data-label="Numbers">41,943,040</td>
+</tr>
+<tr>
+<td data-label="Weight"><strong>Total per layer</strong></td>
+<td data-label="From and to"></td>
+<td data-label="Numbers"><strong>126,617,408</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Names and shapes: in the code. Counts: calculated.</em></p>
+<p>None of the matrices has a bias. <code>wkv</code>, the one that makes the entry, holds only 2% of the weights. The 4 layers that build a long-range store have a second matrix of the same shape, <code>compressor.wkv</code>, for the entries that go into it (chapters <a href="ch08.html">8</a> to <a href="ch10.html">10</a>).</p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> in the code, from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L766"><code>Attention.forward</code></a> in <code>inference/model.py</code>. The steps are for one token at position <em>t</em>. They start from its vector <em>x</em>, 5,120 numbers, already normalised. RMSNorm, RoPE and softmax are explained in <a href="ch04.html">chapter 4</a>.</p>
+<ol>
+<li><strong>Squeeze the query.</strong> Multiply <em>x</em> by <code>wq_a</code> to get 1,280 numbers, then apply RMSNorm (<code>q_norm</code>). The indexer in chapter 8 starts from the same 1,280 numbers.</li>
+<li><strong>Expand it.</strong> Multiply by <code>wq_b</code> to get 64 queries of 512.</li>
+<li><strong>Rotate the queries.</strong> Apply RoPE for position <em>t</em> to the last 64 numbers of each.</li>
+<li><strong>Make the entry.</strong> Multiply <em>x</em> by <code>wkv</code> to get 512 numbers, apply RMSNorm (<code>kv_norm</code>), then RoPE for position <em>t</em> to the last 64.</li>
+<li><strong>Round and store it.</strong> The entry goes into the layer's own window, which holds the last 128 tokens. Four of the layers also make entries for the long-range store, with <code>compressor.wkv</code> and a normalisation of its own (chapters 8 to 10). The formats are in <a href="ch11.html">chapter 11</a>.</li>
+<li><strong>Compare.</strong> For each head, take the dot product of its query with every entry in view, and divide by √512.</li>
+<li><strong>Turn scores into weights.</strong> Apply softmax over each head's scores, with that head's <code>attn_sink</code> as one extra score.</li>
+<li><strong>Collect.</strong> Each head adds up the entries in view, using its own weights. The result is 64 lists of 512.</li>
+<li><strong>Rotate back.</strong> Undo the rotation for position <em>t</em> on the last 64 numbers of each result.</li>
+<li><strong>Project.</strong> Multiply each group of 8 heads, 4,096 numbers, by its own part of <code>wo_a</code> to get 1,024. Join the 8 groups and multiply by <code>wo_b</code> to get 5,120.</li>
+</ol>
+<p>The same steps as formulas, where <code>rot(t, v)</code> rotates the last 64 numbers of <code>v</code> for position <code>t</code>:</p>
+<pre><code class="language-text">u    = RMSNorm(x · Wq_a)                           1,280
+q_h  = rot(t, (u · Wq_b)_h)                        64 × 512
+e_t  = round(rot(t, RMSNorm(x · Wkv)))             512, stored
+
+s_hj = q_h · e_j / √512                            for every entry j in view
+a_hj = exp(s_hj) / (exp(sink_h) + Σ_k exp(s_hk))
+
+o_h  = rot(−t, Σ_j a_hj · e_j)                     64 × 512
+p_g  = [o_h for the 8 heads in group g] · Wo_a,g   8 × 1,024
+y    = [p_1 … p_8] · Wo_b                          5,120
+</code></pre>
+<p>The code also rounds the numbers going into each of the five matrices to FP8. The steps leave that out, because it changes the calculation and not the cache. Chapter 11 covers it.</p>
+<h3 id="what-is-stored">What is stored</h3>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 6" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Design</th>
+<th scope="col">Used in</th>
+<th scope="col">Numbers per entry</th>
+<th scope="col">Bytes per entry</th>
+<th scope="col">Working</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Design">A key and value per head</td>
+<td data-label="Used in">For comparison</td>
+<td data-label="Numbers per entry">16,384</td>
+<td data-label="Bytes per entry">32,768</td>
+<td data-label="Working">64 × 2 × 128, at 2 bytes</td>
+</tr>
+<tr>
+<td data-label="Design">Shared in 8 groups</td>
+<td data-label="Used in">V1 67B</td>
+<td data-label="Numbers per entry">2,048</td>
+<td data-label="Bytes per entry">4,096</td>
+<td data-label="Working">8 × 2 × 128, at 2 bytes</td>
+</tr>
+<tr>
+<td data-label="Design">Shared by all heads</td>
+<td data-label="Used in">For comparison</td>
+<td data-label="Numbers per entry">256</td>
+<td data-label="Bytes per entry">512</td>
+<td data-label="Working">2 × 128, at 2 bytes</td>
+</tr>
+<tr>
+<td data-label="Design">MLA</td>
+<td data-label="Used in">V3</td>
+<td data-label="Numbers per entry">576</td>
+<td data-label="Bytes per entry">1,152</td>
+<td data-label="Working">512 + 64, at 2 bytes</td>
+</tr>
+<tr>
+<td data-label="Design">MLA, mostly FP8</td>
+<td data-label="Used in">V3.2</td>
+<td data-label="Numbers per entry">576</td>
+<td data-label="Bytes per entry">656</td>
+<td data-label="Working">512 + 16 for scales, then 64 at 2 bytes</td>
+</tr>
+<tr>
+<td data-label="Design">One entry, mostly FP8</td>
+<td data-label="Used in">V4-Flash</td>
+<td data-label="Numbers per entry">512</td>
+<td data-label="Bytes per entry">583</td>
+<td data-label="Working">448 + 7 for scales, then 64 at 2 bytes</td>
+</tr>
+<tr>
+<td data-label="Design">One entry, FP4</td>
+<td data-label="Used in">V4.1-Flash, long-range store</td>
+<td data-label="Numbers per entry">512</td>
+<td data-label="Bytes per entry">288</td>
+<td data-label="Working">256 + 32 for scales</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Layouts: in the code, except V3's, which is reported. Bytes: calculated. The indexers of the last three models keep a small key of their own next to these entries, of 132, 68 and 68 bytes (chapter 8). The entries in V4.1's short windows are in FP8 and take 528 bytes.</em></p>
+<p>FP8 uses 1 byte per number and FP4 half a byte. Both need scales, small multipliers shared by a run of numbers that bring them back to their real size (chapter 11).</p>
+<h3 id="changed-since-v4">Changed since V4</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">V4-Flash</th>
+<th scope="col">V4.1-Flash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Numbers in a token's vector</td>
+<td data-label="V4-Flash">4,096</td>
+<td data-label="V4.1-Flash">5,120</td>
+</tr>
+<tr>
+<td data-label="">Narrow middle for the queries</td>
+<td data-label="V4-Flash">1,024</td>
+<td data-label="V4.1-Flash">1,280</td>
+</tr>
+<tr>
+<td data-label="">Heads, entry size and output groups</td>
+<td data-label="V4-Flash">64, 512 and 8 × 1,024</td>
+<td data-label="V4.1-Flash">The same</td>
+</tr>
+<tr>
+<td data-label="">Each head's query normalised between steps 2 and 3</td>
+<td data-label="V4-Flash">Yes</td>
+<td data-label="V4.1-Flash"><strong>No</strong></td>
+</tr>
+<tr>
+<td data-label="">The 64 position numbers in a stored entry</td>
+<td data-label="V4-Flash">Kept in BF16</td>
+<td data-label="V4.1-Flash">Rounded with the rest</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: in the code.</em></p>
+<p>The fourth row matters to anyone who works from the V4 report. It lists that normalisation as part of the design, there to keep the scores from growing out of control (<a href="https://arxiv.org/html/2606.19348v1#S2.SS3.SSS3">§2.3.3</a>). <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L498">V4-Flash's code</a> has it. The code released with V4.1 doesn't, the separate serving code <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/hugging_face/config.py#L45">switches it off</a>, and the V4.1 report doesn't mention the change.</p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Rebuild the cache of DeepSeek-V3.2, in bytes per token. It takes a calculator and four facts from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/194c67e12b1b0d6df0ef373ddcf215bc84027409/inference/model.py#L498">its released files</a>:</p>
+<ul>
+<li>The model has 61 layers, and every layer stores something for every token.</li>
+<li>The 512-number entry is in FP8, at 1 byte per number. Each run of 128 numbers shares one 4-byte scale.</li>
+<li>The 64-number position key is in BF16, at 2 bytes per number.</li>
+<li>A third, small key of 128 numbers helps to choose which tokens are worth looking at. It belongs to the indexer in chapter 8. It's also in FP8, with one 4-byte scale.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Working</th>
+<th scope="col">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Entry</td>
+<td data-label="Working">512 + 4 × 4</td>
+<td data-label="Bytes">528</td>
+</tr>
+<tr>
+<td data-label="Part">Position key</td>
+<td data-label="Working">64 × 2</td>
+<td data-label="Bytes">128</td>
+</tr>
+<tr>
+<td data-label="Part">Indexer key</td>
+<td data-label="Working">128 + 4</td>
+<td data-label="Bytes">132</td>
+</tr>
+<tr>
+<td data-label="Part">One layer</td>
+<td data-label="Working">528 + 128 + 132</td>
+<td data-label="Bytes">788</td>
+</tr>
+<tr>
+<td data-label="Part">All 61 layers</td>
+<td data-label="Working">61 × 788</td>
+<td data-label="Bytes"><strong>48,068</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1 of the V4.1 report</a> gives 48,068 bytes per token for V3.2. The exact match also supports the layout itself, which the V3.2 report doesn't spell out.</p>
+<p><strong>Where the saving came from.</strong> V3.2's cache is 8.1 times smaller than V1 67B's, but MLA isn't the only reason:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">From V1 67B to V3.2</th>
+<th scope="col">Effect on the cache</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="From V1 67B to V3.2">Numbers per entry, 2,048 to 576</td>
+<td data-label="Effect on the cache">÷ 3.56</td>
+</tr>
+<tr>
+<td data-label="From V1 67B to V3.2">Bytes per number including scales, 2 to 1.14</td>
+<td data-label="Effect on the cache">÷ 1.76</td>
+</tr>
+<tr>
+<td data-label="From V1 67B to V3.2">Layers, 95 to 61</td>
+<td data-label="Effect on the cache">÷ 1.56</td>
+</tr>
+<tr>
+<td data-label="From V1 67B to V3.2">The indexer's extra key, 656 to 788 bytes per layer</td>
+<td data-label="Effect on the cache">× 1.20</td>
+</tr>
+<tr>
+<td data-label="From V1 67B to V3.2">Together</td>
+<td data-label="Effect on the cache">÷ 8.1</td>
+</tr>
+</tbody>
+</table></div>
+<p>MLA's own share is the first row. The rest comes from FP8 and from a network with fewer layers, less the cost of the indexer.</p>
+<p><strong>A second check.</strong> The V2 report puts its cut in the cache at 93.3% compared with V1 67B (<a href="https://arxiv.org/html/2405.04434v5#S1">§1</a>), with each number stored in 6 bits on average (<a href="https://arxiv.org/html/2405.04434v5#S3.SS2.SSS3">§3.2.3</a>). V2 has 60 layers and the same 576 numbers per entry. 60 × 576 × 6 ÷ 8 = 25,920 bytes per token, against 389,120. That's a cut of 93.3%.</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>Why V4.1 stopped normalising each head's query.</strong> The report does describe another change to the queries, this one in training: the optimiser now updates each head's query weights separately (<a href="https://arxiv.org/html/2609.19969v1#S2.SS5">§2.5</a>, <a href="ch18.html">chapter 18</a>). It doesn't say whether the two are connected.</li>
+<li><strong>What the shared entry costs in quality, if anything.</strong> Neither report compares it with MLA's separate keys and values.</li>
+<li><strong>How the widths were chosen:</strong> 512 for the entry, 1,280 and 1,024 for the narrow middles.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>An entry is down to 512 numbers. But if every layer still stored one for every token, a million-token session would take 21.5 GB on V4.1, even at 1 byte per number. <a href="ch08.html">Chapter 8</a> turns to the second number in the formula, and stores fewer entries.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §1, §2.3, §2.4.4, §2.5, §4.2.1, Figure 1</td>
+<td data-label="Used for">Cache per token, the three directions, V4.1's sizes</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></td>
+<td data-label="Used for">Settings, weights, order of steps</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></td>
+<td data-label="Used for">Second implementation, used to confirm the missing normalisation</td>
+<td data-label="Key"><code>deepseek2026deepinfer</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §2.3</td>
+<td data-label="Used for">The shared entry, rotating back, grouped output</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a></td>
+<td data-label="Used for">V4's settings and code, for the comparison</td>
+<td data-label="Key"><code>deepseek2026v4flash</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2 report</a>, Appendix A</td>
+<td data-label="Used for">The two modes of MLA</td>
+<td data-label="Key"><code>deepseek2025v32</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp">V3.2-Exp repository</a></td>
+<td data-label="Used for">Cache layout for the reader's check</td>
+<td data-label="Key"><code>deepseek2025v32exp</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2505.09343">Insights into DeepSeek-V3</a>, Table 1</td>
+<td data-label="Used for">V3's cache per token</td>
+<td data-label="Key"><code>zhao2025insights</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2405.04434">DeepSeek-V2 report</a>, §1, §2.1, §3.2.3, Appendix D</td>
+<td data-label="Used for">MLA and both quality tests</td>
+<td data-label="Key"><code>deepseek2024v2</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2401.02954">DeepSeek-V1 report</a>, §2.2</td>
+<td data-label="Used for">Grouped-query attention in the 67B model</td>
+<td data-label="Key"><code>deepseek2024llm</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/1911.02150">Multi-query attention</a></td>
+<td data-label="Used for">Sharing one key and value</td>
+<td data-label="Key"><code>shazeer2019mqa</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2305.13245">Grouped-query attention</a></td>
+<td data-label="Used for">Sharing in groups</td>
+<td data-label="Key"><code>ainslie2023gqa</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a></td>
+<td data-label="Used for">GPU memory</td>
+<td data-label="Key"><code>austin2025scaling</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://kexue.fm/archives/10091">Su Jianlin on MLA</a>, in Chinese</td>
+<td data-label="Used for">Cross-check of the fold, read in <a href="https://rohin-garg.github.io/kexue-en/translations/translation_10091.html">machine translation</a></td>
+<td data-label="Key"><code>su2024mla</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch06.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 6 · Training on many machines</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch08.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 8 · Fewer entries: compressed sparse attention</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

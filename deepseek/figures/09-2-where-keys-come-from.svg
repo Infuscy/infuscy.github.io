@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 402" width="760" height="402" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 9.2. Windows and long-range stores, layer by layer, in YOCO and in V4.1-Flash</title>
+<desc id="d">Where each layer's long-range keys and values come from, in YOCO and in V4.1, both drawn with 40 layers, layer 0 at the bottom. In YOCO, layers 0 to 19 keep only a window, and layers 20 to 39 keep nothing of their own. They all read one set of keys and values made from the output of layer 19. In V4.1, every layer keeps its own window. Layers 2, 8 and 14 build stores that layers 2 to 7, 8 to 13 and 14 to 19 read. Layer 20 builds a store from the output of layer 19, and layers 20 to 39 read it.</desc>
+<rect x="0" y="0" width="760" height="402" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Where each layer's keys and values come from</text>
+<text x="744" y="26" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Both drawn with 40 layers</text>
+<rect x="16" y="43" width="10" height="10" fill="#257de0" rx="1.5"/>
+<text x="32" y="52" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Keeps its own window</text>
+<rect x="186.48" y="43" width="10" height="10" fill="#f47230" rx="1.5"/>
+<text x="202.48" y="52" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Reads a long-range store</text>
+<circle cx="388.456" cy="48" r="4" fill="#191919" stroke="#ffffff" stroke-width="0"/>
+<text x="399.456" y="52" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Where the store is made</text>
+<rect x="573.808" y="43" width="10" height="10" fill="#e7e7e7" rx="1.5"/>
+<text x="589.808" y="52" font-size="12" font-weight="400" fill="#191919" text-anchor="start">No window</text>
+<text x="16" y="86" font-size="13" font-weight="600" fill="#191919" text-anchor="start">YOCO</text>
+<text x="125" y="96" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Window</text>
+<text x="172" y="96" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Store</text>
+<rect x="120" y="377" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="370" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="363" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="356" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="349" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="342" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="335" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="328" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="321" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="314" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="307" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="300" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="293" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="286" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="279" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="272" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="265" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="258" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="251" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="244" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="120" y="237" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="230" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="223" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="216" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="209" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="202" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="195" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="188" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="181" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="174" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="167" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="160" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="153" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="146" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="139" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="132" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="125" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="118" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="111" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="120" y="104" width="10" height="5" fill="#e7e7e7" rx="1"/>
+<rect x="168" y="104" width="8" height="138" fill="#f47230" rx="2"/>
+<text x="186" y="177" font-size="12" font-weight="400" fill="#191919" text-anchor="start">One set, read by 20 to 39</text>
+<polyline points="105,104 110,104 110,241 105,241" fill="none" stroke="#666666" stroke-width="1.2"/>
+<polyline points="105,245 110,245 110,382 105,382" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="104" y="177.5" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Cross-decoder</text>
+<text x="104" y="316.5" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Self-decoder</text>
+<line x1="116" y1="243" x2="378" y2="243" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="172" cy="243" r="4" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<text x="186" y="234" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Made once from layer 19's output</text>
+<text x="186" y="311" font-size="12" font-weight="400" fill="#666666" text-anchor="start">No long-range store</text>
+<text x="396" y="86" font-size="13" font-weight="600" fill="#191919" text-anchor="start">V4.1-Flash</text>
+<text x="505" y="96" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Window</text>
+<text x="552" y="96" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Store</text>
+<rect x="500" y="377" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="370" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="363" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="356" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="349" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="342" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="335" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="328" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="321" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="314" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="307" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="300" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="293" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="286" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="279" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="272" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="265" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="258" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="251" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="244" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="237" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="230" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="223" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="216" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="209" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="202" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="195" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="188" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="181" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="174" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="167" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="160" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="153" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="146" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="139" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="132" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="125" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="118" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="111" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="500" y="104" width="10" height="5" fill="#257de0" rx="1"/>
+<rect x="548" y="328" width="8" height="40" fill="#f47230" rx="2"/>
+<text x="566" y="352" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Layer 2's, read by 2 to 7</text>
+<circle cx="552" cy="365.5" r="4" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="548" y="286" width="8" height="40" fill="#f47230" rx="2"/>
+<text x="566" y="310" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Layer 8's, read by 8 to 13</text>
+<circle cx="552" cy="323.5" r="4" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="548" y="244" width="8" height="40" fill="#f47230" rx="2"/>
+<text x="566" y="268" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Layer 14's, read by 14 to 19</text>
+<circle cx="552" cy="281.5" r="4" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="548" y="104" width="8" height="138" fill="#f47230" rx="2"/>
+<text x="566" y="177" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Layer 20's, read by 20 to 39</text>
+<circle cx="552" cy="239.5" r="4" fill="#191919" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="485,104 490,104 490,241 485,241" fill="none" stroke="#666666" stroke-width="1.2"/>
+<polyline points="485,245 490,245 490,382 485,382" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="484" y="177.5" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Decoder</text>
+<text x="484" y="316.5" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Encoder</text>
+<line x1="496" y1="243" x2="758" y2="243" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="566" y="234" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Made from layer 19's output</text>
+</svg>

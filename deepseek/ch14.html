@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 14 · Engram: facts in a lookup table — How DeepSeek Works</title>
+<meta name="description" content="Before layers 1 and 14, DeepSeek-V4.1-Flash-1214 looks things up. Engram reads the last few tokens, turns them into row numbers in a large table, and adds…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch14.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 14 · Engram: facts in a lookup table — How DeepSeek Works">
+<meta property="og:description" content="Before layers 1 and 14, DeepSeek-V4.1-Flash-1214 looks things up. Engram reads the last few tokens, turns them into row numbers in a large table, and adds…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch14.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 14 · Engram: facts in a lookup table — How DeepSeek Works">
+<meta name="twitter:description" content="Before layers 1 and 14, DeepSeek-V4.1-Flash-1214 looks things up. Engram reads the last few tokens, turns them into row numbers in a large table, and adds…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch13.html">
+<link rel="next" href="ch15.html">
+</head>
+<body class="page-chapter" data-part="network">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 14</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-network">Part III · The rest of the network</a></p>
+<h1>Engram: facts in a lookup table</h1>
+<p class="chapter-facts">3 figures · 20 min read</p>
+</header>
+<p class="chapter-meta"><em>Part III, The rest of the network. First draft, 17 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede">Before layers 1 and 14, DeepSeek-V4.1-Flash-1214 looks things up. <strong>Engram</strong> reads the last few tokens, turns them into row numbers in a large table, and adds what it finds to the four copies of the residual stream, each copy through a <strong>gate</strong> of its own. The two tables, one for each of those layers, hold 196.6 billion parameters, a quarter of the model's, yet each token reads only 48 of their rows. This chapter explains how tokens become row numbers and how the gate decides how much of each lookup to use. It covers what V4.1 changed from the design DeepSeek published, and why rows whose numbers are known before the model runs can wait in slower memory.</p>
+<p><strong>New to this?</strong> Read from the top. <a href="ch03.html">Chapter 3</a> explains tokens, and <a href="ch13.html">chapter 13</a> the four copies that Engram writes to.</p>
+<p><strong>Already know Engram?</strong> Start at <a href="#what-v41-changed-from-the-paper">What V4.1 changed from the paper</a>, or at <a href="#the-blueprint-page">the blueprint page</a>.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>Much of what a language model knows comes in fixed runs of tokens: a name like <em>Alexander the Great</em>, a phrase like <em>by the way</em>, an idiom, a line of boilerplate code. A Transformer has no way to look such a run up. Its first layers rebuild it with computation, combining the tokens step by step until one vector stands for the whole run. The Engram paper puts it this way: Transformers "lack a native primitive for knowledge lookup", so they imitate retrieval with computation (<a href="https://arxiv.org/abs/2601.07372">abstract</a>).</p>
+<p>Mixture of experts (<a href="ch12.html">chapter 12</a>) already leaves most parameters idle for any one token, but the experts a token does use compute with every one of their parameters. A table works differently: reading a row costs almost no arithmetic, and rows that aren't read cost nothing at all. The paper calls a table used this way <strong>conditional memory</strong>, a second kind of sparsity next to the experts' conditional computation (<a href="https://arxiv.org/abs/2601.07372">abstract</a>).</p>
+<p>A table of runs raises three problems:</p>
+<ul>
+<li><strong>Too many runs.</strong> Even after merging tokens that differ only in case or accents, 1214 tells apart 99,092 kinds of token. That allows 9.8 billion pairs and 9.6 × 10¹⁹ runs of four (calculated). No table can give each its own row.</li>
+<li><strong>Ambiguity.</strong> A run can mean different things in different texts, and runs that share a row mix their meanings. What the table returns has to be checked against the context (<a href="https://arxiv.org/html/2601.07372v2#S2.SS3">Engram, §2.3</a>).</li>
+<li><strong>Size.</strong> Tables large enough to matter take GPU memory that the rest of the model and its cache could use. Ideally they would live in slower, cheaper memory without slowing the model down (<a href="https://arxiv.org/html/2601.07372v2#S2.SS5">§2.5</a>).</li>
+</ul>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<p>DeepSeek published Engram in January 2026, with Xin Cheng as first author (<a href="https://arxiv.org/abs/2601.07372">abstract</a>), together with reference code (<a href="https://github.com/deepseek-ai/Engram">Engram code</a>). It works on short runs of tokens that end at the current token. A run of n tokens is an <strong>n-gram</strong>, and 1214 looks up the runs of 2, 3 and 4 tokens that end at each position. Runs start at 2 tokens, since a single token already has a vector of its own in the model's token embedding. Figure 14.1 follows one position from its tokens to the copies, and the sections below take each step in turn.</p>
+<figure class="fig" id="fig-14-1"><div class="fig-plate"><img src="figures/14-1-tokens-to-copies.svg" alt="Figure 14.1. One position's path through Engram before layer 1, for the text of Alexander the Great. At the top, the four tokens of, Alexander, the and Great, the current one, in groups 251, 15,695, 237 and 2,049 after tokeniser compression. Below them, the three runs that end at Great, of 2, 3 and 4 tokens, each giving 8 row numbers. Below that, layer 1's table of 384,006,168 rows of 256 numbers, drawn as a bar split into 24 ranges, with a mark at each of the 24 rows read. The 24 rows, laid end to end, make 6,144 numbers, which a projection of 25,600 by 6,144 turns into a value of 5,120 numbers and 4 keys. On the right, four new copies of the residual stream, each made of the copy as it arrived from layer 0 plus the value times that copy's gate. A note says that each gate compares a copy with its key, and is near 1 where the two agree and near 0 where they point opposite ways." width="760" height="488" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 14.1.</span> From a run of tokens, to rows of a table, to the four copies of the residual stream.</figcaption></figure>
+<h3 id="from-tokens-to-runs">From tokens to runs</h3>
+<p>Before forming runs, <strong>tokeniser compression</strong> merges tokens whose text is the same once normalised: Unicode's NFKC form, accents stripped, lower case, any run of spaces, tabs and line breaks made a single space, and spaces at the ends removed unless the token is nothing else. So <em>The</em>, <em>the</em> and <em>THE</em> become one token for Engram, though the rest of the model still tells them apart (<a href="https://arxiv.org/html/2601.07372v2#S2.SS2">Engram, §2.2</a>). 1214's code builds this map from its tokeniser (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/engram.py#L17-L61">code</a>). Its 129,280 tokens fall into 99,092 groups, 23% fewer (calculated), close to the 23.43% the paper reports for DeepSeek-V3's tokeniser of the same size (<a href="https://arxiv.org/html/2601.07372v2#A3">Appendix C</a>, <a href="https://arxiv.org/html/2601.07372v2#A1">Appendix A</a>). The code refuses to start if the count differs, because the row numbers depend on it (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/engram.py#L143-L146">code</a>).</p>
+<p>Take the end of <em>the conquests of Alexander the Great</em>. Its last four tokens, <em>of</em>, <em>Alexander</em>, <em>the</em> and <em>Great</em>, each with its space in front, are tokens 294, 19,737, 270 and 9,327, in groups 251, 15,695, 237 and 2,049 (calculated). At each position, the run of 4 is the current token and the 3 before it, and the runs of 3 and 2 are its last 3 and 2 tokens. Where the text begins, or an image sits among the tokens, every place beyond it is filled with the group of the padding token, token 2, so no run crosses the start of the text or an image. The code keeps the groups of the whole text, so that during generation each new token can find the 3 before it (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/engram.py#L159-L175">code</a>).</p>
+<h3 id="several-hash-heads">Several hash heads</h3>
+<p><strong>Hashing</strong> turns each run into row numbers. Each layer has 4 fixed odd numbers, one for each place in the run, drawn from a random generator seeded with 10,007 times the layer's number (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/engram.py#L64-L83">code</a>). The group of each token is multiplied by the number for its place, and the products are combined with XOR, a bitwise operation, one place at a time. After 2, 3 and 4 places, the running value is the mix for the run of that length (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/engram.py#L177-L184">code</a>). The multipliers are small enough that no product reaches 2⁶³, the limit of a 64-bit integer. The paper calls this a multiplicative-XOR hash (<a href="https://arxiv.org/html/2601.07372v2#S2.SS2">§2.2</a>).</p>
+<p>Each mix then gives 8 row numbers, one for each of 8 <strong>hash heads</strong>: the remainder when the mix is divided by the head's own prime number of rows. Each run length and head owns a range of rows in the layer's table, 24 ranges in all, so each position reads 24 rows (<a href="https://arxiv.org/html/2601.07372v2#S2.SS2">Engram, §2.2</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/engram.py#L86-L126">code</a>). The primes are the 48 smallest above 16,000,000, from 16,000,057 to 16,000,889, handed out in order and never reused, 24 to each layer. Added up, layer 1's come to 384,006,168 rows and layer 14's to 384,016,682 (calculated), the two values of <code>engram_num_embeddings</code> in 1214's configuration. V4.1's report gives the same picture: 8 heads, each with a table of about 16 million rows, all of different prime sizes (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">V4.1 report, §2.4.2</a>). In layer 1, the run <em>the Great</em> mixes to 155,879,025,071,873,224. Divided by the first prime, 16,000,057, that leaves 10,824,761, so the run reads row 10,824,761 of the table (calculated). Figure 14.2 shows the rest.</p>
+<figure class="fig" id="fig-14-2"><div class="fig-plate"><img src="figures/14-2-hash-heads.svg" alt="Figure 14.2. Layer 1's table, worked out with the released code's method for the text of Alexander the Great. At the top, the three runs that end at Great, each with its groups and its mix: the Great, groups 237 and 2,049, mix 155,879,025,071,873,224, then Alexander the Great and of Alexander the Great. Below, the table drawn as a bar of 384,006,168 rows split into 24 ranges: 8 heads for runs of 2, 8 for runs of 3 and 8 for runs of 4. Each run's mix fans out to 8 marks, one row in each of its 8 ranges. Below that, the first range enlarged, head 0 for runs of 2, with 16,000,057 rows, a prime number. The mix of the Great divided by 16,000,057 leaves 10,824,761, the row it reads there. Each range starts where the one before it ends, and the 24 primes run from 16,000,057 to 16,000,463. A note says that two runs of the same length with different mixes share at most 2 of their 8 rows, because any 3 of the primes multiply to more than 4 times 10 to the 21st, while two mixes, both below 2 to the 63rd, differ by less than 9.3 times 10 to the 18th." width="760" height="430" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 14.2.</span> How one layer's table is divided between run lengths and heads.</figcaption></figure>
+<p>Why several heads? A head's 16 million rows face 9.8 billion possible pairs, about 614 for each row (calculated), so runs share rows all the time. But two runs of the same length whose mixes differ can share at most 2 of their 8 rows. To share a row in a head, the difference between their mixes must be a multiple of that head's prime. Any three of the primes multiply to more than 4 × 10²¹, while two mixes, both below 2⁶³, differ by less than 9.3 × 10¹⁸ (calculated). Each layer also has multipliers of its own, so the two tables share out runs differently.</p>
+<h3 id="from-rows-to-the-copies">From rows to the copies</h3>
+<p>The 24 rows hold 256 numbers each, stored in FP8 with one scale for every 32 numbers (<a href="ch11.html">chapter 11</a>). The code multiplies each block by its scale and lays the rows end to end: 6,144 numbers, 2,048 for each run length (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L296-L325">code</a>). One projection, a 25,600 × 6,144 matrix in FP8, turns them into five vectors of 5,120 numbers: a key for each of the four copies, and one value that all four share (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L343-L354">code</a>). This is the paper's design for a residual stream of several copies: the table and the value are shared, each copy gets a key of its own, and all five come out of one matrix multiplication (<a href="https://arxiv.org/html/2601.07372v2#S2.SS4">Engram, §2.4</a>).</p>
+<p>The gate compares each copy with its key. Both are scaled to a root mean square of 1, multiplied number by number and by a learned weight, and summed. The sum is divided by √5,120, about 71.6, its square root is taken with the sign kept, and a sigmoid turns it into a gate between 0 and 1 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L356-L362">code</a>). Each copy then receives the shared value times its own gate. Image positions get a gate of 0, so images pass through Engram unchanged (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L363-L365">code</a>).</p>
+<p>This is the paper's context-aware gating. The copy has passed through the layers below and carries context, and the key carries what the table says about the run. Where the two agree, the gate opens, and where they contradict each other, it closes, which holds back lookups that a collision or an ambiguous run has made wrong (<a href="https://arxiv.org/html/2601.07372v2#S2.SS3">§2.3</a>). A sum of 0, a copy unrelated to its key, gives a gate of 0.50025 (calculated): the code clamps the square-root input to 10⁻⁶ before taking its root. The paper's formula for the gate has no square root, but its reference code takes one (<a href="https://github.com/deepseek-ai/Engram/blob/fb7f84a21f91223715394a33a1dc24bbfb7f788e/engram_demo_v1.py#L366-L378">Engram code</a>), and a comment in 1214's code says it does so to match the training kernel.</p>
+<h3 id="where-engram-sits">Where Engram sits</h3>
+<p>1214 runs Engram before layers 1 and 14 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1264-L1266">code</a>). By layer 1, the copies have passed through one layer: one round of attention and one expert layer. The paper found that early is good, but not too early. In its sweep, which counts layers from 1, a single module did best at layer 2, ahead of layer 1, and worse the deeper it went. One round of attention gives the gate enough context, while the module still comes early enough to spare the first layers from piecing runs together. Splitting the same memory over two modules, one early and one later, did better still (<a href="https://arxiv.org/html/2601.07372v2#S6.SS2">Engram, §6.2</a>). V4.1's report gives a different reason for its choice: layers 1 and 14 balance memory across the stages of the training pipeline (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">V4.1 report, §2.4.2</a>). They're also the layers the paper's 27-billion-parameter model used, which the paper calls layers 2 and 15 (<a href="https://arxiv.org/html/2601.07372v2#S4.SS1">Engram, §4.1</a>).</p>
+<h3 id="what-v41-changed-from-the-paper">What V4.1 changed from the paper</h3>
+<p>V4 had no Engram. V4.1's report calls its parameters newly introduced (<a href="https://arxiv.org/html/2609.19969v1#S2.SS5">§2.5</a>), and V4-Flash's configuration has no Engram settings (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/config.json">V4-Flash <code>config.json</code></a>). V4.1 follows the paper's design: tokeniser compression, several hash heads, the gate, and a key for each copy. It changes two things (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>):</p>
+<ul>
+<li><strong>No convolution.</strong> The paper adds a short convolution after the gate. The gated values pass through RMSNorm, a causal convolution and a SiLU, and the result is added back. The convolution treats each number on its own and reads 4 positions, the current one and 3 earlier ones, spaced as far apart as the longest run is long (<a href="https://arxiv.org/html/2601.07372v2#S2.SS3">Engram, §2.3</a>). V4.1 drops it, because its gains don't justify the extra complexity in DeepSeek's serving software. In the paper's own tests, removing it made only a marginal difference (<a href="https://arxiv.org/html/2601.07372v2#S6.SS2">§6.2</a>).</li>
+<li><strong>A different optimiser for the tables.</strong> The paper trains its tables with Adam (<a href="https://arxiv.org/html/2601.07372v2#S4.SS1">§4.1</a>). V4.1 uses a momentum update followed by Sinkhorn balancing, which rescales the rows and columns of the update in turn (<a href="https://arxiv.org/html/2609.19969v1#S2.SS5">V4.1 report, §2.5</a>). <a href="ch18.html">Chapter 18</a> covers it.</li>
+</ul>
+<p>The rest is a matter of size: 196.6 billion parameters of tables instead of 5.7 billion, runs of up to 4 tokens instead of 3, and 256 numbers in each row instead of 80 (the table <a href="#changed-since-the-paper">below</a>). In the paper's small tests, runs of 4 did slightly worse than spending the same memory on runs of 2 and 3, though the paper left open that they help in larger tables (<a href="https://arxiv.org/html/2601.07372v2#S6.SS2">§6.2</a>). V4.1 also stores both the tables and the projection in FP8 (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">V4.1 report, §2.4.2</a>).</p>
+<h3 id="what-the-paper-found">What the paper found</h3>
+<p>With the total and the active parameters held fixed, the paper moved idle parameters from experts to Engram. The results formed a U: giving Engram 20% to 25% of the idle parameters worked best, and even giving it 60% did about as well as a model with experts alone (<a href="https://arxiv.org/html/2601.07372v2#S3.SS1">Engram, §3.1</a>). Its 27-billion-parameter model cut its experts from 72 to 55 in each layer to pay for 5.7 billion parameters of tables, which left 74.3% of the idle parameters in the experts (<a href="https://arxiv.org/html/2601.07372v2#S4.SS1">§4.1</a>). For V4.1, the same split gives the experts 73%: 535.1 billion parameters in the experts a token doesn't use, against 196.6 billion in the tables (calculated). With the rest of the model fixed, adding rows kept lowering the model's validation loss, along a power law (<a href="https://arxiv.org/html/2601.07372v2#S3.SS2">§3.2</a>).</p>
+<p>The paper compared its 27-billion-parameter Engram model with a mixture-of-experts model with the same parameters and the same computation. Engram gained not only on knowledge, 4.0 points on CMMLU, but also on reasoning, 5.0 on BBH and 3.7 on ARC-Challenge, on code, 3.0 on HumanEval, and on mathematics, 2.4 on MATH (<a href="https://arxiv.org/html/2601.07372v2#S4.SS2">§4.2</a>). Switching the lookups off after training showed where knowledge lives: on factual questions the model kept only 29% to 44% of its scores, against 81% to 93% on reading comprehension, where the answer is in the text (<a href="https://arxiv.org/html/2601.07372v2#S6.SS3">§6.3</a>). The gates open at the ends of names and set phrases, such as <em>Alexander the Great</em>, <em>the Milky Way</em> and <em>By the way</em>, and on Chinese idioms and historical names (<a href="https://arxiv.org/html/2601.07372v2#S6.SS5">§6.5</a>).</p>
+<h3 id="fetching-rows-ahead-of-time">Fetching rows ahead of time</h3>
+<p>The row numbers depend only on the tokens, so they're known before the model runs. 1214's code works them out for every position at the start of the forward pass, before even the embedding (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1253-L1256">code</a>). Which experts a token uses can't be known that early, because each expert layer chooses them from the vector that reaches it (<a href="https://arxiv.org/html/2601.07372v2#S2.SS5">Engram, §2.5</a>). This makes <strong>prefetching</strong> possible: the rows can be copied from slower memory while the GPU works on the layers below Engram. Each token needs 2 × 24 rows of 256 bytes, plus 8 bytes of scales for each row, 12,672 bytes in all, from tables that take 202.8 GB with their scales (calculated).</p>
+<p>In DeepSeek's service, the tables sit in host memory, the ordinary memory of the servers, split by rows among a group of GPUs, each keeping its share in its own server. At the start of the forward pass, a kernel issues remote direct memory access (RDMA) reads, which the network card carries out on its own, copying the rows into GPU memory in the background. The scales are small enough to stay in GPU memory. On NPUs, which can't do this yet, all of Engram stays in the accelerator's memory (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L81-L87">Deployment Q&amp;A</a>). DeepInfer, DeepSeek's serving engine, puts Engram's parameters in host memory unless told otherwise, or the accelerator is an Ascend NPU (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/deepseek.py#L517-L522">code</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/environ.py#L155">code</a>), and starts the fetch before the first layer runs (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/deepseek.py#L204-L216">code</a>). The report adds that fetching for the first module overlaps with the first Transformer layer (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">V4.1 report, §2.4.2</a>). Figure 14.3 shows the timing.</p>
+<figure class="fig" id="fig-14-3"><div class="fig-plate"><img src="figures/14-3-prefetch-timing.svg" alt="Figure 14.3. The timing of one forward pass, not to scale. The top lane shows the GPU's work in order: working out the row numbers, the embedding, layer 0, Engram and layer 1, layers 2 to 13, Engram and layer 14, and layers 15 to 39. The bottom lane shows the network card copying rows from host memory into GPU memory, starting once the row numbers are known: first the rows for layer 1, which have the time of the embedding and layer 0 to arrive, then the rows for layer 14, which have 13 layers more. A note says that an expert layer can't be fetched this way, because its experts are chosen from the vector that reaches it, and that in DeepSeek's service the rows come from each server's host memory while the scales are already in GPU memory." width="760" height="300" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 14.3.</span> Fetching rows from host memory while the first layers run.</figcaption></figure>
+<p>The paper measured the cost on dense models of 4 and 8 billion parameters. Each was given a table of 100 billion parameters in host memory, fetched while the first layer ran, and throughput fell by 2.8% at most (<a href="https://arxiv.org/html/2601.07372v2#S6.SS4">Engram, §6.4</a>). Since a few runs account for most lookups, it also suggests keeping frequent rows in faster memory and rare ones on SSDs (<a href="https://arxiv.org/html/2601.07372v2#S2.SS5">§2.5</a>). Outside DeepSeek, SGLang can keep the 189 GiB of tables in host memory, which on four GB300 GPUs left 36% more room for the KV cache at about the same decoding speed (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>). vLLM also fetches rows from host memory while the layers before compute (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>).</p>
+<h3 id="training-the-tables">Training the tables</h3>
+<p>In training, the tables are split by rows across dedicated groups of GPUs, and the size of a group trades the memory on each GPU against how far each lookup has to travel. The rows for a whole batch are fetched before each pipeline stage starts on it. Gradients for the rows are held until the backward pass of the rest of the model is done, then sent back to the GPUs that own the rows. These transfers, like the fetches, overlap with the work of the vision encoder (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">V4.1 report, §3.1.3</a>, <a href="ch20.html">chapter 20</a>). Rows travel in FP8 with their scales, straight into the projection.</p>
+<p>Adam keeps two running averages for every parameter, which for 196.6 billion parameters takes a great deal of memory. So V4.1 trains the tables, the token embedding and the output head with an update that, like Muon, keeps only one, its momentum, and that DeepSeek found works better than Adam (<a href="https://arxiv.org/html/2609.19969v1#S2.SS5">V4.1 report, §2.5</a>). Engram's learning rate is 5 times the base rate, as the paper's was for its tables (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>). While the model generates answers in reinforcement learning, the tables stay in GPU memory, which avoids running out of host memory as it fragments (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">§3.1.3</a>). Megatron-LM's reference branch for V4.1 includes Engram, with its tables split 128 ways by rows and updated with Sinkhorn balancing (<a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">pull request #7224</a>). Miles, which trains V4.1 with reinforcement learning, keeps the tables frozen, in host memory (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>).</p>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers Engram in DeepSeek-V4.1-Flash-1214: its settings, the steps for one position, what the tables hold and what changed since the paper. Engram runs twice, before layers 1 and 14, each time with its own table and projection (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1264-L1266">code</a>).</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>engram_layer_ids</code></td>
+<td data-label="Value">[1, 14]</td>
+<td data-label="What it sets">Layers that Engram runs before, counted from 0</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_max_ngram_size</code></td>
+<td data-label="Value">4</td>
+<td data-label="What it sets">Longest run, so runs of 2, 3 and 4 tokens</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_n_heads</code></td>
+<td data-label="Value">8</td>
+<td data-label="What it sets">Hash heads for each run length</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_head_dim</code></td>
+<td data-label="Value">256</td>
+<td data-label="What it sets">Numbers in each row</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_vocab_size</code></td>
+<td data-label="Value">16000000</td>
+<td data-label="What it sets">Where the search for each head's prime starts</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_num_embeddings</code></td>
+<td data-label="Value">[384006168, 384016682]</td>
+<td data-label="What it sets">Rows in each layer's table</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_compressed_vocab_size</code></td>
+<td data-label="Value">99092</td>
+<td data-label="What it sets">Groups after tokeniser compression</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>engram_pad_token_id</code></td>
+<td data-label="Value">2</td>
+<td data-label="What it sets">Token that fills places before the start or past an image</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>These settings sit under <code>text_config</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json"><code>config.json</code></a>). The report gives 2,048 numbers for each run length, which with 8 heads makes the 256 of each row, and tables of about 16 million rows (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>).</p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> in the code, from <code>build_compressed_token_map</code>, <code>compute_hash_multipliers</code>, <code>EngramLayout</code> and <code>NgramHashState</code> in <code>inference/engram.py</code>, and <code>ParallelEngramEmbedding</code>, <code>Engram</code> and <code>Transformer</code> in <code>inference/model.py</code>. The steps take one position through one of the two layers.</p>
+<ol>
+<li><strong>Compress.</strong> Replace each token by its group, one of 99,092. Mark image tokens, so that no run includes them.</li>
+<li><strong>Form runs.</strong> Take the token and the 3 before it. Where the text starts or an image intervenes, use the padding token's group instead, there and at every place before it.</li>
+<li><strong>Mix.</strong> Multiply the 4 groups by the layer's 4 odd multipliers, and combine the products with XOR, one at a time. After 2, 3 and 4 products, the running value is the mix for the run of that length.</li>
+<li><strong>Address.</strong> Divide each mix by the 8 primes of its run length, and add each remainder to the start of its head's range: 24 row numbers.</li>
+<li><strong>Fetch.</strong> Read the 24 rows of 256 FP8 numbers, multiply each block of 32 by its scale, and lay the rows end to end: 6,144 numbers.</li>
+<li><strong>Project.</strong> Multiply by the 25,600 × 6,144 matrix, giving 4 keys and 1 value of 5,120 numbers each.</li>
+<li><strong>Gate.</strong> For each copy, scale the copy and its key to a root mean square of 1, sum their product weighted by the learned weights, divide by √5,120, and take the signed square root and the sigmoid.</li>
+<li><strong>Add</strong> the value times its gate to each copy. Image positions get a gate of 0.</li>
+</ol>
+<p>The same steps as formulas, for one position t in one layer:</p>
+<pre><code class="language-text">x[t]      = group of token t, one of 99,092
+g[k]      = x[t - k] for k = 0..3, or the padding group past the start or an image
+m[n]      = (g[0]·M0) xor (g[1]·M1) ... xor (g[n-1]·M(n-1))     for n = 2, 3, 4
+r[n, j]   = m[n] mod p[n, j] + start[n, j]                       j = 0..7, 24 rows
+e         = the 24 rows end to end, times their scales           6,144 numbers
+k0..k3, v = W · e                                                W is 25,600 × 6,144
+s[c]      = sum(R(h[c]) · w[c] · R(k[c])) / sqrt(5,120)          c = 0..3, the copies
+a[c]      = sigmoid(sign(s[c]) · sqrt(max(|s[c]|, 1e-6)))         one gate per copy
+h'[c]     = h[c] + a[c] · v                                      a[c] = 0 for an image
+
+R(x) = x / sqrt(mean(x²) + 1e-20), and w[c] is the product of the two learned weights.
+M0..M3 are odd, from a generator seeded with 10,007 × the layer's number.
+p[n, j] are the 48 smallest primes above 16,000,000, handed out in order.
+</code></pre>
+<h3 id="what-the-tables-hold">What the tables hold</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Shape</th>
+<th scope="col">Parameters</th>
+<th scope="col">Stored as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Table before layer 1</td>
+<td data-label="Shape">384,006,168 × 256</td>
+<td data-label="Parameters">98,305,579,008</td>
+<td data-label="Stored as">FP8, a scale for each 32</td>
+</tr>
+<tr>
+<td data-label="Part">Table before layer 14</td>
+<td data-label="Shape">384,016,682 × 256</td>
+<td data-label="Parameters">98,308,270,592</td>
+<td data-label="Stored as">FP8, a scale for each 32</td>
+</tr>
+<tr>
+<td data-label="Part">Projection, each layer</td>
+<td data-label="Shape">25,600 × 6,144</td>
+<td data-label="Parameters">157,286,400</td>
+<td data-label="Stored as">FP8, a scale for each 32 × 32</td>
+</tr>
+<tr>
+<td data-label="Part">Gate weights, each layer</td>
+<td data-label="Shape">2 × 4 × 5,120</td>
+<td data-label="Parameters">40,960</td>
+<td data-label="Stored as">BF16</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>Both tables</strong></td>
+<td data-label="Shape"></td>
+<td data-label="Parameters"><strong>196,613,849,600</strong></td>
+<td data-label="Stored as"></td>
+</tr>
+<tr>
+<td data-label="Part"><strong>Engram in all</strong></td>
+<td data-label="Shape"></td>
+<td data-label="Parameters"><strong>196,928,504,320</strong></td>
+<td data-label="Stored as"></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from the shard headers, where the parts are <code>embed.weight</code>, <code>wkv.weight</code>, <code>q_weight</code> and <code>k_weight</code> under <code>layers.1.engram</code> and <code>layers.14.engram</code>, with <code>embed.scale</code> and <code>wkv.scale</code> beside them. The tables and their scales take 202.8 GB, which is 188.8 GiB, and occupy almost all of the last two of the 48 files (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model.safetensors.index.json">index</a>).</em></p>
+<h3 id="changed-since-the-paper">Changed since the paper</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Engram-27B, in the paper</th>
+<th scope="col">V4.1-Flash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Parameters in the tables</td>
+<td data-label="Engram-27B, in the paper">5.7 billion</td>
+<td data-label="V4.1-Flash">196.6 billion</td>
+</tr>
+<tr>
+<td data-label="">Runs looked up</td>
+<td data-label="Engram-27B, in the paper">2 and 3 tokens</td>
+<td data-label="V4.1-Flash">2, 3 and 4 tokens</td>
+</tr>
+<tr>
+<td data-label="">Heads for each run length</td>
+<td data-label="Engram-27B, in the paper">8</td>
+<td data-label="V4.1-Flash">8</td>
+</tr>
+<tr>
+<td data-label="">Numbers in each row</td>
+<td data-label="Engram-27B, in the paper">80</td>
+<td data-label="V4.1-Flash">256</td>
+</tr>
+<tr>
+<td data-label="">Layers, counted from 0</td>
+<td data-label="Engram-27B, in the paper">1 and 14</td>
+<td data-label="V4.1-Flash">1 and 14</td>
+</tr>
+<tr>
+<td data-label="">Short convolution after the gate</td>
+<td data-label="Engram-27B, in the paper">Yes</td>
+<td data-label="V4.1-Flash">No</td>
+</tr>
+<tr>
+<td data-label="">Optimiser for the tables</td>
+<td data-label="Engram-27B, in the paper">Adam</td>
+<td data-label="V4.1-Flash">Momentum with Sinkhorn balancing</td>
+</tr>
+<tr>
+<td data-label="">Learning rate</td>
+<td data-label="Engram-27B, in the paper">5 times the base rate, for the tables</td>
+<td data-label="V4.1-Flash">5 times the base rate, for Engram</td>
+</tr>
+<tr>
+<td data-label="">Model around Engram</td>
+<td data-label="Engram-27B, in the paper">30 layers of 2,560 numbers, 4 copies</td>
+<td data-label="V4.1-Flash">40 layers of 5,120 numbers, 4 copies</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: reported in the paper's §4.1 and Appendix A, and in V4.1's report and code. The paper's numbers in each row are calculated from its 1,280 numbers for 2 run lengths of 8 heads, and its layers from its count from 1.</em></p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Count the parameters in 1214's two tables. You need:</p>
+<ul>
+<li>2 tables, each with 3 run lengths of 8 heads, and a range of rows for each run length and head.</li>
+<li>Each range a prime number of rows, the primes being the smallest above 16,000,000, handed out in order: layer 1's add up to 384,006,168 rows and layer 14's to 384,016,682.</li>
+<li>256 numbers in each row.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Before layer 1</th>
+<th scope="col">Before layer 14</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Ranges</td>
+<td data-label="Before layer 1">3 × 8 = 24</td>
+<td data-label="Before layer 14">3 × 8 = 24</td>
+</tr>
+<tr>
+<td data-label="">Smallest and largest prime</td>
+<td data-label="Before layer 1">16,000,057 and 16,000,463</td>
+<td data-label="Before layer 14">16,000,477 and 16,000,889</td>
+</tr>
+<tr>
+<td data-label="">Rows</td>
+<td data-label="Before layer 1">384,006,168</td>
+<td data-label="Before layer 14">384,016,682</td>
+</tr>
+<tr>
+<td data-label="">Rows beyond 24 × 16,000,000</td>
+<td data-label="Before layer 1">6,168</td>
+<td data-label="Before layer 14">16,682</td>
+</tr>
+<tr>
+<td data-label="">Parameters, rows × 256</td>
+<td data-label="Before layer 1">98,305,579,008</td>
+<td data-label="Before layer 14">98,308,270,592</td>
+</tr>
+</tbody>
+</table></div>
+<p>So (384,006,168 + 384,016,682) rows × 256 values = 196,613,849,600, the 196.6 billion of this chapter and the report's 196B (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">V4.1 report, §2.1</a>). That's 25.8% of the 763.2 billion parameters in the released files (calculated). At one byte for each number in FP8 and one byte of scale for each 32, the tables take 202.8 GB (calculated).</p>
+<p><strong>A second check.</strong> Each token reads 24 rows in each of the 2 tables, 256 bytes and 8 bytes of scales a row: 2 × 24 × 264 = 12,672 bytes, about 6 × 10⁻⁸ of the tables. Its two projections cost 2 × 157,286,400 = 314,572,800 multiply-adds. The experts a token uses hold 9.9 billion parameters, one multiply-add each (<a href="ch12.html">chapter 12</a>), so Engram adds about 3.2% to their work (calculated).</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>What Engram adds to V4.1.</strong> The report gives no measurements of V4.1 with Engram and without it. The paper's largest model has 39.5 billion parameters, about a twentieth of 1214's 763.2 billion (<a href="https://arxiv.org/html/2601.07372v2#S4.SS1">Engram, §4.1</a>).</li>
+<li><strong>Why these sizes.</strong> Neither the report nor the paper explains 16 million rows a head, 196.6 billion parameters in all, or runs of 4, which did slightly worse in the paper's small tests.</li>
+<li><strong>What dropping the convolution cost.</strong> The report says its gains didn't justify the complexity, without numbers for V4.1.</li>
+<li><strong>Why the gate takes a signed square root.</strong> The paper's code and 1214's take it, the paper's formula doesn't, and neither explains it.</li>
+<li><strong>How the tables are used:</strong> how often runs share rows in practice, and how many of the 768 million rows training ever changed, isn't published.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>Engram leaves images alone: runs stop at their tokens, which get a gate of 0. Images reach the model another way, through an encoder that turns a picture into at most 1,024 tokens. It's the subject of <a href="ch15.html">chapter 15</a>.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.1, §2.4.2, §2.5, §3.1.3, §4.2.2</td>
+<td data-label="Used for">Engram in V4.1, its two changes, sizes, layers and FP8, prefetching, training, the optimiser of the tables and Engram's learning rate</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2601.07372">Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models</a></td>
+<td data-label="Used for">The design, tokeniser compression, hash heads, the gate, placement, the U-shaped split, results, the cost of host memory</td>
+<td data-label="Key"><code>cheng2026engram</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/Engram">Engram code</a></td>
+<td data-label="Used for">The paper's reference code, with the signed square root and the convolution</td>
+<td data-label="Key"><code>deepseek2026engramrepo</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></td>
+<td data-label="Used for">Settings, <code>inference/engram.py</code>, <code>ParallelEngramEmbedding</code> and <code>Engram</code>, the shard headers</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a></td>
+<td data-label="Used for">No Engram settings in V4</td>
+<td data-label="Key"><code>deepseek2026v4flash</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></td>
+<td data-label="Used for">Tables in host memory, and the fetch before the first layer</td>
+<td data-label="Key"><code>deepseek2026deepinfer</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">Deployment Q&amp;A</a></td>
+<td data-label="Used for">RDMA reads from host memory in DeepSeek's service, and NPUs</td>
+<td data-label="Key"><code>deepseek2026deployqa</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">SGLang and Miles Add Day-0 Support for DeepSeek-V4.1</a></td>
+<td data-label="Used for">The tables in host memory, and frozen tables in reinforcement learning</td>
+<td data-label="Key"><code>lmsys2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">DeepSeek-V4.1-Flash on vLLM</a></td>
+<td data-label="Used for">Fetching rows from host memory ahead of time</td>
+<td data-label="Key"><code>vllm2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM pull request #7224</a></td>
+<td data-label="Used for">Engram in the reference branch for training V4.1</td>
+<td data-label="Key"><code>megatron2026v41</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch13.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 13 · The residual stream: Single-Pass mHC</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch15.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 15 · Images: DeepSeek-ViT</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

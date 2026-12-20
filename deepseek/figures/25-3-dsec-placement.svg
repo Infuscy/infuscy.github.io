@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 25.3. DSec placement and the layers on one node</title>
+<desc id="d">DSec placement and the layers on one physical node. Across the top, a request path runs from an RL trainer to IAM, to placement-engine replicas A, B and C, to the stateless apiserver, to the edge on the chosen node. A watcher supplies periodic health and load snapshots. Each replica predicts availability from recent measurements and its own placements without coordinating; the edge checks current capacity and can reject a placement for another node. A note gives one production scale unit: nearly 160 CPU nodes, 30,000 cores, 250 TB of DRAM, about 3 million sandboxes a day, peak concurrency about 380,000, over 5,000 creations a second; it is also a shard that limits blast radius. Below, the node has two NUMA domains, each with one worker VM holding a grid of 16 boxes labelled containers or microVMs. Notes give best-effort SCHED_IDLE and core scheduling, cutting latency inflation at 50% load from 45.2% to 17.3%; V4.1's 1,000 to more than 2,500 containers per node; DSec's at least 3,200 containers or 800 microVMs demonstrated and one-day peaks of 1,048 containers and 524 microVMs; and per-sandbox AppArmor and eBPF controls, with a crash a failed trajectory and a 'repercussion' signal.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#666666"/></marker></defs>
+<rect x="0" y="0" width="760" height="590" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Placement: many replicas, a node-local veto</text>
+<rect x="16" y="44" width="104" height="48" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="68.0" y="64" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">RL trainer</text>
+<text x="68.0" y="79" font-size="9.3" font-weight="400" fill="#666666" text-anchor="middle">calls libdsec</text>
+<rect x="136" y="44" width="64" height="48" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="168.0" y="64" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">IAM</text>
+<text x="168.0" y="79" font-size="9.3" font-weight="400" fill="#666666" text-anchor="middle">authorise</text>
+<rect x="424" y="44" width="98" height="48" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="473.0" y="64" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">apiserver</text>
+<text x="473.0" y="79" font-size="9.3" font-weight="400" fill="#666666" text-anchor="middle">stateless ingress</text>
+<rect x="540" y="44" width="200" height="48" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="640.0" y="64" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">edge on node N</text>
+<text x="640.0" y="79" font-size="9.3" font-weight="400" fill="#666666" text-anchor="middle">checks capacity; admits or rejects</text>
+<line x1="121" y1="68" x2="133" y2="68" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="201" y1="68" x2="215" y2="68" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="409" y1="68" x2="421" y2="68" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="523" y1="68" x2="537" y2="68" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="218" y="36" width="190" height="68" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="313" y="52" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">placement engine replicas</text>
+<rect x="228" y="60" width="54" height="34" rx="3" fill="#ffffff" stroke="#257de0" stroke-width="1"/>
+<text x="255" y="74" font-size="8.8" font-weight="600" fill="#191919" text-anchor="middle">replica A</text>
+<text x="255" y="87" font-size="8.4" font-weight="400" fill="#666666" text-anchor="middle">recent view</text>
+<rect x="287" y="60" width="54" height="34" rx="3" fill="#ffffff" stroke="#257de0" stroke-width="1"/>
+<text x="314" y="74" font-size="8.8" font-weight="600" fill="#191919" text-anchor="middle">replica B</text>
+<text x="314" y="87" font-size="8.4" font-weight="400" fill="#666666" text-anchor="middle">recent view</text>
+<rect x="346" y="60" width="54" height="34" rx="3" fill="#ffffff" stroke="#257de0" stroke-width="1"/>
+<text x="373" y="74" font-size="8.8" font-weight="600" fill="#191919" text-anchor="middle">replica C</text>
+<text x="373" y="87" font-size="8.4" font-weight="400" fill="#666666" text-anchor="middle">recent view</text>
+<rect x="248" y="132" width="130" height="32" rx="3" fill="#e7e7e7" stroke="#c2c2c2" stroke-width="1"/>
+<text x="313" y="152" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">watcher</text>
+<line x1="313" y1="131" x2="313" y2="107" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="360" y="122" font-size="9.8" font-weight="400" fill="#666666" text-anchor="start">periodic health and load snapshots</text>
+<text x="16" y="184" font-size="10.6" font-weight="400" fill="#666666" text-anchor="start">Each replica predicts availability from recent measurements and its own placements, without coordinating with the others.</text>
+<text x="16" y="200" font-size="10.6" font-weight="400" fill="#666666" text-anchor="start">The edge checks current capacity and can reject a placement, sending the request to another node.</text>
+<text x="16" y="220" font-size="10.6" font-weight="400" fill="#666666" text-anchor="start">One production scale unit: nearly 160 CPU nodes, 30,000 cores and 250 TB DRAM; about 3 million sandboxes a day,</text>
+<text x="16" y="235" font-size="10.6" font-weight="400" fill="#666666" text-anchor="start">peak concurrency about 380,000 and over 5,000 creations a second. Each scale unit is also a shard that limits blast radius.</text>
+<line x1="16" y1="250" x2="744" y2="250" stroke="#e7e7e7" stroke-width="1"/>
+<text x="16" y="274" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One physical node: two NUMA domains, worker VMs and many sandboxes</text>
+<rect x="16" y="288" width="728" height="194" rx="3" fill="#f7f7f7" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="28" y="302" width="342" height="166" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1"/>
+<text x="40" y="319" font-size="11" font-weight="600" fill="#191919" text-anchor="start">NUMA domain 0</text>
+<rect x="40" y="328" width="318" height="128" rx="3" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<text x="50" y="345" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">worker VM, bound to this NUMA domain</text>
+<rect x="50" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="86" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="122" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="158" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="194" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="230" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="266" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="302" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="50" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="86" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="122" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="158" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="194" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="230" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="266" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="302" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<text x="362" y="442" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">containers, or microVMs</text>
+<rect x="390" y="302" width="342" height="166" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1"/>
+<text x="402" y="319" font-size="11" font-weight="600" fill="#191919" text-anchor="start">NUMA domain 1</text>
+<rect x="402" y="328" width="318" height="128" rx="3" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<text x="412" y="345" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">worker VM, bound to this NUMA domain</text>
+<rect x="412" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="448" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="484" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="520" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="556" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="592" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="628" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="664" y="356" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="412" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="448" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="484" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="520" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="556" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="592" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="628" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<rect x="664" y="390" width="30" height="24" rx="3" fill="#bed8f6" stroke="#257de0" stroke-width="0.9"/>
+<text x="724" y="442" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">containers, or microVMs</text>
+<text x="16" y="502" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">CPU: best-effort sandboxes run under SCHED_IDLE; core scheduling cuts latency inflation at 50% load from 45.2% to 17.3%.</text>
+<text x="16" y="518" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Density per node: V4.1 report, about 1,000 to more than 2,500 live containers after sub-NUMA binding.</text>
+<text x="16" y="534" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">DSec paper: at least 3,200 containers or 800 microVMs demonstrated; one-day peaks 1,048 containers and 524 microVMs.</text>
+<text x="16" y="550" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Per sandbox: AppArmor for files and sockets; eBPF network allowlists. A crash is a failed trajectory, with a 'repercussion' signal.</text>
+</svg>

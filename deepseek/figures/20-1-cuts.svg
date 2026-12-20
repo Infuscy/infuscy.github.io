@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 548" width="760" height="548" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 20.1. What crosses each cut between pipeline stages</title>
+<desc id="d">The 40 layers of DeepSeek-V4.1-Flash-1214 in an illustrative split into four stages of 10 layers, cut after layers 9, 19 and 29. Layers 0 and 1 keep only a window, layers 2, 8, 14 and 20 are Full, layers 24, 28, 32 and 36 are Reindex and the rest are Reuse, with Engram at layers 1 and 14. Under the layers, a bar for each of the 39 places a cut could fall shows the bytes per token that cross it on top of the copies and input weights: none or almost none after layers 0, 1, 7, 13 and 19, 2,560 or 2,568 after the encoder's other layers, 9,476 to 11,524 after layers 20 to 35, and 3,072 after layers 36 to 38. At the bottom, what crosses each of the three cuts. After layer 9: the 4 copies, the 4 input weights, the token number, layer 8's store and layer 8's choice, 43,544 bytes. After layer 19: the copies and the input weights, 40,976 bytes. After layer 29: the copies, the input weights, layer 20's store, index keys and candidate pool, and layer 28's choice, 52,500 bytes. Floating-point items send gradients back, integers don't.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="548.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="24" y="24" font-size="14" font-weight="600" fill="#191919" text-anchor="start">What crosses each cut between pipeline stages, in bytes per token</text>
+<rect x="24.00" y="37.00" width="12.00" height="12.00" fill="#257de0" rx="1.5"/>
+<text x="30" y="46" font-size="8.5" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="42" y="47" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Full</text>
+<rect x="90.80" y="37.00" width="12.00" height="12.00" fill="#f47230" rx="1.5"/>
+<text x="96.8" y="46" font-size="8.5" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="108.8" y="47" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Reindex</text>
+<rect x="177.70" y="37.00" width="12.00" height="12.00" fill="#bed8f6" rx="1.5"/>
+<text x="183.7" y="46" font-size="8.5" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="195.7" y="47" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Reuse</text>
+<rect x="251.20" y="37.00" width="12.00" height="12.00" fill="#9a9a9a" rx="1.5"/>
+<text x="257.2" y="46" font-size="8.5" font-weight="600" fill="#191919" text-anchor="middle">W</text>
+<text x="269.2" y="47" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Window only</text>
+<line x1="233.00" y1="62.00" x2="233.00" y2="322.00" stroke="#191919" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="403.00" y1="62.00" x2="403.00" y2="322.00" stroke="#191919" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="573.00" y1="62.00" x2="573.00" y2="322.00" stroke="#191919" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="148" y="72" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">Stage 1: layers 0 to 9</text>
+<line x1="64.00" y1="78.00" x2="232.00" y2="78.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="318" y="72" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">Stage 2: layers 10 to 19</text>
+<line x1="234.00" y1="78.00" x2="402.00" y2="78.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="488" y="72" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">Stage 3: layers 20 to 29</text>
+<line x1="404.00" y1="78.00" x2="572.00" y2="78.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="658" y="72" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle">Stage 4: layers 30 to 39</text>
+<line x1="574.00" y1="78.00" x2="742.00" y2="78.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="64.00" y="84.00" width="15.00" height="18.00" fill="#9a9a9a" rx="1.5"/>
+<text x="71.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">W</text>
+<text x="71.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<rect x="81.00" y="84.00" width="15.00" height="18.00" fill="#9a9a9a" rx="1.5"/>
+<text x="88.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">W</text>
+<text x="88.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<rect x="98.00" y="84.00" width="15.00" height="18.00" fill="#257de0" rx="1.5"/>
+<text x="105.5" y="96.5" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="105.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<rect x="115.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="122.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="122.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<rect x="132.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="139.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="139.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<rect x="149.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="156.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="156.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<rect x="166.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="173.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="173.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">6</text>
+<rect x="183.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="190.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="190.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">7</text>
+<rect x="200.00" y="84.00" width="15.00" height="18.00" fill="#257de0" rx="1.5"/>
+<text x="207.5" y="96.5" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="207.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">8</text>
+<rect x="217.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="224.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="224.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">9</text>
+<rect x="234.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="241.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="241.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">10</text>
+<rect x="251.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="258.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="258.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">11</text>
+<rect x="268.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="275.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="275.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">12</text>
+<rect x="285.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="292.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="292.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">13</text>
+<rect x="302.00" y="84.00" width="15.00" height="18.00" fill="#257de0" rx="1.5"/>
+<text x="309.5" y="96.5" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="309.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">14</text>
+<rect x="319.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="326.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="326.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">15</text>
+<rect x="336.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="343.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="343.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">16</text>
+<rect x="353.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="360.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="360.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">17</text>
+<rect x="370.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="377.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="377.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">18</text>
+<rect x="387.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="394.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="394.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">19</text>
+<rect x="404.00" y="84.00" width="15.00" height="18.00" fill="#257de0" rx="1.5"/>
+<text x="411.5" y="96.5" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">F</text>
+<text x="411.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">20</text>
+<rect x="421.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="428.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="428.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">21</text>
+<rect x="438.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="445.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="445.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">22</text>
+<rect x="455.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="462.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="462.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">23</text>
+<rect x="472.00" y="84.00" width="15.00" height="18.00" fill="#f47230" rx="1.5"/>
+<text x="479.5" y="96.5" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="479.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">24</text>
+<rect x="489.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="496.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="496.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">25</text>
+<rect x="506.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="513.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="513.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">26</text>
+<rect x="523.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="530.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="530.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">27</text>
+<rect x="540.00" y="84.00" width="15.00" height="18.00" fill="#f47230" rx="1.5"/>
+<text x="547.5" y="96.5" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="547.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">28</text>
+<rect x="557.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="564.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="564.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">29</text>
+<rect x="574.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="581.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="581.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">30</text>
+<rect x="591.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="598.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="598.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">31</text>
+<rect x="608.00" y="84.00" width="15.00" height="18.00" fill="#f47230" rx="1.5"/>
+<text x="615.5" y="96.5" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="615.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">32</text>
+<rect x="625.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="632.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="632.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">33</text>
+<rect x="642.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="649.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="649.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">34</text>
+<rect x="659.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="666.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="666.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">35</text>
+<rect x="676.00" y="84.00" width="15.00" height="18.00" fill="#f47230" rx="1.5"/>
+<text x="683.5" y="96.5" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">R</text>
+<text x="683.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">36</text>
+<rect x="693.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="700.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="700.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">37</text>
+<rect x="710.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="717.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="717.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">38</text>
+<rect x="727.00" y="84.00" width="15.00" height="18.00" fill="#bed8f6" rx="1.5"/>
+<text x="734.5" y="96.5" font-size="9" font-weight="600" fill="#191919" text-anchor="middle">U</text>
+<text x="734.5" y="114" font-size="8.5" font-weight="400" fill="#666666" text-anchor="middle">39</text>
+<path d="M 84.50 128 L 92.50 128 L 88.50 121 z" fill="#191919" stroke="#191919" stroke-width="1"/>
+<text x="95.5" y="128.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="start">Engram</text>
+<path d="M 305.50 128 L 313.50 128 L 309.50 121 z" fill="#191919" stroke="#191919" stroke-width="1"/>
+<text x="316.5" y="128.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="start">Engram</text>
+<rect x="20.00" y="140.50" width="648.32" height="14.50" fill="#ffffff"/>
+<text x="24" y="152" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Bytes per token on top of the 40,976 of the copies and input weights, for a cut after each layer</text>
+<line x1="58.00" y1="272.00" x2="742.00" y2="272.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="54" y="275.5" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="58.00" y1="238.67" x2="742.00" y2="238.67" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="242.167" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">4,000</text>
+<line x1="58.00" y1="205.33" x2="742.00" y2="205.33" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="208.833" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">8,000</text>
+<line x1="58.00" y1="172.00" x2="742.00" y2="172.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="175.5" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">12,000</text>
+<rect x="109.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="109.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="126.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="126.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="143.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="143.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="160.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="160.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="177.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="177.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="211.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="211.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="228.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="228.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="245.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="245.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="262.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="262.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="279.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="279.50" y="248.60" width="9.00" height="17.13" fill="#8f8f8f"/>
+<rect x="313.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="313.50" y="248.67" width="9.00" height="17.07" fill="#8f8f8f"/>
+<rect x="330.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="330.50" y="248.67" width="9.00" height="17.07" fill="#8f8f8f"/>
+<rect x="347.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="347.50" y="248.67" width="9.00" height="17.07" fill="#8f8f8f"/>
+<rect x="364.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="364.50" y="248.67" width="9.00" height="17.07" fill="#8f8f8f"/>
+<rect x="381.50" y="267.73" width="9.00" height="4.27" fill="#257de0"/>
+<rect x="381.50" y="248.67" width="9.00" height="17.07" fill="#8f8f8f"/>
+<rect x="415.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="415.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="432.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="432.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="449.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="449.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="466.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="466.50" y="191.03" width="9.00" height="68.30" fill="#8f8f8f"/>
+<rect x="483.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="483.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="500.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="500.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="517.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="517.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="534.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="534.50" y="191.03" width="9.00" height="68.30" fill="#8f8f8f"/>
+<rect x="551.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="551.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="568.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="568.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="585.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="585.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="602.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="602.50" y="191.03" width="9.00" height="68.30" fill="#8f8f8f"/>
+<rect x="619.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="619.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="636.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="636.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="653.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="653.50" y="173.97" width="9.00" height="85.37" fill="#8f8f8f"/>
+<rect x="670.50" y="261.33" width="9.00" height="10.67" fill="#257de0"/>
+<rect x="670.50" y="191.03" width="9.00" height="68.30" fill="#8f8f8f"/>
+<rect x="687.50" y="263.47" width="9.00" height="8.53" fill="#257de0"/>
+<rect x="687.50" y="244.40" width="9.00" height="17.07" fill="#8f8f8f"/>
+<rect x="704.50" y="263.47" width="9.00" height="8.53" fill="#257de0"/>
+<rect x="704.50" y="244.40" width="9.00" height="17.07" fill="#8f8f8f"/>
+<rect x="721.50" y="263.47" width="9.00" height="8.53" fill="#257de0"/>
+<rect x="721.50" y="244.40" width="9.00" height="17.07" fill="#8f8f8f"/>
+<rect x="130.22" y="233.10" width="35.55" height="12.50" fill="#ffffff"/>
+<text x="148" y="242.6" font-size="9.5" font-weight="600" fill="#191919" text-anchor="middle">2,568</text>
+<rect x="232.22" y="233.10" width="35.55" height="12.50" fill="#ffffff"/>
+<text x="250" y="242.6" font-size="9.5" font-weight="600" fill="#191919" text-anchor="middle">2,568</text>
+<rect x="334.23" y="233.17" width="35.55" height="12.50" fill="#ffffff"/>
+<text x="352" y="242.667" font-size="9.5" font-weight="600" fill="#191919" text-anchor="middle">2,560</text>
+<rect x="691.23" y="228.90" width="35.55" height="12.50" fill="#ffffff"/>
+<text x="709" y="238.4" font-size="9.5" font-weight="600" fill="#191919" text-anchor="middle">3,072</text>
+<rect x="422.28" y="158.47" width="250.44" height="12.50" fill="#ffffff"/>
+<text x="547.5" y="167.967" font-size="9.5" font-weight="600" fill="#191919" text-anchor="middle">11,524, or 9,476 just before a Reindex layer</text>
+<rect x="60.00" y="278.50" width="359.54" height="13.50" fill="#ffffff"/>
+<text x="64" y="289" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Nothing borrowed crosses just before layers 1, 2, 8, 14 and 20</text>
+<rect x="64.00" y="322.00" width="226.00" height="172.00" fill="#ffffff" rx="4" stroke="#c2c2c2" stroke-width="1"/>
+<text x="74" y="342" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">After layer 9</text>
+<rect x="74.50" y="353.50" width="9.00" height="9.00" fill="#ffffff" rx="1.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="90" y="362" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">4 copies, BF16</text>
+<text x="280" y="362" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">40,960</text>
+<rect x="74.50" y="371.50" width="9.00" height="9.00" fill="#ffffff" rx="1.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="90" y="380" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">4 input weights, FP32</text>
+<text x="280" y="380" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">16</text>
+<rect x="74.50" y="389.50" width="9.00" height="9.00" fill="#8f8f8f" rx="1.5"/>
+<text x="90" y="398" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Token number</text>
+<text x="280" y="398" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">8</text>
+<rect x="74.50" y="407.50" width="9.00" height="9.00" fill="#257de0" rx="1.5"/>
+<text x="90" y="416" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Layer 8's store</text>
+<text x="280" y="416" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">512</text>
+<rect x="74.50" y="425.50" width="9.00" height="9.00" fill="#8f8f8f" rx="1.5"/>
+<text x="90" y="434" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Layer 8's choice</text>
+<text x="280" y="434" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">2,048</text>
+<line x1="74.00" y1="440.00" x2="280.00" y2="440.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="90" y="454" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Total</text>
+<text x="280" y="454" font-size="11.5" font-weight="600" fill="#191919" text-anchor="end">43,544</text>
+<rect x="302.00" y="322.00" width="226.00" height="172.00" fill="#ffffff" rx="4" stroke="#c2c2c2" stroke-width="1"/>
+<text x="312" y="342" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">After layer 19</text>
+<rect x="312.50" y="353.50" width="9.00" height="9.00" fill="#ffffff" rx="1.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="328" y="362" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">4 copies, BF16</text>
+<text x="518" y="362" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">40,960</text>
+<rect x="312.50" y="371.50" width="9.00" height="9.00" fill="#ffffff" rx="1.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="328" y="380" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">4 input weights, FP32</text>
+<text x="518" y="380" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">16</text>
+<line x1="312.00" y1="386.00" x2="518.00" y2="386.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="328" y="400" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Total</text>
+<text x="518" y="400" font-size="11.5" font-weight="600" fill="#191919" text-anchor="end">40,976</text>
+<text x="312" y="422" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Layer 20 builds a new store, so</text>
+<text x="312" y="436" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">nothing borrowed crosses.</text>
+<rect x="540.00" y="322.00" width="204.00" height="172.00" fill="#ffffff" rx="4" stroke="#c2c2c2" stroke-width="1"/>
+<text x="550" y="342" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">After layer 29</text>
+<rect x="550.50" y="353.50" width="9.00" height="9.00" fill="#ffffff" rx="1.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="566" y="362" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">4 copies, BF16</text>
+<text x="734" y="362" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">40,960</text>
+<rect x="550.50" y="371.50" width="9.00" height="9.00" fill="#ffffff" rx="1.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="566" y="380" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">4 input weights, FP32</text>
+<text x="734" y="380" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">16</text>
+<rect x="550.50" y="389.50" width="9.00" height="9.00" fill="#257de0" rx="1.5"/>
+<text x="566" y="398" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Layer 20's store</text>
+<text x="734" y="398" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">1,024</text>
+<rect x="550.50" y="407.50" width="9.00" height="9.00" fill="#257de0" rx="1.5"/>
+<text x="566" y="416" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Layer 20's index keys</text>
+<text x="734" y="416" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">256</text>
+<rect x="550.50" y="425.50" width="9.00" height="9.00" fill="#8f8f8f" rx="1.5"/>
+<text x="566" y="434" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Layer 20's candidate pool</text>
+<text x="734" y="434" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">8,196</text>
+<rect x="550.50" y="443.50" width="9.00" height="9.00" fill="#8f8f8f" rx="1.5"/>
+<text x="566" y="452" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Layer 28's choice</text>
+<text x="734" y="452" font-size="11.5" font-weight="400" fill="#191919" text-anchor="end">2,048</text>
+<line x1="550.00" y1="458.00" x2="734.00" y2="458.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="566" y="472" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Total</text>
+<text x="734" y="472" font-size="11.5" font-weight="600" fill="#191919" text-anchor="end">52,500</text>
+<rect x="64.50" y="505.50" width="9.00" height="9.00" fill="#ffffff" rx="1.5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="79" y="514" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Copies and input weights, at every cut</text>
+<rect x="339.10" y="505.50" width="9.00" height="9.00" fill="#257de0" rx="1.5"/>
+<text x="353.6" y="514" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Stores and index keys</text>
+<rect x="508.30" y="505.50" width="9.00" height="9.00" fill="#8f8f8f" rx="1.5"/>
+<text x="522.8" y="514" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Integers: token numbers, choices, pools</text>
+<text x="64" y="534" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">Floating-point items send gradients back across the cut. Integers don't.</text>
+</svg>

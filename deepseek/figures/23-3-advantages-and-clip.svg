@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 518" width="760" height="518" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 23.3. A toy group's advantages and the clipped objective</title>
+<desc id="d">Two panels. Panel A, the toy group, plots four rewards as bars: o₁ and o₂ at 1, o₃ and o₄ at 0, with a dashed green line at the mean of 0.5. An arrow labelled subtract 0.5 and divide by the population standard deviation of 0.5 leads to four advantages: A₁ = +1 and A₂ = +1 in blue, A₃ = −1 and A₄ = −1 in orange. Panel B plots the clipped objective term T for one token against the probability ratio ρ from 0.4 to 1.6, for ε = 0.2, with dashed vertical lines at 0.8, 1.0 and 1.2. For A = +1 the blue curve rises as T = ρ until ρ = 1.2 and then stays flat at 1.2. For A = −1 the orange curve stays flat at −0.8 below ρ = 0.8 and then follows T = −ρ. A note says the minimum keeps the lower of the two: it caps the gain on a more likely good token but keeps the full penalty on a more likely bad token. At ρ = 1, T = A for each curve. Rewards, standard deviation and ε are illustrative; the curves follow PPO Eq. 7; the plotted axes are to scale.</desc>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="#666666"/></marker></defs>
+<rect x="0" y="0" width="760" height="518" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">From rewards to advantages, and what the clip does</text>
+<text x="744" y="26" font-size="9.8" font-weight="400" fill="#666666" text-anchor="end">illustrative numbers; plotted axes to scale</text>
+<rect x="16" y="40" width="728" height="168" fill="#fbfbfb" rx="3" stroke="#dcdcdc" stroke-width="1"/>
+<text x="28" y="61" font-size="12.0" font-weight="600" fill="#191919" text-anchor="start">A · The toy group: subtract the mean, divide by the standard deviation</text>
+<line x1="58" y1="180" x2="300" y2="180" stroke="#191919" stroke-width="1.1"/>
+<line x1="58" y1="86" x2="58" y2="180" stroke="#191919" stroke-width="1.1"/>
+<text x="51" y="183.3" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="58" y1="133.0" x2="300" y2="133.0" stroke="#e7e7e7" stroke-width="0.9"/>
+<text x="51" y="136.3" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">0.5</text>
+<line x1="58" y1="86.0" x2="300" y2="86.0" stroke="#e7e7e7" stroke-width="0.9"/>
+<text x="51" y="89.3" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<text x="28" y="80" font-size="9.0" font-weight="400" fill="#666666" text-anchor="start">reward</text>
+<rect x="76" y="86" width="36" height="94" fill="#bed8f6" rx="2" stroke="#96b5da" stroke-width="0.8"/>
+<text x="94" y="195" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">o₁</text>
+<text x="94" y="81" font-size="10.0" font-weight="600" fill="#257de0" text-anchor="middle">1</text>
+<rect x="130" y="86" width="36" height="94" fill="#bed8f6" rx="2" stroke="#96b5da" stroke-width="0.8"/>
+<text x="148" y="195" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">o₂</text>
+<text x="148" y="81" font-size="10.0" font-weight="600" fill="#257de0" text-anchor="middle">1</text>
+<line x1="184" y1="178" x2="220" y2="178" stroke="#fbd4c1" stroke-width="3"/>
+<text x="202" y="195" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">o₃</text>
+<text x="202" y="173" font-size="10.0" font-weight="600" fill="#b95420" text-anchor="middle">0</text>
+<line x1="238" y1="178" x2="274" y2="178" stroke="#fbd4c1" stroke-width="3"/>
+<text x="256" y="195" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">o₄</text>
+<text x="256" y="173" font-size="10.0" font-weight="600" fill="#b95420" text-anchor="middle">0</text>
+<line x1="58" y1="133.0" x2="300" y2="133.0" stroke="#00b894" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="240" y="127.0" font-size="9.2" font-weight="600" fill="#008a6e" text-anchor="middle">mean 0.5</text>
+<line x1="338" y1="134" x2="384" y2="134" stroke="#666666" stroke-width="1.3" marker-end="url(#ah)"/>
+<text x="361" y="123" font-size="9.2" font-weight="400" fill="#666666" text-anchor="middle">− 0.5</text>
+<text x="361" y="151" font-size="9.2" font-weight="400" fill="#666666" text-anchor="middle">÷ 0.5</text>
+<text x="400" y="103" font-size="10.8" font-weight="600" fill="#191919" text-anchor="start">A_i = (r_i − 0.5) ÷ 0.5</text>
+<rect x="410" y="122" width="68" height="48" fill="#eef4fc" rx="3" stroke="#bed8f6" stroke-width="1"/>
+<text x="444" y="142" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">A₁</text>
+<text x="444" y="161" font-size="16.0" font-weight="700" fill="#1c62b4" text-anchor="middle">+1</text>
+<rect x="490" y="122" width="68" height="48" fill="#eef4fc" rx="3" stroke="#bed8f6" stroke-width="1"/>
+<text x="524" y="142" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">A₂</text>
+<text x="524" y="161" font-size="16.0" font-weight="700" fill="#1c62b4" text-anchor="middle">+1</text>
+<rect x="570" y="122" width="68" height="48" fill="#fdf0e9" rx="3" stroke="#fbd4c1" stroke-width="1"/>
+<text x="604" y="142" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">A₃</text>
+<text x="604" y="161" font-size="16.0" font-weight="700" fill="#a8431b" text-anchor="middle">−1</text>
+<rect x="650" y="122" width="68" height="48" fill="#fdf0e9" rx="3" stroke="#fbd4c1" stroke-width="1"/>
+<text x="684" y="142" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">A₄</text>
+<text x="684" y="161" font-size="16.0" font-weight="700" fill="#a8431b" text-anchor="middle">−1</text>
+<text x="400" y="190" font-size="9.0" font-weight="400" fill="#666666" text-anchor="start">above the mean: push up; below the mean: push down</text>
+<rect x="16" y="220" width="728" height="242" fill="#ffffff" rx="3" stroke="#dcdcdc" stroke-width="1"/>
+<text x="28" y="241" font-size="12.0" font-weight="600" fill="#191919" text-anchor="start">B · The clipped term for one token at ε = 0.2</text>
+<line x1="82" y1="403.94" x2="562" y2="403.94" stroke="#ececec" stroke-width="0.9"/>
+<text x="74" y="407.14" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">-1.5</text>
+<line x1="82" y1="380.5" x2="562" y2="380.5" stroke="#ececec" stroke-width="0.9"/>
+<text x="74" y="383.7" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">-1</text>
+<line x1="82" y1="357.06" x2="562" y2="357.06" stroke="#ececec" stroke-width="0.9"/>
+<text x="74" y="360.26" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">-0.5</text>
+<line x1="82" y1="333.62" x2="562" y2="333.62" stroke="#c2c2c2" stroke-width="0.9"/>
+<text x="74" y="336.82" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="82" y1="310.19" x2="562" y2="310.19" stroke="#ececec" stroke-width="0.9"/>
+<text x="74" y="313.39" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">0.5</text>
+<line x1="82" y1="286.75" x2="562" y2="286.75" stroke="#ececec" stroke-width="0.9"/>
+<text x="74" y="289.95" font-size="8.7" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<line x1="82.0" y1="268" x2="82.0" y2="418" stroke="#ececec" stroke-width="0.9"/>
+<text x="82.0" y="433" font-size="8.7" font-weight="400" fill="#666666" text-anchor="middle">0.4</text>
+<line x1="162.0" y1="268" x2="162.0" y2="418" stroke="#ececec" stroke-width="0.9"/>
+<text x="162.0" y="433" font-size="8.7" font-weight="400" fill="#666666" text-anchor="middle">0.6</text>
+<line x1="242.0" y1="268" x2="242.0" y2="418" stroke="#ececec" stroke-width="0.9"/>
+<text x="242.0" y="433" font-size="8.7" font-weight="400" fill="#666666" text-anchor="middle">0.8</text>
+<line x1="322.0" y1="268" x2="322.0" y2="418" stroke="#ececec" stroke-width="0.9"/>
+<text x="322.0" y="433" font-size="8.7" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<line x1="402.0" y1="268" x2="402.0" y2="418" stroke="#ececec" stroke-width="0.9"/>
+<text x="402.0" y="433" font-size="8.7" font-weight="400" fill="#666666" text-anchor="middle">1.2</text>
+<line x1="482.0" y1="268" x2="482.0" y2="418" stroke="#ececec" stroke-width="0.9"/>
+<text x="482.0" y="433" font-size="8.7" font-weight="400" fill="#666666" text-anchor="middle">1.4</text>
+<line x1="562.0" y1="268" x2="562.0" y2="418" stroke="#ececec" stroke-width="0.9"/>
+<text x="562.0" y="433" font-size="8.7" font-weight="400" fill="#666666" text-anchor="middle">1.6</text>
+<line x1="82" y1="268" x2="82" y2="418" stroke="#191919" stroke-width="1.1"/>
+<line x1="82" y1="418" x2="562" y2="418" stroke="#191919" stroke-width="1.1"/>
+<text x="74" y="261" font-size="9.2" font-weight="600" fill="#666666" text-anchor="end">T</text>
+<text x="322.0" y="450" font-size="9.6" font-weight="400" fill="#666666" text-anchor="middle">probability ratio ρ = current probability ÷ old probability</text>
+<line x1="242.0" y1="268" x2="242.0" y2="421" stroke="#c2c2c2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="242.0" y="261" font-size="9.0" font-weight="600" fill="#666666" text-anchor="middle">1 − ε</text>
+<line x1="322.0" y1="268" x2="322.0" y2="421" stroke="#c2c2c2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="322.0" y="261" font-size="9.0" font-weight="600" fill="#666666" text-anchor="middle">1</text>
+<line x1="402.0" y1="268" x2="402.0" y2="421" stroke="#c2c2c2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="402.0" y="261" font-size="9.0" font-weight="600" fill="#666666" text-anchor="middle">1 + ε</text>
+<polyline points="82.0,314.88 402.0,277.38 562.0,277.38" fill="none" stroke="#257de0" stroke-width="2.3" stroke-linejoin="round"/>
+<polyline points="82.0,371.12 242.0,371.12 562.0,408.62" fill="none" stroke="#f47230" stroke-width="2.3" stroke-linejoin="round"/>
+<circle cx="402.0" cy="277.38" r="3.2" fill="#257de0"/>
+<circle cx="242.0" cy="371.12" r="3.2" fill="#f47230"/>
+<text x="110.0" y="306.88" font-size="10.2" font-weight="600" fill="#1c62b4" text-anchor="start">A = +1</text>
+<text x="450.0" y="386.59" font-size="10.2" font-weight="600" fill="#a8431b" text-anchor="start">A = −1</text>
+<line x1="586" y1="282" x2="608" y2="282" stroke="#257de0" stroke-width="2.3"/>
+<text x="615" y="286" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">A = +1: rises to 1.2 at ρ = 1.2,</text>
+<text x="615" y="299" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">then stays flat at 1.2.</text>
+<line x1="586" y1="320" x2="608" y2="320" stroke="#f47230" stroke-width="2.3"/>
+<text x="615" y="324" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">A = −1: flat at −0.8 below 0.8,</text>
+<text x="615" y="337" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">then falls as −ρ.</text>
+<text x="586" y="363" font-size="9.2" font-weight="600" fill="#191919" text-anchor="start">The min keeps the lower curve. It caps</text>
+<text x="586" y="376" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">the gain on a more likely good token,</text>
+<text x="586" y="389" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">but keeps the full penalty on a likely</text>
+<text x="586" y="402" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">bad token. At ρ = 1, T = A.</text>
+<text x="16" y="481" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">Panel A: rewards (1, 1, 0, 0), population std 0.5; the four advantages are also shown in Figure 23.1. Panel B: T = min(ρA, clip(ρ, 1 − ε, 1 + ε)A), PPO Eq. 7, with ε = 0.2; axes to scale.</text>
+<text x="16" y="496" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">Rewards, standard deviation and ε are illustrative; the curves are drawn from the equation, not measured from a training run.</text>
+</svg>

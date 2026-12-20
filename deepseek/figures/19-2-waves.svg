@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 19.2. One expert layer, without overlap and in waves</title>
+<desc id="d">Two timelines of one expert layer on one GPU, each with a network lane and an arithmetic lane. Without overlap, Dispatch, Linear-1, Linear-2 and Combine run one after another. In waves, the experts are split into 4 groups. Once the first group's tokens arrive, the arithmetic runs without a gap while later tokens arrive and finished results leave, so the layer ends sooner.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="380.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="20" y="40" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Without overlap</text><text x="120" y="69.5" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Network</text><line x1="132.00" y1="82.00" x2="690.00" y2="82.00" stroke="#e7e7e7" stroke-width="1"/><text x="120" y="103.5" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Arithmetic</text><line x1="132.00" y1="116.00" x2="690.00" y2="116.00" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="132.75" y="52.00" width="58.50" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1"/><text x="162" y="69.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Dispatch</text>
+<rect x="192.75" y="86.00" width="238.50" height="26.00" fill="#257de0" rx="3"/><text x="312" y="103.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Linear-1</text>
+<rect x="432.75" y="86.00" width="118.50" height="26.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1"/><text x="492" y="103.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Linear-2</text>
+<rect x="552.75" y="52.00" width="118.50" height="26.00" fill="#f47230" rx="3"/><text x="612" y="69.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Combine</text>
+<text x="20" y="170" font-size="13" font-weight="600" fill="#191919" text-anchor="start">In waves: the experts in 4 groups (V4)</text><text x="120" y="199.5" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Network</text><line x1="132.00" y1="212.00" x2="690.00" y2="212.00" stroke="#e7e7e7" stroke-width="1"/><text x="120" y="233.5" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Arithmetic</text><line x1="132.00" y1="246.00" x2="690.00" y2="246.00" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="132.75" y="182.00" width="13.50" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1"/><text x="139.5" y="199.5" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<rect x="147.75" y="182.00" width="13.50" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1"/><text x="154.5" y="199.5" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<rect x="162.75" y="182.00" width="13.50" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1"/><text x="169.5" y="199.5" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">3</text>
+<rect x="177.75" y="182.00" width="13.50" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1"/><text x="184.5" y="199.5" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">4</text>
+<rect x="147.75" y="216.00" width="58.50" height="26.00" fill="#257de0" rx="3"/><text x="177" y="233.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="207.75" y="216.00" width="28.50" height="26.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1"/><text x="222" y="233.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<rect x="237.75" y="182.00" width="28.50" height="26.00" fill="#f47230" rx="3"/><text x="252" y="199.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="237.75" y="216.00" width="58.50" height="26.00" fill="#257de0" rx="3"/><text x="267" y="233.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="297.75" y="216.00" width="28.50" height="26.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1"/><text x="312" y="233.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<rect x="327.75" y="182.00" width="28.50" height="26.00" fill="#f47230" rx="3"/><text x="342" y="199.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="327.75" y="216.00" width="58.50" height="26.00" fill="#257de0" rx="3"/><text x="357" y="233.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="387.75" y="216.00" width="28.50" height="26.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1"/><text x="402" y="233.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">3</text>
+<rect x="417.75" y="182.00" width="28.50" height="26.00" fill="#f47230" rx="3"/><text x="432" y="199.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="417.75" y="216.00" width="58.50" height="26.00" fill="#257de0" rx="3"/><text x="447" y="233.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="477.75" y="216.00" width="28.50" height="26.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1"/><text x="492" y="233.5" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">4</text>
+<rect x="507.75" y="182.00" width="28.50" height="26.00" fill="#f47230" rx="3"/><text x="522" y="199.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">4</text>
+<line x1="672.00" y1="48.00" x2="672.00" y2="248.00" stroke="#666666" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="672" y="263" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">without overlap, done</text>
+<line x1="537.00" y1="178.00" x2="537.00" y2="248.00" stroke="#666666" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="537" y="263" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">in waves, done</text>
+<line x1="132.00" y1="276.00" x2="708.00" y2="276.00" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="708" y="292" font-size="12" font-weight="400" fill="#666666" text-anchor="end">time</text>
+<rect x="20.00" y="306.00" width="14.00" height="14.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1"/>
+<text x="40" y="317.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Dispatch: tokens out, FP8</text>
+<rect x="211.50" y="306.00" width="14.00" height="14.00" fill="#257de0" rx="3"/>
+<text x="231.5" y="317.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Linear-1: gate and up</text>
+<rect x="377.80" y="306.00" width="14.00" height="14.00" fill="#bed8f6" rx="3" stroke="#257de0" stroke-width="1"/>
+<text x="397.8" y="317.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Linear-2: down</text>
+<rect x="500.00" y="306.00" width="14.00" height="14.00" fill="#f47230" rx="3"/>
+<text x="520" y="317.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Combine: results back, BF16</text>
+<text x="20" y="342" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Lengths follow the work: Combine moves twice the bytes of Dispatch, and Linear-1 does twice the arithmetic of Linear-2.</text>
+<text x="20" y="358" font-size="12" font-weight="400" fill="#666666" text-anchor="start">The network here is assumed fast enough to need half the arithmetic's time. The activation is left out.</text>
+</svg>

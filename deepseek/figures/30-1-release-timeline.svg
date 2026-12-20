@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 382" width="760" height="382" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 30.1. Three V4.1-Flash releases, September to December 2026</title>
+<desc id="d">A timeline from September to December 2026 with three public V4.1-Flash releases. On 10 September, V4.1-Flash introduced the 40-layer Causal Encoder-Decoder design and published the technical report. On 17 October, V4.1-Flash-1017 arrived as a minor update with a new model-card table. On 14 December, V4.1-Flash-1214 arrived with new weight files and a changed prompt encoder. All three share the same config.json and the same inference model, kernel, vision and Engram files. A bar underneath shows that the technical report still describes the September design; no technical report was published with the December weights.</desc>
+<rect x="0" y="0" width="760" height="382" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Three V4.1-Flash releases, one API name</text>
+<text x="744" y="26" font-size="9.5" font-weight="400" fill="#666666" text-anchor="end">pinned snapshots, 20 December 2026</text>
+<line x1="68" y1="98" x2="692" y2="98" stroke="#c2c2c2" stroke-width="2"/>
+<circle cx="152" cy="98" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="152" y="66" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">10 September 2026</text>
+<text x="152" y="84" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">V4.1-Flash</text>
+<rect x="49.0" y="118" width="206" height="151" rx="6" fill="#eef4fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="152" y="141" font-size="12" font-weight="600" fill="#257de0" text-anchor="middle">The September design</text>
+<line x1="63.0" y1="151" x2="241.0" y2="151" stroke="#257de0" stroke-opacity="0.35"/>
+<text x="62.0" y="174" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">40-layer CED design</text>
+<text x="62.0" y="201" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">Technical report published</text>
+<text x="62.0" y="228" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">config and model code: baseline</text>
+<circle cx="380" cy="98" r="7" fill="#4d91c9" stroke="#ffffff" stroke-width="2"/>
+<text x="380" y="66" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">17 October 2026</text>
+<text x="380" y="84" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">V4.1-Flash-1017</text>
+<rect x="277.0" y="118" width="206" height="151" rx="6" fill="#f3f8fd" stroke="#4d91c9" stroke-width="1.3"/>
+<text x="380" y="141" font-size="12" font-weight="600" fill="#4d91c9" text-anchor="middle">A minor update</text>
+<line x1="291.0" y1="151" x2="469.0" y2="151" stroke="#4d91c9" stroke-opacity="0.35"/>
+<text x="290.0" y="174" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">New model-card benchmark table</text>
+<text x="290.0" y="201" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">Prompt tests unchanged</text>
+<text x="290.0" y="228" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">Template file changed</text>
+<circle cx="608" cy="98" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="608" y="66" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">14 December 2026</text>
+<text x="608" y="84" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">V4.1-Flash-1214</text>
+<rect x="505.0" y="118" width="206" height="151" rx="6" fill="#fdf0e9" stroke="#f47230" stroke-width="1.3"/>
+<text x="608" y="141" font-size="12" font-weight="600" fill="#f47230" text-anchor="middle">New weights, same design</text>
+<line x1="519.0" y1="151" x2="697.0" y2="151" stroke="#f47230" stroke-opacity="0.35"/>
+<text x="518.0" y="174" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">All 48 weight-shard objects differ</text>
+<text x="518.0" y="201" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">Prompt encoder now tags controls</text>
+<text x="518.0" y="228" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">config and model code unchanged</text>
+<rect x="24" y="292" width="712" height="54" rx="5" fill="#f3f4f6" stroke="#c2c2c2"/>
+<text x="38" y="313" font-size="10.5" font-weight="600" fill="#191919" text-anchor="start">Evidence boundary</text>
+<text x="38" y="331" font-size="10" font-weight="400" fill="#444444" text-anchor="start">The V4.1 technical report describes the September design. October and December add model cards and announcements, not a revised report.</text>
+<text x="24" y="367" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">Dates: DeepSeek release announcements. File status: byte comparison of pinned snapshots; weight-shard objects: repository tree metadata.</text>
+</svg>

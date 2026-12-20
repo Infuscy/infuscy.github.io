@@ -1,0 +1,187 @@
+[
+  {
+    "file": "ch01.html",
+    "title": "Chapter 1 · The model you're going to build",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch02.html",
+    "title": "Chapter 2 · Networks that learn",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch03.html",
+    "title": "Chapter 3 · Predicting the next token",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch04.html",
+    "title": "Chapter 4 · The Transformer",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch05.html",
+    "title": "Chapter 5 · The machine",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch06.html",
+    "title": "Chapter 6 · Training on many machines",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch07.html",
+    "title": "Chapter 7 · Smaller entries: from multi-query attention to MLA",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch08.html",
+    "title": "Chapter 8 · Fewer entries: compressed sparse attention",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch09.html",
+    "title": "Chapter 9 · Reading with half the network: the Causal Encoder-Decoder",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch10.html",
+    "title": "Chapter 10 · Fewer layers that store: CSA2",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch11.html",
+    "title": "Chapter 11 · Fewer bits: FP8 and FP4",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch12.html",
+    "title": "Chapter 12 · Experts",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch13.html",
+    "title": "Chapter 13 · The residual stream: Single-Pass mHC",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch14.html",
+    "title": "Chapter 14 · Engram: facts in a lookup table",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch15.html",
+    "title": "Chapter 15 · Images: DeepSeek-ViT",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch16.html",
+    "title": "Chapter 16 · The whole model, counted",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch17.html",
+    "title": "Chapter 17 · Data",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch18.html",
+    "title": "Chapter 18 · Optimisers",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch19.html",
+    "title": "Chapter 19 · Kernels",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch20.html",
+    "title": "Chapter 20 · Splitting the model across GPUs",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch21.html",
+    "title": "Chapter 21 · The pre-training run",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch22.html",
+    "title": "Chapter 22 · What the model reads and writes",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch23.html",
+    "title": "Chapter 23 · Learning from rewards",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch24.html",
+    "title": "Chapter 24 · Post-training V4.1",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch25.html",
+    "title": "Chapter 25 · Training agents at scale",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch26.html",
+    "title": "Chapter 26 · Running the model",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch27.html",
+    "title": "Chapter 27 · Keeping the cache for days",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch28.html",
+    "title": "Chapter 28 · DSpark: drafting ahead",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch29.html",
+    "title": "Chapter 29 · Measuring the model",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch30.html",
+    "title": "Chapter 30 · What changed in 1214",
+    "kind": "chapter"
+  },
+  {
+    "file": "ch31.html",
+    "title": "Chapter 31 · The build plan",
+    "kind": "chapter"
+  },
+  {
+    "file": "appendix-a.html",
+    "title": "Appendix A · config.json, field by field",
+    "kind": "appendix"
+  },
+  {
+    "file": "appendix-b.html",
+    "title": "Appendix B · Worked numbers",
+    "kind": "appendix"
+  },
+  {
+    "file": "appendix-c.html",
+    "title": "Appendix C · Number formats",
+    "kind": "appendix"
+  },
+  {
+    "file": "appendix-d.html",
+    "title": "Appendix D · Symbols and glossary",
+    "kind": "appendix"
+  },
+  {
+    "file": "appendix-e.html",
+    "title": "Appendix E · What isn't public",
+    "kind": "appendix"
+  },
+  {
+    "file": "appendix-f.html",
+    "title": "Appendix F · Outside evaluations on 20 December",
+    "kind": "appendix"
+  }
+]

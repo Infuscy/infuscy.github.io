@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 6.3. Where the memory goes, and what each cut divides</title>
+<desc id="d">A stacked bar chart of memory per GPU for an illustrative 10-billion-parameter model in BF16 mixed-precision Adam, with 64 data-parallel replicas and 20 GB of activations per GPU. Five bars share a scale from 0 to 180 GB. No split and plain data parallel both total 180 GB: 20 GB of weights in blue, 20 GB of gradients in light blue, 120 GB of Adam state in orange and 20 GB of activations in green. ZeRO stage 1 totals 61.875 GB, with 1.875 GB of optimiser state left; stage 2 totals 42.1875 GB; stage 3 totals 22.5 GB, with 2.5 GB of state and the same 20 GB of activations. Four cards state what each cut divides: data parallel, the batch (no memory saved per GPU); pipeline, layers and state but not activations; tensor, matrix slices, state and much activation; context, the sequence and activation. Notes give 16 bytes per parameter, call activations illustrative, and exclude buffers.</desc>
+<rect x="0" y="0" width="760" height="500" fill="#ffffff"/>
+<text x="16" y="25" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Where the memory goes, and what each cut divides</text>
+<text x="16" y="43" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Illustrative 10-billion-parameter model in BF16 mixed-precision Adam, 64 data-parallel replicas.</text>
+<rect x="122" y="53" width="12" height="12" rx="1.5" fill="#257de0" stroke="#257de0" stroke-width="0.5"/>
+<text x="139" y="63" font-size="10" font-weight="400" fill="#191919" text-anchor="start">weights</text>
+<rect x="277" y="53" width="12" height="12" rx="1.5" fill="#7fb3ef" stroke="#7fb3ef" stroke-width="0.5"/>
+<text x="294" y="63" font-size="10" font-weight="400" fill="#191919" text-anchor="start">gradients</text>
+<rect x="432" y="53" width="12" height="12" rx="1.5" fill="#f47230" stroke="#f47230" stroke-width="0.5"/>
+<text x="449" y="63" font-size="10" font-weight="400" fill="#191919" text-anchor="start">optimiser state</text>
+<rect x="587" y="53" width="12" height="12" rx="1.5" fill="#00b894" stroke="#00b894" stroke-width="0.5"/>
+<text x="604" y="63" font-size="10" font-weight="400" fill="#191919" text-anchor="start">activations</text>
+<text x="110" y="106" font-size="11" font-weight="400" fill="#191919" text-anchor="end">No split</text>
+<rect x="118" y="88" width="64.4" height="26" rx="0" fill="#257de0" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="182.4" y="88" width="64.4" height="26" rx="0" fill="#7fb3ef" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="246.9" y="88" width="386.7" height="26" rx="0" fill="#f47230" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="633.6" y="88" width="64.4" height="26" rx="0" fill="#00b894" stroke="#ffffff" stroke-width="0.6"/>
+<text x="705" y="106" font-size="10.5" font-weight="600" fill="#191919" text-anchor="start">180 GB</text>
+<text x="110" y="142" font-size="11" font-weight="400" fill="#191919" text-anchor="end">Data parallel only</text>
+<rect x="118" y="124" width="64.4" height="26" rx="0" fill="#257de0" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="182.4" y="124" width="64.4" height="26" rx="0" fill="#7fb3ef" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="246.9" y="124" width="386.7" height="26" rx="0" fill="#f47230" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="633.6" y="124" width="64.4" height="26" rx="0" fill="#00b894" stroke="#ffffff" stroke-width="0.6"/>
+<text x="705" y="142" font-size="10.5" font-weight="600" fill="#191919" text-anchor="start">180 GB</text>
+<text x="110" y="178" font-size="11" font-weight="600" fill="#191919" text-anchor="end">ZeRO stage 1</text>
+<rect x="118" y="160" width="64.4" height="26" rx="0" fill="#257de0" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="182.4" y="160" width="64.4" height="26" rx="0" fill="#7fb3ef" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="246.9" y="160" width="6" height="26" rx="0" fill="#f47230" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="252.9" y="160" width="64.4" height="26" rx="0" fill="#00b894" stroke="#ffffff" stroke-width="0.6"/>
+<text x="324.4" y="178" font-size="10.5" font-weight="600" fill="#191919" text-anchor="start">61.875 GB</text>
+<text x="110" y="214" font-size="11" font-weight="600" fill="#191919" text-anchor="end">ZeRO stage 2</text>
+<rect x="118" y="196" width="64.4" height="26" rx="0" fill="#257de0" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="182.4" y="196" width="1" height="26" rx="0" fill="#7fb3ef" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="183.5" y="196" width="6" height="26" rx="0" fill="#f47230" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="189.5" y="196" width="64.4" height="26" rx="0" fill="#00b894" stroke="#ffffff" stroke-width="0.6"/>
+<text x="260.9" y="214" font-size="10.5" font-weight="600" fill="#191919" text-anchor="start">42.1875 GB</text>
+<text x="110" y="250" font-size="11" font-weight="600" fill="#191919" text-anchor="end">ZeRO stage 3</text>
+<rect x="118" y="232" width="1" height="26" rx="0" fill="#257de0" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="119" y="232" width="1" height="26" rx="0" fill="#7fb3ef" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="120" y="232" width="6" height="26" rx="0" fill="#f47230" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="126.1" y="232" width="64.4" height="26" rx="0" fill="#00b894" stroke="#ffffff" stroke-width="0.6"/>
+<text x="197.5" y="250" font-size="10.5" font-weight="600" fill="#191919" text-anchor="start">22.5 GB</text>
+<line x1="118" y1="270" x2="698" y2="270" stroke="#666666" stroke-width="1"/>
+<line x1="118" y1="270" x2="118" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="118" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<line x1="182.4" y1="270" x2="182.4" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="182.4" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">20</text>
+<line x1="246.9" y1="270" x2="246.9" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="246.9" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">40</text>
+<line x1="311.3" y1="270" x2="311.3" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="311.3" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">60</text>
+<line x1="375.8" y1="270" x2="375.8" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="375.8" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">80</text>
+<line x1="440.2" y1="270" x2="440.2" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="440.2" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">100</text>
+<line x1="504.7" y1="270" x2="504.7" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="504.7" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">120</text>
+<line x1="569.1" y1="270" x2="569.1" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="569.1" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">140</text>
+<line x1="633.6" y1="270" x2="633.6" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="633.6" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">160</text>
+<line x1="698" y1="270" x2="698" y2="274" stroke="#666666" stroke-width="1"/>
+<text x="698" y="285" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">180</text>
+<text x="408" y="299" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">memory per GPU, GB</text>
+<rect x="16" y="316" width="357" height="56" rx="4" fill="#f8f8f8" stroke="#c2c2c2" stroke-width="1"/>
+<text x="28" y="337" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Data parallel</text>
+<text x="28" y="355" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">divides the batch; saves no memory per GPU</text>
+<rect x="387" y="316" width="357" height="56" rx="4" fill="#f8f8f8" stroke="#c2c2c2" stroke-width="1"/>
+<text x="399" y="337" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Pipeline</text>
+<text x="399" y="355" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">divides layers and state; activations stay about the same</text>
+<rect x="16" y="382" width="357" height="56" rx="4" fill="#f8f8f8" stroke="#c2c2c2" stroke-width="1"/>
+<text x="28" y="403" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Tensor</text>
+<text x="28" y="421" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">divides matrix slices; state and much activation</text>
+<rect x="387" y="382" width="357" height="56" rx="4" fill="#f8f8f8" stroke="#c2c2c2" stroke-width="1"/>
+<text x="399" y="403" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Context</text>
+<text x="399" y="421" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">divides the sequence; activation</text>
+<text x="16" y="462" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">ZeRO shares model state across the 64 replicas; it does not change the 20 GB activation bar.</text>
+<text x="16" y="482" font-size="9.3" font-weight="400" fill="#666666" text-anchor="start">State = 16 bytes per parameter: BF16 weight 2, BF16 gradient 2, FP32 master, momentum and variance 12. Activations illustrative; buffers excluded. Decimal GB.</text>
+</svg>

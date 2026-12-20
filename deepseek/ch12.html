@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Chapter 12 · Experts — How DeepSeek Works</title>
+<meta name="description" content="Part II made the model&#x27;s memory small. Part III turns to the rest of the network, starting with the part that holds most of its parameters. Each of the 40…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/ch12.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Chapter 12 · Experts — How DeepSeek Works">
+<meta property="og:description" content="Part II made the model&#x27;s memory small. Part III turns to the rest of the network, starting with the part that holds most of its parameters. Each of the 40…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/ch12.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 12 · Experts — How DeepSeek Works">
+<meta name="twitter:description" content="Part II made the model&#x27;s memory small. Part III turns to the rest of the network, starting with the part that holds most of its parameters. Each of the 40…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="ch11.html">
+<link rel="next" href="ch13.html">
+</head>
+<body class="page-chapter" data-part="network">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Chapter 12</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-network">Part III · The rest of the network</a></p>
+<h1>Experts</h1>
+<p class="chapter-facts">3 figures · 22 min read</p>
+</header>
+<p class="chapter-meta"><em>Part III, The rest of the network. First draft, 16 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="lede">Part II made the model's memory small. Part III turns to the rest of the network, starting with the part that holds most of its parameters. Each of the 40 layers of DeepSeek-V4.1-Flash-1214 has 385 small feed-forward networks, called experts, and each token passes through only 7 of them: 6 chosen for it out of 384, and 1 that every token passes through. That's how a backbone of 552 billion parameters uses only 16 billion for each token it writes. This chapter explains how the 6 are chosen, how one extra number per expert keeps the tokens spread evenly, and what V4.1 changed: separate numbers for text and for images, and learned choices in the first layers too. It ends with the limit of 10 that V4 and V4.1 put on the values inside every expert.</p>
+<p><strong>New to this?</strong> Read from the top. <a href="ch04.html">Chapter 4</a> introduces the feed-forward network that every expert is built from, and this chapter repeats what it needs.</p>
+<p><strong>Already know mixture-of-experts layers and DeepSeekMoE?</strong> Start at <a href="#spreading-the-load">Spreading the load</a>, or at <a href="#the-blueprint-page">the blueprint page</a>.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-problem" aria-labelledby="the-problem">
+<h2 id="the-problem">The problem</h2>
+<p>Every layer of a Transformer has two parts: attention, which moves information between tokens, and a feed-forward network, which works on each token on its own (<a href="ch04.html">chapter 4</a>). In an ordinary, dense model, every token passes through every parameter. Each parameter costs a multiplication and an addition per token, so a model twice as large costs about twice as much for every token, in training and in service.</p>
+<p>More parameters can hold more of what the training data has to teach. The way out is to give each token only part of the network. The experts of V4.1's 40 layers hold 545.0 billion parameters. A token that passed through all of them would need 545.0 billion multiply-adds. A token that V4.1 writes uses 9.9 billion of them, 1.8% (calculated).</p>
+<p>Three things make this hard:</p>
+<ul>
+<li><strong>The choice.</strong> Something has to pick the experts for every token, cheaply, and learn to pick well along with the rest of the network.</li>
+<li><strong>The balance.</strong> If tokens crowd a few experts, the others go unused, and the hardware that holds the crowded ones holds up everything else.</li>
+<li><strong>Stability.</strong> V4's report traced spikes in its training loss to the expert layers.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-how" aria-labelledby="how-it-works">
+<h2 id="how-it-works">How it works</h2>
+<h3 id="from-one-network-to-many">From one network to many</h3>
+<p>The feed-forward network that V4.1 uses is a <strong>SwiGLU</strong> network (<a href="ch04.html">chapter 4</a>). It multiplies a token's vector of 5,120 numbers by two matrices, giving two vectors of a larger hidden size. One passes through the SiLU function and then scales the other, number by number. A third matrix brings the result back to 5,120 numbers. With a hidden size h, the three matrices hold 3 × 5,120 × h parameters.</p>
+<p>In 2017, Shazeer et al. replaced one such network with many, each called an expert, and added a small trainable network that picks a few of them for each token: the <strong>gate</strong> (<a href="https://arxiv.org/html/1701.06538v1#S2">§2</a>). Their gate gave each expert a score, kept the k highest and turned them into weights with a softmax over the k kept. The layer's output is the chosen experts' outputs, weighted and added (<a href="https://arxiv.org/html/1701.06538v1#S2.SS1">§2.1</a>). They called the whole a sparsely gated <strong>mixture of experts</strong>, built layers with up to thousands of experts, and raised their models' capacity more than a thousandfold at a small cost in efficiency (<a href="https://arxiv.org/abs/1701.06538">abstract</a>).</p>
+<p>GShard, in 2020, spread the experts of a translation model of more than 600 billion parameters over 2,048 TPU chips (<a href="https://arxiv.org/abs/2006.16668">abstract</a>). It sent each token to 2 experts and, to keep the work even, capped the number of tokens an expert takes from a batch, its <strong>expert capacity</strong>. A token whose experts were both full skipped the layer, carried on by the residual connection (<a href="https://arxiv.org/html/2006.16668v1#S2.SS2">§2.2</a>). Switch Transformers, in 2021, went down to a single expert per token, which simplified routing and cut communication (<a href="https://arxiv.org/html/2101.03961v3#S2.SS1">§2.1</a>). Each of its experts takes at most the batch's tokens divided by the number of experts, times a capacity factor (<a href="https://arxiv.org/html/2101.03961v3#S2.SS2">§2.2</a>). Switch cast the input of its gate to float32 while the rest of the model ran in bfloat16, because the lower precision made training unstable (<a href="https://arxiv.org/html/2101.03961v3#S2.SS4">§2.4</a>). It reached up to 7 times the pre-training speed of a dense model with the same computational resources (<a href="https://arxiv.org/abs/2101.03961">abstract</a>).</p>
+<p>V4.1 keeps the design in all its layers. Figure 12.1 shows one of them: the gate scores 384 <strong>routed experts</strong> and keeps 6, and a <strong>shared expert</strong> runs for every token. Each expert is a SwiGLU network with a hidden size of 2,304 (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>).</p>
+<figure class="fig" id="fig-12-1"><div class="fig-plate"><img src="figures/12-1-one-layer.svg" alt="Figure 12.1. One expert layer of V4.1, drawn from left to right. A token's vector of 5,120 numbers enters the gate, a matrix of 1,966,080 parameters, which scores each of the 384 routed experts and keeps the 6 highest. The routed experts are drawn as a grid of 384 small squares, 6 of them highlighted. Each expert holds 3 × 5,120 × 2,304 = 35,389,440 parameters. Below the grid, the shared expert, of the same size, runs for every token. The outputs of the 6 chosen experts, weighted so that their weights add up to 1.5, and the output of the shared expert, with a weight of 1, are added, and leave the layer as 5,120 numbers." width="760" height="318" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 12.1.</span> One expert layer: the gate picks 6 of 384 routed experts, and the shared expert runs for every token.</figcaption></figure>
+<h3 id="many-small-experts-and-one-for-everyone">Many small experts, and one for everyone</h3>
+<p>In early 2024, expert layers often had 8 or 16 experts, each built like the feed-forward network it replaced. DeepSeekMoE, published by DeepSeek that January, argued that this hurts in two ways (<a href="https://arxiv.org/html/2401.06066v1#S1">§1</a>). With few experts, the tokens sent to any one of them cover many kinds of knowledge, which that expert has to hold all at once. And knowledge that many tokens need gets learned again by several experts.</p>
+<p>Its first fix splits each expert into m smaller ones and picks m times as many. The parameters and the work stay the same, but the ways to combine experts multiply. With 16 experts and 2 picked, there are 120 combinations. Split each into 4 and pick 8 of the 64, and there are 4,426,165,368 (<a href="https://arxiv.org/html/2401.06066v1#S3.SS1">§3.1</a>). Its second fix sets aside experts that every token goes through, to hold common knowledge so that the routed experts needn't (<a href="https://arxiv.org/html/2401.06066v1#S3.SS2">§3.2</a>).</p>
+<p>Both held up in its tests. Turning off the shared expert and picking one more routed expert instead, at the same cost, raised its loss on the Pile, a large collection of text, from 1.808 to 2.414 (<a href="https://arxiv.org/html/2401.06066v1#S4.SS5">§4.5</a>). At 16 billion parameters, DeepSeekMoE matched DeepSeek's dense model of 7 billion with about 40% of the computation (<a href="https://arxiv.org/html/2401.06066v1#S5.SS2.SSS1">§5.2.1</a>).</p>
+<p>A study from 2024 measured the same idea as <strong>granularity</strong>: the hidden size of a dense feed-forward network divided by the hidden size of one expert, with a token sent to that many experts so that the work stays the same (<a href="https://arxiv.org/html/2402.07871v1#S4">§4</a>). It found that experts as large as the dense network are almost never the best choice. In its scaling laws, the best expert model trained with 10²⁰ operations matches a dense model trained with 20 times as many, and the saving passes 40 times beyond 10²⁵ (<a href="https://arxiv.org/html/2402.07871v1#S1">§1</a>).</p>
+<p>V4.1 takes the idea far. A token uses 6 routed experts and the shared one, 7 × 2,304 = 16,128 hidden values, about 3.15 times the model's width of 5,120 (calculated). V4.1 has no dense layer to compare with, but V3 had three (<a href="https://arxiv.org/html/2412.19437v2#S4.SS2">V3 report, §4.2</a>). In V3's layout, which V3.2 keeps, those layers have a hidden size of 18,432, 9 times the 2,048 of an expert (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/194c67e12b1b0d6df0ef373ddcf215bc84027409/config.json">V3.2-Exp config</a>). There are 4,281,625,192,384 ways to pick 6 experts out of 384, about 4.3 trillion (calculated).</p>
+<h3 id="the-gate">The gate</h3>
+<p>V4.1's gate is a matrix with one row of 5,120 numbers for each of the 384 routed experts, 1,966,080 parameters in all. It's stored in BF16 and used in FP32 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L813">code</a>). It multiplies the token's vector by each row and passes each of the 384 results through Sqrt(Softplus): the square root of ln(1 + e to the power z), for a result z (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L819">code</a>). That gives each expert its score.</p>
+<p>The function decides what scores look like. GShard and Switch used a softmax over all the experts. V3 used a sigmoid (<a href="https://arxiv.org/html/2412.19437v2#S2.SS1.SSS2">V3 report, §2.1.2</a>), which squeezes every score into the range from 0 to 1: a result of 10 already gives 0.99995. Sqrt(Softplus) is also above 0, and close to 0 for large negative results, but it keeps growing, as the square root of the result: 10 gives 3.16, and 100 gives 10 (calculated). V4's report made this change without giving a reason (<a href="https://arxiv.org/html/2606.19348v1#S2.SS1">§2.1</a>).</p>
+<p>To choose, the gate adds to each score a number that belongs to the expert, its <strong>bias</strong>, and keeps the 6 experts with the highest sums (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L824">code</a>). The bias is the subject of the next section. It affects only the choice.</p>
+<p>The 6 chosen experts are weighted by their scores without the bias. The 6 scores are divided by their sum, so that they add up to 1, and multiplied by 1.5 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L827-L828">code</a>). Each chosen expert's output is multiplied by its weight, and the 6 results are added to the shared expert's output, which has no weight (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L905">code</a>). The gate is cheap: 1,966,080 multiply-adds per token in each layer, against 247,726,080 in the 7 experts, 0.79% (calculated).</p>
+<p>V3 picked 8 of 256 experts for each token, on at most 4 of the machines that held them, to limit the traffic between machines (<a href="https://arxiv.org/html/2412.19437v2#S2.SS1.SSS2">§2.1.2</a>, <a href="https://arxiv.org/html/2412.19437v2#S4.SS2">§4.2</a>). V3.2-Exp, which keeps V3's experts, multiplies their weights by 2.5 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/194c67e12b1b0d6df0ef373ddcf215bc84027409/config.json">V3.2-Exp config</a>). Its code limits the machines by splitting the 256 experts into 8 groups and keeping the 4 groups whose two best experts score highest (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/194c67e12b1b0d6df0ef373ddcf215bc84027409/inference/model.py#L700">V3.2-Exp code</a>). V4 removed the limit (<a href="https://arxiv.org/html/2606.19348v1#S2.SS1">V4 report, §2.1</a>), and 1214's gate has no groups.</p>
+<h3 id="spreading-the-load">Spreading the load</h3>
+<p>Left alone, a gate tends to favour a few experts. Shazeer et al. saw theirs settle on large weights for the same few experts, an imbalance that feeds itself: the favoured experts train faster, so they get chosen even more (<a href="https://arxiv.org/html/1701.06538v1#S4">§4</a>). The extreme, where the gate keeps choosing a few experts and the others never get enough training, is called <strong>routing collapse</strong> (<a href="https://arxiv.org/html/2401.06066v1#S3.SS3">DeepSeekMoE, §3.3</a>). Short of collapse, imbalance still costs time when experts sit on different GPUs, since the GPU with the busiest experts holds up the rest.</p>
+<p>The usual remedy was an <strong>auxiliary loss</strong>: an extra term in the training objective that is smallest when the tokens spread evenly. Switch's is typical. For each expert, it multiplies the share of tokens the expert receives by the average score the gate gives it. It sums these over the experts, and multiplies the sum by the number of experts and a small weight, 10⁻² in its experiments (<a href="https://arxiv.org/html/2101.03961v3#S2.SS2">§2.2</a>). DeepSeekMoE used two such terms, one for experts and one for devices (<a href="https://arxiv.org/html/2401.06066v1#S3.SS3">§3.3</a>).</p>
+<p>The weight is a compromise. Too small, and the load stays uneven. Too large, and the extra term's gradients pull against learning the language. Wang et al. showed the dilemma by training with weights from 10⁻² down to 0 (<a href="https://arxiv.org/html/2408.15664v1#S2.SS2">§2.2</a>). Their answer, published in August 2024 and used by DeepSeek since V3, leaves the training objective alone (<a href="https://arxiv.org/html/2408.15664v1#S3">§3</a>). Each expert gets a bias, added to its score for choosing only. After each step, an expert that received more tokens than the average has its bias lowered by a fixed step, and one that received fewer has it raised by the same step. A crowded expert's chances fall until its load comes back down. The loads are those of the batch just trained, so a token's choice never depends on the tokens after it, which the model can't see when it writes (<a href="https://arxiv.org/html/2408.15664v1#S3">§3</a>).</p>
+<p>The paper measures balance by MaxVio: the busiest expert's load minus the average load, divided by the average (<a href="https://arxiv.org/html/2408.15664v1#S4.SS1">§4.1</a>). On models of 1 and 3 billion parameters, the biases kept MaxVio at 0.04, where an auxiliary loss left it at 0.72 and 0.52. Perplexity was slightly better too: 9.50 against 9.56, and 7.92 against 7.97 (<a href="https://arxiv.org/html/2408.15664v1#S4.SS2">§4.2</a>). A step of 0.001 worked best. A step of 0.0001 balanced too slowly early in training, and 0.01 balanced worse later on (<a href="https://arxiv.org/html/2408.15664v1#S4.SS3">§4.3</a>).</p>
+<p>V3 adopted the method, with a step of 0.001 for its first 14.3 trillion tokens and 0 for the last 500 billion (<a href="https://arxiv.org/html/2412.19437v2#S4.SS2">§4.2</a>). It kept a sequence-wise balance loss with an extremely small weight, to stop extreme imbalance within a single sequence (<a href="https://arxiv.org/html/2412.19437v2#S2.SS1.SSS2">§2.1.2</a>). In V3's comparisons at two sizes, the biases did better than an auxiliary loss on most benchmarks (<a href="https://arxiv.org/html/2412.19437v2#S4.SS5.SSS2">§4.5.2</a>), and the experts specialised more clearly by domain (<a href="https://arxiv.org/html/2412.19437v2#S4.SS5.SSS3">§4.5.3</a>). V4 keeps both, with a step of 0.001 and a sequence-wise loss weighted 0.0001 (<a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2">§4.2.2</a>), and so does V4.1 (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>).</p>
+<p>Figure 12.2 follows one token's choice with and without the bias. The bias pushes out experts 273 and 322, which the token scores highly, and brings in 66 and 201. The weights still come from the scores alone. So expert 31, held back by the most negative bias in the figure, stays in and still gets the largest weight.</p>
+<figure class="fig" id="fig-12-2"><div class="fig-plate"><img src="figures/12-2-one-token.svg" alt="Figure 12.2. One token's scores for 16 of the 384 experts, drawn as bars in two panels, with illustrative numbers. Top, without the bias: the 6 highest scores, for experts 31, 139, 273, 90, 226 and 322, are chosen. Bottom, with the bias: each bar is the score plus the expert's bias, with the part added drawn on top of the bar and the part taken away drawn as an outline. Experts 273 and 322, with biases of −0.25 and −0.10, drop out, and experts 66 and 201, with biases of 0.12 and 0.18, come in. Expert 31 has the most negative bias, −0.30, but stays in. Below, the weights of the 6 chosen experts come from their scores alone, scaled to add up to 1.5: 0.31 for expert 31, 0.29 for 139, 0.26 for 90, 0.24 for 226, 0.21 for 66 and 0.19 for 201." width="760" height="468" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 12.2.</span> One token choosing its six experts, with and without the bias.</figcaption></figure>
+<p>Su Jianlin derives the rule from a balance objective after all. Measure imbalance as the distance between the experts' loads and an even split, let only the biases change it, and step each bias by the sign of its gradient: that is the rule (<a href="https://kexue.fm/archives/10757">Su</a>, in Chinese). In Su's reading, what matters is not the absence of an extra loss but that balancing and learning the language no longer adjust the same parameters. Su also notes that adding the same number to every bias changes no choice, so the whole set can drift without harm. In 1214's released weights, the biases lie between 8.5 and 57.6, but the 384 biases that any one choice compares never span more than 2.94 (calculated).</p>
+<h3 id="text-and-images">Text and images</h3>
+<p>V4.1 reads images as well as text (<a href="ch15.html">chapter 15</a>). Its report notes that image tokens and text tokens have different vectors and may prefer different experts: "Balancing their aggregate load may therefore obscure modality-specific imbalance" (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1.SSS1">§2.1.1</a>). So each expert gets two biases, one for text tokens and one for image tokens. Each token's experts are chosen with the biases of its own kind, and weighted by its scores as before. After each training step, each set of biases is updated from the loads of its own kind of token, with the same step of 0.001 for both (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>). In the code, the image biases are <code>bias_vl</code>, used for the tokens inside an image (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L822">code</a>).</p>
+<p>Each of the 40 gates in the released weights has both sets, 384 numbers each, in FP32 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model-00023-of-00048.safetensors">one of its files</a>). Figure 12.3 sorts those of layer 20. Most experts need about the same bias: 323 of the 384 text biases lie within 0.05 of their median. The others are held back, 23 of them by more than 0.1, which says that without their biases, text tokens would crowd them. The image biases hold back fewer experts, and push 20 others forward by more than 0.1: experts that image tokens would otherwise leave idle.</p>
+<figure class="fig" id="fig-12-3"><div class="fig-plate"><img src="figures/12-3-released-biases.svg" alt="Figure 12.3. The 384 text biases and the 384 image biases of layer 20 in 1214's released weights, each set sorted from lowest to highest and drawn as a line, measured from its own median. Both lines stay close to 0 for most experts. The text line drops steeply at the left: its lowest bias is 0.46 below the median, and 23 experts lie more than 0.1 below it. The highest text bias is only 0.02 above it. Only 4 image biases lie more than 0.1 below the median, though the lowest is 0.57 below. The image line rises at the right, with 20 experts more than 0.1 above the median and the highest 0.29 above." width="760" height="330" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 12.3.</span> The text and image biases of one layer in the released weights, sorted.</figcaption></figure>
+<p>The two sets don't rank the experts alike. In every one of the 40 layers, the rank correlation between an expert's text bias and its image bias is negative, between −0.13 and −0.54 (calculated). The experts that one kind of token crowds tend to be ones the other kind leaves idle, which is the imbalance a single set of biases would hide.</p>
+<p>The three layers of DSpark, the drafter of <a href="ch28.html">chapter 28</a>, have 128 routed experts each, and choose 3 for each token (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L142">code</a>). Their biases are all zero in the released weights, so their experts are chosen by score alone.</p>
+<h3 id="no-more-fixed-routing-in-the-first-layers">No more fixed routing in the first layers</h3>
+<p>V3's first three layers kept ordinary dense feed-forward networks. V4 replaced them with expert layers that use <strong>hash routing</strong>: each token's experts are fixed in advance, looked up from its ID in the vocabulary (<a href="https://arxiv.org/html/2606.19348v1#S2.SS1">§2.1</a>). The idea comes from Hash Layers, in 2021, which route each token by a hash of its ID, with no routing parameters and no balancing term (<a href="https://arxiv.org/abs/2106.04426">abstract</a>). A random assignment balances poorly, because a few tokens are far more frequent than the rest. So the paper also tries a table built before training, which gives the most frequent tokens to the emptiest experts first (<a href="https://arxiv.org/html/2106.04426v3#S3.SS1">§3.1</a>).</p>
+<p>V4-Flash routes its first 3 layers this way (<a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS1">§4.2.1</a>). Its code keeps a fixed table of 129,280 × 6 expert numbers for each of them, one row per token in the vocabulary (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L559">V4 code</a>). The gate still weighs the 6 experts by its scores. Only the choice is fixed.</p>
+<p>1214 has no such layers. All 40 use the learned gate, its code has no table and neither has its checkpoint (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L794"><code>Gate</code></a>). The V4.1 report doesn't mention the change.</p>
+<h3 id="clipped-at-10">Clipped at 10</h3>
+<p>V4's report describes loss spikes in training that kept coming back after rollbacks. It ties them to outliers in the expert layers, which routing itself seemed to make worse (<a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3">§4.2.3</a>). It gives two remedies, and admits that it doesn't fully understand why they work:</p>
+<ul>
+<li><strong>Anticipatory Routing.</strong> Each step's experts are chosen with the parameters of an earlier step, so that the gate and the rest of the network don't change in lockstep. The choice is worked out ahead of time, which costs about 20% more time. So it runs only after a spike is detected, with a short rollback, and training returns to normal after a while.</li>
+<li><strong>Clamping.</strong> Of the two vectors that SwiGLU makes, the one that passes through SiLU is capped at 10 from above, and the other is kept between −10 and 10. V4 clamped throughout the training of both its models, and found that this removed the outliers without hurting performance.</li>
+</ul>
+<p>The clamping comes from OpenAI's gpt-oss models, whose model card calls their SwiGLU unconventional, with clamping and a residual connection, but gives no limit (<a href="https://arxiv.org/html/2508.10925v1#S2.SS2">§2.2</a>). V4.1 keeps clamping at 10 (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>), and 1214's code applies it in every expert, the shared one included (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L848">code</a>).</p>
+<p>The vector that passes through SiLU needs no lower limit, because SiLU of a large negative number is already close to 0: SiLU(−10) is about −0.00045. Above 0, SiLU grows almost as fast as its input. With both clamps, no hidden value inside an expert can exceed 10 × SiLU(10) ≈ 99.995 in size (calculated). The code's comment says the clamps keep the FP8 and FP4 values of training in range (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L833">code</a>). The values entering the third matrix are rounded to FP8 with one scale for every 32, so a single outlier would coarsen the steps of the other 31 in its group (<a href="ch11.html">chapter 11</a>).</p>
+<h3 id="where-the-experts-run">Where the experts run</h3>
+<p>The routed experts are stored in FP4 and the shared expert in FP8 (<a href="ch11.html">chapter 11</a>). One routed expert with its scales takes 18,800,640 bytes, and the 384 of one layer take 7.22 GB (calculated).</p>
+<p>In the reference code, each GPU holds an equal share of the routed experts and runs them on every token that chose them, and the GPUs then add up their results (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L904">code</a>). Serving systems use <strong>expert parallelism</strong>: the experts are spread over many GPUs, and each token is sent to the GPUs that hold its experts. DeepSeek's own service uses groups of 2 to 8 GPUs to read prompts and 64 to 128 GPUs to write answers (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L47-L49">deployment Q&amp;A</a>).</p>
+<p>Balance matters here too, since the busiest GPU sets the pace. Each GPU holds extra copies of busy experts, and the copies are reassigned from the loads measured over recent steps (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L125">deployment Q&amp;A</a>). When writing with 64 GPUs, each GPU holds 7 routed experts, one more than an even split, and the slowest GPU was measured at 1.09 times the average (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L131">deployment Q&amp;A</a>). <a href="ch20.html">Chapter 20</a> covers how the experts are split in training, and <a href="ch26.html">chapter 26</a> in service.</p>
+</section>
+<section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
+<h2 id="the-blueprint-page">The blueprint page</h2>
+<p>This page covers the expert layers of DeepSeek-V4.1-Flash-1214: their settings, the steps for one token, what one layer holds and what changed since V4. Each of the 40 layers has one expert layer, after its attention (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L994">code</a>).</p>
+<p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
+<h3 id="settings">Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Value</th>
+<th scope="col">What it sets</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Setting in config.json"><code>num_hidden_layers</code></td>
+<td data-label="Value">40</td>
+<td data-label="What it sets">Layers, each with an expert layer</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>hidden_size</code></td>
+<td data-label="Value">5120</td>
+<td data-label="What it sets">Numbers in a token's vector</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>n_routed_experts</code></td>
+<td data-label="Value">384</td>
+<td data-label="What it sets">Routed experts in each layer</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>n_shared_experts</code></td>
+<td data-label="Value">1</td>
+<td data-label="What it sets">Experts that every token passes through</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>num_experts_per_tok</code></td>
+<td data-label="Value">6</td>
+<td data-label="What it sets">Routed experts chosen for each token</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>moe_intermediate_size</code></td>
+<td data-label="Value">2304</td>
+<td data-label="What it sets">The hidden size of each expert</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>hidden_act</code></td>
+<td data-label="Value">silu</td>
+<td data-label="What it sets">The function inside each expert</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>swiglu_limit</code></td>
+<td data-label="Value">10.0</td>
+<td data-label="What it sets">Where the clamps sit</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>scoring_func</code></td>
+<td data-label="Value">sqrtsoftplus</td>
+<td data-label="What it sets">The gate's score function</td>
+<td data-label="Status">Reported for V4, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>topk_method</code></td>
+<td data-label="Value">noaux_tc</td>
+<td data-label="What it sets">Choose with biases, without an auxiliary loss</td>
+<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>norm_topk_prob</code></td>
+<td data-label="Value">true</td>
+<td data-label="What it sets">The 6 weights are divided by their sum</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>routed_scaling_factor</code></td>
+<td data-label="Value">1.5</td>
+<td data-label="What it sets">Then multiplied by 1.5</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>dspark_n_routed_experts</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it sets">Routed experts in each layer of DSpark</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting in config.json"><code>dspark_num_experts_per_tok</code></td>
+<td data-label="Value">3</td>
+<td data-label="What it sets">Routed experts chosen there for each token</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>These settings sit under <code>text_config</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json"><code>config.json</code></a>). The step of 0.001 for the biases and the weight of 0.0001 for the sequence-wise loss are reported. They belong to training, whose code isn't released.</p>
+<h3 id="order-of-steps">Order of steps</h3>
+<p class="status-note"><span class="status-cap">Status:</span> in the code, from <code>Block</code>, <code>Gate</code>, <code>Expert</code> and <code>MoE</code> in <code>inference/model.py</code>, with step 8 reported. The steps take one token through one expert layer.</p>
+<ol>
+<li><strong>Normalise.</strong> The token's vector, 5,120 numbers taken from the residual stream (<a href="ch13.html">chapter 13</a>), goes through RMSNorm.</li>
+<li><strong>Score.</strong> Multiply it by the gate's 384 × 5,120 matrix in FP32, and apply Sqrt(Softplus) to each of the 384 results.</li>
+<li><strong>Choose.</strong> Add each expert's bias, from the image set if the token is part of an image and from the text set otherwise. Keep the 6 experts with the highest sums.</li>
+<li><strong>Weigh.</strong> Take the 6 chosen experts' scores without their biases, divide them by their sum and multiply them by 1.5.</li>
+<li><strong>Run.</strong> Each chosen expert multiplies the vector by two matrices of 2,304 × 5,120, clamps the two results, applies SiLU to the first and multiplies them number by number. It scales the result by its weight, and a third matrix, of 5,120 × 2,304, brings it back to 5,120 numbers.</li>
+<li><strong>Share.</strong> The shared expert does the same, without a weight.</li>
+<li><strong>Add.</strong> Sum the 7 results and return them to the residual stream.</li>
+<li><strong>Update the biases, in training only.</strong> After each step, in each set, lower by 0.001 the bias of every expert that received more tokens of its kind than the average. Raise by 0.001 the bias of every expert that received fewer.</li>
+</ol>
+<p>The same steps as formulas, for one token x:</p>
+<pre><code class="language-text">z_i  = w_i · x                                    each of the 384 rows of the gate, in FP32
+s_i  = sqrt(ln(1 + e^z_i))                        the score, always above 0
+S    = the 6 experts with the highest s_i + b_i   b from the token's set: text or image
+g_i  = 1.5 · s_i / (sum of s_j over S)            for each i in S, so the 6 add up to 1.5
+E(x) = W2 · (SiLU(min(W1 · x, 10)) ⊙ clip(W3 · x, −10, 10))
+y    = sum of g_i · E_i(x) over S, plus E_shared(x)
+
+after each training step, for each set and each expert i:
+b_i  = b_i + 0.001 · sign(average load − load of i)
+</code></pre>
+<h3 id="what-one-layer-holds">What one layer holds</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Shape</th>
+<th scope="col">Parameters</th>
+<th scope="col">Stored as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Gate</td>
+<td data-label="Shape">384 × 5,120</td>
+<td data-label="Parameters">1,966,080</td>
+<td data-label="Stored as">BF16</td>
+</tr>
+<tr>
+<td data-label="Part">Text biases</td>
+<td data-label="Shape">384</td>
+<td data-label="Parameters">384</td>
+<td data-label="Stored as">FP32</td>
+</tr>
+<tr>
+<td data-label="Part">Image biases</td>
+<td data-label="Shape">384</td>
+<td data-label="Parameters">384</td>
+<td data-label="Stored as">FP32</td>
+</tr>
+<tr>
+<td data-label="Part">One routed expert</td>
+<td data-label="Shape">3 matrices of 2,304 × 5,120</td>
+<td data-label="Parameters">35,389,440</td>
+<td data-label="Stored as">FP4, a scale per 32</td>
+</tr>
+<tr>
+<td data-label="Part">All 384 routed experts</td>
+<td data-label="Shape"></td>
+<td data-label="Parameters">13,589,544,960</td>
+<td data-label="Stored as">FP4, a scale per 32</td>
+</tr>
+<tr>
+<td data-label="Part">Shared expert</td>
+<td data-label="Shape">3 matrices of 2,304 × 5,120</td>
+<td data-label="Parameters">35,389,440</td>
+<td data-label="Stored as">FP8, a scale per block of 32 × 32</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>One layer</strong></td>
+<td data-label="Shape"></td>
+<td data-label="Parameters"><strong>13,626,901,248</strong></td>
+<td data-label="Stored as"></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from <code>config.json</code>, with the formats from the checkpoint (<a href="ch11.html">chapter 11</a>). The expert layers of all 40 layers hold 545.0 billion parameters.</em></p>
+<h3 id="changed-since-v4">Changed since V4</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">V4-Flash</th>
+<th scope="col">V4.1-Flash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Layers with experts</td>
+<td data-label="V4-Flash">43</td>
+<td data-label="V4.1-Flash">40</td>
+</tr>
+<tr>
+<td data-label="">Numbers in a token's vector</td>
+<td data-label="V4-Flash">4,096</td>
+<td data-label="V4.1-Flash">5,120</td>
+</tr>
+<tr>
+<td data-label="">Routed experts per layer</td>
+<td data-label="V4-Flash">256</td>
+<td data-label="V4.1-Flash">384</td>
+</tr>
+<tr>
+<td data-label="">Hidden size of an expert</td>
+<td data-label="V4-Flash">2,048</td>
+<td data-label="V4.1-Flash">2,304</td>
+</tr>
+<tr>
+<td data-label="">Experts per token</td>
+<td data-label="V4-Flash">6 routed and 1 shared</td>
+<td data-label="V4.1-Flash">6 routed and 1 shared</td>
+</tr>
+<tr>
+<td data-label="">Routing in the first 3 layers</td>
+<td data-label="V4-Flash">Fixed by the token's ID</td>
+<td data-label="V4.1-Flash">The gate, as in every layer</td>
+</tr>
+<tr>
+<td data-label="">Sets of biases</td>
+<td data-label="V4-Flash">One</td>
+<td data-label="V4.1-Flash">Two, for text and for images</td>
+</tr>
+<tr>
+<td data-label="">Score function</td>
+<td data-label="V4-Flash">Sqrt(Softplus)</td>
+<td data-label="V4.1-Flash">Sqrt(Softplus)</td>
+</tr>
+<tr>
+<td data-label="">Factor on the routed weights</td>
+<td data-label="V4-Flash">1.5</td>
+<td data-label="V4.1-Flash">1.5</td>
+</tr>
+<tr>
+<td data-label="">Clamps inside each expert</td>
+<td data-label="V4-Flash">10</td>
+<td data-label="V4.1-Flash">10</td>
+</tr>
+<tr>
+<td data-label="">Bias step, weight of the sequence-wise loss</td>
+<td data-label="V4-Flash">0.001, 0.0001</td>
+<td data-label="V4.1-Flash">0.001, 0.0001</td>
+</tr>
+<tr>
+<td data-label="">Routed experts in all layers</td>
+<td data-label="V4-Flash">277.0 billion parameters</td>
+<td data-label="V4.1-Flash">543.6 billion parameters</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Status: reported, and in the code and configuration of both releases. The last row is calculated.</em></p>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>Work out the size of one expert, then the share of the backbone that the experts take, and how much of it one token uses. You need:</p>
+<ul>
+<li>The model's width, 5,120, and an expert's hidden size, 2,304.</li>
+<li>384 routed experts and 1 shared expert in each of 40 layers, with 6 routed experts chosen for each token.</li>
+<li>The backbone's 552 billion parameters.</li>
+</ul>
+<p>Try it before reading on.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Working</th>
+<th scope="col">Parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">One expert</td>
+<td data-label="Working">3 × 5,120 × 2,304</td>
+<td data-label="Parameters">35,389,440</td>
+</tr>
+<tr>
+<td data-label="Part">The experts of one layer</td>
+<td data-label="Working">385 × 35,389,440</td>
+<td data-label="Parameters">13,624,934,400</td>
+</tr>
+<tr>
+<td data-label="Part">The experts of 40 layers</td>
+<td data-label="Working">40 × 13,624,934,400</td>
+<td data-label="Parameters">544,997,376,000</td>
+</tr>
+<tr>
+<td data-label="Part">Used by one token in one layer</td>
+<td data-label="Working">7 × 35,389,440</td>
+<td data-label="Parameters">247,726,080</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>Used by one written token</strong></td>
+<td data-label="Working">40 × 247,726,080</td>
+<td data-label="Parameters"><strong>9,909,043,200</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The experts take 545.0 billion of the backbone's 552 billion parameters, 98.7%. A written token uses 9.9 billion of them, 1.8%, most of the 16 billion it uses in all. A token of the prompt goes through only the lower 20 layers (<a href="ch09.html">chapter 9</a>), so it uses 4.95 billion, most of its 8 billion (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>).</p>
+<p><strong>A second check.</strong> DSpark has 3 layers of 128 routed experts of the same size. They hold 3 × 128 × 35,389,440 = 13,589,544,960 parameters, about 13.6 billion: exactly as many as the 384 routed experts of one layer of the backbone.</p>
+</section>
+<section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
+<h2 id="what-isnt-public">What isn't public</h2>
+<ul>
+<li><strong>Why the routed experts' outputs are multiplied by 1.5.</strong> <code>routed_scaling_factor</code> is 1.5 in V4 and V4.1. V3.2-Exp's configuration, which keeps V3's experts, uses 2.5 with 8 experts per token. Neither value is explained.</li>
+<li><strong>Why the score function changed.</strong> V4's report replaced the sigmoid with Sqrt(Softplus) without a reason or a comparison. The step for the biases stayed at 0.001, although Su suggests that the step suited sigmoid scores, which lie between 0 and 1, and may need tuning again for other functions.</li>
+<li><strong>Why hash routing went.</strong> V4's code and report route its first three layers by token ID. 1214's code has no such layers, and V4.1's report doesn't mention the change.</li>
+<li><strong>How the biases were trained:</strong> whether the loads were counted over the whole batch or on each GPU, whether the step was lowered to 0 near the end, as in V3's last 500 billion tokens, and how the image biases were updated in steps with few images.</li>
+<li><strong>Whether V4.1 needed Anticipatory Routing.</strong> V4's report describes it as a remedy for loss spikes. V4.1's report mentions neither, and says only that its training on 45 trillion tokens had no instability.</li>
+<li><strong>How the sizes were chosen:</strong> 384 experts with a hidden size of 2,304, 6 of them per token, and one shared expert of the same size. V4.1's report gives no comparisons, and describes its sequence-wise loss only by its weight.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-next" aria-labelledby="next">
+<h2 id="next">Next</h2>
+<p>The expert layer's output goes back into the residual stream, which carries each token's vector from layer to layer. V4.1 widens that stream to four copies and mixes them with Single-Pass mHC, the subject of <a href="ch13.html">chapter 13</a>.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.1.1, §4.2.1, §4.2.2</td>
+<td data-label="Used for">The experts' sizes, the text and image biases, clamping at 10, the 8 and 16 billion parameters, training without instability</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §2.1, §4.2.1, §4.2.2, §4.2.3</td>
+<td data-label="Used for">Sqrt(Softplus), hash routing, V4-Flash's experts, loss spikes, Anticipatory Routing and clamping</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a>, §2.1.2, §4.2, §4.5.2, §4.5.3</td>
+<td data-label="Used for">Sigmoid scores, the bias rule in V3, the sequence-wise loss, the limit of 4 machines, the comparisons</td>
+<td data-label="Key"><code>deepseek2024v3</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></td>
+<td data-label="Used for">Settings, <code>Gate</code>, <code>Expert</code> and <code>MoE</code>, the biases in the checkpoint</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a></td>
+<td data-label="Used for">The hash table in V4's code</td>
+<td data-label="Key"><code>deepseek2026v4flash</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp">DeepSeek-V3.2-Exp repository</a></td>
+<td data-label="Used for">V3's experts: sigmoid scores, groups and a factor of 2.5</td>
+<td data-label="Key"><code>deepseek2025v32exp</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">Deployment Q&amp;A</a></td>
+<td data-label="Used for">Expert parallelism in DeepSeek's service, and extra copies of busy experts</td>
+<td data-label="Key"><code>deepseek2026deployqa</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/1701.06538">Outrageously Large Neural Networks</a></td>
+<td data-label="Used for">The sparsely gated mixture of experts, and the imbalance that feeds itself</td>
+<td data-label="Key"><code>shazeer2017moe</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2006.16668">GShard</a></td>
+<td data-label="Used for">Two experts per token, and expert capacity</td>
+<td data-label="Key"><code>lepikhin2020gshard</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2101.03961">Switch Transformers</a></td>
+<td data-label="Used for">One expert per token, the capacity factor, the auxiliary loss, the gate in float32</td>
+<td data-label="Key"><code>fedus2021switch</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2401.06066">DeepSeekMoE</a></td>
+<td data-label="Used for">Fine-grained and shared experts, routing collapse, the tests of both</td>
+<td data-label="Key"><code>dai2024deepseekmoe</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2402.07871">Scaling Laws for Fine-Grained Mixture of Experts</a></td>
+<td data-label="Used for">Granularity, and the saving over dense models</td>
+<td data-label="Key"><code>krajewski2024granularity</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2408.15664">Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts</a></td>
+<td data-label="Used for">The bias rule, its step, MaxVio and the results</td>
+<td data-label="Key"><code>wang2024auxfree</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2106.04426">Hash Layers for Large Sparse Models</a></td>
+<td data-label="Used for">Routing by token ID, and the balanced table</td>
+<td data-label="Key"><code>roller2021hash</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2508.10925">gpt-oss-120b and gpt-oss-20b model card</a></td>
+<td data-label="Used for">Clamping in SwiGLU</td>
+<td data-label="Key"><code>openai2025gptoss</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://kexue.fm/archives/10757">Su Jianlin on expert balancing</a>, in Chinese</td>
+<td data-label="Used for">The bias rule derived from a balance objective, and why the biases can drift, read in <a href="https://rohin-garg.github.io/kexue-en/translations/translation_10757.html">machine translation</a></td>
+<td data-label="Key"><code>su2025moe</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="ch11.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Chapter 11 · Fewer bits: FP8 and FP4</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="ch13.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 13 · The residual stream: Single-Pass mHC</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 704" width="760" height="704" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 22.3. What the encoder adds, and when</title>
+<desc id="d">Decision map for the 1214 reference encoder, not to scale. A grey start box, messages plus thinking_mode, forks into a blue thinking branch and an orange chat branch. In thinking mode the encoder writes BOS, always begins with the System token, adds the effort line once at index 0, and maps low, high, max or an integer in 1 to 100 to a budget. It keeps all reasoning if any tools are declared or drop_thinking is false; otherwise it drops reasoning before the last user-starting turn, where a mid-conversation system starts a turn and a tool-result-only user message does not. The header is Assistant then think; earlier turns use closing think. In chat mode there is no effort line and max is ignored, System appears only when message 0 is a system message, reasoning is never rendered, and the header is Assistant then closing think. BOS starts and EOS ends assistant turns in both modes. A lower panel, headed Both modes: content rules, lists three rules. Tools: declared on a system message, the schema block follows two newlines; calls use the spaced DSML tags; string true is raw text and string false is JSON; results are user-turn tool_result blocks sorted by call order, and namespaces use ns::name. Images: each image block becomes the deepseek_image placeholder, parts are joined by two newlines, media follow prompt order, a typed placeholder is rejected, and prepare_vl_inputs expands the placeholder to an image span with ID 129264. Quick tasks: action adds Assistant then think in thinking mode or closing think in chat mode before the action token; query, authority, domain and read_url append directly; title follows EOS.</desc>
+<rect x="0" y="0" width="760" height="704" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">What the encoder adds, and when</text>
+<text x="744" y="26" font-size="11.5" font-weight="400" fill="#666666" text-anchor="end">reference encoder, 1214</text>
+<rect x="270.00" y="40.00" width="220.00" height="30.00" fill="#e7e7e7" rx="4"/>
+<text x="380" y="59" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">messages + thinking_mode</text>
+<path d="M 340 70 L 195 92" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 420 70 L 565 92" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="16.00" y="94.00" width="354.00" height="30.00" fill="#bed8f6" rx="4"/>
+<text x="193" y="113" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">thinking_mode = "thinking"</text>
+<rect x="390.00" y="94.00" width="354.00" height="30.00" fill="#fbd4c1" rx="4"/>
+<text x="567" y="113" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">thinking_mode = "chat"</text>
+<rect x="16.00" y="136.00" width="354.00" height="250.00" fill="#eef4fc" rx="4"/>
+<rect x="390.00" y="136.00" width="354.00" height="250.00" fill="#fdf0e9" rx="4"/>
+<text x="28" y="158" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">At index 0</text>
+<text x="28" y="177" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• BOS, then &lt;｜System｜&gt; always</text>
+<text x="28" y="196" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• effort line once: low 50 · high 75 (default) · max 100</text>
+<text x="28" y="213" font-size="11" font-weight="400" fill="#191919" text-anchor="start">  or an integer from 1 to 100</text>
+<text x="28" y="240" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Reasoning kept?</text>
+<text x="28" y="259" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• any tools declared → keep all</text>
+<text x="28" y="278" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• drop_thinking=False → keep all</text>
+<text x="28" y="297" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• otherwise drop before the last user-starting turn</text>
+<text x="40" y="314" font-size="10.5" font-weight="400" fill="#555555" text-anchor="start">(a mid-system starts one; a tool-result-only user does not)</text>
+<text x="28" y="344" font-size="11" font-weight="400" fill="#191919" text-anchor="start">Header: &lt;｜Assistant｜&gt;&lt;think&gt;; earlier turns &lt;/think&gt;</text>
+<text x="28" y="372" font-size="10.5" font-weight="400" fill="#555555" text-anchor="start">and every earlier assistant keeps its content, not its reasoning</text>
+<text x="402" y="158" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">At index 0</text>
+<text x="402" y="177" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• no effort line; max is ignored</text>
+<text x="402" y="196" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• &lt;｜System｜&gt; only when message 0 is system</text>
+<text x="402" y="215" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• no system message → prompt starts &lt;｜User｜&gt;</text>
+<text x="402" y="242" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">Reasoning</text>
+<text x="402" y="261" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• reasoning fields are never rendered</text>
+<text x="402" y="280" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• header: &lt;｜Assistant｜&gt;&lt;/think&gt;</text>
+<text x="402" y="299" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• drop_thinking has no effect in chat mode</text>
+<text x="402" y="326" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">What is the same</text>
+<text x="402" y="345" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• BOS starts the prompt</text>
+<text x="402" y="364" font-size="11" font-weight="400" fill="#191919" text-anchor="start">• every assistant turn ends &lt;｜end▁of▁sentence｜&gt;</text>
+<rect x="16.00" y="400.00" width="728.00" height="262.00" fill="#f3f3f3" rx="4"/>
+<text x="28" y="422" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Both modes: content rules</text>
+<rect x="28.00" y="433.00" width="76.00" height="20.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="66" y="447" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">Tools</text>
+<text x="116" y="446" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">Declared on a system message: after the content, two newlines and the ## Tools block; schemas are JSON lines.</text>
+<text x="116" y="463" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">Call: &lt;｜DSML｜ calls&gt; … &lt;｜DSML｜ invoke name="…"&gt; … parameter lines … &lt;/｜DSML｜ invoke&gt; &lt;/｜DSML｜ calls&gt;.</text>
+<text x="116" y="480" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">string="true" keeps raw text; string="false" writes JSON. Results are &lt;｜User｜&gt;&lt;tool_result&gt;…&lt;/tool_result&gt; user turns,</text>
+<text x="116" y="497" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">sorted by call order; namespaces use ns::name.</text>
+<rect x="28.00" y="523.00" width="76.00" height="20.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="66" y="537" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">Images</text>
+<text x="116" y="536" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">Each image content block becomes &lt;｜deepseek_image｜&gt;; text and image parts are joined by two newlines.</text>
+<text x="116" y="553" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">media records follow prompt order; a typed placeholder in text is rejected.</text>
+<text x="116" y="570" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">prepare_vl_inputs later expands one placeholder to an image span of tokens with ID 129264.</text>
+<rect x="28.00" y="597.00" width="76.00" height="20.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="66" y="611" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">Quick tasks</text>
+<text x="116" y="610" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">The task field adds a control token without a new chat turn: action adds &lt;｜Assistant｜&gt;&lt;think&gt; in thinking</text>
+<text x="116" y="627" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">mode or &lt;/think&gt; in chat mode, then &lt;｜action｜&gt;; query, authority, domain and read_url append directly.</text>
+<text x="116" y="644" font-size="10.3" font-weight="400" fill="#191919" text-anchor="start">title follows the assistant's EOS.</text>
+<line x1="28" y1="514" x2="736" y2="514" stroke="#d6d6d6" stroke-width="0.8"/>
+<line x1="28" y1="587" x2="736" y2="587" stroke="#d6d6d6" stroke-width="0.8"/>
+<text x="16" y="684" font-size="10.5" font-weight="400" fill="#555555" text-anchor="start">A schematic: boxes are not to scale; every rule is from the 1214 reference encoder.</text>
+</svg>

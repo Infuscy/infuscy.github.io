@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 14.3. Fetching rows from host memory while the first layers run</title>
+<desc id="d">The timing of one forward pass, not to scale. The top lane shows the GPU's work in order: working out the row numbers, the embedding, layer 0, Engram and layer 1, layers 2 to 13, Engram and layer 14, and layers 15 to 39. The bottom lane shows the network card copying rows from host memory into GPU memory, starting once the row numbers are known: first the rows for layer 1, which have the time of the embedding and layer 0 to arrive, then the rows for layer 14, which have 13 layers more. A note says that an expert layer can't be fetched this way, because its experts are chosen from the vector that reaches it, and that in DeepSeek's service the rows come from each server's host memory while the scales are already in GPU memory.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="300.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<rect x="24.00" y="12.00" width="12.00" height="12.00" fill="#e7e7e7" rx="1.5"/>
+<text x="42" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">GPU work</text>
+<rect x="116.80" y="12.00" width="12.00" height="12.00" fill="#fbd4c1" rx="1.5" stroke="#f47230" stroke-width="1.2"/>
+<text x="134.8" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Engram adds rows</text>
+<rect x="262.40" y="12.00" width="12.00" height="12.00" fill="#bed8f6" rx="1.5" stroke="#257de0" stroke-width="1.2"/>
+<text x="280.4" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">rows copied from host memory</text>
+<text x="736" y="22" font-size="11" font-weight="400" fill="#666666" text-anchor="end">not to scale</text>
+<text x="24" y="89" font-size="12" font-weight="600" fill="#191919" text-anchor="start">GPU</text>
+<text x="24" y="162" font-size="12" font-weight="600" fill="#191919" text-anchor="start">network</text>
+<text x="24" y="176" font-size="12" font-weight="600" fill="#191919" text-anchor="start">card</text>
+<rect x="113.00" y="70.00" width="82.00" height="30.00" fill="#e7e7e7" rx="2"/>
+<text x="154" y="89" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">row numbers</text>
+<rect x="197.00" y="70.00" width="70.00" height="30.00" fill="#e7e7e7" rx="2"/>
+<text x="232" y="89" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">embedding</text>
+<rect x="269.00" y="70.00" width="66.00" height="30.00" fill="#e7e7e7" rx="2"/>
+<text x="302" y="89" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">layer 0</text>
+<rect x="337.00" y="70.00" width="14.00" height="30.00" fill="#fbd4c1" rx="2" stroke="#f47230" stroke-width="1.2"/>
+<text x="344" y="89" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">E</text>
+<rect x="353.00" y="70.00" width="58.00" height="30.00" fill="#e7e7e7" rx="2"/>
+<text x="382" y="89" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">layer 1</text>
+<rect x="413.00" y="70.00" width="160.00" height="30.00" fill="#e7e7e7" rx="2"/>
+<text x="493" y="89" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">layers 2 to 13</text>
+<rect x="575.00" y="70.00" width="14.00" height="30.00" fill="#fbd4c1" rx="2" stroke="#f47230" stroke-width="1.2"/>
+<text x="582" y="89" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">E</text>
+<rect x="591.00" y="70.00" width="58.00" height="30.00" fill="#e7e7e7" rx="2"/>
+<text x="620" y="89" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">layer 14</text>
+<rect x="651.00" y="70.00" width="84.00" height="30.00" fill="#e7e7e7" rx="2"/>
+<text x="693" y="89" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">layers 15 to 39</text>
+<text x="344" y="62" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Engram</text>
+<text x="582" y="62" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">Engram</text>
+<rect x="197.00" y="150.00" width="134.00" height="30.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1.2"/>
+<text x="264" y="169" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">rows for layer 1</text>
+<rect x="355.00" y="150.00" width="178.00" height="30.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1.2"/>
+<text x="444" y="169" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">rows for layer 14</text>
+<polyline points="154.00,100.00 154.00,165.00 195.00,165.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="331.00,165.00 344.00,165.00 344.00,102.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="533.00,165.00 582.00,165.00 582.00,102.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="24" y="216" font-size="12" font-weight="400" fill="#191919" text-anchor="start">The row numbers depend only on the tokens, so copying starts before the first layer. The rows</text>
+<text x="24" y="234" font-size="12" font-weight="400" fill="#191919" text-anchor="start">for layer 1 have the time of the embedding and layer 0 to arrive, and those for layer 14 have 13 layers more.</text>
+<text x="24" y="262" font-size="11" font-weight="400" fill="#666666" text-anchor="start">An expert layer can't be fetched this way, because its experts are chosen from the vector that reaches it.</text>
+<text x="24" y="278" font-size="11" font-weight="400" fill="#666666" text-anchor="start">In DeepSeek's service the rows come from each server's host memory, and the scales are already in GPU memory.</text>
+</svg>

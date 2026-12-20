@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 488" width="760" height="488" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 14.1. One position's path through Engram, from a run of tokens to the four copies</title>
+<desc id="d">One position's path through Engram before layer 1, for the text of Alexander the Great. At the top, the four tokens of, Alexander, the and Great, the current one, in groups 251, 15,695, 237 and 2,049 after tokeniser compression. Below them, the three runs that end at Great, of 2, 3 and 4 tokens, each giving 8 row numbers. Below that, layer 1's table of 384,006,168 rows of 256 numbers, drawn as a bar split into 24 ranges, with a mark at each of the 24 rows read. The 24 rows, laid end to end, make 6,144 numbers, which a projection of 25,600 by 6,144 turns into a value of 5,120 numbers and 4 keys. On the right, four new copies of the residual stream, each made of the copy as it arrived from layer 0 plus the value times that copy's gate. A note says that each gate compares a copy with its key, and is near 1 where the two agree and near 0 where they point opposite ways.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="488.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
+<rect x="24.00" y="12.00" width="12.00" height="12.00" fill="#bed8f6" rx="1.5" stroke="#257de0" stroke-width="1.2"/>
+<text x="42" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">rows read from the table</text>
+<rect x="222.40" y="12.00" width="12.00" height="12.00" fill="#fbd4c1" rx="1.5" stroke="#f47230" stroke-width="1.2"/>
+<text x="240.4" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">added to the copies</text>
+<rect x="387.80" y="12.00" width="12.00" height="12.00" fill="#e7e7e7" rx="1.5"/>
+<text x="405.8" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">keys and gates</text>
+<text x="736" y="22" font-size="11" font-weight="400" fill="#666666" text-anchor="end">one position, before layer 1</text>
+<text x="24" y="68" font-size="12" font-weight="600" fill="#191919" text-anchor="start">tokens</text>
+<text x="24" y="94" font-size="12" font-weight="600" fill="#191919" text-anchor="start">groups</text>
+<rect x="136.00" y="50.00" width="100.00" height="26.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="186" y="68" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">of</text>
+<text x="186" y="94" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">251</text>
+<rect x="240.00" y="50.00" width="100.00" height="26.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="290" y="68" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Alexander</text>
+<text x="290" y="94" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">15,695</text>
+<rect x="344.00" y="50.00" width="100.00" height="26.00" fill="#ffffff" rx="3" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="394" y="68" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">the</text>
+<text x="394" y="94" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">237</text>
+<rect x="448.00" y="50.00" width="100.00" height="26.00" fill="#ffffff" rx="3" stroke="#191919" stroke-width="1.4"/>
+<text x="498" y="68" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Great</text>
+<text x="498" y="94" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">2,049</text>
+<text x="498" y="44" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">position t</text>
+<polyline points="346.00,111.00 346.00,116.00 546.00,116.00 546.00,111.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="338" y="120" font-size="11" font-weight="400" fill="#666666" text-anchor="end">run of 2</text>
+<line x1="548.00" y1="116.00" x2="568.00" y2="116.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="572.00" y="109.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="592.50" y="109.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="613.00" y="109.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="633.50" y="109.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="654.00" y="109.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="674.50" y="109.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="695.00" y="109.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="715.50" y="109.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<polyline points="242.00,131.00 242.00,136.00 546.00,136.00 546.00,131.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="234" y="140" font-size="11" font-weight="400" fill="#666666" text-anchor="end">run of 3</text>
+<line x1="548.00" y1="136.00" x2="568.00" y2="136.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="572.00" y="129.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="592.50" y="129.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="613.00" y="129.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="633.50" y="129.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="654.00" y="129.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="674.50" y="129.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="695.00" y="129.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="715.50" y="129.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<polyline points="138.00,151.00 138.00,156.00 546.00,156.00 546.00,151.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="130" y="160" font-size="11" font-weight="400" fill="#666666" text-anchor="end">run of 4</text>
+<line x1="548.00" y1="156.00" x2="568.00" y2="156.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="572.00" y="149.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="592.50" y="149.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="613.00" y="149.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="633.50" y="149.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="654.00" y="149.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="674.50" y="149.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="695.00" y="149.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<rect x="715.50" y="149.00" width="18.50" height="14.00" fill="#bed8f6" rx="2" stroke="#257de0" stroke-width="1"/>
+<text x="654" y="100" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">8 row numbers for each run</text>
+<text x="24" y="192" font-size="11" font-weight="400" fill="#666666" text-anchor="start">layer 1's table, 384,006,168 rows of 256 numbers</text>
+<line x1="654.00" y1="166.00" x2="654.00" y2="198.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="662" y="186" font-size="11" font-weight="400" fill="#666666" text-anchor="start">24 rows</text>
+<rect x="24.00" y="200.00" width="712.00" height="20.00" fill="#e7e7e7" rx="2"/>
+<line x1="53.67" y1="200.00" x2="53.67" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="83.33" y1="200.00" x2="83.33" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="113.00" y1="200.00" x2="113.00" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="142.67" y1="200.00" x2="142.67" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="172.33" y1="200.00" x2="172.33" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="202.00" y1="200.00" x2="202.00" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="231.66" y1="200.00" x2="231.66" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="261.33" y1="200.00" x2="261.33" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="291.00" y1="200.00" x2="291.00" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="320.66" y1="200.00" x2="320.66" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="350.33" y1="200.00" x2="350.33" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="380.00" y1="200.00" x2="380.00" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="409.66" y1="200.00" x2="409.66" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="439.33" y1="200.00" x2="439.33" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="469.00" y1="200.00" x2="469.00" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="498.66" y1="200.00" x2="498.66" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="528.33" y1="200.00" x2="528.33" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="558.00" y1="200.00" x2="558.00" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="587.67" y1="200.00" x2="587.67" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="617.33" y1="200.00" x2="617.33" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="647.00" y1="200.00" x2="647.00" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="676.67" y1="200.00" x2="676.67" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<line x1="706.33" y1="200.00" x2="706.33" y2="220.00" stroke="#ffffff" stroke-width="1"/>
+<rect x="42.82" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="80.20" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="86.35" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="135.88" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="151.91" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="177.32" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="219.75" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="233.97" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="263.54" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="308.76" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="332.27" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="377.49" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="408.28" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="425.03" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="451.84" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="483.97" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="518.76" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="541.48" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="558.39" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="596.83" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="622.58" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="661.38" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="704.48" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<rect x="723.66" y="200.00" width="2.50" height="20.00" fill="#257de0"/>
+<line x1="144.00" y1="222.00" x2="144.00" y2="260.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="24.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="34.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="44.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="54.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="64.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="74.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="84.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="94.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="104.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="114.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="124.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="134.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="144.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="154.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="164.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="174.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="184.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="194.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="204.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="214.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="224.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="234.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="244.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<rect x="254.00" y="262.00" width="9.00" height="20.00" fill="#bed8f6" rx="1"/>
+<text x="24" y="298" font-size="11" font-weight="400" fill="#666666" text-anchor="start">24 rows end to end,</text>
+<text x="24" y="312" font-size="11" font-weight="400" fill="#666666" text-anchor="start">6,144 numbers</text>
+<line x1="264.00" y1="272.00" x2="282.00" y2="272.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="284.00" y="254.00" width="120.00" height="36.00" fill="#ffffff" rx="3" stroke="#191919" stroke-width="1.4"/>
+<text x="344" y="269" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">projection</text>
+<text x="344" y="283" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">25,600 × 6,144</text>
+<line x1="404.00" y1="272.00" x2="426.00" y2="272.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="428.00" y="259.00" width="80.00" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="468" y="276" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">value</text>
+<text x="468" y="252" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">5,120 numbers</text>
+<polyline points="344.00,290.00 344.00,347.00 426.00,347.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="428.00" y="334.00" width="80.00" height="26.00" fill="#e7e7e7" rx="3"/>
+<text x="468" y="351" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">4 keys</text>
+<line x1="588.00" y1="317.00" x2="588.00" y2="452.00" stroke="#666666" stroke-width="1.2"/>
+<line x1="650.00" y1="317.00" x2="650.00" y2="466.00" stroke="#666666" stroke-width="1.2"/>
+<polyline points="508.00,272.00 526.00,272.00 556.00,317.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="558.00" y="304.00" width="60.00" height="26.00" fill="#e7e7e7" rx="3"/>
+<text x="588" y="321" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">× gate 0</text>
+<line x1="618.00" y1="317.00" x2="640.00" y2="317.00" stroke="#666666" stroke-width="1.2"/>
+<circle cx="650" cy="317" r="9" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+<text x="650" y="321.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">+</text>
+<line x1="659.00" y1="317.00" x2="674.00" y2="317.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="676.00" y="304.00" width="60.00" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="706" y="321" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">copy 0</text>
+<polyline points="508.00,272.00 526.00,272.00 556.00,351.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="558.00" y="338.00" width="60.00" height="26.00" fill="#e7e7e7" rx="3"/>
+<text x="588" y="355" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">× gate 1</text>
+<line x1="618.00" y1="351.00" x2="640.00" y2="351.00" stroke="#666666" stroke-width="1.2"/>
+<circle cx="650" cy="351" r="9" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+<text x="650" y="355.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">+</text>
+<line x1="659.00" y1="351.00" x2="674.00" y2="351.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="676.00" y="338.00" width="60.00" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="706" y="355" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">copy 1</text>
+<polyline points="508.00,272.00 526.00,272.00 556.00,385.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="558.00" y="372.00" width="60.00" height="26.00" fill="#e7e7e7" rx="3"/>
+<text x="588" y="389" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">× gate 2</text>
+<line x1="618.00" y1="385.00" x2="640.00" y2="385.00" stroke="#666666" stroke-width="1.2"/>
+<circle cx="650" cy="385" r="9" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+<text x="650" y="389.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">+</text>
+<line x1="659.00" y1="385.00" x2="674.00" y2="385.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="676.00" y="372.00" width="60.00" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="706" y="389" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">copy 2</text>
+<polyline points="508.00,272.00 526.00,272.00 556.00,419.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="558.00" y="406.00" width="60.00" height="26.00" fill="#e7e7e7" rx="3"/>
+<text x="588" y="423" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">× gate 3</text>
+<line x1="618.00" y1="419.00" x2="640.00" y2="419.00" stroke="#666666" stroke-width="1.2"/>
+<circle cx="650" cy="419" r="9" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+<text x="650" y="423.5" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">+</text>
+<line x1="659.00" y1="419.00" x2="674.00" y2="419.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="676.00" y="406.00" width="60.00" height="26.00" fill="#fbd4c1" rx="3" stroke="#f47230" stroke-width="1.2"/>
+<text x="706" y="423" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">copy 3</text>
+<text x="706" y="296" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">new copies</text>
+<polyline points="468.00,360.00 468.00,452.00 588.00,452.00 588.00,434.00" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="24" y="418" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Each gate compares a copy with its key,</text>
+<text x="24" y="432" font-size="11" font-weight="400" fill="#666666" text-anchor="start">and is near 1 where the two agree and</text>
+<text x="24" y="446" font-size="11" font-weight="400" fill="#666666" text-anchor="start">near 0 where they point opposite ways.</text>
+<line x1="650.00" y1="466.00" x2="650.00" y2="430.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="736" y="478" font-size="11" font-weight="400" fill="#666666" text-anchor="end">the copies, as they arrive from layer 0</text>
+</svg>

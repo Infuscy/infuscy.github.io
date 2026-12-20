@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 616" width="760" height="616" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 5.3. Bits, FP4 codes and a shared scale: how FP32, BF16, FP16, FP8 and FP4 trade range for precision</title>
+<desc id="d">Figure 5.3. Three stacked panels on number formats. The top panel rows of one-bit boxes show FP32 (1 sign, 8 exponent, 23 fraction; 24 bits of precision; largest 3.4 × 10³⁸), BF16 (1, 8, 7; 8 bits; largest 3.4 × 10³⁸), FP16 (1, 5, 10; 11 bits; largest 65,504), FP8 E4M3 (1, 4, 3; 4 bits; largest 448) and FP4 E2M1 (1, 2, 1; 2 bits; largest 6). Sign boxes are orange, exponent boxes blue and fraction boxes green. The middle panel plots the eight non-negative FP4 codes on a line from 0 to 6: 0, 0.5, 1, 1.5, 2, 3, 4 and 6, with steps of 0.5 up to 2 and then 1, 1 and 2. The bottom panel shows 16 four-bit codes, each labelled q, sharing one byte labelled s, an E4M3 scale; decoded values are s × q. A line below works one V4.1 main KV entry: 512 codes = 32 groups, 256 B of codes plus 32 B of scales = 288 B.</desc>
+<rect x="0" y="0" width="760" height="616" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">From 32 bits to 4: layouts, codes and scales</text>
+<text x="16.0" y="44.0" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">A format spends bits on range (exponent) and precision (fraction). Each box is one bit.</text>
+<rect x="430.00" y="54.00" width="11.00" height="11.00" fill="#f47230" stroke="none" stroke-width="1" rx="1.5"/>
+<text x="446.0" y="64.0" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">sign</text>
+<rect x="514.00" y="54.00" width="11.00" height="11.00" fill="#257de0" stroke="none" stroke-width="1" rx="1.5"/>
+<text x="530.0" y="64.0" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">exponent</text>
+<rect x="626.00" y="54.00" width="11.00" height="11.00" fill="#00b894" stroke="none" stroke-width="1" rx="1.5"/>
+<text x="642.0" y="64.0" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">fraction</text>
+<text x="16.0" y="96.0" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">FP32</text>
+<text x="16.0" y="108.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">(1, 8, 23)</text>
+<rect x="160.00" y="84.00" width="12.00" height="20.00" fill="#f47230" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="173.00" y="84.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="186.00" y="84.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="199.00" y="84.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="212.00" y="84.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="225.00" y="84.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="238.00" y="84.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="251.00" y="84.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="264.00" y="84.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="277.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="290.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="303.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="316.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="329.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="342.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="355.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="368.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="381.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="394.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="407.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="420.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="433.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="446.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="459.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="472.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="485.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="498.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="511.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="524.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="537.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="550.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="563.00" y="84.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<text x="592.0" y="94.0" font-size="9.6" font-weight="600" fill="#191919" text-anchor="start">24 bits of precision</text>
+<text x="592.0" y="106.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">largest 3.4 × 10³⁸</text>
+<text x="16.0" y="126.0" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">BF16</text>
+<text x="16.0" y="138.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">(1, 8, 7)</text>
+<rect x="160.00" y="114.00" width="12.00" height="20.00" fill="#f47230" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="173.00" y="114.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="186.00" y="114.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="199.00" y="114.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="212.00" y="114.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="225.00" y="114.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="238.00" y="114.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="251.00" y="114.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="264.00" y="114.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="277.00" y="114.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="290.00" y="114.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="303.00" y="114.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="316.00" y="114.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="329.00" y="114.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="342.00" y="114.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="355.00" y="114.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<text x="592.0" y="124.0" font-size="9.6" font-weight="600" fill="#191919" text-anchor="start">8 bits of precision</text>
+<text x="592.0" y="136.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">largest 3.4 × 10³⁸</text>
+<text x="16.0" y="156.0" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">FP16</text>
+<text x="16.0" y="168.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">(1, 5, 10)</text>
+<rect x="160.00" y="144.00" width="12.00" height="20.00" fill="#f47230" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="173.00" y="144.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="186.00" y="144.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="199.00" y="144.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="212.00" y="144.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="225.00" y="144.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="238.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="251.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="264.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="277.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="290.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="303.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="316.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="329.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="342.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="355.00" y="144.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<text x="592.0" y="154.0" font-size="9.6" font-weight="600" fill="#191919" text-anchor="start">11 bits of precision</text>
+<text x="592.0" y="166.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">largest 65,504</text>
+<text x="16.0" y="186.0" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">FP8 E4M3</text>
+<text x="16.0" y="198.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">(1, 4, 3)</text>
+<rect x="160.00" y="174.00" width="12.00" height="20.00" fill="#f47230" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="173.00" y="174.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="186.00" y="174.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="199.00" y="174.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="212.00" y="174.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="225.00" y="174.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="238.00" y="174.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="251.00" y="174.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<text x="592.0" y="184.0" font-size="9.6" font-weight="600" fill="#191919" text-anchor="start">4 bits of precision</text>
+<text x="592.0" y="196.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">largest 448</text>
+<text x="16.0" y="216.0" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">FP4 E2M1</text>
+<text x="16.0" y="228.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">(1, 2, 1)</text>
+<rect x="160.00" y="204.00" width="12.00" height="20.00" fill="#f47230" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="173.00" y="204.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="186.00" y="204.00" width="12.00" height="20.00" fill="#257de0" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<rect x="199.00" y="204.00" width="12.00" height="20.00" fill="#00b894" stroke="#ffffff" stroke-width="0.8" rx="1.2"/>
+<text x="592.0" y="214.0" font-size="9.6" font-weight="600" fill="#191919" text-anchor="start">2 bits of precision</text>
+<text x="592.0" y="226.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">largest 6</text>
+<text x="16.0" y="246.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">The sign box is orange, the exponent boxes blue and the fraction boxes green. A format with f fraction bits has f + 1 bits of precision.</text>
+<rect x="12.00" y="260.00" width="736.00" height="156.00" fill="#fafafa" stroke="#e2e2e2" stroke-width="1.0" rx="3"/>
+<text x="26.0" y="282.0" font-size="12.0" font-weight="600" fill="#191919" text-anchor="start">FP4 E2M1: the eight non-negative codes</text>
+<line x1="48.00" y1="368.00" x2="722.00" y2="368.00" stroke="#949494" stroke-width="1.2"/>
+<line x1="174.33" y1="363.00" x2="174.33" y2="373.00" stroke="#949494" stroke-width="1.0"/>
+<text x="174.3" y="390.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<line x1="282.67" y1="363.00" x2="282.67" y2="373.00" stroke="#949494" stroke-width="1.0"/>
+<text x="282.7" y="390.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<line x1="391.00" y1="363.00" x2="391.00" y2="373.00" stroke="#949494" stroke-width="1.0"/>
+<text x="391.0" y="390.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">3</text>
+<line x1="499.33" y1="363.00" x2="499.33" y2="373.00" stroke="#949494" stroke-width="1.0"/>
+<text x="499.3" y="390.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<line x1="607.67" y1="363.00" x2="607.67" y2="373.00" stroke="#949494" stroke-width="1.0"/>
+<text x="607.7" y="390.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">5</text>
+<line x1="716.00" y1="363.00" x2="716.00" y2="373.00" stroke="#949494" stroke-width="1.0"/>
+<text x="716.0" y="390.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">6</text>
+<circle cx="66.00" cy="368.00" r="4.8" fill="#f47230" stroke="#ffffff" stroke-width="1.2"/>
+<text x="66.0" y="353.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">0</text>
+<line x1="66.00" y1="359.00" x2="66.00" y2="362.00" stroke="#949494" stroke-width="0.8"/>
+<circle cx="120.17" cy="368.00" r="4.8" fill="#f47230" stroke="#ffffff" stroke-width="1.2"/>
+<text x="120.2" y="353.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">0.5</text>
+<line x1="120.17" y1="359.00" x2="120.17" y2="362.00" stroke="#949494" stroke-width="0.8"/>
+<circle cx="174.33" cy="368.00" r="4.8" fill="#f47230" stroke="#ffffff" stroke-width="1.2"/>
+<text x="174.3" y="353.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">1</text>
+<line x1="174.33" y1="359.00" x2="174.33" y2="362.00" stroke="#949494" stroke-width="0.8"/>
+<circle cx="228.50" cy="368.00" r="4.8" fill="#f47230" stroke="#ffffff" stroke-width="1.2"/>
+<text x="228.5" y="353.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">1.5</text>
+<line x1="228.50" y1="359.00" x2="228.50" y2="362.00" stroke="#949494" stroke-width="0.8"/>
+<circle cx="282.67" cy="368.00" r="4.8" fill="#f47230" stroke="#ffffff" stroke-width="1.2"/>
+<text x="282.7" y="353.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">2</text>
+<line x1="282.67" y1="359.00" x2="282.67" y2="362.00" stroke="#949494" stroke-width="0.8"/>
+<circle cx="391.00" cy="368.00" r="4.8" fill="#f47230" stroke="#ffffff" stroke-width="1.2"/>
+<text x="391.0" y="353.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">3</text>
+<line x1="391.00" y1="359.00" x2="391.00" y2="362.00" stroke="#949494" stroke-width="0.8"/>
+<circle cx="499.33" cy="368.00" r="4.8" fill="#f47230" stroke="#ffffff" stroke-width="1.2"/>
+<text x="499.3" y="353.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">4</text>
+<line x1="499.33" y1="359.00" x2="499.33" y2="362.00" stroke="#949494" stroke-width="0.8"/>
+<circle cx="716.00" cy="368.00" r="4.8" fill="#f47230" stroke="#ffffff" stroke-width="1.2"/>
+<text x="716.0" y="353.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="middle">6</text>
+<line x1="716.00" y1="359.00" x2="716.00" y2="362.00" stroke="#949494" stroke-width="0.8"/>
+<path d="M 499.3 328.0 V 321.0 H 716.0 V 328.0" fill="none" stroke="#666666" stroke-width="1.0"/>
+<text x="607.7" y="317.0" font-size="9.2" font-weight="600" fill="#666666" text-anchor="middle">gap of 2</text>
+<text x="26.0" y="402.0" font-size="8.9" font-weight="400" fill="#666666" text-anchor="start">Steps between codes: 0.5, 0.5, 0.5, 0.5, 1, 1, 2. The gaps widen as the values grow, so small values lose precision first.</text>
+<rect x="12.00" y="426.00" width="736.00" height="134.00" fill="#fafafa" stroke="#e2e2e2" stroke-width="1.0" rx="3"/>
+<text x="26.0" y="448.0" font-size="12.0" font-weight="600" fill="#191919" text-anchor="start">One E4M3 scale for each group of 16 FP4 codes</text>
+<rect x="36.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="46.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<text x="46.0" y="496.0" font-size="8.4" font-weight="400" fill="#666666" text-anchor="middle">one code</text>
+<rect x="60.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="70.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="84.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="94.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="108.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="118.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="132.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="142.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="156.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="166.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="180.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="190.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="204.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="214.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="228.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="238.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="252.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="262.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="276.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="286.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="300.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="310.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="324.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="334.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="348.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="358.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="372.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="382.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<rect x="396.00" y="462.00" width="20.00" height="20.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
+<text x="406.0" y="476.0" font-size="9.2" font-weight="600" fill="#175ca8" text-anchor="middle">q</text>
+<line x1="36.00" y1="506.00" x2="416.00" y2="506.00" stroke="#666666" stroke-width="1.0"/>
+<line x1="36.00" y1="502.00" x2="36.00" y2="510.00" stroke="#666666" stroke-width="1.0"/>
+<line x1="416.00" y1="502.00" x2="416.00" y2="510.00" stroke="#666666" stroke-width="1.0"/>
+<text x="226.0" y="522.0" font-size="9.3" font-weight="400" fill="#191919" text-anchor="middle">16 codes × 4 bits = 8 bytes</text>
+<rect x="478.00" y="462.00" width="30.00" height="20.00" fill="#fbd4c1" stroke="#f47230" stroke-width="1.2" rx="2.0"/>
+<text x="493.0" y="476.0" font-size="10.0" font-weight="600" fill="#9c3b0c" text-anchor="middle">s</text>
+<text x="516.0" y="476.0" font-size="9.5" font-weight="600" fill="#191919" text-anchor="start">one E4M3 scale = 1 byte</text>
+<text x="478.0" y="500.0" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">decoded value = s × q</text>
+<text x="478.0" y="515.0" font-size="8.8" font-weight="400" fill="#666666" text-anchor="start">the scale is shared by all 16 codes</text>
+<text x="26.0" y="546.0" font-size="9.6" font-weight="600" fill="#191919" text-anchor="start">V4.1 main KV entry: 512 codes = 32 groups → 256 B of codes + 32 B of scales = 288 B.</text>
+<text x="16.0" y="580.0" font-size="8.6" font-weight="400" fill="#666666" text-anchor="start">Bit layouts and limits from FP8 Formats for Deep Learning §3, Introducing NVFP4 and appendix C. Scale grouping for V4.1's main KV entry from</text>
+<text x="16.0" y="592.0" font-size="8.6" font-weight="400" fill="#666666" text-anchor="start">the V4.1 report §2.4.4 (one E4M3 scale per 16 channels, no global scale) and chapter 11. The 16 codes are E2M1; 0 and −0 are the same value.</text>
+</svg>

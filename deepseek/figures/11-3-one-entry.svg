@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 414" width="760" height="414" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 11.3. The 356 bytes of one entry, and the same entry in V4's formats and in BF16</title>
+<desc id="d">The 356 bytes of one stored entry in V4.1, drawn as a bar divided to scale. The first 256 bytes hold the entry's 512 numbers in FP4, two to a byte, and the next 32 bytes hold their scales in E4M3, one for every 16 numbers: together the 288 bytes of the main entry. The next 64 bytes hold the index key's 128 numbers in FP4, and the last 4 bytes hold their scales in E8M0, one for every 32 numbers: together the 68 bytes of the index key. A detail shows that each byte holds two numbers, the even-numbered one in its low 4 bits. Below, three bars drawn to one scale compare the same entry in three sets of formats: 356 bytes in V4.1's, 652 bytes in V4's, which keep 448 numbers in FP8 with 8 bytes of scales and 64 numbers in BF16, and 1,280 bytes in BF16.</desc>
+<rect x="0.00" y="0" width="760.00" height="414" fill="#ffffff"/>
+<text x="24" y="22" font-size="13" font-weight="600" fill="#191919" text-anchor="start">One stored entry in V4.1: 356 bytes</text>
+<rect x="30.00" y="70" width="499.06" height="40" fill="#257de0" rx="2"/>
+<rect x="531.06" y="70" width="62.38" height="40" fill="#f47230" rx="2"/>
+<rect x="595.44" y="70" width="124.76" height="40" fill="#bed8f6" rx="2"/>
+<rect x="722.20" y="70" width="7.80" height="40" fill="#f47230" rx="2"/>
+<text x="279.528" y="95" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">512 numbers in FP4, two to a byte: 256 bytes</text>
+<text x="562.247" y="95" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">32</text>
+<text x="562.247" y="61" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">scales in E4M3, 1 per 16</text>
+<text x="657.82" y="87" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">128 numbers</text>
+<text x="657.82" y="101" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">in FP4: 64</text>
+<line x1="726.10" y1="48" x2="726.10" y2="69" stroke="#666666" stroke-width="1"/>
+<text x="730.101" y="44" font-size="11" font-weight="400" fill="#191919" text-anchor="end">4 scales in E8M0, 1 per 32</text>
+<polyline points="30.00,115 30.00,120 593.44,120 593.44,115" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="311.719" y="138" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">the entry: 288 bytes</text>
+<polyline points="595.44,115 595.44,120 730.00,120 730.00,115" fill="none" stroke="#666666" stroke-width="1.2"/>
+<text x="662.719" y="138" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">the index key: 68 bytes</text>
+<line x1="30.00" y1="110" x2="30.00" y2="168" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="33.90" y1="110" x2="310.00" y2="168" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="30.00" y="186" width="67.00" height="26" fill="#257de0" rx="2"/>
+<text x="63.5" y="203" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">number 1</text>
+<text x="63.5" y="180" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">high 4 bits</text>
+<rect x="99.00" y="186" width="67.00" height="26" fill="#257de0" rx="2"/>
+<text x="132.5" y="203" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">number 0</text>
+<text x="132.5" y="180" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">low 4 bits</text>
+<text x="98" y="228" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">byte 0</text>
+<rect x="174.00" y="186" width="67.00" height="26" fill="#257de0" rx="2"/>
+<text x="207.5" y="203" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">number 3</text>
+<text x="207.5" y="180" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">high 4 bits</text>
+<rect x="243.00" y="186" width="67.00" height="26" fill="#257de0" rx="2"/>
+<text x="276.5" y="203" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">number 2</text>
+<text x="276.5" y="180" font-size="10" font-weight="400" fill="#666666" text-anchor="middle">low 4 bits</text>
+<text x="242" y="228" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">byte 1</text>
+<text x="340" y="198" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Inside the first two bytes: each byte holds two numbers,</text>
+<text x="340" y="214" font-size="12" font-weight="400" fill="#191919" text-anchor="start">the even-numbered one in its low 4 bits.</text>
+<text x="24" y="266" font-size="13" font-weight="600" fill="#191919" text-anchor="start">The same entry in three sets of formats, drawn to one scale</text>
+<rect x="130.00" y="280" width="12.00" height="12" fill="#257de0" rx="1.5"/>
+<text x="148" y="290" font-size="12" font-weight="400" fill="#191919" text-anchor="start">the entry's numbers</text>
+<rect x="306.80" y="280" width="12.00" height="12" fill="#f47230" rx="1.5"/>
+<text x="324.8" y="290" font-size="12" font-weight="400" fill="#191919" text-anchor="start">scales</text>
+<rect x="390.00" y="280" width="12.00" height="12" fill="#bed8f6" rx="1.5"/>
+<text x="408" y="290" font-size="12" font-weight="400" fill="#191919" text-anchor="start">the index key's numbers</text>
+<text x="24" y="322" font-size="12" font-weight="600" fill="#191919" text-anchor="start">V4.1</text>
+<rect x="130.00" y="306" width="101.69" height="24" fill="#257de0" rx="2"/>
+<text x="180.843" y="322" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">512 in FP4</text>
+<rect x="233.69" y="306" width="12.71" height="24" fill="#f47230" rx="2"/>
+<rect x="248.40" y="306" width="25.42" height="24" fill="#bed8f6" rx="2"/>
+<rect x="275.82" y="306" width="1.59" height="24" fill="#f47230"/>
+<text x="285.406" y="322" font-size="12" font-weight="600" fill="#191919" text-anchor="start">356 bytes</text>
+<text x="24" y="358" font-size="12" font-weight="600" fill="#191919" text-anchor="start">V4's formats</text>
+<rect x="130.00" y="342" width="180.00" height="24" fill="#257de0" rx="2"/>
+<text x="220.002" y="358" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">448 in FP8</text>
+<rect x="312.00" y="342" width="3.21" height="24" fill="#f47230"/>
+<rect x="317.22" y="342" width="51.43" height="24" fill="#257de0" rx="2"/>
+<text x="342.932" y="358" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">64 in BF16</text>
+<rect x="370.65" y="342" width="25.71" height="24" fill="#bed8f6" rx="2"/>
+<rect x="398.36" y="342" width="1.61" height="24" fill="#f47230"/>
+<text x="407.969" y="358" font-size="12" font-weight="600" fill="#191919" text-anchor="start">652 bytes</text>
+<text x="24" y="394" font-size="12" font-weight="600" fill="#191919" text-anchor="start">BF16</text>
+<rect x="130.00" y="378" width="422.40" height="24" fill="#257de0" rx="2"/>
+<text x="341.2" y="394" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">512 in BF16</text>
+<rect x="554.40" y="378" width="105.60" height="24" fill="#bed8f6" rx="2"/>
+<text x="607.2" y="394" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">128 in BF16</text>
+<text x="668" y="394" font-size="12" font-weight="600" fill="#191919" text-anchor="start">1,280 bytes</text>
+</svg>

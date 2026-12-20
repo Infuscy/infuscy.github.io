@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 16.2. Where the parameters and the bytes are</title>
+<desc id="d">Two bars, each divided by part. The top bar is the 763.2 billion parameters: routed experts, stored in FP4, 71.2%, Engram's tables, stored in FP8, 25.8%, the drafter 1.9% and everything else 1.2%. The bottom bar is the 510.3 billion bytes of data: routed experts 56.6%, Engram's tables 39.7%, the drafter 1.6% and everything else 2.1%. Dashed lines join the boundaries between parts in the two bars. FP4 takes 17/32 of a byte for each parameter, its scales included, and FP8 takes 33/32, so the experts' share shrinks and the tables' share grows.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="350.00" fill="#ffffff"/>
+<rect x="24.00" y="12.00" width="12.00" height="12.00" fill="#257de0" rx="1.5"/>
+<text x="42" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">routed experts, FP4</text>
+<rect x="187.40" y="12.00" width="12.00" height="12.00" fill="#f47230" rx="1.5"/>
+<text x="205.4" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Engram's tables, FP8</text>
+<rect x="357.40" y="12.00" width="12.00" height="12.00" fill="#bed8f6" rx="1.5"/>
+<text x="375.4" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">drafter</text>
+<rect x="441.60" y="12.00" width="12.00" height="12.00" fill="#e7e7e7" rx="1.5"/>
+<text x="459.6" y="22" font-size="12" font-weight="400" fill="#191919" text-anchor="start">everything else</text>
+<rect x="151.00" y="92.00" width="415.37" height="40.00" fill="#257de0" rx="2"/>
+<rect x="568.37" y="92.00" width="148.96" height="40.00" fill="#f47230" rx="2"/>
+<rect x="719.33" y="92.00" width="8.92" height="40.00" fill="#bed8f6" rx="2"/>
+<rect x="730.26" y="92.00" width="4.74" height="40.00" fill="#e7e7e7" rx="2"/>
+<text x="138" y="109" font-size="12" font-weight="600" fill="#191919" text-anchor="end">parameters</text>
+<text x="138" y="124" font-size="11" font-weight="400" fill="#666666" text-anchor="end">763.2 billion</text>
+<rect x="151.00" y="200.00" width="329.63" height="40.00" fill="#257de0" rx="2"/>
+<rect x="482.63" y="200.00" width="230.84" height="40.00" fill="#f47230" rx="2"/>
+<rect x="715.47" y="200.00" width="7.11" height="40.00" fill="#bed8f6" rx="2"/>
+<rect x="724.58" y="200.00" width="10.42" height="40.00" fill="#e7e7e7" rx="2"/>
+<text x="138" y="217" font-size="12" font-weight="600" fill="#191919" text-anchor="end">bytes of data</text>
+<text x="138" y="232" font-size="11" font-weight="400" fill="#666666" text-anchor="end">510.3 billion</text>
+<text x="358.685" y="84" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">71.2%</text>
+<text x="642.851" y="84" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">25.8%</text>
+<text x="736" y="66" font-size="11" font-weight="400" fill="#666666" text-anchor="end">drafter 1.9%, everything else 1.2%</text>
+<text x="315.813" y="256" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">56.6%</text>
+<text x="598.047" y="256" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">39.7%</text>
+<text x="736" y="274" font-size="11" font-weight="400" fill="#666666" text-anchor="end">drafter 1.6%, everything else 2.1%</text>
+<line x1="567.37" y1="133.00" x2="481.63" y2="199.00" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="718.33" y1="133.00" x2="714.47" y2="199.00" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="729.26" y1="133.00" x2="723.58" y2="199.00" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="150" y="312" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">FP4 takes 17/32 of a byte for each parameter, its scales included, and FP8 takes 33/32. So the routed experts</text>
+<text x="150" y="328" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">shrink from 71.2% of the parameters to 56.6% of the bytes, and Engram's tables grow from 25.8% to 39.7%.</text>
+</svg>

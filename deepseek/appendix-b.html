@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Appendix B · Worked numbers — How DeepSeek Works</title>
+<meta name="description" content="Each chapter shows its own working. This appendix gathers the numbers that recur across chapters, states the convention being used and gives a formula a…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-b.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Appendix B · Worked numbers — How DeepSeek Works">
+<meta property="og:description" content="Each chapter shows its own working. This appendix gathers the numbers that recur across chapters, states the convention being used and gives a formula a…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-b.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Appendix B · Worked numbers — How DeepSeek Works">
+<meta name="twitter:description" content="Each chapter shows its own working. This appendix gathers the numbers that recur across chapters, states the convention being used and gives a formula a…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+<link rel="prev" href="appendix-a.html">
+<link rel="next" href="appendix-c.html">
+</head>
+<body class="page-appendix" data-part="appendices">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Appendix B</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-appendices">Appendices</a></p>
+<h1>Worked numbers</h1>
+<p class="chapter-facts">9 min read</p>
+</header>
+<p class="chapter-meta"><em>A single place to reproduce the book's load-bearing calculations. First draft, 20 December 2026.</em></p>
+<p class="lede">Each chapter shows its own working. This appendix gathers the numbers that recur across chapters, states the convention being used and gives a formula a reader can enter on a calculator. Unless a binary unit is named (<code>GiB</code>, <code>MiB</code>), <strong>GB</strong> and <strong>MB</strong> are decimal: 10⁹ and 10⁶ bytes. Token counts use T = 10¹² and M = 10⁶. Rounding is stated where it occurs; an exact integer from the files is not silently replaced by a rounded one.</p>
+<p>Status labels keep their meaning: <strong class="ev ev-reported">reported</strong> means DeepSeek states the figure, <strong class="ev ev-code">in the code</strong> means the released files show it, and <strong class="ev ev-calculated">calculated</strong> means the arithmetic below. A value can be both reported and reproduced by calculation; the table says so.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#1-cache-sizes-and-memory"><span class="ib-n">01</span> <span class="ib-name">1. Cache sizes and memory</span></a></li><li><a href="#2-what-the-whole-model-holds"><span class="ib-n">02</span> <span class="ib-name">2. What the whole model holds</span></a></li><li><a href="#3-work-for-one-written-token"><span class="ib-n">03</span> <span class="ib-name">3. Work for one written token</span></a></li><li><a href="#4-pre-training-arithmetic"><span class="ib-n">04</span> <span class="ib-name">4. Pre-training arithmetic</span></a></li><li><a href="#5-post-training-and-dspark"><span class="ib-n">05</span> <span class="ib-name">5. Post-training and DSpark</span></a></li><li><a href="#6-reading-a-reported-number-against-a-calculation"><span class="ib-n">06</span> <span class="ib-name">6. Reading a reported number against a calculation</span></a></li><li><a href="#sources"><span class="ib-n">07</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-other" aria-labelledby="1-cache-sizes-and-memory">
+<h2 id="1-cache-sizes-and-memory">1. Cache sizes and memory</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Model</th>
+<th scope="col">Formula</th>
+<th scope="col" class="ta-r">Bytes per token</th>
+<th scope="col">Published or reported</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Model">DeepSeek-V1 67B</td>
+<td data-label="Formula">95 layers × 8 KV groups × 128 numbers × 2 (key and value) × 2 bytes</td>
+<td class="ta-r" data-label="Bytes per token">389,120</td>
+<td data-label="Published or reported"><span class="ev ev-reported">Reported</span>; exact</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V3.2</td>
+<td data-label="Formula">61 layers × (528 entry + 128 position key + 132 indexer key)</td>
+<td class="ta-r" data-label="Bytes per token">48,068</td>
+<td data-label="Published or reported"><span class="ev ev-reported">Reported</span>; exact</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V4-Flash</td>
+<td data-label="Formula">21 CSA layers × (584 + 68) ÷ 4 + 20 HCA layers × 584 ÷ 128</td>
+<td class="ta-r" data-label="Bytes per token">3,514.25</td>
+<td data-label="Published or reported">Report says 3,514; matches when rounded</td>
+</tr>
+<tr>
+<td data-label="Model">DeepSeek-V4.1-Flash-1214, long-range store</td>
+<td data-label="Formula">3 storing layers × 356 ÷ 2 + 1 storing layer × 356</td>
+<td class="ta-r" data-label="Bytes per token">890</td>
+<td data-label="Published or reported">Reported in Figure 1; exact</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated, except the published column. Sources: V4.1 report Figure 1 and §2.4.4; V3.2-Exp code and chapter 7; V4-Flash's FlashMLA layout and chapter 8.</em></p>
+<p>The V4-Flash figure deserves its footnote. Using 583 bytes for the compressed entry gives 3,508.84 bytes per token, five below the report. FlashMLA's documented layout rounds each entry's seven scale bytes up to eight, making the entry 584 and restoring 3,514.25. The five-byte gap is a layout padding difference, not a hidden cache. <a href="ch08.html">Chapter 8</a> gives both calculations.</p>
+<h3 id="one-entry-of-v41s-long-range-store">One entry of V4.1's long-range store</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Component</th>
+<th scope="col" class="ta-r">Numbers</th>
+<th scope="col">Storage</th>
+<th scope="col" class="ta-r">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Component">Main entry</td>
+<td class="ta-r" data-label="Numbers">512</td>
+<td data-label="Storage">E2M1, half a byte each → 256; 32 E4M3 scales at one byte each → 32</td>
+<td class="ta-r" data-label="Bytes">288</td>
+</tr>
+<tr>
+<td data-label="Component">Index key</td>
+<td class="ta-r" data-label="Numbers">128</td>
+<td data-label="Storage">E2M1 → 64; four E8M0 scales → 4</td>
+<td class="ta-r" data-label="Bytes">68</td>
+</tr>
+<tr>
+<td data-label="Component"><strong>One stored entry with its index key</strong></td>
+<td class="ta-r" data-label="Numbers"></td>
+<td data-label="Storage"></td>
+<td class="ta-r" data-label="Bytes"><strong>356</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>From the layouts in <a href="ch11.html">chapter 11</a>, confirmed by the cache arithmetic and the report.</em></p>
+<p>The shared entry grows by its index key in the counted 890 bytes. Four layers build long-range stores: layers 2, 8 and 14 compress two tokens into one entry, and layer 20 stores one entry per token. Hence 3 × 356 ÷ 2 + 356 = <strong>890 bytes per token</strong>.</p>
+<h3 id="memory-at-one-million-tokens">Memory at one million tokens</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Quantity</th>
+<th scope="col">Formula</th>
+<th scope="col" class="ta-r">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Quantity">Long-range cache, 1,048,576 tokens</td>
+<td data-label="Formula">890 × 1,048,576</td>
+<td class="ta-r" data-label="Result">933,232,640 bytes = 933.23 MB (890 MiB)</td>
+</tr>
+<tr>
+<td data-label="Quantity">V1 layout at the same length, for comparison</td>
+<td data-label="Formula">389,120 × 1,048,576</td>
+<td class="ta-r" data-label="Result">408,021,893,120 bytes = 408.02 GB</td>
+</tr>
+<tr>
+<td data-label="Quantity">Fixed short windows in V4.1's HBM</td>
+<td data-label="Formula">40 layers × 128 tokens × 528 bytes</td>
+<td class="ta-r" data-label="Result">2,703,360 bytes = 2.70 MB</td>
+</tr>
+<tr>
+<td data-label="Quantity">Long-range plus every HBM window</td>
+<td data-label="Formula">933,232,640 + 2,703,360</td>
+<td class="ta-r" data-label="Result">935,936,000 bytes ≈ 935.94 MB</td>
+</tr>
+<tr>
+<td data-label="Quantity">Active windows in DeepInfer's serving layout</td>
+<td data-label="Formula">20 stored windows × 134 tokens × 528 bytes</td>
+<td class="ta-r" data-label="Result">1,415,040 bytes</td>
+</tr>
+<tr>
+<td data-label="Quantity">Persistent footprint relative to V4</td>
+<td data-label="Formula">(1 − α) × 1/4, with α ≈ 0.5</td>
+<td class="ta-r" data-label="Result">about 1/8</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated. The 890 bytes are long-range cache only. The persistent ratio concerns the stored cache on SSD or host memory and uses the report's two factors: removing SWA KV halves it (1 − α with α ≈ 0.5), and the global store is one quarter of V4's. It is not 890 bytes × a million converted to SSD size. At α = 0.48 the ratio is about 1/7.7; at α = 0.52, about 1/8.3. Sources: V4.1 §§3.2.1 to 3.2.2; <a href="ch26.html">chapters 26</a> and <a href="ch27.html">27</a>.</em></p>
+<h3 id="replay-arithmetic">Replay arithmetic</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Rebuild</th>
+<th scope="col">Formula</th>
+<th scope="col" class="ta-r">Tokens replayed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Rebuild">Encoder, exact bound used in the report</td>
+<td data-label="Formula">L × n_win = 40 × 128</td>
+<td class="ta-r" data-label="Tokens replayed">5,120</td>
+</tr>
+<tr>
+<td data-label="Rebuild">Encoder, bounded replay</td>
+<td data-label="Formula">n_win</td>
+<td class="ta-r" data-label="Tokens replayed">128</td>
+</tr>
+<tr>
+<td data-label="Rebuild">Decoder, exact bound</td>
+<td data-label="Formula">(L/2) × n_win = 20 × 128</td>
+<td class="ta-r" data-label="Tokens replayed">2,560</td>
+</tr>
+<tr>
+<td data-label="Rebuild">Decoder, bounded replay</td>
+<td data-label="Formula">n_win</td>
+<td class="ta-r" data-label="Tokens replayed">128</td>
+</tr>
+<tr>
+<td data-label="Rebuild">Exact decoder layer-step staircase in chapter 9</td>
+<td data-label="Formula">1 + Σ from k=1 to 19 of (1 + 127k)</td>
+<td class="ta-r" data-label="Tokens replayed">24,150 layer steps</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from the report's L × n_win and (L/2) × n_win bounds (§§3.2.1 to 3.2.2) and <a href="ch09.html">chapter 9</a>. Bounded replay is approximate; it is not a cheaper exact rebuild.</em></p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="2-what-the-whole-model-holds">
+<h2 id="2-what-the-whole-model-holds">2. What the whole model holds</h2>
+<p>The released files contain 48 safetensors shards and 96,085 named tensors. Counting each FP4 code as one parameter and excluding the stored scales gives <strong>763,205,315,794 parameters</strong> (in the code, exact; matches Hugging Face's count). The grouping is:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col" class="ta-r">Parameters</th>
+<th scope="col" class="ta-r">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Routed experts, 384 in each of 40 layers</td>
+<td class="ta-r" data-label="Parameters">543,581,798,400</td>
+<td class="ta-r" data-label="Share">71.22%</td>
+</tr>
+<tr>
+<td data-label="Part">Engram tables</td>
+<td class="ta-r" data-label="Parameters">196,613,849,600</td>
+<td class="ta-r" data-label="Share">25.76%</td>
+</tr>
+<tr>
+<td data-label="Part">Drafter, three DSpark layers</td>
+<td class="ta-r" data-label="Parameters">14,225,362,530</td>
+<td class="ta-r" data-label="Share">1.86%</td>
+</tr>
+<tr>
+<td data-label="Part">Attention in 40 layers, with compressors and indexers</td>
+<td class="ta-r" data-label="Parameters">5,126,564,864</td>
+<td class="ta-r" data-label="Share">0.67%</td>
+</tr>
+<tr>
+<td data-label="Part">Shared experts, one in each layer</td>
+<td class="ta-r" data-label="Parameters">1,415,577,600</td>
+<td class="ta-r" data-label="Share">0.19%</td>
+</tr>
+<tr>
+<td data-label="Part">Embedding and output head with its norm</td>
+<td class="ta-r" data-label="Parameters">1,323,832,320</td>
+<td class="ta-r" data-label="Share">0.17%</td>
+</tr>
+<tr>
+<td data-label="Part">Path for pictures</td>
+<td class="ta-r" data-label="Parameters">485,268,480</td>
+<td class="ta-r" data-label="Share">0.06%</td>
+</tr>
+<tr>
+<td data-label="Part">Engram projections</td>
+<td class="ta-r" data-label="Parameters">314,654,720</td>
+<td class="ta-r" data-label="Share">0.04%</td>
+</tr>
+<tr>
+<td data-label="Part">Gates, mHC and norms</td>
+<td class="ta-r" data-label="Parameters">118,407,280</td>
+<td class="ta-r" data-label="Share">0.02%</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>In all</strong></td>
+<td class="ta-r" data-label="Parameters"><strong>763,205,315,794</strong></td>
+<td class="ta-r" data-label="Share"><strong>100%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from all shard headers, independently re-summed in the audit of <a href="ch16.html">chapter 16</a>. Percentages may not add exactly because of rounding.</em></p>
+<h3 id="rebuilding-the-expert-count">Rebuilding the expert count</h3>
+<p>One routed expert has three matrices of shape 5,120 × 2,304: the gate, the up projection and the down projection. Its count is 3 × 5,120 × 2,304 = <strong>35,389,440</strong>. Multiplying by 384 experts in each of 40 main layers plus 128 experts in each of three DSpark blocks gives (15,360 + 384) × 35,389,440 = <strong>557,171,343,360</strong> routed experts in all. The main 40 layers hold 15,360 × 35,389,440 = <strong>543,581,798,400</strong> of them; the other 13,589,544,960 belong to the drafter. One shared expert adds 35,389,440 in each of 40 layers: 1,415,577,600.</p>
+<h3 id="backbone-and-active-counts">Backbone and active counts</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Quantity</th>
+<th scope="col">Formula</th>
+<th scope="col" class="ta-r">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Quantity">Backbone without Engram, drafter and picture path</td>
+<td data-label="Formula">763,205,315,794 − 196,928,504,320 − 14,225,362,530 − 485,268,480</td>
+<td class="ta-r" data-label="Result">551,566,180,464</td>
+</tr>
+<tr>
+<td data-label="Quantity">The same with the picture path counted</td>
+<td data-label="Formula">551,566,180,464 + 485,268,480</td>
+<td class="ta-r" data-label="Result">552,051,448,944</td>
+</tr>
+<tr>
+<td data-label="Quantity">One main layer, all parameters</td>
+<td data-label="Formula">Attention 126,617,408 + 385 experts × 35,389,440 + other 2,960,182</td>
+<td class="ta-r" data-label="Result">13,754,511,990</td>
+</tr>
+<tr>
+<td data-label="Quantity">One transformer layer's used parameters for one token</td>
+<td data-label="Formula">126,617,408 + 7 × 35,389,440 + gate 1,966,464 + mHC 983,094 + norms 10,240</td>
+<td class="ta-r" data-label="Result">377,303,286</td>
+</tr>
+<tr>
+<td data-label="Quantity">Active parameters, reading a token</td>
+<td data-label="Formula">Sum over layers 0 to 19, plus embedding, Engram and layer 20's 2,692,736 stored-entry terms</td>
+<td class="ta-r" data-label="Result">7,895,577,912 (about 8B)</td>
+</tr>
+<tr>
+<td data-label="Quantity">Active parameters, writing a token</td>
+<td data-label="Formula">Sum over all 40 layers, plus embedding, Engram, final norm, head and the 61,868,544 compressors and indexers</td>
+<td class="ta-r" data-label="Result">16,130,590,832 (about 16B)</td>
+</tr>
+<tr>
+<td data-label="Quantity">Active parameters writing without the output head</td>
+<td data-label="Formula">16,130,590,832 − 661,918,720</td>
+<td class="ta-r" data-label="Result">15,468,672,112</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from shard shapes in <a href="ch16.html">chapter 16</a>. The first backbone row excludes the 314.65M Engram projections as well as tables, drafter and picture path; including both the projections and the picture path also rounds to 552B.</em></p>
+<h3 id="counting-weight-bytes">Counting weight bytes</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Format</th>
+<th scope="col" class="ta-r">Parameters or scales</th>
+<th scope="col" class="ta-r">Bytes each</th>
+<th scope="col" class="ta-r">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Format">BF16</td>
+<td class="ta-r" data-label="Parameters or scales">1,976,441,856</td>
+<td class="ta-r" data-label="Bytes each">2</td>
+<td class="ta-r" data-label="Bytes">3,952,883,712</td>
+</tr>
+<tr>
+<td data-label="Format">FP32</td>
+<td class="ta-r" data-label="Parameters or scales">42,307,282</td>
+<td class="ta-r" data-label="Bytes each">4</td>
+<td class="ta-r" data-label="Bytes">169,229,128</td>
+</tr>
+<tr>
+<td data-label="Format">FP8 E4M3</td>
+<td class="ta-r" data-label="Parameters or scales">204,015,223,296</td>
+<td class="ta-r" data-label="Bytes each">1</td>
+<td class="ta-r" data-label="Bytes">204,015,223,296</td>
+</tr>
+<tr>
+<td data-label="Format">FP4 E2M1</td>
+<td class="ta-r" data-label="Parameters or scales">557,171,343,360</td>
+<td class="ta-r" data-label="Bytes each">0.5</td>
+<td class="ta-r" data-label="Bytes">278,585,671,680</td>
+</tr>
+<tr>
+<td data-label="Format">E8M0 scales</td>
+<td class="ta-r" data-label="Parameters or scales">23,563,015,184</td>
+<td class="ta-r" data-label="Bytes each">1</td>
+<td class="ta-r" data-label="Bytes">23,563,015,184</td>
+</tr>
+<tr>
+<td data-label="Format"><strong>Tensor data</strong></td>
+<td class="ta-r" data-label="Parameters or scales"></td>
+<td class="ta-r" data-label="Bytes each"></td>
+<td class="ta-r" data-label="Bytes"><strong>510,286,023,000</strong></td>
+</tr>
+<tr>
+<td data-label="Format">Tensor headers and their length prefixes</td>
+<td class="ta-r" data-label="Parameters or scales"></td>
+<td class="ta-r" data-label="Bytes each"></td>
+<td class="ta-r" data-label="Bytes">10,689,944</td>
+</tr>
+<tr>
+<td data-label="Format"><strong>All 48 files</strong></td>
+<td class="ta-r" data-label="Parameters or scales"></td>
+<td class="ta-r" data-label="Bytes each"></td>
+<td class="ta-r" data-label="Bytes"><strong>510,296,712,944</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from shard headers; the data total equals the index file's <code>metadata.total_size</code>. HF's API <code>totalFileSize</code> adds the 7,470,294-byte index JSON itself. Average storage is 8 × 510,286,023,000 ÷ 763,205,315,794 = 5.35 bits per parameter. The tensors hold 96,085 named entries.</em></p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="3-work-for-one-written-token">
+<h2 id="3-work-for-one-written-token">3. Work for one written token</h2>
+<p>With <em>R</em> = 24,576 entries read per token across layers (2 × 128 window + 38 × 640 long-range, with the stored count matching layer by layer) and <em>S</em>(<em>n</em>) the average entries scored by the long-range indexers:</p>
+<ul>
+<li><em>S</em>(4,096) = 26,624.</li>
+<li><em>S</em>(1,048,576) = 2,686,976 because the hierarchical pool caps the four Reindex layers at 16,384 candidates.</li>
+<li>Multiplying each selected-entry score's matmul by 4,096 operations gives an added <strong>27.3 million operations</strong> per token at 4K and <strong>2.75 billion</strong> at 1M.</li>
+<li>Adding the expert, indexer and reading work gives <strong>10.774 billion operations</strong> at 4K and <strong>13.498 billion</strong> at 1M, a rise of <strong>25.3%</strong>. Other defensible conventions give 24% to 38%; the report says "about a quarter" with a different weighting.</li>
+</ul>
+<p><em>Calculated in <a href="ch16.html">chapter 16</a>, where the variants appear. The report does not list which operations it counts.</em></p>
+<p>At 100,000 tokens, the sparse indexers score 3 × (100,000 ÷ 2) + 100,000 + 4 × 16,384 = <strong>315,536</strong> entries per new token; without the four Reindex layers' pool cap they would score 650,000, and with an own indexer in every long-range layer <strong>2,900,000</strong>. At a million tokens that last count would be 30,408,704. These are entries scored, not attention operations; <a href="ch10.html">chapter 10</a> derives them.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="4-pre-training-arithmetic">
+<h2 id="4-pre-training-arithmetic">4. Pre-training arithmetic</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Quantity</th>
+<th scope="col">Formula</th>
+<th scope="col" class="ta-r">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Quantity">Steps in 45T run</td>
+<td data-label="Formula">45 × 10¹² ÷ 100.6 × 10⁶</td>
+<td class="ta-r" data-label="Result">447,316.1, rounded to 447,316</td>
+</tr>
+<tr>
+<td data-label="Quantity">Warm-up tokens</td>
+<td data-label="Formula">2,000 × 100.6 × 10⁶</td>
+<td class="ta-r" data-label="Result">201.2B = 0.447% of 45T</td>
+</tr>
+<tr>
+<td data-label="Quantity">Tokens in the learning-rate hold, to 28T</td>
+<td data-label="Formula">28T − 0.2012T</td>
+<td class="ta-r" data-label="Result">27.7988T = 61.8%</td>
+</tr>
+<tr>
+<td data-label="Quantity">Tokens in cosine decay, 28T to 40T</td>
+<td data-label="Formula">12T</td>
+<td class="ta-r" data-label="Result">26.7%; 119,284 steps</td>
+</tr>
+<tr>
+<td data-label="Quantity">Tokens at the floor, 40T to 45T</td>
+<td data-label="Formula">5T</td>
+<td class="ta-r" data-label="Result">11.1%; 49,702 steps</td>
+</tr>
+<tr>
+<td data-label="Quantity">Steps to 28T, 34T, 40T</td>
+<td data-label="Formula">divide each by 100.6M</td>
+<td class="ta-r" data-label="Result">278,330; 337,972; 397,614</td>
+</tr>
+<tr>
+<td data-label="Quantity">Sequences per 64K batch</td>
+<td data-label="Formula">100.6M ÷ 65,536</td>
+<td class="ta-r" data-label="Result">1,535.03</td>
+</tr>
+<tr>
+<td data-label="Quantity">Sequences per 1M batch</td>
+<td data-label="Formula">100.6M ÷ 1,048,576</td>
+<td class="ta-r" data-label="Result">95.94</td>
+</tr>
+<tr>
+<td data-label="Quantity">Midpoint learning rate at 34T</td>
+<td data-label="Formula">usual cosine interpolation: (2.6 × 10⁻⁴ + 2.6 × 10⁻⁵) ÷ 2</td>
+<td class="ta-r" data-label="Result">1.43 × 10⁻⁴</td>
+</tr>
+<tr>
+<td data-label="Quantity">Training operations</td>
+<td data-label="Formula">45T × 16B × 6</td>
+<td class="ta-r" data-label="Result">4.32 × 10²⁴ FLOPs</td>
+</tr>
+<tr>
+<td data-label="Quantity">Tokens per backbone parameter</td>
+<td data-label="Formula">45T ÷ 552B</td>
+<td class="ta-r" data-label="Result">81.5</td>
+</tr>
+<tr>
+<td data-label="Quantity">Tokens per released parameter</td>
+<td data-label="Formula">45T ÷ 763.205B</td>
+<td class="ta-r" data-label="Result">59.0</td>
+</tr>
+<tr>
+<td data-label="Quantity">Tokens per active decode parameter</td>
+<td data-label="Formula">45T ÷ 16B</td>
+<td class="ta-r" data-label="Result">2,812.5</td>
+</tr>
+<tr>
+<td data-label="Quantity">Tokens per active prefill parameter</td>
+<td data-label="Formula">45T ÷ 8B</td>
+<td class="ta-r" data-label="Result">5,625</td>
+</tr>
+<tr>
+<td data-label="Quantity">Dense Chinchilla-style budget at 20 tokens per parameter</td>
+<td data-label="Formula">20 × 552B</td>
+<td class="ta-r" data-label="Result">11.04T; actual is 4.1× as many</td>
+</tr>
+<tr>
+<td data-label="Quantity">Training compute from the exact write-active count</td>
+<td data-label="Formula">45T × 16.130590832B × 6</td>
+<td class="ta-r" data-label="Result">4.355 × 10²⁴, 0.8% above the 16B convention</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated in <a href="ch21.html">chapter 21</a>. The 2,000-step warm-up ends at step 2,000, so the first full step at the peak rate follows it; the decimal milestones are computed without rounding each batch, and a final partial step can cross a token milestone. See the chapter for those rounding notes.</em></p>
+<h3 id="training-state-in-nvidias-fine-tuning-recipe">Training state in NVIDIA's fine-tuning recipe</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Quantity</th>
+<th scope="col">Formula</th>
+<th scope="col" class="ta-r">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Quantity">Trained parameters in recipe</td>
+<td data-label="Formula">763,205,315,794 − drafter 14,225,362,530 − picture path 485,268,480</td>
+<td class="ta-r" data-label="Result">748,494,684,784</td>
+</tr>
+<tr>
+<td data-label="Quantity">Bytes each</td>
+<td data-label="Formula">weight 2 + gradient 2 + two Adam moments 2×2 + int16 remainder 2</td>
+<td class="ta-r" data-label="Result">10</td>
+</tr>
+<tr>
+<td data-label="Quantity">Total training state</td>
+<td data-label="Formula">748,494,684,784 × 10</td>
+<td class="ta-r" data-label="Result">7,484,946,847,840 bytes = 7.485 TB</td>
+</tr>
+<tr>
+<td data-label="Quantity">Per GPU on 64 GPUs</td>
+<td data-label="Formula">÷ 64</td>
+<td class="ta-r" data-label="Result">116.95 GB</td>
+</tr>
+<tr>
+<td data-label="Quantity">Number of 80 GB GPUs for state alone</td>
+<td data-label="Formula">7.485 TB ÷ 80 GB</td>
+<td class="ta-r" data-label="Result">93.6 → at least 94</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated in <a href="ch20.html">chapter 20</a> from NVIDIA's recipe. The modelled state is weights, gradients and optimiser state, not activations.</em></p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="5-post-training-and-dspark">
+<h2 id="5-post-training-and-dspark">5. Post-training and DSpark</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Quantity</th>
+<th scope="col">Formula</th>
+<th scope="col" class="ta-r">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Quantity">Penalty multiplier when effort rises by τ</td>
+<td data-label="Formula">exp(−1)</td>
+<td class="ta-r" data-label="Result">0.367879 = 36.79%; falls to 1/e</td>
+</tr>
+<tr>
+<td data-label="Quantity">Two more τ steps</td>
+<td data-label="Formula">exp(−2), exp(−3)</td>
+<td class="ta-r" data-label="Result">0.135335, 0.049787</td>
+</tr>
+<tr>
+<td data-label="Quantity">Reverse KL, two-token example: student (0.5, 0.5), teacher (0.9, 0.1)</td>
+<td data-label="Formula">0.5 log(0.5/0.9) + 0.5 log(0.5/0.1)</td>
+<td class="ta-r" data-label="Result">0.510826 nats</td>
+</tr>
+<tr>
+<td data-label="Quantity">Sampled-token contributions in that example</td>
+<td data-label="Formula">log(0.5/0.9), log(0.5/0.1)</td>
+<td class="ta-r" data-label="Result">−0.5878, +1.6094</td>
+</tr>
+<tr>
+<td data-label="Quantity">Expected tokens per round, five drafts at independent acceptance p = 0.8, all checked</td>
+<td data-label="Formula">Σ from j=0 to 5 of 0.8ʲ = (1 − 0.8⁶) ÷ 0.2</td>
+<td class="ta-r" data-label="Result">3.68928, about 3.7</td>
+</tr>
+<tr>
+<td data-label="Quantity">Expected accepted drafts alone in that convention</td>
+<td data-label="Formula">Σ from j=1 to 5 of 0.8ʲ</td>
+<td class="ta-r" data-label="Result">2.68928</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated in <a href="ch24.html">chapter 24</a> from V4.1 Equations 9 and 10 and in <a href="ch28.html">chapter 28</a>. The 3.7-token figure includes the target model's own next token; it assumes independent acceptance and verification of all five drafts. DSpark's Markov dependence and its scheduler mean it is an arithmetic expectation, not a measured speed-up.</em></p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="6-reading-a-reported-number-against-a-calculation">
+<h2 id="6-reading-a-reported-number-against-a-calculation">6. Reading a reported number against a calculation</h2>
+<p>Three recurring reasons make a careful calculation differ from a printed report:</p>
+<ol>
+<li><strong>Layout padding.</strong> V4-Flash's cache is 3,508.84 bytes from the raw fields but 3,514.25 when scale rows are padded to eight bytes. The report prints 3,514. The difference is explained, not rounded away.</li>
+<li><strong>What was counted.</strong> The report's "552B" backbone can include or exclude the picture path, and its "8B/16B active" counts omit or include different parts. The exact tensors decide the total; the chapter states its convention for active counts.</li>
+<li><strong>Round numbers in a schedule.</strong> 45T ÷ 100.6M is not an integer. Token milestones occur at step boundaries, so the last step can cross a milestone and a reported rate or time can be rounded. <a href="ch21.html">Chapter 21</a> shows the remainders.</li>
+</ol>
+<p>Where a report gives only a qualitative claim (FP4 quality loss, negligible replay error, faster tool calls), no calculation here turns it into a measurement. Those remain in <a href="appendix-e.html">appendix E</a>.</p>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214 (model repository)</a></td>
+<td data-label="Used for">Shard headers, index, configuration and every exact parameter or byte count</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a></td>
+<td data-label="Used for">Reported cache sizes, architecture counts, training schedule and headline efficiencies</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a></td>
+<td data-label="Used for">V4's layouts, formulas and comparisons</td>
+<td data-label="Key"><code>deepseek2026v4</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a></td>
+<td data-label="Used for">Earlier cache, parameter and training labels used for comparison</td>
+<td data-label="Key"><code>deepseek2024v3</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">DeepSeek-V4.1-Flash (model repository)</a></td>
+<td data-label="Used for">Confirmation that September tensors have the same count and shapes</td>
+<td data-label="Key"><code>deepseek2026v41flashrepo</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V4.1-Flash">NVIDIA NeMo AutoModel V4.1-Flash documentation</a></td>
+<td data-label="Used for">Training-state recipe: 748B trainable, 10 bytes each</td>
+<td data-label="Key"><code>nvidia2026automodel</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/FlashMLA">FlashMLA</a></td>
+<td data-label="Used for">V4-Flash's 584-byte padded entry layout</td>
+<td data-label="Key"><code>deepseek2025flashmla</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://epoch.ai/models/deepseek-v4-1-flash">Epoch AI DeepSeek-V4.1-Flash entry</a></td>
+<td data-label="Used for">Independent cross-check of training compute</td>
+<td data-label="Key"><code>epoch2026v41</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <a class="pager-prev" href="appendix-a.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Appendix A · config.json, field by field</span></a>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <a class="pager-next" href="appendix-c.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix C · Number formats</span></a>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

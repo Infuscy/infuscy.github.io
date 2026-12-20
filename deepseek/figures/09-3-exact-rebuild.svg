@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 477" width="760" height="477" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 9.3. The tokens each decoder layer runs on in an exact rebuild and in bounded replay</title>
+<desc id="d">The tokens each decoder layer must run on before writing, counted back from the end of the prompt. For an exact rebuild, layer 39 runs on the last token, layer 38 on the last 128, and each layer below on 127 more than the one above, down to 2,414 for layer 20. Layer 20 reads the encoder's output for the last 2,541 tokens. In all, that's 24,150 layer steps. Bounded replay runs every decoder layer on the last 128 tokens, 2,560 layer steps. A dashed outline shows the report's simpler estimate: all 20 decoder layers over the last 2,560 tokens.</desc>
+<rect x="0" y="0" width="760" height="477" fill="#ffffff"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">What the decoder runs on before writing</text>
+<text x="744" y="26" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Counted back from the end of the prompt</text>
+<rect x="16" y="43" width="10" height="10" fill="#bed8f6" rx="1.5"/>
+<text x="32" y="52" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Exact rebuild: 24,150 layer steps</text>
+<rect x="272.592" y="43" width="10" height="10" fill="#257de0" rx="1.5"/>
+<text x="288.592" y="52" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Bounded replay: 2,560 layer steps</text>
+<rect x="16.5" y="65.5" width="16" height="9" fill="none" stroke="#666666" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="38" y="74" font-size="12" font-weight="400" fill="#191919" text-anchor="start">The report's estimate: 20 layers over the last 2,560 tokens, 51,200</text>
+<line x1="700" y1="100" x2="700" y2="425" stroke="#e7e7e7" stroke-width="1"/>
+<text x="700" y="441" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<line x1="590.769" y1="100" x2="590.769" y2="425" stroke="#e7e7e7" stroke-width="1"/>
+<text x="590.769" y="441" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">500</text>
+<line x1="481.538" y1="100" x2="481.538" y2="425" stroke="#e7e7e7" stroke-width="1"/>
+<text x="481.538" y="441" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">1,000</text>
+<line x1="372.308" y1="100" x2="372.308" y2="425" stroke="#e7e7e7" stroke-width="1"/>
+<text x="372.308" y="441" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">1,500</text>
+<line x1="263.077" y1="100" x2="263.077" y2="425" stroke="#e7e7e7" stroke-width="1"/>
+<text x="263.077" y="441" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">2,000</text>
+<line x1="153.846" y1="100" x2="153.846" y2="425" stroke="#e7e7e7" stroke-width="1"/>
+<text x="153.846" y="441" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">2,500</text>
+<text x="416" y="461" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Tokens before the end of the prompt</text>
+<rect x="140.738" y="101" width="559.262" height="302" fill="none" stroke="#666666" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="699.782" y="104" width="2" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="104" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<text x="120" y="113" font-size="11" font-weight="400" fill="#666666" text-anchor="end">Layer 39</text>
+<rect x="672.037" y="119" width="27.9631" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="119" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="644.292" y="134" width="55.7077" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="134" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="616.548" y="149" width="83.4523" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="149" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="588.803" y="164" width="111.197" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="164" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<text x="120" y="173" font-size="11" font-weight="400" fill="#666666" text-anchor="end">Layer 35</text>
+<rect x="561.058" y="179" width="138.942" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="179" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="533.314" y="194" width="166.686" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="194" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="505.569" y="209" width="194.431" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="209" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="477.825" y="224" width="222.175" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="224" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="450.08" y="239" width="249.92" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="239" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<text x="120" y="248" font-size="11" font-weight="400" fill="#666666" text-anchor="end">Layer 30</text>
+<rect x="422.335" y="254" width="277.665" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="254" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="394.591" y="269" width="305.409" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="269" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="366.846" y="284" width="333.154" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="284" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="339.102" y="299" width="360.898" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="299" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="311.357" y="314" width="388.643" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="314" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<text x="120" y="323" font-size="11" font-weight="400" fill="#666666" text-anchor="end">Layer 25</text>
+<rect x="283.612" y="329" width="416.388" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="329" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="255.868" y="344" width="444.132" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="344" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="228.123" y="359" width="471.877" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="359" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="200.378" y="374" width="499.622" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="374" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<rect x="172.634" y="389" width="527.366" height="11" fill="#bed8f6" rx="1"/>
+<rect x="672.037" y="389" width="27.9631" height="11" fill="#257de0" rx="1"/>
+<text x="120" y="398" font-size="11" font-weight="400" fill="#666666" text-anchor="end">Layer 20</text>
+<text x="666.037" y="128" font-size="11" font-weight="400" fill="#191919" text-anchor="end">128</text>
+<text x="455.08" y="248" font-size="11" font-weight="400" fill="#191919" text-anchor="start">1,144</text>
+<text x="177.634" y="398" font-size="11" font-weight="400" fill="#191919" text-anchor="start">2,414</text>
+<rect x="142" y="105" width="330" height="32" fill="#ffffff"/>
+<text x="146" y="118" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Layer 39 needs only the last token for an exact rebuild,</text>
+<text x="146" y="133" font-size="11" font-weight="400" fill="#666666" text-anchor="start">and runs on all 128 in the replay.</text>
+<rect x="144.889" y="410" width="555.111" height="11" fill="#c2c2c2" rx="1"/>
+<text x="120" y="419" font-size="11" font-weight="400" fill="#666666" text-anchor="end">Encoder output</text>
+<text x="708" y="419" font-size="11" font-weight="400" fill="#191919" text-anchor="start">2,541</text>
+</svg>

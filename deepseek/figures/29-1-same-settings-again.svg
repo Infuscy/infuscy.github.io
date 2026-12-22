@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 29.1. The same settings, run again</title>
+<desc id="d">A dot plot of the bugs found in each run of Bug Hunt Bench, out of 105. The scale goes from 30 to 60. There are three rows of effort, each with a blue line for version 1017 and an orange line for version 1214. Each dot is one run, and a dark mark shows the average. At low effort, 1017 found 34, 34, 34, 36 and 36, and 1214 found 45, 46 and 48, so the two groups are far apart. At high effort, 1017 found 32, 37, 41, 41 and 45, and 1214 found 42, 47 and 53. At maximum effort, 1017 found 39, 40, 41, 42, 43, 47 and 47, and 1214 found 44, 46 and 57. There, the two groups overlap. The averages are 34.8 and 46.3 at low effort, 39.2 and 47.3 at high effort, and 42.7 and 49.0 at maximum effort.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="400.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Bugs found in each run, out of 105</text>
+<circle cx="486.00" cy="21.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="497" y="26" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">1017, October</text>
+<circle cx="612.00" cy="21.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="623" y="26" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">1214, December</text>
+<rect x="8.00" y="48.00" width="744.00" height="92.00" fill="#f5f5f5" rx="8"/>
+<text x="20" y="98" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Low effort</text>
+<line x1="226.00" y1="56.00" x2="226.00" y2="132.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="311.00" y1="56.00" x2="311.00" y2="132.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="396.00" y1="56.00" x2="396.00" y2="132.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="481.00" y1="56.00" x2="481.00" y2="132.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="566.00" y1="56.00" x2="566.00" y2="132.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="651.00" y1="56.00" x2="651.00" y2="132.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="736.00" y1="56.00" x2="736.00" y2="132.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="294.00" y1="76.00" x2="328.00" y2="76.00" stroke="#257de0" stroke-width="1.4"/>
+<line x1="307.60" y1="61.00" x2="307.60" y2="89.00" stroke="#191919" stroke-width="1.8"/>
+<circle cx="294.00" cy="65.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="294.00" cy="76.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="294.00" cy="87.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="328.00" cy="70.50" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="328.00" cy="81.50" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="212" y="80" font-size="12.5" font-weight="400" fill="#666666" text-anchor="end">average 34.8</text>
+<line x1="481.00" y1="114.00" x2="532.00" y2="114.00" stroke="#f47230" stroke-width="1.4"/>
+<line x1="503.67" y1="99.00" x2="503.67" y2="127.00" stroke="#191919" stroke-width="1.8"/>
+<circle cx="481.00" cy="114.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="498.00" cy="114.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="532.00" cy="114.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="212" y="118" font-size="12.5" font-weight="400" fill="#666666" text-anchor="end">average 46.3</text>
+<rect x="8.00" y="150.00" width="744.00" height="92.00" fill="#f5f5f5" rx="8"/>
+<text x="20" y="200" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">High effort</text>
+<line x1="226.00" y1="158.00" x2="226.00" y2="234.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="311.00" y1="158.00" x2="311.00" y2="234.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="396.00" y1="158.00" x2="396.00" y2="234.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="481.00" y1="158.00" x2="481.00" y2="234.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="566.00" y1="158.00" x2="566.00" y2="234.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="651.00" y1="158.00" x2="651.00" y2="234.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="736.00" y1="158.00" x2="736.00" y2="234.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="260.00" y1="178.00" x2="481.00" y2="178.00" stroke="#257de0" stroke-width="1.4"/>
+<line x1="382.40" y1="163.00" x2="382.40" y2="191.00" stroke="#191919" stroke-width="1.8"/>
+<circle cx="260.00" cy="178.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="345.00" cy="178.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="413.00" cy="172.50" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="413.00" cy="183.50" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="481.00" cy="178.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="212" y="182" font-size="12.5" font-weight="400" fill="#666666" text-anchor="end">average 39.2</text>
+<line x1="430.00" y1="216.00" x2="617.00" y2="216.00" stroke="#f47230" stroke-width="1.4"/>
+<line x1="520.67" y1="201.00" x2="520.67" y2="229.00" stroke="#191919" stroke-width="1.8"/>
+<circle cx="430.00" cy="216.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="515.00" cy="216.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="617.00" cy="216.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="212" y="220" font-size="12.5" font-weight="400" fill="#666666" text-anchor="end">average 47.3</text>
+<rect x="8.00" y="252.00" width="744.00" height="92.00" fill="#f5f5f5" rx="8"/>
+<text x="20" y="302" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Maximum effort</text>
+<line x1="226.00" y1="260.00" x2="226.00" y2="336.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="311.00" y1="260.00" x2="311.00" y2="336.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="396.00" y1="260.00" x2="396.00" y2="336.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="481.00" y1="260.00" x2="481.00" y2="336.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="566.00" y1="260.00" x2="566.00" y2="336.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="651.00" y1="260.00" x2="651.00" y2="336.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="736.00" y1="260.00" x2="736.00" y2="336.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="379.00" y1="280.00" x2="515.00" y2="280.00" stroke="#257de0" stroke-width="1.4"/>
+<line x1="442.14" y1="265.00" x2="442.14" y2="293.00" stroke="#191919" stroke-width="1.8"/>
+<circle cx="379.00" cy="280.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="396.00" cy="280.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="413.00" cy="280.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="430.00" cy="280.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="447.00" cy="280.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="515.00" cy="274.50" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="515.00" cy="285.50" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="212" y="284" font-size="12.5" font-weight="400" fill="#666666" text-anchor="end">average 42.7</text>
+<line x1="464.00" y1="318.00" x2="685.00" y2="318.00" stroke="#f47230" stroke-width="1.4"/>
+<line x1="549.00" y1="303.00" x2="549.00" y2="331.00" stroke="#191919" stroke-width="1.8"/>
+<circle cx="464.00" cy="318.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="498.00" cy="318.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="685.00" cy="318.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="212" y="322" font-size="12.5" font-weight="400" fill="#666666" text-anchor="end">average 49.0</text>
+<text x="226" y="368" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">30</text>
+<text x="311" y="368" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">35</text>
+<text x="396" y="368" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">40</text>
+<text x="481" y="368" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">45</text>
+<text x="566" y="368" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">50</text>
+<text x="651" y="368" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">55</text>
+<text x="736" y="368" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">60</text>
+<text x="481" y="388" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">bugs found</text>
+</svg>

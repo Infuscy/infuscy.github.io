@@ -44,7 +44,7 @@
 <h1>Smaller entries: from multi-query attention to MLA</h1>
 <p class="chapter-facts">3 figures · 19 min read</p>
 </header>
-<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede">As a model reads, it stores a record of every token, and in a long session that record can outgrow the GPU it runs on. This chapter is about the size of one entry in that record. It follows DeepSeek from 2,048 numbers per entry in DeepSeek-V1 67B to 512 in DeepSeek-V4.1-Flash-1214, and shows what each step saves and what it costs.</p>
 <p><strong>New to this?</strong> Read from the top. The chapter uses queries, keys and values from <a href="ch04.html">chapter 4</a> and number formats from <a href="ch05.html">chapter 5</a>, and recalls each one where it's first needed.</p>
 <p><strong>Already know MLA?</strong> Start at <a href="#the-blueprint-page">the blueprint page</a>. It flags a step that V4's report describes and V4.1's code leaves out.</p>
@@ -591,7 +591,7 @@ y    = [p_1 … p_8] · Wo_b                          5,120
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -681,7 +681,7 @@ y    = [p_1 … p_8] · Wo_b                          5,120
   <a class="pager-next" href="ch08.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 8 · Fewer entries: compressed sparse attention</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

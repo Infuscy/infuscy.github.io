@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Chapter 26 · Running the model — How DeepSeek Works</title>
-<meta name="description" content="After post-training, DeepSeek-V4.1-Flash is 510 GB of weights (calculated, chapter 16 ) and a set of rules for using them. A user sees a reply arrive…">
+<meta name="description" content="The finished model is 48 files, 510 GB in all. A service has to turn them into answers for many people at once, quickly and at a low price. This chapter…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/ch26.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Chapter 26 · Running the model — How DeepSeek Works">
-<meta property="og:description" content="After post-training, DeepSeek-V4.1-Flash is 510 GB of weights (calculated, chapter 16 ) and a set of rules for using them. A user sees a reply arrive…">
+<meta property="og:description" content="The finished model is 48 files, 510 GB in all. A service has to turn them into answers for many people at once, quickly and at a low price. This chapter…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/ch26.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chapter 26 · Running the model — How DeepSeek Works">
-<meta name="twitter:description" content="After post-training, DeepSeek-V4.1-Flash is 510 GB of weights (calculated, chapter 16 ) and a set of rules for using them. A user sees a reply arrive…">
+<meta name="twitter:description" content="The finished model is 48 files, 510 GB in all. A service has to turn them into answers for many people at once, quickly and at a low price. This chapter…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="ch25.html">
@@ -42,499 +42,356 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 26</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-serving">Part VI · Serving</a></p>
 <h1>Running the model</h1>
-<p class="chapter-facts">3 figures · 29 min read</p>
+<p class="chapter-facts">3 figures · 14 min read</p>
 </header>
-<p class="chapter-meta"><em>Part VI, Serving. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
-<p class="lede">After post-training, DeepSeek-V4.1-Flash is 510 GB of weights (calculated, <a href="ch16.html">chapter 16</a>) and a set of rules for using them. A user sees a reply arrive after a wait, at a certain number of tokens per second. Turning weights into that reply is serving: reading a prompt, keeping a record of what was read, and writing an answer one token at a time. V4.1 divides the work among separate pools for vision, prefill and decode, with caches at three distances from the arithmetic. This chapter follows one request through that arrangement, from its first prefix match to its last streamed token. It explains why reading and writing want different hardware, where 890 bytes of cache per token live, how Engram's tables are fetched from host memory, why a Reuse layer runs in 15 kernels or 11, and what DeepInfer releases.</p>
-<p><strong>New to this?</strong> Read from the top. It uses attention and the KV cache from <a href="ch04.html">chapter 4</a>, memory bandwidth from <a href="ch05.html">chapter 5</a> and the layer map of <a href="ch10.html">chapter 10</a>; each term is recalled where first needed.</p>
-<p><strong>Already know inference?</strong> Start at <a href="#one-request-three-kinds-of-machine">One request, three kinds of machine</a> or at <a href="#the-blueprint-page">the blueprint page</a>, which collects the deployment settings, the reported values and the cache arithmetic.</p>
+<p class="chapter-meta"><em>Part VI, Serving. First draft, 21 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
+<p class="lede">The finished model is 48 files, 510 GB in all. A service has to turn them into answers for many people at once, quickly and at a low price. This chapter follows one request through DeepSeek's service, from the prompt to the last word of the answer. <a href="ch27.html">Chapter 27</a> then covers what's kept between two requests, and <a href="ch28.html">chapter 28</a> how several tokens are written in one step.</p>
+<p><strong>New to this?</strong> Read <a href="ch05.html">chapter 5</a> first, for memory, bandwidth and batches.</p>
+<p><strong>Already know how models are served?</strong> Skip to <a href="#few-gpus-read-many-write">Few GPUs read, many write</a>, then go to <a href="#the-blueprint-page">the blueprint page</a>.</p>
 <nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
 <section class="chapter-sec sec-problem" aria-labelledby="the-problem">
 <h2 id="the-problem">The problem</h2>
-<p>An agent is fixing a bug in a large codebase. Its conversation has reached 200,000 tokens: source files, test output and earlier attempts. Every new tool result resends history that differs only in its last few thousand tokens. DeepSeek cites such input-heavy agent workloads as the reason its serving system is built around prefill cost, cache capacity and the bandwidth to move caches (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>). One cluster serves 155 trillion tokens a day (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L17">deployment Q&amp;A</a>).</p>
-<p>The work splits into two phases. In <strong>prefill</strong>, the model reads the prompt and builds a record of it. In <strong>decode</strong>, it writes the answer, one <strong>token</strong> at a time. The record is the <strong>KV cache</strong>: the key and value vectors each attention layer keeps for the tokens already seen (<a href="ch07.html">chapter 7</a>). V4.1's global cache takes 890 bytes per token, about a quarter of V4-Flash's (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>, <a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1</a>). At a million tokens that is 933 MB for one session (calculated).</p>
-<p>Reading and writing pull a service in opposite directions. Prefill takes a whole prompt at once, so its arithmetic is mostly large matrix multiplication: it is <strong>compute-bound</strong>, and its wait is <strong>time to first token</strong> (TTFT). Decode advances every active request by one token per step, reading the weights and the request's cache; it is <strong>memory-bandwidth-bound</strong>, and its pace is <strong>time per output token</strong> (TPOT) (<a href="https://arxiv.org/html/2401.09670v3#S2.SS1">DistServe, §2.1</a>; <a href="https://arxiv.org/html/2309.06180v1#S2.SS2">PagedAttention, §2.2</a>). When both phases share a GPU, a long prefill delays other users' decode steps, while a decode-heavy batch leaves prefill's arithmetic units idle (<a href="https://arxiv.org/html/2401.09670v3#S1">DistServe, §1</a>). Three problems follow.</p>
+<p>Someone sends a program of 100,000 tokens and asks why it crashes. For a moment nothing happens. Then the answer appears, word by word. Behind this are two different jobs:</p>
 <ul>
-<li><strong>Reading and writing want different machines.</strong> They have different bottlenecks, batch sizes and tolerance for delay. DeepSeek's answer is <strong>Encoder, Prefill, Decode (EPD) disaggregation</strong>: separate pools for image encoding, prompt reading and answer writing that scale and overlap independently (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>). Small expert-parallel groups suit prefill; wide ones suit decode (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L43-L69">deployment Q&amp;A</a>).</li>
-<li><strong>The cache has three homes and three lifetimes.</strong> A window of recent tokens is needed for seconds or minutes, a compressed prefix for hours or days, and the active state on every decode step. V4.1 keeps them in HBM (the GPU's high-bandwidth memory), host DRAM and a 3FS storage cluster. The global cache is 933,232,640 bytes at a million tokens (calculated); DeepSeek-V1 67B's layout would need 408 GB (calculated) (<a href="ch07.html">chapter 7</a>).</li>
-<li><strong>Small steps are launch-bound.</strong> A single-token decode gives each GPU kernel little work. A layer written as hundreds of small operations would wait on the CPU to launch them. Fused kernels bring a Reuse layer to 15 launches in prefill and 11 in decode (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>; <a href="ch19.html">chapter 19</a>).</li>
+<li><strong>Reading the prompt</strong>, which engineers call <strong>prefill</strong>. All its tokens are known, so they're worked on together. The user waits until it's done.</li>
+<li><strong>Writing the answer</strong>, called <strong>decode</strong>. Each token depends on the one before, so there's one step after another. The user sees how fast they come.</li>
 </ul>
+<p>A service wants a short wait and fast writing. It also wants a low price, and the price falls with every further answer that a GPU works on. But every further answer also slows the others down a little.</p>
+<p>One more thing makes it hard. The files don't fit on a single GPU. A B200, a common one, has 192 GB of memory. So even a single answer needs several GPUs that work together.</p>
 </section>
 <section class="chapter-sec sec-how" aria-labelledby="how-it-works">
 <h2 id="how-it-works">How it works</h2>
-<p>Figure 26.1 follows one request through the service. It enters at the entrypoint, which checks the prefix against the block KV store and routes it. Images pass through a vision encoder on separate machines; prompt tokens go through the encoder layers, while the decoder layers above layer 20 see only a short tail. The cache is carried to a decode engine, which writes one token per step. Below the stages are the stores that let a later request skip work: host memory for window states and a 3FS cluster for block KV.</p>
-<figure class="fig" id="fig-26-1"><div class="fig-plate"><img src="figures/26-1-request-path.svg" alt="Figure 26.1. One request's path through the V4.1 service, drawn as four horizontal bands and not to scale. Across the top, a request with prompt tokens and images passes through an entrypoint, a prefill pool and a decode pool, then out as streamed tokens. Prefill is labelled EP2 to EP8 and DP2 to DP8; decode EP64 to EP128 and DP64 to DP128. A double arrow links prefill to a vision encoder under it, one GPU per instance, with images going in and embeddings returning. A dashed arrow labelled prefix match (metadata) goes from the entrypoint to the 3FS block KV store. Its box gives 890 B per token, 1M tokens at 933,232,640 B, a 128-token block at 113,920 B, about 100 PiB of SSD, 10+2 erasure coding, time to live 3 days for agent traffic and 7 days for chatbot traffic. The local host memory box gives SWA window state of 20 layers × 134 × 528 B = 1,415,040 B per sequence, minutes of time to live, fetched block KV in shared memory, GDR swap-in to HBM, windows over a 400G VLAN and Engram tables at 1/ENP per rank. An up arrow labelled swap-in to HBM links host memory to decode. Footer notes give the phase split, the 1M cache and 40-window arithmetic, and what is not drawn: load balancers, entrypoint internals, the fetch process and DSpark drafts." width="760" height="426" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 26.1.</span> One request's path through the service.</figcaption></figure>
-<h3 id="reading-a-prompt-writing-an-answer">Reading a prompt, writing an answer</h3>
-<p>During <strong>prefill</strong>, the prompt's tokens are input together. Each layer's projections become matrix-matrix products, and the model computes keys and values for every prompt position in one pass. Sampling the final position's distribution yields the first token. <strong>Decode</strong> feeds that token back and repeats, one new token per request per step, reading the weights and the cache built so far (<a href="https://arxiv.org/html/2309.06180v1#S2.SS2">PagedAttention, §2.2</a>).</p>
-<p>V4.1's <strong>causal encoder-decoder</strong> splits the work further. Its 20 encoder layers run over every prompt token and make the encoder's stores. Layer 20, the first decoder layer, projects the decoder's store from the encoder's output for every token; the layers above reuse it and run only on a short tail, each adding its own window (<a href="https://arxiv.org/html/2609.19969v1#S2.SS2">V4.1 report, §2.2</a>; <a href="ch09.html">chapter 9</a>). The report says this nearly halves prefill computation. It also explains the two active-parameter counts: about 8B weights take part in each prefill token and about 16B in each decode token (<a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>). "Active" means the parameters a token uses, not the 552B in the backbone. Chapter 16 counted 16.13B for a written token (calculated).</p>
-<p>Batching turns many small steps into useful work. One request's decode step touches its active weights to produce one token. If several requests are at the same step, their tokens go through the model together and each weight is read once for the batch (<a href="https://arxiv.org/html/2309.06180v1#S2.SS3">PagedAttention, §2.3</a>). <strong>Iteration-level scheduling</strong>, or <strong>continuous batching</strong>, lets new requests join between steps and finished ones leave. Prefill and decode gain differently: a long prompt already fills the arithmetic units, so extra prompts mostly extend the wait, while decode batches benefit until weight reads are amortised (<a href="https://arxiv.org/html/2401.09670v3#S3.SS1">DistServe, §3.1</a>). The phases are therefore run apart.</p>
-<p>V4.1's architecture also makes decode's cost nearly independent of context length. The report says that extending context 256-fold, from 4K to 1M, adds only a quarter to single-token decode FLOPs (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>, <a href="https://arxiv.org/html/2609.19969v1#S1.F2">Figure 2</a>). The vLLM team measured the target model's decode forward at 8.93 ms with 131,072 tokens of context and 9.53 ms with 855K on GB300, a rise of 0.6 ms for 6.7 times the context (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM</a>). Prefill still grows with uncached tokens; whether a prompt is cheap depends on its cache hit.</p>
+<p>The first three subsections cover what every service needs, whatever its model. The others show what DeepSeek does with V4.1-Flash. Most of that comes from the deployment Q&amp;A that DeepSeek published with <strong>DeepInfer</strong>, the software that runs its service.</p>
+<h3 id="one-step-many-answers">One step, many answers</h3>
+<p>To write a token, a GPU has to bring the parameters it needs from its memory to its processor. For a single answer, that takes far longer than the calculation. But the same parameters serve every answer. So a GPU that works on 60 answers together loads them once and uses them 60 times. Such a group of answers is a <strong>batch</strong>.</p>
+<p>A batch isn't fixed. After each step, finished answers leave it and new ones join (<a href="https://arxiv.org/html/2309.06180v1#S2.SS3">PagedAttention, §2.3</a>). DeepSeek's own numbers show what a bigger batch brings (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L309-L316">deployment Q&amp;A</a>):</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col"></th>
-<th scope="col">Prefill</th>
-<th scope="col">Decode</th>
+<th scope="col">Answers per GPU</th>
+<th scope="col">Tokens a second, per GPU</th>
+<th scope="col">Tokens a second, per answer</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="">Input in one step</td>
-<td data-label="Prefill">every uncached prompt token</td>
-<td data-label="Decode">the new token of each active request</td>
+<td data-label="Answers per GPU">16</td>
+<td data-label="Tokens a second, per GPU">4,816</td>
+<td data-label="Tokens a second, per answer">301</td>
 </tr>
 <tr>
-<td data-label="">Work per step</td>
-<td data-label="Prefill">matrix-matrix products, growing with prompt length</td>
-<td data-label="Decode">weight and cache reads, nearly flat in context length</td>
+<td data-label="Answers per GPU">32</td>
+<td data-label="Tokens a second, per GPU">9,111</td>
+<td data-label="Tokens a second, per answer">285</td>
 </tr>
 <tr>
-<td data-label="">Bound by</td>
-<td data-label="Prefill">arithmetic</td>
-<td data-label="Decode">memory bandwidth</td>
+<td data-label="Answers per GPU">60</td>
+<td data-label="Tokens a second, per GPU">14,466</td>
+<td data-label="Tokens a second, per answer">241</td>
 </tr>
 <tr>
-<td data-label="">Latency metric</td>
-<td data-label="Prefill">time to first token</td>
-<td data-label="Decode">time per output token</td>
-</tr>
-<tr>
-<td data-label="">V4.1 active parameters per token</td>
-<td data-label="Prefill">about 8B</td>
-<td data-label="Decode">about 16B</td>
+<td data-label="Answers per GPU">96</td>
+<td data-label="Tokens a second, per GPU">18,660</td>
+<td data-label="Tokens a second, per answer">194</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Status: phase descriptions from PagedAttention §2.2 and DistServe §2.1; active counts from V4.1 §1.</em></p>
-<p>Figure 26.2 sets the phases side by side; its bottom panel follows four illustrative requests through nine steps on one decode pool, with the active rows sharing each step's weight read.</p>
-<figure class="fig" id="fig-26-2"><div class="fig-plate"><img src="figures/26-2-prefill-decode.svg" alt="Figure 26.2. Prefill and decode as two shapes of work above a batching timeline, a schematic. In the top panel, blue token squares labelled N prompt tokens pass through a grey Weights block marked 20 encoder layers and read once, producing a wide blue KV bar and one orange first-token square. Labels call prefill compute-bound, give V4.1 about 8B active parameters per token, and name time to first token. In the middle panel, one orange token and a blue KV cache bar pass through the Weights block, read once per step, and produce one orange token. Labels call decode memory-bandwidth-bound, give about 16B active parameters per token, and name time per output token. A note gives vLLM's measured target decode forward: 8.93 ms at 128K context and 9.53 ms at 855K on GB300, DEP32, 16 requests per rank, six tokens per request, a rise of 0.6 ms for 6.7 times the context. The bottom panel is a nine-step timeline for illustrative requests A to D: A at steps 1 to 9, B at 2 to 8, C at 4 to 9, D at 6 to 9, one token per active orange cell. Active counts per step are 1, 2, 2, 3, 3, 4, 4, 4, 3: 26 token-steps in 9 weight reads rather than 26. A note says cells are illustrative, equally wide and not timed, and prefill runs in its own pool under EPD." width="760" height="610" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 26.2.</span> Prefill, decode and decode batching: what each step reads, and what one weight read serves.</figcaption></figure>
+<p><em>DeepSeek's estimates, from a test with 64 GPUs. The last column is calculated.</em></p>
+<p>With six times as many answers, the GPU writes nearly four times as many tokens, and each answer is about a third slower. DeepSeek's service runs at about 60.</p>
 <h3 id="the-cache-in-pages">The cache in pages</h3>
-<p>The cache makes generation linear rather than quadratic. A layer appends entries for the new token and reads old ones. The cache grows a token at a time by an unknown amount: a request may stop after ten tokens or ten thousand. Reserving one contiguous stretch per request for its maximum length wastes memory and fragments it. In PagedAttention's measurements, existing systems used only 20.4% to 38.2% of their reserved KV memory for actual token states (<a href="https://arxiv.org/html/2309.06180v1#S1">PagedAttention, §1</a>).</p>
-<p><strong>PagedAttention</strong> borrows the operating system's solution. A request's cache is divided into fixed-size <strong>blocks</strong>, and a <strong>block table</strong> maps its logical block numbers to physical blocks anywhere in GPU memory. Blocks are allocated as needed and shared between sequences with the same prefix (<a href="https://arxiv.org/html/2309.06180v1#S4.SS1">§4.1</a>, <a href="https://arxiv.org/html/2309.06180v1#S4.SS2">§4.2</a>). A <strong>prefix cache</strong> uses that sharing between requests: blocks for a prompt that begins with an earlier prompt's tokens are read from the store instead of recomputed. A hit is a multiple of 128 tokens; the entrypoint matches a hash chain over metadata before routing (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L191-L199">deployment Q&amp;A</a>).</p>
-<p>V4's cache is less regular. A layer can hold compressed entries, indexer keys, a sliding window and, in V4, heavily compressed entries; each has a different length and update rule. V4's report says this mixture "violates fundamental assumptions behind PagedAttention", because the policies differ and attention kernels need alignment (<a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS1">V4 report, §3.5.1</a>). Its answer has a paged cache for compressed entries and a per-sequence <strong>state cache</strong> for the sliding window and any uncompressed tail not yet ready to compress (<a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS1">§3.5.1</a>).</p>
-<p>V4.1 has four stores of global KV; 30 of its 40 layers borrow both a store and a selection instead of building their own (<a href="ch10.html">chapter 10</a>). Their paged cache holds compressed main KV and indexer K; the window stays per layer. DeepInfer's <code>KVCache</code> shows the split: <code>ca_cache</code> and <code>ica_cache</code> hold paged compressed KV and indexer K, while <code>swa_cache</code> is a separate per-sequence window tensor (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/worker/cache_engine.py#L144-L157">code</a>). A <code>BlockManager</code> supplies paged blocks and a state manager supplies windows (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/engine/llm_engine.py#L262-L268"><code>LLMEngine</code></a>). The block is the unit of reuse; the window the unit of recency.</p>
-<h3 id="one-request-three-kinds-of-machine">One request, three kinds of machine</h3>
-<p>Putting prefill and decode on one GPU makes them share a batch, a memory budget and a parallelism plan. DistServe's authors measured the interference: a prefill job in a decode batch delays every decoding request, and decode jobs slow prefill (<a href="https://arxiv.org/html/2401.09670v3#S2.SS3">DistServe, §2.3</a>). Their alternative is <strong>disaggregation</strong>: prefill and decoding on separate GPUs, each scaled and parallelised for its own latency target (<a href="https://arxiv.org/html/2401.09670v3#S1">§1</a>). DeepSeek's V3/R1 service already ran prefill at EP32/DP32 and decode at EP144/DP144, with three load balancers (<a href="https://github.com/deepseek-ai/open-infra-index/blob/56d86855fcf6e08fdfd45ce6280bd24322c93351/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md?plain=1#L18-L24">V3/R1 overview, EP/DP layout</a>, <a href="https://github.com/deepseek-ai/open-infra-index/blob/56d86855fcf6e08fdfd45ce6280bd24322c93351/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md?plain=1#L38-L51">load balancers</a>). V4.1 keeps the separation, adds a vision stage, and calls it <strong>Encoder, Prefill, Decode (EPD) disaggregation</strong>: three pools that scale independently and overlap (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>).</p>
-<p>The deployment notes describe a disaggregated E/P/D architecture plus dedicated storage nodes (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L41-L43">deployment Q&amp;A</a>). The <strong>entrypoint</strong> tokenises and routes the request; <strong>vision encoder</strong> instances handle images; <strong>prefill</strong> engines run the encoder and make the first token; <strong>decode</strong> engines write the rest. Vision instances generally use one cheaper GPU each. Prefill uses <strong>expert parallelism</strong> (EP), which divides a mixture-of-experts layer's experts among GPUs, at group size 2 to 8, and <strong>data parallelism</strong> (DP) of 2 to 8, giving each group a share of requests. Decode uses EP64 to EP128 and DP64 to DP128, called <strong>Wide-EP</strong>. Neither tensor parallelism (TP) nor context parallelism (CP) is used in the current service (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L45-L69">deployment Q&amp;A</a>). Chapter 20 covers both.</p>
-<p>The asymmetry follows from batch size per expert. Prefill already has many tokens per expert, so its batch is large enough for efficient matrix multiplication; smaller groups improve load balance and reduce NVLink traffic. Decode has few tokens per expert and is dominated by reading expert weights; a wider group leaves each GPU fewer experts to read and raises tokens per second (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L55-L63">deployment Q&amp;A</a>). The rule is the smallest EP/DP that HBM allows for prefill and the largest the GPUs allow for decode. One prefill plus one decode engine is deployable; the smallest efficient unit is 64 prefill plus 64 decode GPUs, and in practice the GPU ratio is roughly 1:1 (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L89-L91">deployment Q&amp;A</a>).</p>
-<p>A prefill machine routes each image at machine granularity to a GPU with the fewest image patches, and that vision encoder returns embeddings that join the prompt (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L77-L79">deployment Q&amp;A</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L149-L151">#L149-L151</a>). The decode pool holds the request until generation finishes: a decode engine does not hand a request back mid-answer, and it writes new block KV to the store for later turns (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L157-L161">deployment Q&amp;A</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L181-L183">#L181-L183</a>).</p>
-<h3 id="where-the-cache-lives">Where the cache lives</h3>
-<p>A request's state lives at three distances from the arithmetic. HBM holds the paged block KV of requests in flight and a per-sequence state cache for windows and compression tails. Host DRAM holds the <strong>sliding-window attention (SWA)</strong> state on the machine that produced it. A dedicated 3FS storage cluster holds the paged block KV that outlives a request (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L163-L169">deployment Q&amp;A</a>).</p>
-<p>In V4 the persistent cache held both global KV and SWA KV; SWA was nearly half its bytes and cached at only two positions, the end of the prompt and the end of the output (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>). V4.1 stops persisting windows: they move to a pool carved from 10% of each machine's host DRAM, with a time to live (TTL) of minutes, while global KV keeps a guaranteed lifetime of at least 72 hours (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">§3.2.1</a>). Removing SWA nearly halves the cache and global KV is a quarter of V4's, so the persistent footprint is about 1/8 (calculated: 1/2 × 1/4). The store has about 100 PiB of SSD, a 3-day TTL for agent traffic and 7 days for chatbot traffic; 72 hours captures almost all reuse (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L185-L211">deployment Q&amp;A</a>).</p>
-<p>The block KV store is a dedicated 3FS cluster, not local host memory. That lets every prefill machine hit any prefix and decouples cache capacity from compute; DeepSeek says compute nodes fail more than an order of magnitude more often than storage nodes (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L171-L177">deployment Q&amp;A</a>). The entrypoint matches a hash chain over metadata; only then is the hit length known and the request routed. A separate process fetches the KV asynchronously into host shared memory, and swap-in moves it to HBM layer by layer during the forward pass. GDR, a direct path from the network card into GPU memory, avoids consuming SMs. The store uses 10+2 erasure coding across 11 nodes; any 10 replies suffice (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L107-L115">deployment Q&amp;A</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L189-L191">#L189-L191</a>). Prefill and decode write new block KV back; the engine validates data when reading it (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L193-L195">deployment Q&amp;A</a>).</p>
-<p>A prompt of 131,072 tokens has 1,024 blocks of 128. The notes cap a hit at <em>L</em> − 134 tokens, leaving the last 128-token window and 6 tokens for speculative backtracking uncached. A hit must end on a block boundary, so the largest usable hit is 130,816 tokens (1,022 blocks), the suffix 256 tokens (calculated). Prefill runs the encoder on the suffix. If the window state exists, the hit stands; if not, it backs off one block to 130,688 and the last 128 cached tokens are replayed (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>; <a href="ch27.html">chapter 27</a>). A 500-token answer adds 499 × 890 = 444,110 bytes (calculated), one entry for each token after the first (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L243-L245">deployment Q&amp;A</a>).</p>
-<h3 id="engrams-tables-in-host-memory">Engram's tables in host memory</h3>
-<p>Engram is V4.1's conditional memory: two large FP8 embedding tables, one read before layer 1 and one before layer 14 (<a href="ch14.html">chapter 14</a>). They hold 196.6 billion parameters and, with scales, take 202.8 GB, or 188.8 GiB (calculated; <a href="ch14.html">chapter 14</a>; <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">V4.1 report, §2.4.2</a>). Keeping them in HBM with the weights and cache would crowd the cache out, while each step reads only 24 rows of 256 bytes per module per token. DeepSeek's deployment puts the tables in host memory, sharded across a separate parallel group (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L81-L87">deployment Q&amp;A</a>). The report says this is possible because lookup indices depend only on the input tokens: addresses are known before the layer runs, so reads can be prefetched (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">§3.1.3</a>).</p>
-<p>The <strong>Engram parallel group</strong> (ENP) is separate from data and expert parallelism. Each rank holds a 1/ENP shard of the vocabulary in local host memory, registered for remote direct memory access (RDMA). At the start of a forward pass a kernel issues one-sided RDMA reads; the network card copies the requested rows into GPU memory in the background. The scales stay on the GPU and travel over NVLink. Prefill uses ENP8; decode uses an ENP equal to its DP/EP size. On Ascend NPUs, CPU offload for Engram is not supported yet, so all of it stays in NPU memory (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L81-L87">deployment Q&amp;A</a>). The report adds that the first module's fetch overlaps computation in the first Transformer block (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>).</p>
-<p>Outside DeepSeek, SGLang supports two host layouts. On four GB300 GPUs, host-sharded tables raised KV cache capacity by 36%, with comparable decode throughput and time to first token; all 28 greedy probes matched (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>). vLLM fetches CPU-offloaded Engram rows asynchronously and reports huge pages making prefill lookup kernels up to 10 times faster (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>). These are other teams' measurements on their own engines, not properties of DeepSeek's service.</p>
-<h3 id="a-reuse-layers-15-and-11-kernels">A Reuse layer's 15 and 11 kernels</h3>
-<p>Thirty of V4.1's 40 layers are in <strong>Reuse mode</strong>. Each borrows the most recent global store (main KV and indexer K) and the most recent Top-K selection, then runs sparse attention with its own query and window. It has no compressor, no indexer and no top-k step. Four Full layers build stores, four Reindex layers run their own indexer, and two layers keep only a window (<a href="ch10.html">chapter 10</a>; <a href="https://arxiv.org/html/2609.19969v1#S2.SS3">V4.1 report, §2.3</a>). Reuse layers have the shortest dependency chain, and they are the ones for which DeepSeek reports a kernel count: 15 in prefill and 11 in decode (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>).</p>
-<p>Each layer still includes several matrix products (query and output projections, the MoE gate and experts), mHC's residual mixing, normalisation, RoPE and attention. Written as separate framework operations, the model would have needed hundreds of small launches (<a href="https://arxiv.org/html/2606.19348v1#S3.SS2">V4 report, §3.2</a>). V4.1 uses fused kernels from FlashMLA, DeepGEMM, TileKernels and DeepSelect; the report names a fused RoPE-attention-RoPE-cast kernel, Mega-Gate, Mega-mHC, Mega-MoE and the top-k kernel (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>; <a href="ch19.html">chapter 19</a>). A Reuse layer has no indexer, so it does not use DeepSelect; the kernels it does use cover many operations each. In decode, a launch costs time even when its kernel has little to do; fewer, larger kernels keep the GPU busy (<a href="ch19.html">chapter 19</a>).</p>
-<p>The counts are not a trace of 15 or 11 named calls. The report gives totals and names the kernel libraries, but lists neither set and does not say what the four extra prefill kernels are (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">§3.2</a>). vLLM's post draws its own layer with its own fusions (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>); DeepInfer's code has other fused paths, such as <code>fused_norm_rope_attn_rope_cast</code> and <code>v41f_qkv_lora_decode</code> (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/model_executor/models/v4_modules/attn.py#L813-L979">decode path</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/model_executor/models/v4_modules/attn.py#L1005-L1022">fused-path switch</a>). Neither is the report's list. Figure 26.3 places a Reuse layer's jobs and the fusions the report names; it is a schematic, not a kernel trace.</p>
-<p>Thirty Reuse layers at 11 kernels each make 330 launches for one decode step, and 30 × 15 = 450 for a full prefill pass; the difference is 120 (calculated). Only the 30 Reuse layers are counted: no count is given for the 2 window-only, 4 Full or 4 Reindex layers. Chapter 19 discusses latency.</p>
-<figure class="fig" id="fig-26-3"><div class="fig-plate"><img src="figures/26-3-reuse-layer-kernels.svg" alt="Figure 26.3. A schematic of one Reuse layer, with reported kernel counts above it: 15 in prefill and 11 in decode per Reuse layer. The attention row runs mHC pre, query projection and RoPE, a FlashMLA fused attention box for query RoPE, sparse attention, inverse RoPE and FP8 cast, output projection and mHC post. The MoE row runs mHC pre, Mega-Gate for top-6 routing, Mega-MoE for the shared and six routed experts with dispatch and combine, and mHC post. A blue box says the layer borrows the main KV and indexer K store and the Top-512 choice from below; a grey dashed box says it runs no compressor, indexer or DeepSelect top-k. A strip of 40 cells, layer 0 to 39, is coloured by role: 2 window-only layers grey, 4 Full layers dark blue (2, 8, 14, 20), 4 Reindex layers green (24, 28, 32, 36), and 30 Reuse layers light blue. The arithmetic gives 30 × 15 = 450 prefill launches, 30 × 11 = 330 per decode step, and 120 more in prefill, assuming one pass per Reuse layer. Footer notes say the report names the libraries but lists neither set, that DeepSelect serves the 8 Full and Reindex layers, and that the arrangement is the book's, not a published kernel trace." width="760" height="486" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 26.3.</span> A Reuse layer's jobs and the named fusions, with the reported kernel counts.</figcaption></figure>
-<h3 id="what-deepinfer-releases">What DeepInfer releases</h3>
-<p>DeepInfer is DeepSeek's open-source inference framework, made public in October 2026 under Apache 2.0 (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM</a>). Its README calls it the framework that powers DeepSeek's large-scale production services, then narrows the release: it "provides offline inference with the core features needed for serving at scale" (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L1-L3">README</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L100-L102">#L100-L102</a>). It supports V4.1-Flash on NVIDIA SM100 GPUs and Huawei Ascend 950 NPUs with aarch64 hosts (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L33-L36">README</a>). It was originally built primarily on vLLM, with inspiration from SGLang and TensorRT-LLM (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L104-L106">README</a>).</p>
-<p>The feature list includes fused kernels and a sampler runtime; attention data parallelism and balanced context parallelism; MoE expert parallelism with an expert-parallel load balancer (EPLB); DSpark and confidence-scheduled verification; SWA bounded replay; asynchronous scheduling; batch-invariant inference; deterministic sampling; and structured outputs (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L9-L18">README</a>). Benchmark configurations use 4 GPUs for prefill and 64 for decode on SM100, and 8 NPUs and 64 on Ascend 950, each within one scale-up domain (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L87-L94">README</a>).</p>
-<p>In the code, <code>LLMEngine</code> receives requests and schedules them iteration by iteration. It keeps a <code>BlockManager</code> for paged blocks and a state manager for per-sequence state (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/engine/llm_engine.py#L131-L142"><code>LLMEngine</code></a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/engine/llm_engine.py#L262-L268">manager setup</a>). <code>EngineType</code> distinguishes <code>NORMAL</code>, <code>PROMPT</code> and <code>COMPLETION</code> engines (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/engine/engine_type.py#L4-L13"><code>EngineType</code></a>). It has empty hooks for a prefill/decode split: <code>init_pd_split</code>, <code>send_processed_prompts</code> and KV-save callbacks (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/engine/llm_engine.py#L829-L882"><code>LLMEngine</code></a>). Its docstring says <code>LLM</code> wraps it for offline batched inference and the release "does not include an online-serving wrapper" (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/engine/llm_engine.py#L141-L142">code</a>).</p>
-<p>Release and deployment differ. The README's quick start downloads DeepSeek-V4.1-Flash-1017, not September or 1214 (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L75-L79">README</a>). Context parallelism appears in the feature list and in <code>ParallelConfig</code>, while the deployment Q&amp;A says CP and TP are not used in the current service (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L9-L13">README</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/config.py#L160-L184"><code>ParallelConfig</code></a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L45-L69">deployment Q&amp;A</a>); the engine implements options production does not turn on. The Q&amp;A says internal kernel libraries are "broadly the same", with a decode FlashMLA kernel 5% to 10% slower and end-to-end performance at most about 5% apart (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L287-L291">deployment Q&amp;A</a>).</p>
-<p>The asynchronous scheduler is in the release. <code>Worker.execute_model_step</code> runs the current forward, post-processes the previous step and then samples; with zero-overhead scheduling on, it defers the current post-processing to the next call (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/worker/worker.py#L89-L104"><code>Worker</code></a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/worker/worker.py#L188-L197">#L188-L197</a>). While the GPU runs step <em>N</em>, the CPU processes step <em>N</em> − 1 and schedules step <em>N</em> + 1 (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L326-L336">deployment Q&amp;A</a>); the README says it is enabled by default (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L26">README</a>).</p>
-<h3 id="what-deepinfer-leaves-out">What DeepInfer leaves out</h3>
-<p>The README ends its feature list with what a complete service needs and the release does not include: "A KV cache system", "VE/Prefill/Decode disaggregation (most required engine functionality is already implemented)" and "Load balancing across data-parallel replicas for both prefill and decode" (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L38-L44">README</a>). The deployment Q&amp;A attributes the omission to coupling with DeepSeek's internal infrastructure and says the cache management and load-balancing code is "not yet fully open-sourced" (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L21">deployment Q&amp;A</a>). What remains is an offline engine: it can run a model over a batch of prompts, hold caches in HBM and host memory, and replay windows. It cannot by itself run the online service described above.</p>
-<p>Those missing pieces are not undescribed. The Q&amp;A names four load balancers (prefill, decode, vision encoder and experts). It describes four prefill length tiers, compute quotas, a fitted quadratic cost model and a 32,768-token chunk budget. Prefill engines pull work while decode engines receive dispatched requests: a prefill engine can prepare a batch in spare time before its current step ends, while a decode engine holds a request until generation finishes (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L133-L161">deployment Q&amp;A</a>). The decode balancer balances request count and total KV length; the vision balancer sends an image to the GPU with the fewest image patches; EPLB moves hot experts between GPUs (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L121-L151">deployment Q&amp;A</a>). EPLB is included in the release's feature list and code. The load balancers that are not included are the ones across replicas for prefill, decode and the vision encoder; those parts, and their production tuning, are described by the Q&amp;A rather than released.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Part</th>
-<th scope="col">In the report or deployment notes</th>
-<th scope="col">In DeepInfer's release</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Part">V4.1 model, fused kernels, sampler</td>
-<td data-label="In the report or deployment notes"><span class="ev ev-reported">Reported</span>, §3.2</td>
-<td data-label="In DeepInfer&#x27;s release"><span class="ev ev-code">In the code</span></td>
-</tr>
-<tr>
-<td data-label="Part">Paged block cache and per-sequence state cache</td>
-<td data-label="In the report or deployment notes"><span class="ev ev-reported">Reported</span>, V4 §3.5.1; Q&amp;A</td>
-<td data-label="In DeepInfer&#x27;s release"><span class="ev ev-code">In the code</span></td>
-</tr>
-<tr>
-<td data-label="Part">SWA bounded replay</td>
-<td data-label="In the report or deployment notes"><span class="ev ev-reported">Reported</span>, §3.2.2</td>
-<td data-label="In DeepInfer&#x27;s release"><span class="ev ev-code">In the code</span></td>
-</tr>
-<tr>
-<td data-label="Part">Engine types and prefill/decode hooks</td>
-<td data-label="In the report or deployment notes">Described as service roles</td>
-<td data-label="In DeepInfer&#x27;s release"><span class="ev ev-code">In the code</span></td>
-</tr>
-<tr>
-<td data-label="Part">Persistent KV cache store</td>
-<td data-label="In the report or deployment notes"><span class="ev ev-reported">Reported</span>, deployment Q&amp;A</td>
-<td data-label="In DeepInfer&#x27;s release">Not included</td>
-</tr>
-<tr>
-<td data-label="Part">Vision, prefill and decode service</td>
-<td data-label="In the report or deployment notes"><span class="ev ev-reported">Reported</span>, deployment Q&amp;A</td>
-<td data-label="In DeepInfer&#x27;s release">Not included; hooks only</td>
-</tr>
-<tr>
-<td data-label="Part">Load balancers</td>
-<td data-label="In the report or deployment notes"><span class="ev ev-reported">Reported</span>, deployment Q&amp;A</td>
-<td data-label="In DeepInfer&#x27;s release">EPLB in the code; prefill, decode and vision balancers not included</td>
-</tr>
-<tr>
-<td data-label="Part">Online-serving wrapper</td>
-<td data-label="In the report or deployment notes">Described as the entrypoint</td>
-<td data-label="In DeepInfer&#x27;s release">Not included</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Status: README lines 38 to 44, the deployment Q&amp;A and the code at the links above. "Not included" means the README lists the part as required and absent from this release.</em></p>
-<h3 id="sglang-and-vllm">SGLang and vLLM</h3>
-<p>SGLang and vLLM are general-purpose serving engines developed outside DeepSeek. Both added V4.1 support within days of the September release. Their posts report their own engineering and measurements: evidence that the design can be run by others, not DeepSeek disclosures or checks of DeepSeek's production figures.</p>
-<p>The SGLang team and Miles, the reinforcement-learning system, published day-0 support on 10 September 2026. SGLang can place Engram's tables in host memory; dequantisation, gating and projection stay on the GPU. On four GB300 GPUs, host offload left 36% more room for KV cache at comparable decode throughput and time to first token, with all 28 greedy probes matching. Both bounded replay paths are opt-in; the encoder path excludes speculative decoding, and the decoder path does not support input logprobs or full prompt hidden-state capture. In paired tests, decoder replay raised prefill throughput by 1.56 times on eight H200 GPUs and 1.37 times on four GB300 GPUs; AIME 2026 pass@1 was 453 of 480 with replay off and on (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>).</p>
-<p>vLLM's first post, on 7 October 2026, reports 1.9 times better low-concurrency performance and 5.3 times the throughput under a 150 tokens/s constraint since day 0. SWA bounded replay with CUDA graphs (pre-recorded GPU launches) for the trimmed layers cuts prefill computation by 30% to 40%; without the graphs, replay could be slower for short prompts. It integrates DeepSeek's MegaAttention, Mega-mHC, Mega-Gate and DeepSelect kernels and prefetches host-resident Engram rows during decode (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>).</p>
-<p>The second post, on 23 October 2026, puts the model behind prefill/decode disaggregation and Wide-EP on one GB300 NVL72 rack. It reports 954,000 tokens/s per GPU at a P90 (90th-percentile) of 196 tokens/s per user, 7.9 times its single-node result. vLLM's decode throughput is within 6% of DeepInfer's published curves across batch sizes 8 to 256 at a 131,072-token context with <code>nextn=3</code>; its prefill follows DeepInfer's curve. The authors note DeepInfer's prefill curve used EP4DP4, 32 redundant experts and a 140-token replay on unstated hardware. The curves are not an engine-to-engine speedup (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM</a>).</p>
-<p>The traffic runs both ways: DeepInfer was built primarily on vLLM (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L104-L106">README</a>), and vLLM integrates kernels from DeepSeek's libraries. The report and Q&amp;A state how DeepSeek's service is built; DeepInfer exposes the model-execution core; SGLang and vLLM show the surrounding service can be rebuilt from open parts. None substitutes for the others' evidence.</p>
+<p>Every answer in progress needs its KV cache in GPU memory, and the cache grows with each token. Nobody knows beforehand how long an answer will get. Early systems reserved room for the longest one possible. In a test of such systems, only 20 to 38% of the reserved memory held anything (<a href="https://arxiv.org/html/2309.06180v1#S1">PagedAttention, §1</a>).</p>
+<p>The cure was borrowed from operating systems. The cache is cut into <strong>pages</strong> of equal size. An answer gets one page after another, wherever there's room, and a table keeps track of them.</p>
+<p>V4.1 needs two arrangements, because it has two kinds of cache:</p>
+<ul>
+<li><strong>The long-range entries</strong> grow with the text. They go into pages of 128 tokens (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L245">deployment Q&amp;A</a>).</li>
+<li><strong>The windows</strong> don't grow, since each holds only the latest tokens. So every answer gets one place of a fixed size for them (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L217">deployment Q&amp;A</a>). It takes 2.8 MB for all 40 layers (calculated).</li>
+</ul>
+<p>For 60 answers of 131,072 tokens, that makes 7.2 GB. So when V4.1 writes, the memory for the cache is no longer what limits the batch (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L183">deployment Q&amp;A</a>).</p>
+<p>V4's service already kept two such caches (<a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS1">V4 report, §3.5.1</a>). Its fixed place also held the latest tokens, as long as they weren't merged into an entry. V4 waits for up to 128 tokens before it merges them. V4.1 merges 2 at most, so there's never more than one waiting.</p>
+<h3 id="reading-gets-in-the-way-of-writing">Reading gets in the way of writing</h3>
+<p>One group of GPUs can do both jobs. But then a long prompt holds everybody up. Figure 26.1 shows it with speeds that vLLM's team measured. Two GPUs read 65,536 new tokens in 0.32 seconds, and one writing step takes about 0.02 seconds (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM's comparison</a>). While the prompt is read, all the answers on these GPUs stand still for 16 steps.</p>
+<figure class="fig" id="fig-26-1"><div class="fig-plate"><img src="figures/26-1-in-the-way.svg" alt="Figure 26.1. Two timelines of half a second. In the upper one, a single group of GPUs does both jobs. Small blue blocks are steps of writing, each for all answers together. After three of them comes one long orange block of 0.32 seconds, in which a prompt of 65,536 tokens is read. No answer goes on during that time. Then the blue steps continue. In the lower one, there are two groups. The reading group works on the same prompt for the same time, and the writing group's blue steps run on without a gap. When the prompt is read, an arrow shows its cache being handed over, and the new answer joins the others." width="760" height="294" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 26.1.</span> A long prompt stops the writing, unless it's read elsewhere. Calculated from vLLM's measurements.</figcaption></figure>
+<p>Cutting the prompt into pieces softens this, but doesn't remove it (<a href="https://arxiv.org/html/2401.09670v3#S2.SS3">DistServe, §2.3</a>). The better way is to give the two jobs to different GPUs. Then each group can also be set up for its own job.</p>
+<p>This has a price. The cache has to move from one group to the other. In DeepSeek-V1 67B's layout, a prompt of 100,000 tokens would take 38.9 GB. In V4.1's it takes 89 MB, and a link of 400 gigabits a second moves that in less than 2 milliseconds. DeepSeek even keeps the two groups in different data centres, close to each other (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L97">deployment Q&amp;A</a>).</p>
+<h3 id="the-path-of-a-request">The path of a request</h3>
+<p>Figure 26.2 shows the whole service.</p>
+<figure class="fig" id="fig-26-2"><div class="fig-plate"><img src="figures/26-2-request-path.svg" alt="Figure 26.2. A diagram of six numbered parts. On the left is 1, the entry, where messages become tokens and where the service looks up how much is stored already. One arrow leads up to 2, pictures, with one GPU for each encoder, and from there down to 3. Another arrow leads straight to 3, reading, an orange box with 2 to 8 GPUs that read only what's new. A thick blue arrow marked 4 hands the cache over to 5, writing, a blue box with 64 to 128 GPUs and about 60 answers on each. From there the answer leaves on the right, token by token. Below lies 6, the stored caches, with the long-range entries on SSDs and the windows in ordinary memory. Reading fetches what was read before from there, and both reading and writing save their new entries in it." width="760" height="364" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 26.2.</span> One request's path through the service.</figcaption></figure>
+<ol>
+<li><strong>Entry.</strong> A program turns the messages into tokens (<a href="ch22.html">chapter 22</a>). It also looks up how much of the prompt has been read before.</li>
+<li><strong>Pictures</strong> go to GPUs of their own. Each holds one copy of the vision encoder (<a href="ch15.html">chapter 15</a>).</li>
+<li><strong>Reading.</strong> A group of 2 to 8 GPUs fetches the stored entries, and reads only what's new. Half of the network does most of this work (<a href="ch09.html">chapter 9</a>).</li>
+<li><strong>Handing over.</strong> The cache moves to a group of 64 to 128 GPUs.</li>
+<li><strong>Writing.</strong> That group writes the answer, up to six tokens in each step (<a href="ch28.html">chapter 28</a>). Each one goes to the user at once.</li>
+<li><strong>Saving.</strong> Both groups save their new entries, so that the next message in the conversation needn't start over (<a href="ch27.html">chapter 27</a>).</li>
+</ol>
+<p>V4.1's report calls this EPD, short for encoder, prefill and decode (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>).</p>
+<h3 id="few-gpus-read-many-write">Few GPUs read, many write</h3>
+<p>Why are the groups so different? The reason lies in the experts. They take up 289 GB, more than half of the files, but a token uses only 6 of the 384 in each layer.</p>
+<p>A GPU that works with an expert has to load its 18.8 MB from memory, whether for one token or for a thousand. On a B200, the calculation takes as long as the loading at about 150 tokens (calculated). With fewer tokens, the GPU mostly waits for its memory.</p>
+<ul>
+<li><strong>Reading brings plenty of tokens.</strong> One GPU reads up to 32,768 in a step (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L143">deployment Q&amp;A</a>). That's 512 for each expert, even with no other GPU to help.</li>
+<li><strong>Writing brings few.</strong> A GPU with 60 answers handles about 275 tokens in a step, drafts included. That's 4 for each expert.</li>
+</ul>
+<p>A larger group solves this. Each GPU holds only a few of the experts, and gets the tokens for them from all the others. With 64 GPUs, every expert has 275 tokens to work on. Figure 26.3 draws both lines.</p>
+<figure class="fig" id="fig-26-3"><div class="fig-plate"><img src="figures/26-3-tokens-per-expert.svg" alt="Figure 26.3. A chart with two rising lines on scales that multiply. The horizontal axis is the number of GPUs in a group, from 1 to 128, and the vertical axis the number of tokens that each expert gets in one step, from 1 to 100,000. A dashed line at 150 tokens marks where the calculation takes as long as loading the expert from memory. The orange line for reading starts at 512 tokens with a single GPU, far above the dashed line. The part from 2 to 8 GPUs, which DeepSeek uses, is drawn thick. The blue line for writing starts at 4 tokens, far below. It crosses the dashed line at about 35 GPUs, and the part that DeepSeek uses, from 64 to 128 GPUs, lies above it, at 275 to 550 tokens." width="760" height="360" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 26.3.</span> Tokens that share one loading of an expert's parameters. Calculated.</figcaption></figure>
+<p>When writing, the line passes the limit at about 35 GPUs. This fits what DeepSeek found: beyond 32 GPUs, its expert kernel gains little more (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L293-L295">deployment Q&amp;A</a>). DeepSeek still advises taking as many as possible, and vLLM's team saw the gains shrink but not vanish up to 32 (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM's comparison</a>).</p>
+<p>When reading, it's the other way round. DeepSeek takes the smallest group whose memory holds the model. A small group is easier to keep busy, and its GPUs send each other less (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L57">deployment Q&amp;A</a>).</p>
+<h3 id="keeping-every-gpu-busy">Keeping every GPU busy</h3>
+<p>The GPUs of a group go through the layers in step, so the slowest one sets the pace. Two things have to be spread evenly.</p>
+<p><strong>Experts.</strong> Some are chosen much more often than others. So each GPU also holds copies of popular experts from elsewhere: at least 4 per layer when reading and 1 when writing. The service counts which experts are used, and rearranges the copies every 1,000 or 10,000 steps (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L125-L131">deployment Q&amp;A</a>). After that, the busiest GPU has only 5 to 9% more to do than the average one. Without such copies, the gap is huge. In vLLM's test with 32 GPUs, the average GPU then did 35% of what the busiest did (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM's comparison</a>).</p>
+<p><strong>Requests.</strong> For reading, each GPU takes new work by itself when its step has time left. For writing, a dispatcher that sees all GPUs assigns each answer to one of them, and there it stays. The dispatcher balances the number of answers and the total length of their caches (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L159-L161">deployment Q&amp;A</a>).</p>
+<p>With all this, the service reaches about 80% of the speed of a perfectly balanced test (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L155">deployment Q&amp;A</a>).</p>
+<h3 id="nothing-waits-for-the-cpu">Nothing waits for the CPU</h3>
+<p>Between two steps, ordinary program code has work to do. It checks which answers have ended, chooses the next ones and prepares their data. If the GPU waited for that, it would stand still after every step. So DeepInfer prepares each step while the GPU is still busy with the one before (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L330-L334">deployment Q&amp;A</a>). This is <strong>asynchronous scheduling</strong>.</p>
+<p>The same idea appears in two more places:</p>
+<ul>
+<li><strong>Engram's rows</strong> come from the machine's ordinary memory. They're on their way while the first layer runs (<a href="ch14.html#fetching-rows-ahead-of-time">chapter 14</a>).</li>
+<li><strong>Few kernels.</strong> Every start of a kernel costs CPU time. Most layers need only 15 kernels for reading and 11 for writing (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>). <a href="ch19.html">Chapter 19</a> shows how they were merged.</li>
+</ul>
+<p>How much this matters showed up in vLLM's work. At first, a group of 32 GPUs took 17.6 milliseconds for a step, and a group of 16 only 13.8. The GPUs of the larger group were faster, but their CPUs couldn't keep up (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM's comparison</a>).</p>
+<h3 id="when-demand-changes-or-a-machine-fails">When demand changes or a machine fails</h3>
+<p>Demand rises and falls over the day. The number of reading groups follows the tokens that have to be read, and the number of writing groups follows the answers in progress. Some machines are always kept ready. When a writing group is no longer needed, it gets a minute to finish. Then its remaining answers move to other groups, together with their caches (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L251-L257">deployment Q&amp;A</a>).</p>
+<p>Large groups have a weakness. All GPUs of a group work on every step, so one that fails stops the whole group. Its requests go elsewhere, and the group starts again within minutes, with as many GPUs as are still healthy (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L261-L265">deployment Q&amp;A</a>).</p>
+<p>How small can a service be? Two of NVIDIA's GB300 GPUs can hold the model, with room for the caches of many sessions (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM's comparison</a>). To run it efficiently takes more. DeepSeek names 64 GPUs for reading and 64 for writing as the smallest sensible size (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L91">deployment Q&amp;A</a>).</p>
+<h3 id="what-a-long-session-costs">What a long session costs</h3>
+<p>Hardly more than a short one, at least for writing. vLLM's team timed the main model on 32 GPUs with 16 answers each. With 128K tokens of context, one step took 8.93 milliseconds. With 855K, it took 9.53. That's 7% more time for 6.7 times the context (<a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM's comparison</a>).</p>
+<p>The report calls inference efficiency "a first-class concern" of the design (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>), and this is the result. A new token reads a fixed number of entries (<a href="ch08.html">chapter 8</a>), few layers search the long store (<a href="ch10.html">chapter 10</a>), and the entries are small (<a href="ch11.html">chapter 11</a>). What's left is mostly the work of the experts, and that doesn't depend on the length at all.</p>
 </section>
 <section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
 <h2 id="the-blueprint-page">The blueprint page</h2>
-<p>This page covers the serving choices for DeepSeek-V4.1-Flash and the numbers DeepSeek reports: the engine settings, the reported values, the path of one request, where one session's bytes go and what changed from V4. The report and notes describe the September model; chapter 30 finds the inference files unchanged through 1214.</p>
 <p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
 <h3 id="settings">Settings</h3>
+<p>The first four come from the model's <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json">own settings</a>, the others from DeepInfer:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Setting in DeepInfer or the deployment notes</th>
+<th scope="col">Setting</th>
 <th scope="col">Value</th>
-<th scope="col">What it sets</th>
+<th scope="col">What it does</th>
 <th scope="col">Status</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Setting in DeepInfer or the deployment notes">Engine type</td>
-<td data-label="Value"><code>NORMAL</code>, <code>PROMPT</code>, <code>COMPLETION</code></td>
-<td data-label="What it sets">Whether an engine prefills, decodes, or does both</td>
+<td data-label="Setting"><code>n_routed_experts</code></td>
+<td data-label="Value">384</td>
+<td data-label="What it does">Experts per layer, spread over a group</td>
 <td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in DeepInfer or the deployment notes">Prefill parallelism</td>
-<td data-label="Value">EP2 to EP8, DP2 to DP8</td>
-<td data-label="What it sets">Expert and data-parallel group size for reading prompts</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+<td data-label="Setting"><code>num_experts_per_tok</code></td>
+<td data-label="Value">6</td>
+<td data-label="What it does">Experts that each token is sent to</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in DeepInfer or the deployment notes">Decode parallelism</td>
-<td data-label="Value">EP64 to EP128, DP64 to DP128</td>
-<td data-label="What it sets">Wide-EP group size for writing answers</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+<td data-label="Setting"><code>sliding_window</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it does">Tokens in each window</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in DeepInfer or the deployment notes">Vision encoder</td>
-<td data-label="Value">Generally one per instance</td>
-<td data-label="What it sets">Where image patches become embeddings</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+<td data-label="Setting"><code>max_position_embeddings</code></td>
+<td data-label="Value">1,048,576</td>
+<td data-label="What it does">Longest session</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in DeepInfer or the deployment notes">Tensor and context parallelism</td>
-<td data-label="Value">Not used now</td>
-<td data-label="What it sets">Extra ways to split a layer or a sequence</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in DeepInfer or the deployment notes">Engram parallel size</td>
-<td data-label="Value">8 in prefill; DP/EP size in decode</td>
-<td data-label="What it sets">How many ranks split the host-memory tables</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in DeepInfer or the deployment notes"><code>DEEPINFER_YOCO_PREFILL_TRUNCATION_MODE</code></td>
-<td data-label="Value"><code>compact</code></td>
-<td data-label="What it sets">DeepInfer's decoder bounded-replay path</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
-</tr>
-<tr>
-<td data-label="Setting in DeepInfer or the deployment notes"><code>DEEPINFER_YOCO_PREFILL_KEEP_TOKENS</code></td>
-<td data-label="Value">140</td>
-<td data-label="What it sets">Tokens kept for the decoder's replay</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
-</tr>
-<tr>
-<td data-label="Setting in DeepInfer or the deployment notes"><code>DEEPINFER_USE_NEXTN_DECODE</code></td>
+<td data-label="Setting"><code>DEEPINFER_USE_NEXTN_DECODE</code></td>
 <td data-label="Value">5</td>
-<td data-label="What it sets">Maximum DSpark draft length</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="What it does">Tokens drafted ahead in each step</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in DeepInfer or the deployment notes"><code>DEEPINFER_ZERO_OVERHEAD_SCHEDULING</code></td>
-<td data-label="Value">On by default</td>
-<td data-label="What it sets">Overlaps CPU scheduling and post-processing with device execution</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="Setting"><code>DEEPINFER_EXPERT_COUNT_WINDOW_SIZE</code></td>
+<td data-label="Value">100</td>
+<td data-label="What it does">Steps over which the use of experts is counted</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>DEEPINFER_YOCO_PREFILL_TRUNCATION_MODE</code></td>
+<td data-label="Value">off</td>
+<td data-label="What it does">Set to <code>compact</code> to run the last 20 layers only on the end of a prompt</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>DEEPINFER_ENABLE_MTP_VARLEN</code></td>
+<td data-label="Value">False</td>
+<td data-label="What it does">Set to 1 to check fewer drafts when the service is busy</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Status: deployment values from the deployment Q&A; engine types and switches from <code>EngineType</code> and the README's feature list. <code>NORMAL</code> is the default engine type. The README gives 140 for the default V4.1 decoder suffix; the Q&amp;A's cache-hit cap of </em>L<em> − 134 is a different quantity (<a href="ch27.html">chapter 27</a>).</em></p>
+<p><em>DeepInfer's defaults are in <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/environ.py">environ.py</a>. Its <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/README.md">README</a> tells how to set them for V4.1.</em></p>
 <h3 id="values-deepseek-reports">Values DeepSeek reports</h3>
+<p><em>Q&amp;A</em> stands for the deployment Q&amp;A, followed by the heading to look under.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
+<th scope="col">What</th>
 <th scope="col">Value</th>
-<th scope="col">Reported</th>
 <th scope="col">Where</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Value">Active parameters per token</td>
-<td data-label="Reported">8B in prefill; 16B in decode</td>
-<td data-label="Where">V4.1 §1</td>
+<td data-label="What">Group for reading</td>
+<td data-label="Value">2 to 8 GPUs, the fewest that hold the model</td>
+<td data-label="Where">Q&amp;A, Inference system overview</td>
 </tr>
 <tr>
-<td data-label="Value">Global KV cache</td>
-<td data-label="Reported">890 B per token, about 1/4 of V4-Flash</td>
-<td data-label="Where">V4.1 §1, Figure 1</td>
+<td data-label="What">Group for writing</td>
+<td data-label="Value">64 to 128 GPUs, as many as there are</td>
+<td data-label="Where">Q&amp;A, Inference system overview</td>
 </tr>
 <tr>
-<td data-label="Value">Persistent KV cache</td>
-<td data-label="Reported">about 1/8 of V4-Flash</td>
-<td data-label="Where">V4.1 §1, §3.2.1</td>
+<td data-label="What">Pictures</td>
+<td data-label="Value">One GPU for each copy of the encoder</td>
+<td data-label="Where">Q&amp;A, Inference system overview</td>
 </tr>
 <tr>
-<td data-label="Value">Persistent SWA</td>
-<td data-label="Reported">none; host DRAM pool from 10% of each machine's DRAM, TTL minutes</td>
-<td data-label="Where">V4.1 §3.2.1</td>
+<td data-label="What">Engram's tables</td>
+<td data-label="Value">In ordinary memory, in 8 parts for reading and one part per GPU for writing</td>
+<td data-label="Where">Q&amp;A, Inference system overview</td>
 </tr>
 <tr>
-<td data-label="Value">Global KV lifetime</td>
-<td data-label="Reported">at least 72 hours</td>
-<td data-label="Where">V4.1 §3.2.1</td>
+<td data-label="What">Smallest efficient service</td>
+<td data-label="Value">64 GPUs that read and 64 that write</td>
+<td data-label="Where">Q&amp;A, Inference system overview</td>
 </tr>
 <tr>
-<td data-label="Value">Reuse-layer kernels</td>
-<td data-label="Reported">15 in prefill; 11 in decode</td>
+<td data-label="What">Link between the groups</td>
+<td data-label="Value">About 400 gigabits a second for every 8 GPUs</td>
+<td data-label="Where">Q&amp;A, Cluster &amp; storage</td>
+</tr>
+<tr>
+<td data-label="What">Extra experts per GPU and layer</td>
+<td data-label="Value">4 or more for reading, 1 or more for writing</td>
+<td data-label="Where">Q&amp;A, Expert-parallel load balancing</td>
+</tr>
+<tr>
+<td data-label="What">Copies rearranged</td>
+<td data-label="Value">Every 1,000 steps for reading, 10,000 for writing</td>
+<td data-label="Where">Q&amp;A, Expert-parallel load balancing</td>
+</tr>
+<tr>
+<td data-label="What">Busiest GPU, against the average</td>
+<td data-label="Value">1.045 to 1.074 for reading, 1.090 for writing</td>
+<td data-label="Where">Q&amp;A, Expert-parallel load balancing</td>
+</tr>
+<tr>
+<td data-label="What">Tokens in one reading step</td>
+<td data-label="Value">At most 32,768 for each GPU</td>
+<td data-label="Where">Q&amp;A, Data-parallel load balancing</td>
+</tr>
+<tr>
+<td data-label="What">Queues for reading</td>
+<td data-label="Value">Up to 16K tokens, 64K, 256K, and longer</td>
+<td data-label="Where">Q&amp;A, Data-parallel load balancing</td>
+</tr>
+<tr>
+<td data-label="What">Answers per GPU</td>
+<td data-label="Value">About 60</td>
+<td data-label="Where">Q&amp;A, Speculative decoding</td>
+</tr>
+<tr>
+<td data-label="What">Kernels in most layers</td>
+<td data-label="Value">15 for reading, 11 for writing</td>
 <td data-label="Where">V4.1 §3.2</td>
 </tr>
-<tr>
-<td data-label="Value">Stored SWA per sequence</td>
-<td data-label="Reported">20 layers × 134 tokens × 528 B = 1,415,040 B</td>
-<td data-label="Where">Deployment Q&amp;A</td>
-</tr>
-<tr>
-<td data-label="Value">Block KV store</td>
-<td data-label="Reported">about 100 PiB SSD; TTL 3 days agent, 7 days chatbot; 10+2 erasure coding</td>
-<td data-label="Where">Deployment Q&amp;A</td>
-</tr>
 </tbody>
 </table></div>
-<p><em>Reported in the sections named. The stored-SWA row repeats the Q&amp;A's product; "minutes", "10%" and "at least 72 hours" are DeepSeek's wording.</em></p>
 <h3 id="order-of-steps">Order of steps</h3>
-<p class="status-note"><span class="status-cap">Status:</span> stages and pools are reported in the deployment Q&amp;A and V4.1 §3.2; the hit rule is in the Q&A; engine types and hooks are in the code. The steps describe one text request that misses part of its prefix.</p>
 <ol>
-<li><strong>Match the prefix.</strong> The entrypoint tokenises the request and matches a hash chain over metadata with the block KV store. A usable hit ends on a 128-token block and leaves the last 134 tokens uncached; if window state is missing at the block, the hit backs off one block.</li>
-<li><strong>Encode the images.</strong> A prefill machine routes each image to the vision-encoder GPU with the fewest patches; its embeddings join the prompt.</li>
-<li><strong>Prefill the new tokens.</strong> Encoder layers process the uncached suffix, replaying the last 128 cached tokens if the window missed. Layer 20 projects the decoder's store for every token; layers 21 to 39 run only on the short tail. The first token is sampled.</li>
-<li><strong>Move and write the cache.</strong> Block KV goes to 3FS; windows of the first 20 layers go to local host memory at 128-token boundaries. Active block KV is swapped into decode's HBM; both share the prefill-to-decode path.</li>
-<li><strong>Decode the answer.</strong> The decode engine adds one token per request per step, verifying DSpark drafts when used (<a href="ch28.html">chapter 28</a>). Each step reads weights and caches; new block KV is written back.</li>
-<li><strong>Return and keep.</strong> Tokens stream to the client; when the request finishes, the engine frees its sequence and state. A later request with the same prefix can hit the kept cache, or the entry expires.</li>
+<li><strong>Convert</strong> the messages into tokens.</li>
+<li><strong>Look up</strong> how much of the prompt is stored, in steps of 128 tokens. Leave out the last 134, which are always read again.</li>
+<li><strong>Encode</strong> each picture on the GPU with the fewest patches in its queue.</li>
+<li><strong>Queue</strong> the request by its length. Give each queue a share of the reading groups.</li>
+<li><strong>Read</strong> what's new, in pieces that fit the time limit of a step. Run the first 20 layers on every token, and the rest only on the last 140.</li>
+<li><strong>Hand over</strong> the entries and the windows to the writing GPU that the dispatcher chose.</li>
+<li><strong>Write</strong>, step after step: draft, check, send, and add a page whenever one is full.</li>
+<li><strong>Finish.</strong> Save the new entries, and free the pages and the place for the windows.</li>
 </ol>
-<p>The same counts as formulas, for a million-token session and the service around it. Here 356 bytes is one entry with its index key (<a href="ch11.html">chapter 11</a>), 134 is the 128-token window plus 6 tokens of backtracking, and one Engram row is 256 FP8 numbers and 8 scale bytes (<a href="ch14.html">chapter 14</a>):</p>
-<pre><code class="language-text">one global entry     = 3 × 356 ÷ 2 + 356 = 890 B
-1M tokens, global    = 890 × 1,048,576 = 933,232,640 B
-V1 67B layout, 1M    = 389,120 × 1,048,576 = 408,021,893,120 B
-40 active windows    = 40 × 128 × 528 = 2,703,360 B
-20 stored windows    = 20 × 134 × 528 = 1,415,040 B
-Reuse launches       = 30 × 11 = 330 decode; 30 × 15 = 450 prefill
-Engram rows, a token = 2 × 24 × 264 = 12,672 B
+<h3 id="formulas">Formulas</h3>
+<pre><code class="language-text">experts per GPU    = 384 / GPUs + extra copies               in each layer
+tokens per expert  = GPUs × tokens per GPU × 6 / 384         in one step
+loading time       = 18.8 MB / memory bandwidth              for one expert
+calculation time   = tokens × 70.8 million / FLOP/s          for one expert
+cache of an answer = 890 × tokens + 40 × 134 × 528           in bytes
+time to hand over  = cache of an answer / speed of the link
 </code></pre>
-<p>The block summarises counts, not time; it leaves out the 10 non-Reuse layers (no count is reported), the vision encoder, load balancers and timings. V1 stopped at 4,096 tokens (<a href="ch07.html">chapter 7</a>), so its row compares layouts.</p>
-<h3 id="where-the-bytes-go">Where the bytes go</h3>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Part</th>
-<th scope="col">Working</th>
-<th scope="col">Bytes</th>
-<th scope="col">Lives in</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Part">One token's global KV</td>
-<td data-label="Working">3 × 356 ÷ 2 + 356</td>
-<td data-label="Bytes">890</td>
-<td data-label="Lives in">HBM while in flight; 3FS when kept</td>
-</tr>
-<tr>
-<td data-label="Part">One million tokens</td>
-<td data-label="Working">890 × 1,048,576</td>
-<td data-label="Bytes">933,232,640</td>
-<td data-label="Lives in">HBM or 3FS</td>
-</tr>
-<tr>
-<td data-label="Part">Same length, V1 67B layout</td>
-<td data-label="Working">389,120 × 1,048,576</td>
-<td data-label="Bytes">408,021,893,120</td>
-<td data-label="Lives in">not built: V1 stopped at 4,096</td>
-</tr>
-<tr>
-<td data-label="Part">One active window set, 40 layers</td>
-<td data-label="Working">40 × 128 × 528</td>
-<td data-label="Bytes">2,703,360</td>
-<td data-label="Lives in">HBM</td>
-</tr>
-<tr>
-<td data-label="Part">Stored window state, 20 layers</td>
-<td data-label="Working">20 × 134 × 528</td>
-<td data-label="Bytes">1,415,040</td>
-<td data-label="Lives in">local host DRAM</td>
-</tr>
-<tr>
-<td data-label="Part">One block of 128 tokens</td>
-<td data-label="Working">128 × 890</td>
-<td data-label="Bytes">113,920</td>
-<td data-label="Lives in">one paged block</td>
-</tr>
-<tr>
-<td data-label="Part">Engram rows read per token</td>
-<td data-label="Working">2 × 24 × 264</td>
-<td data-label="Bytes">12,672</td>
-<td data-label="Lives in">host tables (202.8 GB), moved to GPU by RDMA</td>
-</tr>
-<tr>
-<td data-label="Part"><strong>One million-token session in HBM, global plus active windows</strong></td>
-<td data-label="Working">933,232,640 + 2,703,360</td>
-<td data-label="Bytes"><strong>935,936,000</strong></td>
-<td data-label="Lives in">HBM</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Status: 890 B, 528 B and the 128-token window are reported; 389,120 and the 356 B parts are derived in chapter 11; the rest is arithmetic. An Engram row is 256 bytes of FP8 values and 8 bytes of scales (chapter 14). The V1 row is a comparison of layouts, not a released configuration.</em></p>
-<h3 id="changed-since-v4">Changed since V4</h3>
+<h3 id="changed-since-v3">Changed since V3</h3>
+<p>DeepSeek described the service for V3 and R1 in <a href="https://github.com/deepseek-ai/open-infra-index/blob/3122a25220273cb0806f591e52c4171bd869d8ad/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">February 2025</a>:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th scope="col"></th>
-<th scope="col">V4-Flash</th>
+<th scope="col">V3 and R1</th>
 <th scope="col">V4.1-Flash</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="">Active parameters per token</td>
-<td data-label="V4-Flash">13B</td>
-<td data-label="V4.1-Flash">8B prefill; 16B decode</td>
+<td data-label="">Group for reading</td>
+<td data-label="V3 and R1">32 GPUs on 4 machines</td>
+<td data-label="V4.1-Flash">2 to 8 GPUs on one machine</td>
 </tr>
 <tr>
-<td data-label="">Prefill path</td>
-<td data-label="V4-Flash">every layer on every prompt token</td>
-<td data-label="V4.1-Flash">20-layer encoder on all new tokens; decoder on a short tail; windows rebuilt by replay</td>
+<td data-label="">Group for writing</td>
+<td data-label="V3 and R1">144 GPUs on 18 machines</td>
+<td data-label="V4.1-Flash">64 to 128 GPUs in one supernode</td>
 </tr>
 <tr>
-<td data-label="">Global KV cache</td>
-<td data-label="V4-Flash">3,514 B per token</td>
-<td data-label="V4.1-Flash">890 B per token</td>
+<td data-label="">Pictures</td>
+<td data-label="V3 and R1">None</td>
+<td data-label="V4.1-Flash">On GPUs of their own</td>
 </tr>
 <tr>
-<td data-label="">SWA in the persistent cache</td>
-<td data-label="V4-Flash">cached at two positions; nearly half the bytes</td>
-<td data-label="V4.1-Flash">no persistent copy; host DRAM pool for minutes; bounded replay on a miss</td>
-</tr>
-<tr>
-<td data-label="">Vision encoder</td>
-<td data-label="V4-Flash">Not described in V4's report</td>
-<td data-label="V4.1-Flash">separate EPD stage</td>
-</tr>
-<tr>
-<td data-label="">Engram</td>
-<td data-label="V4-Flash">Not in V4</td>
-<td data-label="V4.1-Flash">two tables at layers 1 and 14, host-prefetched by RDMA</td>
-</tr>
-<tr>
-<td data-label="">Reuse-layer kernel count</td>
-<td data-label="V4-Flash">Not reported</td>
-<td data-label="V4.1-Flash">15 prefill; 11 decode</td>
-</tr>
-<tr>
-<td data-label="">Inference framework</td>
-<td data-label="V4-Flash">largely inherits V3's, with an on-disk heterogeneous cache</td>
-<td data-label="V4.1-Flash">EPD service; DeepInfer released as an offline engine</td>
+<td data-label="">Hiding the time that the network takes</td>
+<td data-label="V3 and R1">Two half batches that take turns</td>
+<td data-label="V4.1-Flash">Kernels that calculate while they send (<a href="ch19.html">chapter 19</a>)</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Status: reported in the sections named; where V4's report is silent the cell says "not described" or "not reported". V4-Flash's 13B active parameters are from V4 §4.2.1; the per-token cache figures are from chapter 11.</em></p>
+<p>A supernode is a set of machines whose GPUs are joined by fast links, as if they were in one.</p>
 </section>
 <section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
 <h2 id="the-readers-check">The reader's check</h2>
-<p>Work out the global KV cache for a million tokens on DeepSeek-V4.1-Flash and compare it with DeepSeek-V1 67B's layout. Give bytes, decimal MB and MiB. You need:</p>
+<p>This check shows what a small cache does for a service whose readers and writers are apart.</p>
+<p>You need:</p>
 <ul>
-<li>890 bytes per token for V4.1's global KV cache (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>).</li>
-<li>389,120 bytes per token for DeepSeek-V1 67B's cache: 95 layers × 2,048 numbers × 2 bytes (<a href="https://arxiv.org/abs/2401.02954">V1 report, §2.2</a>; <a href="ch07.html">chapter 7</a>).</li>
-<li>1,048,576 tokens in a million (2²⁰).</li>
-<li>1 GB = 1,000,000,000 bytes; 1 GiB = 1,073,741,824 bytes.</li>
+<li>V4.1-Flash's 890 bytes of long-range cache per token, and DeepSeek-V1 67B's 389,120</li>
+<li>a session of 1,048,576 tokens</li>
+<li>a link of 400 gigabits a second</li>
 </ul>
+<ol>
+<li>How large is the session's cache in each layout?</li>
+<li>How long does it take to hand over?</li>
+</ol>
 <p>Try it before reading on.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Part</th>
-<th scope="col">Working</th>
-<th scope="col">Bytes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Part">V4.1 global KV, one million tokens</td>
-<td data-label="Working">890 × 1,048,576</td>
-<td data-label="Bytes">933,232,640</td>
-</tr>
-<tr>
-<td data-label="Part">V4.1, decimal MB</td>
-<td data-label="Working">933,232,640 ÷ 1,000,000</td>
-<td data-label="Bytes">933.23 MB</td>
-</tr>
-<tr>
-<td data-label="Part">V1 67B cache, same length</td>
-<td data-label="Working">389,120 × 1,048,576</td>
-<td data-label="Bytes">408,021,893,120</td>
-</tr>
-<tr>
-<td data-label="Part">V1 67B, decimal GB</td>
-<td data-label="Working">408,021,893,120 ÷ 1,000,000,000</td>
-<td data-label="Bytes">408.02 GB</td>
-</tr>
-<tr>
-<td data-label="Part"><strong>V1 ÷ V4.1</strong></td>
-<td data-label="Working">408,021,893,120 ÷ 933,232,640</td>
-<td data-label="Bytes"><strong>437.2</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Calculated from the two per-token figures and 1,048,576 tokens.</em></p>
-<p>The answer is 933,232,640 bytes: 933.23 MB, or exactly 890 MiB (890 × 2²⁰). The V1 layout would need 408.02 GB, 437 times as much, matching chapter 7's 408 GB; V1 stopped at 4,096 tokens, so this compares layouts. The figure covers global KV only, leaving out the 40 active windows (2,703,360 bytes) and the weights.</p>
-<p><strong>A second check.</strong> Suppose a prompt of 131,072 tokens arrives, 1,024 blocks of 128. The deployment notes cap a hit at <em>L</em> − 134 tokens and require a hit to end on a block boundary. What is the largest usable hit, the suffix length, and the global KV added by a 500-token answer? The cap is 131,072 − 134 = 130,938. The largest multiple of 128 below it is 130,816, which is 1,022 blocks, so the hit is 130,816 tokens and the suffix is 131,072 − 130,816 = 256 tokens. A 500-token answer needs 499 decode steps; their 499 entries add 499 × 890 = 444,110 bytes. If window state for the hit is missing, the hit backs off one more block to 130,688 and 128 cached tokens are replayed, which is <a href="ch27.html">chapter 27</a>'s subject (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L243-L245">deployment Q&amp;A</a>).</p>
+<ol>
+<li>890 × 1,048,576 is 933 MB. 389,120 × 1,048,576 is 408 GB, more than twice the memory of a B200.</li>
+<li>400 gigabits are 50 GB. So V4.1's cache moves in 19 milliseconds, about as long as one writing step. V1's would need 8.2 seconds.</li>
+</ol>
+<p><strong>A second check.</strong> How much memory do the experts need on each GPU of a group? With 64 GPUs, each holds 384 ÷ 64 = 6 experts per layer, and one copy. That's 7 × 40 × 18.8 MB = 5.3 GB. With 2 GPUs and 4 copies, it's 196 × 40 × 18.8 MB = 147 GB. A single GPU would need all 289 GB. That's why groups for reading start at 2.</p>
 </section>
 <section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
 <h2 id="what-isnt-public">What isn't public</h2>
 <ul>
-<li><strong>The code for the cache store.</strong> The deployment Q&amp;A describes a dedicated 3FS cluster, a hash-chain match over metadata, 3FS garbage collection and write-back validation, but the README lists a KV cache system as not included (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L38-L44">README</a>). The notes give neither the hash construction, the block layout on disk nor the validation code.</li>
-<li><strong>The service that separates prefill from decode.</strong> The README lists VE/Prefill/Decode disaggregation as not included, adding that most required engine functionality is already implemented, and the engine docstring says the release has no online-serving wrapper (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L38-L44">README</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/engine/llm_engine.py#L141-L142">code</a>). The code has <code>PROMPT</code> and <code>COMPLETION</code> engine types and save and send hooks, but no transport that carries a request and its KV between pools; how requests are handed over and retried isn't given.</li>
-<li><strong>The load balancers and their fitted constants.</strong> The README lists load balancing across data-parallel replicas as not included, and the Q&amp;A says that code is not fully open-sourced (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L38-L44">README</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L21">deployment Q&amp;A</a>). The Q&amp;A gives the shape of all four balancers, four prefill tiers, a quadratic cost model and EPLB's published prefill/decode settings (four or one redundant experts per GPU, 100- and 1,000-step windows, reassignment every 1,000 or 10,000 steps). It does not give the data-parallel balancers' fitted coefficients or routing code, nor the remaining production settings. It reports about 80% of a perfectly balanced offline benchmark, without details (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L121-L155">deployment Q&amp;A</a>).</li>
-<li><strong>The 15 and the 11 kernels.</strong> The report gives the two counts and names the libraries, but lists neither set and does not explain the four-kernel difference. vLLM's and DeepInfer's kernel paths are their own, not DeepSeek's production trace; the count cannot be checked kernel by kernel (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2">V4.1 report, §3.2</a>).</li>
-<li><strong>The fleet behind the 155 trillion tokens a day.</strong> DeepSeek reports that volume for one cluster and gives a practical prefill-to-decode GPU ratio near 1:1 (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L17">deployment Q&amp;A</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L89-L91">#L89-L91</a>). It gives no GPU count behind that figure, no TTFT or tokens-per-second targets, no production hit rates and no energy use.</li>
+<li><strong>The missing parts.</strong> DeepInfer comes without the cache store, the dispatchers and the split into separate groups. The Q&amp;A describes them, but the code isn't there.</li>
+<li><strong>The size of the service.</strong> One cluster handles 155 trillion tokens a day. How many GPUs it has isn't given, nor how many of these tokens were read from the cache.</li>
+<li><strong>The limits on waiting.</strong> DeepSeek chooses its settings to meet targets for the wait and the speed. It doesn't name the targets.</li>
+<li><strong>The cost model.</strong> A formula predicts how long a reading step will take, so that it fits its time limit. Its form is described, but not its numbers.</li>
+<li><strong>The internal kernels.</strong> Some differ from the published ones. DeepSeek puts the difference in the whole service at 5% at most.</li>
 </ul>
 </section>
 <section class="chapter-sec sec-next" aria-labelledby="next">
 <h2 id="next">Next</h2>
-<p>The service keeps a compressed prefix on a 3FS cluster for days, its window state in host DRAM for minutes and its active state in HBM for the life of a request, and rebuilds a missing window from the last 128 tokens. What happens when a later turn finds the prefix but not the windows, how long each store keeps entries, and what replay costs in quality: <a href="ch27.html">chapter 27</a> takes up the cache's lifetime.</p>
+<p>A conversation has many turns, and an agent's session may last for days. <a href="ch27.html">Chapter 27</a> shows where the cache waits in the meantime, and what happens when a part of it is gone.</p>
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -545,59 +402,49 @@ Engram rows, a token = 2 × 24 × 264 = 12,672 B
 </thead>
 <tbody>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §1, §2.2, §2.3, §2.4.2, §3.1.3, §3.2, §3.2.1, §3.2.2, Figures 1 and 2</td>
-<td data-label="Used for">Causal encoder-decoder, EPD, kernel counts, cache placement, Engram prefetch, active parameters</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §3.2</td>
+<td data-label="Used for">The three groups, and the number of kernels</td>
 <td data-label="Key"><code>deepseek2026v41</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §3.5.1, §4.2.1</td>
-<td data-label="Used for">V4's hybrid KV layout, state cache, V4-Flash's 13B active parameters</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §3.5.1</td>
+<td data-label="Used for">How V4's service kept two kinds of cache</td>
 <td data-label="Key"><code>deepseek2026v4</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></td>
-<td data-label="Used for">Released engine, scope, feature list, defaults, benchmark configurations</td>
-<td data-label="Key"><code>deepseek2026deepinfer</code></td>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
+<td data-label="Used for">The settings</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md">DeepInfer deployment Q&amp;A</a></td>
-<td data-label="Used for">EPD and parallelism, Engram placement, cache store, load balancers, TTLs, async scheduling</td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
+<td data-label="Used for">Groups, balancing, scheduling and all other values of the service</td>
 <td data-label="Key"><code>deepseek2026deployqa</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2309.06180">PagedAttention</a>, §1, §2.2, §2.3, §4.1, §4.2</td>
-<td data-label="Used for">Prefill and decode, batching, paged KV cache and its waste measurements</td>
-<td data-label="Key"><code>kwon2023paged</code></td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer: High-performance, large-scale inference framework for DeepSeek models</a></td>
+<td data-label="Used for">Its settings</td>
+<td data-label="Key"><code>deepseek2026deepinfer</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2401.09670">DistServe</a>, §1, §2.1, §2.3, §3.1</td>
-<td data-label="Used for">Phase bottlenecks, interference, the case for disaggregation</td>
-<td data-label="Key"><code>zhong2024distserve</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">SGLang and Miles add day-0 support for DeepSeek-V4.1</a></td>
-<td data-label="Used for">Outside implementation: host Engram, both replay paths, measured gains and limits</td>
-<td data-label="Key"><code>lmsys2026v41</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">DeepSeek-V4.1-Flash on vLLM</a></td>
-<td data-label="Used for">Outside implementation: replay with CUDA graphs, kernels, Engram prefetch, measurements</td>
-<td data-label="Key"><code>vllm2026v41</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">Serving DeepSeek-V4.1-Flash at scale</a></td>
-<td data-label="Used for">Outside P/D and Wide-EP, comparison with DeepInfer, decode-step scaling</td>
-<td data-label="Key"><code>vllm2026pd</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/open-infra-index/blob/56d86855fcf6e08fdfd45ce6280bd24322c93351/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">DeepSeek-V3/R1 inference system overview</a></td>
-<td data-label="Used for">Earlier prefill-decode split and its load balancers, the system V4.1 inherits</td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview</a></td>
+<td data-label="Used for">The service for V3 and R1</td>
 <td data-label="Key"><code>deepseek2025infra</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2401.02954">DeepSeek-V1 report</a>, §2.2</td>
-<td data-label="Used for">V1 67B's grouped-query attention, basis of 389,120 bytes per token</td>
-<td data-label="Key"><code>deepseek2024llm</code></td>
+<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">Serving DeepSeek-V4.1-Flash at Scale: vLLM Matches DeepInfer and Scales to GB300 NVL72</a></td>
+<td data-label="Used for">Measured speeds, and what limits a large group</td>
+<td data-label="Key"><code>vllm2026pd</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2309.06180">Efficient Memory Management for Large Language Model Serving with PagedAttention</a>, §1, §2.3</td>
+<td data-label="Used for">Batches and pages</td>
+<td data-label="Key"><code>kwon2023paged</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2401.09670">DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving</a>, §2.3</td>
+<td data-label="Used for">Why reading and writing are separated</td>
+<td data-label="Key"><code>zhong2024distserve</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -609,7 +456,7 @@ Engram rows, a token = 2 × 24 × 264 = 12,672 B
   <a class="pager-next" href="ch27.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 27 · Keeping the cache for days</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

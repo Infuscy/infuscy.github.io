@@ -1,6 +1,6 @@
 # 10. Fewer layers that store: CSA2
 
-*Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part II, A smaller memory. First draft, 15 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 [Chapter 8](08-fewer-entries.md) gave a long-range layer a store and an indexer, and [chapter 9](09-reading-with-half-the-network.md) split the network into an encoder and a decoder. This chapter shrinks the cache in a third way: across layers. DeepSeek-V4.1-Flash-1214 has 38 long-range layers, but it builds only 4 stores and runs only 8 indexers. The last 4 of those indexers search a small pool that an earlier layer picked out. V4.1's report calls the design **Compressed Sparse Attention 2**, or CSA2.
 
@@ -167,7 +167,7 @@ Each value is marked as **reported** (DeepSeek states it), **in the code** (read
 
 The report describes the same layout in words ([§4.2.1](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1)). A layer is long-range when its value in `compress_ratios` is above 0 (chapter 8).
 
-### The layer map in the blueprint
+### Layer map
 
 | Layers | Half | Job | Store it reads | Choice it uses |
 |---|---|---|---|---|
@@ -276,7 +276,7 @@ V4-Flash needs 3,514, 2.16 times as much, so the layout alone more than halves t
 
 - **How the layout was chosen.** The report compares no other layouts. It doesn't say why the encoder's groups have 6 layers and the decoder's 4, why only the decoder has Reindex layers, or why there are 4 stores.
 - **How a shared indexer learns to choose for other layers.** IndexCache and YOIO train each indexer against the attention of all the layers it serves. V4.1's report doesn't say whether it does the same, and chapter 8 found its indexer training undescribed.
-- **What the pool costs in quality:** no results with and without it, no post-training data, duration or schedule for it, and no reason for 2,048 blocks of 8.
+- **What the pool costs in quality:** no results with and without it, no data, length or schedule for its post-training, and no reason for 2,048 blocks of 8.
 - **Which weights the training system shares.** §3.1.2 describes shadow copies of shared indexer weights on each machine, without naming the weights.
 - **What sharing saves in DeepSeek's service.** Apart from the kernel counts, the report gives no measurements.
 

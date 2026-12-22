@@ -1,131 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 556" width="760" height="556" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-<title id="t">Figure 29.2. One checkpoint, eight scaffolds, four versions of one scaffold</title>
-<desc id="d">Two dot-plot panels for the same V4.1-Flash checkpoint at Max effort, with DeepSWE v1.1 in blue and Terminal-Bench v2.1 in orange; each dot is a reported score. Panel A lists eight scaffold configurations from six families. DeepSWE scores: Claude Code v2.1.251 69.8, Codex v0.147.0 65.6, OpenCode v1.18.15 65.5, Pi v0.84.2 66.2, mini-SWE 74.2, DeepSeek Harness Minimal 72.6, Standard 70.5 and PTC 67.6. Terminal-Bench 2.1 scores: 88.0, 84.1, 85.0, 86.1, 90.3, 90.6, 85.8 and 85.8 in the same order. The DeepSWE span from lowest to highest is 8.7 points; the Terminal-Bench span is 6.5 points. Panel B lists four Claude Code versions at Max effort. DeepSWE scores: v2.1.105 68.4, v2.1.238 68.7, v2.1.251 69.8, v2.1.259 68.6, with the report's average 68.9. Terminal-Bench scores: 87.3, 88.4, 88.0, 87.6, with average 87.8. The four-version span is 1.4 points on DeepSWE and 1.1 on Terminal-Bench. A footer gives the shared run settings and notes that no intervals are printed.</desc>
-<rect x="0" y="0" width="760" height="556" fill="#ffffff"/>
-<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One checkpoint, eight scaffolds, four Claude Code versions</text>
-<text x="16" y="43" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">V4.1-Flash at Max effort (100); the same checkpoint, task sets and decoding in every row.</text>
-<text x="16" y="57" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">DeepSWE v1.1 in blue, Terminal-Bench v2.1 in orange. Each dot is a reported score; no interval is printed.</text>
-<text x="16" y="84" font-size="12.3" font-weight="600" fill="#191919" text-anchor="start">A. Eight scaffold configurations from six families (Table 4)</text>
-<text x="205" y="104" font-size="10.5" font-weight="600" fill="#1c62b4" text-anchor="start">DeepSWE v1.1 (Resolved), %</text>
-<text x="490" y="104" font-size="10.5" font-weight="600" fill="#b8511e" text-anchor="start">Terminal-Bench v2.1 (Pass@1), %</text>
-<line x1="205.0" y1="110" x2="205.0" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="205.0" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">64</text>
-<line x1="244.0909090909091" y1="110" x2="244.0909090909091" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="244.0909090909091" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">66</text>
-<line x1="283.1818181818182" y1="110" x2="283.1818181818182" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="283.1818181818182" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">68</text>
-<line x1="322.27272727272725" y1="110" x2="322.27272727272725" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="322.27272727272725" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">70</text>
-<line x1="361.3636363636364" y1="110" x2="361.3636363636364" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="361.3636363636364" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">72</text>
-<line x1="400.45454545454544" y1="110" x2="400.45454545454544" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="400.45454545454544" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">74</text>
-<line x1="519.375" y1="110" x2="519.375" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="519.375" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">84</text>
-<line x1="578.125" y1="110" x2="578.125" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="578.125" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">86</text>
-<line x1="636.875" y1="110" x2="636.875" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="636.875" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">88</text>
-<line x1="695.625" y1="110" x2="695.625" y2="290" stroke="#ececec" stroke-width="1"/>
-<text x="695.625" y="304" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">90</text>
-<line x1="205.0" y1="110" x2="205.0" y2="290" stroke="#c2c2c2" stroke-width="1"/>
-<line x1="490.0" y1="110" x2="490.0" y2="290" stroke="#c2c2c2" stroke-width="1"/>
-<line x1="205.0" y1="290" x2="420.0" y2="290" stroke="#191919" stroke-width="1.2"/>
-<line x1="490.0" y1="290" x2="725.0" y2="290" stroke="#191919" stroke-width="1.2"/>
-<text x="16" y="125.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.251</text>
-<circle cx="318.3636363636363" cy="122" r="4.1" fill="#257de0"/>
-<text x="325.3636363636363" y="125.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">69.8</text>
-<circle cx="636.875" cy="122" r="4.1" fill="#f47230"/>
-<text x="629.875" y="125.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">88.0</text>
-<text x="16" y="147.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">Codex v0.147.0</text>
-<circle cx="236.27272727272717" cy="144" r="4.1" fill="#257de0"/>
-<text x="243.27272727272717" y="147.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">65.6</text>
-<circle cx="522.3124999999998" cy="144" r="4.1" fill="#f47230"/>
-<text x="515.3124999999998" y="147.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">84.1</text>
-<text x="16" y="169.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">OpenCode v1.18.15</text>
-<circle cx="234.3181818181818" cy="166" r="4.1" fill="#257de0"/>
-<text x="241.3181818181818" y="169.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">65.5</text>
-<circle cx="548.75" cy="166" r="4.1" fill="#f47230"/>
-<text x="541.75" y="169.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">85.0</text>
-<text x="16" y="191.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">Pi v0.84.2</text>
-<circle cx="248.00000000000006" cy="188" r="4.1" fill="#257de0"/>
-<text x="255.00000000000006" y="191.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">66.2</text>
-<circle cx="581.0624999999998" cy="188" r="4.1" fill="#f47230"/>
-<text x="574.0624999999998" y="191.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">86.1</text>
-<text x="16" y="213.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">mini-SWE</text>
-<circle cx="404.36363636363643" cy="210" r="4.1" fill="#257de0"/>
-<text x="411.36363636363643" y="213.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">74.2</text>
-<circle cx="704.4374999999999" cy="210" r="4.1" fill="#f47230"/>
-<text x="697.4374999999999" y="213.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">90.3</text>
-<text x="16" y="235.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">DeepSeek Harness Minimal</text>
-<circle cx="373.090909090909" cy="232" r="4.1" fill="#257de0"/>
-<text x="380.090909090909" y="235.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">72.6</text>
-<circle cx="713.2499999999998" cy="232" r="4.1" fill="#f47230"/>
-<text x="706.2499999999998" y="235.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">90.6</text>
-<text x="16" y="257.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">DeepSeek Harness Standard</text>
-<circle cx="332.04545454545456" cy="254" r="4.1" fill="#257de0"/>
-<text x="339.04545454545456" y="257.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">70.5</text>
-<circle cx="572.2499999999999" cy="254" r="4.1" fill="#f47230"/>
-<text x="565.2499999999999" y="257.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">85.8</text>
-<text x="16" y="279.8" font-size="10.9" font-weight="400" fill="#191919" text-anchor="start">DeepSeek Harness PTC</text>
-<circle cx="275.36363636363626" cy="276" r="4.1" fill="#257de0"/>
-<text x="282.36363636363626" y="279.6" font-size="9.8" font-weight="600" fill="#1c62b4" text-anchor="start">67.6</text>
-<circle cx="572.2499999999999" cy="276" r="4.1" fill="#f47230"/>
-<text x="565.2499999999999" y="279.6" font-size="9.8" font-weight="600" fill="#b8511e" text-anchor="end">85.8</text>
-<text x="16" y="334" font-size="12.3" font-weight="600" fill="#191919" text-anchor="start">B. Four Claude Code versions at Max effort (Table 5)</text>
-<text x="205" y="352" font-size="10.2" font-weight="600" fill="#1c62b4" text-anchor="start">DeepSWE v1.1 (Resolved), %</text>
-<text x="490" y="352" font-size="10.2" font-weight="600" fill="#b8511e" text-anchor="start">Terminal-Bench v2.1 (Pass@1), %</text>
-<line x1="205.0" y1="356" x2="205.0" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="205.0" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">64</text>
-<line x1="244.0909090909091" y1="356" x2="244.0909090909091" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="244.0909090909091" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">66</text>
-<line x1="283.1818181818182" y1="356" x2="283.1818181818182" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="283.1818181818182" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">68</text>
-<line x1="322.27272727272725" y1="356" x2="322.27272727272725" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="322.27272727272725" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">70</text>
-<line x1="361.3636363636364" y1="356" x2="361.3636363636364" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="361.3636363636364" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">72</text>
-<line x1="400.45454545454544" y1="356" x2="400.45454545454544" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="400.45454545454544" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">74</text>
-<line x1="519.375" y1="356" x2="519.375" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="519.375" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">84</text>
-<line x1="578.125" y1="356" x2="578.125" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="578.125" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">86</text>
-<line x1="636.875" y1="356" x2="636.875" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="636.875" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">88</text>
-<line x1="695.625" y1="356" x2="695.625" y2="458" stroke="#ececec" stroke-width="1"/>
-<text x="695.625" y="472" font-size="8.8" font-weight="400" fill="#666666" text-anchor="middle">90</text>
-<line x1="205.0" y1="356" x2="205.0" y2="458" stroke="#c2c2c2" stroke-width="1"/>
-<line x1="490.0" y1="356" x2="490.0" y2="458" stroke="#c2c2c2" stroke-width="1"/>
-<line x1="205.0" y1="458" x2="420.0" y2="458" stroke="#191919" stroke-width="1.2"/>
-<line x1="490.0" y1="458" x2="725.0" y2="458" stroke="#191919" stroke-width="1.2"/>
-<text x="16" y="371.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.105</text>
-<circle cx="291.0000000000001" cy="368" r="3.9" fill="#257de0"/>
-<text x="298.0000000000001" y="371.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">68.4</text>
-<circle cx="616.3124999999999" cy="368" r="3.9" fill="#f47230"/>
-<text x="609.3124999999999" y="371.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">87.3</text>
-<text x="16" y="391.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.238</text>
-<circle cx="296.86363636363643" cy="388" r="3.9" fill="#257de0"/>
-<text x="303.86363636363643" y="391.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">68.7</text>
-<circle cx="648.6250000000002" cy="388" r="3.9" fill="#f47230"/>
-<text x="641.6250000000002" y="391.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">88.4</text>
-<text x="16" y="411.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.251</text>
-<circle cx="318.3636363636363" cy="408" r="3.9" fill="#257de0"/>
-<text x="325.3636363636363" y="411.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">69.8</text>
-<circle cx="636.875" cy="408" r="3.9" fill="#f47230"/>
-<text x="629.875" y="411.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">88.0</text>
-<text x="16" y="431.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Claude Code v2.1.259</text>
-<circle cx="294.90909090909076" cy="428" r="3.9" fill="#257de0"/>
-<text x="301.90909090909076" y="431.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">68.6</text>
-<circle cx="625.1249999999998" cy="428" r="3.9" fill="#f47230"/>
-<text x="618.1249999999998" y="431.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">87.6</text>
-<text x="16" y="451.6" font-size="10.7" font-weight="400" fill="#191919" text-anchor="start">Average of four (reported)</text>
-<circle cx="300.77272727272737" cy="448" r="3.9" fill="#257de0"/>
-<text x="307.77272727272737" y="451.4" font-size="9.6" font-weight="600" fill="#1c62b4" text-anchor="start">68.9</text>
-<circle cx="630.9999999999999" cy="448" r="3.9" fill="#f47230"/>
-<text x="623.9999999999999" y="451.4" font-size="9.6" font-weight="600" fill="#b8511e" text-anchor="end">87.8</text>
-<rect x="16" y="488" width="728" height="52" rx="3" fill="#f6f6f6" stroke="#dcdcdc" stroke-width="1"/>
-<text x="26" y="503" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">All runs: Linux containers, temperature 1.0, top-p 0.95, 1M-token context, at most 500 generation rounds. N = 8 on DeepSWE v1.1 and N = 3 on Terminal-Bench v2.1.</text>
-<text x="26" y="517" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">Terminal-Bench runs without network access; the average is the report's, from unrounded scores; the report prints no intervals for any score.</text>
-<text x="26" y="531" font-size="9.2" font-weight="400" fill="#191919" text-anchor="start">Spans: DeepSWE 8.7 points across scaffolds and 1.4 across versions; Terminal-Bench 6.5 and 1.1.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 468" width="760" height="468" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 29.2. One model in different scaffolds</title>
+<desc id="d">Two dot plots side by side, for DeepSWE v1.1 and Terminal-Bench 2.1. Each row is one scaffold, with a blue dot for the score at effort 100 and a bar of two standard errors to each side. From the best on DeepSWE to the worst, the two scores are: mini-SWE 74.2 and 90.3, DeepSeek Harness Minimal 72.6 and 90.6, DeepSeek Harness Standard 70.5 and 85.8, Claude Code 69.8 and 88.0, DeepSeek Harness PTC 67.6 and 85.8, Pi 66.2 and 86.1, Codex 65.6 and 84.1, OpenCode 65.5 and 85.0. The bars are about 3 points long to each side on DeepSWE, and about 4 on Terminal-Bench. Below, in orange, are four versions of Claude Code: 2.1.105 with 68.4 and 87.3, 2.1.238 with 68.7 and 88.4, 2.1.251 with 69.8 and 88.0, 2.1.259 with 68.6 and 87.6. Their bars overlap almost completely.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="468.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Score at effort 100, in %</text>
+<text x="350" y="50" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">DeepSWE v1.1</text>
+<text x="626" y="50" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Terminal-Bench 2.1</text>
+<rect x="224.00" y="66.00" width="252.00" height="220.00" fill="#f5f5f5" rx="6"/>
+<line x1="232.00" y1="70.00" x2="232.00" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="291.00" y1="70.00" x2="291.00" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="350.00" y1="70.00" x2="350.00" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="409.00" y1="70.00" x2="409.00" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="468.00" y1="70.00" x2="468.00" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="224.00" y="320.00" width="252.00" height="116.00" fill="#f5f5f5" rx="6"/>
+<line x1="232.00" y1="324.00" x2="232.00" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="291.00" y1="324.00" x2="291.00" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="350.00" y1="324.00" x2="350.00" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="409.00" y1="324.00" x2="409.00" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="468.00" y1="324.00" x2="468.00" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="500.00" y="66.00" width="252.00" height="220.00" fill="#f5f5f5" rx="6"/>
+<line x1="531.60" y1="70.00" x2="531.60" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="590.60" y1="70.00" x2="590.60" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="649.60" y1="70.00" x2="649.60" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="708.60" y1="70.00" x2="708.60" y2="282.00" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="500.00" y="320.00" width="252.00" height="116.00" fill="#f5f5f5" rx="6"/>
+<line x1="531.60" y1="324.00" x2="531.60" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="590.60" y1="324.00" x2="590.60" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="649.60" y1="324.00" x2="649.60" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="708.60" y1="324.00" x2="708.60" y2="432.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="214" y="89" font-size="13" font-weight="400" fill="#191919" text-anchor="end">mini-SWE</text>
+<line x1="365.22" y1="85.00" x2="433.90" y2="85.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="399.56" cy="85.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="610.39" y1="85.00" x2="695.89" y2="85.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="653.14" cy="85.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="115" font-size="13" font-weight="400" fill="#191919" text-anchor="end">DeepSeek Harness, Minimal</text>
+<line x1="345.67" y1="111.00" x2="415.69" y2="111.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="380.68" cy="111.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="614.53" y1="111.00" x2="698.83" y2="111.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="656.68" cy="111.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="141" font-size="13" font-weight="400" fill="#191919" text-anchor="end">DeepSeek Harness, Standard</text>
+<line x1="320.10" y1="137.00" x2="391.70" y2="137.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="355.90" cy="137.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="549.63" y1="137.00" x2="650.45" y2="137.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="600.04" cy="137.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="167" font-size="13" font-weight="400" fill="#191919" text-anchor="end">Claude Code</text>
+<line x1="311.60" y1="163.00" x2="383.68" y2="163.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="347.64" cy="163.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="579.07" y1="163.00" x2="672.93" y2="163.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="626.00" cy="163.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="193" font-size="13" font-weight="400" fill="#191919" text-anchor="end">DeepSeek Harness, PTC</text>
+<line x1="284.95" y1="189.00" x2="358.41" y2="189.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="321.68" cy="189.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="549.63" y1="189.00" x2="650.45" y2="189.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="600.04" cy="189.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="219" font-size="13" font-weight="400" fill="#191919" text-anchor="end">Pi</text>
+<line x1="268.03" y1="215.00" x2="342.29" y2="215.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="305.16" cy="215.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="553.62" y1="215.00" x2="653.54" y2="215.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="603.58" cy="215.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="245" font-size="13" font-weight="400" fill="#191919" text-anchor="end">Codex</text>
+<line x1="260.79" y1="241.00" x2="335.37" y2="241.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="298.08" cy="241.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="527.17" y1="241.00" x2="632.79" y2="241.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="579.98" cy="241.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="271" font-size="13" font-weight="400" fill="#191919" text-anchor="end">OpenCode</text>
+<line x1="259.59" y1="267.00" x2="334.21" y2="267.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="296.90" cy="267.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="539.03" y1="267.00" x2="642.17" y2="267.00" stroke="#257de0" stroke-width="1.8"/>
+<circle cx="590.60" cy="267.00" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="16" y="308" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Four versions of Claude Code</text>
+<text x="214" y="343" font-size="13" font-weight="400" fill="#191919" text-anchor="end">2.1.105</text>
+<line x1="294.63" y1="339.00" x2="367.61" y2="339.00" stroke="#f47230" stroke-width="1.8"/>
+<circle cx="331.12" cy="339.00" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="569.65" y1="339.00" x2="665.83" y2="339.00" stroke="#f47230" stroke-width="1.8"/>
+<circle cx="617.74" cy="339.00" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="369" font-size="13" font-weight="400" fill="#191919" text-anchor="end">2.1.238</text>
+<line x1="298.26" y1="365.00" x2="371.06" y2="365.00" stroke="#f47230" stroke-width="1.8"/>
+<circle cx="334.66" cy="365.00" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="584.47" y1="365.00" x2="676.97" y2="365.00" stroke="#f47230" stroke-width="1.8"/>
+<circle cx="630.72" cy="365.00" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="395" font-size="13" font-weight="400" fill="#191919" text-anchor="end">2.1.251</text>
+<line x1="311.60" y1="391.00" x2="383.68" y2="391.00" stroke="#f47230" stroke-width="1.8"/>
+<circle cx="347.64" cy="391.00" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="579.07" y1="391.00" x2="672.93" y2="391.00" stroke="#f47230" stroke-width="1.8"/>
+<circle cx="626.00" cy="391.00" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="214" y="421" font-size="13" font-weight="400" fill="#191919" text-anchor="end">2.1.259</text>
+<line x1="297.05" y1="417.00" x2="369.91" y2="417.00" stroke="#f47230" stroke-width="1.8"/>
+<circle cx="333.48" cy="417.00" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="573.68" y1="417.00" x2="668.88" y2="417.00" stroke="#f47230" stroke-width="1.8"/>
+<circle cx="621.28" cy="417.00" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="232" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">60</text>
+<text x="291" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">65</text>
+<text x="350" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">70</text>
+<text x="409" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">75</text>
+<text x="468" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">80</text>
+<text x="531.6" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">80</text>
+<text x="590.6" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">85</text>
+<text x="649.6" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">90</text>
+<text x="708.6" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">95</text>
+<text x="16" y="454" font-size="12" font-weight="400" fill="#666666" text-anchor="start">bars: two standard errors</text>
 </svg>

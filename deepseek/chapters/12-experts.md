@@ -1,6 +1,6 @@
 # 12. Experts
 
-*Part III, The rest of the network. First draft, 16 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part III, The rest of the network. First draft, 16 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 Part II made the model's memory small. Part III turns to the rest of the network, starting with the part that holds most of its parameters. Each of the 40 layers of DeepSeek-V4.1-Flash-1214 has 385 small feed-forward networks, called experts, and each token passes through only 7 of them: 6 chosen for it out of 384, and 1 that every token passes through. That's how a backbone of 552 billion parameters uses only 16 billion for each token it writes. This chapter explains how the 6 are chosen, how one extra number per expert keeps the tokens spread evenly, and what V4.1 changed: separate numbers for text and for images, and learned choices in the first layers too. It ends with the limit of 10 that V4 and V4.1 put on the values inside every expert.
 
@@ -187,7 +187,7 @@ b_i  = b_i + 0.001 · sign(average load − load of i)
 | Shared expert | 3 matrices of 2,304 × 5,120 | 35,389,440 | FP8, a scale per block of 32 × 32 |
 | **One layer** | | **13,626,901,248** | |
 
-*Calculated from `config.json`, with the formats from the checkpoint ([chapter 11](11-fewer-bits.md)). The expert layers of all 40 layers hold 545.0 billion parameters.*
+*Calculated from `config.json`, with the formats from the checkpoint ([chapter 11](11-fewer-bits.md)). With their gates and biases, the expert layers of all 40 layers hold 545.1 billion parameters.*
 
 ### Changed since V4
 
@@ -235,7 +235,7 @@ The experts take 545.0 billion of the backbone's 552 billion parameters, 98.7%. 
 - **Why the routed experts' outputs are multiplied by 1.5.** `routed_scaling_factor` is 1.5 in V4 and V4.1. V3.2-Exp's configuration, which keeps V3's experts, uses 2.5 with 8 experts per token. Neither value is explained.
 - **Why the score function changed.** V4's report replaced the sigmoid with Sqrt(Softplus) without a reason or a comparison. The step for the biases stayed at 0.001, although Su suggests that the step suited sigmoid scores, which lie between 0 and 1, and may need tuning again for other functions.
 - **Why hash routing went.** V4's code and report route its first three layers by token ID. 1214's code has no such layers, and V4.1's report doesn't mention the change.
-- **How the biases were trained:** whether the loads were counted over the whole batch or on each GPU, whether the step was lowered to 0 near the end, as in V3's last 500 billion tokens, and how the image biases were updated in steps with few images.
+- **How the biases were trained:** whether the loads were counted over the whole batch or on each GPU, whether the step was lowered to 0 near the end, as in V3's last 500 billion tokens, and how the image biases were updated in steps with few images. The training after September's release left them alone: all three versions of V4.1 hold the same ones, apart from rounding ([chapter 30](30-what-changed-in-1214.md#how-far-the-weights-moved)).
 - **Whether V4.1 needed Anticipatory Routing.** V4's report describes it as a remedy for loss spikes. V4.1's report mentions neither, and says only that its training on 45 trillion tokens had no instability.
 - **How the sizes were chosen:** 384 experts with a hidden size of 2,304, 6 of them per token, and one shared expert of the same size. V4.1's report gives no comparisons, and describes its sequence-wise loss only by its weight.
 

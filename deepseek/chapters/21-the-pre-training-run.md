@@ -1,295 +1,268 @@
 # 21. The pre-training run
 
-*Part IV, Pre-training. First draft, 20 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part IV, Pre-training. First draft, 21 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
-[Chapter 20](20-splitting-the-model-across-gpus.md) ended with one training step: DeepSeek-V4.1-Flash takes a batch of 100.6 million tokens, passes each through its layers, sums the gradients across the GPUs that hold its parts, and moves every weight a little. This chapter follows that step for the whole run. From the report's few numbers it rebuilds the calendar of 45 trillion tokens: the step count, the learning-rate phases, the switch from 64K to a million, and the encoder's freeze. It then turns to what can go wrong in a run of this length, using V4's account of loss spikes, and ends with how the base model is judged before post-training.
+The last five chapters prepared the parts of a training run: the model ([chapter 16](16-the-whole-model.md)), its data ([chapter 17](17-data.md)), its optimisers ([chapter 18](18-optimisers.md)), its kernels ([chapter 19](19-kernels.md)) and its split across GPUs ([chapter 20](20-splitting-the-model-across-gpus.md)). This chapter puts them to work. It follows DeepSeek-V4.1-Flash through 45 trillion tokens, from the trials that come before the first step to the tests that follow the last one. The learning rate, the length of the sequences and the vision encoder all change on the way, at points fixed by the number of tokens read. The batch size never does.
 
-**New to this?** Read from the top. [Chapter 2](02-networks-that-learn.md) explains weights, gradients and learning rates, [chapter 3](03-predicting-the-next-token.md) explains tokens, and [chapter 6](06-training-on-many-machines.md) explains why runs are scheduled in phases. The chapter recalls each term where it's first needed.
+**New to this?** Read from the top. [Chapter 2](02-networks-that-learn.md) explains the loss, the learning rate and batches, and [chapter 6](06-training-on-many-machines.md) how a budget is divided between a model's size and its data.
 
-**Already know how a large training run is scheduled?** Start at [What can go wrong: the V4 record](#what-can-go-wrong-the-v4-record), or at [the blueprint page](#the-blueprint-page). The first shows what a loss spike is and V4's two remedies; the second collects the settings and arithmetic.
+**Already know how a large run is planned?** Read [One batch size](#one-batch-size) and [Long sequences, late](#long-sequences-late) for what V4.1 does differently, then go to [the blueprint page](#the-blueprint-page).
 
 ## The problem
 
-Suppose a team has to plan a cluster for DeepSeek-V4.1-Flash from the V4.1 report alone. The report gives the batch, a learning-rate schedule written in tokens and two sequence lengths in a few paragraphs, and the encoder freeze in its optimisation section ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2), [§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)). It says nothing about the GPUs, the days or the cost. Turning its numbers into a calendar takes arithmetic, and three parts of the plan are harder than they look.
+A full-size run happens once. V4.1's takes about 447,000 steps and 4.3 × 10²⁴ operations ([calculated below](#the-readers-check)), so nobody runs it a second time with other settings to see which were better. That leaves four problems:
 
-- **The milestones are in tokens, not steps.** The report places learning-rate decay at 28 trillion tokens, the switch to million-token sequences at 34 trillion and the end at 45 trillion. Every change happens at a step boundary. With a fixed batch of 100.6 million tokens each point is a division; the 2,000-step warm-up is the reverse, a step count turned into tokens to know where it ends.
-- **A batch of tokens has a shape.** 100.6 million tokens is about 1,535 sequences of 64K, or about 96 sequences of a million. The token count stays constant; the number of sequences falls by 16, and with it the shape of the work on each GPU ([chapter 20](20-splitting-the-model-across-gpus.md)). The report states neither count.
-- **The run has to survive, and the report gives no loss curve.** V4's report describes loss spikes that kept returning, ties them to outliers in the expert layers and reports two remedies ([V4 report, §4.2.3](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3)). V4.1 says in one clause that its run had "no instability" ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). There is no loss curve or spike count for either model, so the reader has to know exactly what each statement does and does not cover.
+- **Choosing settings without trying them.** The batch size, the learning rate and the points where they change have to be picked before anyone can see how the full run responds.
+- **Settings that should change on the way.** What suits a network of random numbers doesn't suit one that has read 30 trillion tokens.
+- **Things that go wrong.** The loss can suddenly jump, and among thousands of GPUs some will fail before the run is over.
+- **A result that can't hold a conversation.** Pre-training ends with a model that only continues text. Whether it's any good has to be known before the next stage begins.
 
 ## How it works
 
-Figure 21.1 draws the main run on one line: the learning rate above, the sequence lengths and vision encoder below.
+The parts below follow the run in order: what comes before the first step, what changes on the way, what can go wrong, and how the result is judged.
 
-### The whole run on one line
+### Trials at smaller sizes
 
-The main run lasts for 45 trillion tokens at a fixed batch of 100.6 million tokens a step ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). That is about 447,316 steps (calculated). Over them, the learning rate rises over 2,000 steps to 2.6 × 10⁻⁴, holds there until 28 trillion tokens, falls along a cosine to 2.6 × 10⁻⁵ at 40 trillion, and stays at that value to the end. The sequences are 64K from the first step and 1M from 34 trillion tokens on. The vision encoder's blocks are frozen until the learning rate starts to fall, at 28 trillion tokens, and train at a smaller rate after that; its final normalisation layer and the projector that turns its features into image tokens train throughout ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5), [§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)).
+The usual answer to the first problem is to train small models first. A trial that changes one thing and keeps the rest is called an **ablation**. Hugging Face's Smol Training Playbook, an open account of how a 3-billion-parameter model was made, gives two rules: change one thing at a time, and put nothing into the recipe that hasn't been tested ([playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)). Trials aren't cheap. For that model, trials and debugging took 161,280 GPU hours, on top of 276,480 for the main run.
 
-![Figure 21.1. The main pre-training run of DeepSeek-V4.1-Flash on one horizontal token axis from 0 to 45 trillion tokens, with the learning rate above to scale. The curve starts at the end of the 2,000-step warm-up, at 0.2012 trillion tokens; the starting rate is not reported. It holds at 2.6 × 10⁻⁴ to 28 trillion tokens, falls along a cosine to 2.6 × 10⁻⁵ at 40 trillion, and stays there to 45 trillion. Dashed lines mark 28, 34 and 40 trillion; a dot at 34 trillion, halfway through the decay, is labelled 1.43 × 10⁻⁴. Below, three lanes share the axis. The sequence lane shows 64K, 1,535 sequences a step, to 34 trillion tokens in light blue, then 1M, 96 a step, in pale orange. The encoder-blocks lane shows the 32 blocks frozen in grey to 28 trillion, then training in light blue at a smaller rate. The thin green lane shows the final normalisation layer and vision-language projector training throughout. Notes give the shares: 0.45% warm-up, 62.2% frozen, 75.6% at 64K and 24.4% at 1M. An inset not to scale shows the encoder's earlier stages: contrastive SigLIP training on about 47 billion image-text pairs at up to 224 × 224 pixels, then autoregressive training of a 4-billion-parameter mixture-of-experts language model on 236 billion tokens at 544 × 544 to 1,344 × 1,344 pixels, after which that model is discarded. The drawing shows the reported schedule, not a measured loss curve.](figures/21-1-timeline.svg)
+A small model's best settings aren't a large model's best settings, so builders look for a trend and extend it. DeepSeek published such a trend with its first language models, in January 2024. It trained many small models with different batch sizes and learning rates, and kept the settings whose error came within 0.25% of the best. The good settings followed two curves, where C is the compute of the whole run in operations ([DeepSeek LLM, §3.1](https://arxiv.org/html/2401.02954v1#S3.SS1)):
 
-*Figure 21.1. The whole run on one timeline: the learning rate, the sequence lengths and the vision encoder.*
+```text
+best learning rate = 0.3118 × C^(−0.1250)
+best batch size    = 0.2920 × C^0.3271                in tokens
+```
 
-The shares marked in the figure are 0.45% for the warm-up, 62.2% with the encoder blocks frozen, 75.6% at 64K and 24.4% at 1M (calculated). The report gives no dates: without the hardware and its throughput, a step count gives neither duration nor cost, and neither is disclosed.
+So twice the compute calls for a batch about 25% larger and a learning rate about 8% lower (calculated). The paper adds that the good settings form a wide band, which leaves room for error. How far such a curve can be trusted is another matter. DeepSeek fitted this one on runs of up to 2 × 10¹⁹ operations, and V4.1's run is about 216,000 times larger (calculated). [The reader's check](#the-readers-check) tries it anyway.
 
-Before step 1 come trials that the report only gestures at. Its data section says a "scaling ladder over model parameters and training data" guided the large runs ([§4.1](https://arxiv.org/html/2609.19969v1#S4.SS1)), without giving sizes, token counts or outcomes. The practice is standard: the Smol Training Playbook (2025) describes small ablations settling architecture and data-mix choices before a main run, and warns that small-scale results may not carry over ([Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)). V4.1's trials are not public.
+The length of the run can be studied the same way. The best-known result is Chinchilla's: with a fixed amount of compute, a model and its data should grow together ([chapter 6](06-training-on-many-machines.md)). Chinchilla itself, with 70 billion parameters, read 20 tokens for each of them ([Chinchilla, §1](https://arxiv.org/html/2203.15556v1#S1)). V4.1 reads 82 for each parameter of its main network, and about 2,800 for each one that works on a token (calculated). That's far beyond the rule. But the rule comes from dense models, and it counts only the cost of training. Every token a finished model reads or writes also costs something, which favours a small model trained for longer.
 
-### A fixed batch of 100.6 million tokens
+The V4.1 report says little about its own trials. It mentions small models for ablations in passing ([§3.1.1](https://arxiv.org/html/2609.19969v1#S3.SS1.SSS1)), and gives two findings without numbers: Muon works better when each head is updated on its own ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)), and higher resolution in the encoder's first stage costs more than it's worth ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)).
 
-Every step of V4.1's run processes 100.6 million tokens ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). That is the **batch**, the set of tokens whose gradients are averaged before one optimiser step ([chapter 18](18-optimisers.md)). Keeping it fixed turns tokens into steps by one division: 45 trillion ÷ 100.6 million = 447,316.1, about 447,316 steps (calculated). The same division places the milestones: 28 trillion at about step 278,330, 34 trillion at 337,972 and 40 trillion at 397,614 (calculated).
+### One batch size
 
-The report's figures are rounded. Read as exact, 278,330 steps see 27.999998T tokens, two million short of 28T, so the next full step crosses it; at 45T the gap is 10.4 million tokens after 447,316 steps, so a last full step would be the 447,317th. The report gives no step numbers. That is fine for the shape of the schedule, but matters when lining up a training log with the paper's token milestones.
+A batch is what the model reads between two changes of its weights. V4.1's batch is 100.6 million tokens, from the first step to the last ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)).
 
-V4 did not fix its batch. Its Flash model raised the batch from a small size to 75.5 million tokens and kept it there for most of a 32-trillion-token run; its Pro model raised it to 94.4 million for 33 trillion tokens ([V4 report, §4.2.2](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2)). Meta's Llama 3 405B run raised its batch from 4 million to 8 million tokens after 252 million tokens, and to 16 million after 2.87 trillion, over 15.6 trillion tokens ([Llama 3, §1](https://arxiv.org/html/2407.21783v3#S1), [§3.4.1](https://arxiv.org/html/2407.21783v3#S3.SS4.SSS1)). A large batch uses parallel hardware well, but beyond a size measured by the **gradient noise scale** it buys little extra progress per token; that scale grows as training proceeds, so a growing batch can pay off ([An Empirical Model of Large-Batch Training](https://arxiv.org/abs/1812.06162)). V4.1 holds 100.6 million throughout and gives no reason; whether the size came from the scaling ladder isn't stated.
+Why so large? A batch is a sample of the data, so the gradient it gives is an estimate: the right direction, plus noise. A larger batch averages out more of the noise. That pays off at first, then less and less. Once the noise is smaller than the gradient itself, doubling the batch barely improves the update ([large-batch training, §2.1](https://arxiv.org/html/1812.06162v1#S2.SS1)). The size where that happens is called the **critical batch size**, and it tends to grow during a run, as the loss falls ([§1](https://arxiv.org/html/1812.06162v1#S1)).
 
-### The batch's shape: sequences, not just tokens
+That suggests a small batch at the start and a larger one later, and many large runs have done so. Llama 3 went from 4 million tokens to 8 million and then 16 million ([Llama 3, §3.4.1](https://arxiv.org/html/2407.21783v3#S3.SS4.SSS1)). V4-Flash grew its batch to 75.5 million, and V4-Pro to 94.4 million ([V4 report, §4.2.2](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2)). V4.1 starts at full size, and the report doesn't say why. One effect is convenient: tokens and steps stay in proportion, so any point in the run can be given in either. Another is room. A batch this large still holds 96 sequences when each is a million tokens long (calculated).
 
-A fixed token batch takes different shapes as the sequence length changes. At 64K one sequence is 65,536 tokens, so a batch holds 100.6 million ÷ 65,536 = 1,535.03 sequences, about 1,535. At 1M one sequence is 1,048,576 tokens, and a batch holds 95.94, about 96 (calculated). Figure 21.2 draws the two batches and one sequence of each length to the same scale.
+### The learning rate: up, level, down, level
 
-![Figure 21.2. One batch of 100.6 million tokens drawn at two sequence lengths, with bars to scale. At the top, two bars of equal length stand for the same batch: the light blue one holds about 1,535 sequences of 64K (100.6 million ÷ 65,536 = 1,535.03), the pale orange one about 96 sequences of 1M (100.6 million ÷ 1,048,576 = 95.94; 1M is 16 times 64K). In the middle, a 1M sequence of 1,048,576 tokens is drawn 16 times as long as a 64K sequence of 65,536 tokens. At the bottom, the run is split at 34 trillion tokens: 64K from 0 to 34 trillion (75.6%, 337,972 steps) in light blue, then 1M to 45 trillion (24.4%, 109,344 steps) in pale orange. A footer gives the nearest whole batches: 1,535 × 65,536 = 100,597,760 tokens, 2,240 short of 100.6 million, and 96 × 1,048,576 = 100,663,296, 63,296 over.](figures/21-2-batch-geometry.svg)
+The learning rate scales every change of the weights ([chapter 18](18-optimisers.md)). V4.1's has four stretches ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)):
 
-*Figure 21.2. One batch of 100.6 million tokens as about 1,535 sequences of 64K, or 96 of 1M.*
+- **Warm-up.** It rises in a straight line over the first 2,000 steps. The first gradients come from a network of random numbers, so the first changes are kept small. This takes 0.2 trillion tokens, under half a percent of the run (calculated).
+- **Level.** It stays at 2.6 × 10⁻⁴ until 28 trillion tokens, 62% of the way (calculated).
+- **Decay.** It falls to a tenth of that by 40 trillion tokens, along half a wave of a cosine: slowly at first, fastest in the middle, slowly at the end. With smaller steps, the weights stop bouncing around a good setting and settle into it.
+- **Level again.** It stays at 2.6 × 10⁻⁵ for the last 5 trillion tokens.
 
-| Stage | Working for the steps | Length | Sequences a batch | Steps | Share of the run |
-|---|---|---|---|---|---|
-| First | 34T ÷ 100.6M | 64K | 1,535.03 | 337,972 | 75.6% |
-| Last | 11T ÷ 100.6M | 1M | 95.94 | 109,344 | 24.4% |
-| **In all** | 45T ÷ 100.6M | | | **447,316** | **100%** |
+A level stretch before the decay has a practical advantage. The older habit is one long cosine from the end of the warm-up to the last step, and its length has to be fixed in advance. With a level stretch, a run can be made longer, or its decay started early, without starting again ([playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)). The usual name for the pattern is **WSD**, for warm-up, stable, decay. V4's report describes the same shape, with its decay near the end, but doesn't say at how many tokens ([V4 report, §4.2.2](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2)).
 
-*Calculated from the fixed batch of 100.6 million tokens and the switch at 34 trillion tokens. Steps and shares are rounded; the sequence counts are 100.6M ÷ 65,536 and 100.6M ÷ 1,048,576.*
+### Long sequences, late
 
-Neither whole count fits exactly: 1,535 sequences of 64K hold 100,597,760 tokens, 2,240 short of 100.6 million, and 96 sequences of 1M hold 100,663,296, 63,296 more. The report fixes the token batch, not the number of sequences; it doesn't say how a dataloader fills so small a remainder.
+For the first 34 trillion tokens, each sequence is 64K tokens long. For the last 11 trillion, it's a million ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). With a fixed batch, a step holds about 1,535 sequences at first and about 96 later. Over the whole run, the model reads some 519 million short sequences and 10.5 million long ones (calculated).
 
-The tokens a step sees stay the same; the number of documents or images in it does not. With 16 times longer sequences, a step carries 16 times fewer of them. On a fixed number of GPUs a 1M-token sequence spreads over more devices: [chapter 20](20-splitting-the-model-across-gpus.md) calculates 16 times as many GPUs per sequence if tokens per GPU stay fixed. The arithmetic per token also grows, as the indexers score more entries; the hierarchical pool bounds the four later indexers ([chapter 16](16-the-whole-model.md)).
+The model needs the long ones to learn how to use distant text, and to meet the rotation angles that mark distant positions ([chapter 8](08-fewer-entries.md)). The released settings mirror the change. YaRN, which stretches the positions, is set to a factor of 16 from an original length of 65,536, which is exactly the step from 64K to a million ([`config.json`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json)).
 
-### The learning rate and its four phases
+Why not train on a million tokens from the start? The report doesn't say. Meta gave a reason for Llama 3: the work of full attention grows with the square of the length ([Llama 3, §3.4.2](https://arxiv.org/html/2407.21783v3#S3.SS4.SSS2)). That hardly applies to V4.1, whose work per token barely grows with length ([chapter 16](16-the-whole-model.md)). But long sequences are harder to split. If each GPU keeps the same number of tokens, a sequence has to be spread over 16 times as many of them ([chapter 20](20-splitting-the-model-across-gpus.md)).
 
-The learning rate is the factor that scales each optimiser step, so its schedule is the run's throttle ([chapter 18](18-optimisers.md)). V4.1's schedule has four phases ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)).
+A sequence isn't one document. Several documents are packed into each, and a token sees only its own document ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2), [chapter 17](17-data.md)). So even a sequence of a million tokens may be full of short texts, and only the long documents among them teach the model about long distances. How long V4.1's documents are isn't public.
 
-- **A linear warm-up.** For the first 2,000 steps the rate is raised linearly, ending at 2.6 × 10⁻⁴. At 100.6 million tokens a step that is 201.2 billion tokens, 0.447% of 45 trillion (calculated). The report doesn't give the starting rate.
-- **A long hold.** The rate stays at 2.6 × 10⁻⁴ until 28 trillion tokens have been seen, at about step 278,330. The plateau covers 27.8 trillion tokens, 61.8% of the run (calculated).
-- **A cosine decay.** From 28 trillion tokens the rate falls along a cosine to 2.6 × 10⁻⁵ at 40 trillion, a factor of 10 over 119,284 steps and 12 trillion tokens, 26.7% of the run (calculated).
-- **A floor.** From 40 trillion to 45 trillion tokens the rate stays at 2.6 × 10⁻⁵. That is 5 trillion tokens, 49,702 steps and 11.1% of the run (calculated).
+V4-Flash took a slower road to the same place. It started at 4K tokens and grew through 16K and 64K to a million, and it used full attention for its first trillion tokens ([V4 report, §4.2.2](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2)). V4.1 drops both preparations. It uses sparse attention on sequences of 64K from the first step ([§1](https://arxiv.org/html/2609.19969v1#S1)).
 
-The switch to 1M tokens falls at 34 trillion, exactly halfway through the 12-trillion-token decay. Under the usual cosine interpolation the rate at the midpoint is the mean of the endpoints, (2.6 × 10⁻⁴ + 2.6 × 10⁻⁵) ÷ 2 = 1.43 × 10⁻⁴ (calculated). The report calls the schedule cosine and gives no formula.
+### The encoder joins in
 
-Engram's tables have their learning rate scaled by 5 times the base rate ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2); [chapter 18](18-optimisers.md)); the vision encoder, once unfrozen, uses a smaller rate that isn't given ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)). The floor departs from V4, whose report says only that the rate was decayed to a tenth "near the end" ([V4 report, §4.2.2](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2)); V4.1 spends the last 11% of the run at its lowest rate. Why the decay starts at 28 trillion, and what the floor buys, isn't explained.
+The vision encoder comes to the run already trained. For the first 28 trillion tokens it stays frozen, apart from its final RMSNorm. The projector, which passes its output to the language model, trains from the start. When the learning rate begins to fall, the whole encoder is unfrozen and trains along, at a smaller rate that the report doesn't give ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)). [Chapter 15](15-images.md) tells this story from the encoder's side.
 
-### 64K from the first step, a million from 34T
+Figure 21.1 puts all these changes on one line.
 
-V4.1 changes sequence length once. It trains from the start at 64K tokens and extends to 1M at 34 trillion ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). Both lengths are powers of two: 65,536 and 1,048,576 tokens. The 1M stretch is the last 11 trillion tokens, 24.4% of the run and about 109,344 steps (calculated). It begins exactly as the cosine decay passes its halfway point.
+![Figure 21.1. The run to scale, from 0 to 45 trillion tokens. The learning rate rises over 2,000 steps to 2.6 times 10 to the minus 4th, stays level until 28 trillion tokens, falls along a cosine through 1.43 times 10 to the minus 4th at 34 trillion to 2.6 times 10 to the minus 5th at 40 trillion, and stays there. Below it are five lanes. The batch is 100.6 million tokens in every step. Sequences are 64K tokens long until 34 trillion, about 1,535 a step, then 1M long, about 96 a step. The language model trains with sparse attention from the first step. The projector and the encoder's final RMSNorm train throughout. The rest of the vision encoder is frozen until 28 trillion tokens, then trains at a smaller rate. The marks at 28, 34, 40 and 45 trillion tokens are steps 278,330, 337,972, 397,614 and 447,316.](figures/21-1-timeline.svg)
 
-The report describes no change to the batch, the optimiser or the data mix at the switch. It says only that samples were jointly prefetched and assigned for "pre-training and context extension", so that they overlap little ([§4.1](https://arxiv.org/html/2609.19969v1#S4.SS1)). It doesn't say whether context extension is a separate job, how the longest documents were selected or whether the switch was staged, and it describes no extra indexer warm-up. Documents are packed into sequences and a sample-level mask keeps a token from attending to another document ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2), [chapter 17](17-data.md)).
+*Figure 21.1. The whole run on one timeline.*
 
-This is the largest departure from V4's schedule. V4 began with dense attention for its first 1 trillion tokens, then introduced sparse attention at 64K after a short stage to warm up the lightning indexer; its sequence length rose from 4K through 16K and 64K to 1M ([V4 report, §4.2.2](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2)). V4.1 has sparse attention from step 1 at 64K, "without any dense attention warmup stages" ([§1](https://arxiv.org/html/2609.19969v1#S1)). The indexer and sparse selection are part of the model from random initialisation; there is no dense model to convert ([chapter 8](08-fewer-entries.md)).
+### When the loss jumps
 
-### The vision encoder before and during the run
+During a run the loss should fall, fast at first and then ever more slowly. Sometimes it jumps up instead. That's a **loss spike**. Some spikes fade within a few steps. After others, the model ends up worse than before, or never recovers. The causes vary: a learning rate that's too high, a stretch of bad data, or an unlucky meeting of certain data with certain weights ([playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)).
 
-Pictures enter V4.1 from the first step ([§2.1](https://arxiv.org/html/2609.19969v1#S2.SS1)); the corpus holds 7 tokens of text alone for every token of mixed data ([§4.1](https://arxiv.org/html/2609.19969v1#S4.SS1)). The encoder that turns a picture into vectors was trained on its own first. DeepSeek reports two stages ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). A **contrastive** stage trains DeepSeek-ViT with SigLIP's sigmoid loss on about 47 billion image-text pairs from alt text, with pictures at most 224 × 224 pixels. An **autoregressive** stage joins it to a 4-billion-parameter mixture-of-experts language model and trains on 236 billion tokens of captions, alt text, charts and text read from images, at 544 × 544 to 1,344 × 1,344 pixels. The small language model is then discarded, and only the encoder goes on to the main run ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2), [chapter 15](15-images.md)).
+The first remedy is a **rollback**: return to a saved state from before the spike and go on from there, usually without the batches around it. DeepSeek met spikes while training V4, and rollbacks weren't enough, because the spikes came back. They went with outliers in the expert layers, and routing seemed to make the outliers worse ([V4 report, §4.2.3](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3)). [Chapter 12](12-experts.md#clipped-at-10) introduces the two remedies DeepSeek found: clamping inside each expert, which is always on, and **Anticipatory Routing**, which isn't. This is how the second one runs.
 
-Their 47 billion pairs and 236 billion tokens are not part of the 45-trillion-token main run, and neither is included in the 4.32 × 10²⁴ operations of [the reader's check](#the-readers-check).
+Normally, the weights of step t do two jobs at once: they pick each token's experts and they compute the result. If a change in the weights creates an outlier, routing reacts to it in the same step. Anticipatory Routing separates the two jobs, as in Figure 21.2. The data for step t is loaded some steps early, and the weights of that moment pick the experts. At step t, the current weights do the computing, but use the stored choice.
 
-In the main run, the encoder's 32 blocks are frozen until the learning-rate decay begins at 28 trillion tokens. Its final normalisation layer and the vision-language projector remain trainable from the start, so the language model learns to read vectors from a fixed encoder through a moving projection ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5), [chapter 15](15-images.md)). At the onset of decay, DeepSeek unfreezes the encoder and optimises it jointly with the language model at a smaller learning rate ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)). It gives neither that rate nor the optimiser, and no reason for the timing. The frozen stretch is 28 trillion tokens, 62.2% of the run and about 278,330 steps; the encoder then trains for 17 trillion tokens and about 168,986 steps (calculated). Figure 21.1 marks all three points: the stages before step 1, the projector and final norm moving alone to 28 trillion, and the whole encoder joining for the last 17 trillion.
+![Figure 21.2. Two parts. The upper part is a loss curve drawn by hand, not measured. The loss falls during normal training, then jumps. The spike is detected, training rolls back a short way, and a stretch with Anticipatory Routing follows, in which each step takes about 20% longer. After it, normal training continues. The lower part compares the two modes. In a normal step t, the newest weights both pick the experts and compute the result. With Anticipatory Routing, step t's data is loaded some steps early, the weights of that earlier step pick the experts, and the choice is stored. At step t, the newest weights compute the result with the stored choice.](figures/21-2-anticipatory-routing.svg)
 
-### 45T against the size of the model
+*Figure 21.2. A spike, a rollback, and a stretch of Anticipatory Routing.*
 
-A token count alone says little about a run. Relative to the model, 45 trillion tokens is 81.5 per backbone parameter of 552 billion, or 59.0 if the 763.2 billion in the released files is the denominator (calculated, [chapter 16](16-the-whole-model.md)). Relative to what a token uses, it is 2,812.5 tokens per active parameter at the 16 billion of decode, or 5,625 at the 8 billion of prefill (calculated).
+The extra pass makes a step take about 20% longer, even after DeepSeek hid part of it behind other work. So the mode is used only when it's needed. A detector watches the loss. When it sees a spike, training rolls back a little, runs in this mode for a while and then returns to normal. If the mode were on for 5% of a run, the run would take 1% longer (calculated). DeepSeek doesn't say how often it was on in V4's training, only that the overall cost was negligible ([V4 report, §4.2.3](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3)).
 
-Chinchilla's 70-billion-parameter model was trained on 1.4 trillion tokens, 20 for each parameter, and the paper finds for dense Transformers that model size and training tokens should grow together ([Chinchilla, Table 1](https://arxiv.org/html/2203.15556v1#S1.T1), [§3.4](https://arxiv.org/html/2203.15556v1#S3.SS4)). At 20 tokens per parameter, V4.1's 552-billion backbone would take 11.04 trillion tokens; 45 trillion is 4.1 times as many (calculated). For 16 billion active parameters the rule would suggest 0.32 trillion. Neither is a verdict: Chinchilla's fit covered dense Transformers of 70 million to 16 billion parameters, and V4.1 is sparse, multimodal and built for long context ([chapter 6](06-training-on-many-machines.md)).
+V4.1's training went more smoothly. The report says the model was trained on 45 trillion tokens "with no instability" ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). It keeps the clamps at 10 ([§4.2.1](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1)) and doesn't mention Anticipatory Routing, so it's unknown whether the mode was on, on standby or left out.
 
-Two caveats remain. 45 trillion is the number of tokens processed, not necessarily distinct tokens: the data section gives an epoch rule for the two configurations (use the larger count) but gives neither count nor how large either corpus is ([§4.1](https://arxiv.org/html/2609.19969v1#S4.SS1), [chapter 17](17-data.md)). And it includes multimodal tokens; the only split is 7 to 1, and whether that ratio held in every phase isn't stated.
+### When a machine fails
 
-### What can go wrong: the V4 record
+The other kind of interruption is mechanical. While Llama 3 trained on 16,000 GPUs, Meta counted 419 unexpected interruptions in 54 days, one every three hours (calculated). It put about 78% of them down to hardware, confirmed or suspected ([Llama 3, §3.3.4](https://arxiv.org/html/2407.21783v3#S3.SS3.SSS4)). A single faulty GPU can stop everything, because each step waits for all of them. Testing every GPU hard before the start helps. For the Smol Training Playbook's model, this caught two bad ones among 384 ([playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)).
 
-Long pre-training runs do not always stay on their curve. A **loss spike** is a sudden rise in training loss, at which a step moves the weights far from their path. The usual first response is a **rollback**: discard the last steps, reload an earlier checkpoint and resume. V4's report says rollbacks could temporarily restore the training state, but were inadequate as a long-term remedy because they didn't stop the spikes returning ([V4 report, §4.2.3](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3)).
+The remedy for the rest is again a saved state, called a **checkpoint**. It holds the weights and the optimisers' numbers, and a run needs to know where it was in the data. For V4.1's main model, the weights and the optimisers' numbers come to several terabytes, depending on their formats ([chapter 20](20-splitting-the-model-across-gpus.md)).
 
-V4's authors report that the spikes were "consistently tied to outliers in the MoE layers" and that routing itself appeared to make the outliers worse ([§4.2.3](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3)). An **outlier** is a value far larger than its neighbours. The report offers two remedies and says a full understanding of why they work remains open. Figure 21.3 draws the claims and the remedies.
+DeepSeek described its system for this in 2024. Every few minutes, typically five, the state is copied from the GPUs to the machines' ordinary memory. From there it's written to 3FS, DeepSeek's file system, while training goes on. After a failure, only the last five minutes have to be repeated ([Fire-Flyer, §VII-A](https://arxiv.org/html/2408.14158v2#S7.SS1)). Each machine can write more than 10 GiB a second, so 64 machines could save a state of 7.5 TB in about 11 seconds (calculated). The V4.1 report mentions neither failures nor the time between checkpoints.
 
-![Figure 21.3. A schematic of what the two reports say about stability, with no measured loss values and no mathematical scale. Top left, a light blue panel headed "V4.1: the claim" quotes "45T tokens of multimodal data with no instability" and says that no loss curve, loss values, spike count, detection threshold or restart is published. Top right, a pale orange panel headed "V4: the instability described" says spikes were tied to outliers in the MoE layers, routing appeared to make them worse, and rollbacks alone did not stop them returning. The middle panel shows Anticipatory Routing. At step t − Δt, data for step t is fetched in advance and the earlier parameters θ(t − Δt) compute and cache the routing indices in one forward pass; at step t, the current parameters θ(t) compute the features and the cached indices from t − Δt choose the experts. Arrows join the two rows through the cache. A note says the mode is triggered only after a detected loss spike, with a short rollback, and that training returns to normal after a period; added wall-clock time is bounded at about 20% while active and called negligible overall. The bottom panel shows SwiGLU clamping: the gate is capped above at 10 and the linear component kept between −10 and 10, with clipped regions shaded pale orange. A footer says V4 clamped throughout the training of both its models, V4.1 reports a threshold of 10 and sets swiglu_limit to 10.0, and neither report publishes loss values or spike dates.](figures/21-3-stability.svg)
+### Judging a base model
 
-*Figure 21.3. The reported stability claims and the V4 mechanisms, drawn as a schematic.*
+The run ends with a **base model**. It can continue any text, but it hasn't been taught to answer questions or follow instructions, which is the subject of [chapter 23](23-learning-from-rewards.md). There are two ways to judge it.
 
-**Anticipatory Routing.** In V4's ordinary step, the current weights choose the experts and compute the features. In the modified step at time *t*, the features are still computed with the current weights, but the routing indices are computed and applied with the weights of an earlier step, *t* − Δ*t*. To avoid loading two models, the data for step *t* is fetched at step *t* − Δ*t*, and the routing indices are computed and cached then; hence the name. A single forward pass produces them, and V4 overlaps it with the communication to the experts, bounding the added wall-clock time at about 20% while the mode is on ([§4.2.3](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3)).
+**Write the test as a text to continue.** The prompt shows a few solved examples, then an unsolved one, and the model's continuation is marked. The number of solved examples is given as shots, so a 5-shot test shows five. The report compares three of DeepSeek's base models this way, under the same conditions, and treats gaps of up to 0.3 points as level ([Table 1](https://arxiv.org/html/2609.19969v1#S4.T1)). Figure 21.3 shows the 16 tests on text.
 
-Decoupling the backbone's updates from the router's improves stability, the report says, but in practice it is not left on. An automatic detector triggers a short rollback and switches Anticipatory Routing on only when a loss spike appears; after a period the system reverts to standard training. V4 calls the overall overhead negligible and says performance is not compromised ([§4.2.3](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3)).
+![Figure 21.3. A dot plot of 16 text benchmarks, in percent, for the base models of V4-Flash, V4-Pro and V4.1-Flash, with the scores beside it. V4.1-Flash is ahead of V4-Flash on 11, level on 1 and behind on 4. It's ahead of V4-Pro on MMLU-Pro, BigCodeBench, HumanEval and GSM8K, and behind on the other 12. The widest gap is on SimpleQA-Verified, 42.3 against 55.2 for V4-Pro and 30.1 for V4-Flash. On HumanEval, V4.1-Flash leads with 79.4 against 76.8 and 69.5. On LongBench-V2, it scores 45.2 against 51.5 and 44.7. On MGSM, maths in several languages, it scores lowest, 80.2 against 84.4 and 85.7.](figures/21-3-base-models.svg)
 
-**SwiGLU clamping.** The other remedy is local to each expert. In a SwiGLU network, one vector passes through SiLU to act as a gate and another, the linear component, carries the value; their product goes to the output matrix ([chapter 12](12-experts.md)). V4 clamps the gate at 10 from above and keeps the linear component between −10 and 10, throughout training of both V4-Flash and V4-Pro. It reports that this "effectively eliminates outliers and substantially aids in stabilizing the training process, without compromising performance" ([§4.2.3](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3)). The clamp comes from OpenAI's gpt-oss model card, which calls its SwiGLU unconventional without setting this limit ([gpt-oss model card, §2.2](https://arxiv.org/html/2508.10925v1#S2.SS2)). V4.1 keeps it, at "a threshold of 10" ([V4.1 report, §4.2.1](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1)), and 1214's `config.json` sets `swiglu_limit` to 10.0 ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json)).
+*Figure 21.3. Three base models on 16 text benchmarks.*
 
-Against this record, V4.1's report has one sentence: it trains the model on 45T tokens of multimodal data "with no instability" ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). That is the authors' summary, and it is all the report says: no loss curve or spike count, no threshold, no mention of Anticipatory Routing, no statement whether that mechanism was installed. It is not evidence that the loss fell smoothly or that no small anomaly occurred; it is the claim that the run, as DeepSeek reads it, met no instability that required attention. The report does record the clamp at 10 and the same load-balancing bias step and small sequence-level loss weight as V4 ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)); it does not say that either explains the absence of spikes.
+V4.1-Flash scores above V4-Flash on 11 of them, level on 1 and below on 4. Against V4-Pro, which uses three times as many parameters for each token, it's ahead on 4 and behind on 12 (calculated). It leads on both code tests. It trails furthest on SimpleQA, a test of recalled facts, with 42.3 against 55.2, and on LongBench-V2, a test of long texts. The report concludes that V4.1 is on a par with both predecessors ([§4.3](https://arxiv.org/html/2609.19969v1#S4.SS3)). The table supports that for code and for most of the reasoning tests, but less so for facts, long texts and several languages.
 
-The Llama 3 report calls its 405B model's recipe "very stable", with "few loss spikes" and no interventions for divergence ([Llama 3, §3.4.1](https://arxiv.org/html/2407.21783v3#S3.SS4.SSS1)). V4 reports interventions without numbers; V4.1 reports their absence in one word. None of the three publishes a full loss trace.
+V4's report made the same comparison one generation earlier ([V4 report, §4.3](https://arxiv.org/html/2606.19348v1#S4.SS3)). There, V4-Flash was ahead of V3.2 on 17 of 24 tests, with about a third of the parameters at work (calculated).
 
-### Judging the base model before post-training
+**Measure how well it predicts text it hasn't seen.** This needs no questions. The result is given in bits per byte, which doesn't depend on how the text is cut into tokens ([chapter 3](03-predicting-the-next-token.md)). DeepSeek collected documents, code and academic texts from its own daily work, and V4.1-Flash predicted all three best ([Figure 6](https://arxiv.org/html/2609.19969v1#S4.F6)):
 
-Pre-training ends with a **base model**: one that predicts the next token, before post-training gives it the answer style and tool format of Part V ([chapter 22](22-what-the-model-reads-and-writes.md)). The V4.1 report evaluates the base model on its own, in Table 1 and Figure 6 ([§4.3](https://arxiv.org/html/2609.19969v1#S4.SS3)): the right place to judge whether the expensive part worked, since later training can improve, hide or change what pre-training put there.
-
-Table 1 compares three base models on 20 benchmarks: world knowledge, language and reasoning, code and mathematics, long context, and, for V4.1 only, multimodal ability. All are run in the same internal framework and settings; a gap of no more than 0.3 is treated as the same level ([V4.1 report, §4.3.1](https://arxiv.org/html/2609.19969v1#S4.SS3.SSS1), [Table 1](https://arxiv.org/html/2609.19969v1#S4.T1)). V4-Flash-Base has 284 billion backbone parameters and 13 billion active, V4-Pro-Base 1.6 trillion and 49 billion, and V4.1-Flash-Base 552 billion and 8 or 16 billion.
-
-| Benchmark (metric, shots) | V4-Flash-Base | V4-Pro-Base | V4.1-Flash-Base |
+| Bits per byte, lower is better | V4-Flash | V4-Pro | V4.1-Flash |
 |---|---|---|---|
-| MMLU-Pro (EM, 5) | 68.3 | 73.5 | 74.1 |
-| SimpleQA-Verified (EM, 25) | 30.1 | 55.2 | 42.3 |
-| BBH (EM, 3) | 86.9 | 87.5 | 86.1 |
-| BigCodeBench (Pass@1, 3) | 56.8 | 59.2 | 60.6 |
-| HumanEval (Pass@1, 0) | 69.5 | 76.8 | 79.4 |
-| GSM8K (EM, 8) | 90.8 | 92.6 | 93.0 |
-| MATH (EM, 4) | 57.4 | 64.5 | 61.1 |
-| MGSM (EM, 8) | 85.7 | 84.4 | 80.2 |
-| LongBench-V2 (EM, 1) | 44.7 | 51.5 | 45.2 |
-| MMMU-Pro (EM, 4) | | | 56.5 |
-| DocVQA (LLM-Judge, 4) | | | 95.6 |
+| Internal documents | 0.617 | 0.590 | 0.564 |
+| Internal code | 0.1562 | 0.1494 | 0.1443 |
+| Academic texts | 0.4929 | 0.4677 | 0.4305 |
 
-*Reported in [Table 1 of the V4.1 report](https://arxiv.org/html/2609.19969v1#S4.T1). The empty cells mean the benchmark is not reported for that model; the multimodal rows have no predecessor score.*
+*Reported in Figure 6 of the V4.1 report, all for base models.*
 
-Of the 16 rows on which all three models are scored, V4.1-Base has the highest score in 4: MMLU-Pro, BigCodeBench, HumanEval and GSM8K. V4-Pro-Base has the highest in 11 and V4-Flash-Base in 1, MGSM (calculated from Table 1). Against its immediate predecessor V4.1-Base leads on 11 rows, trails on 4 and ties on 1: a mixed picture behind the report's summary that it is "fully on par with its predecessors" ([§4.3.2](https://arxiv.org/html/2609.19969v1#S4.SS3.SSS2)).
+A byte has 8 bits, so a model that needs 0.4305 bits for each could compress those academic texts to 5.4% of their size (calculated). This way of testing suits a base model well. Any text will do, and nothing depends on the format of an answer. But outsiders can't repeat DeepSeek's test, because the texts are private. Nor can they run the tests in Figure 21.3 on V4.1's base model, because it hasn't been released. The nearest public one is [V4-Flash-Base](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base).
 
-A second test uses **bits per byte**, or BPB, on held-out internal corpora built from internal documentation, proprietary code and academic materials. BPB is the average number of bits the model spends on each byte of held-out text; lower is better, and unlike perplexity per token it doesn't depend on how the tokeniser cuts the same bytes. The report gives no BPB values in the text: [Figure 6](https://arxiv.org/html/2609.19969v1#S4.F6) plots them, and its caption says V4.1-Flash-Base is lowest on every task ([§4.3.2](https://arxiv.org/html/2609.19969v1#S4.SS3.SSS2)). The set is DeepSeek's own; the report gives no corpus size, and the aggregate BPB scores appear only as bar labels in Figure 6, with no table or item-level data.
+Neither kind of test has to wait for the end of a run. The Smol Training Playbook's model was tested every 10 billion tokens, more than a thousand times on the way to 11 trillion ([playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)).
 
-Four cautions follow. The scores come from DeepSeek's internal framework, not an independent evaluation. Few-shot counts differ from row to row and metrics are EM, F1, Pass@1, LLM-judge and accuracy at 0.5, so the rows shouldn't be averaged. No confidence intervals or seeds are given, so a gap inside the 0.3 band shouldn't be read as a difference. And the comparison set is DeepSeek's earlier models. The report's conclusion, that the smaller V4.1-Flash-Base is on par with the larger V4-Pro-Base while using far fewer parameters per token, rests on these numbers and BPB. [Chapter 29](29-measuring-the-model.md) returns to what such scores can and cannot show.
+### What it cost
+
+DeepSeek gives one fact about the hardware: V4.1-Flash was trained on NVIDIA GPUs and Ascend 950DT GPUs together ([Change Log](https://api-docs.deepseek.com/updates/)). How many there were, how long they ran and what they cost isn't public. What can be worked out is the arithmetic, 4.3 × 10²⁴ operations in all. Epoch AI's database gives the same figure, and lists the hardware and the time as unknown ([Epoch AI](https://epoch.ai/models/deepseek-v4-1-flash)).
+
+Two published speeds give a sense of scale. One is V3's own, and the other comes from NVIDIA's port of V4.1's text model to Megatron-LM ([pull request #7224](https://github.com/NVIDIA/Megatron-LM/pull/7224)):
+
+| | Tokens a second, per GPU | GPU hours for 45 trillion tokens |
+|---|---|---|
+| V3 in its own pre-training, on H800 GPUs | 1,543 | 8.1 million |
+| V4.1's text model in the port's benchmark, on GB300 GPUs | 8,098 | 1.5 million |
+
+*Calculated: V3 from 14.8 trillion tokens in 2.664 million GPU hours ([V3 report, §1](https://arxiv.org/html/2412.19437v2#S1)), the benchmark from steps of 16.8 million tokens in 16.186 seconds on 128 GPUs ([recipe](https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/moe_recipes/deepseek_v41_flash/gb300/mxfp8_THD64K_128GPU_TP1PP1EP64CP16.yaml#L8-L21)).*
+
+Neither row is an estimate of DeepSeek's cost. V3 is a different model, with 37 billion active parameters. The benchmark runs on made-up data without pictures, and leaves out failures. But together they show that a run like this takes GPU hours by the million.
+
+For V3, DeepSeek did publish a bill: 2.788 million H800 hours, or $5.576 million at an assumed rent of $2 an hour. It covers the final training only, and not the trials that came before it ([V3 report, §1](https://arxiv.org/html/2412.19437v2#S1)).
 
 ## The blueprint page
-
-This page covers the pre-training run of DeepSeek-V4.1-Flash: its settings, the values the report gives, the order of its phases, its milestones in steps and the differences from V4. DeepSeek's training code isn't public. Most values are reported in V4.1 §2.5 and §4.2; the model settings are in `config.json` ([1214 repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)).
 
 Each value is marked as **reported** (DeepSeek states it), **in the code** (read from its released files) or **calculated** (worked out here).
 
 ### Settings
 
-| Setting in `config.json` | Value | What it sets | Status |
+| Setting | Value | What it does | Status |
 |---|---|---|---|
-| `num_hidden_layers` | 40 | Layers in the backbone: 20 encoder, then 20 decoder | Reported, and in the code |
-| `hidden_size` | 5120 | Numbers in each token's vector | Reported, and in the code |
-| `max_position_embeddings` | 1048576 | Longest sequence the architecture admits, the million tokens of the last stage | In the code |
-| `swiglu_limit` | 10.0 | Clamp threshold of 10 for the two vectors in each expert's SwiGLU ([chapter 12](12-experts.md)) | Reported, and in the code |
-| `index_topk` | 512 | Entries a long-range query may select; sparse attention is used from the first step | Reported, and in the code |
-
-*In the code, from `text_config` in `config.json` ([file](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json)). The report gives the layer count, width, top-k and clamp as well ([V4.1 report, §4.2.1](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1)).*
+| `max_position_embeddings` | 1048576 | The longest sequence, as in the last 11 trillion tokens | In the code |
+| `rope_scaling.original_max_position_embeddings` | 65536 | The length that positions are stretched from, as in the first 34 trillion | In the code |
+| `rope_scaling.factor` | 16 | The stretch, from 64K to a million | In the code |
+| `swiglu_limit` | 10.0 | The clamp inside every expert | In the code |
 
 ### Values DeepSeek reports
 
-| Value | Reported | Where |
+| What | Value | Where |
 |---|---|---|
-| Tokens trained on | 45T, text and multimodal | V4.1 §1, §4.2.2 |
-| Text alone to multimodal | 7 to 1, in tokens | V4.1 §4.1 |
-| Batch | 100.6M tokens, fixed throughout | V4.1 §4.2.2 |
-| Warm-up | First 2,000 steps, linear | V4.1 §4.2.2 |
-| Peak learning rate | 2.6 × 10⁻⁴ | V4.1 §4.2.2 |
-| Decay | Cosine from 28T to 40T tokens, from 2.6 × 10⁻⁴ to 2.6 × 10⁻⁵ | V4.1 §4.2.2 |
-| Final learning rate | 2.6 × 10⁻⁵, held from 40T to 45T | V4.1 §4.2.2 |
-| Sequences | 64K from the start; 1M from 34T tokens | V4.1 §4.2.2 |
-| Sparse attention | From scratch at 64K, with no dense warm-up | V4.1 §1, §4.2.2 |
-| Load-balancing bias step | 0.001, for text and for image tokens | V4.1 §4.2.2 |
-| Stability | "no instability" over the 45T tokens | V4.1 §4.2.2 |
-| Backbone size | 552B parameters; 8B active in prefill, 16B in decode | V4.1 §4.2.1 |
-| Encoder | Two stages: SigLIP on about 47B image-text pairs; then a 4B-parameter MoE model on 236B tokens; frozen to the decay, then unfrozen at a smaller rate | V4.1 §2.5, §4.2.2 |
+| Data | 45 trillion tokens of text and pictures | V4.1 §4.2.2 |
+| Batch | 100.6 million tokens, fixed | V4.1 §4.2.2 |
+| Learning rate | 2,000 steps up to 2.6 × 10⁻⁴, held to 28T tokens, cosine to 2.6 × 10⁻⁵ by 40T, held to 45T | V4.1 §4.2.2 |
+| Sequences | 64K tokens, then 1M from 34T | V4.1 §4.2.2 |
+| Attention | Sparse from the first step, and only within a sample | V4.1 §1, §4.2.2 |
+| Vision encoder | Frozen until the learning rate falls, except its final RMSNorm, then trained at a smaller rate | V4.1 §2.5 |
+| Load balancing | Bias speed 0.001 for text and for images, balance loss weight 0.0001 | V4.1 §4.2.2 |
+| Anticipatory Routing, in V4 | About 20% more time while it's on, started by a detected spike after a short rollback | V4 §4.2.3 |
+| Hardware | NVIDIA and Ascend 950DT GPUs | Change Log, 14 December 2026 |
 
-*Reported in the sections given. Step numbers and shares are calculated in [the milestones](#milestones).*
+The optimisers' own settings are in [chapter 18](18-optimisers.md#values-deepseek-reports).
+
+### Schedule
+
+| Tokens read | Step | What changes |
+|---|---|---|
+| 0 | 0 | Training starts: sequences of 64K, sparse attention, encoder frozen |
+| 0.2T | 2,000 | The learning rate reaches 2.6 × 10⁻⁴ |
+| 28T | 278,330 | The learning rate starts to fall, and the encoder is unfrozen |
+| 34T | 337,972 | Sequences grow to 1M, with the learning rate at 1.43 × 10⁻⁴ |
+| 40T | 397,614 | The learning rate reaches 2.6 × 10⁻⁵ |
+| 45T | 447,316 | The run ends |
+
+*Token counts reported in V4.1 §4.2.2. Steps and the rate at 34T: calculated.*
 
 ### Order of steps
 
-Status: the schedule and the encoder's freeze are reported in V4.1 §2.5 and §4.2.2, and the encoder's earlier stages in §4.2.2. Step counts, token shares and the rate at 34T are calculated from the fixed batch of 100.6 million tokens. The report gives token milestones, not step numbers, and doesn't say whether the 1M stretch was a separate job.
+1. **Test** the design and the settings at small sizes, one change at a time, and extend the trends to full size.
+2. **Prepare the encoder** in its own two stages ([chapter 15](15-images.md)), and freeze everything in it but the final RMSNorm.
+3. **Start** with random weights in the language model, sequences of 64K tokens and sparse attention. Raise the learning rate over 2,000 steps.
+4. **Watch** the loss at every step. After a spike or a fault, go back to the last good checkpoint.
+5. **Unfreeze** the encoder at 28 trillion tokens, at a smaller rate than the rest, and start the decay.
+6. **Lengthen** the sequences to a million tokens at 34 trillion.
+7. **Hold** the final rate from 40 trillion tokens to 45 trillion.
+8. **Judge** the base model with tests written as text to continue, and by bits per byte on texts it can't have seen.
 
-1. **Train the encoder first.** Run its contrastive stage on about 47 billion image-text pairs at up to 224 × 224 pixels, then its autoregressive stage on 236 billion tokens with a 4-billion-parameter mixture-of-experts model at 544 × 544 to 1,344 × 1,344 pixels; discard that model. Neither is part of the 45 trillion tokens.
-2. **Warm up.** For steps 1 to 2,000, raise the learning rate linearly to 2.6 × 10⁻⁴, 0.2012 trillion tokens or 0.45% of the run. Sequences are 64K and sparse attention is used from step 1. The encoder blocks are frozen; its final normalisation layer and the projector train.
-3. **Hold.** From step 2,001 to about 278,330, keep the rate at 2.6 × 10⁻⁴. Sequences stay 64K and the encoder blocks stay frozen, through 27.8 trillion tokens to the 28 trillion mark.
-4. **Decay and unfreeze.** From 28 trillion to 40 trillion tokens, about steps 278,330 to 397,614, lower the rate along a cosine to 2.6 × 10⁻⁵. At the onset, unfreeze the encoder and train it jointly with the language model at a smaller rate.
-5. **Switch to 1M.** At 34 trillion tokens, about step 337,972 and halfway through the decay, change to 1M sequences; under the usual cosine interpolation the rate is 1.43 × 10⁻⁴. The batch stays at 100.6 million tokens.
-6. **Hold the floor.** From 40 to 45 trillion tokens, about steps 397,614 to 447,316, keep the rate at 2.6 × 10⁻⁵; sequences stay 1M and the encoder stays in joint training.
-7. **Train the drafter separately.** After the backbone's pre-training, train DSpark; it is not part of these steps ([V4.1 report, §2.1](https://arxiv.org/html/2609.19969v1#S2.SS1)).
-
-The same steps as formulas, where *p* is the fraction of the 12-trillion-token decay completed and `LR` is the base learning rate:
+### Formulas
 
 ```text
-tokens a step = 100.6M                         fixed from step 1 to the end
-steps         = 45T ÷ 100.6M = 447,316.1       about 447,316 steps
-warm-up       = 2,000 × 100.6M = 0.2012T       0.447% of 45T
-
-28T           = 278,330 × 100.6M + 2.0M        step 278,330; 2.0M short
-34T           = 337,972 × 100.6M + 16.8M       step 337,972; 16.8M short
-40T           = 397,614 × 100.6M + 31.6M       step 397,614; 31.6M short
-45T           = 447,316 × 100.6M + 10.4M       10.4M short; next step crosses
-
-p             = (tokens − 28T) ÷ 12T           fraction of the decay completed
-LR            = 2.6e-5 + (2.6e-4 − 2.6e-5) × (1 + cos(π·p)) ÷ 2
-LR at 34T     = 1.43e-4                        p = 0.5; the mean of the endpoints
-
-64K           = 65,536 tokens                  1,535.03 sequences a batch
-1M            = 1,048,576 tokens               95.94 sequences a batch
-1M ÷ 64K      = 16                             the batch's sequence count falls 16-fold
-
-compute       = 6 × 16B × 45T = 4.32e24 FLOPs  2 forward + 4 backward per active parameter
+step(T)  = T / 100.6 × 10⁶                      T is the number of tokens read
+x        = (T − 28 × 10¹²) / (12 × 10¹²)        how far the decay has come, 0 to 1
+rate(T)  = 2.6 × 10⁻⁵ + 2.34 × 10⁻⁴ × (1 + cos(π·x)) / 2
+sequences per step = 100.6 × 10⁶ / length       1,535 of 65,536, or 96 of 1,048,576
+operations = 6 × active parameters × T          2 for the forward pass, 4 for the backward
+extra time = 0.2 × s                            if Anticipatory Routing is on for a share s
 ```
 
-The `LR` line assumes the usual cosine interpolation; the report says "cosine schedule" and gives no formula. The compute line is the rule of thumb 6*ND* for *N* active parameters and *D* tokens; it leaves out attention, the indexers, communication and the encoder's earlier stages, so 4.32 × 10²⁴ is an estimate, not a measurement. As 100.6 million is rounded, the nearest whole batches are 1,535 sequences of 64K and 96 of 1M, not exactly 100.6 million tokens.
-
-### Milestones
-
-| Milestone | Tokens | Steps, rounded | Share of the run | Learning rate | Sequences a step |
-|---|---|---|---|---|---|
-| Warm-up ends | 0.2012T | 2,000 | 0.45% | 2.6 × 10⁻⁴ | 1,535 |
-| Decay begins, encoder unfrozen | 28T | 278,330 | 62.2% | 2.6 × 10⁻⁴ | 1,535 |
-| Sequence length becomes 1M | 34T | 337,972 | 75.6% | 1.43 × 10⁻⁴ | 96 |
-| Decay ends | 40T | 397,614 | 88.9% | 2.6 × 10⁻⁵ | 96 |
-| **Run ends** | **45T** | **447,316** | **100%** | **2.6 × 10⁻⁵** | **96** |
-
-*Calculated from the reported token milestones and the fixed batch of 100.6 million tokens. Steps are rounded to the nearest whole step; read as exact figures, the next step crosses each milestone. Shares are tokens ÷ 45T. The rates at 28T, 40T and 45T are reported; 1.43 × 10⁻⁴ at 34T assumes the usual cosine interpolation. The frozen encoder covers the first 28T tokens, or 62.2% of the run.*
+*Calculated from the reported values. The cosine is the usual one, which the report names but doesn't write out. The 6 is the usual rule of thumb, and it counts only the parameters that work on a token.*
 
 ### Changed since V4
 
 | | V4-Flash | V4.1-Flash |
 |---|---|---|
-| Tokens | 32T (V4-Pro 33T) | 45T, multimodal |
-| Batch | Raised from a small size to 75.5M (V4-Pro 94.4M) | Fixed at 100.6M throughout |
-| Learning rate | 2,000-step warm-up; 2.7 × 10⁻⁴ held; cosine to 2.7 × 10⁻⁵ near the end (V4-Pro 2.0 × 10⁻⁴ to 2.0 × 10⁻⁵) | 2,000-step warm-up; 2.6 × 10⁻⁴ held to 28T; cosine to 2.6 × 10⁻⁵ by 40T; held to 45T |
-| Sequences | 4K, then 16K, 64K and 1M | 64K from the start; 1M from 34T |
-| Sparse attention | Dense for the first 1T tokens, then sparse at 64K after a short indexer warm-up | Sparse from scratch at 64K, with no dense warm-up |
-| Multi-token prediction | Depth 1, with a loss weight of 0.3, cut to 0.1 when the learning rate starts to fall | No MTP in the backbone's pre-training; DSpark trained separately after it |
-| Pictures | Text only; vision was added later, in V4-Flash-Vision-Exp ([chapter 15](15-images.md)) | Multimodal data from the start, 7 to 1; encoder frozen to 28T |
-| Stability | Loss spikes; Anticipatory Routing and SwiGLU clamping | "no instability"; clamping at 10; Anticipatory Routing not mentioned |
+| Data | 32 trillion tokens | 45 trillion tokens, with pictures |
+| Batch | Raised to 75.5 million, then fixed | 100.6 million from the first step |
+| Learning rate | 2.7 × 10⁻⁴, falling to 2.7 × 10⁻⁵ near the end | 2.6 × 10⁻⁴, falling to 2.6 × 10⁻⁵, then level |
+| Sequences | 4K, 16K, 64K, 1M | 64K, then 1M |
+| Attention | Full for the first trillion tokens, then sparse after a short stage for the indexer | Sparse from the first step |
+| Drafting module | Trained with the model, at a loss weight of 0.3, then 0.1 | Trained afterwards ([chapter 28](28-dspark-drafting-ahead.md)) |
+| Stability | Spikes, met with clamps and Anticipatory Routing | None reported, clamps kept |
 
-*Status: reported in V4 §1, §4.2.1, §4.2.2 and V4.1 §1, §2.1, §2.5, §4.2.1, §4.2.2; the later vision model is from [chapter 15](15-images.md). The V4.1 token shares and steps are calculated.*
+*Reported in V4 §4.2.2 and §4.2.3, and in V4.1 §1, §2.1, §4.2.1 and §4.2.2.*
 
 ## The reader's check
 
-Work out when each change in the schedule happens and how many sequences a step holds. You need:
+This check works out the size of the run and compares it with an outside estimate.
 
-- 45 trillion tokens in all, at a fixed batch of 100.6 million tokens a step.
-- A 2,000-step linear warm-up; a rate of 2.6 × 10⁻⁴ held to 28 trillion tokens; a cosine decay to 2.6 × 10⁻⁵ by 40 trillion tokens; then 2.6 × 10⁻⁵ held to 45 trillion.
-- 64K sequences until 34 trillion tokens, then 1M sequences. Take 64K as 65,536 tokens and 1M as 1,048,576.
-- 16 billion active parameters per token and 6 operations per active parameter, for the compute in the second check.
+You need:
+
+- the data, 45 trillion tokens, and the batch, 100.6 million tokens
+- the parameters that work on each token in training, 16 billion ([chapter 16](16-the-whole-model.md))
+- 6 operations for each of those parameters and each token
+
+1. How many steps does the run take?
+2. How many operations does it take in all, and in one step?
+3. What's the learning rate at 31 trillion tokens, a quarter of the way through the decay?
 
 Try it before reading on.
 
-| Event | Working | Tokens | Step | Length | Sequences a step | Share of the run |
-|---|---|---|---|---|---|---|
-| Warm-up ends | 2,000 × 100.6M | 0.2012T | 2,000 | 64K | 1,535 | 0.45% |
-| Decay begins, encoder unfrozen | 28T ÷ 100.6M | 28T | 278,330 | 64K | 1,535 | 62.2% |
-| Length becomes 1M | 34T ÷ 100.6M | 34T | 337,972 | 1M | 96 | 75.6% |
-| Decay ends | 40T ÷ 100.6M | 40T | 397,614 | 1M | 96 | 88.9% |
-| **Run ends** | 45T ÷ 100.6M | **45T** | **447,316** | 1M | **96** | **100%** |
+1. 45 × 10¹² ÷ 100.6 × 10⁶ ≈ 447,316 steps.
+2. 6 × 16 × 10⁹ × 45 × 10¹² = 4.32 × 10²⁴ operations. Epoch AI gives 4.3 × 10²⁴. One step takes 9.7 × 10¹⁸.
+3. x = 0.25 and cos(π ÷ 4) = 0.707, so the rate is 2.6 × 10⁻⁵ + 2.34 × 10⁻⁴ × 1.707 ÷ 2 ≈ 2.26 × 10⁻⁴. After a quarter of the decay, 87% of the peak rate is left.
 
-*Calculated from the reported schedule and rounded to the nearest whole step or sequence; the sequence counts are 100.6M ÷ 65,536 = 1,535.03 and 100.6M ÷ 1,048,576 = 95.94.*
+**A second check.** Put V4.1's compute into the two curves DeepSeek published in 2024. The learning rate comes out at 0.3118 × (4.32 × 10²⁴)^(−0.125) ≈ 2.6 × 10⁻⁴, which is the rate V4.1 used. The batch comes out at 0.2920 × (4.32 × 10²⁴)^0.3271 ≈ 33 million tokens, a third of V4.1's.
 
-The run is 45 trillion ÷ 100.6 million = 447,316.1 steps, or 447,316 rounded (calculated). The other milestones follow: 28T gives 278,330.02, 34T gives 337,972.17 and 40T gives 397,614.31; the warm-up is 2,000 steps by definition. In tokens the warm-up is 2,000 × 100.6 million = 201.2 billion, 0.447% of 45 trillion (calculated). Each share is the token milestone ÷ 45 trillion: 28T is 62.2%, 34T is 75.6% and 40T is 88.9% (calculated).
-
-Read as exact, the milestone steps leave a remainder: 278,330 steps see 27.999998 trillion tokens, 2.0 million short of 28 trillion, and 447,316 steps fall 10.4 million short of 45 trillion; at 34 trillion the shortfall is 16.8 million and at 40 trillion 31.6 million.
-
-The sequence counts follow from the batch and the length: 100.6 million ÷ 65,536 = 1,535.03 at 64K and 100.6 million ÷ 1,048,576 = 95.94 at 1M (calculated), a ratio of 16. The switch to 1M is at 34 trillion, halfway from 28 to 40 trillion; under the usual cosine interpolation the rate there is the mean of the endpoints, (2.6 × 10⁻⁴ + 2.6 × 10⁻⁵) ÷ 2 = 1.43 × 10⁻⁴ (calculated).
-
-**A second check.** Test the active-parameter convention behind the run's compute. Multiply 45 trillion tokens by 6 and by 16 billion active parameters. What does that give, and why is 16 billion the right count rather than 8 billion or 552 billion?
-
-45 trillion × 16 billion × 6 = 4.32 × 10²⁴ operations (calculated). Epoch AI's entry for DeepSeek V4.1 Flash records 4.3 × 10²⁴ FLOP for pre-training ([Epoch AI](https://epoch.ai/models/deepseek-v4-1-flash)), which is this calculation rounded to two figures. That is no second measurement: both count six operations for each active parameter, two forward and four backward ([Chinchilla, §3.3](https://arxiv.org/html/2203.15556v1#S3.SS3)). Using 8 billion gives 2.16 × 10²⁴, half as much; 552 billion gives 1.49 × 10²⁶, 34.5 times as much; all 763.2 billion gives 2.06 × 10²⁶. The right count is the 16 billion a token uses when it runs through all 40 layers. In pre-training every position predicts the next token, so every position passes the decoder layers; the 8-billion figure belongs to a prompt token during prefill, which stops after the encoder ([chapter 9](09-reading-with-half-the-network.md)). With [chapter 16](16-the-whole-model.md)'s exact count, 16,130,590,832 active parameters, the product is 4.36 × 10²⁴, 0.8% above the rounded figure (calculated). The rule counts matrix multiplications only; it leaves out attention, the indexers, communication, the encoder's two earlier stages and the drafter's later training.
+The match may be luck. The curves come from much smaller runs with ordinary dense models, and the report doesn't say they were used. For V4-Flash they give 2.8 × 10⁻⁴ against the 2.7 it used, and for V4-Pro 2.3 × 10⁻⁴ against 2.0. A trend stretched this far tells you where to start testing, and not where to stop.
 
 ## What isn't public
 
-- **The hardware, its mix and its count.** The changelog says V4.1-Flash was "jointly trained on NVIDIA and Ascend 950DT GPUs" ([Change Log](https://api-docs.deepseek.com/updates/)). It gives no count of either, no split between them, no chip model on the NVIDIA side and no statement of which parts of training ran where. Without those, neither the run's time nor its efficiency can be calculated.
-- **The wall-clock time, throughput and cost.** The report gives no days, no FLOP/s, no GPU or accelerator hours and no price. DeepSeek's last full training bill is for V3: 2.664 million H800 GPU hours for pre-training on 14.8 trillion tokens, 0.119 million for context extension and 0.005 million for post-training, 2.788 million in all, and $5.576 million at an assumed $2 an hour ([V3 report, §1, Table 1](https://arxiv.org/html/2412.19437v2#S1.T1)). There is no such bill for V4 or V4.1. Scaling V3's figure would assume its hardware and efficiency carried over to a different model on a mixed fleet, which the report gives no basis for.
-- **The loss path and the evidence behind the stability claim.** V4.1 reports that the run trained "with no instability" ([§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)), but publishes no loss curve, loss value, validation score, spike count, detector threshold, rollback length or restart. V4 describes spikes and two remedies without the number of spikes, dates, sizes, lag Δ*t*, length of time in the mode or any test isolating the two remedies. V4.1's report does not mention Anticipatory Routing at all, so whether it was used is not stated.
-- **The base weights and the training behind 1214.** No V4.1 base model has been released; the nearest public base repository is V4-Flash-Base ([repository](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base)). The Table 1 scores therefore can't be reproduced from weights. Neither the October V4.1-Flash-1017 nor 1214 has a technical report: the 45-trillion-token recipe describes the September V4.1-Flash release, and how the later weights were trained isn't public.
-- **The data schedule, the scaling ladder and the move to 1M.** The report gives the 7 to 1 token ratio of text to multimodal data but no mix by phase, no order of samples, no epoch counts and no size of the unique corpus ([§4.1](https://arxiv.org/html/2609.19969v1#S4.SS1), [chapter 17](17-data.md)). It says a "scaling ladder over model parameters and training data" guided the large runs, without sizes, token budgets or results. The move to 1M is placed at 34 trillion tokens and no more: no change of batch or data mix is described, and the report calls the two periods together "pre-training and context extension" without saying how they differ.
-- **The vision encoder's training settings.** The report doesn't give the optimiser, learning rate, batch size or step count of either stage, the text encoder it was paired with, or the smaller learning rate after unfreezing at 28 trillion ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5), [§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). [Chapter 15](15-images.md) already notes some of these; the consequence here is that the encoder's training can't be reproduced and the effect of unfreezing can't be separated from the rest of the last 17 trillion tokens.
+- **Hardware, time and cost.** Two kinds of GPU are named, without their numbers, the length of the run or its price.
+- **The trials.** The report doesn't say which sizes and settings were tried, or how the batch, the learning rate and the points of change were chosen.
+- **The course of the loss.** There's no plot of it. Neither is there a count of interruptions, or a word on whether Anticipatory Routing was in use.
+- **The details of each change.** The unfrozen encoder's learning rate isn't given, nor whether the move to a million tokens was sudden or gradual, nor whether the mix of data changed on the way.
+- **The base model.** Its scores are published, but not its weights, so nobody outside DeepSeek can repeat or extend the tests.
 
 ## Next
 
-Part IV ends here. The base model has been trained on 45 trillion tokens and judged before post-training. Its next-token training is all it knows: it has never seen a chat template, a tool declaration or an instruction. [Chapter 22](22-what-the-model-reads-and-writes.md) opens Part V by turning a conversation into the exact sequence of tokens that the post-training stages will use.
+The base model continues text. To become an assistant, it first needs a fixed way to tell a question from an answer, and its own thinking from both. [Chapter 22](22-what-the-model-reads-and-writes.md) opens the part on post-training with that format: the special tokens and the layout of every prompt the model reads.
 
 ## Sources
 
@@ -297,15 +270,17 @@ Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../s
 
 | Source | Used for | Key |
 |---|---|---|
-| [DeepSeek-V4.1 report](https://arxiv.org/abs/2609.19969), §1, §2.1, §2.5, §4.1, §4.2.1, §4.2.2, §4.3, Table 1, Figure 6 | Schedule, batch, sequences, encoder stages, stability claim, base evaluation | `deepseek2026v41` |
-| [DeepSeek-V4 report](https://arxiv.org/abs/2606.19348), §1, §4.1, §4.2.1, §4.2.2, §4.2.3, §4.3 | V4's batch and sequence schedules, loss spikes, Anticipatory Routing, clamping, base model | `deepseek2026v4` |
-| [DeepSeek-V3 report](https://arxiv.org/abs/2412.19437), §1, Table 1 | The last published training bill: 2.788M H800 GPU hours, 14.8T tokens | `deepseek2024v3` |
-| [1214 repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | `config.json`: layer count, width, positions, clamp, top-k | `deepseek2026v41flash1214` |
-| [Change Log](https://api-docs.deepseek.com/updates/) | The hardware sentence for V4.1-Flash | `deepseek2026changelog` |
-| [Epoch AI's DeepSeek V4.1 Flash entry](https://epoch.ai/models/deepseek-v4-1-flash) | Independent estimate of 4.3 × 10²⁴ FLOP | `epoch2026v41` |
-| [Chinchilla](https://arxiv.org/abs/2203.15556), §3.3, §3.4, Table 1 | Equal scaling of parameters and tokens, the 70B model on 1.4T tokens, FLOPs ≈ 6ND | `hoffmann2022chinchilla` |
-| [An Empirical Model of Large-Batch Training](https://arxiv.org/abs/1812.06162) | Gradient noise scale and the limits of large batches | `mccandlish2018largebatch` |
-| [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783), §1, §3.4.1 | Comparison: 15.6T tokens, a batch raised from 4M to 16M, few loss spikes | `grattafiori2024llama3` |
-| [The Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | Small ablations before a large run, and the risk that they don't transfer | `benallal2025smol` |
-| [gpt-oss-120b and gpt-oss-20b model card](https://arxiv.org/abs/2508.10925), §2.2 | The SwiGLU clamping that V4 adopted | `openai2025gptoss` |
-| [DeepSeek-V4-Flash-Base](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base) | The nearest public base model; no V4.1 base weights | `deepseek2026v4flashbase` |
+| [DeepSeek-V4.1 report](https://arxiv.org/abs/2609.19969), §1, §2.5, §3.1.1, §4.2.1, §4.2.2, §4.3, Figure 6, Table 1 | The schedule, the batch, the frozen encoder, the clamps, training without instability, and the base model's scores | `deepseek2026v41` |
+| [DeepSeek-V4 report](https://arxiv.org/abs/2606.19348), §4.2.2, §4.2.3, §4.3 | V4's schedules, its loss spikes, Anticipatory Routing, and V4-Flash compared with V3.2 | `deepseek2026v4` |
+| [DeepSeek-V3 report](https://arxiv.org/abs/2412.19437), §1 | V3's GPU hours and their price | `deepseek2024v3` |
+| [DeepSeek LLM: Scaling Open-Source Language Models with Longtermism](https://arxiv.org/abs/2401.02954), §3.1 | The curves for the best batch size and learning rate | `deepseek2024llm` |
+| [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556), §1 | Tokens for each parameter, as a yardstick for the length of the run | `hoffmann2022chinchilla` |
+| [An Empirical Model of Large-Batch Training](https://arxiv.org/abs/1812.06162), §1, §2.1 | Noise in the gradient, and when a larger batch stops paying off | `mccandlish2018largebatch` |
+| [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783), §3.3.4, §3.4.1, §3.4.2 | A batch that grows, long sequences at the end, and a count of failures | `grattafiori2024llama3` |
+| [Fire-Flyer AI-HPC: A Cost-Effective Software-Hardware Co-Design for Deep Learning](https://arxiv.org/abs/2408.14158), §VII-A | Checkpoints every five minutes | `an2024fireflyer` |
+| [The Smol Training Playbook: The Secrets to Building World-Class LLMs](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | Ablations and what they cost, WSD, and kinds of spikes | `benallal2025smol` |
+| [DeepSeek V4.1 Flash (model database entry)](https://epoch.ai/models/deepseek-v4-1-flash) | An outside estimate of the compute | `epoch2026v41` |
+| [Change Log](https://api-docs.deepseek.com/updates/) | The kinds of GPU | `deepseek2026changelog` |
+| [Megatron-LM pull request #7224](https://github.com/NVIDIA/Megatron-LM/pull/7224) | The speed of V4.1's text model on GB300 GPUs | `megatron2026v41` |
+| [DeepSeek-V4-Flash-Base (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base) | The nearest public base model | `deepseek2026v4flashbase` |
+| [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | `config.json` | `deepseek2026v41flash1214` |

@@ -1,6 +1,6 @@
 # 18. Optimisers
 
-*Part IV, Pre-training. First draft, 19 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part IV, Pre-training. First draft, 19 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 [Chapter 17](17-data.md) ended with the data packed into sequences. Training reads them a batch at a time. After each batch, backpropagation gives every weight a **gradient**: how fast the loss would rise if that weight grew a little. An **optimiser** turns the gradients into a change of the weights, once per batch, about 447,000 times in all. DeepSeek-V4.1-Flash uses three optimisers, each for the parameters it suits. This chapter explains each one, the two changes V4.1 made to V4's choices, and the settings.
 
@@ -54,7 +54,7 @@ V4 runs 10, in two stages: 8 with Jordan's coefficients, then 2 with (2, −1.5,
 
 *Figure 18.2. Eight fast steps bring singular values near 1, and two settling steps put them there.*
 
-After the 10 steps, every singular value that started above about 2.32 × 10⁻⁵ ends within 1% of 1, and every one that started above 10⁻³ ends within 0.06% (calculated). After Jordan's 5 steps, those above 10⁻³ end anywhere from 0.47 to 1.20. Moonlight, a large model trained with Muon, found that 10 steps orthogonalise more exactly than 5 but don't train better ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). The V4 report gives each stage's purpose but no measurement of what the change gained.
+After the 10 steps, every singular value that started above 2.4 × 10⁻⁵ ends within 1% of 1, and every one that started above 10⁻³ ends within 0.06% (calculated). After Jordan's 5 steps, those above 10⁻³ end anywhere from 0.47 to 1.20. Moonlight, a large model trained with Muon, found that 10 steps orthogonalise more exactly than 5 but don't train better ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). The V4 report gives each stage's purpose but no measurement of what the change gained.
 
 Each step costs 4nm² + 2m³ operations for an n × m matrix, with m the smaller side ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). For every matrix that V4.1-Flash updates with Muon, with the query matrix split by head, 10 steps come to 6.2 × 10¹⁶ operations per training step. That is 0.64% of the 9.7 × 10¹⁸ operations of a step's multiplications by weights, leaving out attention's own work (calculated). The experts take nearly all of it. Each expert sees only about 1.6 million of a step's 100.6 million tokens, so Muon's fixed work weighs more beside the expert's own.
 
@@ -82,7 +82,7 @@ The report splits query and key weights. V4.1-Flash has a single key head, so it
 
 ### Balancing the largest tables
 
-Three parameter groups are tables rather than layers. The token embedding and the output head each hold 129,280 rows of 5,120 numbers, and Engram's two tables about 384 million rows of 256 ([chapter 14](14-engram.md)). Each row belongs to one token or one n-gram, and each column is one feature. Together they hold 197.9 billion parameters, a quarter of the model (calculated). Adam would keep two numbers for each. The report names that memory, for Engram's new tables above all, as the reason for replacing it ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
+Three sets of weights are tables rather than layers. The token embedding and the output head each hold 129,280 rows of 5,120 numbers, and Engram's two tables about 384 million rows of 256 ([chapter 14](14-engram.md)). Each row belongs to one token or one n-gram, and each column is one feature. Together they hold 197.9 billion parameters, a quarter of the model (calculated). Adam would keep two numbers for each. The report names that memory, for Engram's new tables above all, as the reason for replacing it ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
 
 Sinkhorn balancing follows Muon's plan with a different middle. It keeps momentum and takes the Nesterov mix, then balances the result instead of orthogonalising it ([V4.1 report, Algorithm 1](https://arxiv.org/html/2609.19969v1#S2.SS5)):
 
@@ -125,7 +125,7 @@ Put together, the report's rules give every part of the model one optimiser ([V4
 - **Sinkhorn balancing** takes the token embedding, the output head and Engram's tables.
 - **AdamW** takes normalisation weights, biases, scaling factors and the other small parameters that aren't matrices.
 - **No optimiser** trains the gates' biases. The load-balancing rule of [chapter 12](12-experts.md) adjusts them.
-- **The vision encoder's blocks** stay frozen until the learning rate starts to fall, then train with a smaller rate, by an optimiser that isn't named; its final normalisation weight and projector train throughout ([chapter 15](15-images.md)). **The drafter** trains after pre-training ([V4.1 report, §2.1](https://arxiv.org/html/2609.19969v1#S2.SS1), [chapter 28](28-dspark-drafting-ahead.md)).
+- **The vision encoder** stays frozen until the learning rate starts to fall, except its final RMSNorm, which trains from the start, like the projector. Then the whole encoder trains with a smaller rate, by an optimiser that isn't named ([chapter 15](15-images.md)). **The drafter** trains after pre-training ([V4.1 report, §2.1](https://arxiv.org/html/2609.19969v1#S2.SS1), [chapter 28](28-dspark-drafting-ahead.md)).
 
 Counted from the shard headers, Muon updates 550.6 billion parameters, 72.1% of the model, Sinkhorn balancing 197.9 billion, 25.9%, and AdamW only 602,224 (calculated, [the table below](#what-each-optimiser-updates)). The **optimiser state**, the numbers kept from one step to the next, comes to 748.6 billion numbers. With Adam on the tables, the embedding and the head, it would be 946.5 billion. Muon's matrices and the normalisation weights take weight decay, while biases, scaling factors and the tables don't ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
 
@@ -174,7 +174,7 @@ Each value is marked as **reported** (DeepSeek states it), **in the code** (read
 | Engram's learning rate | 5 times the base rate | V4.1 §4.2.2 |
 | Learning rate | 2,000 steps up to 2.6 × 10⁻⁴, held to 28T tokens, cosine to 2.6 × 10⁻⁵ by 40T, held to 45T | V4.1 §4.2.2 |
 | Batch | 100.6 million tokens throughout | V4.1 §4.2.2 |
-| Vision encoder | Blocks frozen until the learning rate falls, then a smaller rate; final norm and projector train throughout | V4.1 §2.5 |
+| Vision encoder | Frozen until the learning rate falls, except its final RMSNorm, then a smaller rate | V4.1 §2.5 |
 
 ### Order of steps
 
@@ -226,13 +226,13 @@ The two kinds of momentum differ only by a factor of 0.05, which the division by
 |---|---|---|---|---|
 | Muon | Every weight matrix of the 40 layers: attention, experts, gates, compressors, indexers and mHC's mixing weights, plus Engram's projections and the projector | 550,629,801,984 | 1 | 0.1 |
 | Sinkhorn balancing | The token embedding, the output head and Engram's two tables | 197,937,676,800 | 1 | None |
-| AdamW | Normalisation weights, including the vision encoder's final norm, Engram's gate weights, attention sinks, mHC's fixed values and scales, the projector's biases and the image markers | 602,224 | 2 | 0.1, for normalisation weights |
+| AdamW | Normalisation weights (among them the vision encoder's final RMSNorm), Engram's gate weights, attention sinks, mHC's fixed values and scales, the projector's biases and the image markers | 602,224 | 2 | 0.1, for normalisation weights |
 | Load-balancing rule | The gates' biases, for text and for images | 30,720 | None | None |
-| Not named | The vision encoder's blocks, frozen until the learning rate falls | 411,841,536 | Not stated | Not stated |
+| Not named | The rest of the vision encoder, frozen until the learning rate falls | 411,841,536 | Not stated | Not stated |
 | Trained after pre-training | The drafter | 14,225,362,530 | Not stated | Not stated |
 | **In all** | | **763,205,315,794** | | |
 
-*Calculated from the shard headers of 1214, with the rules of V4.1 §2.5 and §4.2.2 and V4 §2.4. Three placements are readings of those rules rather than statements: mHC's mixing weights with Muon, and with AdamW the image markers and Engram's gate weights, which are stored as 4 × 5,120 but start at 1 and scale normalised vectors, as normalisation weights do ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L347-L360)). The vision encoder's final norm is trained with AdamW throughout, as V4.1 §2.5 says; its 1,024 weights add 1,024 parameters and 2,048 state numbers to the earlier reading. Under this map, the optimisers keep 748,568,683,232 numbers between steps. With Adam on the tables, the embedding and the head, they would keep 946,506,360,032.*
+*Calculated from the shard headers of 1214, with the rules of V4.1 §2.5 and §4.2.2 and V4 §2.4. Three placements are readings of those rules rather than statements: mHC's mixing weights with Muon, and with AdamW the image markers and Engram's gate weights, which are stored as 4 × 5,120 but start at 1 and scale normalised vectors, as normalisation weights do ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L347-L360)). The 1,024 weights of the vision encoder's final RMSNorm are with AdamW because they train from the start (§2.5). Under this map, the optimisers keep 748,568,683,232 numbers between steps. With Adam on the tables, the embedding and the head, they would keep 946,506,360,032.*
 
 ### Changed since V4
 
@@ -242,7 +242,7 @@ The two kinds of momentum differ only by a factor of 0.05, which the division by
 | Engram's tables | No Engram | Sinkhorn balancing, 5 times the learning rate, without weight decay |
 | Engram's projections and the projector | No Engram or images | Muon |
 | Query weights | One Muon update for the matrix | One for each of the 64 heads |
-| Vision encoder | No images | Blocks frozen until the learning rate falls; final norm and projector train throughout |
+| Vision encoder | No images | Frozen until the learning rate falls, except its final RMSNorm, then a smaller rate |
 | Peak and final learning rate | 2.7 × 10⁻⁴ and 2.7 × 10⁻⁵ | 2.6 × 10⁻⁴ and 2.6 × 10⁻⁵ |
 | Decay | A cosine, near the end | A cosine from 28T to 40T tokens, then held to 45T |
 | Batch | Raised to 75.5 million tokens | 100.6 million from the start |

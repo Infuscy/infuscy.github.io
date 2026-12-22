@@ -1,96 +1,144 @@
 # Appendix E. What isn't public
 
-*A consolidated register of what DeepSeek has not disclosed about DeepSeek-V4.1-Flash-1214, and what this book uses instead. First draft, 20 December 2026.*
+*Appendix. First draft, 22 December 2026. [The outline](../outline.md) lists all chapters and appendices.*
 
-The model reports describe architecture and systems in unusual detail. They are much quieter about data, hardware scale, the reasons for many settings, and the training behind the October and December weights. This register gathers those limits in one place. It does not repeat every argument in the chapters; each entry links to the chapter that gives the evidence.
+Each chapter from 7 on ends with a list of what DeepSeek hasn't published about its part of the model. This appendix puts these lists together, so that the gaps can be seen side by side. It rests on the reports, the released files, DeepSeek's website and its posts, as they were on 22 December 2026.
 
-**How to read an entry.** "Disclosed" is what DeepSeek states or what its released files show. "Missing" is what neither establishes. "Stand-in" is what the book uses, if anything: an outside paper, an open recipe, or merely a calculation with stated assumptions. A stand-in is never presented as DeepSeek's own choice. Chapter 31 turns the register into a build plan.
+*What stands in* is what this book uses in place of the missing information. Sometimes that's another team's open report, and sometimes a calculation. It's never evidence of what DeepSeek did.
 
-## The model and its architecture
+## The design
 
-| Missing | Disclosed | Stand-in or consequence | Chapter |
+The design is the best-known part, because the code and the weights can be read. What's missing is mostly the reasons, and the tests behind them.
+
+| Not public | What is known | What stands in | Chapter |
 |---|---|---|---|
-| The definition of "552B backbone" | 551,566,180,464 parameters without Engram, the drafter and the picture path; 552,051,448,944 with the picture path | Both round to 552B. The 763,205,315,794 total is exact from the released headers | [16](../chapters/16-the-whole-model.md) |
-| What the report counted as the 8B read-active and 16B write-active parameters | Approximate figures; the released tensors and code | The book's reconstruction gives 7,895,577,912 read-active and 16,130,590,832 write-active, including the head only when writing | [16](../chapters/16-the-whole-model.md) |
-| Why V4.1 stopped normalising each head's query | V4's report and code normalise; V4.1's code and DeepInfer omit it; the V4.1 report doesn't mention it | The code difference is stated; intent is not inferred | [7](../chapters/07-smaller-entries.md) |
-| Why the entry widths, query and output ranks, 512 selected entries and 128-token window were chosen | Values in `config.json` and the reports | No ablations are public | [7](../chapters/07-smaller-entries.md), [8](../chapters/08-fewer-entries.md) |
-| Why `compress_rope_theta` is 160,000 and why non-merging layers also use it | Code and configuration; a comment explains it only for merged entries | The setting is reported; the choice is not | [8](../chapters/08-fewer-entries.md) |
-| How YaRN is used in training | Configuration gives YaRN factor 16 and 65,536 original positions; neither report mentions it | The 64K-to-1M schedule is consistent with a 16× stretch; when and how it was applied is unknown | [8](../chapters/08-fewer-entries.md) |
-| How V4 and V4.1 train their indexers | V3.2 describes its own warm-up; V4 mentions a warm-up without detail; V4.1 trains sparse attention from step 1 and gives no indexer-training loss or schedule | V3.2 is background, not a stand-in for V4.1 | [8](../chapters/08-fewer-entries.md) |
-| How large the CED and bounded-replay errors are | DeepSeek calls replay quality impact "negligible" without measurements; limitations warn that approximation and sparse selection may fail on untested inputs | LMSYS's 453/480 AIME comparison and vLLM's small differences are outside evidence on specific tests | [9](../chapters/09-reading-with-half-the-network.md), [27](../chapters/27-keeping-the-cache-for-days.md) |
-| How replay was simulated during post-training | One sentence says the same replay was simulated "for train-aware adaptation" | Which examples, cut positions, token counts and mixture are unknown | [9](../chapters/09-reading-with-half-the-network.md), [27](../chapters/27-keeping-the-cache-for-days.md) |
-| Why four stores, six-layer encoder groups, four-layer decoder groups and a decoder-only Reindex design were chosen | The layout is fully in config and code | No comparison of alternative layouts is given | [10](../chapters/10-fewer-layers-that-store.md) |
-| What the candidate pool costs in quality and how it was trained | 2,048 blocks of 8; introduced in post-training | No ablations or training objective are published | [10](../chapters/10-fewer-layers-that-store.md) |
-| Which weights shadow indexers replicate and how their gradients are synchronised | §3.1.2 describes the mechanism; released weights show only the four storing layers carry index-key weights | Megatron's port sends state across cuts instead; it does not implement shadow indexers | [10](../chapters/10-fewer-layers-that-store.md), [20](../chapters/20-splitting-the-model-across-gpus.md) |
-| How V4.1 trained in FP8, why weight blocks shrank from 128×128 to 32×32, which alternative low-bit formats were compared, and what FP4 costs in quality | V3's FP8 framework; V4.1 gives formats, block sizes and the "negligible" FP4 quality statement | The report's qualitative claim is recorded; no numeric ablation is given | [11](../chapters/11-fewer-bits.md) |
-| At which post-training stage FP4 quantisation-aware training ran and for how long; whether teachers and references did it too | V4 describes its own QAT; V4.1 says QAT was introduced in post-training | V4's procedure is background only | [11](../chapters/11-fewer-bits.md) |
-| Why the routed-output factor is 1.5, why the gate changed to Sqrt(Softplus), why hash routing was removed, and how the load-balancing biases were updated | Config, code, and V4's description of its own bias rule | Su's analysis is cited only as a suggestion; the V4.1 choice is not attributed to it | [12](../chapters/12-experts.md) |
-| Whether V4.1 encountered loss spikes or used Anticipatory Routing | V4.1 says its 45T run had "no instability"; it does not mention Anticipatory Routing | The absence of a mention is not proof the method was unused | [12](../chapters/12-experts.md), [21](../chapters/21-the-pre-training-run.md) |
-| How much the Single-Pass mHC shift costs, why there are four copies, how the mixing was initialised, and why the norm epsilon is 10⁻²⁰ | V4.1 calls the shift's cost negligible; mHC papers use four copies; the code gives the values | No measurement or ablation is public | [13](../chapters/13-the-residual-stream.md) |
-| What Engram adds to V4.1, why its table sizes and four-token runs were chosen, why convolution was dropped and why the gate uses a signed square root | The Engram paper reports its smaller models; V4.1 gives the deployed design and counts | The paper's results are not a V4.1 ablation; code behaviour is described without a claimed motive | [14](../chapters/14-engram.md) |
-| How often Engram rows collide in practice and how many rows training ever changed | Deterministic hashes and the final tables are released | No training-frequency statistics are published | [14](../chapters/14-engram.md) |
-| The contrastive stage's text encoder, data source, batch size, steps and learning rates; the identity of the 4B MoE language model in stage two; the encoder's optimiser and smaller unfrozen learning rate | Two vision training stages are described with data and resolution summaries; Muon is named for the projector | SigLIP is background, not the undisclosed recipe | [15](../chapters/15-images.md) |
-| Why V4.1 rearranged image tokens compared with V4-Flash-Vision-Exp, and whether they share an encoder checkpoint | Both models' code and weights are available; layout and weight similarities are observable | Similarity suggests a relationship but does not establish shared training history | [15](../chapters/15-images.md) |
-| How weights were initialised with `initializer_range` set to 0.02 | The configuration value; the reference inference code ignores it | No initialisation distribution or recipe is reported | [16](../chapters/16-the-whole-model.md) |
-| What weight and optimiser formats training held in memory | Served checkpoint formats and FP8 Engram tables | Training-memory totals cannot be reconstructed reliably | [16](../chapters/16-the-whole-model.md) |
+| What the new parts cost in quality | For some, that the report calls the loss small. There are no measurements with and without a part | Tests of the replay by [LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41) and [vLLM](https://vllm.ai/blog/2026-10-07-deepseek-v41-flash), nothing for the rest | [7](../chapters/07-smaller-entries.md#what-isnt-public), [9](../chapters/09-reading-with-half-the-network.md#what-isnt-public), [10](../chapters/10-fewer-layers-that-store.md#what-isnt-public), [11](../chapters/11-fewer-bits.md#what-isnt-public), [13](../chapters/13-the-residual-stream.md#what-isnt-public), [14](../chapters/14-engram.md#what-isnt-public), [27](../chapters/27-keeping-the-cache-for-days.md#what-isnt-public) |
+| What Engram adds to V4.1, and how much of its tables is used | Its design and its size | The [Engram paper](https://arxiv.org/abs/2601.07372)'s tests on smaller models | [14](../chapters/14-engram.md#what-isnt-public) |
+| Which other layouts and formats were tried | The ones that were chosen | Nothing | [10](../chapters/10-fewer-layers-that-store.md#what-isnt-public), [11](../chapters/11-fewer-bits.md#what-isnt-public) |
+| How the indexers are trained, above all those that choose for several layers | V4 mentions a warm-up. V4.1 says that attention was sparse from the start | [V3.2's](https://arxiv.org/abs/2512.02556) method | [8](../chapters/08-fewer-entries.md#what-isnt-public), [10](../chapters/10-fewer-layers-that-store.md#what-isnt-public) |
+| When the stretch of the positions is switched on | Its factor, 16, which is also the step from 64K to a million tokens | Nothing | [8](../chapters/08-fewer-entries.md#what-isnt-public) |
+| What the report counts as the backbone, as parameters at work and as arithmetic | 552 billion, 8 and 16 billion, and a growth by a quarter | This book's own count from the files | [16](../chapters/16-the-whole-model.md#what-isnt-public) |
+| How the weights start | A setting of 0.02 that the example code never reads. For the copies, that some factors start small | The start used by [Hyper-Connections](https://arxiv.org/abs/2409.19606) | [13](../chapters/13-the-residual-stream.md#what-isnt-public), [16](../chapters/16-the-whole-model.md#what-isnt-public) |
 
 ## Data and pre-training
 
-| Missing | Disclosed | Stand-in or consequence | Chapter |
+This is the largest gap. The methods are described, but the data, the machines and the software stayed at DeepSeek.
+
+| Not public | What is known | What stands in | Chapter |
 |---|---|---|---|
-| Data sources and their shares | Common Crawl is named; 45T total tokens and a 7:1 text-only to multimodal ratio | FineWeb, Olmo 3 and DataComp-LM illustrate public pipelines; they are labelled comparable | [17](../chapters/17-data.md) |
-| Unique corpus size, epoch counts and repetition | The report mentions epoch counts per corpus but gives none | Total tokens are processed tokens; unique tokens are not known | [17](../chapters/17-data.md) |
-| Quality models, thresholds, filtering details and a text encoder for multimodal scoring | SmolVLM is named for interleaved data quality; no scores or threshold tables are given | Open pipelines are illustrative only | [17](../chapters/17-data.md) |
-| Whether benchmark questions were removed from training data | Neither report describes decontamination for V4.1 | Evaluation claims cannot be tested for contamination from public files | [17](../chapters/17-data.md), [29](../chapters/29-measuring-the-model.md) |
-| Whether V4's token-splitting, fill-in-the-middle, multilingual mix and mid-training on agentic data carried over | The V4.1 report does not say | Absence from V4.1 is reported as unknown, not as removal | [17](../chapters/17-data.md) |
-| Hardware mix and counts, wall-clock duration, throughput and cost | Changelog: "jointly trained on NVIDIA and Ascend 950DT GPUs"; Epoch AI's third-party estimate is 4.3 × 10²⁴ operations | The book calculates its own 4.32 × 10²⁴ operations from 45T × 16B × 6 and labels the assumption | [21](../chapters/21-the-pre-training-run.md) |
-| The loss path, validation scores and spike history behind "no instability" | One qualitative sentence; no graph, values, detection threshold or restart count is published | The stability figure is explicitly schematic, using V4's reported mechanisms only | [21](../chapters/21-the-pre-training-run.md) |
-| The scaling ladder, trial sizes, data mix by phase, sample order and the reason for the 34T switch | A scaling ladder is mentioned; the schedule gives 64K from the start and 1M from 34T | The milestone arithmetic is the book's reconstruction | [21](../chapters/21-the-pre-training-run.md) |
-| Vision encoder's training optimiser, learning rate, batch size, step count and the smaller rate after unfreezing | Encoder blocks freeze until decay begins; projector and final norm train throughout | Unfrozen rate is unknown; no stand-in is presented as DeepSeek's | [15](../chapters/15-images.md), [21](../chapters/21-the-pre-training-run.md) |
-| The format of optimiser state, gradient clipping in V4.1, and the optimisers of encoder and drafter | V3 and V4 describe some of their own choices; V4.1 reports only broad groups | Megatron's recipe is an outside choice, not DeepSeek's training configuration | [18](../chapters/18-optimisers.md) |
-| Exactly what head-wise Muon splits and what Sinkhorn balancing normalises; measured gains of either | The report says head-wise Muon and Sinkhorn updates outperform alternatives, with no numbers | GLM-5 and other outside results are supporting only | [18](../chapters/18-optimisers.md) |
-| Training kernels' backward passes, wave construction, the exact identities of the 15 prefill and 11 decode kernels, and bit-for-bit train-serving equivalence | Kernel counts and named libraries; V4's determinism goals and some measurements | vLLM's kernel diagram is its own implementation, not DeepSeek's production trace | [19](../chapters/19-kernels.md), [26](../chapters/26-running-the-model.md) |
-| DeepSeek's distributed-training framework, replica size and all its V4.1 parallel-group sizes | V3's arrangement; V4's framework; V4.1's mechanisms in prose; NVIDIA's open recipes | Megatron-LM PR #7224 is NVIDIA's independent text-only port, open and explicitly not to be merged; its settings are not DeepSeek's | [20](../chapters/20-splitting-the-model-across-gpus.md) |
-| Throughput, utilisation and overhead measurements for V4.1's new architecture and training mechanisms | No timings for V4.1 | Only V4 figures and NVIDIA's recipe numbers are available, labelled as such | [20](../chapters/20-splitting-the-model-across-gpus.md) |
+| The sources of the texts, their shares, and how often they repeat | 45 trillion tokens, seven of text alone for each one of mixed data, and one source by name, Common Crawl | [FineWeb](https://arxiv.org/abs/2406.17557) and [Olmo 3](https://arxiv.org/abs/2512.13961) | [17](../chapters/17-data.md#what-isnt-public) |
+| How texts were judged, and whether test questions were taken out | That models scored the texts. Test questions aren't mentioned | [Olmo 3](https://arxiv.org/abs/2512.13961)'s way of doing both | [17](../chapters/17-data.md#what-isnt-public) |
+| What was kept from V4's data | V4's report, on V4's own data | Nothing | [17](../chapters/17-data.md#what-isnt-public) |
+| How the vision encoder was trained | Its two stages, their data in round numbers, and when it joins the main run | [SigLIP](https://arxiv.org/abs/2303.15343), which publishes its settings | [15](../chapters/15-images.md#what-isnt-public) |
+| The trials before the run, and the details of each change during it | The final sizes, rates and moments of change | DeepSeek's curves for [its first model](https://arxiv.org/abs/2401.02954) | [21](../chapters/21-the-pre-training-run.md#what-isnt-public) |
+| The course of the loss, and whether Anticipatory Routing was in use | That there was no instability | Nothing | [12](../chapters/12-experts.md#what-isnt-public), [21](../chapters/21-the-pre-training-run.md#what-isnt-public) |
+| The finer points of the optimisers: formats, clipping, what exactly is split, and the rule for the encoder and the drafter | The three methods, their formulas and their settings | [V3's](https://arxiv.org/abs/2412.19437) formats and clipping, and [GLM-5](https://arxiv.org/abs/2602.15763)'s test of splitting by head | [16](../chapters/16-the-whole-model.md#what-isnt-public), [18](../chapters/18-optimisers.md#what-isnt-public) |
+| How the network was trained in FP8 | V4 mentions a framework, and V4.1 only Engram's tables | [V3's](https://arxiv.org/abs/2412.19437) detailed description | [11](../chapters/11-fewer-bits.md#what-isnt-public) |
+| How the experts' biases were trained | The step, 0.001, and that the biases stood still after pre-training, as the files show | [V3's](https://arxiv.org/abs/2412.19437) schedule | [12](../chapters/12-experts.md#what-isnt-public), [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
+| The hardware, the time and the cost | Two kinds of GPU, NVIDIA's and Ascend's, in one sentence of the [changelog](https://api-docs.deepseek.com/updates/) | [Epoch AI's](https://epoch.ai/models/deepseek-v4-1-flash) figure for the arithmetic, and [V3's](https://arxiv.org/abs/2412.19437) GPU hours | [20](../chapters/20-splitting-the-model-across-gpus.md#what-isnt-public), [21](../chapters/21-the-pre-training-run.md#what-isnt-public) |
+| How the model was split across GPUs, and how fast it ran | The methods in words, and two of V4's measurements | NVIDIA's settings and speeds, in its [port to Megatron-LM](https://github.com/NVIDIA/Megatron-LM/pull/7224) | [10](../chapters/10-fewer-layers-that-store.md#what-isnt-public), [20](../chapters/20-splitting-the-model-across-gpus.md#what-isnt-public) |
+| The training software and its kernels | The kernels for serving, and DualPipe, an example of V3's pipeline | The same [port](https://github.com/NVIDIA/Megatron-LM/pull/7224), which leaves out pictures and the drafter | [19](../chapters/19-kernels.md#what-isnt-public), [20](../chapters/20-splitting-the-model-across-gpus.md#what-isnt-public) |
+| The weights before post-training | Their scores | [V4-Flash-Base](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base), the nearest public model | [21](../chapters/21-the-pre-training-run.md#what-isnt-public) |
 
-## Post-training, agents and evaluation
+## Post-training and testing
 
-| Missing | Disclosed | Stand-in or consequence | Chapter |
+The two reports give the formulas and few of the numbers.
+
+| Not public | What is known | What stands in | Chapter |
 |---|---|---|---|
-| SFT data, size, filtering and learning rate | SFT is named as stage one only | None | [24](../chapters/24-post-training-v41.md) |
-| Most of V4.1's RL objective: full task reward form and weight, group normalisation details, clipping, KL anchor, learning rate, batch size, rollout compute | Length-penalty formula, effort-conditioned subgroup mean-centring, GRPO group size mentioned, asynchronous workflow | Chapter 23 teaches GRPO/PPO from primary sources as background; it does not claim those exact settings for V4.1 | [23](../chapters/23-learning-from-rewards.md), [24](../chapters/24-post-training-v41.md) |
-| Every constant in the effort schedule: k0, λ, Δb̄, τ, bmin, Lnorm, Cmax; training effort set B and number of samples M_b | Exponential form, cap, group-relative structure, API presets 50/75/100 | The 1/e relation is exact for the formula; the numeric effort spacing is not public. Illustrative constants in the chapter are labelled | [24](../chapters/24-post-training-v41.md) |
-| Identities, sizes, architectures and domain mapping of the over 40 teachers; routing weights, update schedule and teacher-switch details | Over 40 teachers; heterogeneous domains, training stages and architectures; full-vocabulary reverse KL; dynamic configuration supported | V4's over-ten-teacher scheduler and Thinking Machines' OPD blog are background only | [24](../chapters/24-post-training-v41.md) |
-| Controlled evidence for the claim that data and environment synthesis explains essentially all gains | The report states it as an observation from practice | No ablation isolating data scale, diversity or verifiability is published | [24](../chapters/24-post-training-v41.md), [25](../chapters/25-training-agents-at-scale.md) |
-| The synthesised tasks, mocked tools and coding environments; star threshold; repository/session counts; quality scores | Methods and pipelines; no datasets released | The general and coding environment descriptions are the only evidence | [25](../chapters/25-training-agents-at-scale.md) |
-| Asynchronous settings: in-flight bound, early-short definition, maximum staleness, off-policy ratio, per-dataset limits | Mechanisms: sample-level dispatch, per-dataset concurrency, discard early short samples, loss masking of stale tokens | No numeric thresholds are public; the ten-task scheduling check is illustrative | [25](../chapters/25-training-agents-at-scale.md) |
-| Scale and final scaffold mixture of the RL runs; checkpoint-merging method | Figures 7 and 8 show trends with cumulative RL steps, and merging is named | No GPU count, RL tokens/steps/time, merge weights or algorithm is given | [25](../chapters/25-training-agents-at-scale.md) |
-| Whether DSec details from the report and paper were used unchanged for the 1214 training run | The papers describe September 2026 systems; 1214 has no training report | The 1214 config/code establishes inference architecture only | [25](../chapters/25-training-agents-at-scale.md), [30](../chapters/30-what-changed-in-1214.md) |
-| How DSpark was trained for V4.1: data, token count, optimiser, learning rate, batch size, steps, loss weights and how it stays aligned during evolving post-training | Dedicated stage with frozen backbone; continues alongside post-training without gradients into backbone | DSpark paper experiments (Qwen3/Gemma targets, other block sizes) are external only | [28](../chapters/28-dspark-drafting-ahead.md) |
-| Any V4.1 or 1214 DSpark accepted-length, acceptance-rate or throughput measurement; scheduler throughput table and calibration data | Architecture and scheduling mechanism described; served bounds in release notes only | The 3.7-token calculation is an illustrative independent-acceptance expectation, not a measurement | [28](../chapters/28-dspark-drafting-ahead.md) |
-| Raw outputs, per-item scores, seeds, spread and confidence intervals behind vendor evaluations | Point estimates; N=8 and N=3 for scaffold tables; evaluation setup and harness notes | The book computes binomial sampling intuition for 453/480 and labels it | [29](../chapters/29-measuring-the-model.md) |
-| Full grading prompts, rubrics and the proprietary mini-SWE/agent evaluation details | Evaluation README and DSH-minimal patch in the September repository | Not a complete reproduction of vendor scoring | [29](../chapters/29-measuring-the-model.md) |
-| A controlled single-agent versus multi-agent comparison at fixed tokens, wall time and seeds | The report calls multi-agent results preliminary and compares strongest observed configurations | Treat the multi-agent gain as preliminary, not an isolated effect | [29](../chapters/29-measuring-the-model.md) |
-| A technical report for 1214 or 1017 and a like-for-like 1214-versus-September comparison | Model cards, changelog, announcements; six independent publishers posted 1214 results, with Artificial Analysis, Bug Hunt Bench and LiveBench 2.0 comparing it directly with 1017 | None of the outside tests replicates DeepSeek's benchmark set or scoring; Bug Hunt Bench runs through DeepSeek Harness and API; [appendix F](F-outside-evaluations.md) records values and limits | [1](../chapters/01-the-model-youre-going-to-build.md), [30](../chapters/30-what-changed-in-1214.md) |
+| The tasks for agents, their number and their mix | How they're made and checked, in outline | [GLM-5](https://arxiv.org/abs/2602.15763), whose report says more | [25](../chapters/25-training-agents-at-scale.md#what-isnt-public) |
+| The settings of SFT and reinforcement learning, and what they cost | The method, GRPO, and its formula | Settings of four open projects, in [chapter 24](../chapters/24-post-training-v41.md#settings-from-open-recipes) | [24](../chapters/24-post-training-v41.md#what-isnt-public), [25](../chapters/25-training-agents-at-scale.md#what-isnt-public) |
+| The numbers behind the effort levels | The formula, and that low, high and max are 50, 75 and 100 | Example values, marked as such | [22](../chapters/22-what-the-model-reads-and-writes.md#what-isnt-public), [24](../chapters/24-post-training-v41.md#what-isnt-public) |
+| The teachers, and how much each counts | That there are more than 40 | Nothing | [24](../chapters/24-post-training-v41.md#what-isnt-public) |
+| How training runs are merged | That they are, between the rounds | [Olmo 3](https://arxiv.org/abs/2512.13961), which averages two runs | [24](../chapters/24-post-training-v41.md#what-isnt-public) |
+| Who judges answers that can't be checked | V4's judge, which is the model itself. V4.1 mentions none | Nothing | [24](../chapters/24-post-training-v41.md#what-isnt-public) |
+| The sizes and age limits of asynchronous training | What is left out of the loss, and why | [AReaL](https://arxiv.org/abs/2505.24298)'s tests on a small model | [25](../chapters/25-training-agents-at-scale.md#what-isnt-public) |
+| How post-training prepares for FP4 and for the replay | That it imitates both | Nothing | [9](../chapters/09-reading-with-half-the-network.md#what-isnt-public), [11](../chapters/11-fewer-bits.md#what-isnt-public), [27](../chapters/27-keeping-the-cache-for-days.md#what-isnt-public) |
+| The conditions of the tests: number of runs, effort, limits, luck | The program around the model in the tests of code | Outside tests with published conditions ([appendix F](F-outside-evaluations.md)) | [29](../chapters/29-measuring-the-model.md#what-isnt-public), [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
 
-## Serving and the 1214 update
+## Serving
 
-| Missing | Disclosed | Stand-in or consequence | Chapter |
+Much of the software for serving is public. How the service runs day by day is known only from DeepSeek's posts.
+
+| Not public | What is known | What stands in | Chapter |
 |---|---|---|---|
-| Production prompt policy: system prompts, server-side tool formatting, full chat template governance | The reference encoder and Jinja template; API calls unchanged in December | The reference encoder defines format, not every policy choice of the hosted API | [22](../chapters/22-what-the-model-reads-and-writes.md) |
-| Whether the hosted API used the new safe-tokenisation encoder from 14 December, and when | Released reference code changes in 1214; model card calls encoder authoritative | Deployment history is not public | [22](../chapters/22-what-the-model-reads-and-writes.md), [30](../chapters/30-what-changed-in-1214.md) |
-| DeepInfer's missing cache store, prefill/decode disaggregation server, and data-parallel prefill/decode load balancers | Deployment Q&A and parts of engine/worker code; README lists these as not included, while EPLB is included | The Q&A describes architecture and some measurements; it is not the missing production code | [26](../chapters/26-running-the-model.md), [27](../chapters/27-keeping-the-cache-for-days.md) |
-| The identities of the 15 prefill and 11 decode kernels for a Reuse layer, and the four-kernel difference | Counts and library names in the report | vLLM's kernel path is vLLM's implementation, not a DeepSeek trace | [19](../chapters/19-kernels.md), [26](../chapters/26-running-the-model.md) |
-| Production fleet size, utilisation and the fleet behind the reported 155 trillion tokens a day | One cluster's reported volume; a practical prefill-to-decode GPU ratio near 1:1 in the Q&A | No total GPU count, cost, energy or fleet availability | [26](../chapters/26-running-the-model.md) |
-| Absolute sizes of the persistent cache tiers, SSD bytes per token, replay error and production hit rates | Persistent cache about 1/8 of V4; SWA host pool provisioned from 10% of host DRAM with minute-scale TTL; global cache ≥72h; 890 B/token is global HBM cache | Rates cannot be converted to a single SSD bytes/token figure because the report gives a ratio only | [27](../chapters/27-keeping-the-cache-for-days.md) |
-| The Q&A's 24-hour recommended server size versus production 100 PiB and 3-day/7-day retention figures | Both statements are in the Q&A and report, in different contexts | The discrepancy is flagged rather than reconciled; they may describe different deployments or planning horizons | [27](../chapters/27-keeping-the-cache-for-days.md) |
-| How 1017 and 1214 were trained, what changed inside their weights, and why they improved | Weight shard identifiers differ; October hints at RL with self-feedback for 1017; 1214 names joint NVIDIA/Ascend hardware | New weights under unchanged code and config are established; the training process is not | [30](../chapters/30-what-changed-in-1214.md) |
-| Why the October README says no Jinja template exists while its tree contains one | Both pinned files are observable | Recorded as an inconsistency; no intent is guessed | [30](../chapters/30-what-changed-in-1214.md) |
-| A fully verified public reproduction of the training run | Architecture, inference code, kernels, configuration and several open recipes | Chapter 31 is a build plan and evidence register, not a guarantee of equivalence | [31](../chapters/31-the-build-plan.md) |
+| Parts of the software: the store, the dispatchers, the split into groups, and some kernels | Their work, described in DeepSeek's [Q&A](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) | Nothing | [26](../chapters/26-running-the-model.md#what-isnt-public), [27](../chapters/27-keeping-the-cache-for-days.md#what-isnt-public) |
+| The size of the service, and its targets for waiting | One cluster handles 155 trillion tokens a day | Nothing | [26](../chapters/26-running-the-model.md#what-isnt-public) |
+| How much the stored cache saves, and how often the windows are gone | The share for V3 and R1 on one day of 2025, 56% | That share | [27](../chapters/27-keeping-the-cache-for-days.md#what-isnt-public) |
+| What V4.1's kernels and shared layers gain | How many kernels a layer needs | Timings by [LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41) and [vLLM](https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep) | [10](../chapters/10-fewer-layers-that-store.md#what-isnt-public), [19](../chapters/19-kernels.md#what-isnt-public) |
+| Whether training and serving give the same bits | That V4 aimed at it | Nothing | [19](../chapters/19-kernels.md#what-isnt-public) |
+| How the drafter was trained, and how many guesses pass in daily use | The formulas, and shares measured on one set of prompts | [DeepSpec](https://github.com/deepseek-ai/DeepSpec), the training program for smaller models | [28](../chapters/28-dspark-drafting-ahead.md#what-isnt-public) |
+| What DeepSeek's app tells the model, and how it handles faulty output | The form of the prompts | Nothing | [22](../chapters/22-what-the-model-reads-and-writes.md#what-isnt-public) |
 
-## What is not a gap
+## The release of December
 
-- **Published architecture settings.** The values in `config.json` are not withheld; appendix A lists all 87 leaf fields. A value absent from a report but present in the file is **in the code**, not a secret.
-- **A gap in the literature versus a gap at DeepSeek.** Chapters 2 to 6 teach established mathematics and systems. Where they simplify, they say so; the absence of a DeepSeek disclosure is not relevant. Chapter 23 teaches GRPO, PPO and related methods from primary papers; V4.1's own settings are the missing item.
-- **The 1214 architecture.** It is not unknown. The configuration and core model code are byte-identical to September and October; the missing part is how the new weights were trained, not what runs them.
-- **Independent evidence.** By 20 December 2026, at least six independent publishers had posted results for 1214: Artificial Analysis, Bug Hunt Bench, LiveBench 2.0, Vals AI, ARC Prize and MathArena. They are evidence about 1214, but on their own tasks and harnesses, not a replication of DeepSeek's tables; [appendix F](F-outside-evaluations.md) records them.
+1214 came with a model card, an announcement and a line in the changelog. None of them says how it was made.
+
+| Not public | What is known | What stands in | Chapter |
+|---|---|---|---|
+| How 1214 was trained | That training went on from October's weights, and how far they moved, as the files show | The [V4.1 report](https://arxiv.org/abs/2609.19969), which describes September's model | [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
+| What self-feedback means | One sentence in [October's announcement](https://api-docs.deepseek.com/news/news261017/) | Nothing | [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
+| What runs behind the name in the API | That it's 1214 | Nothing | [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
+
+## Values without a reason
+
+The files show these values, and the code shows what they do. DeepSeek doesn't say why it chose them, or what else it tried.
+
+| Value | Setting in `config.json` | Chapter |
+|---|---|---|
+| Entries of 512 numbers, with narrow middles of 1,280 and 1,024 | `head_dim`, `q_lora_rank`, `o_lora_rank` | [7](../chapters/07-smaller-entries.md#what-isnt-public) |
+| Queries without the step that brings each head's to a standard size, which V4 had |  | [7](../chapters/07-smaller-entries.md#what-isnt-public) |
+| A window of 128 tokens, 512 entries to read, and 32 heads for the choice | `sliding_window`, `index_topk`, `index_n_heads` | [8](../chapters/08-fewer-entries.md#what-isnt-public) |
+| Slower positions for the long-range entries | `compress_rope_theta` | [8](../chapters/08-fewer-entries.md#what-isnt-public) |
+| Half of the layers for reading, and a replay of one window |  | [9](../chapters/09-reading-with-half-the-network.md#what-isnt-public) |
+| A variant that DeepInfer can run and V4.1 doesn't use, with windows made from the encoder's output |  | [9](../chapters/09-reading-with-half-the-network.md#what-isnt-public) |
+| Four stores, and a pool of 2,048 blocks of 8 entries | `kv_source_layer_ids`, `candidate_topk_blocks`, `candidate_block_size` | [10](../chapters/10-fewer-layers-that-store.md#what-isnt-public) |
+| One scale for 32 × 32 numbers in FP8, where V4 had 128 × 128 | `weight_block_size` | [11](../chapters/11-fewer-bits.md#what-isnt-public) |
+| No Hadamard transform before the index keys are rounded, which V4 had |  | [11](../chapters/11-fewer-bits.md#what-isnt-public) |
+| 384 experts in a layer, 6 for each token, and one for all | `n_routed_experts`, `num_experts_per_tok`, `n_shared_experts` | [12](../chapters/12-experts.md#what-isnt-public) |
+| Results of the chosen experts times 1.5 | `routed_scaling_factor` | [12](../chapters/12-experts.md#what-isnt-public) |
+| Scores from Sqrt(Softplus), and no layers that route by token ID |  | [12](../chapters/12-experts.md#what-isnt-public) |
+| Four copies, 20 rounds of balancing, and output weights of up to 2 | `hc_mult`, `hc_sinkhorn_iters` | [13](../chapters/13-the-residual-stream.md#what-isnt-public) |
+| 10⁻²⁰ in RMSNorm, where V4 had 10⁻⁶ | `rms_norm_eps` | [13](../chapters/13-the-residual-stream.md#what-isnt-public) |
+| 16 million rows for each hash head, and runs of up to four tokens | `engram_vocab_size`, `engram_max_ngram_size` | [14](../chapters/14-engram.md#what-isnt-public) |
+| A signed square root in Engram's gate |  | [14](../chapters/14-engram.md#what-isnt-public) |
+| Pictures read row by row, with up to 1,024 positions | `max_image_tokens` | [15](../chapters/15-images.md#what-isnt-public) |
+| A space before the name of each tag |  | [22](../chapters/22-what-the-model-reads-and-writes.md#what-isnt-public) |
+| A drafter with 128 experts in a layer, 3 for each token | `dspark_n_routed_experts`, `dspark_num_experts_per_tok` | [28](../chapters/28-dspark-drafting-ahead.md#what-isnt-public) |
+
+An empty cell means that the choice is built into the code or the prompts, and has no setting of its own.
+
+## What looks like a gap, but isn't
+
+- **The settings.** All 87 are public. [Appendix A](A-config-field-guide.md) lists them.
+- **The design of 1214.** It's the same as September's. The files of all three versions can be compared, and only those that write prompts differ ([chapter 30](../chapters/30-what-changed-in-1214.md#compare-the-files-first)).
+- **What older reports hold.** V4.1's report builds on V4's, and V4's on V3's and V3.2's. A step that one of them leaves out is often explained in an earlier one.
+- **Tests by others.** Several outside testers have published results for 1214 ([appendix F](F-outside-evaluations.md)).
+
+## Sources
+
+Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../sources/references.bib).
+
+| Source | Used for | Key |
+|---|---|---|
+| [DeepSeek-V4.1 report](https://arxiv.org/abs/2609.19969) | What DeepSeek says about V4.1 | `deepseek2026v41` |
+| [Change Log](https://api-docs.deepseek.com/updates/) | The two kinds of GPU | `deepseek2026changelog` |
+| [DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real](https://api-docs.deepseek.com/news/news261017/) | Self-feedback | `deepseek2026news1017` |
+| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) | The parts of the service that aren't released | `deepseek2026deployqa` |
+| [DeepSeek-V3 report](https://arxiv.org/abs/2412.19437) | FP8 training, the step of the biases, formats, clipping and GPU hours | `deepseek2024v3` |
+| [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](https://arxiv.org/abs/2512.02556) | The training of an indexer | `deepseek2025v32` |
+| [DeepSeek LLM: Scaling Open-Source Language Models with Longtermism](https://arxiv.org/abs/2401.02954) | Curves for the batch size and the learning rate | `deepseek2024llm` |
+| [DeepSeek-V4-Flash-Base (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base) | The nearest public base model | `deepseek2026v4flashbase` |
+| [DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms](https://github.com/deepseek-ai/DeepSpec) | How DeepSeek trains drafters for smaller models | `deepseek2026deepspec` |
+| [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](https://arxiv.org/abs/2601.07372) | Tests of Engram | `cheng2026engram` |
+| [Hyper-Connections](https://arxiv.org/abs/2409.19606) | How the mixing of copies can start | `zhu2024hyper` |
+| [Sigmoid Loss for Language Image Pre-Training](https://arxiv.org/abs/2303.15343) | Settings for training a vision encoder | `zhai2023siglip` |
+| [The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale](https://arxiv.org/abs/2406.17557) | An open dataset | `penedo2024fineweb` |
+| [Olmo 3](https://arxiv.org/abs/2512.13961) | Open data, removing test questions, merging | `olmo2025olmo3` |
+| [GLM-5: from Vibe Coding to Agentic Engineering](https://arxiv.org/abs/2602.15763) | Tasks for agents, and splitting Muon by head | `zeng2026glm5` |
+| [AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning](https://arxiv.org/abs/2505.24298) | Limits on the age of samples | `fu2025areal` |
+| [Megatron-LM pull request #7224](https://github.com/NVIDIA/Megatron-LM/pull/7224) | An open version of V4.1's training code | `megatron2026v41` |
+| [DeepSeek V4.1 Flash (model database entry)](https://epoch.ai/models/deepseek-v4-1-flash) | An estimate of the arithmetic | `epoch2026v41` |
+| [SGLang and Miles Add Day-0 Support for DeepSeek-V4.1](https://www.lmsys.org/blog/2026-09-10-deepseek-v41) | A test of the replay, and timings | `lmsys2026v41` |
+| [DeepSeek-V4.1-Flash on vLLM: 5x Agentic Throughput Since Day 0](https://vllm.ai/blog/2026-10-07-deepseek-v41-flash) | Another test of the replay | `vllm2026v41` |
+| [Serving DeepSeek-V4.1-Flash at Scale: vLLM Matches DeepInfer and Scales to GB300 NVL72](https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep) | Timings in a large service | `vllm2026pd` |

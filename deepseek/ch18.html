@@ -44,7 +44,7 @@
 <h1>Optimisers</h1>
 <p class="chapter-facts">3 figures · 26 min read</p>
 </header>
-<p class="chapter-meta"><em>Part IV, Pre-training. First draft, 19 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="chapter-meta"><em>Part IV, Pre-training. First draft, 19 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede"><a href="ch17.html">Chapter 17</a> ended with the data packed into sequences. Training reads them a batch at a time. After each batch, backpropagation gives every weight a <strong>gradient</strong>: how fast the loss would rise if that weight grew a little. An <strong>optimiser</strong> turns the gradients into a change of the weights, once per batch, about 447,000 times in all. DeepSeek-V4.1-Flash uses three optimisers, each for the parameters it suits. This chapter explains each one, the two changes V4.1 made to V4's choices, and the settings.</p>
 <p><strong>New to this?</strong> Read from the top. <a href="ch02.html">Chapter 2</a> explains the loss, gradients and the simplest optimiser, gradient descent.</p>
 <p><strong>Already know how optimisers work?</strong> Start at <a href="#splitting-by-head">Splitting by head</a> and <a href="#balancing-the-largest-tables">Balancing the largest tables</a>, the two changes V4.1 made, or at <a href="#the-blueprint-page">the blueprint page</a>.</p>
@@ -76,7 +76,7 @@
 <p>Muon's authors chose (a, b, c) = (3.4445, −4.7750, 2.0315). The slope at 0 is 3.4445, so small values grow fast: 8 steps multiply a value near 0 by up to 19,816 (calculated). But these coefficients don't settle at 1. The polynomial sends 1 to 0.701 and peaks at 1.202, so values keep bouncing between about 0.7 and 1.2 (calculated). That is by design. The authors made the slope at 0 as large as they could, asking only that repeated steps end between 0.7 and 1.3, and found 5 steps enough (<a href="https://kellerjordan.github.io/posts/muon/">Jordan et al.</a>).</p>
 <p>V4 runs 10, in two stages: 8 with Jordan's coefficients, then 2 with (2, −1.5, 0.5) (<a href="https://arxiv.org/html/2606.19348v1#S2.SS4">V4 report, §2.4</a>). The second polynomial sends 1 to 1 with a slope of 0, so a value near 1 lands nearer still: 0.7 goes to 0.970 and then to 1.0004 (calculated). V4 calls this <strong>hybrid Newton-Schulz</strong>. Figure 18.2 follows six starting values through the 10 steps.</p>
 <figure class="fig" id="fig-18-2"><div class="fig-plate"><img src="figures/18-2-newton-schulz.svg" alt="Figure 18.2. Six singular values, starting at 1, 0.1, 0.01, 0.001, 0.0001 and 0.00001, followed through V4's 10 Newton-Schulz steps. In the first 8 steps, with coefficients 3.4445, −4.7750 and 2.0315, small values grow about 3.4 times a step until they near 1, then bounce between about 0.7 and 1.2. The last 2 steps, with 2, −1.5 and 0.5, bring five of them to within 0.3% of 1. The value that starts at 0.00001 ends at 0.69." width="760" height="440" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 18.2.</span> Eight fast steps bring singular values near 1, and two settling steps put them there.</figcaption></figure>
-<p>After the 10 steps, every singular value that started above about 2.32 × 10⁻⁵ ends within 1% of 1, and every one that started above 10⁻³ ends within 0.06% (calculated). After Jordan's 5 steps, those above 10⁻³ end anywhere from 0.47 to 1.20. Moonlight, a large model trained with Muon, found that 10 steps orthogonalise more exactly than 5 but don't train better (<a href="https://arxiv.org/html/2502.16982v1#S2.SS2">Liu et al., §2.2</a>). The V4 report gives each stage's purpose but no measurement of what the change gained.</p>
+<p>After the 10 steps, every singular value that started above 2.4 × 10⁻⁵ ends within 1% of 1, and every one that started above 10⁻³ ends within 0.06% (calculated). After Jordan's 5 steps, those above 10⁻³ end anywhere from 0.47 to 1.20. Moonlight, a large model trained with Muon, found that 10 steps orthogonalise more exactly than 5 but don't train better (<a href="https://arxiv.org/html/2502.16982v1#S2.SS2">Liu et al., §2.2</a>). The V4 report gives each stage's purpose but no measurement of what the change gained.</p>
 <p>Each step costs 4nm² + 2m³ operations for an n × m matrix, with m the smaller side (<a href="https://kellerjordan.github.io/posts/muon/">Jordan et al.</a>). For every matrix that V4.1-Flash updates with Muon, with the query matrix split by head, 10 steps come to 6.2 × 10¹⁶ operations per training step. That is 0.64% of the 9.7 × 10¹⁸ operations of a step's multiplications by weights, leaving out attention's own work (calculated). The experts take nearly all of it. Each expert sees only about 1.6 million of a step's 100.6 million tokens, so Muon's fixed work weighs more beside the expert's own.</p>
 <p>V4 found the iteration stable with multiplications in BF16. Because Muon needs each gradient matrix whole, it also complicates splitting the optimiser's work across GPUs (<a href="https://arxiv.org/html/2606.19348v1#S3.SS4.SSS1">V4 report, §3.4.1</a>, <a href="ch20.html">chapter 20</a>).</p>
 <h3 id="steps-the-size-of-adams">Steps the size of Adam's</h3>
@@ -90,7 +90,7 @@
 <p>The report says head-wise Muon did better than one update for each matrix, without numbers. GLM-5, which calls it Muon Split, reports some. With MLA, it raised 6 of 7 benchmarks, among them C-Eval from 59.7 to 62.1 and HumanEval from 33.5 to 36.7, and attention logits stayed stable without clipping (<a href="https://arxiv.org/html/2602.15763v2#S2.SS1">GLM-5, §2.1</a>). Kimi K3 splits its query, key and value matrices by head too (<a href="https://arxiv.org/html/2607.24653v2#S2.SS5">Kimi K3, §2.5</a>).</p>
 <p>The report splits query and key weights. V4.1-Flash has a single key head, so its key matrix <code>wkv</code>, of 512 × 5,120, is one head's already, and splitting changes nothing (calculated from the shapes). NVIDIA's open port of V4.1 to Megatron-LM leaves that matrix whole for this reason (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/deepseek_v4_hybrid_attention.py#L1175-L1183">code</a>). It also splits the indexer's 32 query heads (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/csa2.py#L912-L914">code</a>), and keeps the 8 groups of the output projection as one matrix (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/dsv4_batched_linear.py#L46-L52">code</a>). The report doesn't say what DeepSeek splits beyond the queries.</p>
 <h3 id="balancing-the-largest-tables">Balancing the largest tables</h3>
-<p>Three parameter groups are tables rather than layers. The token embedding and the output head each hold 129,280 rows of 5,120 numbers, and Engram's two tables about 384 million rows of 256 (<a href="ch14.html">chapter 14</a>). Each row belongs to one token or one n-gram, and each column is one feature. Together they hold 197.9 billion parameters, a quarter of the model (calculated). Adam would keep two numbers for each. The report names that memory, for Engram's new tables above all, as the reason for replacing it (<a href="https://arxiv.org/html/2609.19969v1#S2.SS5">V4.1 report, §2.5</a>).</p>
+<p>Three sets of weights are tables rather than layers. The token embedding and the output head each hold 129,280 rows of 5,120 numbers, and Engram's two tables about 384 million rows of 256 (<a href="ch14.html">chapter 14</a>). Each row belongs to one token or one n-gram, and each column is one feature. Together they hold 197.9 billion parameters, a quarter of the model (calculated). Adam would keep two numbers for each. The report names that memory, for Engram's new tables above all, as the reason for replacing it (<a href="https://arxiv.org/html/2609.19969v1#S2.SS5">V4.1 report, §2.5</a>).</p>
 <p>Sinkhorn balancing follows Muon's plan with a different middle. It keeps momentum and takes the Nesterov mix, then balances the result instead of orthogonalising it (<a href="https://arxiv.org/html/2609.19969v1#S2.SS5">V4.1 report, Algorithm 1</a>):</p>
 <ol>
 <li><strong>Mask.</strong> Measure each row's length, the square root of the sum of its squares, and set to zero every row whose length is at most 10⁻³ of the average.</li>
@@ -122,7 +122,7 @@
 <li><strong>Sinkhorn balancing</strong> takes the token embedding, the output head and Engram's tables.</li>
 <li><strong>AdamW</strong> takes normalisation weights, biases, scaling factors and the other small parameters that aren't matrices.</li>
 <li><strong>No optimiser</strong> trains the gates' biases. The load-balancing rule of <a href="ch12.html">chapter 12</a> adjusts them.</li>
-<li><strong>The vision encoder's blocks</strong> stay frozen until the learning rate starts to fall, then train with a smaller rate, by an optimiser that isn't named; its final normalisation weight and projector train throughout (<a href="ch15.html">chapter 15</a>). <strong>The drafter</strong> trains after pre-training (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">V4.1 report, §2.1</a>, <a href="ch28.html">chapter 28</a>).</li>
+<li><strong>The vision encoder</strong> stays frozen until the learning rate starts to fall, except its final RMSNorm, which trains from the start, like the projector. Then the whole encoder trains with a smaller rate, by an optimiser that isn't named (<a href="ch15.html">chapter 15</a>). <strong>The drafter</strong> trains after pre-training (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">V4.1 report, §2.1</a>, <a href="ch28.html">chapter 28</a>).</li>
 </ul>
 <p>Counted from the shard headers, Muon updates 550.6 billion parameters, 72.1% of the model, Sinkhorn balancing 197.9 billion, 25.9%, and AdamW only 602,224 (calculated, <a href="#what-each-optimiser-updates">the table below</a>). The <strong>optimiser state</strong>, the numbers kept from one step to the next, comes to 748.6 billion numbers. With Adam on the tables, the embedding and the head, it would be 946.5 billion. Muon's matrices and the normalisation weights take weight decay, while biases, scaling factors and the tables don't (<a href="https://arxiv.org/html/2609.19969v1#S2.SS5">V4.1 report, §2.5</a>).</p>
 <h3 id="the-learning-rate">The learning rate</h3>
@@ -290,7 +290,7 @@
 </tr>
 <tr>
 <td data-label="Value">Vision encoder</td>
-<td data-label="Reported">Blocks frozen until the learning rate falls, then a smaller rate; final norm and projector train throughout</td>
+<td data-label="Reported">Frozen until the learning rate falls, except its final RMSNorm, then a smaller rate</td>
 <td data-label="Where">V4.1 §2.5</td>
 </tr>
 </tbody>
@@ -362,7 +362,7 @@ work  = 10 × (4nm² + 2m³)                     Newton-Schulz on n × m, m ≤ 
 </tr>
 <tr>
 <td data-label="Optimiser">AdamW</td>
-<td data-label="What it updates">Normalisation weights, including the vision encoder's final norm, Engram's gate weights, attention sinks, mHC's fixed values and scales, the projector's biases and the image markers</td>
+<td data-label="What it updates">Normalisation weights (among them the vision encoder's final RMSNorm), Engram's gate weights, attention sinks, mHC's fixed values and scales, the projector's biases and the image markers</td>
 <td data-label="Parameters">602,224</td>
 <td data-label="Numbers kept for each">2</td>
 <td data-label="Weight decay">0.1, for normalisation weights</td>
@@ -376,7 +376,7 @@ work  = 10 × (4nm² + 2m³)                     Newton-Schulz on n × m, m ≤ 
 </tr>
 <tr>
 <td data-label="Optimiser">Not named</td>
-<td data-label="What it updates">The vision encoder's blocks, frozen until the learning rate falls</td>
+<td data-label="What it updates">The rest of the vision encoder, frozen until the learning rate falls</td>
 <td data-label="Parameters">411,841,536</td>
 <td data-label="Numbers kept for each">Not stated</td>
 <td data-label="Weight decay">Not stated</td>
@@ -397,7 +397,7 @@ work  = 10 × (4nm² + 2m³)                     Newton-Schulz on n × m, m ≤ 
 </tr>
 </tbody>
 </table></div>
-<p><em>Calculated from the shard headers of 1214, with the rules of V4.1 §2.5 and §4.2.2 and V4 §2.4. Three placements are readings of those rules rather than statements: mHC's mixing weights with Muon, and with AdamW the image markers and Engram's gate weights, which are stored as 4 × 5,120 but start at 1 and scale normalised vectors, as normalisation weights do (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L347-L360">code</a>). The vision encoder's final norm is trained with AdamW throughout, as V4.1 §2.5 says; its 1,024 weights add 1,024 parameters and 2,048 state numbers to the earlier reading. Under this map, the optimisers keep 748,568,683,232 numbers between steps. With Adam on the tables, the embedding and the head, they would keep 946,506,360,032.</em></p>
+<p><em>Calculated from the shard headers of 1214, with the rules of V4.1 §2.5 and §4.2.2 and V4 §2.4. Three placements are readings of those rules rather than statements: mHC's mixing weights with Muon, and with AdamW the image markers and Engram's gate weights, which are stored as 4 × 5,120 but start at 1 and scale normalised vectors, as normalisation weights do (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L347-L360">code</a>). The 1,024 weights of the vision encoder's final RMSNorm are with AdamW because they train from the start (§2.5). Under this map, the optimisers keep 748,568,683,232 numbers between steps. With Adam on the tables, the embedding and the head, they would keep 946,506,360,032.</em></p>
 <h3 id="changed-since-v4">Changed since V4</h3>
 <div class="table-wrap"><table>
 <thead>
@@ -431,7 +431,7 @@ work  = 10 × (4nm² + 2m³)                     Newton-Schulz on n × m, m ≤ 
 <tr>
 <td data-label="">Vision encoder</td>
 <td data-label="V4-Flash">No images</td>
-<td data-label="V4.1-Flash">Blocks frozen until the learning rate falls; final norm and projector train throughout</td>
+<td data-label="V4.1-Flash">Frozen until the learning rate falls, except its final RMSNorm, then a smaller rate</td>
 </tr>
 <tr>
 <td data-label="">Peak and final learning rate</td>
@@ -527,7 +527,7 @@ work  = 10 × (4nm² + 2m³)                     Newton-Schulz on n × m, m ≤ 
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -672,7 +672,7 @@ work  = 10 × (4nm² + 2m³)                     Newton-Schulz on n × m, m ≤ 
   <a class="pager-next" href="ch19.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 19 · Kernels</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

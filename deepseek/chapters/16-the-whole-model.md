@@ -1,6 +1,6 @@
 # 16. The whole model, counted
 
-*Part III, The rest of the network. First draft, 18 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part III, The rest of the network. First draft, 18 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 Chapters 7 to 15 took DeepSeek-V4.1-Flash-1214 apart, one piece at a time. This chapter puts it back together. It follows one token of a prompt and one token of an answer through the whole network, and reads the settings in `config.json` from the top. Then it counts every parameter in the 48 released weight files until the total matches the 763,205,315,794 that Hugging Face shows, and every byte until it matches the files. Last, it counts what a token costs: the parameters it uses, and the work of writing it with a long context behind it.
 

@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Chapter 27 · Keeping the cache for days — How DeepSeek Works</title>
-<meta name="description" content="An agent fixing a bug reads a repository, runs a test, reads the failure and tries again. Each step adds a little text and sends nearly all the earlier…">
+<meta name="description" content="An agent sends the same long prompt again and again, each time with a little more at the end. If the service has kept the KV cache of what it read before…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/ch27.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Chapter 27 · Keeping the cache for days — How DeepSeek Works">
-<meta property="og:description" content="An agent fixing a bug reads a repository, runs a test, reads the failure and tries again. Each step adds a little text and sends nearly all the earlier…">
+<meta property="og:description" content="An agent sends the same long prompt again and again, each time with a little more at the end. If the service has kept the KV cache of what it read before…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/ch27.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chapter 27 · Keeping the cache for days — How DeepSeek Works">
-<meta name="twitter:description" content="An agent fixing a bug reads a repository, runs a test, reads the failure and tries again. Each step adds a little text and sends nearly all the earlier…">
+<meta name="twitter:description" content="An agent sends the same long prompt again and again, each time with a little more at the end. If the service has kept the KV cache of what it read before…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="ch26.html">
@@ -42,209 +42,80 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 27</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-serving">Part VI · Serving</a></p>
 <h1>Keeping the cache for days</h1>
-<p class="chapter-facts">3 figures · 28 min read</p>
+<p class="chapter-facts">3 figures · 12 min read</p>
 </header>
-<p class="chapter-meta"><em>Part VI, Serving. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
-<p class="lede">An agent fixing a bug reads a repository, runs a test, reads the failure and tries again. Each step adds a little text and sends nearly all the earlier tokens again. A cache turns that repeated reading into a short append. This chapter follows what a service keeps after a request ends: what V4 stored, why its short windows took nearly half the space, and how DeepSeek-V4.1-Flash keeps global entries for 72 hours or more while windows live in host memory for minutes. It ends with what happens when a window is gone: SWA Bounded Replay, its cost, and the evidence that it barely changes answers.</p>
-<p><strong>New to this?</strong> Read from the top. It uses the sliding window from <a href="ch08.html">chapter 8</a>, the decoder replay from <a href="ch09.html">chapter 9</a>, and the request path from <a href="ch26.html">chapter 26</a>; each term is recalled where it first appears.</p>
-<p><strong>Already know prefix caching?</strong> Start at <a href="#the-blueprint-page">the blueprint page</a> for the tiers, counts and settings, or at <a href="#where-the-eight-comes-from">where the eight comes from</a> for the arithmetic. The first gives the tiers and settings; the second the arithmetic.</p>
+<p class="chapter-meta"><em>Part VI, Serving. First draft, 21 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
+<p class="lede">An agent sends the same long prompt again and again, each time with a little more at the end. If the service has kept the KV cache of what it read before, it only has to read what's new. This chapter shows where DeepSeek keeps those caches, for how long, and what V4.1 does when one part of them is gone.</p>
+<p><strong>New to this?</strong> Read <a href="ch08.html">chapter 8</a> for the two kinds of cache, the long-range entries and the windows, and <a href="ch26.html">chapter 26</a> for the path of a request.</p>
+<p><strong>Already know prefix caching?</strong> Skip to <a href="#what-v4-stored">What V4 stored</a>, then go to <a href="#the-blueprint-page">the blueprint page</a>.</p>
 <nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
 <section class="chapter-sec sec-problem" aria-labelledby="the-problem">
 <h2 id="the-problem">The problem</h2>
-<p>Suppose an agent's conversation has reached 180,000 tokens and its latest tool output adds 300 (illustrative numbers). <strong>Prefill</strong> reads the prompt and fills the attention cache; <strong>decode</strong> writes the answer. Without a stored cache, the next turn prefills 180,300 tokens. With a usable stored prefix, most of that reading is skipped, and the work falls to the new tokens plus a bounded replay. V4.1 serves that saving with a compressed global cache and a 128-token window in every layer.</p>
-<p>Two kinds of state do the remembering. <strong>Global KV</strong> is the compressed long-range store: main keys and values plus the keys that an indexer scores. Most layers share entries through Compressed Sparse Attention 2 (chapters <a href="ch08.html">8</a> and <a href="ch10.html">10</a>); the store spans the whole context. <strong>SWA KV</strong> is the local window: each of the 40 layers keeps keys and values for its last 128 tokens, in full, so a query reads its close neighbours without scoring the whole context (chapter 8). A <strong>prefix cache</strong> keeps either kind so a later request with the same opening tokens reuses it.</p>
-<p>The two kinds have different reuse patterns, and that is the whole problem. Global entries have a long tail: the same prefix can be wanted again after a tool call, after lunch or after a weekend. A window is tied to the moving end of the conversation. V4.1's report says SWA KV is reused only "within a narrow, minute-scale window inside an active session" and "becomes dead once the session ends or the next turn begins" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>). Yet in the V4 deployment SWA KV accounted for nearly half of the persistent cache. It was kept at just two positions, the end of the prompt and the end of the output. Windows saved for continuity were given the same days-long shelf as global state.</p>
-<p>Keeping the windows is expensive; dropping them is too. An exact rebuild at layer <em>l</em> needs a full window from layer <em>l</em> − 1, which needs one from <em>l</em> − 2, and so on down the stack. The report puts the exact span at L × n_win tokens; with L = 40 and n_win = 128 that is 5,120 (calculated). V4's report set that out as the price of its Zero SWA Caching option (<a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS2">V4 report, §3.5.2</a>); V4.1's report says the cost "proved prohibitive in production deployments" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>). V4.1 gives each kind of state the lifetime it earns: global KV stays on SSD for at least 72 hours; the encoder's SWA windows move to a host DRAM pool with a time to live (TTL) of minutes. When a window has expired, a bounded replay recomputes only the last 128 tokens and accepts an approximate result.</p>
-<p>Three problems follow, and the chapter takes them in turn.</p>
+<p>An agent works in turns. It asks for a command, the command runs, and the result is added to the conversation. Then the model reads the conversation and goes on. After a hundred turns, the prompt may hold 100,000 tokens, and nearly all of them were there in the turn before. In DeepSeek's records of agents, more than 95% of the tokens in a typical turn had been read already (<a href="https://arxiv.org/html/2602.21548v2#S2.SS2">Wu and others, §2.2</a>).</p>
+<p>Reading them again would cost half a second of two GPUs, at the speeds of <a href="ch26.html">chapter 26</a>, in every turn. Loading them costs almost nothing: 89 MB, if they were kept. But that raises new questions:</p>
 <ul>
-<li><strong>Two lifetimes in one cache.</strong> Global entries earn days on SSD; windows are useful for minutes. V4 governed both with LRU eviction and sized its SSD so both stayed over 72 hours under typical workloads.</li>
-<li><strong>The capacity bill for windows.</strong> SWA KV was nearly half of V4's persistent cache. Saving it at every possible hit boundary would cost more than ten times the global KV storage, by vLLM's estimate (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash#swa-bounded-replay">vLLM, §SWA bounded replay</a>). V4 stored only two checkpoint positions per request, and even those added up.</li>
-<li><strong>The bill for recomputing them.</strong> Exact recovery cascades through the layers: 40 × 128 = 5,120 token positions against bounded replay's 128. The shorter replay is cheap enough to run on a miss; it is not the exact window.</li>
+<li><strong>Where?</strong> GPU memory is far too small and too precious for conversations that are waiting.</li>
+<li><strong>For how long?</strong> A tool may take a second, and a user may come back after a weekend.</li>
+<li><strong>What exactly?</strong> V4.1 has two kinds of cache, and they behave in very different ways.</li>
 </ul>
 </section>
 <section class="chapter-sec sec-how" aria-labelledby="how-it-works">
 <h2 id="how-it-works">How it works</h2>
-<p>Figure 27.1 maps the three storage tiers of V4.1's cache and the lifetime each gives its contents. The sections below follow the same order: the two kinds of state, what V4 kept on disk, what V4.1 keeps instead, and the replay that makes the shorter lifetimes safe.</p>
-<figure class="fig" id="fig-27-1"><div class="fig-plate"><img src="figures/27-1-three-tiers.svg" alt="Figure 27.1. Three cards side by side show V4.1's cache tiers, with a log-scale lifetime chart beneath. Left, GPU HBM holds the live request: global KV at 890 bytes per token and SWA windows of 40 layers × 128 tokens × 528 bytes, 2.7 MB, until the request ends. Centre, host DRAM holds the first 20 layers' encoder SWA windows at 128-token boundaries: 20 × 134 × 528 bytes = 1,415,040 bytes per stored sequence, 10% of each machine's DRAM, one copy, remote hits pulled over a 400G VLAN, TTL minutes with no number given. Right, SSD on 3FS holds global block KV, main KV plus indexer K, readable by any prefill machine, for at least 72 hours; the Q&amp;A gives TTLs of 3 days for agent and 7 days for chatbot traffic, with GC reclaiming by LRU under a disk watermark. A note says V4 kept both kinds on SSD and both stayed over 72 hours in typical workloads, while V4.1 keeps only global KV there. The chart runs from 1 minute to 7 days: a dashed orange schematic band covers the minutes region only, a blue agent-traffic bar runs to 72 hours labelled at least 72 h, and a green chatbot bar runs to 7 days. HBM is not plotted because it lives for the request." width="760" height="496" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 27.1.</span> What V4.1 keeps in GPU memory, host memory and SSD, and for how long.</figcaption></figure>
-<h3 id="two-kinds-of-cache-two-lifetimes">Two kinds of cache, two lifetimes</h3>
-<p>A request's working cache lives in GPU HBM while it runs: the global KV for the prompt and a 128-token window in every layer. The 20 decoder windows exist only for that request's decode steps. The persistent cache is the copy written to slower storage so a later request can skip a shared prefix; the report says it is always on SSD or in host memory (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>, <a href="https://arxiv.org/html/2609.19969v1#S6">§6</a>). V4.1 splits that side by what state is worth.</p>
-<p>The case for keeping global KV rests on reuse after a gap. DualPath, a February 2026 serving paper, reports a coding-agent trace: mean 157 rounds, average context 32.7k tokens, mean append 429, a 98.7% KV cache hit rate (<a href="https://arxiv.org/html/2602.21548v1#S3">DualPath, §3</a>). That is DualPath's own trace, not a DeepSeek measurement; the 98.7% is the share of each prompt that repeats earlier context. A global entry that survives a night therefore has a use; a window from the same prefix usually does not.</p>
-<p>A window's value is local in time: it helps the next query in the same turn, then the conversation moves on. V4.1's report says encoder windows are kept for minutes in a host memory pool; the deployment Q&amp;A gives global block KV a TTL of 3 days for agent traffic (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">§3.2.1</a>; <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L187">deployment Q&amp;A</a>). The next two sections take the two kinds apart.</p>
-<h3 id="what-v4-kept-and-why-windows-took-nearly-half">What V4 kept, and why windows took nearly half</h3>
-<p>V4's report separates on-disk storage into compressed entries and SWA windows. The compressed CSA and HCA entries are all stored; a prefix hit reads them to the last complete compression block and recomputes the uncompressed tail (<a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS2">V4 report, §3.5.2</a>). For SWA, uncompressed and present in every layer, it lays out three strategies.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Strategy in V4's report</th>
-<th scope="col">What it stores</th>
-<th scope="col">On a hit</th>
-<th scope="col">Cost</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Strategy in V4&#x27;s report">Full SWA caching</td>
-<td data-label="What it stores">SWA KV for every token, in every layer</td>
-<td data-label="On a hit">Reads the stored entries for the last n_win tokens; no recomputation</td>
-<td data-label="Cost">Write-heavy and unbalanced; only a small part is read</td>
-</tr>
-<tr>
-<td data-label="Strategy in V4&#x27;s report">Periodic checkpointing</td>
-<td data-label="What it stores">The last n_win SWA entries every p tokens</td>
-<td data-label="On a hit">Loads the latest checkpoint; recomputes the tail</td>
-<td data-label="Cost">Trades storage against recomputation</td>
-</tr>
-<tr>
-<td data-label="Strategy in V4&#x27;s report">Zero SWA caching</td>
-<td data-label="What it stores">No SWA KV</td>
-<td data-label="On a hit">Recomputes the last n_win × L tokens exactly</td>
-<td data-label="Cost">Most computation; no SWA storage</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Reported in V4 §3.5.2. The report says storing every token's SWA KV would be about 8 times the volume of the compressed CSA and HCA entries.</em></p>
-<p>The report does not pick one for all deployments: it says the choice depends on the deployment (<a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS2">V4 report, §3.5.2</a>). V4.1's report then describes what the V4 deployment actually did. Global KV and SWA KV were managed independently under LRU eviction. Global KV was stored in its entirety, and a hit reused the whole prefix. SWA KV was cached at two positions, the end of the prompt and the end of the output, so that regeneration and multi-turn sessions could resume from that point. In that deployment, the report says, SWA KV "accounts for nearly half of the persistent KV cache capacity" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>).</p>
-<p>Nearly half is an observation about that deployed policy, not a derivation from the size of one window. The report gives no byte total, but it explains the pressure: the windows are uncompressed, in every layer, and the overhead is especially large in multi-turn conversations with short turns. Each short turn moves the window's end while adding few new global entries, which is this book's reading of why. vLLM's estimate of more than ten times global KV storage applies to saving windows at every possible hit boundary, a different policy (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash#swa-bounded-replay">vLLM, §SWA bounded replay</a>); the two numbers should not be subtracted from one another.</p>
-<p>Keeping the windows was expensive and poorly matched to their reuse. Dropping them was the other option. Zero SWA Caching would need a full forward pass over L × n_win tokens, and V4.1's report says that cost "proved prohibitive in production deployments" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">§3.2.1</a>). V4.1's task was narrow: keep global KV long, shorten the life of windows, and make a window miss cheap.</p>
-<h3 id="what-v41-keeps-and-for-how-long">What V4.1 keeps, and for how long</h3>
-<p>V4.1's report makes two changes. SWA KV leaves the persistent cache and goes to a distributed memory pool provisioned from 10% of host DRAM on each machine. The pool is far smaller in aggregate capacity, the report says, but its short TTL, "only minutes", recycles expired entries at once; this turnover serves the vast majority of concurrent active sessions. Global KV stays in the persistent cache with "a guaranteed lifetime of at least 72 hours" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>). The guarantee covers global KV only; no window is promised for days.</p>
-<p>The deployment Q&amp;A places the tiers. The global store is the paged block KV cache, "main KV + indexer K", on a dedicated 3FS cluster rather than in local host memory, so every prefill machine can hit any prefix (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L169">deployment Q&amp;A</a>). The 3FS file system provides roughly 100 PiB of SSD for the KV cache, with a TTL of 3 days for agent traffic and 7 days for chatbot traffic; a GC worker reclaims under LRU below a disk watermark (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L187">deployment Q&amp;A, TTL</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L115">GC</a>).</p>
-<p>The Q&amp;A also details the host tier. The SWA cache lives in local host memory, in a state cache separate from paged blocks; each sequence has one fixed-size slot. Only the first 20 layers' windows are stored. The rest of the slot is a dropped region for the decoder's own windows, recovered by prefill recomputation, and for compression boundary state (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L217">deployment Q&amp;A, SWA KV cache</a>). The stored size is 20 layers × 134 tokens × 528 bytes = 1,415,040 bytes per sequence (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L223">same section</a>).</p>
-<p>The Q&amp;A's store rule follows a 128-token grid. A window is stored only at multiples of 128. After prefill, the service reserves one token, rounds down to a multiple of 128, and stores nothing if a full 128-token unit is not left. During decode, the window is copied on device each time it crosses a 128-token boundary, and the final store takes the most recent completed copy, rounded down; it can overshoot by at most 5 tokens, absorbed by 6 extra ring-buffer positions (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L219">store rule</a>).</p>
-<p>The Q&amp;A fits the report's "distributed memory pool" to local host memory with one copy and remote fetch. An in-memory directory, partitioned by key across the Entrypoint machines, records which machine holds a window; a hit on a machine without it pulls the window over a 400G VLAN (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L231">cross-machine</a>). The report's 10% is the per-machine DRAM share; the Q&amp;A does not restate it, and neither source gives the exact TTL in minutes.</p>
-<p>The Q&amp;A's hit policy has two parts. The global block KV is queried first, giving a hit length L1 that is a multiple of 128 and no more than L − 134: 128 tokens of window plus 6 positions of speculative backtracking. If a stored SWA window exists in the range L1 − 128 to L1, the hit length is L1; otherwise it is L1 − 128, and the last 128 tokens are recomputed (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L245">hit policy</a>). So a cache hit is not one yes or no; the gap between a global hit and a window hit is what the next section handles.</p>
-<p>Tiering KV caches is not a V4.1 invention. Mooncake, a 2024 serving system built for Kimi, pooled CPU DRAM and SSD into a disaggregated KVCache with paged blocks, prefix hashes and LRU eviction (<a href="https://arxiv.org/html/2407.00079v1#S3">Mooncake, §3</a>). 3FS, DeepSeek's distributed file system, lists KVCache among its inference workloads (<a href="https://github.com/deepseek-ai/3FS/blob/e23f2af4a0c39a4270888737a35a7327a5e59a5d/README.md?plain=1#L17">3FS README</a>). V4.1's distinctive move is the lifetime split and the bounded replay that makes dropping windows affordable.</p>
-<h3 id="exact-rebuild-and-bounded-replay">Exact rebuild and bounded replay</h3>
-<p>The exact rebuild is the baseline. SWA dependencies accumulate with depth; restoring each of an L-layer model's L windows, each covering the last n_win tokens, takes the last L × n_win tokens. For V4.1's 40 layers, 40 × 128 = 5,120 token positions (calculated). The decoder's separate bound is (L/2) × n_win = 20 × 128 = 2,560 (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>); chapter 9 counts that cascade layer by layer.</p>
-<p><strong>SWA Bounded Replay</strong> breaks the cascade at a chosen point. It replays only the most recent n_win tokens and clips every window to the replay segment: for a replay starting at <em>s</em>, a query at <em>i</em> attends to keys in [max(<em>s</em>, <em>i</em> − <em>W</em> + 1), <em>i</em>], with <em>W</em> the window (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>). The first replayed token sees only itself, and only the last sees all 128. The state is approximate by construction.</p>
-<p>The encoder-side version runs when a prefix hits global KV but its stored encoder windows are missing. It replays the last 128 tokens of the cached prefix with the uncached suffix. Those tokens regenerate SWA only; cached global KV is reused without recomputation or overwriting, while the suffix builds both global KV and SWA. Because the replayed prefix is approximate, suffix states depend on the hit position and are "not mathematically identical across positions" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>). The report says evidence shows this "barely compromises response quality".</p>
-<p>The decoder-side version runs at every prefill. Decoder global KV is projected from the encoder's final hidden state, so global work can stop at the encoder; only the decoder's own SWA KV, needed by the first decode steps, forces more work. Rebuilding it exactly would run 20 decoder layers over the last 2,560 prompt tokens. Bounded replay instead runs those layers over the last 128 tokens under the same clipping, uses the encoder outputs as input, and gives the windows to decoding only. They never enter the prefix cache (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>). The report describes the effect as "nearly halving total prefill computation" and says the result is "not mathematically equivalent" to a full decoder pass.</p>
-<figure class="fig" id="fig-27-2"><div class="fig-plate"><img src="figures/27-2-replay-spans.svg" alt="Figure 27.2. Two stacked panels compare the replay span of an exact SWA rebuild and bounded replay. Each cell is one 128-token window, counted back from the right-hand boundary; bars are to scale in windows. Top, encoder: an exact rebuild is a grey bar of 40 windows, 40 × 128 = 5,120 tokens, with the most recent window orange; bounded replay is that orange window alone, 128 tokens. A dashed line marks the hit boundary, with the new suffix beyond. Bottom, decoder: the dashed line marks the end of the prompt and the new output beyond it; an exact rebuild is 20 windows, 20 × 128 = 2,560 tokens, while bounded replay is the last 128 tokens through the 20 decoder layers, for decoding only, never entering the prefix cache. Notes say encoder replay rebuilds SWA only, reusing cached global KV without recomputation or overwriting, and every window is clipped at the replay start. The legend identifies grey cells as earlier windows in the exact span, orange as tokens actually replayed, and the dashed line as the boundary. Formulas are reported in V4.1 §3.2.2; counts are calculated for L = 40 and n_win = 128. The diagram shows the span, not a layer-by-layer schedule." width="760" height="404" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 27.2.</span> The span an exact SWA rebuild replays, against the 128 tokens bounded replay uses.</figcaption></figure>
-<div class="table-wrap table-scroll" role="region" aria-label="Table 2" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Replay</th>
-<th scope="col">When it runs</th>
-<th scope="col">Tokens replayed</th>
-<th scope="col">What is rebuilt</th>
-<th scope="col">Cached afterwards</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Replay">Encoder SWA bounded replay</td>
-<td data-label="When it runs">A prefix hits global KV but misses its stored encoder windows</td>
-<td data-label="Tokens replayed">Last 128 tokens of the hit prefix, with the uncached suffix</td>
-<td data-label="What is rebuilt">SWA for the replayed prefix; suffix global KV and SWA</td>
-<td data-label="Cached afterwards">Not stated; cached global KV is left untouched</td>
-</tr>
-<tr>
-<td data-label="Replay">Decoder SWA bounded replay</td>
-<td data-label="When it runs">Every prefill</td>
-<td data-label="Tokens replayed">Last 128 tokens of the prompt through the 20 decoder layers</td>
-<td data-label="What is rebuilt">Decoder SWA for decoding</td>
-<td data-label="Cached afterwards">Never enters the prefix cache</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Reported in V4.1 §3.2.2; the first row's last cell records an absence, not a finding.</em></p>
-<p>Both are approximations. The encoder replay changes the global KV computed for the suffix; the decoder replay changes the last 128 hidden states and the windows built from them. Three things keep the error from being arbitrary: only local windows are clipped, with global KV and indexer keys reused; the effective reach of a stack of windows is smaller than the nominal 128 × 20 (PowerAttention, cited at <a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>, and set out in chapter 9); and the model is trained with the same cut. None of this bounds the error; the report gives none.</p>
-<p>Deployed bounds differ slightly from the report's 128. SGLang and vLLM both describe a 128-token replay (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41#4-swa-bounded-replay">LMSYS, §4</a>; <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash#swa-bounded-replay">vLLM, §SWA bounded replay</a>). DeepInfer's README gives <code>DEEPINFER_YOCO_PREFILL_KEEP_TOKENS=140</code> for its default V4.1 settings, covering the window plus the maximum backtracking length (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L25">README</a>); its code asserts the same inequality (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/worker/model_runner.py#L114-L120"><code>model_runner.py</code></a>). The Q&amp;A's hit bound uses 134 tokens, 128 plus 6 positions for speculative backtracking (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L245">hit policy</a>). The extra positions are headroom for withdrawn draft tokens; the window itself is 128 in every account. This chapter uses the report's 128.</p>
-<h3 id="training-with-the-replay-in-mind">Training with the replay in mind</h3>
-<p>The report's only statement about training for the approximation comes at the end of the decoder paragraph. It says that, for added safety, it additionally simulates "the same replay during post-training for train-aware adaptation" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>). The same replay, in that sentence, most naturally means the decoder bounded replay it has just described. Whether encoder replay is simulated too is not said.</p>
-<p>Training with full windows would show the model only exact local states; a model tested with clipped windows would be reading states it never saw. Simulating the cut during post-training makes training and service match, so the model learns to use the approximate window. This is the book's reading of "train-aware adaptation", not a mechanism the report spells out. <a href="ch24.html">Chapter 24</a> covers fine-tuning, reinforcement learning and on-policy distillation; the report does not say which stage included the simulation.</p>
-<p>No measurement is attached. The report gives no share of examples, hit positions, stage or cost, and does not compare checkpoints trained with and without replay. The outside posts evaluate released checkpoints and do not describe training with replay. The evidence for the adaptation is therefore DeepSeek's assertion and the outside tests.</p>
-<h3 id="a-session-across-days">A session across days</h3>
-<p>Figure 27.3 puts the tiers through a session with five visits. The times are illustrative; the mechanics come from the report and the Q&amp;A.</p>
-<figure class="fig" id="fig-27-3"><div class="fig-plate"><img src="figures/27-3-session-timeline.svg" alt="Figure 27.3. An illustrative five-visit agent session runs left to right, with times t = 0, t = 2 min, t = 25 min, t = 18 h and t = 90 h. Turn 1, a new prompt, runs full prefill, writes global KV to SSD and the first 20 SWA layers to the host pool, and runs decoder replay. Turn 2, at 2 minutes, hits global KV and the host SWA pool and reads only the new suffix; decoder replay still runs. Turn 3, at 25 minutes, hits global KV on SSD but misses the host window, so encoder replay rebuilds the last 128 tokens of the hit prefix and decoder replay runs. Next morning, global KV is still on SSD within 72 hours, but host windows are gone, so both 128-token replays run. On day 4, at 90 hours, the example is past the Q&amp;A's 3-day agent TTL; global KV may be reclaimed, and full prefill rebuilds both tiers. Below, a pale orange band shows host SWA alive at turn 2 and gone by turn 3; a blue band shows global KV on SSD through next morning, dashed past the agent TTL. Notes call the timings illustrative; the report gives no numeric host TTL and the example assumes expiry or another machine; decoder SWA is rebuilt every prefill and never cached." width="760" height="402" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 27.3.</span> An illustrative agent session: a global hit can outlive the window it needs.</figcaption></figure>
-<p>Visit 1 is a new prompt. Prefill reads it and fills HBM; the service writes the global block KV to SSD and the first 20 layers' windows to the host pool at 128-token boundaries. The decoder's windows are rebuilt by bounded replay, which runs at every prefill, and are not stored.</p>
-<p>Visit 2, two minutes later, is the easy case. Global KV hits on SSD and the host pool still has the encoder windows, locally or on another machine over the VLAN. Only the new suffix is read; the decoder's last-128 replay still runs.</p>
-<p>Visit 3, 25 minutes later, is the case the design is built for. Global KV still hits; the host window does not. This example assumes its minutes-scale TTL has expired, or that the request has moved to a machine without a copy. The hit is shortened by one 128-token block; encoder replay rebuilds the last 128 tokens of the hit prefix with the suffix, and decoder replay runs again. The answer proceeds with approximate windows instead of a full re-read.</p>
-<p>Visit 4 comes the next morning, 18 hours later. The global entry is inside the report's 72-hour floor and the Q&amp;A's 3-day agent TTL, so it still hits; the host window, with its minutes TTL, is gone, and both replays run. Visit 5 is on day 4, at 90 hours. That is past the agent TTL; the global entry may have been reclaimed, and the example assumes it has. The request pays a full prefill and writes new entries. Only the reported TTLs are real; the gaps are illustrative.</p>
-<h3 id="where-the-eight-comes-from">Where the eight comes from</h3>
-<p>The report states the persistent saving as a product of two factors under identical workloads. Removing SWA KV from the persistent cache "almost halves its size"; the global KV that remains is "further compressed to 1/4 of V4's footprint through architectural and precision optimizations" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>). Let α be SWA's share of V4's persistent footprint. V4's global share is then 1 − α, and V4.1's total is (1 − α) × 1/4. The report says α is nearly half; with α = 0.5, the product is 1/2 × 1/4 = 1/8 (calculated).</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Part of the persistent cache</th>
-<th scope="col">V4 share</th>
-<th scope="col">V4.1 share</th>
-<th scope="col">Working</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Part of the persistent cache">Global KV</td>
-<td data-label="V4 share">0.50</td>
-<td data-label="V4.1 share">0.125</td>
-<td data-label="Working">0.50 × 1/4</td>
-</tr>
-<tr>
-<td data-label="Part of the persistent cache">SWA KV</td>
-<td data-label="V4 share">0.50</td>
-<td data-label="V4.1 share">0</td>
-<td data-label="Working">Removed from the persistent cache</td>
-</tr>
-<tr>
-<td data-label="Part of the persistent cache"><strong>Total</strong></td>
-<td data-label="V4 share"><strong>1.00</strong></td>
-<td data-label="V4.1 share"><strong>0.125</strong></td>
-<td data-label="Working"><strong>≈ 1/8</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Calculated from the report's two factors with SWA's share set to 0.5, the midpoint of "nearly half". The shares are approximate; the report gives no measured value for α.</em></p>
-<p>Because "nearly half" is not a number, the 1/8 is a reconstruction rather than an identity. If SWA were 48% of V4's persistent cache, the remaining global share would be 0.52 and 0.52 × 0.25 = 0.13, about 1/7.7; at 52%, 0.48 × 0.25 = 0.12, about 1/8.3 (calculated). The report's "roughly 1/8" fits. It attaches the ratio to identical workloads, so this is a comparison, not a constant for all traffic.</p>
-<p>The two quarter-sized figures in the report should not be run together. The 890 bytes per token is the global KV cache footprint of V4.1-Flash, "always in HBM", about 1/4 of V4-Flash's corresponding global footprint (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>, <a href="https://arxiv.org/html/2609.19969v1#S6">§6</a>). It shares the global compression behind the 1/4 factor, but is an HBM rate, not a persistent-store rate. The report gives no bytes-per-token figure for the SSD cache. Multiplying 890 bytes by the 1,048,576-token maximum in the 1214 configuration gives 933,232,640 bytes, about 933 MB (calculated), for the global HBM cache of a full-length context (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L43"><code>config.json</code></a>); it says nothing about SSD.</p>
-<h3 id="what-the-outside-tests-found">What the outside tests found</h3>
-<p>DeepSeek's evidence for the approximation is qualitative. The encoder section says its experimental evidence confirms the replay "barely compromises response quality"; the decoder section says the impact is "negligible" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>). No metric, benchmark, sample size or worst case is published. The limitations section adds that approximate state reconstruction "may still cause capability degradation in untested boundary cases", with particular attention to "SWA state reconstruction at cache-resumption boundaries" (<a href="https://arxiv.org/html/2609.19969v1#S6">§6</a>).</p>
-<p>The SGLang team, on the LMSYS blog, implemented both sides. Its encoder path keeps the prefix cache to compressed KV and indexer keys and recomputes the cached prefix's final 128 tokens on a hit; its decoder path runs layers 0 to 20 over all tokens and layers 21 to 39 over at most the last 128. Both are opt-in. Encoder replay excludes speculative decoding; decoder tail-only computation does not support input log-probabilities or full prompt hidden-state capture (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41#4-swa-bounded-replay">LMSYS, §4</a>).</p>
-<p>For quality, SGLang reports a paired AIME 2026 evaluation on four GB300 GPUs: 453 correct samples out of 480 with replay off, and the same 453 of 480 with it on (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41#43-correctness-boundaries-and-results">LMSYS, §4.3</a>). This is a decoder-side comparison. It counts correct samples, not identical answers, and no paired encoder-side accuracy result is given.</p>
-<p>The vLLM team implemented both sides as well. On an encoder-side hit of length H it reruns tokens [H − 128, H), clipping at s = H − 128 and caching only global KV. The feature is on by default. For accuracy it reports benchmarks "including GSM8K and GPQA" with "no meaningful accuracy difference (gaps within about 1.5 standard errors)" (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash#accuracy-and-performance-results">vLLM, §Accuracy and performance results</a>). It gives no scores, sample sizes or standard errors; with CUDA graphs it sees a 30% to 40% cut in prefill computation, while without them launch overhead can make replay slower on short prompts (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash#swa-bounded-replay">vLLM, §SWA bounded replay</a>).</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Team</th>
-<th scope="col">Engine and setup</th>
-<th scope="col">Comparison</th>
-<th scope="col">Reported</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Team">SGLang team</td>
-<td data-label="Engine and setup">SGLang, 4× GB300; decoder-side replay</td>
-<td data-label="Comparison">AIME 2026, replay off against on</td>
-<td data-label="Reported">453 of 480 correct each; same pass@1</td>
-</tr>
-<tr>
-<td data-label="Team">vLLM team</td>
-<td data-label="Engine and setup">vLLM, GB200, single request, prefix caching off</td>
-<td data-label="Comparison">Prefill time with replay off, on eagerly, and on with CUDA graphs</td>
-<td data-label="Reported">With graphs 30% to 40% less prefill computation; without, up to 12% slower at 1K on DEP2</td>
-</tr>
-<tr>
-<td data-label="Team">vLLM team</td>
-<td data-label="Engine and setup">vLLM; benchmarks including GSM8K and GPQA</td>
-<td data-label="Comparison">Accuracy, replay off against on</td>
-<td data-label="Reported">No meaningful difference; gaps within about 1.5 standard errors</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Reported in LMSYS §4.3 and vLLM's "SWA bounded replay" and "Accuracy and performance results". The 453/480 comparison is decoder-side; neither post reports a paired encoder-side accuracy test.</em></p>
-<p>Three limits apply. The teams test their own implementations on their own hardware, not DeepSeek's service, and the engines cut the layers differently. The AIME comparison is decoder-side, and vLLM does not say which switches were on for its accuracy tests. Both leave small differences open: vLLM reports gaps within about 1.5 standard errors and publishes no scores or sample sizes. The tests support the report's qualitative claim; they do not make it a measured error rate.</p>
+<p>The first subsection explains how any service finds a stored beginning. The rest follows DeepSeek from V4 to V4.1: what it stored, what that cost, and how the two kinds of cache came to be kept in different places.</p>
+<h3 id="finding-a-stored-beginning">Finding a stored beginning</h3>
+<p>A key and a value depend on everything that came before them. So a stored cache is useful only if the new prompt begins with exactly the same tokens. That's why it's called a <strong>prefix cache</strong>.</p>
+<p>To find such a beginning quickly, the service cuts each prompt into pages of 128 tokens and gives each page a name. The name is calculated from the page's tokens and from the name of the page before it (<a href="https://arxiv.org/html/2407.00079v5#S3">Mooncake, §3</a>). Two prompts share a page's name only if they agree up to its end. So the service compares names, page by page, until one is missing. DeepSeek's service does this as soon as a request comes in (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L191">deployment Q&amp;A</a>).</p>
+<p>This has practical consequences:</p>
+<ul>
+<li><strong>One changed token near the start makes everything after it useless.</strong> An app that puts the current time at the top of its instructions never finds a stored cache.</li>
+<li><strong>Dropped thinking has to be paid for.</strong> Without tools, an app leaves out the model's earlier thinking (<a href="ch22.html">chapter 22</a>). The new prompt then differs from the stored one at that point, and the last answer is read again.</li>
+<li><strong>A cache belongs to one version of the model.</strong> New parameters give other keys and values. DeepSeek also keeps the caches of different groups of users apart (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L199">deployment Q&amp;A</a>).</li>
+</ul>
+<h3 id="what-v4-stored">What V4 stored</h3>
+<p>DeepSeek kept caches on SSDs, the storage of ordinary computers, long before V4. SSDs are slower than memory, but they hold far more and cost much less. On one day in February 2025, 56% of the tokens sent to V3 and R1 were found there (<a href="https://github.com/deepseek-ai/open-infra-index/blob/3122a25220273cb0806f591e52c4171bd869d8ad/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">DeepSeek's overview</a>). For V4, two things were stored (<a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS2">V4 report, §3.5.2</a>):</p>
+<ul>
+<li><strong>The long-range entries</strong>, all of them. V4-Flash needs 3,514 bytes for each token.</li>
+<li><strong>The windows</strong>, but only at some places. A window holds the last 128 tokens before one place in the text, and it's needed only there. In service, V4's windows were saved at two places in each turn: the end of the prompt and the end of the answer (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>).</li>
+</ul>
+<p>One saved place looks small, 3.2 MB for V4-Flash's 43 layers. But every turn adds two of them, however short it is. Figure 27.1 shows what that means. In a turn of 2,000 tokens, the windows take nearly half of the space.</p>
+<figure class="fig" id="fig-27-1"><div class="fig-plate"><img src="figures/27-1-stored-per-turn.svg" alt="Figure 27.1. A bar chart with three pairs of bars, for turns that add 500, 2,000 and 10,000 tokens. The upper bar of each pair is V4-Flash and the lower one V4.1-Flash. V4-Flash's bars have a blue part for the long-range entries, which grows with the turn, and an orange part for the windows at two places, which is always 6.4 MB. The totals are 8.2, 13.5 and 41.6 MB. In the turn of 500 tokens nearly everything is windows, and in the turn of 2,000 tokens nearly half. V4.1-Flash stores no windows on SSDs, so its bars are only blue and much shorter: 0.4, 1.8 and 8.9 MB." width="760" height="288" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 27.1.</span> What one turn adds to the SSDs. Calculated from the size of the entries.</figcaption></figure>
+<p>The windows are also hardly ever used. The long-range entries of a popular beginning are read again for days. The windows of one place help only the turn that follows. After that, or when the user leaves, they're dead weight. V4's service kept them for 72 hours all the same.</p>
+<h3 id="two-caches-two-lifetimes">Two caches, two lifetimes</h3>
+<p>V4.1 gives each kind the place that suits it (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>). Figure 27.2 shows the three places where caches are kept.</p>
+<figure class="fig" id="fig-27-2"><div class="fig-plate"><img src="figures/27-2-three-places.svg" alt="Figure 27.2. A diagram with three grey rows, for GPU memory, ordinary memory and SSDs, and two columns, for the long-range entries in blue and the windows in orange. The example is a session of 100,000 tokens. In GPU memory are 89 MB of long-range entries and the windows of all 40 layers, 2.8 MB, but only while the answer is written. In ordinary memory, where every machine gives 10%, are the windows of the first 20 layers, 1.4 MB for each place, for minutes. On SSDs, about 100 PiB in 3FS, are the 89 MB of long-range entries in pages of 128 tokens, 3 days for agents and 7 days for chats. Arrows marked save and load join the GPU memory with the SSDs for the entries, and with ordinary memory for the windows." width="760" height="362" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 27.2.</span> What is kept where, and for how long.</figcaption></figure>
+<p><strong>The long-range entries stay on SSDs</strong>, for at least 72 hours. They're now a quarter of V4's size, 890 bytes per token.</p>
+<p><strong>The windows move to ordinary memory</strong>, and stay for minutes. Every machine gives 10% of its memory for this. That's little space, but when a place is freed after minutes, the next session can use it. DeepSeek finds this enough for nearly all sessions in progress. Only the first 20 layers' windows are kept, 1.4 MB for each place, because the others are made anew for every prompt (<a href="ch09.html#where-the-replay-fits">chapter 9</a>).</p>
+<p>Together, the two changes cut the space on SSDs to an eighth: half as much without the windows, and a quarter of that with the smaller entries.</p>
+<h3 id="when-the-windows-are-gone">When the windows are gone</h3>
+<p>Someone answers after two hours. The long-range entries are still there, but the windows are not. Without them, the new tokens can't be read, because each layer looks at its last 128 tokens in full detail.</p>
+<p>They can be rebuilt exactly, but that's costly. A layer's window depends on the window of the layer below, and that one on the next. So each layer needs 128 tokens more than the one above it. The report counts all layers: 40 × 128 = 5,120 tokens to read again. For the first 20 layers alone, it's still 2,560.</p>
+<p>V4.1 reads only the last 128 tokens again, in all 20 layers. Each window is cut off where this stretch begins. The report calls it <strong>Encoder SWA Bounded Replay</strong> (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>). It's the same shortcut that <a href="ch09.html#bounded-replay">chapter 9</a> uses for the upper half of the network. During the replay, only the windows are made. The long-range entries of those 128 tokens are taken from the store as they are.</p>
+<p>Figure 27.3 shows one message, sent after three different pauses. When the windows are gone, the replay adds 128 tokens to the 512 new ones. When everything is gone, all 102,912 have to be read.</p>
+<figure class="fig" id="fig-27-3"><div class="fig-plate"><img src="figures/27-3-after-a-pause.svg" alt="Figure 27.3. Three strips stand for the same prompt: 102,400 tokens that were stored, and a new message of 512 tokens. After 2 minutes, entries and windows are still there. The 102,400 are loaded, drawn in light blue, and only the 512 new ones are read, in orange. After 2 hours, the windows are gone. The 102,400 are still loaded, but the last 128 of them are read again for their windows, so 640 tokens are read. After 10 days, everything is gone, and the whole strip is orange: all 102,912 tokens have to be read." width="760" height="308" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 27.3.</span> The same message after a short, a longer and a very long pause. Calculated.</figcaption></figure>
+<p>So a missing window is no longer a disaster, only a small delay. That's what allows DeepSeek to throw the windows away so soon.</p>
+<h3 id="what-the-shortcut-changes">What the shortcut changes</h3>
+<p>The rebuilt windows are not quite the original ones. The first tokens of the stretch miss neighbours that they had before. The new tokens are then read with these windows, and their own entries come out slightly different too. Those entries are stored, and used for days.</p>
+<p>So the same conversation can lead to slightly different numbers, depending on where a pause fell. The report says so openly (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>). It adds that the replay "barely compromises response quality". It gives no measurements, but others have made some. In LMSYS's test on a maths contest, V4.1-Flash got 453 of 480 answers right with the replay and without it (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>). vLLM's team found no meaningful difference on two other tests (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>).</p>
+<h3 id="the-store-on-ssds">The store on SSDs</h3>
+<p>Behind the long-range store is <strong>3FS</strong>, a file system that DeepSeek wrote and published (<a href="https://github.com/deepseek-ai/3FS">3FS</a>). It joins the SSDs of many machines into one large store, which every GPU machine can reach over the network. For the caches, it provides about 100 PiB (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L187">deployment Q&amp;A</a>). In V4.1's layout, that's room for 127 trillion tokens (calculated).</p>
+<p><strong>Any machine can serve any conversation.</strong> Many services keep a session's cache on one machine, and must send its next request there. In DeepSeek's service, the cache is in the common store, so each request goes wherever there's room (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L175">deployment Q&amp;A</a>).</p>
+<p><strong>A broken machine loses nothing.</strong> Each piece of data is cut into 10 parts, and 2 more are calculated from them. The 12 parts go to 12 machines. Any 10 are enough to restore the piece, so 2 machines may fail. A reader asks 11 machines, and uses the first 10 parts that arrive (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L111-L113">deployment Q&amp;A</a>).</p>
+<p><strong>Old caches make room for new ones.</strong> What hasn't been read for the longest time is deleted first. Agents' caches last about 3 days, long enough to survive a weekend. Caches of chats last 7 days, because some are read again and again over a long time. With only 3 days for chats, the share of tokens found would fall by 0.5 to 1% (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L187">deployment Q&amp;A</a>).</p>
+<h3 id="back-in-time-for-the-answer">Back in time for the answer</h3>
+<p>A stored cache helps only if it arrives quickly. DeepSeek's service loads it while the request is still waiting for its turn. It goes from the store into ordinary memory, and then into GPU memory. That last step can overlap with the calculation, layer by layer (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L191">deployment Q&amp;A</a>).</p>
+<p>With agents, loading can become the narrowest point of the whole service. The machines that read prompts need all the stored caches, while the machines that write hardly use their own link to the store. In <strong>DualPath</strong>, DeepSeek and two universities used both links. Writing machines load caches too, and pass them on over the fast network between the GPUs. With older models, whose caches are larger, that nearly doubled the number of agents a service could run (<a href="https://arxiv.org/html/2602.21548v2#S1">DualPath, §1</a>). Whether V4.1's service does this isn't said.</p>
 </section>
 <section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
 <h2 id="the-blueprint-page">The blueprint page</h2>
-<p>This page covers the three cache tiers V4.1 uses, the two bounded replays and their counts, the settings DeepInfer exposes, and what changed from V4. The model has a released <code>config.json</code>; service settings come from the V4.1 report and the deployment Q&amp;A, and the DeepInfer switches from its README and code.</p>
 <p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
 <h3 id="settings">Settings</h3>
+<p>These are in the model's <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json">own settings</a>:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th scope="col">Setting</th>
 <th scope="col">Value</th>
-<th scope="col">What it controls</th>
+<th scope="col">What it does</th>
 <th scope="col">Status</th>
 </tr>
 </thead>
@@ -252,162 +123,139 @@
 <tr>
 <td data-label="Setting"><code>sliding_window</code></td>
 <td data-label="Value">128</td>
-<td data-label="What it controls">Per-layer SWA window, n_win</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="What it does">Length of a window, and of the replay</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
 <td data-label="Setting"><code>num_hidden_layers</code></td>
-<td data-label="Value">40: 20 encoder and 20 decoder</td>
-<td data-label="What it controls">L, and how many windows a full rebuild crosses</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="Value">40</td>
+<td data-label="What it does">Layers, of which the first 20 have windows worth keeping</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting">Host pool provision</td>
-<td data-label="Value">10% of each machine's host DRAM</td>
-<td data-label="What it controls">Capacity of the window tier</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting">Host SWA TTL</td>
-<td data-label="Value">Minutes; no number given</td>
-<td data-label="What it controls">Lifetime of a stored window</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting">Global KV retention</td>
-<td data-label="Value">At least 72 hours; TTL 3 days agent, 7 days chatbot</td>
-<td data-label="What it controls">Lifetime of the global block KV</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting"><code>DEEPINFER_YOCO_PREFILL_TRUNCATION_MODE</code></td>
-<td data-label="Value"><code>compact</code></td>
-<td data-label="What it controls">Turns on decoder bounded replay</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
-</tr>
-<tr>
-<td data-label="Setting"><code>DEEPINFER_YOCO_PREFILL_KEEP_TOKENS</code></td>
-<td data-label="Value">140</td>
-<td data-label="What it controls">Retained suffix in DeepInfer's default V4.1 setting</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="Setting"><code>kv_source_layer_ids</code></td>
+<td data-label="Value">[2, 8, 14, 20]</td>
+<td data-label="What it does">Layers that make the long-range entries</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Code: <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L27"><code>config.json</code></a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L59"><code>config.json</code></a>. Report: V4.1 §3.2.1, §3.2.2, §4.2.1; deployment Q&amp;A, "KV cache storage". DeepInfer switches: <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L25">README</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/worker/model_runner.py#L114-L120"><code>model_runner.py</code></a>. The window is 128; 134 and 140 add backtracking room.</em></p>
 <h3 id="values-deepseek-reports">Values DeepSeek reports</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
+<th scope="col">What</th>
 <th scope="col">Value</th>
-<th scope="col">Reported</th>
 <th scope="col">Where</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Value">Global KV in HBM, per token</td>
-<td data-label="Reported">890 bytes; about 1/4 of V4-Flash's global footprint</td>
-<td data-label="Where">V4.1 §1, §6</td>
-</tr>
-<tr>
-<td data-label="Value">Persistent KV cache footprint, same workload</td>
-<td data-label="Reported">About 1/8 of V4-Flash</td>
+<td data-label="What">Long-range entries</td>
+<td data-label="Value">On SSDs, for at least 72 hours</td>
 <td data-label="Where">V4.1 §3.2.1</td>
 </tr>
 <tr>
-<td data-label="Value">SWA share of V4's persistent cache</td>
-<td data-label="Reported">Nearly half</td>
+<td data-label="What">Windows</td>
+<td data-label="Value">In 10% of each machine's memory, for minutes</td>
 <td data-label="Where">V4.1 §3.2.1</td>
 </tr>
 <tr>
-<td data-label="Value">V4.1 global KV retention</td>
-<td data-label="Reported">Guaranteed at least 72 hours</td>
+<td data-label="What">Space on SSDs</td>
+<td data-label="Value">An eighth of V4's</td>
 <td data-label="Where">V4.1 §3.2.1</td>
 </tr>
 <tr>
-<td data-label="Value">3FS SSD capacity for the KV cache</td>
-<td data-label="Reported">Roughly 100 PiB</td>
-<td data-label="Where">Q&amp;A, block KV cache</td>
+<td data-label="What">Replay when the windows are gone</td>
+<td data-label="Value">128 tokens</td>
+<td data-label="Where">V4.1 §3.2.2</td>
 </tr>
 <tr>
-<td data-label="Value">3FS TTL, agent and chatbot</td>
-<td data-label="Reported">3 days; 7 days</td>
-<td data-label="Where">Q&amp;A, block KV cache</td>
+<td data-label="What">Lifetime on SSDs</td>
+<td data-label="Value">3 days for agents, 7 for chats</td>
+<td data-label="Where">Q&amp;A, KV cache storage</td>
 </tr>
 <tr>
-<td data-label="Value">Stored SWA record</td>
-<td data-label="Reported">20 layers × 134 tokens × 528 B = 1,415,040 B per sequence</td>
-<td data-label="Where">Q&amp;A, SWA KV cache</td>
+<td data-label="What">Size of the store</td>
+<td data-label="Value">About 100 PiB</td>
+<td data-label="Where">Q&amp;A, KV cache storage</td>
 </tr>
 <tr>
-<td data-label="Value">Longest prefix hit under truncation</td>
-<td data-label="Reported">L − 134</td>
-<td data-label="Where">Q&amp;A, KV cache hits</td>
+<td data-label="What">Windows of one place</td>
+<td data-label="Value">20 layers × 134 tokens × 528 bytes = 1,415,040 bytes</td>
+<td data-label="Where">Q&amp;A, KV cache storage</td>
 </tr>
 <tr>
-<td data-label="Value">Recommended KV-store server</td>
-<td data-label="Reported">20 × 30.73 TB SSDs; at least 40 GB/s read and 5 GB/s write; capacity for 24 hours</td>
-<td data-label="Where">Q&amp;A, cluster and storage</td>
+<td data-label="What">Places where windows are saved</td>
+<td data-label="Value">The end of the prompt and of the answer, rounded down to 128 tokens</td>
+<td data-label="Where">Q&amp;A, KV cache storage</td>
+</tr>
+<tr>
+<td data-label="What">Protection against failures</td>
+<td data-label="Value">10 parts and 2 extra ones</td>
+<td data-label="Where">Q&amp;A, Cluster &amp; storage</td>
+</tr>
+<tr>
+<td data-label="What">A storage machine</td>
+<td data-label="Value">20 SSDs of 30.73 TB, reading at 40 GB/s or more and writing at 5 GB/s or more</td>
+<td data-label="Where">Q&amp;A, Cluster &amp; storage</td>
+</tr>
+<tr>
+<td data-label="What">Space for each GPU</td>
+<td data-label="Value">About 14.4 TB</td>
+<td data-label="Where">Q&amp;A, Cluster &amp; storage</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Reported in the locations named. Only the first four rows are from the V4.1 report; the rest are the Q&amp;A's description or recommendation. The 24-hour recommended capacity and the 3-day and 7-day TTLs sit in the same Q&amp;A and are not reconciled.</em></p>
+<p><em>Q&amp;A</em> stands for the <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1">deployment Q&amp;A</a>, followed by the heading to look under.</p>
 <h3 id="order-of-steps">Order of steps</h3>
-<p class="status-note"><span class="status-cap">Status:</span> reported, from V4.1 §3.2.1, §3.2.2 and the deployment Q&amp;A. Steps 3 to 5 use the Q&amp;A's store and hit rules; replay counts and layers are in the report. No store code is in the released DeepInfer tree.</p>
+<p>For a prompt of L tokens:</p>
 <ol>
-<li><strong>Prefill and replay.</strong> Read the new tokens with the encoder. At every prefill, run the last 128 tokens through the 20 decoder layers under clipped windows for decoding.</li>
-<li><strong>Write global KV.</strong> Store the global block KV, main KV and indexer K, in the 3FS cluster; decode's new global KV is written too.</li>
-<li><strong>Write encoder SWA at a 128 boundary.</strong> Store the first 20 layers' windows at a multiple of 128 tokens: after prefill reserve one token and round down; during decode copy the window at each boundary and take the last completed copy.</li>
-<li><strong>Match a later prefix.</strong> Find the global block hit L1, a multiple of 128 and at most L − 134. If a stored SWA window exists for L1, keep hit length L1; otherwise use L1 − 128.</li>
-<li><strong>Recover a window miss.</strong> If global KV hits but encoder windows miss, replay the last 128 tokens of the cached prefix with the new suffix, reusing cached global KV without recomputation or overwriting. If global KV misses, prefill from the longest shared prefix.</li>
-<li><strong>Keep the decoder out of the cache.</strong> Decoder SWA is never cached; it is rebuilt at every prefill.</li>
-<li><strong>Reclaim.</strong> Let host windows expire after minutes and recycle them; let 3FS GC reclaim global entries under LRU at a disk watermark, with the agent and chatbot TTLs.</li>
+<li><strong>Name</strong> its pages, one after the other, each from its tokens and the name before it.</li>
+<li><strong>Compare</strong> the names with the stored ones. Call the end of the last match P. It's a multiple of 128, and at most L − 134.</li>
+<li><strong>Look for windows</strong> saved at P or up to 128 tokens before it. A directory tells which machine has them.</li>
+<li><strong>Load</strong> the long-range entries of all matching pages, and the windows if there are any.</li>
+<li><strong>Without windows</strong>, start at P − 128. Read those 128 tokens for their windows only, and don't overwrite their entries.</li>
+<li><strong>Read</strong> the tokens from P to L as usual.</li>
+<li><strong>Save</strong> the new long-range entries on SSDs. Save the first 20 layers' windows in memory at the end of the prompt.</li>
+<li><strong>Write</strong> the answer. Save its entries, and its windows at the last multiple of 128.</li>
 </ol>
-<p>The same counts as formulas, where <em>P</em> is the persistent footprint under one workload, <em>α</em> is SWA's share of V4's persistent cache, <em>L</em> = 40, <em>n</em>_win = 128, <em>s</em> is the first replayed position and <em>i</em> is a query position:</p>
-<pre><code class="language-text">Global KV in HBM               890 B per token; about 1/4 of V4-Flash's global KV
-Persistent footprint           P(V4.1) ≈ (1 − α) · P(V4) · 1/4,  α ≈ 0.5
-Persistent ratio               ≈ (1/2) × (1/4) = 1/8
-Encoder exact replay span      L × n_win = 40 × 128 = 5,120 tokens
-Encoder bounded replay span    n_win = 128 tokens
-Decoder exact replay span      (L/2) × n_win = 20 × 128 = 2,560 tokens
-Decoder bounded replay span    n_win = 128 tokens
-Clipped window                 query i reads max(s, i − n_win + 1) to i
-Stored encoder SWA record      20 × 134 × 528 B = 1,415,040 B per sequence
-Decoder SWA in prefix cache    none; rebuilt at every prefill
+<h3 id="formulas">Formulas</h3>
+<pre><code class="language-text">name of page k         = hash(name of page k − 1, tokens of page k)
+P                      = 128 × min(matching pages, floor((L − 134) / 128))
+tokens read, a hit     = L − P
+tokens read, no window = L − P + 128
+SSD space of a session = 890 × tokens                          bytes
+one place of windows   = 20 × 134 × 528                        bytes
 </code></pre>
-<p>The first line is the HBM global figure, not an input to the 1/8. The replay lines count token positions, the report's unit: a straight replay of that span through the relevant layers. The Q&amp;A writes the clipped range with 127.</p>
-<h3 id="what-the-cache-holds">What the cache holds</h3>
+<h3 id="what-the-engines-keep">What the engines keep</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Tier</th>
-<th scope="col">What it holds</th>
-<th scope="col">Unit</th>
-<th scope="col">Lifetime</th>
+<th scope="col">Engine</th>
+<th scope="col">Windows between turns</th>
+<th scope="col">Bounded replay in the lower half</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Tier">GPU HBM</td>
-<td data-label="What it holds">The live request: global KV, all 40 SWA windows, in-flight state</td>
-<td data-label="Unit">890 B per token global; 40 × 128 × 528 B = 2.7 MB of windows</td>
-<td data-label="Lifetime">While the request runs</td>
+<td data-label="Engine">DeepSeek's service</td>
+<td data-label="Windows between turns">In ordinary memory, for minutes</td>
+<td data-label="Bounded replay in the lower half">When the windows are gone</td>
 </tr>
 <tr>
-<td data-label="Tier">Host DRAM, per machine</td>
-<td data-label="What it holds">Encoder SWA windows, first 20 layers, at 128-token boundaries</td>
-<td data-label="Unit">20 × 134 × 528 B = 1,415,040 B per stored sequence; one copy</td>
-<td data-label="Lifetime">Minutes</td>
+<td data-label="Engine">vLLM</td>
+<td data-label="Windows between turns">Not kept</td>
+<td data-label="Bounded replay in the lower half">At every hit</td>
 </tr>
 <tr>
-<td data-label="Tier">SSD, 3FS cluster</td>
-<td data-label="What it holds">Global block KV: main KV + indexer K</td>
-<td data-label="Unit">Bytes per token not published</td>
-<td data-label="Lifetime">At least 72 h; agent TTL 3 days, chatbot TTL 7 days</td>
+<td data-label="Engine">SGLang</td>
+<td data-label="Windows between turns">Kept, unless the replay is switched on</td>
+<td data-label="Bounded replay in the lower half">Off by default</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Status: the HBM and host rows are reported in V4.1 §3.2.1 and the Q&A; the 2.7 MB HBM total is calculated as 40 × 128 × 528 B = 2,703,360 B. No SSD bytes-per-token value is published; 890 bytes is the HBM rate.</em></p>
+<p><em>Reported in the <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L223">deployment Q&amp;A</a>, by <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a> and by <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>. The open version of DeepInfer has no store.</em></p>
 <h3 id="changed-since-v4">Changed since V4</h3>
 <div class="table-wrap"><table>
 <thead>
@@ -419,114 +267,60 @@ Decoder SWA in prefix cache    none; rebuilt at every prefill
 </thead>
 <tbody>
 <tr>
-<td data-label="">Contents of the persistent cache</td>
-<td data-label="V4">Global KV and SWA KV, at the end of the prompt and the end of the output; SWA nearly half the capacity</td>
-<td data-label="V4.1">Global KV only; SWA removed</td>
+<td data-label="">Long-range entries, per token</td>
+<td data-label="V4">3,514 bytes in V4-Flash</td>
+<td data-label="V4.1">890 bytes</td>
 </tr>
 <tr>
-<td data-label="">Global KV</td>
-<td data-label="V4">CSA and HCA compressed entries, all stored on SSD</td>
-<td data-label="V4.1">CSA2 and FP4; 1/4 of V4's global footprint; guaranteed at least 72 h</td>
+<td data-label="">Windows between turns</td>
+<td data-label="V4">On SSDs, for 72 hours or more</td>
+<td data-label="V4.1">In memory, for minutes</td>
 </tr>
 <tr>
-<td data-label="">Window tier</td>
-<td data-label="V4">SSD, LRU; both kinds resident over 72 h under typical workloads</td>
-<td data-label="V4.1">Host DRAM pool, 10% of each machine, minutes TTL; one copy, remote fetch over a 400G VLAN</td>
-</tr>
-<tr>
-<td data-label="">Missing-window recovery</td>
-<td data-label="V4">V4 report lays out full, periodic and zero SWA caching; exact recovery needs L × n_win tokens; deployment cached two positions</td>
-<td data-label="V4.1">Bounded replay of the last n_win tokens with clipped windows; approximate; encoder on a miss, decoder at every prefill</td>
-</tr>
-<tr>
-<td data-label="">Decoder SWA</td>
-<td data-label="V4">Windows in every layer; on-disk options; no bounded decoder replay</td>
-<td data-label="V4.1">Never cached; rebuilt by decoder bounded replay for decoding only</td>
-</tr>
-<tr>
-<td data-label="">Persistent footprint, same workload</td>
-<td data-label="V4">1</td>
-<td data-label="V4.1">About 1/8</td>
-</tr>
-<tr>
-<td data-label="">Training for replay</td>
-<td data-label="V4">Not described</td>
-<td data-label="V4.1">"The same replay" simulated during post-training, in one sentence</td>
+<td data-label="">When the windows are gone</td>
+<td data-label="V4">Rebuilt exactly, 43 × 128 = 5,504 tokens in V4-Flash</td>
+<td data-label="V4.1">Replayed, 128 tokens</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Reported in V4 §3.5.2 and V4.1 §3.2.1, §3.2.2; "not described" means the report is silent.</em></p>
 </section>
 <section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
 <h2 id="the-readers-check">The reader's check</h2>
-<p>Work out the replay span of an exact SWA rebuild on V4.1's 40 layers, and the span bounded replay uses. Give both in token positions, and do the same for the 20-layer decoder.</p>
+<p>This check shows why the windows are worth so little space, and what their loss costs.</p>
 <p>You need:</p>
 <ul>
-<li>40 layers, L = 40, and n_win = 128; the decoder has L/2 = 20 layers (V4.1 §4.2.1).</li>
-<li>In an exact rebuild, the window of one layer is built from the layer below, so the span grows by one window per layer: L × n_win.</li>
-<li>Bounded replay replays only the most recent n_win tokens, clipping every window at the replay start.</li>
-<li>The report states the bound as L × n_win for the encoder comparison and (L/2) × n_win for the decoder (V4.1 §3.2.2).</li>
+<li>a session of 64,000 tokens that took 100 turns</li>
+<li>890 bytes for each token, and 1.4 MB for the windows at one place</li>
+<li>a new message of 256 tokens, sent after the windows were deleted</li>
 </ul>
+<ol>
+<li>How much space do the session's long-range entries take? How much would its windows take, if two places were kept for every turn?</li>
+<li>How many tokens does the first half of the network read for the new message, with bounded replay and with an exact rebuild?</li>
+</ol>
 <p>Try it before reading on.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Part</th>
-<th scope="col">Working</th>
-<th scope="col">Result</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Part">Encoder side, exact rebuild</td>
-<td data-label="Working">40 × 128</td>
-<td data-label="Result">5,120 token positions</td>
-</tr>
-<tr>
-<td data-label="Part">Encoder side, bounded replay</td>
-<td data-label="Working">1 × 128</td>
-<td data-label="Result">128 token positions</td>
-</tr>
-<tr>
-<td data-label="Part">Decoder side, exact rebuild</td>
-<td data-label="Working">20 × 128</td>
-<td data-label="Result">2,560 token positions</td>
-</tr>
-<tr>
-<td data-label="Part">Decoder side, bounded replay</td>
-<td data-label="Working">1 × 128</td>
-<td data-label="Result">128 token positions</td>
-</tr>
-<tr>
-<td data-label="Part"><strong>Encoder side, exact against bounded</strong></td>
-<td data-label="Working"><strong>5,120 ÷ 128</strong></td>
-<td data-label="Result"><strong>40 times</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Calculated from L = 40 and n_win = 128, both reported in V4.1 §4.2.1; the bound forms are in §3.2.2.</em></p>
-<p>With the reported values, L × n_win = 5,120 token positions (calculated), 40 times the 128 positions bounded replay feeds through the stack; the decoder's (L/2) × n_win = 2,560 is 20 times its replay. The unit is token positions replayed; every position also passes through the layers, so the ratios hold for layer work too. The report's encoder comparison uses the general L = 40 bound while the host pool stores windows for only 20 encoder layers; it derives no separate exact baseline for that subset, and this check does not invent one.</p>
-<p><strong>A second check.</strong> Reconstruct the roughly 1/8 persistent ratio from the report's two factors. Let α be SWA's share of V4's persistent cache, which the report calls nearly half, and set V4's total to 1. Removing SWA leaves global KV with share 1 − α; compressing that global KV multiplies its size by 1/4. Work out the ratio for α = 0.5, 0.48 and 0.52.</p>
-<p>At α = 0.5, 0.50 × 0.25 = 0.125 = 1/8. At α = 0.48, 0.52 × 0.25 = 0.13, about 1/7.7; at 0.52, 0.48 × 0.25 = 0.12, about 1/8.3. The factors share a workload and α is rounded, so 1/8 is a reconstruction, not an identity. The 890 bytes per token is the global HBM rate and is not an input here.</p>
+<ol>
+<li>The entries take 64,000 × 890 = 57 MB. The windows would take 200 × 1.4 = 280 MB, five times as much, and all but the last places would never be used again.</li>
+<li>With bounded replay it's 128 + 256 = 384 tokens. The exact rebuild takes 20 × 128 + 256 = 2,816, more than seven times as many.</li>
+</ol>
+<p><strong>A second check.</strong> The store cuts data into 10 parts and adds 2. How much space do the 57 MB really take? 57 × 12 ÷ 10 = 68 MB. Three full copies would also survive two failures, but take 171 MB.</p>
 </section>
 <section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
 <h2 id="what-isnt-public">What isn't public</h2>
 <ul>
-<li><strong>The size of the replay error.</strong> DeepSeek calls the effect "negligible" and says its evidence shows replay "barely compromises response quality", but publishes no error metric, benchmark, sample size or worst case. Its limitations section warns that approximate reconstruction "may still cause capability degradation in untested boundary cases", especially at cache-resumption boundaries (<a href="https://arxiv.org/html/2609.19969v1#S6">V4.1 report, §6</a>). The outside tests are partial and likewise give no error rate.</li>
-<li><strong>How post-training simulated the replay.</strong> One sentence after the decoder description says the report simulates "the same replay during post-training for train-aware adaptation" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>). It does not say which stage, what fraction of examples, where the cut falls, whether encoder replay is included, or how the gain was measured; it gives no training cost. The adaptation cannot be reproduced, and its contribution cannot be separated from other post-training.</li>
-<li><strong>Production hit rates and the cost of a miss.</strong> The report calls requests that hit global KV but miss SWA KV "inevitable but infrequent" and says host-pool turnover "suffices to serve the vast majority of concurrent active sessions" (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">§3.2.1</a>). It gives no window or global hit rate, no pool miss rate, and no share of compute spent on replay. The Q&amp;A says a 72-hour TTL "captures almost all reusable cache entries" and that 3FS "comes very close to the maximum achievable hit rate", again without a number; its only quantity is that a 3-day TTL costs chatbot traffic 0.5% to 1% of cache hit rate (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L187">deployment Q&amp;A</a>).</li>
-<li><strong>The absolute size of the persistent tier and the host pool.</strong> The report gives the persistent saving as 1/8 and global state as 890 bytes per token in HBM (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">§3.2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S6">§6</a>), never bytes per token for the SSD store. The host pool is 10% of host DRAM per machine with a TTL of "only minutes"; no total, per-machine byte size or numeric TTL is published. The Q&amp;A gives one record's size (1,415,040 B) and a recommended server for 24 hours, while describing production as roughly 100 PiB with 3-day and 7-day TTLs, without reconciling them.</li>
-<li><strong>The cache store itself.</strong> DeepInfer's README lists "A KV cache system" and "VE/Prefill/Decode disaggregation" as required but not included, and qualifies its missing load balancing as "across data-parallel replicas for both prefill and decode"; its feature list includes MoE EP + EPLB (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L9-L18">README, features</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md?plain=1#L38-L44">not included</a>). The Q&amp;A says the KV cache management and load balancing code is not yet fully open-sourced (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L21">deployment Q&amp;A</a>). The released tree has layout helpers such as <code>get_inference_swa_block_size</code> (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/worker/cache_engine.py#L90-L93"><code>cache_engine.py</code></a>), but not the store, directory, TTL enforcement, GC, hashing or write-back handling. Whether a rebuilt encoder window is written back is also not stated.</li>
-<li><strong>Any change in the December 1214 release.</strong> The report and Q&amp;A describe DeepSeek-V4.1-Flash as launched in September and October 2026. The 1214 configuration keeps the same 40 layers and <code>sliding_window</code> of 128 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L27"><code>config.json</code></a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L59">window</a>), but neither its model card, announcement nor the Q&amp;A says whether TTL, pool fraction or replay settings changed for the December weights. The chapter's lifetimes describe the published design, not a confirmed 1214 deployment.</li>
+<li><strong>The error of the replay.</strong> DeepSeek calls its effect small, but gives no numbers.</li>
+<li><strong>How long the windows stay.</strong> The report says only that it's minutes. How often they're gone when a request needs them isn't given either.</li>
+<li><strong>How training prepares the model.</strong> The report says that post-training imitates the replay. It doesn't say how often, or at which places.</li>
+<li><strong>How much is saved.</strong> The share of tokens that come from the store would show what all this is worth. DeepSeek gave it for V3 and R1, but not for V4.1.</li>
+<li><strong>The store's software.</strong> 3FS is public. The program that finds, loads and saves the caches isn't.</li>
 </ul>
 </section>
 <section class="chapter-sec sec-next" aria-labelledby="next">
 <h2 id="next">Next</h2>
-<p>The cache now keeps days of global state and only minutes of windows, and pays a 128-token replay for the difference. A replay shortens what must be re-read; it does not reduce the number of decode steps. <a href="ch28.html">Chapter 28</a> turns to DSpark, a small drafter that proposes five tokens at a time so the main model can check them in one pass.</p>
+<p>So far, each step of writing gave one token for each answer. <a href="ch28.html">Chapter 28</a> shows how V4.1 gets several at once, by letting a small network guess ahead.</p>
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -537,59 +331,54 @@ Decoder SWA in prefix cache    none; rebuilt at every prefill
 </thead>
 <tbody>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §1, §2.2, §3.2.1, §3.2.2, §4.2.1, §6</td>
-<td data-label="Used for">Tiers, lifetimes, factors, replay, limits</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §3.2.1, §3.2.2</td>
+<td data-label="Used for">What is kept where, and bounded replay</td>
 <td data-label="Key"><code>deepseek2026v41</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §3.5.1, §3.5.2</td>
-<td data-label="Used for">On-disk options, state cache, SWA volume</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §3.5.2</td>
+<td data-label="Used for">What V4 stored</td>
 <td data-label="Key"><code>deepseek2026v4</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a>, <code>config.json</code></td>
-<td data-label="Used for">Layers, context ceiling, window</td>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
+<td data-label="Used for">The settings</td>
 <td data-label="Key"><code>deepseek2026v41flash1214</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a>, README, <code>cache_engine.py</code>, <code>model_runner.py</code></td>
-<td data-label="Used for">Replay settings, suffix 140, omissions</td>
-<td data-label="Key"><code>deepseek2026deepinfer</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md">Deployment Q&amp;A</a>, KV cache storage and hit policy</td>
-<td data-label="Used for">Tiers, TTLs, 3FS, hit rule</td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
+<td data-label="Used for">The store, its sizes and lifetimes, and the rules for a hit</td>
 <td data-label="Key"><code>deepseek2026deployqa</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">SGLang and Miles Add Day-0 Support for DeepSeek-V4.1</a>, §4</td>
-<td data-label="Used for">SGLang replay, AIME comparison, limits</td>
-<td data-label="Key"><code>lmsys2026v41</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">DeepSeek-V4.1-Flash on vLLM</a>, SWA bounded replay, accuracy</td>
-<td data-label="Used for">vLLM replay, accuracy, CUDA graphs</td>
-<td data-label="Key"><code>vllm2026v41</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2503.03588">PowerAttention</a>, §4.3</td>
-<td data-label="Used for">Effective receptive field</td>
-<td data-label="Key"><code>chen2025powerattention</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/3FS">Fire-Flyer File System (3FS)</a>, README</td>
-<td data-label="Used for">SSD tier, KVCache use</td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/3FS">Fire-Flyer File System (3FS)</a></td>
+<td data-label="Used for">The file system behind the store</td>
 <td data-label="Key"><code>deepseek2025threefs</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2407.00079">Mooncake</a>, §3</td>
-<td data-label="Used for">Earlier pooled cache</td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview</a></td>
+<td data-label="Used for">The share of tokens found for V3 and R1</td>
+<td data-label="Key"><code>deepseek2025infra</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2602.21548">DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference</a>, §1, §2.2</td>
+<td data-label="Used for">How much agents read again, and loading over two paths</td>
+<td data-label="Key"><code>wu2026dualpath</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2407.00079">Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</a>, §3</td>
+<td data-label="Used for">Naming pages by what came before them</td>
 <td data-label="Key"><code>qin2024mooncake</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2602.21548">DualPath</a>, §3</td>
-<td data-label="Used for">Agentic reuse, context</td>
-<td data-label="Key"><code>wu2026dualpath</code></td>
+<td data-label="Source"><a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">SGLang and Miles Add Day-0 Support for DeepSeek-V4.1</a></td>
+<td data-label="Used for">A test of the replay, and SGLang's settings</td>
+<td data-label="Key"><code>lmsys2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">DeepSeek-V4.1-Flash on vLLM: 5x Agentic Throughput Since Day 0</a></td>
+<td data-label="Used for">A second test, and vLLM's settings</td>
+<td data-label="Key"><code>vllm2026v41</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -601,7 +390,7 @@ Decoder SWA in prefix cache    none; rebuilt at every prefill
   <a class="pager-next" href="ch28.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 28 · DSpark: drafting ahead</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

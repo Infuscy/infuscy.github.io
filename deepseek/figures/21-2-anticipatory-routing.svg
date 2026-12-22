@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 444" width="760" height="444" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 21.2. A spike, a rollback and a stretch of Anticipatory Routing</title>
+<desc id="d">Two parts. The upper part is a loss curve drawn by hand, not measured. The loss falls during normal training, then jumps. The spike is detected, training rolls back a short way, and a stretch with Anticipatory Routing follows, in which each step takes about 20% longer. After it, normal training continues. The lower part compares the two modes. In a normal step t, the newest weights both pick the experts and compute the result. With Anticipatory Routing, step t's data is loaded some steps early, the weights of that earlier step pick the experts, and the choice is stored. At step t, the newest weights compute the result with the stored choice.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="444.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">A spike, and what follows</text>
+<text x="744" y="26" font-size="12" font-weight="400" fill="#666666" text-anchor="end">Loss drawn by hand, not measured</text>
+<rect x="292.00" y="44.00" width="222.00" height="132.00" fill="#e8f1fc" rx="4"/>
+<text x="403" y="61" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">3. Anticipatory Routing on</text>
+<text x="403" y="77" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">each step takes about 20% longer</text>
+<line x1="40.00" y1="176.00" x2="720.00" y2="176.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="720" y="192" font-size="12" font-weight="400" fill="#666666" text-anchor="end">steps</text>
+<text x="40" y="58" font-size="12" font-weight="400" fill="#666666" text-anchor="start">loss</text>
+<polyline points="40.00,68.00 44.00,69.25 48.00,70.48 52.00,71.70 56.00,72.89 60.00,74.07 64.00,75.23 68.00,76.37 72.00,77.50 76.00,78.60 80.00,79.69 84.00,80.77 88.00,81.82 92.00,82.86 96.00,83.89 100.00,84.90 104.00,85.89 108.00,86.87 112.00,87.83 116.00,88.78 120.00,89.72 124.00,90.64 128.00,91.54 132.00,92.44 136.00,93.32 140.00,94.18 144.00,95.03 148.00,95.87 152.00,96.70 156.00,97.51 160.00,98.31 164.00,99.10 168.00,99.88 172.00,100.65 176.00,101.40 180.00,102.14 184.00,102.87 188.00,103.59 192.00,104.30 196.00,105.00 200.00,105.68 204.00,106.36 208.00,107.03 212.00,107.68 216.00,108.33 220.00,108.97 224.00,109.59 228.00,110.21 232.00,110.82 236.00,111.41 240.00,112.00 244.00,112.58 248.00,113.16 252.00,113.72 256.00,114.27 260.00,114.82 264.00,115.35 268.00,115.88 272.00,116.40 276.00,116.92 280.00,117.42 284.00,117.92 288.00,118.41 292.00,118.89 296.00,119.37 300.00,119.83 304.00,120.29 308.00,120.75 312.00,121.19 316.00,121.63 320.00,122.07 324.00,122.49 328.00,122.91 332.00,123.33 336.00,123.73" fill="none" stroke="#666666" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="336.00,123.73 344.00,110.53 350.00,85.11 355.00,91.59 362.00,99.23 372.00,103.13" fill="none" stroke="#f47230" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="292.00,118.89 296.00,119.37 300.00,119.83 304.00,120.29 308.00,120.75 312.00,121.19 316.00,121.63 320.00,122.07 324.00,122.49 328.00,122.91 332.00,123.33 336.00,123.73 340.00,124.14 344.00,124.53 348.00,124.92 352.00,125.30 356.00,125.68 360.00,126.05 364.00,126.42 368.00,126.78 372.00,127.13 376.00,127.48 380.00,127.82 384.00,128.16 388.00,128.50 392.00,128.82 396.00,129.15 400.00,129.47 404.00,129.78 408.00,130.09 412.00,130.39 416.00,130.69 420.00,130.99 424.00,131.28 428.00,131.56 432.00,131.84 436.00,132.12 440.00,132.39 444.00,132.66 448.00,132.93 452.00,133.19 456.00,133.44 460.00,133.70 464.00,133.95 468.00,134.19 472.00,134.43 476.00,134.67 480.00,134.90 484.00,135.13 488.00,135.36 492.00,135.59 496.00,135.81 500.00,136.02 504.00,136.24 508.00,136.45 512.00,136.65" fill="none" stroke="#257de0" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="514.00,136.75 518.00,136.96 522.00,137.16 526.00,137.35 530.00,137.55 534.00,137.74 538.00,137.92 542.00,138.11 546.00,138.29 550.00,138.47 554.00,138.64 558.00,138.82 562.00,138.99 566.00,139.16 570.00,139.32 574.00,139.48 578.00,139.64 582.00,139.80 586.00,139.96 590.00,140.11 594.00,140.26 598.00,140.41 602.00,140.56 606.00,140.70 610.00,140.84 614.00,140.98 618.00,141.12 622.00,141.26 626.00,141.39 630.00,141.52 634.00,141.65 638.00,141.78 642.00,141.90 646.00,142.03 650.00,142.15 654.00,142.27 658.00,142.39 662.00,142.50 666.00,142.62 670.00,142.73 674.00,142.84 678.00,142.95 682.00,143.06 686.00,143.16 690.00,143.27 694.00,143.37 698.00,143.47 702.00,143.57 706.00,143.67 710.00,143.77 714.00,143.86 718.00,143.96" fill="none" stroke="#666666" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="176" y="78" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">Normal training</text>
+<text x="618" y="128" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">4. Normal training again</text>
+<text x="378" y="107" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">1. Spike detected</text>
+<path d="M 350 139.1 C 340 155.1, 306 155.1, 294 129.1" fill="none" stroke="#f47230" stroke-width="1.6" marker-end="url(#arrowV)"/>
+<text x="286" y="170" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">2. Short rollback</text>
+<text x="16" y="224" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Who picks the experts</text>
+<text x="16" y="262" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Normal step t</text>
+<rect x="168.00" y="240.00" width="150.00" height="46.00" fill="#e8f1fc" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="243" y="259.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">Weights of step t</text>
+<text x="243" y="275.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">newest</text>
+<rect x="376.00" y="240.00" width="160.00" height="46.00" fill="#ffffff" rx="6" stroke="#c2c2c2" stroke-width="1"/>
+<text x="456" y="259.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">Pick the experts</text>
+<text x="456" y="275.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">step t's data</text>
+<rect x="584.00" y="240.00" width="160.00" height="46.00" fill="#ffffff" rx="6" stroke="#c2c2c2" stroke-width="1"/>
+<text x="664" y="259.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">Compute the result</text>
+<text x="664" y="275.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">step t's data</text>
+<line x1="320.00" y1="263.00" x2="373.00" y2="263.00" stroke="#257de0" stroke-width="1.6" marker-end="url(#arrowK)"/>
+<path d="M 243 240 C 243 228, 664 228, 664 237" fill="none" stroke="#257de0" stroke-width="1.6" marker-end="url(#arrowK)"/>
+<line x1="538.00" y1="263.00" x2="581.00" y2="263.00" stroke="#666666" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="16" y="326" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Anticipatory</text>
+<text x="16" y="342" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Routing</text>
+<text x="16" y="360" font-size="12" font-weight="400" fill="#666666" text-anchor="start">some steps early</text>
+<rect x="168.00" y="308.00" width="150.00" height="46.00" fill="#fef0e8" rx="6" stroke="#f47230" stroke-width="1"/>
+<text x="243" y="327.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">Weights of step t − Δt</text>
+<text x="243" y="343.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">some steps old</text>
+<rect x="376.00" y="308.00" width="160.00" height="46.00" fill="#ffffff" rx="6" stroke="#c2c2c2" stroke-width="1"/>
+<text x="456" y="327.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">Pick the experts</text>
+<text x="456" y="343.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">step t's data, loaded early</text>
+<line x1="320.00" y1="331.00" x2="373.00" y2="331.00" stroke="#f47230" stroke-width="1.6" marker-end="url(#arrowV)"/>
+<text x="16" y="407" font-size="12" font-weight="400" fill="#666666" text-anchor="start">at step t</text>
+<rect x="168.00" y="380.00" width="150.00" height="46.00" fill="#e8f1fc" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="243" y="399.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">Weights of step t</text>
+<text x="243" y="415.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">newest</text>
+<rect x="584.00" y="380.00" width="160.00" height="46.00" fill="#ffffff" rx="6" stroke="#c2c2c2" stroke-width="1"/>
+<text x="664" y="399.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">Compute the result</text>
+<text x="664" y="415.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">with the stored choice</text>
+<line x1="320.00" y1="403.00" x2="581.00" y2="403.00" stroke="#257de0" stroke-width="1.6" marker-end="url(#arrowK)"/>
+<path d="M 538 331 C 610 331, 664 340, 664 377" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="655" y="343" font-size="12" font-weight="400" fill="#666666" text-anchor="start">store the choice</text>
+</svg>

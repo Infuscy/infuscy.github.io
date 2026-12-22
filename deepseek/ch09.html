@@ -44,7 +44,7 @@
 <h1>Reading with half the network: the Causal Encoder-Decoder</h1>
 <p class="chapter-facts">3 figures · 19 min read</p>
 </header>
-<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede"><a href="ch08.html">Chapter 8</a> put a ceiling on what each new token reads. This chapter turns to the prompt. Before a model can write anything, it has to read the whole prompt, and in an ordinary network every prompt token passes through every layer. The chapter starts with YOCO, a 2024 design in which the top half of the network stores nothing of its own, so that a prompt can skip it. It ends with DeepSeek-V4.1-Flash-1214, which keeps most of that saving but lets each upper layer keep its own short window. The price is a small approximation, made on purpose.</p>
 <p><strong>New to this?</strong> Read from the top. The chapter uses windows and long-range stores from <a href="ch08.html">chapter 8</a>, and layers and the residual stream from <a href="ch04.html">chapter 4</a>.</p>
 <p><strong>Already know YOCO?</strong> Start at <a href="#what-v41-changed">What V4.1 changed</a>, or at <a href="#the-blueprint-page">the blueprint page</a>. It shows how the split into two halves follows from settings that never mention an encoder.</p>
@@ -313,7 +313,7 @@ bounded replay         20 × N + 2,560
 </tbody>
 </table></div>
 <p><em>Status: DeepInfer in the code, SGLang and vLLM reported in their posts (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>).</em></p>
-<p>DeepInfer cuts inside layer 20. It forms layer 20's input for every token, keeps that for the store, and passes only the last tokens on (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/decoder_layer.py#L137"><code>decoder_layer.py</code></a>). The other two run layer 20 in full on every token, which costs one more layer step per token. DeepInfer's README gives 140 tokens for V4.1: the window, plus room for speculative decoding to take back tokens (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/README.md?plain=1#L25">README</a>). Its code refuses any number smaller than the window plus that room (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/csrc/engine/input_metadata/prepare_tensor_input_v4.cpp#L382"><code>prepare_tensor_input_v4.cpp</code></a>). Its <code>mask</code> mode keeps all queries while narrowing the sliding window in the same way (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/environ.py#L207"><code>environ.py</code></a>).</p>
+<p>DeepInfer cuts inside layer 20. It forms layer 20's input for every token, keeps that for the store, and passes only the last tokens on (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/decoder_layer.py#L137"><code>decoder_layer.py</code></a>). The other two run layer 20 in full on every token, which costs one more layer step per token. DeepInfer's README gives 140 tokens for V4.1: the window, plus room for speculative decoding to take back tokens (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/README.md?plain=1#L25">README</a>). Its code refuses any number smaller than the window plus that room (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/csrc/engine/input_metadata/prepare_tensor_input_v4.cpp#L382"><code>prepare_tensor_input_v4.cpp</code></a>). It also has a <code>mask</code> mode, which runs the decoder on every token but narrows the windows in the same way (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/environ.py#L207"><code>environ.py</code></a>).</p>
 <h3 id="changed-from-yoco">Changed from YOCO</h3>
 <div class="table-wrap"><table>
 <thead>
@@ -423,7 +423,7 @@ bounded replay         20 × N + 2,560
 <li><strong>How CED compares with an ordinary network.</strong> The report says CED performs comparably to the baseline, but gives no numbers, and doesn't say what the baseline was.</li>
 <li><strong>How large the replay's error is.</strong> DeepSeek calls it negligible without publishing measurements. The outside tests cover only a few benchmarks.</li>
 <li><strong>How the replay was simulated in post-training:</strong> which examples, where the stretch was cut, and how much training it took.</li>
-<li><strong>How the split was chosen:</strong> why half and half, as in YOCO; and why the replay covers exactly one window's worth rather than a measured multiple, with no ablation.</li>
+<li><strong>How the split was chosen:</strong> why half and half, as in YOCO, and why the replay covers one window rather than two or three.</li>
 <li><strong>A variant that DeepInfer can run.</strong> DeepInfer has a setting, <code>yoco_swa_share_hidden</code>, under which the decoder's windows are made from the encoder's output too (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/v4_modules/yoco.py#L28"><code>yoco.py</code></a>). That would make the early exit exact again. It's off for V4.1's checkpoints (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/hugging_face/config.py#L48"><code>config.py</code></a>), and neither report mentions such a model.</li>
 </ul>
 </section>
@@ -433,7 +433,7 @@ bounded replay         20 × N + 2,560
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -498,7 +498,7 @@ bounded replay         20 × N + 2,560
   <a class="pager-next" href="ch10.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 10 · Fewer layers that store: CSA2</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

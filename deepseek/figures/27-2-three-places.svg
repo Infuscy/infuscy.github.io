@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 27.2. Where V4.1's caches are kept</title>
+<desc id="d">A diagram with three grey rows, for GPU memory, ordinary memory and SSDs, and two columns, for the long-range entries in blue and the windows in orange. The example is a session of 100,000 tokens. In GPU memory are 89 MB of long-range entries and the windows of all 40 layers, 2.8 MB, but only while the answer is written. In ordinary memory, where every machine gives 10%, are the windows of the first 20 layers, 1.4 MB for each place, for minutes. On SSDs, about 100 PiB in 3FS, are the 89 MB of long-range entries in pages of 128 tokens, 3 days for agents and 7 days for chats. Arrows marked save and load join the GPU memory with the SSDs for the entries, and with ordinary memory for the windows.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="362.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">A session of 100,000 tokens</text>
+<text x="282" y="54" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Long-range entries</text>
+<text x="486" y="54" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Windows</text>
+<text x="606" y="54" font-size="13" font-weight="600" fill="#191919" text-anchor="start">How long</text>
+<rect x="8.00" y="60.00" width="744.00" height="72.00" fill="#f5f5f5" rx="8"/>
+<text x="18" y="93" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">GPU memory</text>
+<text x="18" y="110" font-size="12" font-weight="400" fill="#666666" text-anchor="start">of the group at work</text>
+<rect x="8.00" y="170.00" width="744.00" height="72.00" fill="#f5f5f5" rx="8"/>
+<text x="18" y="203" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Ordinary memory</text>
+<text x="18" y="220" font-size="12" font-weight="400" fill="#666666" text-anchor="start">10% of every machine</text>
+<rect x="8.00" y="280.00" width="744.00" height="72.00" fill="#f5f5f5" rx="8"/>
+<text x="18" y="313" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">SSDs</text>
+<text x="18" y="330" font-size="12" font-weight="400" fill="#666666" text-anchor="start">about 100 PiB in 3FS</text>
+<rect x="196.00" y="68.00" width="172.00" height="56.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="282" y="92.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">89 MB</text>
+<text x="282" y="108.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">890 bytes per token</text>
+<rect x="400.00" y="68.00" width="172.00" height="56.00" fill="#fbd4c1" rx="6" stroke="#f47230" stroke-width="1"/>
+<text x="486" y="92.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">2.8 MB</text>
+<text x="486" y="108.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">all 40 layers</text>
+<rect x="400.00" y="178.00" width="172.00" height="56.00" fill="#fbd4c1" rx="6" stroke="#f47230" stroke-width="1"/>
+<text x="486" y="202.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">1.4 MB for each place</text>
+<text x="486" y="218.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">first 20 layers</text>
+<rect x="196.00" y="288.00" width="172.00" height="56.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="282" y="312.1" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">89 MB</text>
+<text x="282" y="328.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">in pages of 128 tokens</text>
+<text x="606" y="93" font-size="13" font-weight="400" fill="#191919" text-anchor="start">while the answer</text>
+<text x="606" y="110" font-size="13" font-weight="400" fill="#191919" text-anchor="start">is written</text>
+<text x="606" y="211" font-size="13" font-weight="400" fill="#191919" text-anchor="start">minutes</text>
+<text x="606" y="313" font-size="13" font-weight="400" fill="#191919" text-anchor="start">3 days for agents,</text>
+<text x="606" y="330" font-size="13" font-weight="400" fill="#191919" text-anchor="start">7 days for chats</text>
+<line x1="464.00" y1="126.00" x2="464.00" y2="174.00" stroke="#f47230" stroke-width="1.8" marker-end="url(#arrowV)"/>
+<line x1="508.00" y1="174.00" x2="508.00" y2="126.00" stroke="#f47230" stroke-width="1.8" marker-end="url(#arrowV)"/>
+<text x="456" y="154" font-size="12" font-weight="400" fill="#191919" text-anchor="end">save</text>
+<text x="516" y="154" font-size="12" font-weight="400" fill="#191919" text-anchor="start">load</text>
+<line x1="260.00" y1="126.00" x2="260.00" y2="284.00" stroke="#257de0" stroke-width="1.8" marker-end="url(#arrowK)"/>
+<line x1="304.00" y1="286.00" x2="304.00" y2="128.00" stroke="#257de0" stroke-width="1.8" marker-end="url(#arrowK)"/>
+<text x="252" y="154" font-size="12" font-weight="400" fill="#191919" text-anchor="end">save</text>
+<text x="312" y="154" font-size="12" font-weight="400" fill="#191919" text-anchor="start">load</text>
+</svg>

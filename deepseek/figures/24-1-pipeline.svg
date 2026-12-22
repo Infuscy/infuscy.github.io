@@ -1,63 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" width="760" height="408" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-<title id="t">Figure 24.1. Post-training V4.1: SFT, RL and OPD</title>
-<desc id="d">The post-training pipeline, read left to right. A grey box for the pre-trained base model, V4.1-Flash-Base, points to a blue box for stage 1, SFT, labelled imitate examples and data not described. A blue box for stage 2, RL, reads synthesised tasks and rewards + effort b. A blue box for stage 3, OPD, reads student's own tokens scored by over 40 teachers. Under the RL box, three pale green boxes form the data and environment pipeline: task synthesis, with problem, environment, verification, difficulty and correctness; filter and calibrate, with filtering and deduplication, difficulty calibration, curriculum balance; and rollouts at scale, with isolated DSec sandboxes, asynchronous generation and preemption-safe state. An upward arrow labelled feeds joins the middle box to the RL stage. Two lower panels summarise what each stage contributes. The left panel, Inside RL: the effort dial, lists: effort level b in 1 to 100 is added to the prompt; M responses sampled at each training effort level; rewards mean-centred within each (prompt, effort) group; length penalty r^len = −min{Cmax, k(b)·ℓ/Lnorm}; another effort value can be sent at inference. The right panel, Inside OPD: many teachers, one student, lists: over 40 teachers, different domains and stages; architectures may differ from each other and student; student samples its own trajectories, not teacher's; full-vocabulary reverse KL at each token position; mixture and active teachers may be reconfigured. A footer separates reported facts from withheld details. The drawing is not to scale; arrows show order, not compute.</desc>
-<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="#666666"/></marker></defs>
-<rect x="0" y="0" width="760" height="408" fill="#ffffff"/>
-<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Post-training V4.1: SFT, RL, then OPD</text>
-<rect x="16" y="40" width="120" height="64" fill="#f3f3f3" rx="3" stroke="#c2c2c2" stroke-width="1"/>
-<text x="76.0" y="61" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">Base model</text>
-<text x="76.0" y="79" font-size="10.5" font-weight="400" fill="#191919" text-anchor="middle">V4.1-Flash-Base</text>
-<text x="76.0" y="95" font-size="9.3" font-weight="400" fill="#666666" text-anchor="middle">after pre-training</text>
-<rect x="160" y="40" width="140" height="64" fill="#bed8f6" rx="3" stroke="#96b5da" stroke-width="1"/>
-<text x="230.0" y="61" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">1 · SFT</text>
-<text x="230.0" y="79" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">imitate examples</text>
-<text x="230.0" y="95" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">data not described</text>
-<rect x="324" y="40" width="172" height="64" fill="#bed8f6" rx="3" stroke="#96b5da" stroke-width="1"/>
-<text x="410.0" y="61" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">2 · RL</text>
-<text x="410.0" y="79" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">synthesised tasks and</text>
-<text x="410.0" y="95" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">rewards + effort b</text>
-<rect x="520" y="40" width="224" height="64" fill="#bed8f6" rx="3" stroke="#96b5da" stroke-width="1"/>
-<text x="632.0" y="61" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">3 · OPD</text>
-<text x="632.0" y="79" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">student's own tokens scored</text>
-<text x="632.0" y="95" font-size="10.3" font-weight="400" fill="#191919" text-anchor="middle">by over 40 teachers</text>
-<line x1="136" y1="72" x2="158" y2="72" stroke="#666666" stroke-width="1.2" marker-end="url(#ah)"/>
-<line x1="300" y1="72" x2="322" y2="72" stroke="#666666" stroke-width="1.2" marker-end="url(#ah)"/>
-<line x1="496" y1="72" x2="518" y2="72" stroke="#666666" stroke-width="1.2" marker-end="url(#ah)"/>
-<text x="16" y="126" font-size="12" font-weight="600" fill="#191919" text-anchor="start">Feeds the RL stage: data and environment pipeline</text>
-<text x="744" y="126" font-size="9.8" font-weight="400" fill="#666666" text-anchor="end">reported; details in chapter 25</text>
-<rect x="16" y="138" width="218" height="76" fill="#e6f7f1" rx="3" stroke="#9ed3c5" stroke-width="1"/>
-<text x="26" y="157" font-size="11.3" font-weight="600" fill="#191919" text-anchor="start">Task synthesis</text>
-<text x="26" y="173" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">problem, environment, verification</text>
-<text x="26" y="188" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">difficulty and correctness</text>
-<text x="26" y="203" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">iterated as models improve</text>
-<rect x="252" y="138" width="218" height="76" fill="#e6f7f1" rx="3" stroke="#9ed3c5" stroke-width="1"/>
-<text x="262" y="157" font-size="11.3" font-weight="600" fill="#191919" text-anchor="start">Filter and calibrate</text>
-<text x="262" y="173" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">filtering and deduplication</text>
-<text x="262" y="188" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">difficulty calibration</text>
-<text x="262" y="203" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">curriculum balance</text>
-<rect x="488" y="138" width="256" height="76" fill="#e6f7f1" rx="3" stroke="#9ed3c5" stroke-width="1"/>
-<text x="498" y="157" font-size="11.3" font-weight="600" fill="#191919" text-anchor="start">Rollouts at scale</text>
-<text x="498" y="173" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">isolated DSec sandboxes</text>
-<text x="498" y="188" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">asynchronous generation</text>
-<text x="498" y="203" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">preemption-safe state</text>
-<line x1="234" y1="176" x2="250" y2="176" stroke="#666666" stroke-width="1.2" marker-end="url(#ah)"/>
-<line x1="470" y1="176" x2="486" y2="176" stroke="#666666" stroke-width="1.2" marker-end="url(#ah)"/>
-<line x1="361" y1="136" x2="361" y2="108" stroke="#666666" stroke-width="1.2" marker-end="url(#ah)"/>
-<text x="369" y="127" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">feeds</text>
-<rect x="16" y="232" width="356" height="122" fill="#f6f6f6" rx="3" stroke="#dcdcdc" stroke-width="1"/>
-<text x="28" y="252" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">Inside RL: the effort dial</text>
-<text x="28" y="270" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• effort level b in 1 to 100 is added to the prompt</text>
-<text x="28" y="285" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• M responses sampled at each training effort level</text>
-<text x="28" y="300" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• rewards mean-centred within each (prompt, effort) group</text>
-<text x="28" y="315" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• length penalty r^len = −min{Cmax, k(b)·ℓ/Lnorm}</text>
-<text x="28" y="330" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• another effort value can be sent at inference</text>
-<rect x="388" y="232" width="356" height="122" fill="#fdf0e9" rx="3" stroke="#e4c9b2" stroke-width="1"/>
-<text x="400" y="252" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">Inside OPD: many teachers, one student</text>
-<text x="400" y="270" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• over 40 teachers, different domains and stages</text>
-<text x="400" y="285" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• architectures may differ from each other and student</text>
-<text x="400" y="300" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• student samples its own trajectories, not teacher's</text>
-<text x="400" y="315" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• full-vocabulary reverse KL at each token position</text>
-<text x="400" y="330" font-size="10.0" font-weight="400" fill="#191919" text-anchor="start">• mixture and active teachers may be reconfigured</text>
-<text x="16" y="377" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">Reported: stage order and contents, data pipeline, effort conditioning, OPD scale (V4.1 §5.1, §5.1.4, §5.2.4; V4 §5.1.1, §5.1.2).</text>
-<text x="16" y="392" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">Not public: data counts, losses, learning rates, reward details and the real effort-schedule constants. Arrows show order, not compute.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 326" width="760" height="326" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 24.1. Many teachers, one student</title>
+<desc id="d">A diagram that runs from left to right. On the left is the base model. Arrows lead from it to five rows, one for each area: maths, programming, tasks with tools, writing, and more areas. In every row, a model first copies examples, which is SFT, and then tries answers and learns from scores, which is GRPO. Each row ends in a teacher, drawn as an orange dot. Over 40 teachers take part in V4.1. On the right is a single blue box, the student. In step 1 it writes an answer, which goes to the teacher of that area. In step 2 the teacher sends back how likely it finds every token. In step 3 the student moves closer to the teacher.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="326.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="296" y="48" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Examples</text>
+<text x="296" y="63" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">SFT</text>
+<text x="374" y="48" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Scores</text>
+<text x="374" y="63" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">GRPO</text>
+<text x="442" y="48" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Teachers</text>
+<text x="442" y="63" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">over 40</text>
+<text x="658" y="48" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Distillation</text>
+<text x="658" y="63" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">OPD</text>
+<rect x="16.00" y="74.00" width="88.00" height="236.00" fill="#ffffff" rx="6" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60" y="190" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">Base</text>
+<text x="60" y="207" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">model</text>
+<line x1="107.00" y1="92.00" x2="128.00" y2="92.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="136" y="96.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Maths</text>
+<rect x="268.00" y="78.00" width="56.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#257de0" stroke-width="1"/>
+<rect x="346.00" y="78.00" width="56.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#257de0" stroke-width="1"/>
+<text x="296" y="96.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">copy</text>
+<text x="374" y="96.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">try</text>
+<line x1="327.00" y1="92.00" x2="342.00" y2="92.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="405.00" y1="92.00" x2="428.00" y2="92.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<circle cx="442" cy="92" r="10" fill="#f47230" stroke="#f47230" stroke-width="1.4"/>
+<line x1="453.00" y1="92.00" x2="476.00" y2="92.00" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="107.00" y1="142.00" x2="128.00" y2="142.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="136" y="146.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Programming</text>
+<rect x="268.00" y="128.00" width="56.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#257de0" stroke-width="1"/>
+<rect x="346.00" y="128.00" width="56.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#257de0" stroke-width="1"/>
+<text x="296" y="146.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">copy</text>
+<text x="374" y="146.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">try</text>
+<line x1="327.00" y1="142.00" x2="342.00" y2="142.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="405.00" y1="142.00" x2="428.00" y2="142.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<circle cx="442" cy="142" r="10" fill="#f47230" stroke="#f47230" stroke-width="1.4"/>
+<line x1="453.00" y1="142.00" x2="476.00" y2="142.00" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="107.00" y1="192.00" x2="128.00" y2="192.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="136" y="196.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Tasks with tools</text>
+<rect x="268.00" y="178.00" width="56.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#257de0" stroke-width="1"/>
+<rect x="346.00" y="178.00" width="56.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#257de0" stroke-width="1"/>
+<text x="296" y="196.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">copy</text>
+<text x="374" y="196.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">try</text>
+<line x1="327.00" y1="192.00" x2="342.00" y2="192.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="405.00" y1="192.00" x2="428.00" y2="192.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<circle cx="442" cy="192" r="10" fill="#f47230" stroke="#f47230" stroke-width="1.4"/>
+<line x1="453.00" y1="192.00" x2="476.00" y2="192.00" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="107.00" y1="242.00" x2="128.00" y2="242.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="136" y="246.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Writing</text>
+<rect x="268.00" y="228.00" width="56.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#257de0" stroke-width="1"/>
+<rect x="346.00" y="228.00" width="56.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#257de0" stroke-width="1"/>
+<text x="296" y="246.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">copy</text>
+<text x="374" y="246.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">try</text>
+<line x1="327.00" y1="242.00" x2="342.00" y2="242.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="405.00" y1="242.00" x2="428.00" y2="242.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<circle cx="442" cy="242" r="10" fill="#f47230" stroke="#f47230" stroke-width="1.4"/>
+<line x1="453.00" y1="242.00" x2="476.00" y2="242.00" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="107.00" y1="292.00" x2="128.00" y2="292.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="136" y="296.5" font-size="13" font-weight="400" fill="#666666" text-anchor="start">More areas</text>
+<rect x="268.00" y="278.00" width="56.00" height="28.00" fill="#ffffff" rx="5" stroke="#9a9a9a" stroke-width="1"/>
+<rect x="346.00" y="278.00" width="56.00" height="28.00" fill="#ffffff" rx="5" stroke="#9a9a9a" stroke-width="1"/>
+<text x="296" y="296.5" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">copy</text>
+<text x="374" y="296.5" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">try</text>
+<line x1="327.00" y1="292.00" x2="342.00" y2="292.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="405.00" y1="292.00" x2="428.00" y2="292.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<circle cx="442" cy="292" r="10" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<line x1="453.00" y1="292.00" x2="476.00" y2="292.00" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="476.00" y1="92.00" x2="476.00" y2="292.00" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="572.00" y="74.00" width="172.00" height="236.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="658" y="98" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">One student</text>
+<text x="586" y="150.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">1  writes an answer</text>
+<text x="586" y="192.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">2  hears how likely</text>
+<text x="603" y="208.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">the teacher finds</text>
+<text x="603" y="224.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">every token</text>
+<text x="586" y="266" font-size="13" font-weight="400" fill="#191919" text-anchor="start">3  moves closer</text>
+<line x1="568.00" y1="146.00" x2="480.00" y2="146.00" stroke="#257de0" stroke-width="1.8" marker-end="url(#arrowK)"/>
+<text x="524" y="138" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">answer</text>
+<line x1="479.00" y1="192.00" x2="567.00" y2="192.00" stroke="#f47230" stroke-width="1.8" marker-end="url(#arrowV)"/>
+<text x="524" y="209" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">probabilities</text>
 </svg>

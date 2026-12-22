@@ -44,7 +44,7 @@
 <h1>Experts</h1>
 <p class="chapter-facts">3 figures · 22 min read</p>
 </header>
-<p class="chapter-meta"><em>Part III, The rest of the network. First draft, 16 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="chapter-meta"><em>Part III, The rest of the network. First draft, 16 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede">Part II made the model's memory small. Part III turns to the rest of the network, starting with the part that holds most of its parameters. Each of the 40 layers of DeepSeek-V4.1-Flash-1214 has 385 small feed-forward networks, called experts, and each token passes through only 7 of them: 6 chosen for it out of 384, and 1 that every token passes through. That's how a backbone of 552 billion parameters uses only 16 billion for each token it writes. This chapter explains how the 6 are chosen, how one extra number per expert keeps the tokens spread evenly, and what V4.1 changed: separate numbers for text and for images, and learned choices in the first layers too. It ends with the limit of 10 that V4 and V4.1 put on the values inside every expert.</p>
 <p><strong>New to this?</strong> Read from the top. <a href="ch04.html">Chapter 4</a> introduces the feed-forward network that every expert is built from, and this chapter repeats what it needs.</p>
 <p><strong>Already know mixture-of-experts layers and DeepSeekMoE?</strong> Start at <a href="#spreading-the-load">Spreading the load</a>, or at <a href="#the-blueprint-page">the blueprint page</a>.</p>
@@ -292,7 +292,7 @@ b_i  = b_i + 0.001 · sign(average load − load of i)
 </tr>
 </tbody>
 </table></div>
-<p><em>Calculated from <code>config.json</code>, with the formats from the checkpoint (<a href="ch11.html">chapter 11</a>). The expert layers of all 40 layers hold 545.0 billion parameters.</em></p>
+<p><em>Calculated from <code>config.json</code>, with the formats from the checkpoint (<a href="ch11.html">chapter 11</a>). With their gates and biases, the expert layers of all 40 layers hold 545.1 billion parameters.</em></p>
 <h3 id="changed-since-v4">Changed since V4</h3>
 <div class="table-wrap"><table>
 <thead>
@@ -421,7 +421,7 @@ b_i  = b_i + 0.001 · sign(average load − load of i)
 <li><strong>Why the routed experts' outputs are multiplied by 1.5.</strong> <code>routed_scaling_factor</code> is 1.5 in V4 and V4.1. V3.2-Exp's configuration, which keeps V3's experts, uses 2.5 with 8 experts per token. Neither value is explained.</li>
 <li><strong>Why the score function changed.</strong> V4's report replaced the sigmoid with Sqrt(Softplus) without a reason or a comparison. The step for the biases stayed at 0.001, although Su suggests that the step suited sigmoid scores, which lie between 0 and 1, and may need tuning again for other functions.</li>
 <li><strong>Why hash routing went.</strong> V4's code and report route its first three layers by token ID. 1214's code has no such layers, and V4.1's report doesn't mention the change.</li>
-<li><strong>How the biases were trained:</strong> whether the loads were counted over the whole batch or on each GPU, whether the step was lowered to 0 near the end, as in V3's last 500 billion tokens, and how the image biases were updated in steps with few images.</li>
+<li><strong>How the biases were trained:</strong> whether the loads were counted over the whole batch or on each GPU, whether the step was lowered to 0 near the end, as in V3's last 500 billion tokens, and how the image biases were updated in steps with few images. The training after September's release left them alone: all three versions of V4.1 hold the same ones, apart from rounding (<a href="ch30.html#how-far-the-weights-moved">chapter 30</a>).</li>
 <li><strong>Whether V4.1 needed Anticipatory Routing.</strong> V4's report describes it as a remedy for loss spikes. V4.1's report mentions neither, and says only that its training on 45 trillion tokens had no instability.</li>
 <li><strong>How the sizes were chosen:</strong> 384 experts with a hidden size of 2,304, 6 of them per token, and one shared expert of the same size. V4.1's report gives no comparisons, and describes its sequence-wise loss only by its weight.</li>
 </ul>
@@ -432,7 +432,7 @@ b_i  = b_i + 0.001 · sign(average load − load of i)
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -532,7 +532,7 @@ b_i  = b_i + 0.001 · sign(average load − load of i)
   <a class="pager-next" href="ch13.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 13 · The residual stream: Single-Pass mHC</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

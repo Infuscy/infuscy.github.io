@@ -44,7 +44,7 @@
 <h1>The whole model, counted</h1>
 <p class="chapter-facts">3 figures · 20 min read</p>
 </header>
-<p class="chapter-meta"><em>Part III, The rest of the network. First draft, 18 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="chapter-meta"><em>Part III, The rest of the network. First draft, 18 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede">Chapters 7 to 15 took DeepSeek-V4.1-Flash-1214 apart, one piece at a time. This chapter puts it back together. It follows one token of a prompt and one token of an answer through the whole network, and reads the settings in <code>config.json</code> from the top. Then it counts every parameter in the 48 released weight files until the total matches the 763,205,315,794 that Hugging Face shows, and every byte until it matches the files. Last, it counts what a token costs: the parameters it uses, and the work of writing it with a long context behind it.</p>
 <p><strong>New to this?</strong> Read from the top. Each part of the model gets a paragraph here and a chapter of its own earlier, linked where it comes up. <a href="ch04.html">Chapter 4</a> explains the Transformer that all of it is built on.</p>
 <p><strong>Already know the parts?</strong> Start at <a href="#counting-the-parameters">Counting the parameters</a>, or at <a href="#the-blueprint-page">the blueprint page</a>.</p>
@@ -700,7 +700,7 @@ S(n)    = 3·n/2 + n + 4·min(n, 16,384)                  entries scored
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -745,7 +745,7 @@ S(n)    = 3·n/2 + n + 4·min(n, 16,384)                  entries scored
   <a class="pager-next" href="ch17.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 17 · Data</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

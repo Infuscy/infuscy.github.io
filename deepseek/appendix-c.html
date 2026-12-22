@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Appendix C · Number formats — How DeepSeek Works</title>
-<meta name="description" content="A number format is a rule for spending bits on precision and range. This appendix collects the formats named in chapter 11 and chapter 16 , gives their…">
+<meta name="description" content="A number format is a rule for what a row of bits means. Chapter 11 explains which formats V4.1 uses, and why. This appendix is for looking things up: how…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-c.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Appendix C · Number formats — How DeepSeek Works">
-<meta property="og:description" content="A number format is a rule for spending bits on precision and range. This appendix collects the formats named in chapter 11 and chapter 16 , gives their…">
+<meta property="og:description" content="A number format is a rule for what a row of bits means. Chapter 11 explains which formats V4.1 uses, and why. This appendix is for looking things up: how…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-c.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Appendix C · Number formats — How DeepSeek Works">
-<meta name="twitter:description" content="A number format is a rule for spending bits on precision and range. This appendix collects the formats named in chapter 11 and chapter 16 , gives their…">
+<meta name="twitter:description" content="A number format is a rule for what a row of bits means. Chapter 11 explains which formats V4.1 uses, and why. This appendix is for looking things up: how…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="appendix-b.html">
@@ -42,256 +42,320 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Appendix C</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-appendices">Appendices</a></p>
 <h1>Number formats</h1>
-<p class="chapter-facts">8 min read</p>
+<p class="chapter-facts">5 min read</p>
 </header>
-<p class="chapter-meta"><em>A reference for the formats used in this book and in DeepSeek-V4.1-Flash-1214. First draft, 20 December 2026.</em></p>
-<p class="lede">A number format is a rule for spending bits on precision and range. This appendix collects the formats named in <a href="ch11.html">chapter 11</a> and <a href="ch16.html">chapter 16</a>, gives their exact normal and subnormal ranges where they matter, and explains the two kinds of shared scale that DeepSeek uses. It is a lookup page; the derivations and the model's choices are in chapter 11.</p>
-<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#how-a-floating-point-format-is-laid-out"><span class="ib-n">01</span> <span class="ib-name">How a floating-point format is laid out</span></a></li><li><a href="#the-formats-used-or-compared-here"><span class="ib-n">02</span> <span class="ib-name">The formats used or compared here</span></a></li><li><a href="#shared-scales"><span class="ib-n">03</span> <span class="ib-name">Shared scales</span></a></li><li><a href="#worked-conversions"><span class="ib-n">04</span> <span class="ib-name">Worked conversions</span></a></li><li><a href="#rounding-and-addition-order"><span class="ib-n">05</span> <span class="ib-name">Rounding and addition order</span></a></li><li><a href="#quick-distinctions"><span class="ib-n">06</span> <span class="ib-name">Quick distinctions</span></a></li><li><a href="#sources"><span class="ib-n">07</span> <span class="ib-name">Sources</span></a></li></ol></nav>
-<section class="chapter-sec sec-other" aria-labelledby="how-a-floating-point-format-is-laid-out">
-<h2 id="how-a-floating-point-format-is-laid-out">How a floating-point format is laid out</h2>
-<p>A floating-point number stores three things: a <strong>sign</strong> (one bit, positive or negative), an <strong>exponent</strong> (which sets the magnitude's power of two) and a <strong>mantissa</strong> or <strong>fraction</strong> (which sets the multiplier within that power of two). For an ordinary, or <strong>normal</strong>, value with <em>e</em> exponent bits, <em>f</em> fraction bits and exponent bias <em>b</em>, the numerical value is:</p>
-<p><code>(-1)^sign × (1 + fraction ÷ 2^f) × 2^(exponent − b)</code></p>
-<p>The leading 1 is not stored. It is the <strong>implicit bit</strong>. A format with <em>f</em> fraction bits therefore has <em>f</em> + 1 bits of precision for normal numbers. An <strong>exponent field of all zeros</strong> marks a subnormal, with the implicit bit 0 and a fixed exponent of 1 − <em>b</em>; subnormals lose leading fraction bits as they get smaller. The smallest positive subnormal is 2^(1 − <em>b</em> − <em>f</em>).</p>
-<p>An exponent field of all ones normally marks infinity or not-a-number (NaN). The FP8 E4M3 format used here is a special case: it reserves its largest exponent patterns for NaN and has no infinity. That is what lets its largest finite value be 448 rather than the 240 an IEEE-style rule would give.</p>
+<p class="chapter-meta"><em>Appendix. First draft, 22 December 2026. <a href="outline.html">The outline</a> lists all chapters and appendices.</em></p>
+<p class="lede">A number format is a rule for what a row of bits means. <a href="ch11.html">Chapter 11</a> explains which formats V4.1 uses, and why. This appendix is for looking things up: how to read the bits, what each format can hold, what the released files call it, and how a group of numbers is rounded.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#reading-the-bits"><span class="ib-n">01</span> <span class="ib-name">Reading the bits</span></a></li><li><a href="#what-each-format-can-hold"><span class="ib-n">02</span> <span class="ib-name">What each format can hold</span></a></li><li><a href="#names-in-the-released-files"><span class="ib-n">03</span> <span class="ib-name">Names in the released files</span></a></li><li><a href="#one-scale-for-a-group"><span class="ib-n">04</span> <span class="ib-name">One scale for a group</span></a></li><li><a href="#why-the-order-of-a-sum-matters"><span class="ib-n">05</span> <span class="ib-name">Why the order of a sum matters</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-other" aria-labelledby="reading-the-bits">
+<h2 id="reading-the-bits">Reading the bits</h2>
+<p>The bits of a number are split into a sign, an exponent and a mantissa. One rule covers all the formats here:</p>
+<pre><code class="language-text">value = ±(1 + m / 2^M) × 2^(e − b)      if e isn't 0
+value = ±(m / 2^M) × 2^(1 − b)          if e is 0
+
+e     the bits of the exponent, read as a whole number
+m     the bits of the mantissa, read as a whole number
+M     how many bits the mantissa has
+b     a fixed offset, so that the range lies around 1
+</code></pre>
+<p>Take the byte <code>01010110</code> in E4M3, the format of most FP8 numbers. The first bit is the sign, here plus. The next four, <code>1010</code>, are the exponent, which is 10. The last three, <code>110</code>, are the mantissa, which is 6. The offset is 7, so the value is (1 + 6 ÷ 8) × 2³ = 14.</p>
+<p>The second line is for the smallest numbers. The byte <code>00000100</code> has an exponent of 0 and a mantissa of 4, so it stands for 4 ÷ 8 × 2⁻⁶ = 0.0078125. Without this line, no row of bits would mean zero.</p>
+<p>Some rows of bits are kept for infinity, and for <em>not a number</em>, the result of something like 0 ÷ 0. FP32, BF16, FP16 and E5M2 give up their highest exponent for these. E4M3 has no infinity, and gives up only the row in which all bits after the sign are 1. That's why it reaches 448 and not just 240 (<a href="https://arxiv.org/html/2209.05433v2#S3.SS1">FP8 paper, §3.1</a>). E2M1 has neither.</p>
 </section>
-<section class="chapter-sec sec-other" aria-labelledby="the-formats-used-or-compared-here">
-<h2 id="the-formats-used-or-compared-here">The formats used or compared here</h2>
+<section class="chapter-sec sec-other" aria-labelledby="what-each-format-can-hold">
+<h2 id="what-each-format-can-hold">What each format can hold</h2>
 <div class="table-wrap table-scroll" role="region" aria-label="Table 1" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Format</th>
-<th scope="col">Sign, exponent, fraction bits</th>
-<th scope="col" class="ta-r">Bias</th>
-<th scope="col" class="ta-r">Largest finite</th>
-<th scope="col" class="ta-r">Smallest positive normal</th>
-<th scope="col" class="ta-r">Smallest positive subnormal</th>
-<th scope="col" class="ta-r">Precision bits (normal)</th>
+<th scope="col">Sign, exponent and mantissa bits</th>
+<th scope="col">Offset</th>
+<th scope="col">Largest</th>
+<th scope="col">Smallest above 0</th>
+<th scope="col">Values from 1 up to 2</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="Format">FP32</td>
-<td data-label="Sign, exponent, fraction bits">1, 8, 23</td>
-<td class="ta-r" data-label="Bias">127</td>
-<td class="ta-r" data-label="Largest finite">3.4028 × 10³⁸</td>
-<td class="ta-r" data-label="Smallest positive normal">1.1755 × 10⁻³⁸</td>
-<td class="ta-r" data-label="Smallest positive subnormal">1.4013 × 10⁻⁴⁵</td>
-<td class="ta-r" data-label="Precision bits (normal)">24</td>
+<td data-label="Sign, exponent and mantissa bits">1, 8, 23</td>
+<td data-label="Offset">127</td>
+<td data-label="Largest">3.4 × 10³⁸</td>
+<td data-label="Smallest above 0">1.4 × 10⁻⁴⁵</td>
+<td data-label="Values from 1 up to 2">8,388,608</td>
 </tr>
 <tr>
 <td data-label="Format">BF16</td>
-<td data-label="Sign, exponent, fraction bits">1, 8, 7</td>
-<td class="ta-r" data-label="Bias">127</td>
-<td class="ta-r" data-label="Largest finite">3.3895 × 10³⁸</td>
-<td class="ta-r" data-label="Smallest positive normal">1.1755 × 10⁻³⁸</td>
-<td class="ta-r" data-label="Smallest positive subnormal">9.1835 × 10⁻⁴¹</td>
-<td class="ta-r" data-label="Precision bits (normal)">8</td>
+<td data-label="Sign, exponent and mantissa bits">1, 8, 7</td>
+<td data-label="Offset">127</td>
+<td data-label="Largest">3.4 × 10³⁸</td>
+<td data-label="Smallest above 0">9.2 × 10⁻⁴¹</td>
+<td data-label="Values from 1 up to 2">128</td>
 </tr>
 <tr>
 <td data-label="Format">FP16</td>
-<td data-label="Sign, exponent, fraction bits">1, 5, 10</td>
-<td class="ta-r" data-label="Bias">15</td>
-<td class="ta-r" data-label="Largest finite">65,504</td>
-<td class="ta-r" data-label="Smallest positive normal">6.1035 × 10⁻⁵</td>
-<td class="ta-r" data-label="Smallest positive subnormal">5.9605 × 10⁻⁸</td>
-<td class="ta-r" data-label="Precision bits (normal)">11</td>
+<td data-label="Sign, exponent and mantissa bits">1, 5, 10</td>
+<td data-label="Offset">15</td>
+<td data-label="Largest">65,504</td>
+<td data-label="Smallest above 0">6.0 × 10⁻⁸</td>
+<td data-label="Values from 1 up to 2">1,024</td>
 </tr>
 <tr>
-<td data-label="Format">FP8 E4M3</td>
-<td data-label="Sign, exponent, fraction bits">1, 4, 3</td>
-<td class="ta-r" data-label="Bias">7</td>
-<td class="ta-r" data-label="Largest finite">448</td>
-<td class="ta-r" data-label="Smallest positive normal">2⁻⁶ = 0.015625</td>
-<td class="ta-r" data-label="Smallest positive subnormal">2⁻⁹ = 0.001953125</td>
-<td class="ta-r" data-label="Precision bits (normal)">4</td>
+<td data-label="Format">FP8, E5M2</td>
+<td data-label="Sign, exponent and mantissa bits">1, 5, 2</td>
+<td data-label="Offset">15</td>
+<td data-label="Largest">57,344</td>
+<td data-label="Smallest above 0">1.5 × 10⁻⁵</td>
+<td data-label="Values from 1 up to 2">4</td>
 </tr>
 <tr>
-<td data-label="Format">FP8 E5M2</td>
-<td data-label="Sign, exponent, fraction bits">1, 5, 2</td>
-<td class="ta-r" data-label="Bias">15</td>
-<td class="ta-r" data-label="Largest finite">57,344</td>
-<td class="ta-r" data-label="Smallest positive normal">2⁻¹⁴ ≈ 6.1035 × 10⁻⁵</td>
-<td class="ta-r" data-label="Smallest positive subnormal">2⁻¹⁶ ≈ 1.5259 × 10⁻⁵</td>
-<td class="ta-r" data-label="Precision bits (normal)">3</td>
+<td data-label="Format">FP8, E4M3</td>
+<td data-label="Sign, exponent and mantissa bits">1, 4, 3</td>
+<td data-label="Offset">7</td>
+<td data-label="Largest">448</td>
+<td data-label="Smallest above 0">0.0020</td>
+<td data-label="Values from 1 up to 2">8</td>
 </tr>
 <tr>
-<td data-label="Format">FP4 E2M1</td>
-<td data-label="Sign, exponent, fraction bits">1, 2, 1</td>
-<td class="ta-r" data-label="Bias">1</td>
-<td class="ta-r" data-label="Largest finite">6</td>
-<td class="ta-r" data-label="Smallest positive normal">1.0</td>
-<td class="ta-r" data-label="Smallest positive subnormal">0.5</td>
-<td class="ta-r" data-label="Precision bits (normal)">2</td>
+<td data-label="Format">FP4, E2M1</td>
+<td data-label="Sign, exponent and mantissa bits">1, 2, 1</td>
+<td data-label="Offset">1</td>
+<td data-label="Largest">6</td>
+<td data-label="Smallest above 0">0.5</td>
+<td data-label="Values from 1 up to 2">2</td>
 </tr>
 <tr>
-<td data-label="Format">E8M0 scale</td>
-<td data-label="Sign, exponent, fraction bits">0, 8, 0</td>
-<td class="ta-r" data-label="Bias">127</td>
-<td class="ta-r" data-label="Largest finite">2¹²⁷</td>
-<td class="ta-r" data-label="Smallest positive normal">2⁻¹²⁷</td>
-<td class="ta-r" data-label="Smallest positive subnormal">none</td>
-<td class="ta-r" data-label="Precision bits (normal)">1 (a power of two only)</td>
+<td data-label="Format">E8M0</td>
+<td data-label="Sign, exponent and mantissa bits">0, 8, 0</td>
+<td data-label="Offset">127</td>
+<td data-label="Largest">1.7 × 10³⁸</td>
+<td data-label="Smallest above 0">5.9 × 10⁻³⁹</td>
+<td data-label="Values from 1 up to 2">1</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Calculated from the bit layouts in the cited format specifications. FP8 E4M3 is the OCP E4M3 variant used by DeepSeek: no infinities, one sign, four exponent bits and three fraction bits (<a href="https://arxiv.org/abs/2209.05433">FP8 Formats for Deep Learning</a>, §3). E5M2 follows the IEEE convention, with infinities and NaNs. E2M1 values are from <a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">NVFP4</a>. E8M0 is the shared-exponent format of the <a href="https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf">OCP microscaling specification</a>.</em></p>
-<p>FP32 and BF16 have the same eight exponent bits, so they cover the same range at the top and bottom. BF16 gives up precision for that range: 8 significant bits instead of 24. FP16 has 11 significant bits but only five exponent bits, so its largest value is 65,504. This is why BF16 is used for training state and for values whose scale is uncertain, while FP16 is used where its narrow range is enough.</p>
-<h3 id="the-sixteen-fp4-codes">The sixteen FP4 codes</h3>
-<p>FP4 E2M1 has 16 bit patterns in all. Their decoded values are exactly:</p>
+<p><em>Calculated from the bits.</em></p>
+<p>V4.1 uses all of these but FP16 and E5M2. BF16 is FP32 with the last 16 bits cut off, so it reaches as far, in coarser steps. FP16 has finer steps than BF16 but stops at 65,504. E8M0 has no sign, no mantissa and no zero. It holds powers of two, and serves only as a scale (<a href="https://arxiv.org/html/2310.10537v3#S2.SS2">microscaling paper, §2.2</a>).</p>
+<p>E2M1 has so few values that they fit in one table. The top row gives the exponent and the mantissa:</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 2" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Sign</th>
+<th scope="col"><code>000</code></th>
+<th scope="col"><code>001</code></th>
+<th scope="col"><code>010</code></th>
+<th scope="col"><code>011</code></th>
+<th scope="col"><code>100</code></th>
+<th scope="col"><code>101</code></th>
+<th scope="col"><code>110</code></th>
+<th scope="col"><code>111</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Sign"><code>0</code></td>
+<td data-label="000">0</td>
+<td data-label="001">0.5</td>
+<td data-label="010">1</td>
+<td data-label="011">1.5</td>
+<td data-label="100">2</td>
+<td data-label="101">3</td>
+<td data-label="110">4</td>
+<td data-label="111">6</td>
+</tr>
+<tr>
+<td data-label="Sign"><code>1</code></td>
+<td data-label="000">−0</td>
+<td data-label="001">−0.5</td>
+<td data-label="010">−1</td>
+<td data-label="011">−1.5</td>
+<td data-label="100">−2</td>
+<td data-label="101">−3</td>
+<td data-label="110">−4</td>
+<td data-label="111">−6</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="names-in-the-released-files">
+<h2 id="names-in-the-released-files">Names in the released files</h2>
+<p>The settings file and the weight files use names of their own (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214</a>):</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Sign and exponent bits</th>
-<th scope="col" class="ta-r">Fraction 0</th>
-<th scope="col" class="ta-r">Fraction 1</th>
+<th scope="col">Format</th>
+<th scope="col">In <code>config.json</code></th>
+<th scope="col">In the weight files</th>
+<th scope="col">Which weights</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Sign and exponent bits">000</td>
-<td class="ta-r" data-label="Fraction 0">+0</td>
-<td class="ta-r" data-label="Fraction 1">+0.5</td>
+<td data-label="Format">FP32</td>
+<td data-label="In config.json"></td>
+<td data-label="In the weight files"><code>F32</code></td>
+<td data-label="Which weights">The gates' biases, the mixing of the copies, attention's sinks</td>
 </tr>
 <tr>
-<td data-label="Sign and exponent bits">001</td>
-<td class="ta-r" data-label="Fraction 0">+1.0</td>
-<td class="ta-r" data-label="Fraction 1">+1.5</td>
+<td data-label="Format">BF16</td>
+<td data-label="In config.json"><code>bfloat16</code></td>
+<td data-label="In the weight files"><code>BF16</code></td>
+<td data-label="Which weights">The word table, the output head, the gates, the compressors, the index keys' matrices, the norms, the path for pictures</td>
 </tr>
 <tr>
-<td data-label="Sign and exponent bits">010</td>
-<td class="ta-r" data-label="Fraction 0">+2.0</td>
-<td class="ta-r" data-label="Fraction 1">+3.0</td>
+<td data-label="Format">FP8, E4M3</td>
+<td data-label="In config.json"><code>fp8</code></td>
+<td data-label="In the weight files"><code>F8_E4M3</code></td>
+<td data-label="Which weights">Engram's tables, attention, the shared experts</td>
 </tr>
 <tr>
-<td data-label="Sign and exponent bits">011</td>
-<td class="ta-r" data-label="Fraction 0">+4.0</td>
-<td class="ta-r" data-label="Fraction 1">+6.0</td>
+<td data-label="Format">FP4, E2M1</td>
+<td data-label="In config.json"><code>fp4</code></td>
+<td data-label="In the weight files"><code>I8</code></td>
+<td data-label="Which weights">The routed experts</td>
 </tr>
 <tr>
-<td data-label="Sign and exponent bits">100</td>
-<td class="ta-r" data-label="Fraction 0">−0</td>
-<td class="ta-r" data-label="Fraction 1">−0.5</td>
-</tr>
-<tr>
-<td data-label="Sign and exponent bits">101</td>
-<td class="ta-r" data-label="Fraction 0">−1.0</td>
-<td class="ta-r" data-label="Fraction 1">−1.5</td>
-</tr>
-<tr>
-<td data-label="Sign and exponent bits">110</td>
-<td class="ta-r" data-label="Fraction 0">−2.0</td>
-<td class="ta-r" data-label="Fraction 1">−3.0</td>
-</tr>
-<tr>
-<td data-label="Sign and exponent bits">111</td>
-<td class="ta-r" data-label="Fraction 0">−4.0</td>
-<td class="ta-r" data-label="Fraction 1">−6.0</td>
+<td data-label="Format">E8M0</td>
+<td data-label="In config.json"><code>ue8m0</code></td>
+<td data-label="In the weight files"><code>F8_E8M0</code></td>
+<td data-label="Which weights">The scales of all FP8 and FP4 weights</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Calculated by the E2M1 rule: bias 1, one fraction bit. The positive zero and negative zero behave as the same real number in arithmetic; only the sign bit differs.</em></p>
-<p>The values are not evenly spaced. They are widely spaced between 2 and 6 because two exponent bits have to cover the whole range. The gap from 4 to 6 cannot be filled by a midpoint value: the next representable number below 6 is 4. That coarseness is why chapter 11 spends a scale for each small group of numbers and why the model keeps its short-attention windows in FP8 instead of FP4.</p>
+<p><code>I8</code> usually means whole numbers of 8 bits. Here each byte holds two FP4 numbers instead, because the file format has no name for them (<a href="ch16.html#counting-the-parameters">chapter 16</a>).</p>
 </section>
-<section class="chapter-sec sec-other" aria-labelledby="shared-scales">
-<h2 id="shared-scales">Shared scales</h2>
-<p>Storing a small number of low-precision codes is only useful if the group can be mapped back to real magnitudes. A <strong>scale</strong> does that: each code <em>q</em> is multiplied by a scale <em>s</em> to give an approximation <em>s</em> × <em>q</em>. The scale can be one number for a row, a block, a tensor or a whole group. A smaller group can follow its values more closely, at the cost of storing more scales.</p>
-<p>Two families of scale appear in this book:</p>
-<ul>
-<li><strong>A power-of-two scale.</strong> The scale is 2^e, stored as the exponent <em>e</em> in E8M0. Multiplication by a power of two changes only the exponent of an ordinary binary floating-point number, so it introduces no rounding error of its own. The E8M0 format has eight exponent bits, no sign, no fraction and a bias of 127; it represents powers from 2⁻¹²⁷ to 2¹²⁷. E8M0 is used for FP8 weights and activations and for the MXFP4 expert weights and indexer keys.</li>
-<li><strong>A fitted FP8 scale.</strong> The scale is itself an FP8 E4M3 number. It can be any value the format represents, not only a power of two, so it can sit closer to the largest magnitude in its group. A non-power-of-two scale makes the reconstructed steps unevenly spaced in general, and its own rounding has to be counted. DeepSeek's FP4 stores use one E4M3 scale per 16 numbers and no second-level global scale. That is the NVFP4 idea without NVFP4's outer FP32 scale.</li>
-</ul>
-<p>The <strong>MX</strong> formats of the OCP specification share one E8M0 scale across each block of 32 values. MXFP8 uses E4M3 or E5M2 codes with that shared exponent; MXFP4 uses E2M1 codes with it. <strong>NVFP4</strong>, by contrast, uses E2M1 codes, one E4M3 scale per 16 values and one FP32 scale for the whole tensor. DeepSeek's FP4 main cache takes the first two of those ideas and omits the third (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">V4.1 report, §2.4.4</a>).</p>
-<h3 id="which-scale-each-part-uses">Which scale each part uses</h3>
-<div class="table-wrap table-scroll" role="region" aria-label="Table 3" tabindex="0"><table>
+<section class="chapter-sec sec-other" aria-labelledby="one-scale-for-a-group">
+<h2 id="one-scale-for-a-group">One scale for a group</h2>
+<p>Eight bits, or even four, can't cover the range of the numbers in a model. So each group of neighbours shares a scale, and each number is its code times that scale. The scales cost a little space:</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 4" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Part</th>
-<th scope="col">Codes</th>
+<th scope="col">Used for</th>
+<th scope="col">Numbers</th>
 <th scope="col">Group</th>
 <th scope="col">Scale</th>
-<th scope="col" class="ta-r">Bits per value including scales</th>
+<th scope="col">Bits for each number</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Part">Routed experts' weights</td>
-<td data-label="Codes">E2M1</td>
-<td data-label="Group">32 inputs</td>
+<td data-label="Used for">Matrices in FP8</td>
+<td data-label="Numbers">E4M3</td>
+<td data-label="Group">32 × 32</td>
 <td data-label="Scale">E8M0</td>
-<td class="ta-r" data-label="Bits per value including scales">4.25</td>
+<td data-label="Bits for each number">8.01</td>
 </tr>
 <tr>
-<td data-label="Part">Other FP8 weights</td>
-<td data-label="Codes">E4M3</td>
-<td data-label="Group">32 × 32 block</td>
+<td data-label="Used for">Engram's tables, windows, inputs of matrices</td>
+<td data-label="Numbers">E4M3</td>
+<td data-label="Group">32</td>
 <td data-label="Scale">E8M0</td>
-<td class="ta-r" data-label="Bits per value including scales">8.01</td>
+<td data-label="Bits for each number">8.25</td>
 </tr>
 <tr>
-<td data-label="Part">Engram tables</td>
-<td data-label="Codes">E4M3</td>
-<td data-label="Group">32 in a row</td>
+<td data-label="Used for">Routed experts, index keys and index queries</td>
+<td data-label="Numbers">E2M1</td>
+<td data-label="Group">32</td>
 <td data-label="Scale">E8M0</td>
-<td class="ta-r" data-label="Bits per value including scales">8.25</td>
+<td data-label="Bits for each number">4.25</td>
 </tr>
 <tr>
-<td data-label="Part">Linear-layer inputs</td>
-<td data-label="Codes">E4M3</td>
-<td data-label="Group">32 values</td>
-<td data-label="Scale">E8M0</td>
-<td class="ta-r" data-label="Bits per value including scales">8.25</td>
-</tr>
-<tr>
-<td data-label="Part">Short-window KV entries</td>
-<td data-label="Codes">E4M3</td>
-<td data-label="Group">32 values</td>
-<td data-label="Scale">E8M0</td>
-<td class="ta-r" data-label="Bits per value including scales">8.25</td>
-</tr>
-<tr>
-<td data-label="Part">Long-range KV entries</td>
-<td data-label="Codes">E2M1</td>
-<td data-label="Group">16 values</td>
+<td data-label="Used for">Long-range entries</td>
+<td data-label="Numbers">E2M1</td>
+<td data-label="Group">16</td>
 <td data-label="Scale">E4M3</td>
-<td class="ta-r" data-label="Bits per value including scales">4.5</td>
-</tr>
-<tr>
-<td data-label="Part">Indexer keys and queries</td>
-<td data-label="Codes">E2M1</td>
-<td data-label="Group">32 values</td>
-<td data-label="Scale">E8M0</td>
-<td class="ta-r" data-label="Bits per value including scales">4.25</td>
+<td data-label="Bits for each number">4.5</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>From <a href="ch11.html">chapter 11</a>, where the layouts, checkpoint evidence and report sections are given. The bit counts are calculated; for example, E2M1 at 4 bits per value plus one 8-bit E4M3 scale per 16 values is 4.5 bits.</em></p>
+<p>The third row is the standard format MXFP4 (<a href="https://arxiv.org/html/2310.10537v3#S2.SS2">microscaling paper, §2.2</a>). The fourth is close to NVIDIA's NVFP4, which adds one more scale for the whole tensor (<a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">NVIDIA</a>). V4.1 leaves that scale out (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">V4.1 report, §2.4.4</a>).</p>
+<p>Here are four numbers, rounded to FP4 with both kinds of scale. Real groups have 16 or 32.</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 5" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">First</th>
+<th scope="col">Second</th>
+<th scope="col">Third</th>
+<th scope="col">Fourth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Number</td>
+<td data-label="First">0.7</td>
+<td data-label="Second">−2.1</td>
+<td data-label="Third">3.3</td>
+<td data-label="Fourth">0.2</td>
+</tr>
+<tr>
+<td data-label=""><strong>Scale in E8M0: 1</strong></td>
+<td data-label="First"></td>
+<td data-label="Second"></td>
+<td data-label="Third"></td>
+<td data-label="Fourth"></td>
+</tr>
+<tr>
+<td data-label="">Divided by the scale</td>
+<td data-label="First">0.7</td>
+<td data-label="Second">−2.1</td>
+<td data-label="Third">3.3</td>
+<td data-label="Fourth">0.2</td>
+</tr>
+<tr>
+<td data-label="">Nearest code</td>
+<td data-label="First">0.5</td>
+<td data-label="Second">−2</td>
+<td data-label="Third">3</td>
+<td data-label="Fourth">0</td>
+</tr>
+<tr>
+<td data-label="">Read back</td>
+<td data-label="First">0.5</td>
+<td data-label="Second">−2</td>
+<td data-label="Third">3</td>
+<td data-label="Fourth">0</td>
+</tr>
+<tr>
+<td data-label=""><strong>Scale in E4M3: 0.5625</strong></td>
+<td data-label="First"></td>
+<td data-label="Second"></td>
+<td data-label="Third"></td>
+<td data-label="Fourth"></td>
+</tr>
+<tr>
+<td data-label="">Divided by the scale</td>
+<td data-label="First">1.24</td>
+<td data-label="Second">−3.73</td>
+<td data-label="Third">5.87</td>
+<td data-label="Fourth">0.36</td>
+</tr>
+<tr>
+<td data-label="">Nearest code</td>
+<td data-label="First">1</td>
+<td data-label="Second">−4</td>
+<td data-label="Third">6</td>
+<td data-label="Fourth">0.5</td>
+</tr>
+<tr>
+<td data-label="">Read back</td>
+<td data-label="First">0.5625</td>
+<td data-label="Second">−2.25</td>
+<td data-label="Third">3.375</td>
+<td data-label="Fourth">0.28125</td>
+</tr>
+</tbody>
+</table></div>
+<p>The largest number, 3.3, should become the largest code, 6. That asks for a scale of 3.3 ÷ 6 = 0.55. E8M0 has only powers of two, and the next one up is 1. E4M3 has 0.5625, which is much closer. The typical error is 0.21 with the first scale and 0.12 with the second. <a href="ch11.html#one-multiplier-for-many-numbers">Chapter 11</a> makes the same comparison with groups of real size.</p>
 </section>
-<section class="chapter-sec sec-other" aria-labelledby="worked-conversions">
-<h2 id="worked-conversions">Worked conversions</h2>
-<h3 id="one-e4m3-value">One E4M3 value</h3>
-<p>Take the eight E4M3 bits <code>0 1010 110</code>: sign 0, exponent field 10, fraction field 6. For a normal value the exponent is 10 − 7 = 3 and the fraction is 6 ÷ 8 = 0.75. Its value is 1.75 × 2³ = <strong>14</strong>. The bit pattern <code>0 0000 100</code> is subnormal: sign 0, exponent field 0, fraction 4. Its value is (4 ÷ 8) × 2⁻⁶ = 0.5 ÷ 64 = <strong>0.0078125</strong>. The largest pattern, <code>0 1111 110</code>, is 1.75 × 2⁸ = <strong>448</strong>; the all-ones mantissa patterns in the top exponent row are the NaNs that replace E4M3's infinities.</p>
-<h3 id="one-stored-kv-entry">One stored KV entry</h3>
-<p>A long-range KV entry in V4.1 has 512 E2M1 codes (256 bytes) and 32 E4M3 scales (32 bytes), one scale for each run of 16 values. An index key beside it has 128 E2M1 codes (64 bytes) and four E8M0 scales (4 bytes), one for each run of 32. One stored layer entry with its index key is therefore 288 + 68 = <strong>356 bytes</strong> (calculated). Three storing layers keep one entry per two tokens and the fourth keeps one per token, so 3 × 356 ÷ 2 + 356 = <strong>890 bytes per token</strong> (<a href="ch11.html#the-readers-check">chapter 11, the reader's check</a>).</p>
-<h3 id="why-a-4-bit-entry-can-exceed-6">Why a 4-bit entry can exceed 6</h3>
-<p>A group of E2M1 codes holds numbers up to 6 only if its scale is 1. A scale is itself an E4M3 number, whose largest finite value is 448. Multiplying the largest code, 6, by the largest possible scale, 448, gives <strong>2,688</strong> (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">V4.1 report, §2.4.4</a>). That is the format's ceiling, not a value observed in the model. The report says the largest RMSNorm weight magnitude in V4.1 is about 1, after RMSNorm the 512-number latent has length at most about √512, or 22.6, before rotation, and the largest observed magnitude during training is around 10, so 2,688 is far above the numbers the cache meets.</p>
-</section>
-<section class="chapter-sec sec-other" aria-labelledby="rounding-and-addition-order">
-<h2 id="rounding-and-addition-order">Rounding and addition order</h2>
-<p>Shared scales decide which values are representable; rounding decides which representable value a calculation reaches. The rule for the common round-to-nearest mode is: choose the nearest representable value, and when two are equally near choose the one with an even last bit. A number below the smallest positive subnormal rounds to zero; a value above the largest finite number becomes infinity where the format has one.</p>
-<p>Precision also makes arithmetic non-associative. In BF16, at 256 the spacing between adjacent values is 2^(8 − 7) = 2. Adding 1 to 256 lies halfway between 256 and 258 and ties to even, which is 256. Thus <code>(256 + 1) + 1 = 256</code>, while <code>256 + (1 + 1) = 258</code> (calculated). The same numbers give a unique real answer in exact arithmetic and two different BF16 answers in two parenthesizations. This is one reason <a href="ch19.html">chapter 19</a> distinguishes a deterministic kernel from a unique mathematical answer: a deterministic kernel fixes the order, and the order fixes the rounded result.</p>
-</section>
-<section class="chapter-sec sec-other" aria-labelledby="quick-distinctions">
-<h2 id="quick-distinctions">Quick distinctions</h2>
-<ul>
-<li><strong>BF16 is not a small FP16.</strong> It trades precision for FP32's exponent range.</li>
-<li><strong>FP8 E4M3 is not integer int8.</strong> Its values include fractions and powers of two; its largest finite value is 448, not 255.</li>
-<li><strong>FP4 is not int4.</strong> E2M1's sixteen codes are signed floating-point values from −6 to 6, not the integers −8 to 7.</li>
-<li><strong>MXFP4 and the KV store's FP4 are different layouts.</strong> MXFP4 uses one E8M0 scale per 32 values. The main KV cache uses one E4M3 scale per 16 values and no global FP32 scale. Both use E2M1 codes.</li>
-<li><strong>Power-of-two scales and fitted scales trade range for accuracy.</strong> E8M0 is exact and simple; an E4M3 scale can be closer to the data, as Figure 11.2 in <a href="ch11.html">chapter 11</a> shows.</li>
-</ul>
+<section class="chapter-sec sec-other" aria-labelledby="why-the-order-of-a-sum-matters">
+<h2 id="why-the-order-of-a-sum-matters">Why the order of a sum matters</h2>
+<p>In BF16, the numbers from 256 on come in steps of 2: 256, 258, 260. So 256 + 1 lies halfway between two of them. The rule for such ties is to take the one whose last bit is 0, which is 256. Adding another 1 gives 256 again. But 1 + 1 is 2, and 256 + 2 is 258. The same three numbers, added in another order, give another sum.</p>
+<p>That's harmless in itself. But a program that adds in a different order each time gives different results each time. <a href="ch19.html#the-same-bits-every-time">Chapter 19</a> shows how DeepSeek's kernels avoid this.</p>
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -302,38 +366,28 @@
 </thead>
 <tbody>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2209.05433">FP8 Formats for Deep Learning</a></td>
-<td data-label="Used for">E4M3 and E5M2 layouts, ranges and finite-value conventions</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2209.05433">FP8 Formats for Deep Learning</a>, §3.1</td>
+<td data-label="Used for">The two FP8 formats, and how E4M3 reaches 448</td>
 <td data-label="Key"><code>micikevicius2022fp8</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2310.10537">Microscaling Data Formats for Deep Learning</a></td>
-<td data-label="Used for">MX block size, shared E8M0 exponent, subnormals and rounding</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2310.10537">Microscaling Data Formats for Deep Learning</a>, §2.2</td>
+<td data-label="Used for">E8M0 as a scale, and the format MXFP4</td>
 <td data-label="Key"><code>rouhani2023mx</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf">OCP Microscaling Formats (MX) Specification v1.0</a></td>
-<td data-label="Used for">Normative E8M0 and MX definitions</td>
-<td data-label="Key"><code>ocp2023mx</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">Introducing NVFP4</a></td>
-<td data-label="Used for">E2M1 values and the two-level NVFP4 scale</td>
+<td data-label="Source"><a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">Introducing NVFP4 for Efficient and Accurate Low-Precision Inference</a></td>
+<td data-label="Used for">NVFP4 and its two scales</td>
 <td data-label="Key"><code>nvidia2025nvfp4</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.4.2, §2.4.4</td>
-<td data-label="Used for">DeepSeek's chosen formats, scale groups and magnitude bound</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.4.4</td>
+<td data-label="Used for">The format of the long-range entries, without a scale for the whole tensor</td>
 <td data-label="Key"><code>deepseek2026v41</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §5.2.1</td>
-<td data-label="Used for">FP4 experts and indexer quantisation-aware training</td>
-<td data-label="Key"><code>deepseek2026v4</code></td>
-</tr>
-<tr>
 <td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
-<td data-label="Used for"><code>quantization_config</code> and cached-entry layouts</td>
+<td data-label="Used for">Names of the formats in the settings file and the weight files</td>
 <td data-label="Key"><code>deepseek2026v41flash1214</code></td>
 </tr>
 </tbody>
@@ -346,7 +400,7 @@
   <a class="pager-next" href="appendix-d.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix D · Symbols and glossary</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

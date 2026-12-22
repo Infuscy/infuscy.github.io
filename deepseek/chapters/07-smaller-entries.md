@@ -1,6 +1,6 @@
 # 7. Smaller entries: from multi-query attention to MLA
 
-*Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part II, A smaller memory. First draft, 15 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 As a model reads, it stores a record of every token, and in a long session that record can outgrow the GPU it runs on. This chapter is about the size of one entry in that record. It follows DeepSeek from 2,048 numbers per entry in DeepSeek-V1 67B to 512 in DeepSeek-V4.1-Flash-1214, and shows what each step saves and what it costs.
 

@@ -1,70 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 385" width="760" height="385" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-<title id="t">Figure 22.1. One conversation on two tracks</title>
-<desc id="d">One conversation on two tracks, using an encoder-generated example. The upper panel, headed What the user sees, shows three API messages: System You are a helpful assistant., User What is 2+2?, and Assistant with a pale orange reasoning pill Simple arithmetic. and a pale blue answer pill 2 + 2 = 4. Below, the line encode_messages(messages, thinking_mode="thinking", reasoning_effort=42) introduces the exact prompt, headed What the encoder writes and labelled 56 tokens, 245 characters and 273 UTF-8 bytes. It is drawn as consecutive chips in a light grey panel: blue control-token chips carry names and IDs from tokenizer.json (BOS 0, System 128799, User 128803, Assistant 128804, think 128821, /think 128822, EOS 1); white chips carry literal text, including the effort line Reasoning Effort: 42 (range 1-100, the higher the value, the more thorough the reasoning), You are a helpful assistant., What is 2+2?, Simple arithmetic. and 2 + 2 = 4. An orange chip with two return arrows stands for the two newline bytes between the effort line and the system text. A note says boxes are consecutive and gaps are drawing only; rows wrap for layout. The footer legend identifies control tokens, literal text and real newlines and notes no trailing newline.</desc>
-<rect x="0" y="0" width="760" height="385" fill="#ffffff"/>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker></defs>
-<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One conversation on two tracks</text>
-<text x="744" y="26" font-size="11.5" font-weight="400" fill="#666666" text-anchor="end">thinking mode, effort 42</text>
-<text x="16" y="50" font-size="13" font-weight="600" fill="#191919" text-anchor="start">What the user sees</text>
-<rect x="16.00" y="58.00" width="728.00" height="140.00" fill="#f3f3f3" rx="4"/>
-<rect x="28.00" y="70.00" width="66.00" height="22.00" fill="#bed8f6" rx="2"/>
-<text x="61" y="85" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">System</text>
-<text x="104" y="85.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">You are a helpful assistant.</text>
-<rect x="28.00" y="98.00" width="66.00" height="22.00" fill="#bed8f6" rx="2"/>
-<text x="61" y="113" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">User</text>
-<text x="104" y="113.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">What is 2+2?</text>
-<rect x="28.00" y="126.00" width="84.00" height="22.00" fill="#bed8f6" rx="2"/>
-<text x="70" y="141" font-size="11" font-weight="600" fill="#191919" text-anchor="middle">Assistant</text>
-<rect x="120.00" y="126.00" width="162.00" height="22.00" fill="#fbd4c1" rx="2"/>
-<text x="201" y="141.5" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">reasoning: Simple arithmetic.</text>
-<rect x="290.00" y="126.00" width="134.00" height="22.00" fill="#eef4fc" rx="2"/>
-<text x="357" y="141.5" font-size="11" font-weight="400" fill="#191919" text-anchor="middle">answer: 2 + 2 = 4.</text>
-<text x="440" y="141.5" font-size="11" font-weight="400" fill="#666666" text-anchor="start">three API messages, in order</text>
-<text x="16" y="222" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start" font-family="Consolas, 'Courier New', monospace">encode_messages(messages, thinking_mode="thinking", reasoning_effort=42)</text>
-<text x="744" y="222" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">boxes are consecutive; gaps are drawing only</text>
-<text x="16" y="250" font-size="13" font-weight="600" fill="#191919" text-anchor="start">What the encoder writes</text>
-<text x="744" y="250" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">56 tokens · 245 characters · 273 UTF-8 bytes</text>
-<rect x="16.00" y="256.00" width="728.00" height="79.00" fill="#f3f3f3" rx="4"/>
-<rect x="16.00" y="262.00" width="38.00" height="30.00" fill="#bed8f6" rx="2"/>
-<text x="35" y="275.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">BOS</text>
-<text x="35" y="286.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">0</text>
-<rect x="59.00" y="262.00" width="51.50" height="30.00" fill="#bed8f6" rx="2"/>
-<text x="84.748" y="275.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">System</text>
-<text x="84.748" y="286.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128799</text>
-<rect x="115.50" y="262.00" width="457.23" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
-<text x="121.496" y="280" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">Reasoning Effort: 42 (range 1-100, the higher the value, the more thorough the reasoning)</text>
-<rect x="577.73" y="262.00" width="34.00" height="28.00" fill="#fdf0e9" rx="2" stroke="#f47230" stroke-width="1"/>
-<text x="594.73" y="280.5" font-size="11" font-weight="600" fill="#a84310" text-anchor="middle">↵↵</text>
-<rect x="616.73" y="262.00" width="98.48" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
-<text x="622.73" y="280" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">You are a helpful </text>
-<rect x="16.00" y="297.00" width="56.75" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
-<text x="22" y="315" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">assistant.</text>
-<rect x="77.75" y="297.00" width="38.00" height="30.00" fill="#bed8f6" rx="2"/>
-<text x="96.75" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">User</text>
-<text x="96.75" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128803</text>
-<rect x="120.75" y="297.00" width="76.50" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
-<text x="126.75" y="315" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">What is 2+2?</text>
-<rect x="202.25" y="297.00" width="60.00" height="30.00" fill="#bed8f6" rx="2"/>
-<text x="232.25" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">Assistant</text>
-<text x="232.25" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128804</text>
-<rect x="267.25" y="297.00" width="41.25" height="30.00" fill="#bed8f6" rx="2"/>
-<text x="287.875" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">think</text>
-<text x="287.875" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128821</text>
-<rect x="313.50" y="297.00" width="101.25" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
-<text x="319.5" y="315" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">Simple arithmetic.</text>
-<rect x="419.75" y="297.00" width="46.00" height="30.00" fill="#bed8f6" rx="2"/>
-<text x="442.75" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">/think</text>
-<text x="442.75" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">128822</text>
-<rect x="470.75" y="297.00" width="60.00" height="28.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
-<text x="476.75" y="315" font-size="11.2" font-weight="400" fill="#191919" text-anchor="start">2 + 2 = 4.</text>
-<rect x="535.75" y="297.00" width="38.00" height="30.00" fill="#bed8f6" rx="2"/>
-<text x="554.75" y="310.5" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle">EOS</text>
-<text x="554.75" y="321.5" font-size="8" font-weight="400" fill="#555555" text-anchor="middle">1</text>
-<rect x="16.00" y="349.00" width="13.00" height="13.00" fill="#bed8f6" rx="2"/>
-<text x="35" y="360" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">control token, with its ID</text>
-<rect x="205.00" y="349.00" width="13.00" height="13.00" fill="#ffffff" rx="2" stroke="#c2c2c2" stroke-width="1"/>
-<text x="224" y="360" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">literal text</text>
-<rect x="320.00" y="349.00" width="13.00" height="13.00" fill="#fdf0e9" rx="2" stroke="#f47230" stroke-width="1"/>
-<text x="339" y="360" font-size="10.5" font-weight="400" fill="#191919" text-anchor="start">real newline; two arrows mean two</text>
-<text x="744" y="360" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">no trailing newline</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 483" width="760" height="483" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 22.1. One chat, as an app stores it and as the model reads it</title>
+<desc id="d">Two columns with five rows. On the left are the messages an app stores: the instructions with one tool and high effort, the user's question whether it's warm in Oslo, the model's thinking and its call to get_weather, the tool's reply of 3 degrees, and the model's thinking and answer. On the right is what the model reads and writes, one run of 381 tokens, 31 of them special. The instructions begin with the start token and the System token, then the effort line, the text and the description of the tool. The question stands after the User token, followed by the Assistant token and the opening think token. The model writes its thinking, the closing think token, a block of calls and the end token. The tool's reply comes back after a User token, between tool_result tags. The model then writes its thinking and its answer, and ends with the end token.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="483.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">What the app stores</text>
+<text x="270" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">What the model reads and writes</text>
+<rect x="16.00" y="42.00" width="234.00" height="110.00" fill="#ffffff" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="26" y="62" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Instructions</text>
+<text x="26" y="80" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">You are a helpful assistant.</text>
+<text x="26" y="97" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">One tool: get_weather(city)</text>
+<text x="26" y="114" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">Effort: high</text>
+<rect x="270.00" y="42.00" width="474.00" height="110.00" fill="#f5f5f5" rx="5"/>
+<rect x="282.00" y="52.00" width="153.48" height="19.00" fill="#257de0" rx="3"/><text x="358.738" y="65.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;｜begin▁of▁sentence｜&gt;</text><rect x="440.48" y="52.00" width="88.39" height="19.00" fill="#257de0" rx="3"/><text x="484.672" y="65.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;｜System｜&gt;</text><text x="282" y="90" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Reasoning Effort: 75 (range 1-100, the higher …)</text><text x="282" y="114" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">You are a helpful assistant.</text><text x="282" y="138" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">## Tools …  (258 tokens, with get_weather's line)</text>
+<line x1="253.00" y1="97.00" x2="266.00" y2="97.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="16.00" y="160.00" width="234.00" height="47.00" fill="#ffffff" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="26" y="180" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">User</text>
+<text x="26" y="198" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">Is it warm in Oslo?</text>
+<rect x="270.00" y="160.00" width="474.00" height="47.00" fill="#f5f5f5" rx="5"/>
+<rect x="282.00" y="170.00" width="74.20" height="19.00" fill="#257de0" rx="3"/><text x="319.1" y="183.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;｜User｜&gt;</text><text x="361.2" y="184" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Is it warm in Oslo?</text><rect x="466.80" y="170.00" width="97.40" height="19.00" fill="#257de0" rx="3"/><text x="515.5" y="183.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;｜Assistant｜&gt;</text><rect x="569.20" y="170.00" width="53.00" height="19.00" fill="#257de0" rx="3"/><text x="595.7" y="183.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;think&gt;</text>
+<line x1="253.00" y1="183.50" x2="266.00" y2="183.50" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="16.00" y="215.00" width="234.00" height="86.00" fill="#ffffff" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="26" y="235" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Model</text>
+<text x="26" y="253" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">Thinking: Check the weather first.</text>
+<text x="26" y="270" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">Calls get_weather, city: Oslo</text>
+<rect x="270.00" y="215.00" width="474.00" height="86.00" fill="#fef0e8" rx="5"/>
+<text x="282" y="239" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Check the weather first.</text><rect x="415.70" y="225.00" width="57.70" height="19.00" fill="#257de0" rx="3"/><text x="444.55" y="238.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;/think&gt;</text><text x="282" y="263" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">A block of calls, with</text><rect x="399.00" y="249.00" width="65.20" height="19.00" fill="#257de0" rx="3"/><text x="431.597" y="262.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">｜DSML｜</text><text x="469.197" y="263" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">in each of its tags</text><rect x="282.00" y="273.00" width="143.48" height="19.00" fill="#257de0" rx="3"/><text x="353.738" y="286.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;｜end▁of▁sentence｜&gt;</text>
+<line x1="253.00" y1="258.00" x2="266.00" y2="258.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="16.00" y="309.00" width="234.00" height="62.00" fill="#ffffff" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="26" y="329" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Tool</text>
+<text x="26" y="347" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">{"celsius": 3}</text>
+<rect x="270.00" y="309.00" width="474.00" height="62.00" fill="#f5f5f5" rx="5"/>
+<rect x="282.00" y="319.00" width="74.20" height="19.00" fill="#257de0" rx="3"/><text x="319.1" y="332.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;｜User｜&gt;</text><text x="361.2" y="333" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">&lt;tool_result&gt;{"celsius": 3}&lt;/tool_result&gt;</text><rect x="282.00" y="343.00" width="97.40" height="19.00" fill="#257de0" rx="3"/><text x="330.7" y="356.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;｜Assistant｜&gt;</text><rect x="384.40" y="343.00" width="53.00" height="19.00" fill="#257de0" rx="3"/><text x="410.9" y="356.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;think&gt;</text>
+<line x1="253.00" y1="340.00" x2="266.00" y2="340.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="16.00" y="379.00" width="234.00" height="64.00" fill="#ffffff" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="26" y="399" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Model</text>
+<text x="26" y="417" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">Thinking: 3 °C isn't warm.</text>
+<text x="26" y="434" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">No, it's 3 °C.</text>
+<rect x="270.00" y="379.00" width="474.00" height="64.00" fill="#fef0e8" rx="5"/>
+<text x="282" y="403" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">3 °C isn't warm.</text><rect x="371.99" y="389.00" width="57.70" height="19.00" fill="#257de0" rx="3"/><text x="400.841" y="402.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;/think&gt;</text><text x="434.691" y="403" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">No, it's 3 °C.</text><rect x="506.48" y="389.00" width="143.48" height="19.00" fill="#257de0" rx="3"/><text x="578.222" y="402.82" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">&lt;｜end▁of▁sentence｜&gt;</text>
+<line x1="253.00" y1="411.00" x2="266.00" y2="411.00" stroke="#666666" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="270.00" y="457.00" width="14.00" height="14.00" fill="#fef0e8" rx="2" stroke="#f47230" stroke-width="1"/>
+<text x="290" y="469" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Written by the model</text>
+<rect x="430.00" y="457.00" width="14.00" height="14.00" fill="#f5f5f5" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="450" y="469" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Only read</text>
+<rect x="526.00" y="457.00" width="14.00" height="14.00" fill="#257de0" rx="2"/>
+<text x="546" y="469" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Special token</text>
+<text x="16" y="469" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">381 tokens in all, 31 of them special</text>
 </svg>

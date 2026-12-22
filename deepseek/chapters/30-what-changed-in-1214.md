@@ -1,292 +1,231 @@
 # 30. What changed in 1214
 
-*Part VII, The 1214 release. First draft, 20 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part VII, The 1214 release. First draft, 22 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
-On 14 December 2026, the model behind the `deepseek-flash` API changed again. The previous public release was V4.1-Flash-1017 on 17 October, and before that came V4.1-Flash in September. The December release is called V4.1-Flash-1214. This chapter compares the three published snapshots file by file. It separates three questions that a model name cannot answer: whether the architecture or settings changed, whether the prompt was built differently, and whether the numbers in the weights are new. The first can be answered exactly from released files. The second is partly visible in code and partly a matter for DeepSeek's hosted service. The third is established only in part.
+DeepSeek-V4.1-Flash-1214, the model this book builds towards, came out on 14 December 2026. Its card says what it does better than the versions before it, but not how it was made. This chapter compares the three versions, first file by file and then weight by weight, to find out what changed.
 
-**New to this?** Read from the top. The chapter uses the prompt format from [chapter 22](22-what-the-model-reads-and-writes.md) and the counts from [chapter 16](16-the-whole-model.md), and recalls each term where it's first needed.
+**New to this?** Read [chapter 22](22-what-the-model-reads-and-writes.md) for how a conversation is written as a prompt, and [chapter 29](29-measuring-the-model.md) for what a score can show.
 
-**Already know the September design?** Start at [the eleven files](#the-eleven-files), or at [the blueprint page](#the-blueprint-page). The first shows exactly what was compared; the second gathers the hashes, changed lines and method in one place.
+**Already know how releases work?** Skip to [How far the weights moved](#how-far-the-weights-moved), then go to [the blueprint page](#the-blueprint-page).
 
 ## The problem
 
-A developer's code does not mention a date. It sends a conversation to `deepseek-flash` and receives an answer. In September, October and December that name pointed to three releases, each with different weights and a different model card. The API calls and prices stayed the same ([changelog](https://api-docs.deepseek.com/updates/)). The change therefore happens inside something the caller cannot see.
+A new version arrives with a card full of higher scores. For a builder, three questions stay open:
 
-Three practical questions follow:
+- **Is it still the same design?** If a setting or a matrix changed, the counts in chapters 7 to 16 no longer hold.
+- **What has to change around it?** A program that ran the old version may need new code for the new one.
+- **Is it better for the work at hand?** Scores also move with luck, and with the program around the model ([chapter 29](29-measuring-the-model.md)).
 
-- **Does the architecture still match the book?** If a configuration value or a matrix shape changed in December, every count in chapters 7 to 16 would need checking.
-- **Must an existing client change?** A prompt encoder that turns user text into model tokens is part of the interface. If the meaning of a token sequence changes, a client that kept its old encoder can send a different prompt from the one it displays.
-- **What evidence supports the claimed improvements?** The December model card reports higher scores than October on five benchmarks. Those are measurements made by DeepSeek, using named harnesses. They are not evidence about the training method.
-
-Files can settle the first and second questions in large part. They cannot settle the third beyond recording who reported what. The difficult part is not finding a difference between two releases. It is telling a difference in weights, a difference in code and a difference in the way a score was measured from one another.
-
-The comparison here covers three public Hugging Face snapshots: September at revision `314113f8a7dadb388215396ba5fbee2c610a04d6`, October at `08c8657f02291e11b6f6b63e0e16014f8e748518`, and December at `1589ebaad349c28fa53ee02584ff0b48c1728522`. It does not rely on a moving `main` branch. A fixed revision is a promise that the bytes compared on 20 December will still be the bytes found through the same link later ([September repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/tree/314113f8a7dadb388215396ba5fbee2c610a04d6), [October repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/08c8657f02291e11b6f6b63e0e16014f8e748518), [December repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522)).
+The card answers none of them fully. The files do better. Every version's files are public, down to the last weight.
 
 ## How it works
 
-### Three releases on one API name
+The first three subsections compare what can be read. The fourth measures the weights, and the last looks at results.
 
-Figure 30.1 places the three releases on one line. September introduced the design this book describes. The 1017 model card calls October a minor update that improved reasoning, coding, agentic tasks and visual benchmarks ([1017 model card, line 45](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md#L45)); its announcement promoted stronger performance, faster task completion and shorter outputs ([October announcement](https://api-docs.deepseek.com/news/news261017/)). December was presented as a further step in capability and a large cut in task wall-clock time through parallel tool calls ([December announcement](https://api-docs.deepseek.com/news/news261214/)). Nothing in those announcements describes a new attention mechanism, optimiser or layer count.
+### Three versions in three months
 
-![Figure 30.1. A timeline from September to December 2026 with three public V4.1-Flash releases. On 10 September, V4.1-Flash introduced the 40-layer Causal Encoder-Decoder design and published the technical report. On 17 October, V4.1-Flash-1017 arrived as a minor update with a new model-card table. On 14 December, V4.1-Flash-1214 arrived with new weight files and a changed prompt encoder. All three share the same config.json and the same inference model, kernel, vision and Engram files. A bar underneath shows that the technical report still describes the September design; no technical report was published with the December weights.](figures/30-1-release-timeline.svg)
+September's V4.1-Flash brought the new design, the report and the first weights. The next version, 1017, followed on 17 October, and 1214 on 14 December. The numbers are dates, with the month first.
 
-*Figure 30.1. Three V4.1-Flash releases between September and December 2026, and the evidence published with each.*
+All three have been served under one name, `deepseek-flash`, with the same calls and at the same price ([changelog](https://api-docs.deepseek.com/updates/)). So a program that uses this name has had three different models behind it, though its own code never changed.
 
-The names carry dates, not architecture versions. V4.1-Flash-1017 and V4.1-Flash-1214 both begin with `V4.1-Flash`. Their model cards link back to September and to each other ([1214 model card, Introduction](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L39-L41)). The December model card calls itself an "upgraded release" and says it builds on both earlier ones ([model card, line 41](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L41)). That wording is a claim about the release. The file comparison below tests which parts of the design it leaves intact.
+The files don't move like that. Each version has its own page on Hugging Face, and each state of a page has its own number, called a commit. A builder should **pin** the version: write down the commit, and load exactly those files. The comparisons here use pinned versions of [September's](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/tree/314113f8a7dadb388215396ba5fbee2c610a04d6), [October's](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/08c8657f02291e11b6f6b63e0e16014f8e748518) and [December's](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522) files. Figure 30.1 sums up what changed between them.
 
-One asymmetry matters from the start. The technical report was published with the September model. It describes V4.1-Flash, its architecture, training and September evaluation ([V4.1 report, abstract](https://arxiv.org/html/2609.19969v1)). No revised report accompanied October or December. Chapter [29](29-measuring-the-model.md) handles the September evaluation. This chapter keeps September's design and December's files apart.
+![Figure 30.1. A line of time from September to December 2026 with three dots: V4.1-Flash on 10 September, 1017 on 17 October, which is 37 days later, and 1214 on 14 December, 58 days after that. Below each dot is a column. September brought the new design, the technical report, the guide to the tests, the first weights and the name deepseek-flash. The other two columns compare a version with the one before. In October, the weights are new, with reinforcement learning, and the chat template changed, so that medium effort is now 75. The design, settings, model code, tokeniser, prompt code, name and price stayed the same. In December, the weights are new with no method given, the prompt code changed and remembers the real marks, and the template changed and refuses typed picture marks. Everything else stayed the same.](figures/30-1-release-timeline.svg)
 
-### Comparing files by their contents
+*Figure 30.1. Three versions on one line of time, and what each one changed.*
 
-File names and sizes are weak evidence. A configuration file can keep its name and size after a value changes. A Python file can change while its line count stays similar. The comparison therefore hashes the contents of each file and records whether the bytes are identical. A SHA-256 hash is a fingerprint: if two files have the same fingerprint, their bytes agree; if it differs, the bytes differ. The result is deterministic and does not require reading a long diff.
+### Compare the files first
 
-The three trees share 84 files: 48 weight shards and 36 others. Setting aside the shards, the weight index, `tokenizer.json`, `LICENSE`, `.gitattributes` and the two example JPEGs leaves 30 code, settings, fixture, template, documentation and test files. Across those 30, 23 are byte-identical in September and December and seven differ. The seven are `README.md`, `chat_template.jinja`, `encoding/README.md`, `encoding/encoding.py`, `encoding/test_encoding.py`, `inference/generate.py` and `inference/image_processor.py`. Counting all 84 common files instead, 26 are identical and 58 changed: the 48 shards, the weight index, those seven, `.gitattributes` and `inference/examples/images/corn.jpeg`. The narrower 30-file count includes prose and tests. It is not the eleven-file comparison promised in the outline, which restricts the question to code and settings needed to run and encode the model.
+Two versions can be compared without downloading them. For each file, Hugging Face lists a **fingerprint**, a long number worked out from the file's content. If two fingerprints are equal, so are the files.
 
-The chosen eleven are the two configuration files, the four inference files that define the model's execution, the two inference scripts that call the encoder, the encoder implementation, the tokenizer configuration and the chat template. Figure 30.2 displays their state. Seven have identical contents in all three snapshots. One, `chat_template.jinja`, changed in October and changed again in December. Three more changed in December: `encoding/encoding.py`, `inference/generate.py` and `inference/image_processor.py`. In total, seven never changed and four did.
+September's version has 90 files, October's 84 and December's 85. In each, 48 files hold the weights, and 16 hold code and settings. Eleven of these 16 are the same in all three versions (calculated). They hold the model's settings, the code that runs it, and the tokeniser.
 
-![Figure 30.2. A three-column comparison matrix for eleven code and settings files at the September, October and December snapshots. Each cell shows the first eight hex digits of the file's SHA-256 hash. Seven rows, for config.json, inference/config.json, inference/model.py, inference/kernel.py, inference/vision.py, inference/engram.py and tokenizer_config.json, have the same hash in all three columns. chat_template.jinja has three different hashes: d959d804 in September, 95b7033a in October and fdcec095 in December. inference/generate.py, inference/image_processor.py and encoding/encoding.py match between September and October and get new hashes in December: 6ebc1484, a7879f4e and bd194ea0 respectively. A summary at the bottom reads seven files unchanged and four changed by December.](figures/30-2-file-changes.svg)
+So 1214 has the design that chapters 7 to 16 describe. The weight files confirm it. Each one starts with a list of its tensors. All 96,085 tensors have the same name, shape and number format in the three versions (calculated from these lists).
 
-*Figure 30.2. The eleven-file comparison: seven files never changed; four changed by December.*
+The other five files all deal with writing prompts. They're the subject of the next part.
 
-This is evidence about code and settings, not about weights. The `tensor` files are not among the eleven. Reading their metadata requires a separate comparison, described below. Nor does a changed hash by itself say whether a change is a bug fix, a new feature or a safety measure. Those answers come from the lines inside the four files, and from the encoder's tests.
+A new fingerprint doesn't always mean a new model. One example picture got one only because it's now stored in another way. Byte for byte, the picture is the same. And 256 tensors of the vision encoder moved from the first weight file into 32 others.
 
-### Seven files that did not change
+What's missing counts too. The technical report and the guide to DeepSeek's tests come only with September's version.
 
-The stable group begins with `config.json` and `inference/config.json`. Both are byte-identical in September, October and December. The first is the public model configuration: 40 layers, width 5,120, four residual copies, 384 routed experts per layer, two Engram tables, three DSpark blocks and a 32-block vision encoder ([config.json](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json)). The second is the smaller configuration used by the reference inference implementation ([inference/config.json](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/config.json)). Since both are unchanged, none of the settings marked "in the code" in chapters 7 to 20 changes in December.
+### Prompts built more safely
 
-The four inference Python files that define and run the model's operations are also unchanged: `model.py`, `kernel.py`, `vision.py` and `engram.py`. The other two inference Python files in the eleven, `generate.py` and `image_processor.py`, are the callers that changed. The model's attention, compressor and indexer classes therefore describe the same operations, with the same names and calls, in all three releases ([inference/model.py](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py)). The vision encoder and Engram implementation likewise remain fixed ([inference/vision.py](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/vision.py), [inference/engram.py](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/engram.py)). `tokenizer_config.json` is the eleventh file and is also identical, so the tokenizer's declared special-token setup is unchanged ([tokenizer_config.json](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/tokenizer_config.json)).
+A user can type `<｜Assistant｜>`, the mark that starts the model's turn. In September's and October's example programs, the typed text became the real mark ([chapter 22](22-what-the-model-reads-and-writes.md#text-that-looks-like-a-special-token)). So a user could write a false turn of the model into the conversation.
 
-One further file supports the same conclusion without entering the count. The `tokenizer.json` file has the same Git object identifier and the same 6,367,257 bytes in all three trees. The vocabulary and merge rules are therefore the same too. The December change is not a new tokenizer in the ordinary sense. It is a new rule for deciding which pieces of a prompt should be looked up as control tokens.
+In December's version, the program remembers which marks it wrote itself. The prompt carries a list of their positions ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L56-L78)). A new function, `tokenize_prompt`, gives only these places their special numbers. It cuts all other text into ordinary tokens ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L156-L187)).
 
-This result constrains what changed in December. Any improvement claimed for 1214 can come from different learned weights, from changes to how the prompt is tokenised, or from changes in the surrounding agent harness during evaluation. It cannot come from a newly configured layer count, expert count, cache layout or kernel implementation. Those are unchanged files. The comparison does not, of course, prove that the implementation is correct or efficient. It only shows that the same implementation is being used.
+This list is easily lost. It's attached to the prompt in the program's memory, and isn't part of the text. When a prompt is saved, or sent to another program as text, the list stays behind. `tokenize_prompt` then stops with an error ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L163-L164)). But the function that prepares pictures doesn't. It treats plain text in the old, unsafe way, without a warning ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/image_processor.py#L153-L157)). So the rule for a builder is to send token numbers from program to program, not text.
 
-### The four files that changed
+October's one change to the code is easy to miss. The chat template describes the prompt format to other programs. In September's template, the effort word `medium` meant 62 ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/chat_template.jinja#L19)). Since October it has meant 75 ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/chat_template.jinja#L27)). The same request now makes the model think harder.
 
-Figure 30.2 is easiest to read from the bottom up. Three of the four changing files are about turning a conversation into token IDs and turning generated IDs back into a reply. The fourth is the Jinja template supplied alongside the Python encoder.
+### How far the weights moved
 
-**The encoder.** `encoding/encoding.py` grows from a program that mostly returns ordinary strings to one that returns a string subclass called `_Prompt`. The subclass adds `special_spans`, a tuple of character ranges that mark pieces of the visible prompt as template controls ([`_Prompt`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L56-L78)). Ordinary text remains an ordinary string. Whenever the encoder inserts a role marker, an end-of-turn marker or a thought delimiter, it wraps that piece with `_special()` so its range is recorded. Whenever it joins pieces, `_join_prompts()` carries their ranges into the joined string. The visible prompt does not gain extra characters. The structure becomes explicit.
+All 48 weight files are new. How new are they? Each version takes 510 GB, so downloading all three would mean 1.5 TB. But the list at the start of each file also says where each tensor lies. So a program can fetch single slices. This chapter compares the same 329 slices of each version, 19 MB for each.
 
-The main new function is `tokenize_prompt(prompt, tokenizer)` ([`tokenize_prompt`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L156-L187)). It accepts only an intact `_Prompt`, not a plain string. It builds a temporary copy of the tokenizer's backend with the added-token table removed, then hashes the backend's vocabulary and added-token counts so an old cached copy cannot survive vocabulary changes. It walks the recorded spans: ordinary segments are encoded by the stripped tokenizer, while each special span must exist in the tokenizer's added-token table and is emitted as its own ID. The original tokenizer is not modified.
+The measure is the **relative change**: the size of the difference, divided by the size of the weights. It's 0% if nothing changed. Two unrelated matrices of the same size would give about 141%.
 
-The details make the purpose clear. `_literal_tokenizer` clears both `padding` and `truncation` on its private copy, because batch settings on the caller's tokenizer should not shorten or pad an individual prompt ([`_literal_tokenizer`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L144-L153)). `_strip_input_spans` removes annotations that a caller may have attached to copied message data before composing a new prompt ([`_strip_input_spans`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L130-L141)). `_assistant_content` marks the eight grounding markers (`polygon`, `point`, `box` and `ref`, with opening and closing forms) when, and only when, they appear in assistant content, reasoning or tool arguments ([`_assistant_content`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L123-L127)). The image placeholder is inserted with `_special` so a real image keeps its image ID ([`process_image_messages`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L506-L528)).
+Figure 30.2 shows it for nine parts of the model. The grey marks give a scale. They show how far V4-Flash moved in its whole post-training, from its public [base model](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base) to its [final version](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash). V4.1's base model isn't public.
 
-The September encoder could produce the same visible prompt strings. Its golden fixtures are unchanged in December, byte for byte. What it could not do was distinguish a role marker written by the template from exactly the same characters typed by a user. The returned value was a string, so that history was gone before tokenisation. The full test for this is `test_literal_user_tokens_keep_template_boundaries`, which asks the encoder to place `<think>`, `｜DSML｜` and `<｜ref｜>` inside an ordinary user sentence and checks that none becomes a control ID ([test, lines 571 to 581](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L571-L581)).
+![Figure 30.2. On the left, a dot plot of the relative change of nine parts of the model, on a scale from 0 to 14%. A blue dot marks the step from September to October, an orange dot the step from October to December, and a grey bar V4's whole post-training. The orange dot is always furthest to the right. Shared experts: 8.5 and 12.9, V4 7.7. Attention: 6.5 and 10.5, V4 5.4. Vision encoder: 4.4 and 6.6, not measured in V4. Word table: 1.8 and 2.4, V4 1.4. Engram tables: 1.3 and 1.7, not measured in V4. On the right, the word table's path is a triangle drawn to scale. September to October measures 1.76%, October to December 2.36%, and September to December 2.94%. The right angle lies at October, where the second step began.](figures/30-2-how-far.svg)
 
-**The two callers.** `inference/generate.py` now imports `tokenize_prompt` and passes its result to the model instead of calling the tokenizer directly. Both the interactive text path and the multimodal preprocessing path use it. In `generate()`, the line `toks.append(eos_id)` also puts the end-of-sequence ID back after decoding slices it off, so each returned completion includes its terminator ([generate.py, lines 85 to 87](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/generate.py#L85-L87), [lines 154 to 160](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/generate.py#L154-L160)). `inference/image_processor.py` applies the new path only when the prompt is an intact `_Prompt`; a raw preformatted string keeps the old encoding route ([image_processor.py, lines 144 to 159](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/image_processor.py#L144-L159)). That preserves compatibility for callers who construct a prompt themselves, at the cost of not giving them the new protection.
+*Figure 30.2. How far each part moved, and the path of the word table drawn to scale. Calculated from slices of the released files.*
 
-**The template.** `chat_template.jinja` is a helper for chat systems that render prompts with Jinja. It changed in October and again in December. The October version added aliases for OpenAI-style thinking settings and accepted `thinking=true/false`; the December version fixed how tool-result blocks and assistant content blocks are carried through and rejects an image placeholder hidden inside a text block ([October template](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/chat_template.jinja), [December template](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/chat_template.jinja)). It is not the authority on the format. The December model card says the encoder is authoritative whenever the two disagree ([model card, line 67](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L67)).
+Two things stand out:
 
-One inconsistency sits beside that explanation. The October repository contains a `chat_template.jinja` file, verified against the pinned tree, while its README says the release "does not include a Jinja-format chat template" ([October README](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md#L67-L69)). The December README again includes a template, described as reference only. No explanation for October's sentence is given. The comparison uses the file that is present and does not try to guess which statement was intended.
+- **Every part that learns moved,** from the word table to the vision encoder. Even the Engram tables did, with their 768 million rows. All 3,072 rows sampled are different.
+- **December's step was the longest.** It was 1.2 to 1.7 times as long as October's, and about 1.5 to 2.5 times as long as V4's whole post-training. Attention, for example, moved by 5.4% in V4, by 6.5% in October and by 10.5% in December.
 
-### What the encoder now protects
+The drafter moved furthest: its first layer by 70%, and then by 24%. It has to learn to follow each new version of the main network ([chapter 28](28-dspark-drafting-ahead.md#training-the-drafter)).
 
-The change has a simple demonstration. In the September encoder, a user message containing the literal tag `<｜Assistant｜>` comes back inside a plain string. If the whole string is handed to the tokenizer, every occurrence of the tag becomes token ID 128,804, the special ID for an assistant role marker. The model cannot tell that one occurrence was typed by the user and another came from the template.
+One part didn't move at all. The balancing biases spread the tokens evenly over the experts ([chapter 12](12-experts.md#spreading-the-load)). All 80 lists of them are the same in October and December, bit for bit. V4's post-training left its biases alone too, apart from one almost equal shift in each layer, which changes no choice. So the balancing works in pre-training only. DeepSeek's reports don't say so, but a builder has to know.
 
-The December encoder produces the *same visible string* for the same message. It returns a `_Prompt`, not a plain `str`. Passing that object to `tokenize_prompt` gives a different ID sequence. The typed tag is split into ordinary subword pieces, while the real assistant marker at the end stays one special token. Calling `tokenizer.encode()` directly on the displayed text still produces the unsafe sequence; the protection belongs to the intact object and the new function, not to the characters alone.
+**Did December's training start from October's weights, or from September's again?** The distances can tell. Two unrelated changes to millions of numbers are almost exactly at right angles to each other. So the three versions form a triangle, and its right angle lies where the second step began. For the word table, October's step was 1.76%, and the two possible paths give:
 
-![Figure 30.3. Two tokenisations of the same visible prompt. The user message is Quote this tag: <｜Assistant｜> and stop, followed by the template's assistant turn header and end-of-thought marker. In the top row, direct tokenization turns both occurrences of the tag into special ID 128804: the user's quoted tag is indistinguishable from the template marker. In the bottom row, the 1214 tokenize_prompt keeps the template's BOS, User, Assistant and end-of-thought IDs as controls and encodes the quoted tag as five ordinary pieces, with the overall sequence extending from 13 to 16 tokens. Both rows decode to the same displayed text.](figures/30-3-literal-tags.svg)
+```text
+from October on:          √(1.76² + 2.36²) = 2.94%      expected from September to December
+from September again:     √(1.76² + 2.94²) = 3.43%      expected from October to December
+```
 
-*Figure 30.3. Direct tokenisation treats quoted text as a role marker; the intact 1214 prompt keeps template controls and user text apart.*
+September and December are 2.94% apart, just as the first line expects. October and December are only 2.36% apart, not 3.43%. So December's training went on from October's weights, or from weights very close to them.
 
-The example is produced by the pinned September and December encoders with the December tokenizer, which is also unchanged from September. The message is one user turn, `Quote this tag: <｜Assistant｜> and stop.`, encoded in chat mode. Both encoders display the same 89-character prompt, `<｜begin▁of▁sentence｜><｜User｜>Quote this tag: <｜Assistant｜> and stop.<｜Assistant｜></think>`. A direct call to the tokenizer gives 13 IDs: `[0, 128803, 70404, 566, 14316, 28, 223, 128804, 305, 6409, 16, 128804, 128822]`. Two of them are ID 128,804: the user's quotation and the real role marker. The new function gives 16 IDs: `[0, 128803, 70404, 566, 14316, 28, 818, 28217, 88031, 28217, 32, 305, 6409, 16, 128804, 128822]`. Only the second 128,804 is the template's role marker. The first is replaced by five ordinary tokens that decode to the same fullwidth bars, letters and brackets. The final two IDs are the real assistant marker and `</think>`.
+All this shows how far the model moved, not what moved it. A long training with small steps can cover the same distance as a short one with large steps.
 
-The same rule covers all control-token spellings in user text and tool results, not just the assistant token. The added test covers `<think>`, `｜DSML｜` and `<｜ref｜>`. It also checks that the template's opening BOS ID and closing assistant and thought IDs survive ([test, lines 571 to 581](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L571-L581)). The broader suite checks that a previous prompt quoted inside a new user or tool message receives only one set of role IDs, that real image placeholders keep the image ID while lookalike text does not become a control, and that padding or truncation settings on the caller's tokenizer do not alter the result ([tests, lines 584 to 680](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/test_encoding.py#L584-L680)).
+### What got better
 
-The grounding markers are the deliberate exception. In assistant content, reasoning and tool arguments, the eight polygon, point, box and ref markers remain control tokens, because the model generates them to point at objects or regions. In user text and tool results they are ordinary text. Genuine image placeholders are always controls, because each one corresponds to an actual image in the multimodal input ([README, lines 57 to 66](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/README.md#L57-L66)).
+On the five tests in its model card, 1214 beats 1017 by wide margins. Terminal-Bench 4.1, for example, rises from 39.2 to 61.1 ([card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md?plain=1#L45-L55)). DeepSeek adds that the model "still trails leading proprietary models" ([card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md?plain=1#L41)).
 
-This is the main substantive change visible in the December Python. It is an interface correction more than a new model feature. The visible prompt did not change for the repository's five golden fixtures. The sequence of IDs can now differ when a prompt contains characters that look like controls, and that difference is the point.
+The [announcement](https://api-docs.deepseek.com/news/news261214/) names one more aim. 1214 should help with its own training, by writing kernels and designing training software. DeepSeek built two tests of its own to measure this. Nobody outside can repeat them.
 
-### New weights under the same shapes
+It's also faster, the card says. 1214 writes about as much as 1017, but asks for several tools at once. So it waits less often for their results. Figure 30.3 redraws DeepSeek's chart of the effect.
 
-A release can change weights without changing the code that runs them. The checks so far establish the stable code. The weight files answer the other half.
+![Figure 30.3. Two line charts of the score against the minutes one task takes. Each version has a line with three points, for low, high and maximum effort. On DeepSWE v1.1, 1017 scores 74% in 28, 76% in 34, 80% in 48 minutes, and 1214 scores 81% in 14, 83% in 19, 83% in 21 minutes. On Terminal-Bench 4.1, 1017 scores 33% in 67, 33% in 82, 39% in 88 minutes, and 1214 scores 48% in 39, 51% in 50, 61% in 58 minutes. In both charts, the orange line of 1214 lies above the blue line of 1017 and to its left, so it scores more in less time. The values are read from the chart in the model card.](figures/30-3-score-and-time.svg)
 
-All three trees contain `model.safetensors.index.json`. Each index describes 96,085 tensors across 48 shard files and gives a total size of 510,286,023,000 bytes, the same total counted in [chapter 16](16-the-whole-model.md). They have exactly the same set of tensor names. That is what an unchanged architecture predicts: every parameter still exists at the same name and shape. October's index is byte-identical to September's. December's assigns 256 of those names to a different shard, all moved out of the first shard.
+*Figure 30.3. Score against time for one task, at three levels of effort. Values read from the chart in the model card.*
 
-The contents are not the same. Each shard has a Git object identifier in the repository tree. All 48 shard identifiers differ between September and December, and all 48 differ between October and December as well. The first shard, for example, has object identifier `ed64b2e00da7669b19a7f0b8244bf87d3ab9980a` in September and `c8aa56b0c331bed492316cd339805e83c2835902` in December (first 40 hex digits as recorded by Hugging Face). Its file size falls from 970,533,624 bytes to 148,030,088 bytes because the tensors were redistributed among shards: the index assigns 256 tensor names to a different shard in December. Fifteen shard sizes happen to be equal in the two months, but none of their hashes is. Equal size is not equal content.
+On DeepSWE, 1214 at low effort scores as much as 1017 did at maximum effort. It takes 14 minutes for a task instead of 48.
 
-The index also shows that 256 tensor names moved to another shard. The first shard now holds fewer of them. This reshuffling matters to anyone validating a download file by file: the filenames still run from `model-00001-of-00048` to `model-00048-of-00048`, but a September checksum list cannot be reused for December. It does not show a change in tensor shape or count.
+Do these gains hold elsewhere? Vals AI, an outside tester, has run seven of its tests with both versions ([1017](https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1017), [1214](https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214)):
 
-Taken together, the frozen configuration, frozen model code and new shard identifiers support a precise statement: V4.1-Flash-1214 uses new trained weights for the same architecture and settings as September and October. They do not show how those weights were obtained. The index records what the model contains, not the process that produced it.
+| Test | What it asks for | 1017 | 1214 | Time for one task |
+|---|---|---|---|---|
+| Terminal-Bench 4.1 | Hard tasks on a command line | 30.3 ± 3.2 | 45.0 ± 5.2 | From 41 to 37 minutes |
+| Finance Agent | The work of a financial analyst | 62.9 ± 2.0 | 65.2 ± 2.0 | From 15 to 8 minutes |
+| HLAB-Vals | Legal work with documents | 14.2 ± 2.8 | 15.8 ± 3.1 | From 22 to 18 minutes |
+| EMB | Financial models in Excel | 69.2 ± 2.4 | 69.3 ± 2.4 | From 33 to 12 minutes |
+| Vibe Code Bench | Web applications from scratch | 74.6 ± 3.6 | 72.9 ± 4.1 | From 16 to 12 minutes |
+| Tax Agent Bench | Questions on US company tax | 44.4 ± 3.6 | 41.8 ± 3.6 | From 21 to 11 minutes |
+| Legal Research Bench | Research in US law | 51.0 ± 3.5 | 44.2 ± 3.5 | From 35 to 15 minutes |
 
-### What DeepSeek says improved
+*The ± is one standard error. Some names are shortened.*
 
-The release note and the model card report scores from DeepSeek's own runs. They should be read as claims with stated harnesses, not as independent measurements.
+The gain in speed holds up. 1214 is faster on all seven, by 10% to 64%. Part of that may be the service, which can be faster on one day than on another. The gain in quality is narrower. Only on Terminal-Bench is the gap larger than luck can explain. Of the other six scores, three went up and three went down, all within the reach of luck.
 
-The changelog lists five headline results for 1214: Terminal-Bench 4.1 at 61.1, Terminal-Bench Science 0.1 at 46.5, SWE-sweep at 13.1, OSWorld V2.1 at 83.3 and THU-ResearchMath at 65.7 ([Change Log, 14 December 2026](https://api-docs.deepseek.com/updates/)). The model card compares all five with October and several other models. Terminal-Bench 4.1 rises from 39.2 for 1017 to 61.1 for 1214, while Terminal-Bench Science 0.1 rises from 11.3 to 46.5. The card's notes say coding-agent benchmarks use the Claude Code harness; OSWorld scores marked with an asterisk use an official offline subset of 82 tasks; THU-ResearchMath is a private 65-problem test from Tsinghua University ([model card, lines 43 to 55](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L43-L55)). Those are different evaluations from the September report's tables. They do not replace them, and a comparison across them is not like for like.
+How much the model writes depends on the work. Artificial Analysis counted 235,000 output tokens for each task with 1214, against 156,000 with 1017 ([1214](https://artificialanalysis.ai/models/deepseek-v4-1-flash), [1017](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017)). At Vals AI, six of the seven tests became cheaper, at the same price per token. So the cost has to be measured on the tasks that matter.
 
-The release note's central operational claim is about time. It says 1214 "keeps total output length comparable" to 1017 while using parallel tool calls to reduce tool-call round trips and wait time, shortening end-to-end task completion ([model card, line 57](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L57); [December announcement](https://api-docs.deepseek.com/news/news261214/)). The claim is not that the model writes fewer tokens. It is that the same work fits into less wall-clock time by overlapping waits for tools. Measuring that needs an agent harness, tool latency and a deadline. It is not visible in a file diff, and the released repository contains no measurements of it beyond the summary charts in the announcement.
-
-Outside evaluations put numbers beside those claims, on different tasks. At least six independent publishers had posted 1214 results by 20 December; [appendix F](../appendices/F-outside-evaluations.md) surveys them. Artificial Analysis publishes an Intelligence Index v5.1 over nine of its own evaluations. Its pages on 20 December scored 1214 at max effort at 38, against 31 for 1017, while reporting 16.4 minutes per index task for 1214 against 11.7 for 1017 ([Artificial Analysis](https://artificialanalysis.ai/models/deepseek-v4-1-flash)). The higher index and longer time are not a contradiction of DeepSeek's wall-clock claim: they measure a different mixture of tasks under a different harness, and do not compare per-task times on Terminal-Bench or DeepSWE.
-
-Paweł Huryn's Bug Hunt Bench offers another narrow check. It plants 105 real bugs across two production TypeScript repositories and has agents find and fix them in one round per repository, with a blind judge scoring only the diff. Both DeepSeek releases ran through DeepSeek Harness and the DeepSeek API. In the board snapshot of 20 December, 1214 fixed 49.0 of 105 on average at max effort over three runs, against 42.7 for 1017 over seven runs. At high effort the figures were 47.3 and 39.2; at low effort, 46.3 and 34.8. The actual bills averaged $3.25 for 1214 at max against $1.84 for 1017 at max ([Bug Hunt Bench](https://github.com/phuryn/bug-hunt-bench/tree/24a4f04a6e08d4220d90500e23fb2738ad7870dd)). This is a private, single-maintainer benchmark with withheld repositories. Its score out of 105 cannot be converted into any vendor percentage, and it does not test long context, vision or kernels. It does show the same direction of improvement on a third-party task set.
-
-October's announcement gives one training hint that the reports do not: it says 1017 uses "reinforcement learning with self-feedback" to improve end-to-end project development ([October announcement](https://api-docs.deepseek.com/news/news261017/)). That is a statement about 1017, not a description of 1214's recipe. The 1214 release announcement and model card give benchmark results, computer-use examples and claims about stronger self-training capabilities, but no corresponding training pipeline ([December announcement](https://api-docs.deepseek.com/news/news261214/)).
-
-One further official sentence matters for training. The 14 December changelog entry says "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214" ([Change Log](https://api-docs.deepseek.com/updates/)). It is the only official statement on hardware and does not give counts, a split between vendors, a training duration or a cost. [Chapter 21](21-the-pre-training-run.md) keeps it apart from the September report's training details.
-
-### What the files cannot establish
-
-The files settle the configuration, the weights' identity and the tokenisation path. They do not settle the quality of the change.
-
-A user's old client might call `encode_messages` and then `tokenizer.encode` on the returned text, as the September `generate.py` did. On ordinary messages that contains no control-like strings, the IDs are the same. On a message that quotes `<｜Assistant｜>` or another control token, that client still produces the old sequence, even if it downloads the December tokenizer. The fix is in the encoder and in the two inference callers; it is not a change to the vocabulary that a simple tokenizer update would inherit. Any integration that implements its own prompt assembly needs to apply the same boundary rule or adopt the released encoder.
-
-A user's evaluation also needs more than a model update. Benchmarks in the December card use a fixed harness and sometimes an offline task subset. The scores say something about that setup. They do not separate how much of the gain came from the new weights, how much from changed tool-call behaviour and how much from the harness or task set. The outside evaluations above used their own tasks and methods, so they cannot serve as a replication of DeepSeek's numbers. They add independent evidence that 1214 improved on 1017, not a check on each individual vendor score.
-
-The largest unknown is the training process. The October and December weights differ from September's, but the released code and cards describe neither the data nor the optimiser nor the post-training stages used to produce them. An entire release can therefore be new in its weights while leaving every architecture question in this book's earlier chapters untouched. That is the result of the comparison: continuity of design, a meaningful change to prompt tokenisation, new learned contents, and little evidence about how the new contents were made.
+In short, 1214 is September's design with better weights for long work with tools, and with safer prompts.
 
 ## The blueprint page
 
-This page covers the comparison of the three public V4.1-Flash repositories: the eleven files used in the check, the exact changes to the encoder and its callers, the weight metadata, and the official claims. Unless a different repository is named, commit-pinned links point to the December snapshot at `1589ebaad349c28fa53ee02584ff0b48c1728522`.
-
 Each value is marked as **reported** (DeepSeek states it), **in the code** (read from its released files) or **calculated** (worked out here).
 
-### Settings
+No setting changed, so this page lists files and parts instead.
 
-Every field of `config.json` and `inference/config.json` is the same in all three snapshots. The comparison therefore needs one row per file, not one per setting.
+### Changed since September
 
-| File | September hash | October hash | December hash | Status |
-|---|---|---|---|---|
-| `config.json` | `8be45ce04760` | `8be45ce04760` | `8be45ce04760` | In the code |
-| `inference/config.json` | `2e84f45cf1da` | `2e84f45cf1da` | `2e84f45cf1da` | In the code |
-| `inference/model.py` | `e5decd76fe70` | `e5decd76fe70` | `e5decd76fe70` | In the code |
-| `inference/kernel.py` | `1236c3507019` | `1236c3507019` | `1236c3507019` | In the code |
-| `inference/vision.py` | `5d49edc196a4` | `5d49edc196a4` | `5d49edc196a4` | In the code |
-| `inference/engram.py` | `11f35ecbead8` | `11f35ecbead8` | `11f35ecbead8` | In the code |
-| `inference/generate.py` | `8668d67f7d10` | `8668d67f7d10` | `6ebc1484a2d5` | In the code |
-| `inference/image_processor.py` | `482759e3bcc4` | `482759e3bcc4` | `a7879f4e2459` | In the code |
-| `encoding/encoding.py` | `13231c592e95` | `13231c592e95` | `bd194ea0bb5f` | In the code |
-| `tokenizer_config.json` | `6ac8c8dc065e` | `6ac8c8dc065e` | `6ac8c8dc065e` | In the code |
-| `chat_template.jinja` | `d959d804d510` | `95b7033a693b` | `fdcec095c496` | In the code |
+| Part | October's version | December's version | Status |
+|---|---|---|---|
+| The 48 weight files | New | New | In the code |
+| Names, shapes and formats of the tensors | The same | The same | Calculated |
+| Both `config.json` files | The same | The same | In the code |
+| `model.py`, `kernel.py`, `engram.py`, `vision.py`, `convert.py` | The same | The same | In the code |
+| `tokenizer.json`, `tokenizer_config.json` | The same | The same | In the code |
+| `run.sh`, `requirements.txt` | The same | The same | In the code |
+| `encoding.py` and its test program | The same | `tokenize_prompt`, and the positions of real marks | In the code |
+| `generate.py` | The same | Uses `tokenize_prompt`, and keeps the end mark of each reply | In the code |
+| `image_processor.py` | The same | Uses `tokenize_prompt`, except for plain text | In the code |
+| `chat_template.jinja` | `medium` effort is 75, and stricter checks of its input | Tool results can hold blocks, and typed picture marks are refused | In the code |
 
-*Calculated: SHA-256 of each pinned file, first 12 hex digits shown. Equal strings mean identical bytes. The full digests can be recomputed from the three commits above.*
-
-The table uses the eleven files that carry this model's settings, execution and prompt format. It excludes READMEs, tests, example files and dependency lists. Across the 30-file working subset defined above, 23 are unchanged and seven change by December; the extra changed files are documentation and tests. Across all 84 common files in the trees, 26 are unchanged and 58 change by December, including the shards and index. The number 7 of 11, and 4 of 11, uses the eleven-file set (calculated).
-
-### What changed in each file
-
-| File | September, October or December change | Effect on a caller |
-|---|---|---|
-| `encoding/encoding.py` | Returns `_Prompt` with `special_spans`; adds `tokenize_prompt`, `_literal_tokenizer`, `_join_prompts`, `_strip_input_spans` and `_assistant_content` | Must pass the intact prompt to `tokenize_prompt`; plain strings remain unsafe |
-| `inference/generate.py` | Calls `tokenize_prompt`; appends EOS after stripping it for decoding | Uses the new path; returned completions include EOS |
-| `inference/image_processor.py` | Uses `tokenize_prompt` for a `_Prompt`, legacy encode for raw strings | Multimodal prompts from the encoder get the new path |
-| `chat_template.jinja` | October adds thinking aliases; December adjusts content and tool-result blocks and rejects hidden image placeholders | Reference only; encoder wins a discrepancy |
-| `tokenizer.json` | Unchanged object identifier and size in all three trees | Vocabulary and merges are not the source of the change |
-
-*Status: in the code, from the pinned files. The tokenizer object identifier is repository metadata.*
+The old `generate.py` cut the end mark off every reply. Its own reader of replies stops with an error if that mark is missing ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L1106-L1107)).
 
 ### Values DeepSeek reports
 
-| Value | Reported | Where |
+| What | Value | Where |
 |---|---|---|
-| Release dates | 10 September, 17 October and 14 December 2026 | [September](https://api-docs.deepseek.com/news/news260910/), [October](https://api-docs.deepseek.com/news/news261017/) and [December](https://api-docs.deepseek.com/news/news261214/) announcements |
-| Training hardware statement | V4.1 Flash "jointly trained on NVIDIA and Ascend 950DT GPUs" | [Change Log](https://api-docs.deepseek.com/updates/), 14 December 2026 |
-| Terminal-Bench 4.1 | 61.1 in 1214; 39.2 in 1017 | [Change Log](https://api-docs.deepseek.com/updates/); [model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L45-L51) |
-| Terminal-Bench Science 0.1 | 46.5 in 1214; 11.3 in 1017 | [Change Log](https://api-docs.deepseek.com/updates/); [model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L45-L51) |
-| SWE-sweep and OSWorld V2.1 | 13.1 and 83.3 | [Change Log](https://api-docs.deepseek.com/updates/); offline subset of 82 tasks for starred OSWorld scores |
-| THU-ResearchMath | 65.7 | [Change Log](https://api-docs.deepseek.com/updates/); private 65-problem set |
-| Tool-call claim | Parallel tool calls reduce round trips and wait time at comparable total output length | [December announcement](https://api-docs.deepseek.com/news/news261214/); [model card, line 57](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md#L57) |
-| October training hint | 1017 uses "reinforcement learning with self-feedback" for project development | [October announcement](https://api-docs.deepseek.com/news/news261017/) |
+| Terminal-Bench 4.1 | 61.1, after 39.2 | Card, Introduction |
+| Terminal-Bench Science 0.1 | 46.5, after 11.3 | Card, Introduction |
+| SWE-sweep | 13.1, after 4.9 | Card, Introduction |
+| OSWorld V2.1, 82 tasks without internet | 83.3, after 74.9 | Card, Introduction |
+| THU-ResearchMath, 65 problems | 65.7, after 42.7 | Card, Introduction |
+| Scaffold for its coding tests | Claude Code | Card, Introduction |
+| `temperature` and `top_p` | 1.0 and 1.0 | Card, Minimal Inference |
+| Context and output | 1M tokens, of which at least 256K for output | Card, Minimal Inference |
 
-*Reported by DeepSeek. These are vendor-run or vendor-supplied statements, not independent replications. The scores use a different set of benchmarks and harnesses from the September report's Table 3.*
+*Card* stands for [1214's model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md?plain=1), followed by the heading to look under. The second score is always 1017's.
+
+### How far each part moved
+
+| Part | V4's post-training | September to October | October to December |
+|---|---|---|---|
+| Shared experts | 7.7% | 8.5% | 12.9% |
+| Experts | 7.2% | 7.7% | 10.9% |
+| Attention | 5.4% | 6.5% | 10.5% |
+| Mixing of the four copies | 4.1% | 5.3% | 8.9% |
+| Gate | 3.5% | 4.4% | 7.3% |
+| Vision encoder | Not in V4 | 4.4% | 6.6% |
+| Word table | 1.4% | 1.8% | 2.4% |
+| Output head | 0.9% | 1.4% | 2.2% |
+| Engram tables | Not in V4 | 1.3% | 1.7% |
+| Balancing biases | One equal shift per layer | Rounding only | 0% |
+
+*Calculated from slices. Weights stored in 8 or 4 bits are rounded, which makes small changes look larger. For attention, the experts and Engram, the table corrects for this with a simulation.*
 
 ### Order of steps
 
-Status: in the code, from the December `encoding/encoding.py`, `inference/generate.py` and `inference/image_processor.py`.
+1. **Pin** both versions by their commits.
+2. **Compare the fingerprints** of all files.
+3. **Read** every file that changed, line by line.
+4. **Compare the tensors** by name, shape and format, from the start of each weight file.
+5. **Sample the weights,** and work out the relative change of each part.
+6. **Run your own tasks** on both versions, with the same scaffold, effort and time limit.
+7. **Switch together:** the new weights, and the code that writes their prompts.
 
-1. **Compose the visible prompt.** The encoder lays out the system, user, assistant and tool turns using the roles, markers and templates described in [chapter 22](22-what-the-model-reads-and-writes.md). As each template marker is added, it is tagged as a special span.
-2. **Tag grounding markers.** In assistant content, reasoning and tool arguments, the eight region markers receive spans. The same characters in user text and tool results do not.
-3. **Tag real images.** Each genuine image placeholder receives a span; text that merely spells the placeholder does not.
-4. **Return an intact prompt.** The result is a `_Prompt`: a `str` subclass whose displayed text is ordinary text and whose `special_spans` record the tagged character ranges.
-5. **Strip the input copy.** Before composing from caller-supplied messages, annotations attached to that data are discarded so a caller cannot promote its own text into controls.
-6. **Make a literal tokenizer.** Remove the added-token table from a private copy of the backend, disable padding and truncation on that copy, and keep the special-token table for lookup.
-7. **Encode the gaps.** Encode each ordinary segment between spans with the literal tokenizer, without adding special tokens.
-8. **Insert controls by lookup.** For each span, require the exact control string in the tokenizer's added-token table and emit its ID. Reject an unknown control token.
-9. **Pass the IDs onward.** `generate.py` sends the resulting list to the model. Its returned completion now includes the EOS ID, and the image processor uses the same route for intact multimodal prompts.
-
-The same steps as formulas, for a prompt string *p* with control spans `[(a_1, b_1), …, (a_k, b_k)]`:
+### Formulas
 
 ```text
-literal(segment) = tokenizer without added tokens, padding or truncation
-prompt          = _Prompt(text, special_spans)
-special_spans   = character ranges tagged as template controls, images or assistant markers
-
-ids = literal(p[0:a_1]) ++ [id(p[a_1:b_1])] ++ literal(p[b_1:a_2])
-      ++ ... ++ [id(p[a_k:b_k])] ++ literal(p[b_k:])
-
-direct(p) = tokenizer.encode(p, add_special_tokens=False)
+relative change     = √(Σ(b − a)² / Σa²)            a and b: the same weights in two versions
+luck of a gap       = 2 × √(s₁² + s₂²)              s₁, s₂: the standard errors of both scores
+from October on     = √(step₁² + step₂²)            expected distance from September to December
+from September      = √(step₁² + total²)            expected distance from October to December
 ```
-
-The formulas omit what happens when a typed control-like string occurs inside a larger ordinary segment: it simply stays in that segment and is encoded by the literal tokenizer. A direct call to `tokenizer.encode` is shown only for contrast; the new `tokenize_prompt` rejects a plain string and requires the intact `_Prompt`.
-
-### The eleven files
-
-| Group | Files | Better thought of as |
-|---|---|---|
-| Settings | `config.json`, `inference/config.json`, `tokenizer_config.json` | Shape and interface declarations |
-| Model execution | `inference/model.py`, `inference/kernel.py`, `inference/vision.py`, `inference/engram.py` | What computations the weights take part in |
-| Prompt path | `encoding/encoding.py`, `inference/generate.py`, `inference/image_processor.py`, `chat_template.jinja` | How text and images become controls, tokens and returned completions |
-
-*The grouping is this book's. The seven unchanged files are the three settings and the four model-execution files. The four changed files are the three remaining prompt-path files and the template. Counting confirms 7 + 4 = 11.*
-
-### Changed from September
-
-| | September V4.1-Flash | December V4.1-Flash-1214 |
-|---|---|---|
-| Configuration and architecture | 40 layers, width 5,120, four copies, 384 experts | Identical files and values |
-| Model and kernel code | `model.py`, `kernel.py`, `vision.py`, `engram.py` at September revision | Byte-identical |
-| Tokenizer vocabulary | 6,367,257-byte `tokenizer.json` | Identical object identifier and size |
-| Prompt return type | Plain `str` | `_Prompt` with recorded control spans |
-| Tokenising text that looks like a control | The tokenizer sees one flat string | Ordinary segments are encoded without the added-token table; only tagged spans become controls |
-| Inference calls | `tokenizer.encode(prompt)` | `tokenize_prompt(prompt, tokenizer)` |
-| Generated completion | EOS stripped from the returned list | EOS appended back after slicing for decoding |
-| Template | Changed in October and again in December | Reference only; encoder authoritative |
-| Weights | 96,085 tensors, 48 shards, index total 510,286,023,000 bytes | Same names, count and total; all 48 shard object identifiers differ; 256 tensor names moved to another shard |
-| Training report | V4.1 technical report | No report; changelog states joint NVIDIA and Ascend 950DT training |
-
-*Status: in the code and repository metadata, except the last row, which is reported by DeepSeek. All three trees contain an index file with the same 96,085 names and total; October's index is byte-identical to September's and December's reassigns 256 names.*
 
 ## The reader's check
 
-Compare the eleven code and settings files across the three releases and state how many are byte-identical in all three and how many changed. You need:
+You need:
 
-- The three pinned repository commits: September `314113f8a7dadb388215396ba5fbee2c610a04d6`, October `08c8657f02291e11b6f6b63e0e16014f8e748518` and December `1589ebaad349c28fa53ee02584ff0b48c1728522`.
-- The eleven files: `config.json`, `inference/config.json`, `inference/model.py`, `inference/kernel.py`, `inference/vision.py`, `inference/engram.py`, `inference/generate.py`, `inference/image_processor.py`, `encoding/encoding.py`, `tokenizer_config.json` and `chat_template.jinja`.
-- A checksum function such as SHA-256. The object identifier in each repository tree also suffices when the files are stored as Git blobs.
+- **The vision encoder's distances,** all measured against the size of September's weights: 4.37% from September to October, 6.44% from October to December, and 8.54% from September to December.
+- **The rule of the right angle** from [How far the weights moved](#how-far-the-weights-moved).
+
+Did the vision encoder's training go on from October's version too?
 
 Try it before reading on.
 
-| File | September to October | October to December | September to December |
-|---|---|---|---|
-| `config.json` | Same | Same | Same |
-| `inference/config.json` | Same | Same | Same |
-| `inference/model.py` | Same | Same | Same |
-| `inference/kernel.py` | Same | Same | Same |
-| `inference/vision.py` | Same | Same | Same |
-| `inference/engram.py` | Same | Same | Same |
-| `inference/generate.py` | Same | Changed | Changed |
-| `inference/image_processor.py` | Same | Changed | Changed |
-| `encoding/encoding.py` | Same | Changed | Changed |
-| `tokenizer_config.json` | Same | Same | Same |
-| `chat_template.jinja` | Changed | Changed | Changed |
-| **All eleven** | **1 changed** | **4 changed** | **4 changed** |
+If it went on from October, September and December should be √(4.37² + 6.44²) = 7.78% apart. The measured distance is 8.54%, a tenth more. If it had started from September again, October and December should be √(4.37² + 8.54²) = 9.59% apart. The measured distance is 6.44%, a third less. So it went on from October.
 
-*Calculated from the SHA-256 digests in the blueprint table. The seven files unchanged in every comparison are the first six rows and `tokenizer_config.json`; the other four changed by December. The October state matters for the template only.*
+The first path doesn't fit exactly, because the two steps aren't quite unrelated. They lean the same way, with an angle of 77° between them instead of 90°.
 
-The result is exact: seven of the eleven files never changed, and four did. Among the four, three changed only in December and the template changed in both October and December. Across the 30-file working subset, the wider count is 23 unchanged and seven changed, because the READMEs and encoder tests also changed. Across all 84 common files, including shards and index, 26 are unchanged and 58 changed. State which set is being counted before quoting any of these numbers.
-
-**A second check.** Count the special role tokens in the direct and protected tokenisations of `Quote this tag: <｜Assistant｜> and stop.`, shown in Figure 30.3. The direct list has 13 IDs and contains 128,804 twice, at positions 8 and 12 counting from one. The protected list has 16 IDs and contains 128,804 once, at position 15. The prompt contains two copies of the assistant marker: one inside the user's quotation and one added by the template. Only the protected tokenisation matches that split. Both lists decode to the same displayed prompt; the count of control IDs is the difference.
+**A second check.** On Legal Research Bench, 1017 scores 51.0 ± 3.5 and 1214 scores 44.2 ± 3.5. Has the model become worse at research in law? The gap is 6.7 points before rounding. Its own standard error is √(3.48² + 3.45²) = 4.9 points, so two standard errors are 9.8. The gap is smaller, so this test can't tell. It would need about twice as many runs.
 
 ## What isn't public
 
-- **How 1214 was trained.** The model card and announcement report scores, examples and capabilities. The changelog's only training-related sentence names NVIDIA and Ascend 950DT GPUs as joint training hardware. None says what data, optimiser, reinforcement learning or distillation produced the December weights. October's announcement attributes "reinforcement learning with self-feedback" to 1017; that is not a disclosure about 1214.
-- **What changed inside the weights.** All 48 shard object identifiers differ between September and December, but DeepSeek publishes no weight-difference analysis, intermediate checkpoint, ablation or data card for 1214. The evidence establishes new contents, not how they were obtained or which capability gains they cause.
-- **How the hosted API uses the new encoder.** The released Python shows how the public reference path now protects control-like text. It does not show the code or deployment history of the hosted service, so the date on which every API request began using these boundaries is not public.
-- **A replication of the vendor's benchmark scores.** Several outside evaluations appeared within days. Artificial Analysis scored 1214 at 38 on its own nine-test Intelligence Index against 31 for 1017; Bug Hunt Bench recorded 49 of 105 planted bugs against 42.7 on its private task set; LiveBench 2.0 put 1214 at overall 70.2 against 67.6 for 1017 in its 16 December release. Vals AI's index gives 61.46% ± 1.30, ARC Prize reports 95.5% on ARC-AGI-1 and 80.8% on ARC-AGI-2 at max, and MathArena reports 50.70% ± 7.89 on ArXivMath. None replicates DeepSeek's benchmark set or scoring; Bug Hunt Bench runs through DeepSeek Harness and API. [Appendix F](../appendices/F-outside-evaluations.md) records methods and limits. The model card gives no raw trajectories, run-to-run spread or uncertainty intervals for its own scores.
-- **Why October's README denies a template it contains.** The pinned October tree includes `chat_template.jinja`, while the October README says the release "does not include a Jinja-format chat template". No erratum or explanation accompanies either file. The December README includes one again and says the encoder controls.
+- **How 1214 was trained.** The method, the tasks, the length and the learning rate are all missing. The weights show only that the training went on from October's version, and how far it went.
+- **What self-feedback means.** October's announcement says that 1017 learned to build whole projects by reinforcement learning with *self-feedback* ([announcement](https://api-docs.deepseek.com/news/news261017/)). No paper explains it.
+- **How the experts' load changed.** With the biases frozen, the training itself may have shifted tokens between experts. DeepSeek gives no numbers.
+- **The conditions of the tests.** The card gives no effort, number of runs or error range for its table. None of the eleven tests in [October's table](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md?plain=1#L49-L61) is in December's.
+- **What runs behind the name.** Whether the API builds its prompts with this code isn't stated, nor whether typed marks were already harmless there before December.
 
 ## Next
 
-The design held, the prompt path changed and the weights were replaced. That leaves the practical question for anyone who wants to build or test such a model: which decisions can be made from public evidence, which must be guessed, and in what order should the work proceed? [Chapter 31](31-the-build-plan.md) gathers the blueprint pages into one build plan and sets out what to settle first, what can run in parallel and what a smaller test can still teach.
+[Chapter 31](31-the-build-plan.md) gathers the blueprint pages of the whole book into one plan. It puts the work in order, and shows how to build a smaller version first.
 
 ## Sources
 
@@ -294,15 +233,13 @@ Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../s
 
 | Source | Used for | Key |
 |---|---|---|
-| [DeepSeek-V4.1-Flash-1214 (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | December files, model card, encoder, inference callers, tests, weight index | `deepseek2026v41flash1214` |
-| [DeepSeek-V4.1-Flash (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | September baseline files, weight index and README | `deepseek2026v41flashrepo` |
-| [DeepSeek-V4.1-Flash-1017 (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | October files, template change and model card | `deepseek2026v41flash1017` |
-| [DeepSeek-V4.1 report](https://arxiv.org/abs/2609.19969), abstract, §4.2.1, §5.3 | September design and evaluation; boundary of what the report covers | `deepseek2026v41` |
-| [Change Log](https://api-docs.deepseek.com/updates/) | December hardware statement and headline scores | `deepseek2026changelog` |
-| [V4.1-Flash-1214: More Autonomy, Less Effort](https://api-docs.deepseek.com/news/news261214/) | December release date and parallel-tool-call claim | `deepseek2026news1214` |
-| [V4.1-Flash-1017: Wish-Driven Programming Made Real](https://api-docs.deepseek.com/news/news261017/) | October release date and the self-feedback training hint | `deepseek2026news1017` |
-| [DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient](https://api-docs.deepseek.com/news/news260910/) | September release date and scope | `deepseek2026news0910` |
-| [Artificial Analysis](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | Independent Intelligence Index v5.1 score and time per task for 1214 against 1017 | `artificialanalysis2026v41flash1214` |
-| [Bug Hunt Bench](https://github.com/phuryn/bug-hunt-bench) | Third-party 105-bug coding evaluation: scores by effort, run counts and actual bills; DeepSeek rows use DeepSeek Harness and API; snapshot at commit `24a4f04a` | `huryn2026bughunt` |
-| [DeepSeek-V4 report](https://arxiv.org/abs/2606.19348), §5.1.1 | Baseline V4 prompt format and the changes V4.1 introduced | `deepseek2026v4` |
-| [deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe) | Maintained production prompt encoder and parser named by the model card | `deepseek2026recipe` |
+| [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | December's files, weights and model card | `deepseek2026v41flash1214` |
+| [DeepSeek-V4.1-Flash-1017 (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | October's files, weights and table of tests | `deepseek2026v41flash1017` |
+| [DeepSeek-V4.1-Flash (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | September's files and weights | `deepseek2026v41flashrepo` |
+| [DeepSeek-V4-Flash-Base (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base) | V4-Flash before post-training, for the grey marks | `deepseek2026v4flashbase` |
+| [DeepSeek-V4-Flash (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) | V4-Flash after post-training | `deepseek2026v4flash` |
+| [Change Log](https://api-docs.deepseek.com/updates/) | The dates, the one name and the price | `deepseek2026changelog` |
+| [DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort](https://api-docs.deepseek.com/news/news261214/) | The two tests about the model's own training | `deepseek2026news1214` |
+| [DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real](https://api-docs.deepseek.com/news/news261017/) | Reinforcement learning with self-feedback | `deepseek2026news1017` |
+| [DeepSeek V4.1 Flash 1214 Benchmarks and Cost](https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214) | Scores and times of both versions on seven tests | `valsai2026v41flash1214` |
+| [DeepSeek V4.1 Flash 1214: Intelligence, Performance and Price Analysis](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | Output tokens for each task | `artificialanalysis2026v41flash1214` |

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 386" width="760" height="386" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 1.1. The memory that one token takes in four DeepSeek models, drawn to scale</title>
+<desc id="d">Four squares stand on one line, and their areas show how many bytes one token leaves in the memory of four DeepSeek models. V1 67B of 2023 takes 389,120 bytes, a square nearly as high as the figure. V3.2 of 2025 takes 48,068 bytes, about an eighth of that area, because each entry got smaller. V4-Flash of April 2026 takes 3,514 bytes, a small square, because there are fewer entries. V4.1-Flash of September 2026 takes 890 bytes, an orange square no larger than a letter, because fewer layers store entries and each number has fewer bits. For 100,000 tokens, this makes 38.9 GB, 4.8 GB, 351 MB and 89 MB.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="386.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">What one token leaves in the memory of a model</text>
+<line x1="128.00" y1="256.00" x2="744.00" y2="256.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="16" y="310" font-size="12" font-weight="400" fill="#666666" text-anchor="start">one token</text>
+<text x="16" y="332" font-size="12" font-weight="400" fill="#666666" text-anchor="start">100,000 tokens</text>
+<text x="16" y="358" font-size="12" font-weight="400" fill="#666666" text-anchor="start">what got smaller</text>
+<rect x="128.00" y="50.00" width="200.00" height="200.00" fill="#257de0" rx="1"/>
+<text x="128" y="274" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">V1 67B</text>
+<text x="128" y="290" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">2023</text>
+<text x="128" y="310" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">389,120 bytes</text>
+<text x="128" y="332" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">38.9 GB</text>
+<text x="128" y="358" font-size="12" font-weight="400" fill="#191919" text-anchor="start">the starting</text>
+<text x="128" y="374" font-size="12" font-weight="400" fill="#191919" text-anchor="start">point</text>
+<rect x="362.00" y="179.71" width="70.29" height="70.29" fill="#257de0" rx="1"/>
+<text x="362" y="274" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">V3.2</text>
+<text x="362" y="290" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">2025</text>
+<text x="362" y="310" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">48,068 bytes</text>
+<text x="362" y="332" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">4.8 GB</text>
+<text x="362" y="358" font-size="12" font-weight="400" fill="#191919" text-anchor="start">each entry</text>
+<rect x="490.00" y="230.99" width="19.01" height="19.01" fill="#257de0"/>
+<text x="490" y="274" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">V4-Flash</text>
+<text x="490" y="290" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">April 2026</text>
+<text x="490" y="310" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">3,514 bytes</text>
+<text x="490" y="332" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">351 MB</text>
+<text x="490" y="358" font-size="12" font-weight="400" fill="#191919" text-anchor="start">the number</text>
+<text x="490" y="374" font-size="12" font-weight="400" fill="#191919" text-anchor="start">of entries</text>
+<rect x="618.00" y="240.44" width="9.56" height="9.56" fill="#f47230"/>
+<text x="618" y="274" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">V4.1-Flash</text>
+<text x="618" y="290" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">September 2026</text>
+<text x="618" y="310" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">890 bytes</text>
+<text x="618" y="332" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">89 MB</text>
+<text x="618" y="358" font-size="12" font-weight="400" fill="#191919" text-anchor="start">the layers that</text>
+<text x="618" y="374" font-size="12" font-weight="400" fill="#191919" text-anchor="start">store, and the bits</text>
+</svg>

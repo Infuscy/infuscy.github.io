@@ -74,6 +74,8 @@ exclude:
   - "azeroth/*.md"
   - "deepseek/chapters"
   - "deepseek/appendices"
+  - "deepseek/outline.md"
+  - "deepseek/sources/catalogue.md"
 
 # Posts are data for the report grid/modals, not pages. Their URLs only
 # redirect to the report itself (see _layouts/report-redirect.html).

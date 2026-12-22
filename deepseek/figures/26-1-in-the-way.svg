@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 294" width="760" height="294" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 26.1. A long prompt holds up every answer, unless other GPUs read it</title>
+<desc id="d">Two timelines of half a second. In the upper one, a single group of GPUs does both jobs. Small blue blocks are steps of writing, each for all answers together. After three of them comes one long orange block of 0.32 seconds, in which a prompt of 65,536 tokens is read. No answer goes on during that time. Then the blue steps continue. In the lower one, there are two groups. The reading group works on the same prompt for the same time, and the writing group's blue steps run on without a gap. When the prompt is read, an arrow shows its cache being handed over, and the new answer joins the others.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="294.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="24" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One group does both</text>
+<text x="16" y="42" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">every answer waits until the prompt is read</text>
+<rect x="96.80" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="122.40" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="148.00" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="173.60" y="58.00" width="407.60" height="26.00" fill="#f47230" rx="2"/>
+<text x="377.4" y="75.5" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">reads a prompt of 65,536 tokens: 0.32 seconds</text>
+<rect x="582.80" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="608.40" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="634.00" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="659.60" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="685.20" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="710.80" y="58.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="736.40" y="58.00" width="-1.20" height="26.00" fill="#257de0" rx="2"/>
+<text x="88" y="75.5" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">Both</text>
+<text x="16" y="118" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Two groups</text>
+<text x="16" y="136" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">the answers go on, and the new one joins when its prompt is read</text>
+<rect x="96.80" y="152.00" width="75.20" height="26.00" fill="url(#idle)" rx="2"/>
+<rect x="173.60" y="152.00" width="407.60" height="26.00" fill="#f47230" rx="2"/>
+<rect x="582.80" y="152.00" width="153.20" height="26.00" fill="url(#idle)" rx="2"/>
+<text x="377.4" y="169.5" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">reads the prompt</text>
+<text x="88" y="169.5" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">Reading</text>
+<rect x="96.80" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="122.40" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="148.00" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="173.60" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="199.20" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="224.80" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="250.40" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="276.00" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="301.60" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="327.20" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="352.80" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="378.40" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="404.00" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="429.60" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="455.20" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="480.80" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="506.40" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="532.00" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="557.60" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="583.20" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="608.80" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="634.40" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="660.00" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="685.60" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<rect x="711.20" y="198.00" width="24.00" height="26.00" fill="#257de0" rx="2"/>
+<text x="88" y="215.5" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">Writing</text>
+<path d="M 582.0 180 V 195" fill="none" stroke="#666666" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="590" y="192" font-size="12" font-weight="400" fill="#191919" text-anchor="start">cache handed over</text>
+<line x1="96.00" y1="236.00" x2="736.00" y2="236.00" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="96.00" y1="236.00" x2="96.00" y2="240.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="96" y="254" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<line x1="224.00" y1="236.00" x2="224.00" y2="240.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="224" y="254" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0.1</text>
+<line x1="352.00" y1="236.00" x2="352.00" y2="240.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="352" y="254" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0.2</text>
+<line x1="480.00" y1="236.00" x2="480.00" y2="240.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="480" y="254" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0.3</text>
+<line x1="608.00" y1="236.00" x2="608.00" y2="240.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="608" y="254" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0.4</text>
+<line x1="736.00" y1="236.00" x2="736.00" y2="240.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="736" y="254" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0.5</text>
+<text x="88" y="254" font-size="12" font-weight="400" fill="#666666" text-anchor="end">seconds</text>
+<rect x="96.00" y="269.00" width="22.00" height="13.00" fill="#257de0" rx="2"/>
+<text x="126" y="280" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">one step of writing, for all answers</text>
+<rect x="344.00" y="269.00" width="22.00" height="13.00" fill="#f47230" rx="2"/>
+<text x="374" y="280" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">reading a prompt</text>
+<rect x="496.00" y="269.00" width="22.00" height="13.00" fill="url(#idle)" rx="2"/>
+<text x="526" y="280" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">free for other prompts</text>
+</svg>

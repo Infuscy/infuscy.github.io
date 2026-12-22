@@ -1,6 +1,6 @@
 # 9. Reading with half the network: the Causal Encoder-Decoder
 
-*Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part II, A smaller memory. First draft, 15 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 [Chapter 8](08-fewer-entries.md) put a ceiling on what each new token reads. This chapter turns to the prompt. Before a model can write anything, it has to read the whole prompt, and in an ordinary network every prompt token passes through every layer. The chapter starts with YOCO, a 2024 design in which the top half of the network stores nothing of its own, so that a prompt can skip it. It ends with DeepSeek-V4.1-Flash-1214, which keeps most of that saving but lets each upper layer keep its own short window. The price is a small approximation, made on purpose.
 
@@ -189,7 +189,7 @@ The 1214 repository has no replay, so the engines that serve V4.1 each build the
 
 *Status: DeepInfer in the code, SGLang and vLLM reported in their posts ([LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41), [vLLM](https://vllm.ai/blog/2026-10-07-deepseek-v41-flash)).*
 
-DeepInfer cuts inside layer 20. It forms layer 20's input for every token, keeps that for the store, and passes only the last tokens on ([`decoder_layer.py`](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/decoder_layer.py#L137)). The other two run layer 20 in full on every token, which costs one more layer step per token. DeepInfer's README gives 140 tokens for V4.1: the window, plus room for speculative decoding to take back tokens ([README](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/README.md?plain=1#L25)). Its code refuses any number smaller than the window plus that room ([`prepare_tensor_input_v4.cpp`](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/csrc/engine/input_metadata/prepare_tensor_input_v4.cpp#L382)). Its `mask` mode keeps all queries while narrowing the sliding window in the same way ([`environ.py`](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/environ.py#L207)).
+DeepInfer cuts inside layer 20. It forms layer 20's input for every token, keeps that for the store, and passes only the last tokens on ([`decoder_layer.py`](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/decoder_layer.py#L137)). The other two run layer 20 in full on every token, which costs one more layer step per token. DeepInfer's README gives 140 tokens for V4.1: the window, plus room for speculative decoding to take back tokens ([README](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/README.md?plain=1#L25)). Its code refuses any number smaller than the window plus that room ([`prepare_tensor_input_v4.cpp`](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/csrc/engine/input_metadata/prepare_tensor_input_v4.cpp#L382)). It also has a `mask` mode, which runs the decoder on every token but narrows the windows in the same way ([`environ.py`](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/environ.py#L207)).
 
 ### Changed from YOCO
 
@@ -231,7 +231,7 @@ That's 9.4 times the 2,560 of bounded replay, and 47% of the report's simpler es
 - **How CED compares with an ordinary network.** The report says CED performs comparably to the baseline, but gives no numbers, and doesn't say what the baseline was.
 - **How large the replay's error is.** DeepSeek calls it negligible without publishing measurements. The outside tests cover only a few benchmarks.
 - **How the replay was simulated in post-training:** which examples, where the stretch was cut, and how much training it took.
-- **How the split was chosen:** why half and half, as in YOCO; and why the replay covers exactly one window's worth rather than a measured multiple, with no ablation.
+- **How the split was chosen:** why half and half, as in YOCO, and why the replay covers one window rather than two or three.
 - **A variant that DeepInfer can run.** DeepInfer has a setting, `yoco_swa_share_hidden`, under which the decoder's windows are made from the encoder's output too ([`yoco.py`](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/model_executor/models/v4_modules/yoco.py#L28)). That would make the early exit exact again. It's off for V4.1's checkpoints ([`config.py`](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/hugging_face/config.py#L48)), and neither report mentions such a model.
 
 ## Next

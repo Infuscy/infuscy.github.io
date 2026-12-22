@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 308" width="760" height="308" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 27.3. What has to be read after a short, a longer and a very long pause</title>
+<desc id="d">Three strips stand for the same prompt: 102,400 tokens that were stored, and a new message of 512 tokens. After 2 minutes, entries and windows are still there. The 102,400 are loaded, drawn in light blue, and only the 512 new ones are read, in orange. After 2 hours, the windows are gone. The 102,400 are still loaded, but the last 128 of them are read again for their windows, so 640 tokens are read. After 10 days, everything is gone, and the whole strip is orange: all 102,912 tokens have to be read.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="308.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">One new message of 512 tokens, after 102,400 stored ones</text>
+<text x="16" y="45" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">the strips are not to scale</text>
+<text x="744" y="26" font-size="13" font-weight="600" fill="#191919" text-anchor="end">Tokens read</text>
+<text x="16" y="80" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">2 minutes</text>
+<text x="16" y="97" font-size="12" font-weight="400" fill="#666666" text-anchor="start">entries and windows</text>
+<text x="16" y="112" font-size="12" font-weight="400" fill="#666666" text-anchor="start">are still there</text>
+<rect x="150.00" y="66.00" width="394.50" height="34.00" fill="#bed8f6" rx="3"/>
+<text x="348" y="87.5" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">102,400 loaded</text>
+<rect x="546.00" y="66.00" width="74.00" height="34.00" fill="#f47230" rx="3"/>
+<text x="583" y="87.5" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">512 new</text>
+<text x="744" y="88" font-size="15" font-weight="600" fill="#191919" text-anchor="end">512</text>
+<text x="16" y="156" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">2 hours</text>
+<text x="16" y="173" font-size="12" font-weight="400" fill="#666666" text-anchor="start">the windows are gone</text>
+<rect x="150.00" y="142.00" width="394.50" height="34.00" fill="#bed8f6" rx="3"/>
+<text x="317" y="163.5" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">102,400 loaded</text>
+<rect x="546.00" y="142.00" width="74.00" height="34.00" fill="#f47230" rx="3"/>
+<text x="583" y="163.5" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">512 new</text>
+<rect x="484.00" y="159.00" width="60.50" height="17.00" fill="#fbd4c1" stroke="#f47230" stroke-width="1"/>
+<text x="514" y="192" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">128 read again, for their windows</text>
+<text x="744" y="164" font-size="15" font-weight="600" fill="#191919" text-anchor="end">640</text>
+<text x="16" y="232" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">10 days</text>
+<text x="16" y="249" font-size="12" font-weight="400" fill="#666666" text-anchor="start">everything is gone</text>
+<rect x="150.00" y="218.00" width="470.00" height="34.00" fill="#f47230" rx="3"/>
+<text x="385" y="239.5" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">all 102,912 read</text>
+<text x="744" y="240" font-size="15" font-weight="600" fill="#191919" text-anchor="end">102,912</text>
+<rect x="150.00" y="283.00" width="22.00" height="13.00" fill="#bed8f6" rx="2"/>
+<text x="180" y="294" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">loaded from the store</text>
+<rect x="322.00" y="283.00" width="22.00" height="13.00" fill="#f47230" rx="2"/>
+<text x="352" y="294" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">read by the first 20 layers</text>
+</svg>

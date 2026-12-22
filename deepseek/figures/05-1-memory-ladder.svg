@@ -1,89 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 646" width="760" height="646" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-<title id="t">Figure 5.1. The memory ladder: five rungs from on-chip SRAM to the network, with representative sizes, bandwidths and latencies</title>
-<desc id="d">Figure 5.1. A five-rung memory ladder for representative datacenter hardware, top to bottom, with an arrow from closer to the arithmetic to further, larger and slower. Each rung gives a level, a capacity bar on a log scale from 1 MB to 1 PB, a bandwidth and a rounded latency. On-chip registers, L1/shared memory and L2: 256 KB of registers and a 256 KB L1/shared pool per SM, about 120 MB across an H100 with its 50 MB L2, L2 measured near 5.5 TB/s, clock-scale latency. HBM: 80 GB and 3.35 TB/s on an H100 (2022), 141 GB and 4.8 TB/s on an H200, 192 GB and 8 TB/s on a B200 (2024), latency about 100 ns. Host DRAM: about 450 GiB in an example server beside 128 GiB of HBM; about 1 TB/s of node memory bandwidth would feed 160 PCIe 5.0 lanes; latency about 100 ns plus a PCIe crossing. SSD: DeepSeek's recommended KV-store server has 20 × 30.73 TB drives and at least 40 GB/s read, with latency of tens of microseconds or more. Network: no storage; 50 GB/s per 400 Gbit/s InfiniBand NIC, 450 GB/s each way per H100 NVLink, 400 GB/s of node egress, microseconds per hop.</desc>
-<rect x="0" y="0" width="760" height="646" fill="#ffffff"/>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b0b0b0"/></marker></defs>
-<text x="16.0" y="26.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">The memory ladder</text>
-<text x="16.0" y="44.0" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">Representative datacenter parts, 2022 to 2024. Capacity bars use a log scale; other values are rounded.</text>
-<text x="744.0" y="26.0" font-size="9.8" font-weight="400" fill="#666666" text-anchor="end">top: closer to the arithmetic</text>
-<text x="744.0" y="40.0" font-size="9.8" font-weight="400" fill="#666666" text-anchor="end">bottom: larger and slower</text>
-<text x="744.0" y="54.0" font-size="9.0" font-weight="400" fill="#666666" text-anchor="end">latency orders are typical, not specifications</text>
-<line x1="7.00" y1="94.00" x2="7.00" y2="548.00" stroke="#b0b0b0" stroke-width="1.4"/>
-<path d="M 2.4 542 L 7 552 L 11.6 542 z" fill="#b0b0b0"/>
-<text x="16.0" y="80.0" font-size="10.5" font-weight="600" fill="#666666" text-anchor="start">Level</text>
-<text x="236.0" y="80.0" font-size="10.5" font-weight="600" fill="#666666" text-anchor="start">Capacity (log scale)</text>
-<text x="438.0" y="80.0" font-size="10.5" font-weight="600" fill="#666666" text-anchor="start">Bandwidth</text>
-<text x="610.0" y="80.0" font-size="10.5" font-weight="600" fill="#666666" text-anchor="start">Latency (order)</text>
-<line x1="236.00" y1="86.00" x2="236.00" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<text x="236.0" y="572.0" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">1 MB</text>
-<line x1="257.56" y1="86.00" x2="257.56" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<line x1="279.11" y1="86.00" x2="279.11" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<line x1="300.67" y1="86.00" x2="300.67" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<text x="300.7" y="572.0" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">1 GB</text>
-<line x1="322.22" y1="86.00" x2="322.22" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<line x1="343.78" y1="86.00" x2="343.78" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<line x1="365.33" y1="86.00" x2="365.33" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<text x="365.3" y="572.0" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">1 TB</text>
-<line x1="386.89" y1="86.00" x2="386.89" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<line x1="408.44" y1="86.00" x2="408.44" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<line x1="430.00" y1="86.00" x2="430.00" y2="556.00" stroke="#eeeeee" stroke-width="0.8"/>
-<text x="430.0" y="572.0" font-size="9.0" font-weight="400" fill="#666666" text-anchor="middle">1 PB</text>
-<text x="16.0" y="106.0" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">On-chip</text>
-<text x="16.0" y="122.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">registers, L1/shared pool, L2</text>
-<text x="16.0" y="135.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">256 KB of each per SM; L2 is 50 MB</text>
-<text x="236.0" y="106.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="start">about 120 MB across an H100</text>
-<rect x="236.00" y="115.00" width="44.76" height="15.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
-<text x="236.0" y="145.0" font-size="8.4" font-weight="400" fill="#666666" text-anchor="start">bar: L2 plus registers and shared memory</text>
-<text x="438.0" y="108.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">L2 measured near 5.5 TB/s;</text>
-<text x="438.0" y="121.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">on-chip paths are higher</text>
-<text x="610.0" y="108.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">clock-scale (ns)</text>
-<line x1="16.00" y1="180.00" x2="744.00" y2="180.00" stroke="#e7e7e7" stroke-width="1.0"/>
-<text x="16.0" y="200.0" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">HBM</text>
-<text x="16.0" y="216.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">GPU memory: weights, caches,</text>
-<text x="16.0" y="229.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">activations of requests in flight</text>
-<text x="236.0" y="200.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="start">80 GB (H100) to 192 GB (B200)</text>
-<rect x="236.00" y="209.00" width="105.69" height="15.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
-<rect x="341.69" y="209.00" width="8.20" height="15.00" fill="#e9e9e9" stroke="#949494" stroke-width="1.0" rx="2.0"/>
-<text x="236.0" y="239.0" font-size="8.4" font-weight="400" fill="#666666" text-anchor="start">bar: H100 80 GB, H200 141 GB, B200 192 GB</text>
-<text x="438.0" y="202.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">3.35 TB/s (H100) to 8 TB/s</text>
-<text x="438.0" y="215.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">(B200); H200: 4.8 TB/s</text>
-<text x="610.0" y="202.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">about 100 ns</text>
-<line x1="16.00" y1="274.00" x2="744.00" y2="274.00" stroke="#e7e7e7" stroke-width="1.0"/>
-<text x="16.0" y="294.0" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Host DRAM</text>
-<text x="16.0" y="310.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">server memory, across PCIe</text>
-<text x="16.0" y="323.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">example: 128 GiB HBM, 450 GiB host DRAM</text>
-<text x="236.0" y="294.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="start">about 450 GiB (example server)</text>
-<rect x="236.00" y="303.00" width="122.52" height="15.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
-<text x="236.0" y="333.0" font-size="8.4" font-weight="400" fill="#666666" text-anchor="start">bar: 450 GiB host DRAM in an example server</text>
-<text x="438.0" y="296.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">a node needs about 1 TB/s of</text>
-<text x="438.0" y="309.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">memory bandwidth to feed 160</text>
-<text x="438.0" y="322.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">PCIe 5.0 lanes</text>
-<text x="610.0" y="296.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">about 100 ns, plus a</text>
-<text x="610.0" y="309.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">PCIe crossing</text>
-<line x1="16.00" y1="368.00" x2="744.00" y2="368.00" stroke="#e7e7e7" stroke-width="1.0"/>
-<text x="16.0" y="388.0" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">SSD</text>
-<text x="16.0" y="404.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">NVMe drives in 3FS and KV-store</text>
-<text x="16.0" y="417.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">servers, for persistent cache</text>
-<text x="236.0" y="388.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="start">20 × 30.73 TB drives</text>
-<rect x="236.00" y="397.00" width="189.44" height="15.00" fill="#bed8f6" stroke="#257de0" stroke-width="1.0" rx="2.0"/>
-<text x="236.0" y="427.0" font-size="8.4" font-weight="400" fill="#666666" text-anchor="start">bar: one recommended server</text>
-<text x="438.0" y="390.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">at least 40 GB/s read and 5 GB/s</text>
-<text x="438.0" y="403.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">write for a recommended KV-store server</text>
-<text x="610.0" y="390.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">tens of µs or more</text>
-<line x1="16.00" y1="462.00" x2="744.00" y2="462.00" stroke="#e7e7e7" stroke-width="1.0"/>
-<text x="16.0" y="482.0" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Network</text>
-<text x="16.0" y="498.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">NVLink inside a node;</text>
-<text x="16.0" y="511.0" font-size="9.2" font-weight="400" fill="#666666" text-anchor="start">InfiniBand between machines</text>
-<text x="236.0" y="482.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="start">not storage: moves bytes</text>
-<text x="236.0" y="495.0" font-size="10.0" font-weight="600" fill="#191919" text-anchor="start">between the rungs</text>
-<line x1="236.00" y1="510.00" x2="430.00" y2="510.00" stroke="#949494" stroke-width="1.2" stroke-dasharray="4,3"/>
-<text x="333.0" y="530.0" font-size="8.6" font-weight="400" fill="#666666" text-anchor="middle">no capacity of its own</text>
-<text x="438.0" y="484.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">50 GB/s per 400 Gbit/s IB NIC;</text>
-<text x="438.0" y="497.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">450 GB/s each way per H100</text>
-<text x="438.0" y="510.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">NVLink; 400 GB/s node egress</text>
-<text x="610.0" y="484.0" font-size="9.7" font-weight="400" fill="#191919" text-anchor="start">µs per hop and up</text>
-<text x="16.0" y="590.0" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Sources: GPU memory, bandwidth and L2 from How to Scale Your Model, Part 12 (HBM 3.35 TB/s, BF16 9.89 × 10¹⁴ in Part 1);</text>
-<text x="16.0" y="602.0" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">GPU dates and HBM specifications from Inference Engineering §3.2; host-DRAM example from How to Scale Your Model, Part 7; PCIe target from</text>
-<text x="16.0" y="614.0" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Insights into DeepSeek-V3 §6.2; SSD server from the DeepInfer deployment Q&amp;A; NVLink and InfiniBand from Part 12 and Insights, §4.</text>
-<text x="16.0" y="626.0" font-size="8.3" font-weight="400" fill="#666666" text-anchor="start">Latency values are rounded orders of magnitude for these parts, not vendor specifications. H100: 2022. H200: 2023. B200: 2024. SKUs and clocks vary.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 5.1. The memory ladder: four places for a model's numbers, with sizes and speeds</title>
+<desc id="d">Four rows, from the smallest and fastest place to the largest and slowest, each with a bar for its size and one for its speed. On the chip itself, 126 MB hold the numbers in use right now, at a speed that isn't published. GPU memory holds 192 GB, the weights and the KV cache of texts in work, and is read at 8,000 GB a second. Ordinary memory holds 2 TB for eight GPUs, among it Engram's tables and windows for later, and is read at 64 GB a second. The SSDs of a storage machine hold 615 TB, the long-range entries of the last days, and are read at 40 GB a second or more.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="362.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Where a model's numbers can live</text>
+<text x="16" y="45" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">Both scales multiply: equal steps to the right stand for equal factors</text>
+<text x="16" y="78" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Place, and what V4.1 keeps there</text>
+<text x="300" y="78" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Size</text>
+<text x="540" y="78" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Speed of reading</text>
+<rect x="10.00" y="90.00" width="740.00" height="54.00" fill="#f5f5f5" rx="6"/>
+<text x="22" y="112" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">On the chip</text>
+<text x="22" y="131" font-size="12" font-weight="400" fill="#666666" text-anchor="start">the numbers in use right now</text>
+<rect x="300.00" y="100.00" width="39.91" height="13.00" fill="#257de0" rx="2"/>
+<text x="300" y="131" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">126 MB</text>
+<text x="540" y="131" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">not published</text>
+<rect x="10.00" y="152.00" width="740.00" height="54.00" fill="#e8f1fc" rx="6"/>
+<text x="22" y="174" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">GPU memory</text>
+<text x="22" y="193" font-size="12" font-weight="400" fill="#666666" text-anchor="start">weights, and the KV cache of texts in work</text>
+<rect x="300.00" y="162.00" width="100.38" height="13.00" fill="#257de0" rx="2"/>
+<text x="300" y="193" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">192 GB</text>
+<rect x="540.00" y="162.00" width="159.67" height="13.00" fill="#f47230" rx="2"/>
+<text x="540" y="193" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">8,000 GB a second</text>
+<rect x="10.00" y="214.00" width="740.00" height="54.00" fill="#f5f5f5" rx="6"/>
+<text x="22" y="236" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Ordinary memory</text>
+<text x="22" y="255" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Engram's tables, and windows for later</text>
+<rect x="300.00" y="224.00" width="119.72" height="13.00" fill="#257de0" rx="2"/>
+<text x="300" y="255" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">2 TB, for 8 GPUs</text>
+<rect x="540.00" y="224.00" width="44.34" height="13.00" fill="#f47230" rx="2"/>
+<text x="540" y="255" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">64 GB a second</text>
+<rect x="10.00" y="276.00" width="740.00" height="54.00" fill="#f5f5f5" rx="6"/>
+<text x="22" y="298" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">SSDs of a storage machine</text>
+<text x="22" y="317" font-size="12" font-weight="400" fill="#666666" text-anchor="start">long-range entries of the last days</text>
+<rect x="300.00" y="286.00" width="166.98" height="13.00" fill="#257de0" rx="2"/>
+<text x="300" y="317" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">615 TB</text>
+<rect x="540.00" y="286.00" width="33.11" height="13.00" fill="#f47230" rx="2"/>
+<text x="540" y="317" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">40 GB a second or more</text>
+<text x="300" y="348" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">1 MB</text>
+<text x="376" y="348" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">10 GB</text>
+<text x="452" y="348" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">100 TB</text>
+<text x="540" y="348" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">10 GB/s</text>
+<text x="650" y="348" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">1,000</text>
+<text x="705" y="348" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">10,000</text>
 </svg>

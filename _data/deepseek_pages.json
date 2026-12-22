@@ -181,7 +181,17 @@
   },
   {
     "file": "appendix-f.html",
-    "title": "Appendix F · Outside evaluations on 20 December",
+    "title": "Appendix F · Outside evaluations",
     "kind": "appendix"
+  },
+  {
+    "file": "outline.html",
+    "title": "Outline",
+    "kind": "reference"
+  },
+  {
+    "file": "sources.html",
+    "title": "Sources",
+    "kind": "reference"
   }
 ]

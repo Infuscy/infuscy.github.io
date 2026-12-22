@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Appendix E · What isn&#x27;t public — How DeepSeek Works</title>
-<meta name="description" content="The model reports describe architecture and systems in unusual detail. They are much quieter about data, hardware scale, the reasons for many settings…">
+<meta name="description" content="Each chapter from 7 on ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists together, so that…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-e.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Appendix E · What isn&#x27;t public — How DeepSeek Works">
-<meta property="og:description" content="The model reports describe architecture and systems in unusual detail. They are much quieter about data, hardware scale, the reasons for many settings…">
+<meta property="og:description" content="Each chapter from 7 on ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists together, so that…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-e.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Appendix E · What isn&#x27;t public — How DeepSeek Works">
-<meta name="twitter:description" content="The model reports describe architecture and systems in unusual detail. They are much quieter about data, hardware scale, the reasons for many settings…">
+<meta name="twitter:description" content="Each chapter from 7 on ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists together, so that…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="appendix-d.html">
@@ -42,461 +42,574 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Appendix E</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-appendices">Appendices</a></p>
 <h1>What isn&#x27;t public</h1>
-<p class="chapter-facts">12 min read</p>
+<p class="chapter-facts">9 min read</p>
 </header>
-<p class="chapter-meta"><em>A consolidated register of what DeepSeek has not disclosed about DeepSeek-V4.1-Flash-1214, and what this book uses instead. First draft, 20 December 2026.</em></p>
-<p class="lede">The model reports describe architecture and systems in unusual detail. They are much quieter about data, hardware scale, the reasons for many settings, and the training behind the October and December weights. This register gathers those limits in one place. It does not repeat every argument in the chapters; each entry links to the chapter that gives the evidence.</p>
-<p><strong>How to read an entry.</strong> "Disclosed" is what DeepSeek states or what its released files show. "Missing" is what neither establishes. "Stand-in" is what the book uses, if anything: an outside paper, an open recipe, or merely a calculation with stated assumptions. A stand-in is never presented as DeepSeek's own choice. Chapter 31 turns the register into a build plan.</p>
-<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-model-and-its-architecture"><span class="ib-n">01</span> <span class="ib-name">The model and its architecture</span></a></li><li><a href="#data-and-pre-training"><span class="ib-n">02</span> <span class="ib-name">Data and pre-training</span></a></li><li><a href="#post-training-agents-and-evaluation"><span class="ib-n">03</span> <span class="ib-name">Post-training, agents and evaluation</span></a></li><li><a href="#serving-and-the-1214-update"><span class="ib-n">04</span> <span class="ib-name">Serving and the 1214 update</span></a></li><li><a href="#what-is-not-a-gap"><span class="ib-n">05</span> <span class="ib-name">What is not a gap</span></a></li></ol></nav>
-<section class="chapter-sec sec-other" aria-labelledby="the-model-and-its-architecture">
-<h2 id="the-model-and-its-architecture">The model and its architecture</h2>
+<p class="chapter-meta"><em>Appendix. First draft, 22 December 2026. <a href="outline.html">The outline</a> lists all chapters and appendices.</em></p>
+<p class="lede">Each chapter from 7 on ends with a list of what DeepSeek hasn't published about its part of the model. This appendix puts these lists together, so that the gaps can be seen side by side. It rests on the reports, the released files, DeepSeek's website and its posts, as they were on 22 December 2026.</p>
+<p><em>What stands in</em> is what this book uses in place of the missing information. Sometimes that's another team's open report, and sometimes a calculation. It's never evidence of what DeepSeek did.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-design"><span class="ib-n">01</span> <span class="ib-name">The design</span></a></li><li><a href="#data-and-pre-training"><span class="ib-n">02</span> <span class="ib-name">Data and pre-training</span></a></li><li><a href="#post-training-and-testing"><span class="ib-n">03</span> <span class="ib-name">Post-training and testing</span></a></li><li><a href="#serving"><span class="ib-n">04</span> <span class="ib-name">Serving</span></a></li><li><a href="#the-release-of-december"><span class="ib-n">05</span> <span class="ib-name">The release of December</span></a></li><li><a href="#values-without-a-reason"><span class="ib-n">06</span> <span class="ib-name">Values without a reason</span></a></li><li><a href="#what-looks-like-a-gap-but-isnt"><span class="ib-n">07</span> <span class="ib-name">What looks like a gap, but isn&#x27;t</span></a></li><li><a href="#sources"><span class="ib-n">08</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-other" aria-labelledby="the-design">
+<h2 id="the-design">The design</h2>
+<p>The design is the best-known part, because the code and the weights can be read. What's missing is mostly the reasons, and the tests behind them.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Missing</th>
-<th scope="col">Disclosed</th>
-<th scope="col">Stand-in or consequence</th>
+<th scope="col">Not public</th>
+<th scope="col">What is known</th>
+<th scope="col">What stands in</th>
 <th scope="col">Chapter</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Missing">The definition of "552B backbone"</td>
-<td data-label="Disclosed">551,566,180,464 parameters without Engram, the drafter and the picture path; 552,051,448,944 with the picture path</td>
-<td data-label="Stand-in or consequence">Both round to 552B. The 763,205,315,794 total is exact from the released headers</td>
-<td data-label="Chapter"><a href="ch16.html">16</a></td>
+<td data-label="Not public">What the new parts cost in quality</td>
+<td data-label="What is known">For some, that the report calls the loss small. There are no measurements with and without a part</td>
+<td data-label="What stands in">Tests of the replay by <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a> and <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>, nothing for the rest</td>
+<td data-label="Chapter"><a href="ch07.html#what-isnt-public">7</a>, <a href="ch09.html#what-isnt-public">9</a>, <a href="ch10.html#what-isnt-public">10</a>, <a href="ch11.html#what-isnt-public">11</a>, <a href="ch13.html#what-isnt-public">13</a>, <a href="ch14.html#what-isnt-public">14</a>, <a href="ch27.html#what-isnt-public">27</a></td>
 </tr>
 <tr>
-<td data-label="Missing">What the report counted as the 8B read-active and 16B write-active parameters</td>
-<td data-label="Disclosed">Approximate figures; the released tensors and code</td>
-<td data-label="Stand-in or consequence">The book's reconstruction gives 7,895,577,912 read-active and 16,130,590,832 write-active, including the head only when writing</td>
-<td data-label="Chapter"><a href="ch16.html">16</a></td>
+<td data-label="Not public">What Engram adds to V4.1, and how much of its tables is used</td>
+<td data-label="What is known">Its design and its size</td>
+<td data-label="What stands in">The <a href="https://arxiv.org/abs/2601.07372">Engram paper</a>'s tests on smaller models</td>
+<td data-label="Chapter"><a href="ch14.html#what-isnt-public">14</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Why V4.1 stopped normalising each head's query</td>
-<td data-label="Disclosed">V4's report and code normalise; V4.1's code and DeepInfer omit it; the V4.1 report doesn't mention it</td>
-<td data-label="Stand-in or consequence">The code difference is stated; intent is not inferred</td>
-<td data-label="Chapter"><a href="ch07.html">7</a></td>
+<td data-label="Not public">Which other layouts and formats were tried</td>
+<td data-label="What is known">The ones that were chosen</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch10.html#what-isnt-public">10</a>, <a href="ch11.html#what-isnt-public">11</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Why the entry widths, query and output ranks, 512 selected entries and 128-token window were chosen</td>
-<td data-label="Disclosed">Values in <code>config.json</code> and the reports</td>
-<td data-label="Stand-in or consequence">No ablations are public</td>
-<td data-label="Chapter"><a href="ch07.html">7</a>, <a href="ch08.html">8</a></td>
+<td data-label="Not public">How the indexers are trained, above all those that choose for several layers</td>
+<td data-label="What is known">V4 mentions a warm-up. V4.1 says that attention was sparse from the start</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2512.02556">V3.2's</a> method</td>
+<td data-label="Chapter"><a href="ch08.html#what-isnt-public">8</a>, <a href="ch10.html#what-isnt-public">10</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Why <code>compress_rope_theta</code> is 160,000 and why non-merging layers also use it</td>
-<td data-label="Disclosed">Code and configuration; a comment explains it only for merged entries</td>
-<td data-label="Stand-in or consequence">The setting is reported; the choice is not</td>
-<td data-label="Chapter"><a href="ch08.html">8</a></td>
+<td data-label="Not public">When the stretch of the positions is switched on</td>
+<td data-label="What is known">Its factor, 16, which is also the step from 64K to a million tokens</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch08.html#what-isnt-public">8</a></td>
 </tr>
 <tr>
-<td data-label="Missing">How YaRN is used in training</td>
-<td data-label="Disclosed">Configuration gives YaRN factor 16 and 65,536 original positions; neither report mentions it</td>
-<td data-label="Stand-in or consequence">The 64K-to-1M schedule is consistent with a 16× stretch; when and how it was applied is unknown</td>
-<td data-label="Chapter"><a href="ch08.html">8</a></td>
+<td data-label="Not public">What the report counts as the backbone, as parameters at work and as arithmetic</td>
+<td data-label="What is known">552 billion, 8 and 16 billion, and a growth by a quarter</td>
+<td data-label="What stands in">This book's own count from the files</td>
+<td data-label="Chapter"><a href="ch16.html#what-isnt-public">16</a></td>
 </tr>
 <tr>
-<td data-label="Missing">How V4 and V4.1 train their indexers</td>
-<td data-label="Disclosed">V3.2 describes its own warm-up; V4 mentions a warm-up without detail; V4.1 trains sparse attention from step 1 and gives no indexer-training loss or schedule</td>
-<td data-label="Stand-in or consequence">V3.2 is background, not a stand-in for V4.1</td>
-<td data-label="Chapter"><a href="ch08.html">8</a></td>
-</tr>
-<tr>
-<td data-label="Missing">How large the CED and bounded-replay errors are</td>
-<td data-label="Disclosed">DeepSeek calls replay quality impact "negligible" without measurements; limitations warn that approximation and sparse selection may fail on untested inputs</td>
-<td data-label="Stand-in or consequence">LMSYS's 453/480 AIME comparison and vLLM's small differences are outside evidence on specific tests</td>
-<td data-label="Chapter"><a href="ch09.html">9</a>, <a href="ch27.html">27</a></td>
-</tr>
-<tr>
-<td data-label="Missing">How replay was simulated during post-training</td>
-<td data-label="Disclosed">One sentence says the same replay was simulated "for train-aware adaptation"</td>
-<td data-label="Stand-in or consequence">Which examples, cut positions, token counts and mixture are unknown</td>
-<td data-label="Chapter"><a href="ch09.html">9</a>, <a href="ch27.html">27</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Why four stores, six-layer encoder groups, four-layer decoder groups and a decoder-only Reindex design were chosen</td>
-<td data-label="Disclosed">The layout is fully in config and code</td>
-<td data-label="Stand-in or consequence">No comparison of alternative layouts is given</td>
-<td data-label="Chapter"><a href="ch10.html">10</a></td>
-</tr>
-<tr>
-<td data-label="Missing">What the candidate pool costs in quality and how it was trained</td>
-<td data-label="Disclosed">2,048 blocks of 8; introduced in post-training</td>
-<td data-label="Stand-in or consequence">No ablations or training objective are published</td>
-<td data-label="Chapter"><a href="ch10.html">10</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Which weights shadow indexers replicate and how their gradients are synchronised</td>
-<td data-label="Disclosed">§3.1.2 describes the mechanism; released weights show only the four storing layers carry index-key weights</td>
-<td data-label="Stand-in or consequence">Megatron's port sends state across cuts instead; it does not implement shadow indexers</td>
-<td data-label="Chapter"><a href="ch10.html">10</a>, <a href="ch20.html">20</a></td>
-</tr>
-<tr>
-<td data-label="Missing">How V4.1 trained in FP8, why weight blocks shrank from 128×128 to 32×32, which alternative low-bit formats were compared, and what FP4 costs in quality</td>
-<td data-label="Disclosed">V3's FP8 framework; V4.1 gives formats, block sizes and the "negligible" FP4 quality statement</td>
-<td data-label="Stand-in or consequence">The report's qualitative claim is recorded; no numeric ablation is given</td>
-<td data-label="Chapter"><a href="ch11.html">11</a></td>
-</tr>
-<tr>
-<td data-label="Missing">At which post-training stage FP4 quantisation-aware training ran and for how long; whether teachers and references did it too</td>
-<td data-label="Disclosed">V4 describes its own QAT; V4.1 says QAT was introduced in post-training</td>
-<td data-label="Stand-in or consequence">V4's procedure is background only</td>
-<td data-label="Chapter"><a href="ch11.html">11</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Why the routed-output factor is 1.5, why the gate changed to Sqrt(Softplus), why hash routing was removed, and how the load-balancing biases were updated</td>
-<td data-label="Disclosed">Config, code, and V4's description of its own bias rule</td>
-<td data-label="Stand-in or consequence">Su's analysis is cited only as a suggestion; the V4.1 choice is not attributed to it</td>
-<td data-label="Chapter"><a href="ch12.html">12</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Whether V4.1 encountered loss spikes or used Anticipatory Routing</td>
-<td data-label="Disclosed">V4.1 says its 45T run had "no instability"; it does not mention Anticipatory Routing</td>
-<td data-label="Stand-in or consequence">The absence of a mention is not proof the method was unused</td>
-<td data-label="Chapter"><a href="ch12.html">12</a>, <a href="ch21.html">21</a></td>
-</tr>
-<tr>
-<td data-label="Missing">How much the Single-Pass mHC shift costs, why there are four copies, how the mixing was initialised, and why the norm epsilon is 10⁻²⁰</td>
-<td data-label="Disclosed">V4.1 calls the shift's cost negligible; mHC papers use four copies; the code gives the values</td>
-<td data-label="Stand-in or consequence">No measurement or ablation is public</td>
-<td data-label="Chapter"><a href="ch13.html">13</a></td>
-</tr>
-<tr>
-<td data-label="Missing">What Engram adds to V4.1, why its table sizes and four-token runs were chosen, why convolution was dropped and why the gate uses a signed square root</td>
-<td data-label="Disclosed">The Engram paper reports its smaller models; V4.1 gives the deployed design and counts</td>
-<td data-label="Stand-in or consequence">The paper's results are not a V4.1 ablation; code behaviour is described without a claimed motive</td>
-<td data-label="Chapter"><a href="ch14.html">14</a></td>
-</tr>
-<tr>
-<td data-label="Missing">How often Engram rows collide in practice and how many rows training ever changed</td>
-<td data-label="Disclosed">Deterministic hashes and the final tables are released</td>
-<td data-label="Stand-in or consequence">No training-frequency statistics are published</td>
-<td data-label="Chapter"><a href="ch14.html">14</a></td>
-</tr>
-<tr>
-<td data-label="Missing">The contrastive stage's text encoder, data source, batch size, steps and learning rates; the identity of the 4B MoE language model in stage two; the encoder's optimiser and smaller unfrozen learning rate</td>
-<td data-label="Disclosed">Two vision training stages are described with data and resolution summaries; Muon is named for the projector</td>
-<td data-label="Stand-in or consequence">SigLIP is background, not the undisclosed recipe</td>
-<td data-label="Chapter"><a href="ch15.html">15</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Why V4.1 rearranged image tokens compared with V4-Flash-Vision-Exp, and whether they share an encoder checkpoint</td>
-<td data-label="Disclosed">Both models' code and weights are available; layout and weight similarities are observable</td>
-<td data-label="Stand-in or consequence">Similarity suggests a relationship but does not establish shared training history</td>
-<td data-label="Chapter"><a href="ch15.html">15</a></td>
-</tr>
-<tr>
-<td data-label="Missing">How weights were initialised with <code>initializer_range</code> set to 0.02</td>
-<td data-label="Disclosed">The configuration value; the reference inference code ignores it</td>
-<td data-label="Stand-in or consequence">No initialisation distribution or recipe is reported</td>
-<td data-label="Chapter"><a href="ch16.html">16</a></td>
-</tr>
-<tr>
-<td data-label="Missing">What weight and optimiser formats training held in memory</td>
-<td data-label="Disclosed">Served checkpoint formats and FP8 Engram tables</td>
-<td data-label="Stand-in or consequence">Training-memory totals cannot be reconstructed reliably</td>
-<td data-label="Chapter"><a href="ch16.html">16</a></td>
+<td data-label="Not public">How the weights start</td>
+<td data-label="What is known">A setting of 0.02 that the example code never reads. For the copies, that some factors start small</td>
+<td data-label="What stands in">The start used by <a href="https://arxiv.org/abs/2409.19606">Hyper-Connections</a></td>
+<td data-label="Chapter"><a href="ch13.html#what-isnt-public">13</a>, <a href="ch16.html#what-isnt-public">16</a></td>
 </tr>
 </tbody>
 </table></div>
 </section>
 <section class="chapter-sec sec-other" aria-labelledby="data-and-pre-training">
 <h2 id="data-and-pre-training">Data and pre-training</h2>
+<p>This is the largest gap. The methods are described, but the data, the machines and the software stayed at DeepSeek.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Missing</th>
-<th scope="col">Disclosed</th>
-<th scope="col">Stand-in or consequence</th>
+<th scope="col">Not public</th>
+<th scope="col">What is known</th>
+<th scope="col">What stands in</th>
 <th scope="col">Chapter</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Missing">Data sources and their shares</td>
-<td data-label="Disclosed">Common Crawl is named; 45T total tokens and a 7:1 text-only to multimodal ratio</td>
-<td data-label="Stand-in or consequence">FineWeb, Olmo 3 and DataComp-LM illustrate public pipelines; they are labelled comparable</td>
-<td data-label="Chapter"><a href="ch17.html">17</a></td>
+<td data-label="Not public">The sources of the texts, their shares, and how often they repeat</td>
+<td data-label="What is known">45 trillion tokens, seven of text alone for each one of mixed data, and one source by name, Common Crawl</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2406.17557">FineWeb</a> and <a href="https://arxiv.org/abs/2512.13961">Olmo 3</a></td>
+<td data-label="Chapter"><a href="ch17.html#what-isnt-public">17</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Unique corpus size, epoch counts and repetition</td>
-<td data-label="Disclosed">The report mentions epoch counts per corpus but gives none</td>
-<td data-label="Stand-in or consequence">Total tokens are processed tokens; unique tokens are not known</td>
-<td data-label="Chapter"><a href="ch17.html">17</a></td>
+<td data-label="Not public">How texts were judged, and whether test questions were taken out</td>
+<td data-label="What is known">That models scored the texts. Test questions aren't mentioned</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2512.13961">Olmo 3</a>'s way of doing both</td>
+<td data-label="Chapter"><a href="ch17.html#what-isnt-public">17</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Quality models, thresholds, filtering details and a text encoder for multimodal scoring</td>
-<td data-label="Disclosed">SmolVLM is named for interleaved data quality; no scores or threshold tables are given</td>
-<td data-label="Stand-in or consequence">Open pipelines are illustrative only</td>
-<td data-label="Chapter"><a href="ch17.html">17</a></td>
+<td data-label="Not public">What was kept from V4's data</td>
+<td data-label="What is known">V4's report, on V4's own data</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch17.html#what-isnt-public">17</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Whether benchmark questions were removed from training data</td>
-<td data-label="Disclosed">Neither report describes decontamination for V4.1</td>
-<td data-label="Stand-in or consequence">Evaluation claims cannot be tested for contamination from public files</td>
-<td data-label="Chapter"><a href="ch17.html">17</a>, <a href="ch29.html">29</a></td>
+<td data-label="Not public">How the vision encoder was trained</td>
+<td data-label="What is known">Its two stages, their data in round numbers, and when it joins the main run</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2303.15343">SigLIP</a>, which publishes its settings</td>
+<td data-label="Chapter"><a href="ch15.html#what-isnt-public">15</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Whether V4's token-splitting, fill-in-the-middle, multilingual mix and mid-training on agentic data carried over</td>
-<td data-label="Disclosed">The V4.1 report does not say</td>
-<td data-label="Stand-in or consequence">Absence from V4.1 is reported as unknown, not as removal</td>
-<td data-label="Chapter"><a href="ch17.html">17</a></td>
+<td data-label="Not public">The trials before the run, and the details of each change during it</td>
+<td data-label="What is known">The final sizes, rates and moments of change</td>
+<td data-label="What stands in">DeepSeek's curves for <a href="https://arxiv.org/abs/2401.02954">its first model</a></td>
+<td data-label="Chapter"><a href="ch21.html#what-isnt-public">21</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Hardware mix and counts, wall-clock duration, throughput and cost</td>
-<td data-label="Disclosed">Changelog: "jointly trained on NVIDIA and Ascend 950DT GPUs"; Epoch AI's third-party estimate is 4.3 × 10²⁴ operations</td>
-<td data-label="Stand-in or consequence">The book calculates its own 4.32 × 10²⁴ operations from 45T × 16B × 6 and labels the assumption</td>
-<td data-label="Chapter"><a href="ch21.html">21</a></td>
+<td data-label="Not public">The course of the loss, and whether Anticipatory Routing was in use</td>
+<td data-label="What is known">That there was no instability</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch12.html#what-isnt-public">12</a>, <a href="ch21.html#what-isnt-public">21</a></td>
 </tr>
 <tr>
-<td data-label="Missing">The loss path, validation scores and spike history behind "no instability"</td>
-<td data-label="Disclosed">One qualitative sentence; no graph, values, detection threshold or restart count is published</td>
-<td data-label="Stand-in or consequence">The stability figure is explicitly schematic, using V4's reported mechanisms only</td>
-<td data-label="Chapter"><a href="ch21.html">21</a></td>
+<td data-label="Not public">The finer points of the optimisers: formats, clipping, what exactly is split, and the rule for the encoder and the drafter</td>
+<td data-label="What is known">The three methods, their formulas and their settings</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2412.19437">V3's</a> formats and clipping, and <a href="https://arxiv.org/abs/2602.15763">GLM-5</a>'s test of splitting by head</td>
+<td data-label="Chapter"><a href="ch16.html#what-isnt-public">16</a>, <a href="ch18.html#what-isnt-public">18</a></td>
 </tr>
 <tr>
-<td data-label="Missing">The scaling ladder, trial sizes, data mix by phase, sample order and the reason for the 34T switch</td>
-<td data-label="Disclosed">A scaling ladder is mentioned; the schedule gives 64K from the start and 1M from 34T</td>
-<td data-label="Stand-in or consequence">The milestone arithmetic is the book's reconstruction</td>
-<td data-label="Chapter"><a href="ch21.html">21</a></td>
+<td data-label="Not public">How the network was trained in FP8</td>
+<td data-label="What is known">V4 mentions a framework, and V4.1 only Engram's tables</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2412.19437">V3's</a> detailed description</td>
+<td data-label="Chapter"><a href="ch11.html#what-isnt-public">11</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Vision encoder's training optimiser, learning rate, batch size, step count and the smaller rate after unfreezing</td>
-<td data-label="Disclosed">Encoder blocks freeze until decay begins; projector and final norm train throughout</td>
-<td data-label="Stand-in or consequence">Unfrozen rate is unknown; no stand-in is presented as DeepSeek's</td>
-<td data-label="Chapter"><a href="ch15.html">15</a>, <a href="ch21.html">21</a></td>
+<td data-label="Not public">How the experts' biases were trained</td>
+<td data-label="What is known">The step, 0.001, and that the biases stood still after pre-training, as the files show</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2412.19437">V3's</a> schedule</td>
+<td data-label="Chapter"><a href="ch12.html#what-isnt-public">12</a>, <a href="ch30.html#what-isnt-public">30</a></td>
 </tr>
 <tr>
-<td data-label="Missing">The format of optimiser state, gradient clipping in V4.1, and the optimisers of encoder and drafter</td>
-<td data-label="Disclosed">V3 and V4 describe some of their own choices; V4.1 reports only broad groups</td>
-<td data-label="Stand-in or consequence">Megatron's recipe is an outside choice, not DeepSeek's training configuration</td>
-<td data-label="Chapter"><a href="ch18.html">18</a></td>
+<td data-label="Not public">The hardware, the time and the cost</td>
+<td data-label="What is known">Two kinds of GPU, NVIDIA's and Ascend's, in one sentence of the <a href="https://api-docs.deepseek.com/updates/">changelog</a></td>
+<td data-label="What stands in"><a href="https://epoch.ai/models/deepseek-v4-1-flash">Epoch AI's</a> figure for the arithmetic, and <a href="https://arxiv.org/abs/2412.19437">V3's</a> GPU hours</td>
+<td data-label="Chapter"><a href="ch20.html#what-isnt-public">20</a>, <a href="ch21.html#what-isnt-public">21</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Exactly what head-wise Muon splits and what Sinkhorn balancing normalises; measured gains of either</td>
-<td data-label="Disclosed">The report says head-wise Muon and Sinkhorn updates outperform alternatives, with no numbers</td>
-<td data-label="Stand-in or consequence">GLM-5 and other outside results are supporting only</td>
-<td data-label="Chapter"><a href="ch18.html">18</a></td>
+<td data-label="Not public">How the model was split across GPUs, and how fast it ran</td>
+<td data-label="What is known">The methods in words, and two of V4's measurements</td>
+<td data-label="What stands in">NVIDIA's settings and speeds, in its <a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">port to Megatron-LM</a></td>
+<td data-label="Chapter"><a href="ch10.html#what-isnt-public">10</a>, <a href="ch20.html#what-isnt-public">20</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Training kernels' backward passes, wave construction, the exact identities of the 15 prefill and 11 decode kernels, and bit-for-bit train-serving equivalence</td>
-<td data-label="Disclosed">Kernel counts and named libraries; V4's determinism goals and some measurements</td>
-<td data-label="Stand-in or consequence">vLLM's kernel diagram is its own implementation, not DeepSeek's production trace</td>
-<td data-label="Chapter"><a href="ch19.html">19</a>, <a href="ch26.html">26</a></td>
+<td data-label="Not public">The training software and its kernels</td>
+<td data-label="What is known">The kernels for serving, and DualPipe, an example of V3's pipeline</td>
+<td data-label="What stands in">The same <a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">port</a>, which leaves out pictures and the drafter</td>
+<td data-label="Chapter"><a href="ch19.html#what-isnt-public">19</a>, <a href="ch20.html#what-isnt-public">20</a></td>
 </tr>
 <tr>
-<td data-label="Missing">DeepSeek's distributed-training framework, replica size and all its V4.1 parallel-group sizes</td>
-<td data-label="Disclosed">V3's arrangement; V4's framework; V4.1's mechanisms in prose; NVIDIA's open recipes</td>
-<td data-label="Stand-in or consequence">Megatron-LM PR #7224 is NVIDIA's independent text-only port, open and explicitly not to be merged; its settings are not DeepSeek's</td>
-<td data-label="Chapter"><a href="ch20.html">20</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Throughput, utilisation and overhead measurements for V4.1's new architecture and training mechanisms</td>
-<td data-label="Disclosed">No timings for V4.1</td>
-<td data-label="Stand-in or consequence">Only V4 figures and NVIDIA's recipe numbers are available, labelled as such</td>
-<td data-label="Chapter"><a href="ch20.html">20</a></td>
+<td data-label="Not public">The weights before post-training</td>
+<td data-label="What is known">Their scores</td>
+<td data-label="What stands in"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base">V4-Flash-Base</a>, the nearest public model</td>
+<td data-label="Chapter"><a href="ch21.html#what-isnt-public">21</a></td>
 </tr>
 </tbody>
 </table></div>
 </section>
-<section class="chapter-sec sec-other" aria-labelledby="post-training-agents-and-evaluation">
-<h2 id="post-training-agents-and-evaluation">Post-training, agents and evaluation</h2>
+<section class="chapter-sec sec-other" aria-labelledby="post-training-and-testing">
+<h2 id="post-training-and-testing">Post-training and testing</h2>
+<p>The two reports give the formulas and few of the numbers.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Missing</th>
-<th scope="col">Disclosed</th>
-<th scope="col">Stand-in or consequence</th>
+<th scope="col">Not public</th>
+<th scope="col">What is known</th>
+<th scope="col">What stands in</th>
 <th scope="col">Chapter</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Missing">SFT data, size, filtering and learning rate</td>
-<td data-label="Disclosed">SFT is named as stage one only</td>
-<td data-label="Stand-in or consequence">None</td>
-<td data-label="Chapter"><a href="ch24.html">24</a></td>
+<td data-label="Not public">The tasks for agents, their number and their mix</td>
+<td data-label="What is known">How they're made and checked, in outline</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2602.15763">GLM-5</a>, whose report says more</td>
+<td data-label="Chapter"><a href="ch25.html#what-isnt-public">25</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Most of V4.1's RL objective: full task reward form and weight, group normalisation details, clipping, KL anchor, learning rate, batch size, rollout compute</td>
-<td data-label="Disclosed">Length-penalty formula, effort-conditioned subgroup mean-centring, GRPO group size mentioned, asynchronous workflow</td>
-<td data-label="Stand-in or consequence">Chapter 23 teaches GRPO/PPO from primary sources as background; it does not claim those exact settings for V4.1</td>
-<td data-label="Chapter"><a href="ch23.html">23</a>, <a href="ch24.html">24</a></td>
+<td data-label="Not public">The settings of SFT and reinforcement learning, and what they cost</td>
+<td data-label="What is known">The method, GRPO, and its formula</td>
+<td data-label="What stands in">Settings of four open projects, in <a href="ch24.html#settings-from-open-recipes">chapter 24</a></td>
+<td data-label="Chapter"><a href="ch24.html#what-isnt-public">24</a>, <a href="ch25.html#what-isnt-public">25</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Every constant in the effort schedule: k0, λ, Δb̄, τ, bmin, Lnorm, Cmax; training effort set B and number of samples M_b</td>
-<td data-label="Disclosed">Exponential form, cap, group-relative structure, API presets 50/75/100</td>
-<td data-label="Stand-in or consequence">The 1/e relation is exact for the formula; the numeric effort spacing is not public. Illustrative constants in the chapter are labelled</td>
-<td data-label="Chapter"><a href="ch24.html">24</a></td>
+<td data-label="Not public">The numbers behind the effort levels</td>
+<td data-label="What is known">The formula, and that low, high and max are 50, 75 and 100</td>
+<td data-label="What stands in">Example values, marked as such</td>
+<td data-label="Chapter"><a href="ch22.html#what-isnt-public">22</a>, <a href="ch24.html#what-isnt-public">24</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Identities, sizes, architectures and domain mapping of the over 40 teachers; routing weights, update schedule and teacher-switch details</td>
-<td data-label="Disclosed">Over 40 teachers; heterogeneous domains, training stages and architectures; full-vocabulary reverse KL; dynamic configuration supported</td>
-<td data-label="Stand-in or consequence">V4's over-ten-teacher scheduler and Thinking Machines' OPD blog are background only</td>
-<td data-label="Chapter"><a href="ch24.html">24</a></td>
+<td data-label="Not public">The teachers, and how much each counts</td>
+<td data-label="What is known">That there are more than 40</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch24.html#what-isnt-public">24</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Controlled evidence for the claim that data and environment synthesis explains essentially all gains</td>
-<td data-label="Disclosed">The report states it as an observation from practice</td>
-<td data-label="Stand-in or consequence">No ablation isolating data scale, diversity or verifiability is published</td>
-<td data-label="Chapter"><a href="ch24.html">24</a>, <a href="ch25.html">25</a></td>
+<td data-label="Not public">How training runs are merged</td>
+<td data-label="What is known">That they are, between the rounds</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2512.13961">Olmo 3</a>, which averages two runs</td>
+<td data-label="Chapter"><a href="ch24.html#what-isnt-public">24</a></td>
 </tr>
 <tr>
-<td data-label="Missing">The synthesised tasks, mocked tools and coding environments; star threshold; repository/session counts; quality scores</td>
-<td data-label="Disclosed">Methods and pipelines; no datasets released</td>
-<td data-label="Stand-in or consequence">The general and coding environment descriptions are the only evidence</td>
-<td data-label="Chapter"><a href="ch25.html">25</a></td>
+<td data-label="Not public">Who judges answers that can't be checked</td>
+<td data-label="What is known">V4's judge, which is the model itself. V4.1 mentions none</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch24.html#what-isnt-public">24</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Asynchronous settings: in-flight bound, early-short definition, maximum staleness, off-policy ratio, per-dataset limits</td>
-<td data-label="Disclosed">Mechanisms: sample-level dispatch, per-dataset concurrency, discard early short samples, loss masking of stale tokens</td>
-<td data-label="Stand-in or consequence">No numeric thresholds are public; the ten-task scheduling check is illustrative</td>
-<td data-label="Chapter"><a href="ch25.html">25</a></td>
+<td data-label="Not public">The sizes and age limits of asynchronous training</td>
+<td data-label="What is known">What is left out of the loss, and why</td>
+<td data-label="What stands in"><a href="https://arxiv.org/abs/2505.24298">AReaL</a>'s tests on a small model</td>
+<td data-label="Chapter"><a href="ch25.html#what-isnt-public">25</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Scale and final scaffold mixture of the RL runs; checkpoint-merging method</td>
-<td data-label="Disclosed">Figures 7 and 8 show trends with cumulative RL steps, and merging is named</td>
-<td data-label="Stand-in or consequence">No GPU count, RL tokens/steps/time, merge weights or algorithm is given</td>
-<td data-label="Chapter"><a href="ch25.html">25</a></td>
+<td data-label="Not public">How post-training prepares for FP4 and for the replay</td>
+<td data-label="What is known">That it imitates both</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch09.html#what-isnt-public">9</a>, <a href="ch11.html#what-isnt-public">11</a>, <a href="ch27.html#what-isnt-public">27</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Whether DSec details from the report and paper were used unchanged for the 1214 training run</td>
-<td data-label="Disclosed">The papers describe September 2026 systems; 1214 has no training report</td>
-<td data-label="Stand-in or consequence">The 1214 config/code establishes inference architecture only</td>
-<td data-label="Chapter"><a href="ch25.html">25</a>, <a href="ch30.html">30</a></td>
-</tr>
-<tr>
-<td data-label="Missing">How DSpark was trained for V4.1: data, token count, optimiser, learning rate, batch size, steps, loss weights and how it stays aligned during evolving post-training</td>
-<td data-label="Disclosed">Dedicated stage with frozen backbone; continues alongside post-training without gradients into backbone</td>
-<td data-label="Stand-in or consequence">DSpark paper experiments (Qwen3/Gemma targets, other block sizes) are external only</td>
-<td data-label="Chapter"><a href="ch28.html">28</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Any V4.1 or 1214 DSpark accepted-length, acceptance-rate or throughput measurement; scheduler throughput table and calibration data</td>
-<td data-label="Disclosed">Architecture and scheduling mechanism described; served bounds in release notes only</td>
-<td data-label="Stand-in or consequence">The 3.7-token calculation is an illustrative independent-acceptance expectation, not a measurement</td>
-<td data-label="Chapter"><a href="ch28.html">28</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Raw outputs, per-item scores, seeds, spread and confidence intervals behind vendor evaluations</td>
-<td data-label="Disclosed">Point estimates; N=8 and N=3 for scaffold tables; evaluation setup and harness notes</td>
-<td data-label="Stand-in or consequence">The book computes binomial sampling intuition for 453/480 and labels it</td>
-<td data-label="Chapter"><a href="ch29.html">29</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Full grading prompts, rubrics and the proprietary mini-SWE/agent evaluation details</td>
-<td data-label="Disclosed">Evaluation README and DSH-minimal patch in the September repository</td>
-<td data-label="Stand-in or consequence">Not a complete reproduction of vendor scoring</td>
-<td data-label="Chapter"><a href="ch29.html">29</a></td>
-</tr>
-<tr>
-<td data-label="Missing">A controlled single-agent versus multi-agent comparison at fixed tokens, wall time and seeds</td>
-<td data-label="Disclosed">The report calls multi-agent results preliminary and compares strongest observed configurations</td>
-<td data-label="Stand-in or consequence">Treat the multi-agent gain as preliminary, not an isolated effect</td>
-<td data-label="Chapter"><a href="ch29.html">29</a></td>
-</tr>
-<tr>
-<td data-label="Missing">A technical report for 1214 or 1017 and a like-for-like 1214-versus-September comparison</td>
-<td data-label="Disclosed">Model cards, changelog, announcements; six independent publishers posted 1214 results, with Artificial Analysis, Bug Hunt Bench and LiveBench 2.0 comparing it directly with 1017</td>
-<td data-label="Stand-in or consequence">None of the outside tests replicates DeepSeek's benchmark set or scoring; Bug Hunt Bench runs through DeepSeek Harness and API; <a href="appendix-f.html">appendix F</a> records values and limits</td>
-<td data-label="Chapter"><a href="ch01.html">1</a>, <a href="ch30.html">30</a></td>
+<td data-label="Not public">The conditions of the tests: number of runs, effort, limits, luck</td>
+<td data-label="What is known">The program around the model in the tests of code</td>
+<td data-label="What stands in">Outside tests with published conditions (<a href="appendix-f.html">appendix F</a>)</td>
+<td data-label="Chapter"><a href="ch29.html#what-isnt-public">29</a>, <a href="ch30.html#what-isnt-public">30</a></td>
 </tr>
 </tbody>
 </table></div>
 </section>
-<section class="chapter-sec sec-other" aria-labelledby="serving-and-the-1214-update">
-<h2 id="serving-and-the-1214-update">Serving and the 1214 update</h2>
+<section class="chapter-sec sec-other" aria-labelledby="serving">
+<h2 id="serving">Serving</h2>
+<p>Much of the software for serving is public. How the service runs day by day is known only from DeepSeek's posts.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Missing</th>
-<th scope="col">Disclosed</th>
-<th scope="col">Stand-in or consequence</th>
+<th scope="col">Not public</th>
+<th scope="col">What is known</th>
+<th scope="col">What stands in</th>
 <th scope="col">Chapter</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Missing">Production prompt policy: system prompts, server-side tool formatting, full chat template governance</td>
-<td data-label="Disclosed">The reference encoder and Jinja template; API calls unchanged in December</td>
-<td data-label="Stand-in or consequence">The reference encoder defines format, not every policy choice of the hosted API</td>
-<td data-label="Chapter"><a href="ch22.html">22</a></td>
+<td data-label="Not public">Parts of the software: the store, the dispatchers, the split into groups, and some kernels</td>
+<td data-label="What is known">Their work, described in DeepSeek's <a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">Q&amp;A</a></td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch26.html#what-isnt-public">26</a>, <a href="ch27.html#what-isnt-public">27</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Whether the hosted API used the new safe-tokenisation encoder from 14 December, and when</td>
-<td data-label="Disclosed">Released reference code changes in 1214; model card calls encoder authoritative</td>
-<td data-label="Stand-in or consequence">Deployment history is not public</td>
-<td data-label="Chapter"><a href="ch22.html">22</a>, <a href="ch30.html">30</a></td>
+<td data-label="Not public">The size of the service, and its targets for waiting</td>
+<td data-label="What is known">One cluster handles 155 trillion tokens a day</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch26.html#what-isnt-public">26</a></td>
 </tr>
 <tr>
-<td data-label="Missing">DeepInfer's missing cache store, prefill/decode disaggregation server, and data-parallel prefill/decode load balancers</td>
-<td data-label="Disclosed">Deployment Q&amp;A and parts of engine/worker code; README lists these as not included, while EPLB is included</td>
-<td data-label="Stand-in or consequence">The Q&amp;A describes architecture and some measurements; it is not the missing production code</td>
-<td data-label="Chapter"><a href="ch26.html">26</a>, <a href="ch27.html">27</a></td>
+<td data-label="Not public">How much the stored cache saves, and how often the windows are gone</td>
+<td data-label="What is known">The share for V3 and R1 on one day of 2025, 56%</td>
+<td data-label="What stands in">That share</td>
+<td data-label="Chapter"><a href="ch27.html#what-isnt-public">27</a></td>
 </tr>
 <tr>
-<td data-label="Missing">The identities of the 15 prefill and 11 decode kernels for a Reuse layer, and the four-kernel difference</td>
-<td data-label="Disclosed">Counts and library names in the report</td>
-<td data-label="Stand-in or consequence">vLLM's kernel path is vLLM's implementation, not a DeepSeek trace</td>
-<td data-label="Chapter"><a href="ch19.html">19</a>, <a href="ch26.html">26</a></td>
+<td data-label="Not public">What V4.1's kernels and shared layers gain</td>
+<td data-label="What is known">How many kernels a layer needs</td>
+<td data-label="What stands in">Timings by <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a> and <a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM</a></td>
+<td data-label="Chapter"><a href="ch10.html#what-isnt-public">10</a>, <a href="ch19.html#what-isnt-public">19</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Production fleet size, utilisation and the fleet behind the reported 155 trillion tokens a day</td>
-<td data-label="Disclosed">One cluster's reported volume; a practical prefill-to-decode GPU ratio near 1:1 in the Q&amp;A</td>
-<td data-label="Stand-in or consequence">No total GPU count, cost, energy or fleet availability</td>
-<td data-label="Chapter"><a href="ch26.html">26</a></td>
+<td data-label="Not public">Whether training and serving give the same bits</td>
+<td data-label="What is known">That V4 aimed at it</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch19.html#what-isnt-public">19</a></td>
 </tr>
 <tr>
-<td data-label="Missing">Absolute sizes of the persistent cache tiers, SSD bytes per token, replay error and production hit rates</td>
-<td data-label="Disclosed">Persistent cache about 1/8 of V4; SWA host pool provisioned from 10% of host DRAM with minute-scale TTL; global cache ≥72h; 890 B/token is global HBM cache</td>
-<td data-label="Stand-in or consequence">Rates cannot be converted to a single SSD bytes/token figure because the report gives a ratio only</td>
-<td data-label="Chapter"><a href="ch27.html">27</a></td>
+<td data-label="Not public">How the drafter was trained, and how many guesses pass in daily use</td>
+<td data-label="What is known">The formulas, and shares measured on one set of prompts</td>
+<td data-label="What stands in"><a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a>, the training program for smaller models</td>
+<td data-label="Chapter"><a href="ch28.html#what-isnt-public">28</a></td>
 </tr>
 <tr>
-<td data-label="Missing">The Q&amp;A's 24-hour recommended server size versus production 100 PiB and 3-day/7-day retention figures</td>
-<td data-label="Disclosed">Both statements are in the Q&amp;A and report, in different contexts</td>
-<td data-label="Stand-in or consequence">The discrepancy is flagged rather than reconciled; they may describe different deployments or planning horizons</td>
-<td data-label="Chapter"><a href="ch27.html">27</a></td>
-</tr>
-<tr>
-<td data-label="Missing">How 1017 and 1214 were trained, what changed inside their weights, and why they improved</td>
-<td data-label="Disclosed">Weight shard identifiers differ; October hints at RL with self-feedback for 1017; 1214 names joint NVIDIA/Ascend hardware</td>
-<td data-label="Stand-in or consequence">New weights under unchanged code and config are established; the training process is not</td>
-<td data-label="Chapter"><a href="ch30.html">30</a></td>
-</tr>
-<tr>
-<td data-label="Missing">Why the October README says no Jinja template exists while its tree contains one</td>
-<td data-label="Disclosed">Both pinned files are observable</td>
-<td data-label="Stand-in or consequence">Recorded as an inconsistency; no intent is guessed</td>
-<td data-label="Chapter"><a href="ch30.html">30</a></td>
-</tr>
-<tr>
-<td data-label="Missing">A fully verified public reproduction of the training run</td>
-<td data-label="Disclosed">Architecture, inference code, kernels, configuration and several open recipes</td>
-<td data-label="Stand-in or consequence">Chapter 31 is a build plan and evidence register, not a guarantee of equivalence</td>
-<td data-label="Chapter"><a href="ch31.html">31</a></td>
+<td data-label="Not public">What DeepSeek's app tells the model, and how it handles faulty output</td>
+<td data-label="What is known">The form of the prompts</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch22.html#what-isnt-public">22</a></td>
 </tr>
 </tbody>
 </table></div>
 </section>
-<section class="chapter-sec sec-other" aria-labelledby="what-is-not-a-gap">
-<h2 id="what-is-not-a-gap">What is not a gap</h2>
+<section class="chapter-sec sec-other" aria-labelledby="the-release-of-december">
+<h2 id="the-release-of-december">The release of December</h2>
+<p>1214 came with a model card, an announcement and a line in the changelog. None of them says how it was made.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Not public</th>
+<th scope="col">What is known</th>
+<th scope="col">What stands in</th>
+<th scope="col">Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Not public">How 1214 was trained</td>
+<td data-label="What is known">That training went on from October's weights, and how far they moved, as the files show</td>
+<td data-label="What stands in">The <a href="https://arxiv.org/abs/2609.19969">V4.1 report</a>, which describes September's model</td>
+<td data-label="Chapter"><a href="ch30.html#what-isnt-public">30</a></td>
+</tr>
+<tr>
+<td data-label="Not public">What self-feedback means</td>
+<td data-label="What is known">One sentence in <a href="https://api-docs.deepseek.com/news/news261017/">October's announcement</a></td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch30.html#what-isnt-public">30</a></td>
+</tr>
+<tr>
+<td data-label="Not public">What runs behind the name in the API</td>
+<td data-label="What is known">That it's 1214</td>
+<td data-label="What stands in">Nothing</td>
+<td data-label="Chapter"><a href="ch30.html#what-isnt-public">30</a></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="values-without-a-reason">
+<h2 id="values-without-a-reason">Values without a reason</h2>
+<p>The files show these values, and the code shows what they do. DeepSeek doesn't say why it chose them, or what else it tried.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Value</th>
+<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Value">Entries of 512 numbers, with narrow middles of 1,280 and 1,024</td>
+<td data-label="Setting in config.json"><code>head_dim</code>, <code>q_lora_rank</code>, <code>o_lora_rank</code></td>
+<td data-label="Chapter"><a href="ch07.html#what-isnt-public">7</a></td>
+</tr>
+<tr>
+<td data-label="Value">Queries without the step that brings each head's to a standard size, which V4 had</td>
+<td data-label="Setting in config.json"></td>
+<td data-label="Chapter"><a href="ch07.html#what-isnt-public">7</a></td>
+</tr>
+<tr>
+<td data-label="Value">A window of 128 tokens, 512 entries to read, and 32 heads for the choice</td>
+<td data-label="Setting in config.json"><code>sliding_window</code>, <code>index_topk</code>, <code>index_n_heads</code></td>
+<td data-label="Chapter"><a href="ch08.html#what-isnt-public">8</a></td>
+</tr>
+<tr>
+<td data-label="Value">Slower positions for the long-range entries</td>
+<td data-label="Setting in config.json"><code>compress_rope_theta</code></td>
+<td data-label="Chapter"><a href="ch08.html#what-isnt-public">8</a></td>
+</tr>
+<tr>
+<td data-label="Value">Half of the layers for reading, and a replay of one window</td>
+<td data-label="Setting in config.json"></td>
+<td data-label="Chapter"><a href="ch09.html#what-isnt-public">9</a></td>
+</tr>
+<tr>
+<td data-label="Value">A variant that DeepInfer can run and V4.1 doesn't use, with windows made from the encoder's output</td>
+<td data-label="Setting in config.json"></td>
+<td data-label="Chapter"><a href="ch09.html#what-isnt-public">9</a></td>
+</tr>
+<tr>
+<td data-label="Value">Four stores, and a pool of 2,048 blocks of 8 entries</td>
+<td data-label="Setting in config.json"><code>kv_source_layer_ids</code>, <code>candidate_topk_blocks</code>, <code>candidate_block_size</code></td>
+<td data-label="Chapter"><a href="ch10.html#what-isnt-public">10</a></td>
+</tr>
+<tr>
+<td data-label="Value">One scale for 32 × 32 numbers in FP8, where V4 had 128 × 128</td>
+<td data-label="Setting in config.json"><code>weight_block_size</code></td>
+<td data-label="Chapter"><a href="ch11.html#what-isnt-public">11</a></td>
+</tr>
+<tr>
+<td data-label="Value">No Hadamard transform before the index keys are rounded, which V4 had</td>
+<td data-label="Setting in config.json"></td>
+<td data-label="Chapter"><a href="ch11.html#what-isnt-public">11</a></td>
+</tr>
+<tr>
+<td data-label="Value">384 experts in a layer, 6 for each token, and one for all</td>
+<td data-label="Setting in config.json"><code>n_routed_experts</code>, <code>num_experts_per_tok</code>, <code>n_shared_experts</code></td>
+<td data-label="Chapter"><a href="ch12.html#what-isnt-public">12</a></td>
+</tr>
+<tr>
+<td data-label="Value">Results of the chosen experts times 1.5</td>
+<td data-label="Setting in config.json"><code>routed_scaling_factor</code></td>
+<td data-label="Chapter"><a href="ch12.html#what-isnt-public">12</a></td>
+</tr>
+<tr>
+<td data-label="Value">Scores from Sqrt(Softplus), and no layers that route by token ID</td>
+<td data-label="Setting in config.json"></td>
+<td data-label="Chapter"><a href="ch12.html#what-isnt-public">12</a></td>
+</tr>
+<tr>
+<td data-label="Value">Four copies, 20 rounds of balancing, and output weights of up to 2</td>
+<td data-label="Setting in config.json"><code>hc_mult</code>, <code>hc_sinkhorn_iters</code></td>
+<td data-label="Chapter"><a href="ch13.html#what-isnt-public">13</a></td>
+</tr>
+<tr>
+<td data-label="Value">10⁻²⁰ in RMSNorm, where V4 had 10⁻⁶</td>
+<td data-label="Setting in config.json"><code>rms_norm_eps</code></td>
+<td data-label="Chapter"><a href="ch13.html#what-isnt-public">13</a></td>
+</tr>
+<tr>
+<td data-label="Value">16 million rows for each hash head, and runs of up to four tokens</td>
+<td data-label="Setting in config.json"><code>engram_vocab_size</code>, <code>engram_max_ngram_size</code></td>
+<td data-label="Chapter"><a href="ch14.html#what-isnt-public">14</a></td>
+</tr>
+<tr>
+<td data-label="Value">A signed square root in Engram's gate</td>
+<td data-label="Setting in config.json"></td>
+<td data-label="Chapter"><a href="ch14.html#what-isnt-public">14</a></td>
+</tr>
+<tr>
+<td data-label="Value">Pictures read row by row, with up to 1,024 positions</td>
+<td data-label="Setting in config.json"><code>max_image_tokens</code></td>
+<td data-label="Chapter"><a href="ch15.html#what-isnt-public">15</a></td>
+</tr>
+<tr>
+<td data-label="Value">A space before the name of each tag</td>
+<td data-label="Setting in config.json"></td>
+<td data-label="Chapter"><a href="ch22.html#what-isnt-public">22</a></td>
+</tr>
+<tr>
+<td data-label="Value">A drafter with 128 experts in a layer, 3 for each token</td>
+<td data-label="Setting in config.json"><code>dspark_n_routed_experts</code>, <code>dspark_num_experts_per_tok</code></td>
+<td data-label="Chapter"><a href="ch28.html#what-isnt-public">28</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>An empty cell means that the choice is built into the code or the prompts, and has no setting of its own.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="what-looks-like-a-gap-but-isnt">
+<h2 id="what-looks-like-a-gap-but-isnt">What looks like a gap, but isn't</h2>
 <ul>
-<li><strong>Published architecture settings.</strong> The values in <code>config.json</code> are not withheld; appendix A lists all 87 leaf fields. A value absent from a report but present in the file is <strong class="ev ev-code">in the code</strong>, not a secret.</li>
-<li><strong>A gap in the literature versus a gap at DeepSeek.</strong> Chapters 2 to 6 teach established mathematics and systems. Where they simplify, they say so; the absence of a DeepSeek disclosure is not relevant. Chapter 23 teaches GRPO, PPO and related methods from primary papers; V4.1's own settings are the missing item.</li>
-<li><strong>The 1214 architecture.</strong> It is not unknown. The configuration and core model code are byte-identical to September and October; the missing part is how the new weights were trained, not what runs them.</li>
-<li><strong>Independent evidence.</strong> By 20 December 2026, at least six independent publishers had posted results for 1214: Artificial Analysis, Bug Hunt Bench, LiveBench 2.0, Vals AI, ARC Prize and MathArena. They are evidence about 1214, but on their own tasks and harnesses, not a replication of DeepSeek's tables; <a href="appendix-f.html">appendix F</a> records them.</li>
+<li><strong>The settings.</strong> All 87 are public. <a href="appendix-a.html">Appendix A</a> lists them.</li>
+<li><strong>The design of 1214.</strong> It's the same as September's. The files of all three versions can be compared, and only those that write prompts differ (<a href="ch30.html#compare-the-files-first">chapter 30</a>).</li>
+<li><strong>What older reports hold.</strong> V4.1's report builds on V4's, and V4's on V3's and V3.2's. A step that one of them leaves out is often explained in an earlier one.</li>
+<li><strong>Tests by others.</strong> Several outside testers have published results for 1214 (<a href="appendix-f.html">appendix F</a>).</li>
 </ul>
+</section>
+<section class="chapter-sec sec-sources" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Used for</th>
+<th scope="col">Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a></td>
+<td data-label="Used for">What DeepSeek says about V4.1</td>
+<td data-label="Key"><code>deepseek2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://api-docs.deepseek.com/updates/">Change Log</a></td>
+<td data-label="Used for">The two kinds of GPU</td>
+<td data-label="Key"><code>deepseek2026changelog</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://api-docs.deepseek.com/news/news261017/">DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real</a></td>
+<td data-label="Used for">Self-feedback</td>
+<td data-label="Key"><code>deepseek2026news1017</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
+<td data-label="Used for">The parts of the service that aren't released</td>
+<td data-label="Key"><code>deepseek2026deployqa</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a></td>
+<td data-label="Used for">FP8 training, the step of the biases, formats, clipping and GPU hours</td>
+<td data-label="Key"><code>deepseek2024v3</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models</a></td>
+<td data-label="Used for">The training of an indexer</td>
+<td data-label="Key"><code>deepseek2025v32</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2401.02954">DeepSeek LLM: Scaling Open-Source Language Models with Longtermism</a></td>
+<td data-label="Used for">Curves for the batch size and the learning rate</td>
+<td data-label="Key"><code>deepseek2024llm</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base">DeepSeek-V4-Flash-Base (model repository)</a></td>
+<td data-label="Used for">The nearest public base model</td>
+<td data-label="Key"><code>deepseek2026v4flashbase</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms</a></td>
+<td data-label="Used for">How DeepSeek trains drafters for smaller models</td>
+<td data-label="Key"><code>deepseek2026deepspec</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2601.07372">Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models</a></td>
+<td data-label="Used for">Tests of Engram</td>
+<td data-label="Key"><code>cheng2026engram</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2409.19606">Hyper-Connections</a></td>
+<td data-label="Used for">How the mixing of copies can start</td>
+<td data-label="Key"><code>zhu2024hyper</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2303.15343">Sigmoid Loss for Language Image Pre-Training</a></td>
+<td data-label="Used for">Settings for training a vision encoder</td>
+<td data-label="Key"><code>zhai2023siglip</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2406.17557">The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale</a></td>
+<td data-label="Used for">An open dataset</td>
+<td data-label="Key"><code>penedo2024fineweb</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2512.13961">Olmo 3</a></td>
+<td data-label="Used for">Open data, removing test questions, merging</td>
+<td data-label="Key"><code>olmo2025olmo3</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2602.15763">GLM-5: from Vibe Coding to Agentic Engineering</a></td>
+<td data-label="Used for">Tasks for agents, and splitting Muon by head</td>
+<td data-label="Key"><code>zeng2026glm5</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2505.24298">AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning</a></td>
+<td data-label="Used for">Limits on the age of samples</td>
+<td data-label="Key"><code>fu2025areal</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM pull request #7224</a></td>
+<td data-label="Used for">An open version of V4.1's training code</td>
+<td data-label="Key"><code>megatron2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://epoch.ai/models/deepseek-v4-1-flash">DeepSeek V4.1 Flash (model database entry)</a></td>
+<td data-label="Used for">An estimate of the arithmetic</td>
+<td data-label="Key"><code>epoch2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">SGLang and Miles Add Day-0 Support for DeepSeek-V4.1</a></td>
+<td data-label="Used for">A test of the replay, and timings</td>
+<td data-label="Key"><code>lmsys2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">DeepSeek-V4.1-Flash on vLLM: 5x Agentic Throughput Since Day 0</a></td>
+<td data-label="Used for">Another test of the replay</td>
+<td data-label="Key"><code>vllm2026v41</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">Serving DeepSeek-V4.1-Flash at Scale: vLLM Matches DeepInfer and Scales to GB300 NVL72</a></td>
+<td data-label="Used for">Timings in a large service</td>
+<td data-label="Key"><code>vllm2026pd</code></td>
+</tr>
+</tbody>
+</table></div>
 </section>
 </main>
 <nav class="pager" aria-label="Pages">
   <a class="pager-prev" href="appendix-d.html" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">Appendix D · Symbols and glossary</span></a>
   <a class="pager-toc" href="/deepseek/">Contents</a>
-  <a class="pager-next" href="appendix-f.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix F · Outside evaluations on 20 December</span></a>
+  <a class="pager-next" href="appendix-f.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix F · Outside evaluations</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

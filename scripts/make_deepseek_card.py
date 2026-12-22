@@ -76,7 +76,7 @@ h1 {{ position: relative; font-size: 86px; font-weight: 700; line-height: 1.02; 
        color: #8fc0f7; }}
 .facts {{ position: relative; margin-top: 6px; font-size: 16px; letter-spacing: .02em; color: #b9cfe6; }}
 </style></head><body>
-<p class="eyebrow">A TECHNICAL BOOK · SECOND REVIEW</p>
+<p class="eyebrow">A TECHNICAL BOOK</p>
 {emblem}
 <p class="caption">ONE SQUARE = 890 BYTES</p>
 <h1>{title}</h1>
@@ -96,7 +96,7 @@ def main():
         sys.stderr.write("ERROR: Chrome/Edge not found; pass --chrome PATH\n")
         return 1
 
-    date = f"{book.PUBLISHED.day} {book.PUBLISHED.strftime('%B')} {book.PUBLISHED.year}"
+    date = book.date_text(book.EDITION)
     html = PAGE.format(
         w=WIDTH, h=HEIGHT,
         emblem=book.emblem("large"),

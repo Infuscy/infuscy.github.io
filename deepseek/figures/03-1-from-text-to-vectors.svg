@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 344" width="760" height="344" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 3.1. One sentence as text, as tokens, as IDs and as vectors</title>
+<desc id="d">Four rows, joined by arrows. The first holds the sentence The dormouse yawned and fell asleep. The second cuts it into 10 tokens: The, dorm, ouse, ya, wn, ed, and, fell, asleep and the full stop. The words and, fell and asleep are one token each, with the space in front of them. Dormouse takes two tokens and yawned takes three. The third row gives each token's number in the vocabulary, from 671 for The to 16 for the full stop. The fourth row shows the first 12 of the 5,120 numbers in each token's vector as a column of coloured cells, blue for positive and orange for negative. No two columns are alike. The tokens, numbers and colours are real, taken from the files of 1214.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="344.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="40" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Text</text>
+<text x="16" y="104" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Tokens</text>
+<text x="16" y="120" font-size="12" font-weight="400" fill="#666666" text-anchor="start">10 of them</text>
+<text x="16" y="158" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">IDs</text>
+<text x="16" y="174" font-size="12" font-weight="400" fill="#666666" text-anchor="start">one number each</text>
+<text x="16" y="228" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Vectors</text>
+<text x="16" y="244" font-size="12" font-weight="400" fill="#666666" text-anchor="start">the first 12 of</text>
+<text x="16" y="260" font-size="12" font-weight="400" fill="#666666" text-anchor="start">5,120 numbers</text>
+<rect x="116.00" y="18.00" width="628.00" height="34.00" fill="#f5f5f5" rx="5"/>
+<text x="430" y="40" font-size="15" font-weight="400" fill="#191919" text-anchor="middle">The dormouse yawned and fell asleep.</text>
+<rect x="118.00" y="86.00" width="58.80" height="28.00" fill="#bed8f6" rx="4"/>
+<text x="147.4" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">The</text>
+<text x="147.4" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">671</text>
+<line x1="147.40" y1="118.00" x2="147.40" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="147.40" y1="166.00" x2="147.40" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="126.00" y="196.00" width="42.80" height="8.00" fill="#a5c9f2"/>
+<rect x="126.00" y="205.00" width="42.80" height="8.00" fill="#edf4fc"/>
+<rect x="126.00" y="214.00" width="42.80" height="8.00" fill="#fff9f6"/>
+<rect x="126.00" y="223.00" width="42.80" height="8.00" fill="#fef5f1"/>
+<rect x="126.00" y="232.00" width="42.80" height="8.00" fill="#fac1a4"/>
+<rect x="126.00" y="241.00" width="42.80" height="8.00" fill="#fbcdb6"/>
+<rect x="126.00" y="250.00" width="42.80" height="8.00" fill="#fcd5c2"/>
+<rect x="126.00" y="259.00" width="42.80" height="8.00" fill="#feeee6"/>
+<rect x="126.00" y="268.00" width="42.80" height="8.00" fill="#abcdf3"/>
+<rect x="126.00" y="277.00" width="42.80" height="8.00" fill="#b0d0f4"/>
+<rect x="126.00" y="286.00" width="42.80" height="8.00" fill="#f79c6e"/>
+<rect x="126.00" y="295.00" width="42.80" height="8.00" fill="#f2f7fd"/>
+<rect x="180.80" y="86.00" width="58.80" height="28.00" fill="#bed8f6" rx="4"/>
+<text x="210.2" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">␣dorm</text>
+<text x="210.2" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">36,530</text>
+<line x1="210.20" y1="118.00" x2="210.20" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="210.20" y1="166.00" x2="210.20" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="188.80" y="196.00" width="42.80" height="8.00" fill="#f47230"/>
+<rect x="188.80" y="205.00" width="42.80" height="8.00" fill="#adcef3"/>
+<rect x="188.80" y="214.00" width="42.80" height="8.00" fill="#73abeb"/>
+<rect x="188.80" y="223.00" width="42.80" height="8.00" fill="#257de0"/>
+<rect x="188.80" y="232.00" width="42.80" height="8.00" fill="#257de0"/>
+<rect x="188.80" y="241.00" width="42.80" height="8.00" fill="#f47230"/>
+<rect x="188.80" y="250.00" width="42.80" height="8.00" fill="#257de0"/>
+<rect x="188.80" y="259.00" width="42.80" height="8.00" fill="#f47230"/>
+<rect x="188.80" y="268.00" width="42.80" height="8.00" fill="#fcddcd"/>
+<rect x="188.80" y="277.00" width="42.80" height="8.00" fill="#fef3ed"/>
+<rect x="188.80" y="286.00" width="42.80" height="8.00" fill="#cbe0f8"/>
+<rect x="188.80" y="295.00" width="42.80" height="8.00" fill="#4c94e6"/>
+<rect x="243.60" y="86.00" width="58.80" height="28.00" fill="#e8f1fc" rx="4"/>
+<text x="273" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">ouse</text>
+<text x="273" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">2,322</text>
+<line x1="273.00" y1="118.00" x2="273.00" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="273.00" y1="166.00" x2="273.00" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="251.60" y="196.00" width="42.80" height="8.00" fill="#fabea0"/>
+<rect x="251.60" y="205.00" width="42.80" height="8.00" fill="#fbceb7"/>
+<rect x="251.60" y="214.00" width="42.80" height="8.00" fill="#3f8ce4"/>
+<rect x="251.60" y="223.00" width="42.80" height="8.00" fill="#3586e2"/>
+<rect x="251.60" y="232.00" width="42.80" height="8.00" fill="#fbceb7"/>
+<rect x="251.60" y="241.00" width="42.80" height="8.00" fill="#fde1d3"/>
+<rect x="251.60" y="250.00" width="42.80" height="8.00" fill="#fef5f0"/>
+<rect x="251.60" y="259.00" width="42.80" height="8.00" fill="#fcd8c5"/>
+<rect x="251.60" y="268.00" width="42.80" height="8.00" fill="#95c0f0"/>
+<rect x="251.60" y="277.00" width="42.80" height="8.00" fill="#a9ccf3"/>
+<rect x="251.60" y="286.00" width="42.80" height="8.00" fill="#f47231"/>
+<rect x="251.60" y="295.00" width="42.80" height="8.00" fill="#6ba7ea"/>
+<rect x="306.40" y="86.00" width="58.80" height="28.00" fill="#bed8f6" rx="4"/>
+<text x="335.8" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">␣ya</text>
+<text x="335.8" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">13,639</text>
+<line x1="335.80" y1="118.00" x2="335.80" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="335.80" y1="166.00" x2="335.80" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="314.40" y="196.00" width="42.80" height="8.00" fill="#f79d6f"/>
+<rect x="314.40" y="205.00" width="42.80" height="8.00" fill="#a4c9f2"/>
+<rect x="314.40" y="214.00" width="42.80" height="8.00" fill="#bcd7f6"/>
+<rect x="314.40" y="223.00" width="42.80" height="8.00" fill="#f0f6fd"/>
+<rect x="314.40" y="232.00" width="42.80" height="8.00" fill="#fef0e9"/>
+<rect x="314.40" y="241.00" width="42.80" height="8.00" fill="#589ce7"/>
+<rect x="314.40" y="250.00" width="42.80" height="8.00" fill="#257de0"/>
+<rect x="314.40" y="259.00" width="42.80" height="8.00" fill="#f79b6c"/>
+<rect x="314.40" y="268.00" width="42.80" height="8.00" fill="#fde2d4"/>
+<rect x="314.40" y="277.00" width="42.80" height="8.00" fill="#f47839"/>
+<rect x="314.40" y="286.00" width="42.80" height="8.00" fill="#fcdac8"/>
+<rect x="314.40" y="295.00" width="42.80" height="8.00" fill="#5398e7"/>
+<rect x="369.20" y="86.00" width="58.80" height="28.00" fill="#e8f1fc" rx="4"/>
+<text x="398.6" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">wn</text>
+<text x="398.6" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">1,461</text>
+<line x1="398.60" y1="118.00" x2="398.60" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="398.60" y1="166.00" x2="398.60" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="377.20" y="196.00" width="42.80" height="8.00" fill="#cbe0f8"/>
+<rect x="377.20" y="205.00" width="42.80" height="8.00" fill="#fac5aa"/>
+<rect x="377.20" y="214.00" width="42.80" height="8.00" fill="#bcd7f5"/>
+<rect x="377.20" y="223.00" width="42.80" height="8.00" fill="#f1f7fd"/>
+<rect x="377.20" y="232.00" width="42.80" height="8.00" fill="#c3dbf6"/>
+<rect x="377.20" y="241.00" width="42.80" height="8.00" fill="#f8a175"/>
+<rect x="377.20" y="250.00" width="42.80" height="8.00" fill="#e9f2fc"/>
+<rect x="377.20" y="259.00" width="42.80" height="8.00" fill="#fde3d6"/>
+<rect x="377.20" y="268.00" width="42.80" height="8.00" fill="#f9b28e"/>
+<rect x="377.20" y="277.00" width="42.80" height="8.00" fill="#fef0e8"/>
+<rect x="377.20" y="286.00" width="42.80" height="8.00" fill="#f68b55"/>
+<rect x="377.20" y="295.00" width="42.80" height="8.00" fill="#ecf3fc"/>
+<rect x="432.00" y="86.00" width="58.80" height="28.00" fill="#e8f1fc" rx="4"/>
+<text x="461.4" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">ed</text>
+<text x="461.4" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">284</text>
+<line x1="461.40" y1="118.00" x2="461.40" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="461.40" y1="166.00" x2="461.40" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="440.00" y="196.00" width="42.80" height="8.00" fill="#adcef3"/>
+<rect x="440.00" y="205.00" width="42.80" height="8.00" fill="#fffbf9"/>
+<rect x="440.00" y="214.00" width="42.80" height="8.00" fill="#fdeae0"/>
+<rect x="440.00" y="223.00" width="42.80" height="8.00" fill="#5c9ee8"/>
+<rect x="440.00" y="232.00" width="42.80" height="8.00" fill="#feeee6"/>
+<rect x="440.00" y="241.00" width="42.80" height="8.00" fill="#e2eefb"/>
+<rect x="440.00" y="250.00" width="42.80" height="8.00" fill="#fffbf9"/>
+<rect x="440.00" y="259.00" width="42.80" height="8.00" fill="#f9ad87"/>
+<rect x="440.00" y="268.00" width="42.80" height="8.00" fill="#fef7f4"/>
+<rect x="440.00" y="277.00" width="42.80" height="8.00" fill="#c2dbf6"/>
+<rect x="440.00" y="286.00" width="42.80" height="8.00" fill="#fde0d1"/>
+<rect x="440.00" y="295.00" width="42.80" height="8.00" fill="#cae0f7"/>
+<rect x="494.80" y="86.00" width="58.80" height="28.00" fill="#bed8f6" rx="4"/>
+<text x="524.2" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">␣and</text>
+<text x="524.2" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">305</text>
+<line x1="524.20" y1="118.00" x2="524.20" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="524.20" y1="166.00" x2="524.20" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="502.80" y="196.00" width="42.80" height="8.00" fill="#c3dbf6"/>
+<rect x="502.80" y="205.00" width="42.80" height="8.00" fill="#fde5d9"/>
+<rect x="502.80" y="214.00" width="42.80" height="8.00" fill="#fbfdfe"/>
+<rect x="502.80" y="223.00" width="42.80" height="8.00" fill="#e1edfb"/>
+<rect x="502.80" y="232.00" width="42.80" height="8.00" fill="#fbd1bb"/>
+<rect x="502.80" y="241.00" width="42.80" height="8.00" fill="#f0f6fd"/>
+<rect x="502.80" y="250.00" width="42.80" height="8.00" fill="#fcd8c6"/>
+<rect x="502.80" y="259.00" width="42.80" height="8.00" fill="#fbcdb5"/>
+<rect x="502.80" y="268.00" width="42.80" height="8.00" fill="#eef5fd"/>
+<rect x="502.80" y="277.00" width="42.80" height="8.00" fill="#f5f9fe"/>
+<rect x="502.80" y="286.00" width="42.80" height="8.00" fill="#fcddcd"/>
+<rect x="502.80" y="295.00" width="42.80" height="8.00" fill="#ecf4fc"/>
+<rect x="557.60" y="86.00" width="58.80" height="28.00" fill="#bed8f6" rx="4"/>
+<text x="587" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">␣fell</text>
+<text x="587" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">10,677</text>
+<line x1="587.00" y1="118.00" x2="587.00" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="587.00" y1="166.00" x2="587.00" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="565.60" y="196.00" width="42.80" height="8.00" fill="#f9b08b"/>
+<rect x="565.60" y="205.00" width="42.80" height="8.00" fill="#d4e5f9"/>
+<rect x="565.60" y="214.00" width="42.80" height="8.00" fill="#3b8ae3"/>
+<rect x="565.60" y="223.00" width="42.80" height="8.00" fill="#bdd8f6"/>
+<rect x="565.60" y="232.00" width="42.80" height="8.00" fill="#fabb9c"/>
+<rect x="565.60" y="241.00" width="42.80" height="8.00" fill="#257de0"/>
+<rect x="565.60" y="250.00" width="42.80" height="8.00" fill="#6fa9eb"/>
+<rect x="565.60" y="259.00" width="42.80" height="8.00" fill="#c4dcf7"/>
+<rect x="565.60" y="268.00" width="42.80" height="8.00" fill="#257de0"/>
+<rect x="565.60" y="277.00" width="42.80" height="8.00" fill="#e4effb"/>
+<rect x="565.60" y="286.00" width="42.80" height="8.00" fill="#d6e7f9"/>
+<rect x="565.60" y="295.00" width="42.80" height="8.00" fill="#d5e6f9"/>
+<rect x="620.40" y="86.00" width="58.80" height="28.00" fill="#bed8f6" rx="4"/>
+<text x="649.8" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">␣asleep</text>
+<text x="649.8" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">32,655</text>
+<line x1="649.80" y1="118.00" x2="649.80" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="649.80" y1="166.00" x2="649.80" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="628.40" y="196.00" width="42.80" height="8.00" fill="#f47230"/>
+<rect x="628.40" y="205.00" width="42.80" height="8.00" fill="#dfecfa"/>
+<rect x="628.40" y="214.00" width="42.80" height="8.00" fill="#257de0"/>
+<rect x="628.40" y="223.00" width="42.80" height="8.00" fill="#76adeb"/>
+<rect x="628.40" y="232.00" width="42.80" height="8.00" fill="#f47230"/>
+<rect x="628.40" y="241.00" width="42.80" height="8.00" fill="#fbd1bc"/>
+<rect x="628.40" y="250.00" width="42.80" height="8.00" fill="#f8a87f"/>
+<rect x="628.40" y="259.00" width="42.80" height="8.00" fill="#fde9df"/>
+<rect x="628.40" y="268.00" width="42.80" height="8.00" fill="#257de0"/>
+<rect x="628.40" y="277.00" width="42.80" height="8.00" fill="#fdfeff"/>
+<rect x="628.40" y="286.00" width="42.80" height="8.00" fill="#fdeae0"/>
+<rect x="628.40" y="295.00" width="42.80" height="8.00" fill="#267de0"/>
+<rect x="683.20" y="86.00" width="58.80" height="28.00" fill="#bed8f6" rx="4"/>
+<text x="712.6" y="104.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">.</text>
+<text x="712.6" y="158" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">16</text>
+<line x1="712.60" y1="118.00" x2="712.60" y2="141.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="712.60" y1="166.00" x2="712.60" y2="189.00" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="691.20" y="196.00" width="42.80" height="8.00" fill="#f3f8fd"/>
+<rect x="691.20" y="205.00" width="42.80" height="8.00" fill="#f1f6fd"/>
+<rect x="691.20" y="214.00" width="42.80" height="8.00" fill="#f9fcfe"/>
+<rect x="691.20" y="223.00" width="42.80" height="8.00" fill="#deebfa"/>
+<rect x="691.20" y="232.00" width="42.80" height="8.00" fill="#fac0a2"/>
+<rect x="691.20" y="241.00" width="42.80" height="8.00" fill="#f0f6fd"/>
+<rect x="691.20" y="250.00" width="42.80" height="8.00" fill="#f2f7fd"/>
+<rect x="691.20" y="259.00" width="42.80" height="8.00" fill="#feeee7"/>
+<rect x="691.20" y="268.00" width="42.80" height="8.00" fill="#feeee6"/>
+<rect x="691.20" y="277.00" width="42.80" height="8.00" fill="#f7fafe"/>
+<rect x="691.20" y="286.00" width="42.80" height="8.00" fill="#fde6db"/>
+<rect x="691.20" y="295.00" width="42.80" height="8.00" fill="#fafcfe"/>
+<path d="M 430.0 55 V 80" fill="none" stroke="#666666" stroke-width="1.1" marker-end="url(#arrow)"/>
+<rect x="126.00" y="318.00" width="21.00" height="10.00" fill="#f47230" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="148.00" y="318.00" width="21.00" height="10.00" fill="#fab898" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="170.00" y="318.00" width="21.00" height="10.00" fill="#ffffff" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="192.00" y="318.00" width="21.00" height="10.00" fill="#92bef0" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="214.00" y="318.00" width="21.00" height="10.00" fill="#257de0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="242" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="start">from −0.12 or less to 0.12 or more</text>
+<text x="744" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="end">␣ stands for a space</text>
+</svg>

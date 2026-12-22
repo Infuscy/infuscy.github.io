@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 4.1. One layer of a Transformer, and the chapters that change each part</title>
+<desc id="d">A thick line runs from left to right: the vector of one token, 5,120 numbers. Two sublayers branch off below it, and each one's result is added back to the line at a plus sign. The first is attention. The vector goes through RMSNorm and becomes a query, a key and a value, with the token's position added by RoPE. The key and value are stored in the KV cache. The query is compared with the keys of the tokens before it, softmax gives weights, and the values are collected and the heads joined. The second is the feed-forward network, which works on this token alone: RMSNorm, then SwiGLU. Labels name the chapters that change each part: chapter 13 for the line, which becomes four copies, chapters 7 to 11 for the KV cache, and chapter 12 for the feed-forward network, which becomes 384 small networks, of which each token uses 6, and one that all tokens share.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="360.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="24" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">One token's way through one layer</text>
+<text x="24" y="60" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">its vector, 5,120 numbers</text>
+<line x1="24.00" y1="84.00" x2="728.00" y2="84.00" stroke="#bed8f6" stroke-width="9"/>
+<path d="M 726 75 L 742 84 L 726 93 z" fill="#bed8f6" stroke="#bed8f6" stroke-width="1"/>
+<rect x="24.00" y="122.00" width="404.00" height="200.00" fill="#f5f5f5" rx="8"/>
+<rect x="446.00" y="122.00" width="290.00" height="200.00" fill="#f5f5f5" rx="8"/>
+<text x="102" y="145" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Attention</text>
+<text x="166.395" y="145" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">looks at other tokens</text>
+<text x="518" y="145" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Feed-forward network</text>
+<text x="518" y="162" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">works on this token alone</text>
+<line x1="76.00" y1="89.00" x2="76.00" y2="173.00" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="38.00" y="178.00" width="76.00" height="46.00" fill="#ffffff" rx="6" stroke="#c2c2c2" stroke-width="1"/>
+<text x="76" y="205.5" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">RMSNorm</text>
+<line x1="114.00" y1="201.00" x2="134.00" y2="201.00" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="138.00" y="178.00" width="116.00" height="46.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="196" y="197.1" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">query, key, value</text>
+<text x="196" y="213.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">with RoPE</text>
+<line x1="254.00" y1="201.00" x2="276.00" y2="201.00" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="280.00" y="178.00" width="134.00" height="46.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="347" y="197" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">compare, softmax,</text>
+<text x="347" y="214" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">collect, join heads</text>
+<line x1="392.00" y1="178.00" x2="392.00" y2="99.00" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<circle cx="392" cy="84" r="11" fill="#ffffff" stroke="#257de0" stroke-width="1.6"/>
+<line x1="386.50" y1="84.00" x2="397.50" y2="84.00" stroke="#257de0" stroke-width="1.8"/>
+<line x1="392.00" y1="78.50" x2="392.00" y2="89.50" stroke="#257de0" stroke-width="1.8"/>
+<rect x="168.00" y="262.00" width="246.00" height="42.00" fill="#fbd4c1" rx="6" stroke="#f47230" stroke-width="1"/>
+<text x="291" y="279.1" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">keys and values of the tokens before it</text>
+<text x="291" y="295.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">the KV cache</text>
+<path d="M 196 224 V 257" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<path d="M 347 262 V 229" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="204" y="248" font-size="12" font-weight="400" fill="#666666" text-anchor="start">stored</text>
+<text x="355" y="248" font-size="12" font-weight="400" fill="#666666" text-anchor="start">read</text>
+<line x1="484.00" y1="89.00" x2="484.00" y2="173.00" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="456.00" y="178.00" width="74.00" height="46.00" fill="#ffffff" rx="6" stroke="#c2c2c2" stroke-width="1"/>
+<text x="493" y="205.5" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">RMSNorm</text>
+<line x1="530.00" y1="201.00" x2="548.00" y2="201.00" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="552.00" y="178.00" width="172.00" height="46.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="638" y="197.1" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">widen, gate, bring back</text>
+<text x="638" y="213.9" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">SwiGLU</text>
+<line x1="708.00" y1="178.00" x2="708.00" y2="99.00" stroke="#666666" stroke-width="1.3" marker-end="url(#arrow)"/>
+<circle cx="708" cy="84" r="11" fill="#ffffff" stroke="#257de0" stroke-width="1.6"/>
+<line x1="702.50" y1="84.00" x2="713.50" y2="84.00" stroke="#257de0" stroke-width="1.8"/>
+<line x1="708.00" y1="78.50" x2="708.00" y2="89.50" stroke="#257de0" stroke-width="1.8"/>
+<rect x="238.00" y="44.00" width="217.59" height="21.00" fill="#191919" rx="10"/>
+<text x="346.796" y="58.6" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Chapter 13: four copies of this vector</text>
+<rect x="36.00" y="273.00" width="103.70" height="21.00" fill="#191919" rx="10"/>
+<text x="87.8492" y="287.6" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Chapters 7 to 11</text>
+<rect x="458.00" y="246.00" width="190.10" height="21.00" fill="#191919" rx="10"/>
+<text x="553.049" y="260.6" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Chapter 12: 384 small networks,</text>
+<text x="462" y="285" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">of which each token uses 6,</text>
+<text x="462" y="303" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">and one that all tokens share</text>
+<text x="24" y="346" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">V4.1 stacks 40 of these layers. The next one starts with the vector that leaves this one.</text>
+</svg>

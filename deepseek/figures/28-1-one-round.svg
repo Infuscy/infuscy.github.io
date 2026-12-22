@@ -1,97 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-<title id="t">Figure 28.1. One DSpark round: five drafts, three checked, two accepted</title>
-<desc id="d">One DSpark round in four numbered bands, with illustrative confidences and not to scale. Band 1, Draft: an anchor box A is followed by five draft boxes B, C, D, E and F, labelled x1 to x5. Band 2, Score: five confidence bars, c1 = 0.95, c2 = 0.90, c3 = 0.60, c4 = 0.40 and c5 = 0.20; the first three are blue and kept (ℓ = 3), the last two pale orange and dropped. Band 3, Verify: one target pass checks A and the kept B, C and D; B and C are accepted, D is rejected, and E and F are grey and hatched as not checked. The first rejection ends the prefix and the target supplies a corrected token. Band 4, Accept: the three new tokens are B, C and D*, the last orange as the target's correction; anchor A came from the previous round. A footer notes that if all five drafts had been accepted, a bonus token would make six new tokens, the maximum. These are illustrative values, not DSpark measurements.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#666666"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f3f3f3"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="1.2"/></pattern></defs>
-<rect x="0" y="0" width="760" height="540" fill="#ffffff"/>
-<text x="16" y="27" font-size="14" font-weight="600" fill="#191919" text-anchor="start">One DSpark round: five drafts, score, verify a prefix</text>
-<text x="744" y="27" font-size="10.5" font-weight="400" fill="#666666" text-anchor="end">illustrative values; not to scale</text>
-<text x="16" y="54" font-size="13" font-weight="600" fill="#191919" text-anchor="start">1  Draft</text>
-<text x="16" y="71" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">one drafter pass</text>
-<text x="16" y="86" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">over five positions</text>
-<rect x="166" y="48" width="80" height="46" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="206.0" y="62" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">anchor x₀</text>
-<text x="206.0" y="84" font-size="17" font-weight="600" fill="#191919" text-anchor="middle">A</text>
-<rect x="256" y="48" width="78" height="46" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="295.0" y="62" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">x₁</text>
-<text x="295.0" y="84" font-size="17" font-weight="600" fill="#191919" text-anchor="middle">B</text>
-<rect x="344" y="48" width="78" height="46" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="383.0" y="62" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">x₂</text>
-<text x="383.0" y="84" font-size="17" font-weight="600" fill="#191919" text-anchor="middle">C</text>
-<rect x="432" y="48" width="78" height="46" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="471.0" y="62" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">x₃</text>
-<text x="471.0" y="84" font-size="17" font-weight="600" fill="#191919" text-anchor="middle">D</text>
-<rect x="520" y="48" width="78" height="46" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="559.0" y="62" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">x₄</text>
-<text x="559.0" y="84" font-size="17" font-weight="600" fill="#191919" text-anchor="middle">E</text>
-<rect x="608" y="48" width="78" height="46" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="647.0" y="62" font-size="9.5" font-weight="400" fill="#666666" text-anchor="middle">x₅</text>
-<text x="647.0" y="84" font-size="17" font-weight="600" fill="#191919" text-anchor="middle">F</text>
-<text x="256" y="112" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">base logits U₁ to U₅ from one pass; the Markov head then samples left to right</text>
-<line x1="16" y1="132" x2="744" y2="132" stroke="#e7e7e7" stroke-width="1"/>
-<text x="16" y="158" font-size="13" font-weight="600" fill="#191919" text-anchor="start">2  Score</text>
-<text x="16" y="175" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">confidence c₁ to c₅</text>
-<text x="16" y="190" font-size="9.5" font-weight="400" fill="#666666" text-anchor="start">bars: 0 to 1</text>
-<line x1="254" y1="204" x2="254" y2="286" stroke="#949494" stroke-width="1"/>
-<line x1="254" y1="286" x2="700" y2="286" stroke="#949494" stroke-width="1"/>
-<line x1="254" y1="286.0" x2="700" y2="286.0" stroke="#ececec" stroke-width="0.8"/>
-<text x="248" y="289.2" font-size="8.8" font-weight="400" fill="#666666" text-anchor="end">0</text>
-<line x1="254" y1="263.0" x2="700" y2="263.0" stroke="#ececec" stroke-width="0.8"/>
-<text x="248" y="266.2" font-size="8.8" font-weight="400" fill="#666666" text-anchor="end">0.25</text>
-<line x1="254" y1="240.0" x2="700" y2="240.0" stroke="#ececec" stroke-width="0.8"/>
-<text x="248" y="243.2" font-size="8.8" font-weight="400" fill="#666666" text-anchor="end">0.5</text>
-<line x1="254" y1="217.0" x2="700" y2="217.0" stroke="#ececec" stroke-width="0.8"/>
-<text x="248" y="220.2" font-size="8.8" font-weight="400" fill="#666666" text-anchor="end">0.75</text>
-<line x1="254" y1="194.0" x2="700" y2="194.0" stroke="#ececec" stroke-width="0.8"/>
-<text x="248" y="197.2" font-size="8.8" font-weight="400" fill="#666666" text-anchor="end">1</text>
-<rect x="279" y="198.60000000000002" width="32" height="87.39999999999999" rx="2" fill="#bed8f6" stroke="#257de0" stroke-width="1.1"/>
-<text x="295" y="192.60000000000002" font-size="10.3" font-weight="600" fill="#191919" text-anchor="middle">0.95</text>
-<rect x="367" y="203.2" width="32" height="82.8" rx="2" fill="#bed8f6" stroke="#257de0" stroke-width="1.1"/>
-<text x="383" y="197.2" font-size="10.3" font-weight="600" fill="#191919" text-anchor="middle">0.90</text>
-<rect x="455" y="230.8" width="32" height="55.199999999999996" rx="2" fill="#bed8f6" stroke="#257de0" stroke-width="1.1"/>
-<text x="471" y="224.8" font-size="10.3" font-weight="600" fill="#191919" text-anchor="middle">0.60</text>
-<rect x="543" y="249.2" width="32" height="36.800000000000004" rx="2" fill="#fbd4c1" stroke="#f47230" stroke-width="1.1"/>
-<text x="559" y="243.2" font-size="10.3" font-weight="600" fill="#191919" text-anchor="middle">0.40</text>
-<rect x="631" y="267.6" width="32" height="18.400000000000002" rx="2" fill="#fbd4c1" stroke="#f47230" stroke-width="1.1"/>
-<text x="647" y="261.6" font-size="10.3" font-weight="600" fill="#191919" text-anchor="middle">0.20</text>
-<path d="M 256 296 L 256 301 L 510 301 L 510 296" fill="none" stroke="#257de0" stroke-width="1.1"/>
-<path d="M 520 296 L 520 301 L 686 301 L 686 296" fill="none" stroke="#f47230" stroke-width="1.1"/>
-<text x="383" y="317" font-size="11" font-weight="600" fill="#257de0" text-anchor="middle">kept: ℓ = 3</text>
-<text x="603" y="317" font-size="11" font-weight="600" fill="#f47230" text-anchor="middle">dropped</text>
-<line x1="16" y1="332" x2="744" y2="332" stroke="#e7e7e7" stroke-width="1"/>
-<text x="16" y="355" font-size="13" font-weight="600" fill="#191919" text-anchor="start">3  Verify</text>
-<text x="16" y="372" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">one target pass</text>
-<text x="16" y="387" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">over the kept prefix</text>
-<rect x="166" y="343" width="80" height="40" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="206.0" y="368" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">A</text>
-<rect x="256" y="343" width="78" height="40" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="295.0" y="368" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">B</text>
-<rect x="344" y="343" width="78" height="40" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="383.0" y="368" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">C</text>
-<rect x="432" y="343" width="78" height="40" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.1"/>
-<text x="471.0" y="368" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">D</text>
-<rect x="520" y="343" width="78" height="40" rx="3" fill="url(#hatch)" stroke="#c2c2c2" stroke-width="1.0"/>
-<text x="559.0" y="368" font-size="15" font-weight="600" fill="#666666" text-anchor="middle">E</text>
-<text x="559.0" y="399" font-size="9.8" font-weight="400" fill="#666666" text-anchor="middle">not checked</text>
-<rect x="608" y="343" width="78" height="40" rx="3" fill="url(#hatch)" stroke="#c2c2c2" stroke-width="1.0"/>
-<text x="647.0" y="368" font-size="15" font-weight="600" fill="#666666" text-anchor="middle">F</text>
-<text x="647.0" y="399" font-size="9.8" font-weight="400" fill="#666666" text-anchor="middle">not checked</text>
-<text x="206" y="399" font-size="9.8" font-weight="400" fill="#666666" text-anchor="middle">prior token</text>
-<text x="295" y="399" font-size="10.2" font-weight="600" fill="#00b894" text-anchor="middle">accepted</text>
-<text x="383" y="399" font-size="10.2" font-weight="600" fill="#00b894" text-anchor="middle">accepted</text>
-<text x="471" y="399" font-size="10.2" font-weight="600" fill="#f47230" text-anchor="middle">rejected</text>
-<text x="520" y="419" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">The first rejection ends the prefix;</text>
-<text x="520" y="433" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">the target supplies a corrected token.</text>
-<line x1="16" y1="445" x2="744" y2="445" stroke="#e7e7e7" stroke-width="1"/>
-<text x="16" y="468" font-size="13" font-weight="600" fill="#191919" text-anchor="start">4  Accept</text>
-<text x="16" y="485" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">new tokens</text>
-<rect x="256" y="452" width="78" height="40" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
-<text x="295.0" y="478" font-size="16" font-weight="600" fill="#191919" text-anchor="middle">B</text>
-<rect x="344" y="452" width="78" height="40" rx="3" fill="#eef4fc" stroke="#257de0" stroke-width="1.2"/>
-<text x="383.0" y="478" font-size="16" font-weight="600" fill="#191919" text-anchor="middle">C</text>
-<rect x="432" y="452" width="78" height="40" rx="3" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2"/>
-<text x="471.0" y="478" font-size="16" font-weight="600" fill="#191919" text-anchor="middle">D*</text>
-<text x="520" y="467" font-size="10.2" font-weight="400" fill="#191919" text-anchor="start">3 new tokens: two drafts and the target's</text>
-<text x="520" y="481" font-size="10.2" font-weight="400" fill="#666666" text-anchor="start">correction. Anchor A came from the previous round.</text>
-<rect x="16" y="500" width="728" height="26" rx="3" fill="#f3f3f3" stroke="none" stroke-width="0"/>
-<text x="380" y="517" font-size="10.2" font-weight="400" fill="#191919" text-anchor="middle">All five accepted: a bonus token from the target's next distribution makes 6, the maximum.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 332" width="760" height="332" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 28.1. One round of drafting</title>
+<desc id="d">One round in four rows, for the answer The cat sat. In row 1, the drafter guesses five tokens in one pass: on, the, warm, mat and and. Row 2 gives each draft's chance to be kept, with a bar: 97%, 92%, 65%, 40% and 14%. In row 3, the main network checks the first four drafts in one pass. On, the and warm pass, and mat fails. The fifth draft wasn't sent, because its chance was too low. In row 4, the three drafts that passed are kept, and the main network puts its own token, roof, in the place of mat. So the answer goes on with on the warm roof: four new tokens from one pass of the main network.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="332.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">The answer so far: The cat sat</text>
+<text x="16" y="67" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">1. Guess</text>
+<text x="16" y="84" font-size="12" font-weight="400" fill="#666666" text-anchor="start">the drafter, one pass</text>
+<text x="16" y="135" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">2. Rate</text>
+<text x="16" y="152" font-size="12" font-weight="400" fill="#666666" text-anchor="start">chance to be kept</text>
+<text x="16" y="195" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">3. Check</text>
+<text x="16" y="212" font-size="12" font-weight="400" fill="#666666" text-anchor="start">the main network, one pass</text>
+<text x="16" y="271" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">4. Keep</text>
+<text x="16" y="288" font-size="12" font-weight="400" fill="#666666" text-anchor="start">3 drafts and 1 own token</text>
+<rect x="184.00" y="52.00" width="104.00" height="36.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="236" y="75" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">on</text>
+<text x="236" y="134" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">97%</text>
+<rect x="184.00" y="142.00" width="104.00" height="7.00" fill="#e7e7e7" rx="3"/>
+<rect x="184.00" y="142.00" width="100.88" height="7.00" fill="#257de0" rx="3"/>
+<line x1="236.00" y1="156.00" x2="236.00" y2="176.00" stroke="#c2c2c2" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="184.00" y="180.00" width="104.00" height="36.00" fill="#fbd4c1" rx="6" stroke="#f47230" stroke-width="1"/>
+<text x="236" y="202.7" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">passes</text>
+<line x1="236.00" y1="220.00" x2="236.00" y2="252.00" stroke="#c2c2c2" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="184.00" y="256.00" width="104.00" height="36.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="236" y="279" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">on</text>
+<rect x="296.00" y="52.00" width="104.00" height="36.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="348" y="75" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">the</text>
+<text x="348" y="134" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">92%</text>
+<rect x="296.00" y="142.00" width="104.00" height="7.00" fill="#e7e7e7" rx="3"/>
+<rect x="296.00" y="142.00" width="95.84" height="7.00" fill="#257de0" rx="3"/>
+<line x1="348.00" y1="156.00" x2="348.00" y2="176.00" stroke="#c2c2c2" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="296.00" y="180.00" width="104.00" height="36.00" fill="#fbd4c1" rx="6" stroke="#f47230" stroke-width="1"/>
+<text x="348" y="202.7" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">passes</text>
+<line x1="348.00" y1="220.00" x2="348.00" y2="252.00" stroke="#c2c2c2" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="296.00" y="256.00" width="104.00" height="36.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="348" y="279" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">the</text>
+<rect x="408.00" y="52.00" width="104.00" height="36.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="460" y="75" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">warm</text>
+<text x="460" y="134" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">65%</text>
+<rect x="408.00" y="142.00" width="104.00" height="7.00" fill="#e7e7e7" rx="3"/>
+<rect x="408.00" y="142.00" width="67.09" height="7.00" fill="#257de0" rx="3"/>
+<line x1="460.00" y1="156.00" x2="460.00" y2="176.00" stroke="#c2c2c2" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="408.00" y="180.00" width="104.00" height="36.00" fill="#fbd4c1" rx="6" stroke="#f47230" stroke-width="1"/>
+<text x="460" y="202.7" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">passes</text>
+<line x1="460.00" y1="220.00" x2="460.00" y2="252.00" stroke="#c2c2c2" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="408.00" y="256.00" width="104.00" height="36.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="460" y="279" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">warm</text>
+<rect x="520.00" y="52.00" width="104.00" height="36.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="572" y="75" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">mat</text>
+<text x="572" y="134" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">40%</text>
+<rect x="520.00" y="142.00" width="104.00" height="7.00" fill="#e7e7e7" rx="3"/>
+<rect x="520.00" y="142.00" width="41.59" height="7.00" fill="#257de0" rx="3"/>
+<line x1="572.00" y1="156.00" x2="572.00" y2="176.00" stroke="#c2c2c2" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="520.00" y="180.00" width="104.00" height="36.00" fill="#ffffff" rx="6" stroke="#f47230" stroke-width="1"/>
+<text x="572" y="202.7" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">fails</text>
+<line x1="572.00" y1="220.00" x2="572.00" y2="252.00" stroke="#c2c2c2" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="520.00" y="256.00" width="104.00" height="36.00" fill="#f47230" rx="6"/>
+<text x="572" y="279" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">roof</text>
+<rect x="632.00" y="52.00" width="104.00" height="36.00" fill="#bed8f6" rx="6" stroke="#257de0" stroke-width="1"/>
+<text x="684" y="75" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">and</text>
+<text x="684" y="134" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">14%</text>
+<rect x="632.00" y="142.00" width="104.00" height="7.00" fill="#e7e7e7" rx="3"/>
+<rect x="632.00" y="142.00" width="14.56" height="7.00" fill="#257de0" rx="3"/>
+<rect x="632.00" y="180.00" width="104.00" height="36.00" fill="url(#idle)" rx="6"/>
+<text x="684" y="203" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">not sent</text>
+<text x="184" y="318" font-size="13" font-weight="400" fill="#191919" text-anchor="start">The cat sat on the warm roof. Four new tokens from one pass of the main network.</text>
 </svg>

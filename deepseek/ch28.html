@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Chapter 28 · DSpark: drafting ahead — How DeepSeek Works</title>
-<meta name="description" content="Every token DeepSeek-V4.1-Flash-1214 writes needs a pass through its 552-billion-parameter main network. Guessing ahead can put several tokens behind one…">
+<meta name="description" content="Writing an answer is slow, because the whole network has to run once for every token. DSpark is a small network beside the main one that guesses five…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/ch28.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Chapter 28 · DSpark: drafting ahead — How DeepSeek Works">
-<meta property="og:description" content="Every token DeepSeek-V4.1-Flash-1214 writes needs a pass through its 552-billion-parameter main network. Guessing ahead can put several tokens behind one…">
+<meta property="og:description" content="Writing an answer is slow, because the whole network has to run once for every token. DSpark is a small network beside the main one that guesses five…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/ch28.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chapter 28 · DSpark: drafting ahead — How DeepSeek Works">
-<meta name="twitter:description" content="Every token DeepSeek-V4.1-Flash-1214 writes needs a pass through its 552-billion-parameter main network. Guessing ahead can put several tokens behind one…">
+<meta name="twitter:description" content="Writing an answer is slow, because the whole network has to run once for every token. DSpark is a small network beside the main one that guesses five…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="ch27.html">
@@ -42,442 +42,363 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 28</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-serving">Part VI · Serving</a></p>
 <h1>DSpark: drafting ahead</h1>
-<p class="chapter-facts">3 figures · 29 min read</p>
+<p class="chapter-facts">3 figures · 14 min read</p>
 </header>
-<p class="chapter-meta"><em>Part VI, Serving. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
-<p class="lede">Every token DeepSeek-V4.1-Flash-1214 writes needs a pass through its 552-billion-parameter main network. Guessing ahead can put several tokens behind one pass, if a small drafter proposes them and the main model checks them together. This chapter explains DSpark, V4.1's drafter: three blocks that score five draft positions in one pass, a small head that orders the guesses, a confidence score and a scheduler that choose how many to check under load, and training that keeps the drafter's gradient out of the main network.</p>
-<p><strong>New to this?</strong> Read from the top. It uses the attention and mixture-of-experts layers of <a href="ch07.html">chapter 7</a> and <a href="ch12.html">chapter 12</a>, the residual copies of <a href="ch13.html">chapter 13</a> and the decode step of <a href="ch26.html">chapter 26</a>, and recalls each term where it first appears.</p>
-<p><strong>Already know speculative decoding?</strong> Start at <a href="#the-three-block-drafter">the three-block drafter</a>, or at <a href="#the-blueprint-page">the blueprint page</a>. The first shows what DSpark reads and how five positions become drafts and confidence scores; the second gathers the settings, counts, steps and formulas.</p>
+<p class="chapter-meta"><em>Part VI, Serving. First draft, 21 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
+<p class="lede">Writing an answer is slow, because the whole network has to run once for every token. <strong>DSpark</strong> is a small network beside the main one that guesses five tokens ahead. The main network checks these guesses in one go, and keeps the ones that pass. This chapter shows how the guessing works, and why the answers stay as good as without it.</p>
+<p><strong>New to this?</strong> Read <a href="ch03.html">chapter 3</a> for how a token is drawn from the network's probabilities, and <a href="ch26.html">chapter 26</a> for how answers are written in steps.</p>
+<p><strong>Already know how guesses are checked?</strong> Skip to <a href="#the-drafter">The drafter</a>, then go to <a href="#the-blueprint-page">the blueprint page</a>.</p>
 <nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
 <section class="chapter-sec sec-problem" aria-labelledby="the-problem">
 <h2 id="the-problem">The problem</h2>
-<p>A coding agent works through a repository one model call at a time. When a call writes an answer, each <strong>decode</strong> step gives the model the prompt, its earlier output and a cache of attention states, and it writes one token. DeepSeek-V4.1-Flash-1214 has 552 billion backbone parameters, of which the report counts 8 billion active per token during prefill and 16 billion during decode (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">V4.1 report, §4.2.1</a>). One token's arithmetic is modest; the cost is that the steps are serial, because token <em>n</em> + 1 needs token <em>n</em>.</p>
-<p>A <strong>drafter</strong> breaks that seriality. A smaller model proposes the next several tokens; the <strong>target</strong>, the main model, scores them all in one forward pass. If the guesses follow the target's distribution, most are accepted and one pass yields several tokens. At the first rejection, the target draws its own token there and later drafts are discarded. Under stochastic sampling the rule is exact in distribution, not an approximation (<a href="https://arxiv.org/html/2211.17192v2#S2.SS3">Leviathan et al., §2.3</a>).</p>
-<p>Three costs decide whether it pays: the drafter must be cheaper than the pass it saves; rejected drafts spend target work that could serve other requests in a batch; and the drafter must keep pace with a target that changes during post-training.</p>
+<p>A network can read thousands of tokens in one pass, but it writes only one. Each new token depends on the one before, so the passes have to wait for each other.</p>
+<p>This also leaves the GPUs badly used. Much of a pass is fixed effort that hardly depends on the number of tokens, such as loading the experts from memory (<a href="ch26.html">chapter 26</a>). DeepSeek's measurements for V4.1 show it. A pass with 96 tokens takes about 11 milliseconds. One with six times as many takes only 19 (calculated from the <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L309-L316">deployment Q&amp;A</a>).</p>
+<p>So there's room for more tokens in each pass. But which ones, if the next token isn't known yet? They have to be guessed, and that raises three questions:</p>
 <ul>
-<li><strong>A drafter that is parallel and coherent.</strong> A fully parallel drafter predicts every position from the same context, so later positions ignore earlier sampled tokens. The DSpark paper calls this suffix decay and gives the example "of problem" from "of course" and "no problem" (<a href="https://arxiv.org/html/2607.05147v1#S3.SS1">DSpark, §3.1</a>). A fully autoregressive drafter avoids that but pays a pass per token.</li>
-<li><strong>A verifier that spends capacity where it pays.</strong> Acceptance varies by position and domain: code and mathematics accept more than open chat (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2">DSpark, §3.2</a>). Rejected drafts cost little under light load and take capacity from other requests under heavy load.</li>
-<li><strong>A drafter trained for the model being served.</strong> V3 and V4 trained multi-token prediction heads jointly with the backbone (<a href="https://arxiv.org/html/2412.19437v2#S2.SS2">V3 report, §2.2</a>; <a href="https://arxiv.org/html/2606.19348v1#S2.SS1">V4 report, §2.1</a>). V4.1 trains DSpark after pre-training with the backbone frozen, then beside post-training without its gradient entering the backbone (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">V4.1 report, §2.4.3</a>).</li>
+<li><strong>Correctness.</strong> How can a guess be checked so that the model's answers don't change?</li>
+<li><strong>Speed.</strong> Who can guess well in a small part of the time?</li>
+<li><strong>Cost.</strong> A wrong guess takes up room in the pass. How many are worth checking?</li>
 </ul>
-<p>DSpark is V4.1's answer to these costs. The method comes from the DSpark paper; 1214 supplies the shapes and counts.</p>
 </section>
 <section class="chapter-sec sec-how" aria-labelledby="how-it-works">
 <h2 id="how-it-works">How it works</h2>
-<p>Figure 28.1 follows one round in four bands: draft, score, verify and accept. Its confidences are illustrative.</p>
-<figure class="fig" id="fig-28-1"><div class="fig-plate"><img src="figures/28-1-one-round.svg" alt="Figure 28.1. One DSpark round in four numbered bands, with illustrative confidences and not to scale. Band 1, Draft: an anchor box A is followed by five draft boxes B, C, D, E and F, labelled x1 to x5. Band 2, Score: five confidence bars, c1 = 0.95, c2 = 0.90, c3 = 0.60, c4 = 0.40 and c5 = 0.20; the first three are blue and kept (ℓ = 3), the last two pale orange and dropped. Band 3, Verify: one target pass checks A and the kept B, C and D; B and C are accepted, D is rejected, and E and F are grey and hatched as not checked. The first rejection ends the prefix and the target supplies a corrected token. Band 4, Accept: the three new tokens are B, C and D*, the last orange as the target's correction; anchor A came from the previous round. A footer notes that if all five drafts had been accepted, a bonus token would make six new tokens, the maximum. These are illustrative values, not DSpark measurements." width="760" height="540" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 28.1.</span> One DSpark round with illustrative confidences: five drafts, three checked, two accepted and a corrected third token.</figcaption></figure>
-<h3 id="one-target-pass-several-guesses">One target pass, several guesses</h3>
-<p>The rule that makes guesses safe is <strong>speculative sampling</strong> (<a href="https://arxiv.org/html/2211.17192v2#S2.SS3">Leviathan et al., §2.3</a>; <a href="https://arxiv.org/html/2302.01318v1#S4.SS2">Chen et al., §4.2</a>). Let <em>q</em>(<em>v</em>) be the draft's probability of token <em>v</em> and <em>p</em>(<em>v</em>) the target's. A draft <em>x</em> is accepted with probability min(1, <em>p</em>(<em>x</em>) ÷ <em>q</em>(<em>x</em>)); on rejection the target draws a replacement from the normalised max(0, <em>p</em> − <em>q</em>). Acceptance runs left to right; the first rejection discards later drafts. If all <em>K</em> drafts pass, the target's distribution after the last supplies a <strong>bonus token</strong>. A round emits at least one and at most <em>K</em> + 1 tokens: accepted drafts plus one target token.</p>
-<p>The test is lossless. A token drawn from <em>q</em> is accepted with probability <em>q</em>(<em>x</em>) · min(1, <em>p</em>(<em>x</em>) ÷ <em>q</em>(<em>x</em>)) = min(<em>p</em>(<em>x</em>), <em>q</em>(<em>x</em>)); corrections from max(0, <em>p</em> − <em>q</em>) fill the rest, so the emitted token has distribution <em>p</em>. The expected acceptance rate at a position is Σ_v min(<em>p</em>, <em>q</em>) = 1 − ½ Σ_v |<em>p</em> − <em>q</em>|, one minus the total variation distance, which DSpark's confidence head learns. The argument assumes sampling from <em>q</em>; greedy decoding matches the target's argmax instead. The paper uses temperature 1.0 (<a href="https://arxiv.org/html/2607.05147v1#S4.SS1">DSpark, §4.1</a>).</p>
-<p>Speed depends on the ratio. If drafting and verification take <em>T</em>_draft and <em>T</em>_verify and a round yields <em>τ</em> tokens, latency per token is (<em>T</em>_draft + <em>T</em>_verify) ÷ <em>τ</em>. Under independent acceptance at rate <em>α</em>, <em>K</em> drafts have expected length 1 + <em>α</em> + … + <em>α</em>ᴷ = (1 − <em>α</em>ᴷ⁺¹) ÷ (1 − <em>α</em>) (<a href="https://arxiv.org/html/2211.17192v2#S3.SS1">Leviathan et al., §3.1</a>); each further position adds <em>α</em>ᴷ expected tokens. <a href="#the-readers-check">The reader's check</a> uses <em>α</em> = 0.8.</p>
-<p>Verification is parallel, but not free: the target processes the anchor and drafts as a batch of queries. The DSpark paper makes engine steps per second a function of that batch size (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS2">DSpark, §3.2.2</a>), so the best number of drafts is not a constant.</p>
-<h3 id="what-v3-and-v4-did-with-mtp">What V3 and V4 did with MTP</h3>
-<p>DeepSeek's earlier drafters were <strong>multi-token prediction</strong>, or MTP, heads (<a href="https://arxiv.org/abs/2404.19737">Gloeckle et al.</a>). V3 arranged them as a chain (<a href="https://arxiv.org/html/2412.19437v2#S2.SS2">V3 report, §2.2</a>). At depth <em>k</em>, a module concatenates the normalised hidden state from depth <em>k</em> − 1 with the embedding of the token <em>k</em> positions later, projects the pair to the model width, runs one Transformer block and reads the shared output head. The losses are cross-entropies at each depth, averaged and scaled by <em>λ</em>. V3 sets depth <em>D</em> = 1 (<a href="https://arxiv.org/html/2412.19437v2#S4.SS2">V3 report, §4.2</a>). They train jointly with the backbone, mainly to improve it rather than speed inference (<a href="https://arxiv.org/html/2412.19437v2#S2.SS2">V3 report, §2.2</a>).</p>
-<p>V3 reports 85% to 90% acceptance for the second token and 1.8 times throughput when the module is used for speculation (<a href="https://arxiv.org/html/2412.19437v2#S5.SS4.SSS3">V3 report, §5.4.3</a>). Its loss weight is 0.3 for the first 10 trillion tokens and 0.1 for the remaining 4.8 trillion (<a href="https://arxiv.org/html/2412.19437v2#S4.SS2">V3 report, §4.2</a>). V4 adopts V3's configuration unchanged (<a href="https://arxiv.org/html/2606.19348v1#S2.SS1">V4 report, §2.1</a>): V4-Flash and V4-Pro both use depth 1, with loss weight 0.3 and 0.1 from the start of learning-rate decay (<a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS1">V4 report, §4.2.1</a>, <a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2">§4.2.2</a>).</p>
-<p>One extra token is cheap to verify and easy to accept. A chain of MTP heads is not: each depth runs after the previous one. The DSpark paper reports that production stayed at one step because static multi-token drafters such as MTP-3 and MTP-5 strictly degraded aggregate throughput under high concurrency, so that baseline stayed at MTP-1 (<a href="https://arxiv.org/html/2607.05147v1#S5.SS4">DSpark, §5.4</a>).</p>
-<p>V4.1 omits the MTP module during backbone pre-training and trains DSpark in a dedicated stage after pre-training; DSpark then continues training beside post-training to accelerate online serving and rollout generation for RL and OPD (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">V4.1 report, §2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">§2.4.3</a>). DSpark is not an MTP head with extra depth: it is a separate drafter against a backbone that is frozen at first and later moves under its own objective.</p>
-<h3 id="the-three-block-drafter">The three-block drafter</h3>
-<p>DSpark's draft backbone is a <strong>block-parallel</strong> Transformer that reads features from the target. DFlash established the pattern: concatenate hidden states from several target layers, project them to the draft width and inject them as keys and values into every draft layer, so a block of future positions can be predicted in one pass (<a href="https://arxiv.org/abs/2602.06036">DFlash</a>; <a href="https://arxiv.org/html/2607.05147v1#S2.SS2">DSpark, §2.2</a>). DSpark keeps that structure and changes its inputs and output layer (<a href="https://arxiv.org/html/2607.05147v1#S3.SS1">DSpark, §3.1</a>).</p>
-<p>The features are the attention inputs of layers 37, 38 and 39, not their outputs. Each is the mean of the four mHC residual copies; the three 5,120-number vectors are concatenated to 15,360, projected by <code>main_proj</code> to 5,120 and normalised by <code>main_norm</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1264-L1269">code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1114-L1117">code</a>). That vector is the context each DSpark block reads. Other drafters use other layers: DeepSpec's Qwen3-14B configuration lists 1, 10, 19, 28 and 37 (<a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/config/dspark/dspark_qwen3_14b.py#L11-L16">configuration</a>); 1214 lists 37 to 39.</p>
-<p>Each of the three DSpark blocks is a full Transformer block at the backbone's width, with attention, a mixture-of-experts feed-forward network and mHC (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1103-L1123">code</a>):</p>
+<p>The first two subsections explain the method, which works with any model. The others follow DeepSeek's use of it, from V3's single guess to V4.1's five.</p>
+<h3 id="guess-and-check">Guess and check</h3>
+<p>The trick is to turn writing into reading. Suppose someone hands the network the next five tokens of its answer. It can read them all in one pass. At each place, it also calculates how probable every possible next token is. So one pass is enough to see whether it would have written these tokens itself.</p>
+<p>In <strong>speculative decoding</strong>, this someone is a small network, the <strong>drafter</strong>. One round goes like this:</p>
+<ol>
+<li>The drafter guesses a few tokens. They're called <strong>drafts</strong>.</li>
+<li>The main network reads them in one pass.</li>
+<li>The drafts are checked from left to right, and those that pass are kept.</li>
+<li>The first that fails is replaced by a token from the main network. Everything after it is thrown away.</li>
+</ol>
+<p>Figure 28.1 shows such a round, in which one pass gives four tokens.</p>
+<figure class="fig" id="fig-28-1"><div class="fig-plate"><img src="figures/28-1-one-round.svg" alt="Figure 28.1. One round in four rows, for the answer The cat sat. In row 1, the drafter guesses five tokens in one pass: on, the, warm, mat and and. Row 2 gives each draft's chance to be kept, with a bar: 97%, 92%, 65%, 40% and 14%. In row 3, the main network checks the first four drafts in one pass. On, the and warm pass, and mat fails. The fifth draft wasn't sent, because its chance was too low. In row 4, the three drafts that passed are kept, and the main network puts its own token, roof, in the place of mat. So the answer goes on with on the warm roof: four new tokens from one pass of the main network." width="760" height="332" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 28.1.</span> One round of drafting, with example numbers.</figcaption></figure>
+<p>If all drafts pass, the main network adds one token of its own, since it has already worked out the probabilities for that place. So a round always gives at least one token, just like a pass without drafts.</p>
+<h3 id="why-the-answers-dont-change">Why the answers don't change</h3>
+<p>If the model always wrote its most probable token, checking would be simple. A draft would pass if it was that token. But tokens are usually drawn at random (<a href="ch03.html">chapter 3</a>). Then the check compares two probabilities for the draft: the main network's and the drafter's (<a href="https://arxiv.org/html/2211.17192v2#S2.SS3">Leviathan and others, §2.3</a>).</p>
 <ul>
-<li><strong>Attention reads a sliding window of 128 target tokens plus the five draft positions.</strong> There is no compressed KV store or sparse indexer; the configuration sets each drafter layer's compression ratio to 0 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1034-L1037">code</a>).</li>
-<li><strong>Each feed-forward layer has 128 routed experts, chooses 3 per token and adds one shared expert.</strong> The routed counts come from <code>get_moe_config</code>; the shared expert follows the backbone's mixture-of-experts code (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L142-L149">code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L888-L889">code</a>).</li>
-<li><strong>Three blocks carry four copies of the draft stream through mHC.</strong> Norms, gates and mixing match the backbone's; no Engram table sits in these blocks, and the draft stream is text only.</li>
+<li><strong>The main network's is at least as high:</strong> the draft passes.</li>
+<li><strong>It's lower:</strong> the draft passes only some of the time. With 30% against 60%, it's half of the time.</li>
+<li><strong>The draft fails:</strong> the new token is drawn only from those that the main network likes better than the drafter did.</li>
 </ul>
-<p>The context enters through attention. <code>DSparkAttention</code> projects it to keys and values and keeps a ring cache of 128 entries; it also projects the five draft positions and appends them (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1034-L1069">code</a>). During prefill the layer only fills the cache; during decoding it writes the new anchor's entry and attends over the window and the five positions. The five positions attend to one another, so their hidden states share information, but none can condition on sampled tokens yet.</p>
-<p>The drafter borrows the target's embedding and language-model head: every DSpark block's <code>embed</code> and <code>head</code> are the backbone's matrices (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1210-L1216">code</a>). Its own parameters are the three blocks, input projection and norm, final norm, Markov head and confidence head: 14,225,362,530, or 1.86% of the 763,205,315,794 in the 1214 checkpoint (calculated), counted from the shard headers in <a href="ch16.html">chapter 16</a>.</p>
-<p>Figure 28.2 draws the dataflow and the three heads the next sections explain: the shared language-model head, the Markov head and the confidence head.</p>
-<figure class="fig" id="fig-28-2"><div class="fig-plate"><img src="figures/28-2-drafter-dataflow.svg" alt="Figure 28.2. The DSpark drafter and its heads as a dataflow, not to scale. On the left, three pale blue boxes for the attention inputs of target layers 37, 38 and 39, each 5,120 numbers and the mean of four mHC copies, are concatenated into 15,360 numbers, projected by main_proj to 5,120 and normalised to H_ctx. Below, a draft-input box holds the anchor at position 1 and four copies of token 128,799, embedded by the shared embedding into five vectors of 5,120 numbers and copied four times for mHC. A bus carries H_ctx into the three DSpark blocks; the draft inputs enter block 1. Each block has window attention over 128 target tokens plus five draft positions, 128 routed experts with 3 chosen and one shared, and mHC, with no Engram or compressed KV path. Hidden states h1 to h5 emerge at the top. On the right, the shared LM head gives base logits U1 to U5; the orange Markov head of rank 256 adds a bias from the previous token through W1 and W2 and samples x1 to x5 left to right from x0; the orange confidence head combines h_k and the Markov embedding into 5,376 inputs and outputs c_k; a grey scheduler box holds prefix survival a_j and chooses a verification length ℓ of at most 5. Pale blue marks target features and hidden states, green shared backbone weights and orange DSpark's new sequential heads." width="760" height="508" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 28.2.</span> How three DSpark blocks turn target features and five input positions into base logits, sampled drafts and confidence scores, not to scale.</figcaption></figure>
-<h3 id="five-logits-in-one-pass-a-dependence-at-a-time">Five logits in one pass, a dependence at a time</h3>
-<p>DSpark's draft backbone takes five input slots: the anchor token and four copies of token ID 128,799, the configuration's <code>dspark_noise_token_id</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1131-L1138">code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L145-L155">config.json</a>). The shared embedding makes 5 × 5,120 numbers, copied four times for mHC. The three blocks compute hidden states <em>h</em>_1 to <em>h</em>_5 in one pass.</p>
-<p>The shared language-model head maps them to five vectors of <strong>base logits</strong>, <em>U</em>_1 to <em>U</em>_5, one per position (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1140-L1148">code</a>). This is the parallel stage. A base logit at position <em>k</em> cannot depend on the token that will be sampled at <em>k</em> − 1; the five logits alone would be a fully parallel drafter of DFlash's kind.</p>
-<p>DFlash reads logits only from mask positions after an anchor. DSpark makes the anchor itself the first prediction slot, so five inputs, anchor plus four placeholders, give five draft logits rather than four (<a href="https://arxiv.org/html/2607.05147v1#S3.SS1">DSpark, §3.1</a>). In the 1214 code every draft position attends to all five (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1022-L1031">code</a>); sampled drafts begin to depend on one another in the next part.</p>
-<p>The <strong>Markov head</strong> adds that dependence with one bias vector per position. It is an embedding <em>W</em>₁ of 129,280 rows by 256 numbers and a projection <em>W</em>₂ from 256 back to 129,280 logits (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1080-L1089">code</a>). At position <em>k</em>, the previous token <em>x</em>_(k−1), the anchor <em>x</em>_0 for <em>k</em> = 1, selects row <em>W</em>₁[<em>x</em>_(k−1)]; <em>W</em>₂ turns it into a bias added to <em>U</em>_k. A softmax gives <em>p</em>_k(<em>v</em>) = softmax(<em>U</em>_k(<em>v</em>) + <em>B</em>_k(<em>x</em>_(k−1), <em>v</em>)), and the draft samples <em>x</em>_k left to right. The bias sees only the immediately preceding token.</p>
-<p>The code loops over the five positions, adding the previous token's projection and sampling the next (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1149-L1157">code</a>); at temperature 0 it takes argmax. The loop is sequential but small: a 256-number lookup and a 256 → 129,280 projection per position. Hence <strong>semi-autoregressive</strong>: a parallel, expensive backbone and a cheap sequential head. The paper measures its latency at 0.2% to 1.3% of a round over DFlash for block sizes 4 to 16 at batch size 128 (<a href="https://arxiv.org/html/2607.05147v1#S4.SS3.SSS2">DSpark, §4.3.2</a>).</p>
-<h3 id="the-confidence-head-and-prefix-survival">The confidence head and prefix survival</h3>
-<p>The drafter can propose five tokens; whether to check all five needs a probability for each position. DSpark's <strong>confidence head</strong> is one linear projection of the hidden state <em>h</em>_k and the Markov embedding <em>W</em>₁[<em>x</em>_(k−1)]. It concatenates 5,120 + 256 = 5,376 inputs and maps them to one logit. The DSpark paper applies a sigmoid to that logit to give <em>c</em>_k in (0, 1) (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS1">DSpark, §3.2.1</a>); the 1214 reference implementation returns the raw logit without applying a sigmoid (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1092-L1100">code</a>).</p>
-<p>The value is conditional: the probability that draft <em>k</em> survives, given that all earlier drafts survived. By the chain rule, the probability that the first <em>j</em> drafts all survive is <em>a</em>_j = <em>c</em>_1 <em>c</em>_2 … <em>c</em>_j, the <strong>prefix survival</strong>. The scheduler uses that cumulative product, not <em>c</em>_j alone: a high <em>c</em>_4 is worth little if <em>c</em>_1 is low.</p>
-<p>The training label is analytic. For the draft distribution <em>p</em>ᵈ and target distribution <em>p</em>ᵗ, the probability that a token drawn from the draft passes acceptance is 1 − ½ Σ_v |<em>p</em>ᵈ(<em>v</em>) − <em>p</em>ᵗ(<em>v</em>)| (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS1">DSpark, §3.2.1</a>). The paper labels this target with a star and trains the sigmoid output against it with binary cross-entropy; the label is soft, not a 0 or 1 from an actual acceptance (<a href="https://arxiv.org/html/2607.05147v1#S3.SS3">DSpark, §3.3</a>). Because the draft distribution includes the Markov bias, the label is conditional on the prefix presented. The code detaches it (<a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/deepspec/modeling/dspark/loss.py#L152-L181">loss</a>).</p>
-<p>Raw confidences discriminate but are overconfident: on Qwen3-4B, ROC-AUC is 0.81 to 0.90 and expected calibration error 3% to 8% (<a href="https://arxiv.org/html/2607.05147v1#S4.SS3.SSS3">DSpark, §4.3.3</a>). DSpark applies <strong>Sequential Temperature Scaling</strong>, or STS, on held-out validation data. At each position <em>k</em> from 1 to 5 it grid-searches one temperature for the cumulative product up to <em>k</em>, keeping earlier temperatures fixed, to minimise that product's calibration error. After STS the average error is about 1% (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS1">DSpark, §3.2.1</a>, <a href="https://arxiv.org/html/2607.05147v1#S4.SS3.SSS3">§4.3.3</a>).</p>
-<p>The absolute numbers matter because the scheduler multiplies them by a throughput table; an overconfident <em>c</em>_k would make a cheap draft look more valuable than it is (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS1">DSpark, §3.2.1</a>). The 1214 code has the head but no sigmoid call, calibration step or temperature fields, and the paper publishes no fitted temperatures; see <a href="#what-isnt-public">What isn't public</a>.</p>
-<h3 id="verification-length-is-a-throughput-decision">Verification length is a throughput decision</h3>
-<p>The cost of checking drafts is not fixed per accepted token. The paper treats the choice of <em>ℓ</em>_r, the verification length for request <em>r</em>, as a batch-level optimisation (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS2">DSpark, §3.2.2</a>). The inputs are each request's confidences <em>c</em>_(r,1) to <em>c</em>_(r,5), the prefix survivals <em>a</em>_(r,j), and a table SPS(<em>B</em>): the engine's steps per second for a verification pass of <em>B</em> tokens, profiled once at engine initialisation. For <em>R</em> requests, the pass has <em>B</em> = Σ_r (1 + <em>ℓ</em>_r) tokens and expected accepted count <em>τ</em> = Σ_r (1 + the sum of <em>a</em>_(r,j) for <em>j</em> from 1 to <em>ℓ</em>_r). The objective is <em>Θ</em> = <em>τ</em> · SPS(<em>B</em>).</p>
-<p>Marginal gains give a greedy solution. Extending request <em>r</em> from <em>j</em> − 1 to <em>j</em> adds <em>a</em>_(r,j) expected tokens, and <em>a</em>_(r,j) ≤ <em>a</em>_(r,j−1), so gains fall along a prefix. With <em>B</em> fixed, taking the globally largest survival probabilities would automatically keep each request's prefix. To choose <em>B</em>, Algorithm 1 sorts candidates by <em>a</em>_(r,j), admits them one at a time, recomputes <em>Θ</em> and stops when <em>Θ</em> stops rising. The paper notes this is globally optimal when <em>Θ</em> is unimodal in the admitted set, which assumes a smooth capacity curve (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS2">DSpark, §3.2.2</a>).</p>
-<p>Losslessness adds a constraint. Admission of token <em>k</em> must not depend on <em>x</em>_k or on any later token; otherwise tokens followed by confident continuations would be admitted more often and the output distribution would change. Appendix A gives a two-token counterexample: with <em>p</em> = (0.7, 0.3) and <em>q</em> = (0.5, 0.5), letting admission depend on the first token's value yields (0.85, 0.15) rather than (0.7, 0.3) (<a href="https://arxiv.org/html/2607.05147v1#A1">DSpark, Appendix A</a>). The Markov confidence makes the danger concrete, since <em>c</em>_(k+1) depends on <em>x</em>_k. The early stop keeps Algorithm 1 non-anticipating: it never evaluates a candidate whose confidence depends on a token not yet admitted (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS2">DSpark, §3.2.2</a>).</p>
-<p>Production breaks both assumptions: steps per second fall in steps, and CUDA-graph replay needs the next batch size before the current step finishes. The paper uses confidence outputs from two steps earlier to set the capacity <em>K</em>, while current candidates fill that budget by top-K on their actual survival scores. This preserves the non-anticipating property and allows an unconstrained search over historical capacity (<a href="https://arxiv.org/html/2607.05147v1#S5.SS2">DSpark, §5.2</a>). DeepInfer's helper gives each sequence one query token and allocates the rest by the largest cumulative products of previous confidence rates (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/model_executor/layers/tilelang_ops/schedule_mtp_varlen.py#L70-L115">code</a>); <code>DEEPINFER_ENABLE_MTP_VARLEN=1</code> enables it, and <code>DEEPINFER_USE_NEXTN_DECODE</code> defaults to 5 (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md#L20-L24">README</a>).</p>
-<p>Figure 28.3 uses illustrative confidences and an assumed SPS curve; the best uniform prefix length is three at high load and five at low load.</p>
-<figure class="fig" id="fig-28-3"><div class="fig-plate"><img src="figures/28-3-verification-choice.svg" alt="Figure 28.3. Two panels of illustrative scheduler arithmetic, not measurements. The left panel plots expected tokens per round, 1 + the sum of prefix survival probabilities, against draft positions verified from 0 to 5: a steady acceptance of 0.9 ends at 4.69 tokens at position 5, the confidence profile of Figure 28.1 ends at 3.56, and a steady 0.6 ends at 2.38. The right panel plots expected throughput, total expected accepted tokens times engine steps per second, for 32 identical requests with the Figure 28.1 profile. The x-axis is the verification batch B from 32 to 192 tokens, with the per-request length ℓ from 0 to 5 below it. A solid blue busy-engine curve assumes SPS 2.0, 2.0, 1.9, 1.7, 1.4 and 1.0 steps per second and peaks at 180.5 tokens per second at B = 128 (ℓ = 3); a dashed green light-load curve with SPS 2.0 throughout reaches 228.1 at B = 192 (ℓ = 5). The SPS values are assumptions, not measurements." width="760" height="454" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 28.3.</span> Expected tokens against verification length, and an illustrative scheduler choice at two engine loads; every value is illustrative, not measured.</figcaption></figure>
-<p>DeepInfer's deployment Q&amp;A gives a measured version on Open-PerfectBlend: dynamic verification cuts verified drafts per step from 5.00 to 3.2 to 4.4, while accepted length moves from 3.29 to 3.20 and throughput rises 4% to 7% at about 60 concurrent sequences per rank (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md#L299-L317">DeepInfer Q&amp;A</a>). These are DeepSeek's own EP64/DP64 figures.</p>
-<h3 id="training-after-pre-training-beside-post-training">Training after pre-training, beside post-training</h3>
-<p>V4.1 trains DSpark in two settings. After backbone pre-training it trains only DSpark and keeps the backbone frozen (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">V4.1 report, §2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">§2.4.3</a>). During post-training it continues to train DSpark alongside the backbone, without propagating the DSpark objective's gradients into the backbone (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">V4.1 report, §2.4.3</a>). "Frozen backbone" thus has two meanings: in the dedicated stage the whole target is fixed; in post-training the backbone moves under its own losses, and DSpark rides on those changes. The report says this keeps DSpark able to accelerate online serving and rollout generation for RL and OPD.</p>
-<p>The DSpark paper says the target is frozen throughout training, and the draft shares and freezes the target's embedding and output head; only the backbone drafter, the sequential block and the confidence head are trained (<a href="https://arxiv.org/html/2607.05147v1#S3.SS3">DSpark, §3.3</a>). DeepSpec's open Qwen3 and Gemma code follows this: <code>set_embedding_head_trainable(False)</code> is called when the draft is built, and the training step receives cached target hidden states, not a target model (<a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/deepspec/modeling/dspark/qwen3/modeling.py#L283">code</a>, <a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/deepspec/trainer/dspark_trainer.py#L24-L38">trainer</a>). DeepSpec is an open recipe for other targets, not DeepSeek's V4.1 training code. Its Qwen3-14B configuration uses five draft layers, block size 7, learning rate 6e−4, 10 epochs and batch 512 (<a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/config/dspark/dspark_qwen3_14b.py#L11-L45">configuration</a>); those are not V4.1's settings.</p>
-<p>The objective has three weighted terms (<a href="https://arxiv.org/html/2607.05147v1#S3.SS3">DSpark, §3.3</a>). Cross-entropy trains the draft on the target token. A distribution-matching term penalises the L1 distance between draft and target distributions; the paper writes it as a sum of L1 norms, while the acceptance target uses half that distance. A confidence term is binary cross-entropy between <em>c</em>_k and its soft acceptance label. The paper uses weights 0.1, 0.9 and 1.0. Each term at position <em>k</em> is weighted by exp(−(<em>k</em> − 1) ÷ <em>γ</em>), where the paper's <em>γ</em> is the block length: 7 in its main experiments and 5 for DSpark-5. DeepSpec's open Qwen3-14B configuration uses the same three weights and block size 7, with a separate position-decay parameter <code>loss_decay_gamma</code> set to 4.0 (<a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/config/dspark/dspark_qwen3_14b.py#L27-L31">configuration</a>, <a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/deepspec/modeling/dspark/loss.py#L25-L37">loss</a>).</p>
-<p>At inference the Markov bias uses the sampled previous token; in training the open code feeds the true previous token, so all five positions are supervised at once (<a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/deepspec/modeling/dspark/qwen3/modeling.py#L473-L493">code</a>).</p>
-<p>For scale, the paper communicates target hidden states before the language-model head and packs sampled anchors into dense batches with token-level indices (<a href="https://arxiv.org/html/2607.05147v1#S5.SS1">DSpark, §5.1</a>). V4.1's data, optimiser, learning rate and step count are not reported.</p>
-<h3 id="what-dspark-buys-and-where-it-stops">What DSpark buys and where it stops</h3>
-<p>Controlled comparisons use Qwen3-4B, 8B, 14B and Gemma4-12B, five-layer dense DSpark drafters and a seven-position block, trained on Open-PerfectBlend prompts and evaluated at temperature 1.0 (<a href="https://arxiv.org/html/2607.05147v1#S4.SS1">DSpark, §4.1</a>). All drafters are retrained in the same framework, against Eagle3 (autoregressive) and DFlash (parallel). Across the three Qwen3 sizes, DSpark's macro-average accepted length is 30.9%, 26.7% and 30.0% higher than Eagle3's, and 16.3%, 18.4% and 18.3% higher than DFlash's (<a href="https://arxiv.org/html/2607.05147v1#S4.SS2">DSpark, §4.2</a>). For Qwen3-4B the averages are 5.57 on mathematics, 5.12 on code and 3.49 on chat, including the target's bonus token.</p>
-<p>Position-wise acceptance explains the gain. At position 1 a deep parallel drafter can beat a shallow autoregressive one: DFlash starts at 0.88 against 0.81 on mathematics and 0.72 against 0.53 on chat. Deeper in the block independence hurts: DFlash's conditional acceptance falls from 0.87 to 0.78 on code and 0.72 to 0.63 on chat, while Eagle3's rises from 0.53 to 0.74 on chat. DSpark keeps the high first-position acceptance, 0.93 on mathematics, and the Markov head keeps later positions from decaying as fast (<a href="https://arxiv.org/html/2607.05147v1#S4.SS3.SSS1">DSpark, §4.3.1</a>). A two-layer DSpark outperforms a five-layer DFlash at block size 7 (<a href="https://arxiv.org/html/2607.05147v1#S4.SS3.SSS2">DSpark, §4.3.2</a>).</p>
-<p>Those are offline results on other model families with a different drafter: five dense layers rather than three mixture-of-experts blocks, block 7 rather than 5. The production results are not V4.1's either. DSpark-5 ran against MTP-1 in the V4-Flash preview and V4-Pro preview serving systems. At matched aggregate throughput, per-user generation is reported 60% to 85% faster for V4-Flash and 57% to 78% faster for V4-Pro; at 80 tok/s/user for V4-Flash, aggregate throughput is 51% higher. At 120 tok/s/user the baseline is near its capacity limit and the nominal gap is 661%, which the paper treats as an extended frontier rather than a typical speed-up; V4-Pro's figures are +52% at 35 tok/s/user and a nominal 406% at 50. At fewer than 200 concurrent requests for V4-Flash and 150 for V4-Pro, the scheduler allocates 4 to 6 verification tokens per request against MTP-1's static 2; the average falls as concurrency rises (<a href="https://arxiv.org/html/2607.05147v1#S5.SS4">DSpark, §5.4</a>).</p>
-<p>The V4.1 report introduces DSpark into V4.1-Flash but gives no accepted-length or serving comparison. The 1214 configuration repeats the design, and its reference inference code includes only the drafter's forward path: the README says generation is plain autoregressive sampling, and a file comment says nothing calls <code>forward_spec</code> outside its self-test (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/README.md#L4-L9">README</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L129-L136">code</a>). DeepInfer advertises DSpark and variable-length verification (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md#L24">DeepInfer README</a>). The architecture is therefore verifiable in the 1214 files; the sources here contain no separate gain measurement for V4.1-Flash or 1214.</p>
-<p>The paper's own limitation is the fixed cost of drafting five positions: the parallel backbone runs before the scheduler knows whether any draft will be accepted, so a low-acceptance request still pays for all five (<a href="https://arxiv.org/html/2607.05147v1#S5.SS4">DSpark, §5.4</a>). The scheduler trims verification, not that upfront cost.</p>
+<p>An example with just two tokens, A and B, shows that this works. The main network wants A in 70% of the cases and B in 30%. The drafter proposes each of them half of the time:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Draft</th>
+<th scope="col">How often</th>
+<th scope="col">What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Draft">A</td>
+<td data-label="How often">50%</td>
+<td data-label="What happens">It always passes</td>
+</tr>
+<tr>
+<td data-label="Draft">B</td>
+<td data-label="How often">30%</td>
+<td data-label="What happens">It passes, as 30 ÷ 50 of the drafts with B do</td>
+</tr>
+<tr>
+<td data-label="Draft">B</td>
+<td data-label="How often">20%</td>
+<td data-label="What happens">It fails, and A takes its place</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the end, A comes out in 70% of the cases and B in 30%, exactly as the main network wanted. The same can be proved for any two networks (<a href="https://arxiv.org/html/2302.01318v1#S4.SS2">Chen and others, §4.2</a>). A bad drafter costs time, but never quality.</p>
+<h3 id="from-one-guess-to-five">From one guess to five</h3>
+<p>DeepSeek-V3 already had a drafter: one extra layer that guesses one token ahead. It was trained together with the main network, because learning to look further ahead can make the main network better too (<a href="https://arxiv.org/html/2404.19737v1#S1">Gloeckle and others, §1</a>). Its guesses passed 85 to 90% of the time, and V3 wrote 1.8 times as fast (<a href="https://arxiv.org/html/2412.19437v2#S5.SS4.SSS3">V3 report, §5.4.3</a>). V4 came out with the same design (<a href="https://arxiv.org/html/2606.19348v1#S2.SS1">V4 report, §2.1</a>).</p>
+<p>Why not guess more? There are two difficulties:</p>
+<ul>
+<li><strong>Guessing one by one takes time.</strong> Each guess needs the one before it, so five guesses take five runs of the drafter (<a href="https://arxiv.org/html/2607.05147v1#S2.SS2">DSpark, §2.2</a>).</li>
+<li><strong>Checking takes room.</strong> When V4's service was busy, always checking three or five drafts lowered the total output (<a href="https://arxiv.org/html/2607.05147v1#S5.SS4">DSpark, §5.4</a>).</li>
+</ul>
+<p>DSpark was made to solve both. Two weeks after V4's preview came out, it replaced the old drafter in DeepSeek's service. With the same total output, users of V4-Flash then got their answers 60 to 85% faster (<a href="https://arxiv.org/html/2607.05147v1#S5.SS4">DSpark, §5.4</a>). V4.1 came with it from its first release.</p>
+<h3 id="the-drafter">The drafter</h3>
+<p>V4.1's drafter has three layers. They're built like the main network's, but each has only 128 experts, 3 of them active, and there are no long-range entries. With 14.2 billion parameters, the drafter makes up 2% of the model. Figure 28.2 shows what goes in and what comes out.</p>
+<figure class="fig" id="fig-28-2"><div class="fig-plate"><img src="figures/28-2-drafter-dataflow.svg" alt="Figure 28.2. A diagram that runs from top to bottom in five columns, one for each place. At the top are the inputs: the last token of the answer, roof, and four placeholders marked with a question mark. They go into the drafter, a wide box with 3 layers that handles all five places in one pass. From the left, it also gets vectors of the main network from just before layers 37, 38 and 39, joined into one for each of the last 128 tokens. Below, the main network's head gives a set of scores for each place. The drafts are drawn from left to right: and, fell, asleep, a full stop, and The. Orange arrows lead from each draft to the scores of the next place. They stand for the Markov head, through which each draft changes the next scores. The last row shows each draft's chance to be kept, with example numbers: 88%, 61%, 52%, 41% and 20%." width="760" height="398" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 28.2.</span> How the drafter guesses five tokens.</figcaption></figure>
+<p><strong>It builds on what the main network has worked out.</strong> For each of the last 128 tokens, it gets the main network's vectors from just before layers 37, 38 and 39 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1267-L1269">code</a>). By then, the main network has done nearly all of its thinking. The drafter only has to look a little further.</p>
+<p><strong>It guesses all five tokens in one pass.</strong> Its input is the last token of the answer and four placeholders that mean <em>not known yet</em> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1131-L1138">code</a>). The five places are worked out at the same time, so five guesses take hardly longer than one. This idea comes from an earlier drafter called <a href="https://arxiv.org/abs/2602.06036">DFlash</a>.</p>
+<p>The main network's own head then scores the vocabulary for each place, so the drafter needs no large head of its own.</p>
+<h3 id="guesses-that-fit-together">Guesses that fit together</h3>
+<p>Guessing everything at once has a weakness. Suppose someone has said thank you. The answer could begin with <em>of course</em> or with <em>no problem</em>. So the drafter finds <em>of</em> and <em>no</em> equally likely for the first place, and <em>course</em> and <em>problem</em> for the second. Neither place knows what the other one takes. Half of the drafts will be <em>of problem</em> or <em>no course</em> (<a href="https://arxiv.org/html/2607.05147v1#S3.SS1">DSpark, §3.1</a>).</p>
+<p>DSpark adds a small step against this, the <strong>Markov head</strong>. It's a table that says which tokens tend to follow which. First the draft for the first place is drawn. Then its row of the table is added to the scores for the second place, the second draft is drawn, and so on. After <em>of</em>, the score of <em>course</em> goes up, and that of <em>problem</em> goes down.</p>
+<p>A full table would hold 129,280 × 129,280 numbers, almost 17 billion. DSpark uses two narrow ones of 129,280 × 256 and multiplies one row with the other table when it's needed. That's so little work that taking the places one by one hardly matters.</p>
+<p>DeepSeek tested this with three smaller models. In each round, 16 to 18% more tokens came out than with DFlash (<a href="https://arxiv.org/html/2607.05147v1#S4.SS2">DSpark, §4.2</a>). The paper sums it up in a heading: "A Little Autoregression Goes a Long Way" (<a href="https://arxiv.org/html/2607.05147v1#S4.SS3.SSS2">DSpark, §4.3.2</a>). Autoregression means that each token depends on the ones before.</p>
+<h3 id="how-sure-is-each-guess">How sure is each guess?</h3>
+<p>Some guesses are nearly certain, like the closing bracket in a program. Others are a gamble, like the next word of a story. The <strong>confidence head</strong> tells them apart. It has only 5,376 parameters. For each draft, it gives the chance that it passes, provided that all drafts before it did (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS1">DSpark, §3.2.1</a>).</p>
+<p>A draft is useful only if all earlier ones pass as well. So the chances have to be multiplied. If each of the five drafts passes in 90% of the cases, the fifth is kept in only 0.9 × 0.9 × 0.9 × 0.9 × 0.9 = 59%.</p>
+<p>Networks tend to be too sure of themselves. So DeepSeek corrects the values after training, on examples set aside for this. Then, of all drafts with a chance of 70%, about 70% are really kept.</p>
+<h3 id="how-many-to-check">How many to check</h3>
+<p>Every draft that's checked makes the pass a little longer, for all answers in it. DeepSeek's measurements follow a simple rule, to within about 5%: a pass takes 9 milliseconds, plus 1 for every 60 tokens (calculated).</p>
+<p>So one more draft costs a sixtieth of a millisecond. Is it worth that? It depends on what the GPU would write in this time anyway:</p>
+<ul>
+<li><strong>On a quiet GPU with 16 answers</strong>, that's 0.08 tokens. Even a draft with a chance of 10% is worth checking.</li>
+<li><strong>On a busy GPU with 96 answers</strong>, it's 0.31 tokens. The same draft would now cost the others more than it brings.</li>
+</ul>
+<p>DSpark's scheduler makes this comparison in every round. It sorts the drafts of all answers by their chance to be kept. Then it adds them to the pass, the best ones first, for as long as the expected output per second goes up (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS2">DSpark, §3.2.2</a>). Figure 28.3 shows the outcome for four answers. On the quiet GPU, 18 of the 20 drafts are checked, and on the busy one 14.</p>
+<figure class="fig" id="fig-28-3"><div class="fig-plate"><img src="figures/28-3-verification-choice.svg" alt="Figure 28.3. A table of four answers with five drafts each, and each draft's chance to be kept. Program code: 98, 95, 90, 87 and 81%. A calculation: 95, 84, 75, 60 and 45%. A chat: 80, 48, 34, 17 and 10%. A story: 50, 20, 10, 4 and 1%. Dark blue cells are worth checking both with 16 and with 96 answers per GPU. Light blue ones, such as the chat's fourth and fifth draft, are worth it only with 16 answers. Grey ones, the last two drafts of the story, never are. Two columns on the right count the drafts checked. With 16 answers per GPU it's 5, 5, 5 and 3, so 18 of 20. With 96 it's 5, 5, 3 and 1, so 14." width="760" height="314" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 28.3.</span> Which drafts are worth checking. Calculated, with example chances.</figcaption></figure>
+<p>With 60 answers on each GPU, V4.1 checks 3.6 of the 5 drafts on average, and writes 5% more than if it checked them all. With 96 answers, it checks 3.2 and gains 11% (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L309-L316">deployment Q&amp;A</a>).</p>
+<p>There's one trap. Suppose the scheduler looked at the whole draft before deciding about its first token. Then tokens with a promising continuation would get through more often than the main network wants, and the answers would change after all. So in DeepSeek's service, the number of drafts for a pass is set beforehand, from the values of two rounds earlier (<a href="https://arxiv.org/html/2607.05147v1#S5.SS2">DSpark, §5.2</a>).</p>
+<h3 id="training-the-drafter">Training the drafter</h3>
+<p>V3's drafter learned together with the main network. V4.1's comes later. When pre-training is finished, the main network is frozen, and only the drafter learns. During post-training, it goes on learning beside the main network, to keep up with its changes. But nothing of this flows back into the main network (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">V4.1 report, §2.4.3</a>).</p>
+<p>What does it learn? Mainly to give each token the same probability as the main network does. The closer the two are, the more drafts pass. This has a weight of 0.9 in the training, and guessing the right token only 0.1. At the same time, the confidence head learns how often drafts pass. The first places in a draft count more than the later ones, because nothing after a failed draft is used (<a href="https://arxiv.org/html/2607.05147v1#S3.SS3">DSpark, §3.3</a>).</p>
+<p>It's worth keeping the drafter up to date, because it also speeds up the training itself. In reinforcement learning, the model has to write a huge number of answers (<a href="ch25.html">chapter 25</a>).</p>
 </section>
 <section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
 <h2 id="the-blueprint-page">The blueprint page</h2>
-<p>This page covers the 1214 DSpark settings, the drafter's counts, one decoding round and the scheduler's objective. It uses <code>config.json</code> and <code>inference/config.json</code> for settings, <code>inference/model.py</code> for mechanics and the DSpark paper for what the code does not implement.</p>
 <p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
 <h3 id="settings">Settings</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Setting in <code>config.json</code></th>
+<th scope="col">Setting</th>
 <th scope="col">Value</th>
-<th scope="col">What it sets</th>
+<th scope="col">What it does</th>
 <th scope="col">Status</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Setting in config.json"><code>num_nextn_predict_layers</code></td>
+<td data-label="Setting"><code>num_nextn_predict_layers</code></td>
 <td data-label="Value">3</td>
-<td data-label="What it sets">DSpark blocks after the 40-layer backbone; called <code>n_mtp_layers</code> in the inference file</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="What it does">Layers of the drafter</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in config.json"><code>dspark_block_size</code></td>
+<td data-label="Setting"><code>dspark_block_size</code></td>
 <td data-label="Value">5</td>
-<td data-label="What it sets">Draft positions per round; the largest verifiable prefix</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
-</tr>
-<tr>
-<td data-label="Setting in config.json"><code>window_size</code></td>
-<td data-label="Value">128</td>
-<td data-label="What it sets">Target tokens visible to each DSpark attention layer, plus the five drafts</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
-</tr>
-<tr>
-<td data-label="Setting in config.json"><code>dspark_target_layer_ids</code></td>
-<td data-label="Value">37, 38, 39</td>
-<td data-label="What it sets">Backbone layers whose attention inputs feed the drafter</td>
+<td data-label="What it does">Tokens guessed in a round</td>
 <td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in config.json"><code>dspark_markov_rank</code></td>
+<td data-label="Setting"><code>dspark_target_layer_ids</code></td>
+<td data-label="Value">[37, 38, 39]</td>
+<td data-label="What it does">Main layers whose inputs the drafter gets</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>dspark_noise_token_id</code></td>
+<td data-label="Value">128799</td>
+<td data-label="What it does">The placeholder for a token that isn't known yet</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>dspark_markov_rank</code></td>
 <td data-label="Value">256</td>
-<td data-label="What it sets">Width of the Markov head's embedding and bias</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="What it does">Width of the Markov head's two tables</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in config.json"><code>dspark_n_routed_experts</code></td>
+<td data-label="Setting"><code>dspark_n_routed_experts</code></td>
 <td data-label="Value">128</td>
-<td data-label="What it sets">Routed experts in each DSpark block</td>
+<td data-label="What it does">Experts in each of its layers</td>
 <td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in config.json"><code>dspark_num_experts_per_tok</code></td>
+<td data-label="Setting"><code>dspark_num_experts_per_tok</code></td>
 <td data-label="Value">3</td>
-<td data-label="What it sets">Routed experts chosen per draft token; <code>dspark_n_activated_experts</code> in the inference file</td>
+<td data-label="What it does">Experts that each token is sent to</td>
 <td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in config.json"><code>n_shared_experts</code></td>
-<td data-label="Value">1</td>
-<td data-label="What it sets">Shared expert in each DSpark block, as in the backbone</td>
-<td data-label="Status"><span class="ev ev-code">In the code</span></td>
-</tr>
-<tr>
-<td data-label="Setting in config.json"><code>dspark_noise_token_id</code></td>
-<td data-label="Value">128,799</td>
-<td data-label="What it sets">Placeholder token ID in the four non-anchor draft inputs</td>
-<td data-label="Status"><span class="ev ev-code">In the code</span></td>
-</tr>
-<tr>
-<td data-label="Setting in config.json"><code>vocab_size</code></td>
-<td data-label="Value">129,280</td>
-<td data-label="What it sets">Rows of the shared embedding and LM head, and of the Markov matrices</td>
+<td data-label="Setting"><code>sliding_window</code></td>
+<td data-label="Value">128</td>
+<td data-label="What it does">Tokens that the drafter looks back</td>
 <td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>From public <code>config.json</code> under <code>text_config</code> and <code>inference/config.json</code>, with aliases in the table (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L145-L155">public config</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/config.json#L6-L40">inference config</a>). Blocks, positions and window are reported in V4.1 §2.4.3; the Markov rank is in DSpark §3.1; the rest is only in the configuration and code.</em></p>
-<h3 id="what-the-drafter-holds">What the drafter holds</h3>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Part</th>
-<th scope="col">Shape</th>
-<th scope="col">Parameters</th>
-<th scope="col">Stored as</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Part">Attention, 3 blocks</td>
-<td data-label="Shape">126,617,408 each</td>
-<td data-label="Parameters">3 × 126,617,408 = 379,852,224</td>
-<td data-label="Stored as">FP8; norms BF16; sinks FP32</td>
-</tr>
-<tr>
-<td data-label="Part">Routed experts, 3 × 128</td>
-<td data-label="Shape">35,389,440 each</td>
-<td data-label="Parameters">3 × 128 × 35,389,440 = 13,589,544,960</td>
-<td data-label="Stored as">FP4</td>
-</tr>
-<tr>
-<td data-label="Part">Shared experts, 3</td>
-<td data-label="Shape">35,389,440 each</td>
-<td data-label="Parameters">3 × 35,389,440 = 106,168,320</td>
-<td data-label="Stored as">FP8</td>
-</tr>
-<tr>
-<td data-label="Part">Gates, 3</td>
-<td data-label="Shape">128 × 5,120 and two 128-value biases</td>
-<td data-label="Parameters">3 × 655,616 = 1,966,848</td>
-<td data-label="Stored as">BF16 weights, FP32 biases</td>
-</tr>
-<tr>
-<td data-label="Part">Block norms, 6</td>
-<td data-label="Shape">5,120 each</td>
-<td data-label="Parameters">6 × 5,120 = 30,720</td>
-<td data-label="Stored as">BF16</td>
-</tr>
-<tr>
-<td data-label="Part">mHC, 3 blocks</td>
-<td data-label="Shape">2 × 24 × 20,480, plus 2 × 24 and 2 × 3</td>
-<td data-label="Parameters">3 × 983,094 = 2,949,282</td>
-<td data-label="Stored as">FP32</td>
-</tr>
-<tr>
-<td data-label="Part">Input projection and norm</td>
-<td data-label="Shape">5,120 × 15,360; 5,120</td>
-<td data-label="Parameters">78,643,200 + 5,120 = 78,648,320</td>
-<td data-label="Stored as">FP8; norm BF16</td>
-</tr>
-<tr>
-<td data-label="Part">Final norm</td>
-<td data-label="Shape">5,120</td>
-<td data-label="Parameters">5,120</td>
-<td data-label="Stored as">BF16</td>
-</tr>
-<tr>
-<td data-label="Part">Markov head</td>
-<td data-label="Shape">129,280 × 256 and 256 × 129,280</td>
-<td data-label="Parameters">2 × 33,095,680 = 66,191,360</td>
-<td data-label="Stored as">BF16</td>
-</tr>
-<tr>
-<td data-label="Part">Confidence head</td>
-<td data-label="Shape">5,376 × 1, no bias</td>
-<td data-label="Parameters">5,376</td>
-<td data-label="Stored as">BF16 stored, FP32 computed</td>
-</tr>
-<tr>
-<td data-label="Part"><strong>In all</strong></td>
-<td data-label="Shape"></td>
-<td data-label="Parameters"><strong>14,225,362,530</strong></td>
-<td data-label="Stored as"></td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Calculated from the code's shapes. Each block's attention is the backbone's 126,617,408; the shared embedding and head, 2 × 661,913,600, are borrowed and not added. Gates include text and image biases. The total matches <a href="ch16.html">chapter 16</a> and Hugging Face's 14.2 billion.</em></p>
+<p>The placeholder has no token of its own. Its number is that of <code>&lt;｜System｜&gt;</code>, which opens the instructions of a chat (<a href="ch22.html">chapter 22</a>).</p>
 <h3 id="values-deepseek-reports">Values DeepSeek reports</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
+<th scope="col">What</th>
 <th scope="col">Value</th>
-<th scope="col">Reported</th>
 <th scope="col">Where</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Value">Macro-average accepted-length gain over Eagle3 (Qwen3-4B, 8B, 14B)</td>
-<td data-label="Reported">30.9%, 26.7%, 30.0%</td>
-<td data-label="Where">DSpark §4.2</td>
+<td data-label="What">The drafter</td>
+<td data-label="Value">Three layers with windows of 128 tokens</td>
+<td data-label="Where">V4.1 §2.4.3</td>
 </tr>
 <tr>
-<td data-label="Value">Macro-average accepted-length gain over DFlash (Qwen3-4B, 8B, 14B)</td>
-<td data-label="Reported">16.3%, 18.4%, 18.3%</td>
-<td data-label="Where">DSpark §4.2</td>
+<td data-label="What">Its training</td>
+<td data-label="Value">After pre-training with the main network frozen, then beside it in post-training</td>
+<td data-label="Where">V4.1 §2.4.3</td>
 </tr>
 <tr>
-<td data-label="Value">Sequential-head latency over DFlash, block 4 to 16</td>
-<td data-label="Reported">0.2% to 1.3% of a round</td>
-<td data-label="Where">DSpark §4.3.2</td>
+<td data-label="What">Drafts in a round</td>
+<td data-label="Value">5</td>
+<td data-label="Where">Q&amp;A, Speculative decoding</td>
 </tr>
 <tr>
-<td data-label="Value">Per-user speed at matched aggregate throughput, V4-Flash preview; V4-Pro preview</td>
-<td data-label="Reported">60% to 85% faster; 57% to 78% faster</td>
-<td data-label="Where">DSpark §5.4</td>
+<td data-label="What">Tokens from a round, if all drafts are checked</td>
+<td data-label="Value">3.29</td>
+<td data-label="Where">Q&amp;A, Speculative decoding</td>
 </tr>
 <tr>
-<td data-label="Value">Aggregate throughput at 80 tok/s/user (V4-Flash preview); 35 (V4-Pro preview)</td>
-<td data-label="Reported">51% higher; 52% higher than MTP-1</td>
-<td data-label="Where">DSpark §5.4</td>
-</tr>
-<tr>
-<td data-label="Value">Verification budget at moderate concurrency, against MTP-1's static 2</td>
-<td data-label="Reported">4 to 6 tokens per request, below 200 (Flash) or 150 (Pro) concurrent requests</td>
-<td data-label="Where">DSpark §5.4</td>
-</tr>
-<tr>
-<td data-label="Value">Fixed-5 vs dynamic verification, Open-PerfectBlend</td>
-<td data-label="Reported">verified drafts 5.00 to 3.2 to 4.4; accepted length 3.29 to 3.20; +4% to 7% at about 60 sequences per rank</td>
-<td data-label="Where">DeepInfer Q&amp;A, Speculative decoding</td>
+<td data-label="What">Tokens from a round, if fewer are checked</td>
+<td data-label="Value">3.20</td>
+<td data-label="Where">Q&amp;A, Speculative decoding</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Offline figures use Qwen3 and Gemma4 targets, five-layer drafters and block 7; deployment figures are DSpark-5 on V4-Flash and V4-Pro previews, not V4.1-Flash or 1214. DeepInfer figures use its EP64/DP64 data.</em></p>
+<p><em>Q&amp;A</em> stands for the <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1">deployment Q&amp;A</a>, followed by the heading to look under. It doesn't say whether the token that the main network adds is counted. The paper on DSpark counts it, so this chapter does too.</p>
+<h3 id="checking-all-drafts-or-fewer">Checking all drafts or fewer</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Answers per GPU</th>
+<th scope="col">Drafts checked</th>
+<th scope="col">Tokens from a round</th>
+<th scope="col">Output, compared with checking all 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Answers per GPU">16</td>
+<td data-label="Drafts checked">4.44</td>
+<td data-label="Tokens from a round">3.24</td>
+<td data-label="Output, compared with checking all 5">−1.5%</td>
+</tr>
+<tr>
+<td data-label="Answers per GPU">32</td>
+<td data-label="Drafts checked">3.65</td>
+<td data-label="Tokens from a round">3.17</td>
+<td data-label="Output, compared with checking all 5">+1.6%</td>
+</tr>
+<tr>
+<td data-label="Answers per GPU">48</td>
+<td data-label="Drafts checked">3.94</td>
+<td data-label="Tokens from a round">3.26</td>
+<td data-label="Output, compared with checking all 5">+3.6%</td>
+</tr>
+<tr>
+<td data-label="Answers per GPU">60</td>
+<td data-label="Drafts checked">3.58</td>
+<td data-label="Tokens from a round">3.21</td>
+<td data-label="Output, compared with checking all 5">+5.4%</td>
+</tr>
+<tr>
+<td data-label="Answers per GPU">72</td>
+<td data-label="Drafts checked">3.24</td>
+<td data-label="Tokens from a round">3.12</td>
+<td data-label="Output, compared with checking all 5">+6.7%</td>
+</tr>
+<tr>
+<td data-label="Answers per GPU">96</td>
+<td data-label="Drafts checked">3.24</td>
+<td data-label="Tokens from a round">3.15</td>
+<td data-label="Output, compared with checking all 5">+11.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Reported in the <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L309-L316">deployment Q&amp;A</a>, for groups of 64 GPUs and prompts from a public collection of chats, maths and programs.</em></p>
 <h3 id="order-of-steps">Order of steps</h3>
-<p class="status-note"><span class="status-cap">Status:</span> steps 1 to 6, plus the head and raw logit in step 7, are in the code, from <code>Transformer.forward</code>, <code>Transformer.forward_spec</code>, <code>DSparkBlock</code>, <code>DSparkAttention</code>, <code>DSparkMarkovHead</code> and <code>DSparkConfidenceHead</code> in <code>inference/model.py</code>. The sigmoid and STS calibration in step 7 are reported in DSpark §3.2.1. Steps 8 to 10 are reported in DSpark §2.1 and §3.1 to §3.2.2; the 1214 reference generator has no scheduler or verification loop.</p>
+<p>One round, for all answers in the batch:</p>
 <ol>
-<li><strong>Prefill the window cache.</strong> The target records the attention inputs of layers 37 to 39, averages the four mHC copies, concatenates 3 × 5,120, projects with <code>main_proj</code> and normalises. Each DSpark block writes its last 128 positions into its key-value ring; no drafts are returned.</li>
-<li><strong>Generate the anchor.</strong> A target decode pass emits the next token and records its features; each DSpark block writes the anchor's key and value into its ring.</li>
-<li><strong>Fill five input slots.</strong> Embed the anchor in slot 1 and token 128,799 in slots 2 to 5; copy the five vectors into four mHC streams.</li>
-<li><strong>Run the three blocks.</strong> Each block attends from all five draft positions to the 128-token window and the five positions, then applies its mixture of experts and mHC.</li>
-<li><strong>Read five base logits.</strong> The shared LM head maps the five hidden states to <em>U</em>_1 to <em>U</em>_5 in one pass.</li>
-<li><strong>Add Markov bias and sample.</strong> For <em>k</em> = 1 to 5, add <em>W</em>₁[<em>x</em>_(k−1)] <em>W</em>₂ to <em>U</em>_k, take the softmax and sample <em>x</em>_k; <em>x</em>_0 is the anchor.</li>
-<li><strong>Score the five positions.</strong> The confidence head concatenates <em>h</em>_k with the Markov embedding and projects to a raw logit. The paper applies a sigmoid to give <em>c</em>_k and calibrates it with STS to give <em>a</em>_j in production; the reference code stops at the raw logit.</li>
-<li><strong>Choose verification lengths.</strong> The scheduler maximises <em>τ</em> · SPS(<em>B</em>) from <em>a</em>_(r,j) and the throughput table; in production capacity comes from scores two steps earlier.</li>
-<li><strong>Verify the chosen prefix.</strong> The target scores the anchor and chosen drafts in one pass, accepts the longest prefix, supplies a corrected token at the first rejection or a bonus token if all pass.</li>
-<li><strong>Commit and repeat.</strong> Append the accepted drafts and target token, update caches and begin again.</li>
+<li><strong>Collect</strong> the main network's vectors from before layers 37, 38 and 39, averaged over the 4 copies, for the tokens kept in the last round.</li>
+<li><strong>Join</strong> the three vectors of each token, shorten them to 5,120 numbers, and add them to the drafter's windows.</li>
+<li><strong>Guess.</strong> Run the drafter's 3 layers on the last token and 4 placeholders, and score the vocabulary for each place.</li>
+<li><strong>Draw</strong> the drafts from left to right. Add the Markov head's row for the token before to the scores of each place.</li>
+<li><strong>Rate</strong> each draft with the confidence head, and multiply the chances from left to right.</li>
+<li><strong>Choose</strong> the best drafts of all answers, up to the number set for this pass.</li>
+<li><strong>Check</strong> them in one pass of the main network, together with the last token of each answer.</li>
+<li><strong>Keep</strong> the drafts that pass, and add one token from the main network.</li>
+<li><strong>Clear</strong> the cache entries of the drafts that failed. For this, each window has room for 6 more tokens than it needs (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L245">deployment Q&amp;A</a>).</li>
 </ol>
-<p>The same steps as formulas, where <em>p</em> and <em>q</em> are the target and draft distributions, <em>U</em>_k the base logit vector, <em>x</em>_0 the anchor, <em>c</em>_k a confidence, <em>a</em>_j its cumulative product, <em>ℓ</em>_r the request's verification length, <em>B</em> the batch, SPS(<em>B</em>) the engine steps per second, and <em>τ</em> the expected accepted tokens:</p>
-<pre><code class="language-text">accept x with probability        min(1, p(x) ÷ q(x))
-on rejection, resample from      norm(max(0, p − q))
-if all K drafts pass             sample a bonus from the next target distribution
-tokens emitted per round         1 + accepted drafts       (1 ≤ emitted ≤ K + 1)
-
-DSpark draft at position k       p_k(v) = softmax(U_k(v) + B_k(x_(k−1), v))
-Markov bias                      B_k(a, ·) = W1[a] W2                 rank 256
-confidence                       c_k = sigmoid(w · [h_k; W1[x_(k−1)]])
-confidence target                c_k* = 1 − ½ ‖p_k^d − p_k^t‖_1
-prefix survival                  a_j = c_1 × c_2 × … × c_j             a_1 ≥ a_2 ≥ … ≥ a_5
-expected tokens, request r       τ_r = 1 + Σ_(j=1)^(ℓ_r) a_(r,j)
-batch tokens                     B = Σ_(r=1)^R (1 + ℓ_r)
-expected throughput              Θ = (Σ_(r=1)^R τ_r) · SPS(B)
-
-independent case, p = 0.8        E[tokens] = Σ_(j=0)^K p^j = (1 − p^(K+1)) ÷ (1 − p)
-five drafts, K = 5               E[tokens] = 3.68928      accepted drafts = 2.68928
+<p>When a prompt is read, the drafter only fills its windows. The upper half of the main network reads no more than the end of a prompt (<a href="ch09.html">chapter 9</a>), but the drafter doesn't look back any further.</p>
+<h3 id="formulas">Formulas</h3>
+<pre><code class="language-text">scores of place k     = head(h_k) + W1[token k − 1] × W2           W1, W2: the two narrow tables
+chance of draft k     = sigmoid(w · [h_k, W1[token k − 1]])        w: 5,120 + 256 numbers
+chance to be kept     = product of the chances of drafts 1 to k
+chance that x passes  = min(1, p(x) / q(x))                        p: main network, q: drafter
+new token if x fails  = drawn from max(0, p − q), scaled to a sum of 1
+tokens from a round   = 1 + sum of the chances to be kept, over the drafts checked
+output per second     = tokens from the round, over all answers / time of the round
 </code></pre>
-<p>The first group is the acceptance rule, the second DSpark's draft distribution and confidence, the third the scheduler's objective. The independent case belongs to the reader's check; the block leaves out the training losses and calibration search.</p>
+<p>The paper's formula for training, with its standard weights:</p>
+<pre><code class="language-text">loss of place k       = 0.1 × cross-entropy + 0.9 × |q − p| + 1.0 × confidence loss
+weight of place k     = exp(−(k − 1) / 5)
+aim for the chance    = 1 − |q − p| / 2                            summed over the vocabulary
+</code></pre>
 <h3 id="changed-since-v4">Changed since V4</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th scope="col"></th>
-<th scope="col">V4</th>
-<th scope="col">V4.1-Flash</th>
+<th scope="col">V4 at its release</th>
+<th scope="col">V4.1</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="">Drafter</td>
-<td data-label="V4">MTP depth 1: one sequential block with a projection and shared embedding and head</td>
-<td data-label="V4.1-Flash">DSpark: three 128-expert mixture-of-experts blocks, a Markov head and a confidence head</td>
+<td data-label="">Layers of the drafter</td>
+<td data-label="V4 at its release">1</td>
+<td data-label="V4.1">3</td>
 </tr>
 <tr>
-<td data-label="">Drafting</td>
-<td data-label="V4">One chain of MTP modules, each combining the previous hidden state with the next token's embedding</td>
-<td data-label="V4.1-Flash">Parallel base logits, then a Markov bias from the previous sampled token; left-to-right sampling</td>
+<td data-label="">Tokens guessed in a round</td>
+<td data-label="V4 at its release">1</td>
+<td data-label="V4.1">5</td>
 </tr>
 <tr>
-<td data-label="">Target features</td>
-<td data-label="V4">The main model's representation at the token's position (V3's first depth)</td>
-<td data-label="V4.1-Flash">Attention inputs of layers 37 to 39, averaged, concatenated and projected</td>
+<td data-label="">Trained</td>
+<td data-label="V4 at its release">Together with the main network</td>
+<td data-label="V4.1">Afterwards, without changing it</td>
 </tr>
 <tr>
-<td data-label="">Verification budget</td>
-<td data-label="V4">MTP-1 baseline with a static 2-token budget (DSpark paper)</td>
-<td data-label="V4.1-Flash">0 to 5 drafts per request from calibrated confidence and SPS; the average falls with load</td>
-</tr>
-<tr>
-<td data-label="">Training</td>
-<td data-label="V4">Jointly with the backbone; MTP loss weight 0.3, then 0.1 from the start of learning-rate decay</td>
-<td data-label="V4.1-Flash">Dedicated stage after pre-training, backbone frozen; then alongside post-training without gradients into the backbone</td>
+<td data-label="">Drafts checked</td>
+<td data-label="V4 at its release">The one there is</td>
+<td data-label="V4.1">As many as pay off</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Reported in V4 §2.1, §4.2.1, §4.2.2; V4.1 §2.1, §2.4.3; DSpark §3.1 to §3.3, §5.4; layer choices are in the 1214 code and configuration. V4 follows V3 §2.2.</em></p>
 </section>
 <section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
 <h2 id="the-readers-check">The reader's check</h2>
-<p>Work out the expected number of new tokens from one round of DSpark's five-position draft plus target verification, in tokens, if each draft token is accepted independently with probability 0.8 and the target's own token is counted. All five are checked; a rejection at <em>j</em> discards <em>j</em> to 5; every round emits one target token.</p>
+<p>How much does drafting bring? This check takes a GPU that writes 60 answers.</p>
 <p>You need:</p>
 <ul>
-<li>Five drafts <em>x</em>_1 to <em>x</em>_5, checked in one pass; their acceptance tests are independent, each passed with probability 0.8.</li>
-<li>A rejected draft ends the round; the target supplies the corrected token there and later drafts are discarded.</li>
-<li>If all five are accepted, the target supplies one bonus token from the next distribution.</li>
-<li>Accepted length includes the target's token, as in DSpark's Table 1 (<a href="https://arxiv.org/html/2607.05147v1#S4.SS2">DSpark, §4.2</a>).</li>
+<li>drafts that each pass in 80% of the cases, if the ones before them did</li>
+<li>the rule from above: a pass takes 9 milliseconds, plus 1 for every 60 tokens</li>
 </ul>
+<ol>
+<li>How many tokens does a round with five drafts give on average?</li>
+<li>How many tokens does the GPU write per second, without drafts and with five for each answer?</li>
+</ol>
 <p>Try it before reading on.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Part</th>
-<th scope="col">Working</th>
-<th scope="col">Tokens</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Part">Target's token</td>
-<td data-label="Working">1</td>
-<td data-label="Tokens">1</td>
-</tr>
-<tr>
-<td data-label="Part">Draft 1 accepted</td>
-<td data-label="Working">0.8</td>
-<td data-label="Tokens">0.8</td>
-</tr>
-<tr>
-<td data-label="Part">Draft 2 accepted</td>
-<td data-label="Working">0.8² = 0.64</td>
-<td data-label="Tokens">0.64</td>
-</tr>
-<tr>
-<td data-label="Part">Draft 3 accepted</td>
-<td data-label="Working">0.8³ = 0.512</td>
-<td data-label="Tokens">0.512</td>
-</tr>
-<tr>
-<td data-label="Part">Draft 4 accepted</td>
-<td data-label="Working">0.8⁴ = 0.4096</td>
-<td data-label="Tokens">0.4096</td>
-</tr>
-<tr>
-<td data-label="Part">Draft 5 accepted</td>
-<td data-label="Working">0.8⁵ = 0.32768</td>
-<td data-label="Tokens">0.32768</td>
-</tr>
-<tr>
-<td data-label="Part"><strong>One round</strong></td>
-<td data-label="Working">1 + 0.8 + 0.64 + 0.512 + 0.4096 + 0.32768</td>
-<td data-label="Tokens"><strong>3.68928</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Calculated under the independent-acceptance convention stated above; the target's token is included.</em></p>
-<p>Expected accepted drafts are 0.8 + 0.64 + 0.512 + 0.4096 + 0.32768 = 2.68928; with the target's token the total is 3.68928, about 3.7 (calculated). This is Leviathan et al.'s expected length with <em>α</em> = 0.8 and <em>γ</em> = 5: (1 − 0.8⁶) ÷ (1 − 0.8) = 3.68928 (<a href="https://arxiv.org/html/2211.17192v2#S3.SS1">§3.1</a>). It includes the target's token, as DSpark does (<a href="https://arxiv.org/html/2607.05147v1#S4.SS2">§4.2</a>). The outline's "about 3.7" therefore holds under this convention; excluding the target's token would give 2.68928.</p>
-<p>The 0.8 is stipulated, not measured. DSpark's positions are not independent: the Markov head makes position <em>k</em>'s distribution depend on <em>x</em>_(k−1), so acceptance differs by position, which is why there is a confidence head. And the scheduler may check fewer than five. DSpark's own seven-position results, bonus included, are 5.57 on mathematics, 5.12 on code and 3.49 on chat for Qwen3-4B (<a href="https://arxiv.org/html/2607.05147v1#S4.SS2">§4.2</a>); DeepInfer reports 3.29 accepted length for fixed-5 on Open-PerfectBlend (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md#L299-L317">Q&amp;A</a>). The number 3.7 establishes arithmetic and convention, not a measured DSpark speed.</p>
-<p><strong>A second check.</strong> One routed expert has 3 × 5,120 × 2,304 = 35,389,440 parameters. The three blocks hold 3 × 128 routed and 3 shared experts, so 387 × 35,389,440 = 13,695,713,280. Attention adds 3 × 126,617,408 = 379,852,224. The rest adds 149,797,026: gates 1,966,848, block norms 30,720, mHC 2,949,282, input projection and norm 78,648,320, final norm 5,120, Markov head 66,191,360 and confidence head 5,376, each worked out in <a href="#what-the-drafter-holds">the blueprint table</a>. The sum is 14,225,362,530, which matches <a href="ch16.html">chapter 16</a>'s shard-header count. The shared embedding and language-model head, 2 × 129,280 × 5,120 = 1,323,827,200, are borrowed and not counted; the gate total includes both 128-value biases per block (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L807-L809">code</a>).</p>
+<ol>
+<li>One token is certain. The five drafts are kept in 80%, 64%, 51%, 41% and 33% of the cases. Together that's 1 + 0.80 + 0.64 + 0.51 + 0.41 + 0.33 = 3.69 tokens.</li>
+<li>Without drafts, a pass has 60 tokens and takes 10 milliseconds. That makes 6,000 tokens per second. With five drafts, it has 360 tokens and takes 15 milliseconds, but gives 60 × 3.69 = 221 tokens. That's about 14,800 per second, 2.5 times as many.</li>
+</ol>
+<p><strong>A second check.</strong> On DeepSeek's test, a round gave 3.29 tokens with all five drafts checked. How often did each draft pass, if all places were equal? With 75%, the sum is 1 + 0.75 + 0.56 + 0.42 + 0.32 + 0.24 = 3.29. So it's about three in four.</p>
 </section>
 <section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
 <h2 id="what-isnt-public">What isn't public</h2>
 <ul>
-<li><strong>Why the three blocks use 128 routed experts and choose 3.</strong> The configuration gives those values. The report describes three Transformer blocks with a sliding attention window of 128, but gives no expert counts, and neither says why these counts were chosen (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">V4.1 report, §2.4.3</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json#L145-L155">config.json</a>). The paper's ablations vary depth and proposal length for dense Qwen3 and Gemma4 drafters, not the production mixture-of-experts drafter's expert counts (<a href="https://arxiv.org/html/2607.05147v1#S4.SS3.SSS2">DSpark, §4.3.2</a>). The single shared expert follows the backbone's code (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L888-L889">code</a>).</li>
-<li><strong>Any DSpark acceptance or speed measurement for V4.1-Flash or 1214.</strong> The V4.1 report publishes no accepted length, acceptance rate or throughput comparison for the drafter. The DSpark paper's offline tables use Qwen3 and Gemma4 targets, block 7 and five-layer dense drafters; its deployment figures are DSpark-5 on V4-Flash and V4-Pro previews against MTP-1 (<a href="https://arxiv.org/html/2607.05147v1#S4.SS1">DSpark, §4.1</a>, <a href="https://arxiv.org/html/2607.05147v1#S5.SS4">§5.4</a>). The 1214 reference generator does not run speculation (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/README.md#L4-L9">README</a>); DeepInfer supports it, but its dynamic-versus-fixed table is on Open-PerfectBlend (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md#L299-L317">Q&amp;A</a>).</li>
-<li><strong>The dedicated training run's data and hyperparameters.</strong> The report names the stage and the frozen backbone but gives no data, token count, optimiser, learning rate, batch size, step count or loss weights for V4.1. The paper's weights 0.1, 0.9 and 1.0, its decay and STS come from other targets; DeepSpec's Qwen3-14B configuration is an open recipe for a different target and architecture (<a href="https://github.com/deepseek-ai/DeepSpec/blob/005e03b81cec38b7da6399833d609ee89a2587f2/config/dspark/dspark_qwen3_14b.py#L11-L45">configuration</a>, <a href="https://arxiv.org/html/2607.05147v1#S3.SS3">DSpark, §3.3</a>).</li>
-<li><strong>The scheduler's cost table, calibration and production limits.</strong> The paper says SPS(<em>B</em>) is profiled once at engine initialisation and STS temperatures are fitted on held-out validation data, but gives no table, temperatures, validation set or capacity threshold (<a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS1">DSpark, §3.2.1</a>, <a href="https://arxiv.org/html/2607.05147v1#S3.SS2.SSS2">§3.2.2</a>). The 1214 configuration has no calibration fields and the reference code has no scheduler. DeepInfer exposes switches, a top-K kernel, and a confidence-head temperature defaulting to 1.0; it applies a sigmoid with that temperature (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/environ.py#L143-L153">environment</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/model_executor/models/mtp/dflash.py#L62-L84">confidence head</a>). It publishes no profiling data or fitted temperatures (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md#L20-L24">README</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deepinfer/model_executor/layers/tilelang_ops/schedule_mtp_varlen.py#L70-L115">kernel</a>).</li>
-<li><strong>How DSpark is kept aligned during post-training.</strong> V4.1 says DSpark trains alongside the backbone without gradients into it, letting it accelerate serving and RL/OPD rollouts (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">§2.4.3</a>). It does not say at which post-training stages this happens, how often DSpark updates, or how it is refreshed as the policy changes. The gradient's direction is reported; the schedule and data are not.</li>
+<li><strong>Why these sizes.</strong> The drafter has 128 experts per layer, with 3 active. DeepSeek doesn't say what else it tried.</li>
+<li><strong>How V4.1's drafter was trained.</strong> The paper gives formulas and standard weights. The data and the length of the training aren't given. The program <a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a> shows how DeepSeek trains drafters for smaller models from other makers.</li>
+<li><strong>How many drafts pass in daily use.</strong> The numbers come from one collection of prompts. They may be higher for programs and lower for chats.</li>
+<li><strong>The gain for V4.1's users.</strong> The 60 to 85% were measured with V4-Flash. DeepSeek hasn't compared V4.1 with a version that guesses only one token.</li>
+<li><strong>The newest drafter.</strong> DeepSeek's own service uses a slightly newer one, and says that the difference is small (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L320">deployment Q&amp;A</a>).</li>
 </ul>
 </section>
 <section class="chapter-sec sec-next" aria-labelledby="next">
 <h2 id="next">Next</h2>
-<p>Under the chapter's 80% assumption, one round of five drafts plus the target's token yields 3.69 tokens, and the blueprint makes that convention explicit. Whether DSpark delivers such gains for a given model is empirical, and benchmark tables are the next evidence to examine. <a href="ch29.html">Chapter 29</a> looks at what DeepSeek's reported scores show, how effort and scaffold change them, and what outside tests add.</p>
+<p>The model is built, trained and running. How good is it? <a href="ch29.html">Chapter 29</a> looks at how DeepSeek and others have measured it.</p>
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -488,64 +409,59 @@ five drafts, K = 5               E[tokens] = 3.68928      accepted drafts = 2.68
 </thead>
 <tbody>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.1, §2.4.3, §4.2.1</td>
-<td data-label="Used for">DSpark design, omitted MTP, training stages, model settings</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.4.3</td>
+<td data-label="Used for">The drafter and its training</td>
 <td data-label="Key"><code>deepseek2026v41</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2607.05147">DSpark paper</a>, §2.1 to §2.2, §3.1 to §3.3, §4.1 to §4.3, §5.1 to §5.4, Appendix A</td>
-<td data-label="Used for">Verification, drafter, heads, calibration, scheduler, training, experiments, deployment</td>
-<td data-label="Key"><code>cheng2026dspark</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §2.1, §4.2.1, §4.2.2</td>
-<td data-label="Used for">Inherited MTP design, depth and loss weight</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §2.1</td>
+<td data-label="Used for">V4's first drafter</td>
 <td data-label="Key"><code>deepseek2026v4</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a>, §2.2, §4.2, §5.4.3</td>
-<td data-label="Used for">Sequential MTP modules, depth, loss weight, acceptance</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a>, §5.4.3</td>
+<td data-label="Used for">V3's drafter, and how often its guesses passed</td>
 <td data-label="Key"><code>deepseek2024v3</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a>, <code>inference/model.py</code>, <code>inference/config.json</code>, <code>config.json</code>, <code>inference/README.md</code>, <code>tokenizer.json</code></td>
-<td data-label="Used for">Drafter code, settings, counts, reference generation, token ID</td>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
+<td data-label="Used for">The settings, and the path through the drafter</td>
 <td data-label="Key"><code>deepseek2026v41flash1214</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a>, <code>README.md</code>, <code>schedule_mtp_varlen.py</code></td>
-<td data-label="Used for">Variable-length switches, confidence-ranked top-K allocation</td>
-<td data-label="Key"><code>deepseek2026deepinfer</code></td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2607.05147">DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation</a>, §2.2, §3.1, §3.2.1, §3.2.2, §3.3, §4.2, §4.3.2, §5.2, §5.4</td>
+<td data-label="Used for">How DSpark works, how it's trained, and its results with V4</td>
+<td data-label="Key"><code>cheng2026dspark</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md">DeepInfer deployment Q&amp;A</a>, Speculative decoding</td>
-<td data-label="Used for">Scheduler in production; fixed-5 against dynamic verification</td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
+<td data-label="Used for">Measurements with V4.1</td>
 <td data-label="Key"><code>deepseek2026deployqa</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a>, <code>README.md</code>, <code>config/dspark/dspark_qwen3_14b.py</code>, <code>deepspec/modeling/dspark/</code>, <code>deepspec/eval/dspark/</code></td>
-<td data-label="Used for">Open training recipe: losses, weighting, teacher forcing, frozen embedding and head</td>
-<td data-label="Key"><code>deepseek2026deepspec</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2211.17192">Leviathan et al., 2023</a>, §2.3, §3.1, §3.2</td>
-<td data-label="Used for">Speculative sampling, expected tokens, acceptance rate</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2211.17192">Fast Inference from Transformers via Speculative Decoding</a>, §2.3</td>
+<td data-label="Used for">The rule for checking a draft</td>
 <td data-label="Key"><code>leviathan2022speculative</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2302.01318">Chen et al., 2023</a>, §4.2</td>
-<td data-label="Used for">Modified rejection sampling, 1 to K + 1 tokens</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2302.01318">Accelerating Large Language Model Decoding with Speculative Sampling</a>, §4.2</td>
+<td data-label="Used for">The proof that the answers don't change</td>
 <td data-label="Key"><code>chen2023speculative</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2404.19737">Gloeckle et al., 2024</a></td>
-<td data-label="Used for">Multi-token prediction background</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2404.19737">Better &amp; Faster Large Language Models via Multi-token Prediction</a>, §1</td>
+<td data-label="Used for">Why learning to look ahead helps the main network</td>
 <td data-label="Key"><code>gloeckle2024mtp</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2602.06036">DFlash</a></td>
-<td data-label="Used for">Parallel block-diffusion drafter that DSpark modifies</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2602.06036">DFlash: Block Diffusion for Flash Speculative Decoding</a></td>
+<td data-label="Used for">Guessing all places in one pass</td>
 <td data-label="Key"><code>chen2026dflash</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms</a></td>
+<td data-label="Used for">A public program for training drafters</td>
+<td data-label="Key"><code>deepseek2026deepspec</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -557,7 +473,7 @@ five drafts, K = 5               E[tokens] = 3.68928      accepted drafts = 2.68
   <a class="pager-next" href="ch29.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 29 · Measuring the model</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

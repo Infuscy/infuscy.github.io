@@ -1,6 +1,6 @@
 # 14. Engram: facts in a lookup table
 
-*Part III, The rest of the network. First draft, 17 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part III, The rest of the network. First draft, 17 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 Before layers 1 and 14, DeepSeek-V4.1-Flash-1214 looks things up. **Engram** reads the last few tokens, turns them into row numbers in a large table, and adds what it finds to the four copies of the residual stream, each copy through a **gate** of its own. The two tables, one for each of those layers, hold 196.6 billion parameters, a quarter of the model's, yet each token reads only 48 of their rows. This chapter explains how tokens become row numbers and how the gate decides how much of each lookup to use. It covers what V4.1 changed from the design DeepSeek published, and why rows whose numbers are known before the model runs can wait in slower memory.
 
@@ -52,7 +52,7 @@ The 24 rows hold 256 numbers each, stored in FP8 with one scale for every 32 num
 
 The gate compares each copy with its key. Both are scaled to a root mean square of 1, multiplied number by number and by a learned weight, and summed. The sum is divided by √5,120, about 71.6, its square root is taken with the sign kept, and a sigmoid turns it into a gate between 0 and 1 ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L356-L362)). Each copy then receives the shared value times its own gate. Image positions get a gate of 0, so images pass through Engram unchanged ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L363-L365)).
 
-This is the paper's context-aware gating. The copy has passed through the layers below and carries context, and the key carries what the table says about the run. Where the two agree, the gate opens, and where they contradict each other, it closes, which holds back lookups that a collision or an ambiguous run has made wrong ([§2.3](https://arxiv.org/html/2601.07372v2#S2.SS3)). A sum of 0, a copy unrelated to its key, gives a gate of 0.50025 (calculated): the code clamps the square-root input to 10⁻⁶ before taking its root. The paper's formula for the gate has no square root, but its reference code takes one ([Engram code](https://github.com/deepseek-ai/Engram/blob/fb7f84a21f91223715394a33a1dc24bbfb7f788e/engram_demo_v1.py#L366-L378)), and a comment in 1214's code says it does so to match the training kernel.
+This is the paper's context-aware gating. The copy has passed through the layers below and carries context, and the key carries what the table says about the run. Where the two agree, the gate opens, and where they contradict each other, it closes, which holds back lookups that a collision or an ambiguous run has made wrong ([§2.3](https://arxiv.org/html/2601.07372v2#S2.SS3)). A sum of 0, a copy unrelated to its key, gives a gate of about 0.5 (calculated). The paper's formula for the gate has no square root, but its reference code takes one ([Engram code](https://github.com/deepseek-ai/Engram/blob/fb7f84a21f91223715394a33a1dc24bbfb7f788e/engram_demo_v1.py#L366-L378)), and a comment in 1214's code says it does so to match the training kernel.
 
 ### Where Engram sits
 
@@ -154,7 +154,7 @@ p[n, j] are the 48 smallest primes above 16,000,000, handed out in order.
 | **Both tables** | | **196,613,849,600** | |
 | **Engram in all** | | **196,928,504,320** | |
 
-*Calculated from the shard headers, where the parts are `embed.weight`, `wkv.weight`, `q_weight` and `k_weight` under `layers.1.engram` and `layers.14.engram`, with `embed.scale` and `wkv.scale` beside them. The tables and their scales take 202.8 GB, which is 188.8 GiB, and occupy almost all of the last two of the 48 files ([index](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model.safetensors.index.json)).*
+*Calculated from the shard headers, where the parts are `embed.weight`, `wkv.weight`, `q_weight` and `k_weight` under `layers.1.engram` and `layers.14.engram`, with `embed.scale` and `wkv.scale` beside them. The tables and their scales take 202.8 GB, which is 188.8 GiB, and take up nearly all of the last two of the 48 files ([index](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model.safetensors.index.json)).*
 
 ### Changed since the paper
 

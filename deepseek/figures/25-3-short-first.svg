@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320.0" width="760" height="320.0" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 25.3. The first batches are full of quick tasks</title>
+<desc id="d">A line chart of a simulation. The horizontal axis counts 40 batches in the order in which they fill up, and the vertical axis shows the average length of the tasks in a batch, in minutes. A dashed line marks the average of all tasks, 29 minutes. The blue line starts far below it: the first batch holds tasks of 5 minutes on average. It rises quickly at first and then more slowly. The tenth batch is at 23 minutes, and after 40 batches the line comes close to the dashed one.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="320.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Average length of the tasks in each batch</text>
+<text x="16" y="45" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">2,000 attempts always in progress, 500 in each batch</text>
+<line x1="62.00" y1="272.00" x2="622.00" y2="272.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="54" y="276" font-size="12" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="62.00" y1="208.67" x2="622.00" y2="208.67" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="212.667" font-size="12" font-weight="400" fill="#666666" text-anchor="end">10</text>
+<line x1="62.00" y1="145.33" x2="622.00" y2="145.33" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="149.333" font-size="12" font-weight="400" fill="#666666" text-anchor="end">20</text>
+<line x1="62.00" y1="82.00" x2="622.00" y2="82.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="86" font-size="12" font-weight="400" fill="#666666" text-anchor="end">30</text>
+<text x="62" y="74" font-size="12" font-weight="400" fill="#666666" text-anchor="end">minutes</text>
+<line x1="62.00" y1="89.51" x2="622.00" y2="89.51" stroke="#191919" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="630" y="87.5118" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">all tasks: 29</text>
+<polyline points="62.00,239.90 76.36,209.65 90.72,188.24 105.08,172.61 119.44,160.65 133.79,150.23 148.15,142.80 162.51,135.97 176.87,132.58 191.23,127.07 205.59,122.78 219.95,119.82 234.31,116.61 248.67,113.48 263.03,112.59 277.38,110.13 291.74,108.31 306.10,108.58 320.46,105.49 334.82,104.07 349.18,105.50 363.54,102.97 377.90,101.31 392.26,100.71 406.62,98.50 420.97,99.54 435.33,98.72 449.69,96.69 464.05,99.41 478.41,95.80 492.77,96.62 507.13,95.95 521.49,95.34 535.85,94.95 550.21,94.57 564.56,96.01 578.92,96.42 593.28,93.19 607.64,95.33 622.00,94.72" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="62.0" cy="239.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="72" y="243.897" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">first batch: 5</text>
+<circle cx="191.2" cy="127.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="195.231" y="151.074" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">tenth batch: 23</text>
+<text x="62" y="289" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<text x="191.231" y="289" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">10</text>
+<text x="334.821" y="289" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">20</text>
+<text x="478.41" y="289" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">30</text>
+<text x="622" y="289" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">40</text>
+<text x="342" y="307" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">Batch, in the order they fill up</text>
+</svg>

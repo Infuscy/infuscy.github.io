@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360.0" width="760" height="360.0" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 26.3. Tokens that share one loading of an expert's parameters</title>
+<desc id="d">A chart with two rising lines on scales that multiply. The horizontal axis is the number of GPUs in a group, from 1 to 128, and the vertical axis the number of tokens that each expert gets in one step, from 1 to 100,000. A dashed line at 150 tokens marks where the calculation takes as long as loading the expert from memory. The orange line for reading starts at 512 tokens with a single GPU, far above the dashed line. The part from 2 to 8 GPUs, which DeepSeek uses, is drawn thick. The blue line for writing starts at 4 tokens, far below. It crosses the dashed line at about 35 GPUs, and the part that DeepSeek uses, from 64 to 128 GPUs, lies above it, at 275 to 550 tokens.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="360.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Tokens for each expert in one step</text>
+<text x="16" y="45" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">the more there are, the better the time for loading an expert is used</text>
+<line x1="74.00" y1="310.00" x2="594.00" y2="310.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="66" y="314" font-size="12" font-weight="400" fill="#666666" text-anchor="end">1</text>
+<line x1="74.00" y1="262.80" x2="594.00" y2="262.80" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="266.8" font-size="12" font-weight="400" fill="#666666" text-anchor="end">10</text>
+<line x1="74.00" y1="215.60" x2="594.00" y2="215.60" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="219.6" font-size="12" font-weight="400" fill="#666666" text-anchor="end">100</text>
+<line x1="74.00" y1="168.40" x2="594.00" y2="168.40" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="172.4" font-size="12" font-weight="400" fill="#666666" text-anchor="end">1,000</text>
+<line x1="74.00" y1="121.20" x2="594.00" y2="121.20" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="125.2" font-size="12" font-weight="400" fill="#666666" text-anchor="end">10,000</text>
+<line x1="74.00" y1="74.00" x2="594.00" y2="74.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="66" y="78" font-size="12" font-weight="400" fill="#666666" text-anchor="end">100,000</text>
+<text x="74" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">1</text>
+<text x="148.286" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">2</text>
+<text x="222.571" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">4</text>
+<text x="296.857" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">8</text>
+<text x="371.143" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">16</text>
+<text x="445.429" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">32</text>
+<text x="519.714" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">64</text>
+<text x="594" y="328" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">128</text>
+<text x="334" y="347" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">GPUs in the group</text>
+<line x1="74.00" y1="207.37" x2="594.00" y2="207.37" stroke="#191919" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="602" y="211.369" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">150: calculation</text>
+<text x="602" y="227.369" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">takes as long</text>
+<text x="602" y="243.369" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">as loading</text>
+<line x1="74.00" y1="182.12" x2="594.00" y2="82.66" stroke="#f47230" stroke-width="1.6"/>
+<line x1="148.29" y1="167.91" x2="296.86" y2="139.50" stroke="#f47230" stroke-width="6"/>
+<circle cx="148.29" cy="167.91" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="296.86" cy="139.50" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="74.00" y1="280.13" x2="594.00" y2="180.67" stroke="#257de0" stroke-width="1.6"/>
+<line x1="519.71" y1="194.88" x2="594.00" y2="180.67" stroke="#257de0" stroke-width="6"/>
+<circle cx="519.71" cy="194.88" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="594.00" cy="180.67" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="306.857" y="157.497" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Reading: 2 to 8 GPUs</text>
+<text x="590" y="238.67" font-size="12.5" font-weight="600" fill="#191919" text-anchor="end">Writing: 64 to 128 GPUs</text>
+</svg>

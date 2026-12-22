@@ -44,7 +44,7 @@
 <h1>Fewer entries: compressed sparse attention</h1>
 <p class="chapter-facts">3 figures · 22 min read</p>
 </header>
-<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede"><a href="ch07.html">Chapter 7</a> made each entry small. This chapter makes entries fewer, and lets each new token read only a few hundred of them. It follows DeepSeek from sparse attention built into training from the start (NSA), through a small scorer that picks which tokens to read (V3.2), to V4, which merges neighbouring tokens into one entry before anything is stored. It ends with DeepSeek-V4.1-Flash-1214, where a new token reads at most 640 entries in each layer, whether its session holds a thousand tokens or a million.</p>
 <p><strong>New to this?</strong> Read from the top. The chapter uses entries, heads and RoPE from <a href="ch07.html">chapter 7</a> and <a href="ch04.html">chapter 4</a>, and recalls each one where it's first needed.</p>
 <p><strong>Already know DSA and V4's compressed attention?</strong> Start at <a href="#the-blueprint-page">the blueprint page</a>. It lists what V4.1 simplified, and a position setting that V4.1's code applies more widely than its own comment explains.</p>
@@ -671,7 +671,7 @@ view  = window entries of tokens t − 127 to t, and ê_j for every j in S_t
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -751,7 +751,7 @@ view  = window entries of tokens t − 127 to t, and ê_j for every j in S_t
   <a class="pager-next" href="ch09.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 9 · Reading with half the network: the Causal Encoder-Decoder</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

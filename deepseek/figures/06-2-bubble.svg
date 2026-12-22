@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 366" width="760" height="366" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 6.2. A pipeline of four GPUs, with a batch in one piece and in eight</title>
+<desc id="d">Two timelines with a row for each of four GPUs. Above, the batch goes through in one piece. GPU 1 works forwards, then GPU 2, 3 and 4, and the backward pass returns from GPU 4 to GPU 1, taking twice as long on each. Every GPU works a quarter of the time and waits for the rest. Below, the same batch is cut into 8 pieces that follow each other. The GPUs overlap, and wait only while the first pieces fill the pipeline, between the two directions and while the last pieces leave. Every GPU works 73% of the time, and the batch is done in about a third of the time.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="366.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Four GPUs, each with a quarter of the layers</text>
+<rect x="392.00" y="15.00" width="12.00" height="12.00" fill="#257de0" rx="2"/>
+<text x="410" y="26" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">forwards</text>
+<rect x="498.00" y="15.00" width="12.00" height="12.00" fill="#f47230" rx="2"/>
+<text x="516" y="26" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">backwards</text>
+<rect x="604.00" y="15.00" width="12.00" height="12.00" fill="url(#idle)" rx="2" stroke="#c2c2c2" stroke-width="1"/>
+<text x="622" y="26" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">waiting</text>
+<text x="16" y="62" font-size="13" font-weight="600" fill="#191919" text-anchor="start">The batch in one piece: every GPU works a quarter of the time</text>
+<text x="16" y="93" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">GPU 1</text>
+<rect x="86.00" y="78.00" width="600.00" height="21.00" fill="url(#idle)"/>
+<rect x="86.00" y="78.00" width="50.00" height="21.00" fill="#257de0"/>
+<rect x="586.00" y="78.00" width="100.00" height="21.00" fill="#f47230"/>
+<text x="16" y="119" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">GPU 2</text>
+<rect x="86.00" y="104.00" width="600.00" height="21.00" fill="url(#idle)"/>
+<rect x="136.00" y="104.00" width="50.00" height="21.00" fill="#257de0"/>
+<rect x="486.00" y="104.00" width="100.00" height="21.00" fill="#f47230"/>
+<text x="16" y="145" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">GPU 3</text>
+<rect x="86.00" y="130.00" width="600.00" height="21.00" fill="url(#idle)"/>
+<rect x="186.00" y="130.00" width="50.00" height="21.00" fill="#257de0"/>
+<rect x="386.00" y="130.00" width="100.00" height="21.00" fill="#f47230"/>
+<text x="16" y="171" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">GPU 4</text>
+<rect x="86.00" y="156.00" width="600.00" height="21.00" fill="url(#idle)"/>
+<rect x="236.00" y="156.00" width="50.00" height="21.00" fill="#257de0"/>
+<rect x="286.00" y="156.00" width="100.00" height="21.00" fill="#f47230"/>
+<text x="16" y="214" font-size="13" font-weight="600" fill="#191919" text-anchor="start">The same batch in 8 pieces: every GPU works 73% of the time</text>
+<text x="16" y="245" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">GPU 1</text>
+<rect x="86.00" y="230.00" width="206.25" height="21.00" fill="url(#idle)"/>
+<rect x="86.00" y="230.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="192.25" y="230.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="92.25" y="230.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="204.75" y="230.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="98.50" y="230.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="217.25" y="230.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="104.75" y="230.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="229.75" y="230.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="111.00" y="230.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="242.25" y="230.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="117.25" y="230.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="254.75" y="230.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="123.50" y="230.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="267.25" y="230.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="129.75" y="230.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="279.75" y="230.00" width="11.70" height="21.00" fill="#f47230"/>
+<text x="16" y="271" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">GPU 2</text>
+<rect x="86.00" y="256.00" width="206.25" height="21.00" fill="url(#idle)"/>
+<rect x="92.25" y="256.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="179.75" y="256.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="98.50" y="256.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="192.25" y="256.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="104.75" y="256.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="204.75" y="256.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="111.00" y="256.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="217.25" y="256.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="117.25" y="256.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="229.75" y="256.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="123.50" y="256.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="242.25" y="256.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="129.75" y="256.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="254.75" y="256.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="136.00" y="256.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="267.25" y="256.00" width="11.70" height="21.00" fill="#f47230"/>
+<text x="16" y="297" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">GPU 3</text>
+<rect x="86.00" y="282.00" width="206.25" height="21.00" fill="url(#idle)"/>
+<rect x="98.50" y="282.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="167.25" y="282.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="104.75" y="282.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="179.75" y="282.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="111.00" y="282.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="192.25" y="282.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="117.25" y="282.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="204.75" y="282.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="123.50" y="282.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="217.25" y="282.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="129.75" y="282.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="229.75" y="282.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="136.00" y="282.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="242.25" y="282.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="142.25" y="282.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="254.75" y="282.00" width="11.70" height="21.00" fill="#f47230"/>
+<text x="16" y="323" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">GPU 4</text>
+<rect x="86.00" y="308.00" width="206.25" height="21.00" fill="url(#idle)"/>
+<rect x="104.75" y="308.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="154.75" y="308.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="111.00" y="308.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="167.25" y="308.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="117.25" y="308.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="179.75" y="308.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="123.50" y="308.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="192.25" y="308.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="129.75" y="308.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="204.75" y="308.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="136.00" y="308.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="217.25" y="308.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="142.25" y="308.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="229.75" y="308.00" width="11.70" height="21.00" fill="#f47230"/>
+<rect x="148.50" y="308.00" width="5.45" height="21.00" fill="#257de0"/>
+<rect x="242.25" y="308.00" width="11.70" height="21.00" fill="#f47230"/>
+<text x="308.25" y="276" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">done in about a third of the time</text>
+<line x1="86.00" y1="350.00" x2="686.00" y2="350.00" stroke="#c2c2c2" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="702" y="354" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">time</text>
+</svg>

@@ -1,200 +1,338 @@
 # Appendix D. Symbols and glossary
 
-*A reference to the notation and terms used in this book. First draft, 20 December 2026.*
+*Appendix. First draft, 22 December 2026. [The outline](../outline.md) lists all chapters and appendices.*
 
-Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and gives short definitions of the technical terms. Each row names the chapter or chapters where the notation is used. Symbols are local to a chapter unless a row says otherwise; page-wide notation is deliberately not imposed where two subjects would collide. For example, *b* is an effort level in reinforcement learning, a token's position within a block in sparse indexing, and a gate bias in a mixture of experts. The chapter says which one is meant.
+This appendix has two lists for looking things up. The first explains the letters in the formulas, and the second the words that the book uses in a special sense. Both link to the chapter where the full explanation is.
 
-## Symbols
+## Signs with one meaning
 
-### Shapes, positions and data
+These mean the same in every chapter.
 
-| Symbol | Meaning | Used in |
+| Sign | What it stands for |
+|---|---|
+| `·` | The dot product of two vectors, or a vector times a matrix. Between two plain numbers it multiplies |
+| `⊙`, `*` | Two lists multiplied number by number |
+| `Σ` | The sum of what follows |
+| `√`, `sqrt` | The square root |
+| `‖X‖` | The length of a vector or a matrix: the root of the sum of its squares |
+| `⌈x⌉`, `ceil(x)` | x rounded up to a whole number |
+| `e^x`, `exp(x)` | The number e, about 2.718, to the power of x |
+| `ln`, `log₂` | Logarithms: the power of e, or of 2, that gives the number |
+| `max`, `min` | The largest and the smallest |
+| `sign(x)` | 1 for a positive number, −1 for a negative one |
+| `clip(x, a, b)` | x, but at least a and at most b |
+| `softmax` | Turns a list of scores into shares that add up to 1 ([chapter 3](../chapters/03-predicting-the-next-token.md#from-a-vector-to-a-guess)) |
+| `sigmoid(x)` | Squeezes any number into the range from 0 to 1 |
+| `SiLU(x)` | The smoother bend: x times `sigmoid(x)` ([chapter 4](../chapters/04-the-transformer.md#working-on-each-token-alone)) |
+| `mod`, `xor` | The remainder of a division, and a comparison of two numbers bit by bit |
+| `x_t`, `x[t]` | One item of a list, here number t |
+
+K and M need some care. For the length of a text, 64K means 65,536 tokens and 1M means 1,048,576, which are powers of two. Everywhere else, M means a million. B is a billion, and T a trillion, 10¹².
+
+## Letters, chapter by chapter
+
+A letter belongs to its chapter. The same one can stand for something else in another, because each chapter stays close to the reports and the papers that it explains. The first six chapters explain their few letters on the spot.
+
+| Chapter | Symbol | What it stands for |
 |---|---|---|
-| *t* | Position of the token currently being processed, or its index in a sequence | 7, 8, 9, 10, 13, 14 |
-| *N* | Number of tokens in the input sequence; in chapter 31, number of GPUs | 9, 15, 26, 31 |
-| *x*, *x_t* | The vector of numbers representing a token or patch; its width is given by the context | 7, 8, 9, 12, 13, 14, 15 |
-| *d* | Width of a vector: 5,120 for a residual copy in chapter 13; 2,304 for an expert in chapter 19, where *h* is 5,120 | 13, 19 |
-| *L* | Number of layers; 40 in the backbone | 9, 27 |
-| *L*/2 | Number of decoder layers: half the layers, 20 when *L* = 40 | 9, 27 |
-| *n*_win, *W* | Width of the short sliding window; 128 tokens | 8, 9, 27 |
-| *n*_h, *n*_w | Number of image tokens down and across after downsampling | 15 |
-| *h*, *w* | Number of 14-pixel patches down and across an image | 15 |
-| *T* | Number of training tokens, or number of sampled tokens in a trajectory, according to context | 17, 21, 24, 28 |
-| *B* | Training batch in tokens per optimiser step; a set of training effort levels; a verification batch in chapter 28; or bytes in chapter 31. The context distinguishes them | 21, 24, 28, 31 |
-| *θ* | Model parameters, or the policy they define | 18, 24 |
-| *G* | Group size: answers sampled for one prompt in GRPO | 23, 24, 25 |
-| *M*_b | Number of responses sampled for one prompt at effort level *b* | 24 |
-
-### Attention, compression and the cache
-
-| Symbol | Meaning | Used in |
-|---|---|---|
-| *q*, *k*, *v* | Query, key and value vectors in attention | 4, 7, 8 |
-| *q_h* | Query vector of head *h*; *e_j* is the stored entry at position *j* | 7 |
-| *u* | The compressed query vector before expansion to heads | 7 |
-| *e_t* | The 512-number entry a layer stores for token *t* | 7, 8 |
-| *s_hj* | Attention score of head *h* against entry *j* | 7, 8 |
-| *a_hj* | Softmax weight that head *h* gives entry *j* | 7, 8 |
-| sink_h | Per-head attention sink score included in the softmax denominator | 7, 8 |
-| rot(*t*, *v*) | Rotate the designated position pairs of vector *v* by the angles for position *t* | 7, 8 |
-| *m* | Compression ratio: tokens per stored entry. Encoder long-range layers use 2, decoder layers 1 | 8, 9, 10, 27 |
-| *c_t*, *z_t* | Content and gate vectors made from a token for a compressed entry | 8 |
-| *j*, *b* | Index of a stored entry, or index of a block in a candidate pool; *b* here is not bias | 8, 10 |
-| *k_j* | The 128-number index key stored beside entry *j* | 8, 10 |
-| *I_l,j* | Index score that layer *l* gives entry or block *j* | 8, 10 |
-| *w_h* | Scalar weight the indexer gives head *h* | 8, 10 |
-| *S_l,t* | The set of 512 entries layer *l* selects for token *t* | 8, 10 |
-| *pool_t* | The candidate pool of 2,048 blocks available to token *t* in a Reindex layer | 10 |
-| *b*, *s_b* | Block index *b* covers positions 8*b* to 8*b*+7; *s_b* is the highest layer-20 index score in it | 10 |
-| *m* (in *m*-HC) | Number of residual copies; 4. Not the compression ratio in the same sentence | 13 |
-| *X*, *X[l]* | The four residual copies, or a single stored entry according to context | 13 |
-| *a*, *c* | Input-mixing weights and output weights of a sublayer | 13 |
-| *B*, *z* | The 4 × 4 residual mixing matrix and the 24 raw coefficients from which *a*, *c*, *B* are made | 13 |
-| *K* | Number of draft tokens in one DSpark proposal; 5 in V4.1 | 28 |
-| *p_k^d*, *p_k^t* | Draft and target distributions at draft position *k* | 28 |
-| *U_k*, *B_k* | Base logits at draft position *k*; Markov bias added to them | 28 |
-| *W*₁, *W*₂ | Markov-head embedding table and projection (distinct from the expert matrices) | 28 |
-| *c_k* | Predicted confidence at draft position *k* | 28 |
-| *a_j* | Prefix survival probability through draft position *j* | 28 |
-| *ℓ_r* | Number of draft positions verified for request *r* | 28 |
-| *τ_r* | Expected accepted tokens for request *r* | 28 |
-| *R* | Number of requests in a verification batch | 28 |
-| SPS(*B*), Θ | Engine steps per second for verification batch *B*, and expected token throughput | 28 |
-
-### Experts, Engram and the token path
-
-| Symbol | Meaning | Used in |
-|---|---|---|
-| *z_i* | Gate logit for routed expert *i* | 12 |
-| *s_i* | Gate score, √(ln(1 + e^*z_i*)) in V4.1 | 12 |
-| *b_i* | Learned or updated correction bias for expert *i* | 12 |
-| *S* | The six routed experts chosen for a token | 12 |
-| *g_i* | Routing weight of chosen expert *i*, scaled so the weights sum to 1.5 | 12 |
-| *E_i*(*x*) | Output of expert *i* on token vector *x* | 12 |
-| *W*_1, *W*_3, *W*_2 | Gate, linear and down projections of an expert | 12 |
-| *X* (expert count) | Parameters in one expert; three matrices of 5,120 × 2,304 | 16 |
-| *x*[*t*] | Engram's compressed group for token *t*, one of 99,092 | 14 |
-| *g*[*k*] | Token group at offset *k* in an n-gram; padding group beyond an edge | 14 |
-| *m*[*n*] | Hash of the *n*-gram, for orders 2, 3 and 4 | 14 |
-| *r*[*n*, *j*] | Row index chosen by order *n*, head *j* | 14 |
-| *p*[*n*, *j*], start[*n*, *j*] | Prime number of rows for a hash head, and its starting row in the table | 14 |
-| *e* | Concatenation of the 24 looked-up rows, with scales applied | 14 |
-| *h*[*c*], *s*[*c*], *a*[*c*] | Residual copy *c* before the lookup, its Engram gate score, and the resulting gate | 14 |
-| *V* | Vocabulary, or the set of token IDs a distribution covers; *v* is one token in it | 24 |
-
-### Learning, optimisation and rewards
-
-| Symbol | Meaning | Used in |
-|---|---|---|
-| *η* | Learning rate: scale factor on an optimiser step | 18, 21 |
-| *M*, *G*, *X*, *U* | Momentum buffer, gradient matrix, Muon's Nesterov-normalised update, and the Sinkhorn update before balancing | 18 |
-| *m*, *v*, *g*, *w* | In AdamW's lower-case notation: first moment, second moment, gradient and weight of one element | 18 |
-| *σ* | Singular value of a matrix, or sigmoid function; the context distinguishes them | 13, 18 |
-| *w* | Weight-decay coefficient, or a scalar weight on a teacher or loss term according to context | 18, 24 |
-| *r* | Reward of a response; *r*^len is its length-penalty term | 23, 24 |
-| *b* | Requested effort level, an integer from 1 to 100 | 24 |
-| B | The finite set of effort levels used during training | 24 |
-| *b*_min | Lowest effort level in B | 24 |
-| Δ*b*̄ | Average gap between training effort levels | 24 |
-| *k*(*b*) | Effort-dependent coefficient of the length penalty | 24 |
-| *k*₀ | Value of *k*(*b*) at *b*_min | 24 |
-| *τ*, *λ* | Decay scale of the effort penalty, and the multiplier setting it from Δ*b*̄ | 24 |
-| ℓ, ℓ_*b,j* | Number of reasoning tokens in a response | 24 |
-| L_norm | Reference reasoning length in the penalty | 24 |
-| Cmax | Cap on the length deduction | 24 |
-| πθ, πE | The student policy and a teacher policy | 23, 24 |
-| D_KL(πθ ∥ πE) | Reverse Kullback-Leibler divergence, with the student first: Σᵥ πθ(*v*) log(πθ(*v*) ÷ πE(*v*)) at a prefix | 24 |
-| *A*_i | Advantage of response *i* within its group or batch | 23, 24 |
-| *ρ*_i(θ) | Importance ratio between the new and old policy in a policy-gradient step | 23 |
-
-### Systems, bandwidth and time
-
-| Symbol | Meaning | Used in |
-|---|---|---|
-| *C* | Arithmetic operations performed for a token, or compute throughput of a device; units are stated locally | 19, 20 |
-| *ρ* | Bytes of raw input per token (for example image bytes per text token) | 20 |
-| B_IO, B_GPU | Bandwidth of the file system or input path and of the GPU | 20 |
-| *P* | Number of parameters in a model, or a projection matrix according to context | 15, 20, 21, 31 |
-| *F* | Delivered FLOP/s per GPU in the cost-plan formula | 31 |
-| *u* | Fraction of peak compute sustained in the cost-plan formula | 31 |
-| *P*(V4), *P*(V4.1) | Persistent cache footprint of a model version, in bytes | 27 |
-| *α* | Share of V4's persistent cache that is short-window KV, about one half in the report | 27 |
-| MFU | Model FLOPs utilisation: useful model arithmetic as a share of peak hardware arithmetic | 20 |
-| PP, EP, CP, TP, DP | Pipeline, expert, context, tensor and data parallelism sizes | 6, 20 |
-| TFLOP/s | Trillions of floating-point operations per second; a throughput, not a capacity | 5, 19, 20 |
+| [7](../chapters/07-smaller-entries.md#order-of-steps) | `x` | A token's vector, 5,120 numbers |
+|  | `u` | The same, shortened to 1,280 numbers for the queries |
+|  | `q_h` | The query of head h |
+|  | `e_t`, `e_j` | The stored entry of token t, or of token j |
+|  | `rot(t, …)` | Turns the numbers that carry position by the angles of token t |
+|  | `s_hj`, `a_hj` | The score that head h gives to entry j, and its weight after the softmax |
+|  | `sink_h` | The sink of head h |
+|  | `o_h` | What head h collects |
+|  | `p_g` | The shortened results of the heads in group g |
+|  | `y` | The result of attention |
+|  | `Wq_a`, `Wq_b`, `Wkv`, `Wo_a`, `Wo_b` | The matrices for the queries, the entry and the results |
+| [8](../chapters/08-fewer-entries.md#order-of-steps) | `c_t`, `z_t` | What token t brings to a merged entry, and how much it counts there |
+|  | `e_j`, `ê_j` | Merged entry j, before and after rounding |
+|  | `k_j` | Its index key |
+|  | `round4` | Rounds to FP4 |
+|  | `q_h`, `w_h` | The index query of head h, and the weight of that head |
+|  | `I_j` | The total score of entry j |
+|  | `S_t` | The 512 entries chosen for token t |
+|  | `view` | All entries that token t reads |
+|  | `Wc`, `Wg`, `Wk`, `WqI`, `Ww` | The matrices for these steps |
+| [9](../chapters/09-reading-with-half-the-network.md#order-of-steps) | `h_t` | Layer 19's output for token t |
+|  | `mix` | Adds up the four copies |
+|  | `c_t` | Layer 20's entry for token t |
+|  | `N` | Tokens in the prompt |
+|  | `s` | Where the replay starts |
+|  | `window(i)` | The window of token i |
+| [10](../chapters/10-fewer-layers-that-store.md#order-of-steps) | `b`, `s_b` | A block of 8 entries, and its score |
+|  | `pool_t` | The candidate pool of token t |
+|  | `I20_j`, `I_l,j` | The score that layer 20, or layer l, gives to entry j |
+|  | `k20_j` | Layer 20's index key for entry j |
+|  | `S_l,t` | The 512 entries that layer l chooses for token t |
+| [11](../chapters/11-fewer-bits.md#order-of-steps) | `g` | A group of numbers that share a scale |
+|  | `a` | The largest of them, without its sign |
+|  | `s`, `c` | The scale, and the code stored for a number |
+|  | `x'` | The number read back |
+| [12](../chapters/12-experts.md#order-of-steps) | `w_i`, `z_i` | Row i of the gate, and its sum for a token |
+|  | `s_i`, `b_i` | The score of expert i, and its bias |
+|  | `S` | The 6 experts chosen |
+|  | `g_i` | The weight of chosen expert i |
+|  | `E_i`, `E_shared` | Expert i, and the shared expert |
+|  | `W1`, `W2`, `W3` | The three matrices of an expert |
+| [13](../chapters/13-the-residual-stream.md#order-of-steps) | `X`, `X'` | The four copies before and after a sublayer |
+|  | `v` | All four, laid end to end |
+|  | `z` | 24 raw numbers made from them |
+|  | `W`, `f1`, `f2`, `f3`, `s` | Learned weights |
+|  | `a`, `a_prev` | The input weights for the next sublayer, and those from the one before |
+|  | `c` | The output weights |
+|  | `M`, `B` | The mixing table, raw and balanced |
+|  | `u`, `y` | What the sublayer reads and what it gives |
+|  | `F` | The sublayer itself |
+| [14](../chapters/14-engram.md#order-of-steps) | `x[t]` | The group of tokens with the same plain text that token t belongs to |
+|  | `g[k]` | The group of the token k places back |
+|  | `M0` | The first of four fixed multipliers for hashing |
+|  | `m[n]` | The hash of the last n tokens |
+|  | `p[n, j]`, `start[n, j]` | For run length n and hash head j: the prime number of rows, and the first row |
+|  | `r[n, j]` | The row to read |
+|  | `e` | The 24 rows, end to end |
+|  | `k0..k3`, `v` | Four keys and one value made from them |
+|  | `h[c]`, `h'[c]` | Copy c before and after |
+|  | `s[c]`, `a[c]` | The score and the gate of copy c |
+|  | `R` | RMSNorm |
+| [15](../chapters/15-images.md#order-of-steps) | `H`, `W` | Height and width of the picture in pixels |
+|  | `h`, `w` | Patches down and across |
+|  | `n_h`, `n_w` | Image tokens down and across |
+|  | `x[i]`, `z[i]` | The pixels of patch i, and its vector |
+|  | `P`, `p` | The matrix and the bias that turn one into the other |
+|  | `u[j]`, `t[j]` | The nine patches of block j end to end, and the image token made from them |
+|  | `A`, `a`, `B`, `b` | Matrices and biases of the projector |
+|  | `angle[k]` | How far pair k of a head's numbers is turned |
+| [16](../chapters/16-the-whole-model.md#order-of-steps) | `X` | Parameters of one expert |
+|  | `A` | Parameters of attention in a layer |
+|  | `P` | Parameters of the whole model |
+|  | `T` | Parameters in Engram's tables |
+|  | `work(n)` | Arithmetic for a token after n others, weighted by format |
+|  | `M`, `R`, `S(n)` | Its parts: matrices, entries read and entries scored |
+| [17](../chapters/17-data.md#order-of-steps) | `s` | How alike two documents are, from 0 to 1 |
+| [18](../chapters/18-optimisers.md#order-of-steps) | `W`, `G` | A matrix of weights, and its gradient |
+|  | `M` | The momentum |
+|  | `X`, `U` | The update on its way to the weights |
+|  | `η` | The learning rate |
+|  | `σ` | A singular value of the update |
+|  | `n`, `m` | The sides of the matrix |
+|  | `w`, `g`, `m`, `v` | For AdamW: a weight, its gradient and the two averages |
+|  | `s` | 5 for Engram's tables, otherwise 1 |
+| [19](../chapters/19-kernels.md#order-of-steps) | `h`, `d` | The widths outside and inside an expert |
+|  | `V_comp`, `V_comm` | Arithmetic for a token, and bytes sent for it |
+|  | `C / B` | Arithmetic per second for each byte per second |
+|  | `k`, `N` | How many scores to keep, and out of how many |
+|  | `B`, `B₂` | The size of a block, and the room beyond k |
+|  | `W` | How many candidates the cuts handle |
+|  | `Hₘ` | 1 + 1/2 + … + 1/m |
+| [20](../chapters/20-splitting-the-model-across-gpus.md#order-of-steps) | `m` | Tokens that share an entry |
+|  | `s` | Tokens on each GPU |
+|  | `cp_size` | GPUs that share a text |
+|  | `ρ`, `C` | Bytes to load and arithmetic to do for a token |
+|  | `B_IO`, `B_GPU` | How fast each of these goes |
+|  | `PP` | Pipeline stages |
+|  | `F`, `B`, `W` | Times of the forward pass, the backward pass, and the backward pass for the weights alone |
+|  | `P` | Trained parameters |
+| [21](../chapters/21-the-pre-training-run.md#formulas) | `T` | Tokens read so far |
+|  | `step(T)`, `rate(T)` | The number of the step, and its learning rate |
+|  | `x` | How far the decay has come, from 0 to 1 |
+|  | `C` | The arithmetic of a run |
+|  | `s` | The share of the run with Anticipatory Routing |
+| [24](../chapters/24-post-training-v41.md#formulas) | `b`, `b_min` | The effort, and the lowest one used in training |
+|  | `k(b)`, `k₀` | The price of length at effort b, and at the lowest |
+|  | `τ` | How much the effort must rise for the price to fall to 1/e |
+|  | `λ` | Sets τ from the gaps between the efforts used |
+|  | `L_norm` | The number of tokens that costs k(b) |
+|  | `C_max` | The most that length can cost |
+|  | `wᵢ` | How much teacher i counts |
+| [25](../chapters/25-training-agents-at-scale.md#formulas) | `score(j)` | The score of attempt j |
+| [27](../chapters/27-keeping-the-cache-for-days.md#formulas) | `L` | Tokens in the prompt |
+|  | `P` | The place from which reading starts |
+| [28](../chapters/28-dspark-drafting-ahead.md#formulas) | `h_k` | The drafter's vector at place k |
+|  | `W1`, `W2` | The two narrow tables of the Markov head |
+|  | `w` | The weights of the confidence head |
+|  | `p`, `q` | The probabilities of the main network and of the drafter |
+| [30](../chapters/30-what-changed-in-1214.md#formulas) | `a`, `b` | The same weights in two versions |
+|  | `s₁`, `s₂` | The standard errors of two scores |
 
 ## Glossary
 
-The terms below are listed alphabetically. A bold term that appears first in a chapter is defined there; this list is a quick reminder and a pointer.
+The link leads to the place where the book introduces the word.
 
-**Attention.** The operation in which each token forms a query and compares it with keys of tokens it is allowed to see, then collects a weighted sum of their values. The weights come from a softmax of the scores.
+| Word | Meaning | Chapter |
+|---|---|---|
+| **Ablation** | A trial that changes one thing and keeps the rest, to see what that one thing does. | [21](../chapters/21-the-pre-training-run.md#trials-at-smaller-sizes) |
+| **Activations** | The numbers that a network works out on its way. Training keeps many of them for the backward pass. | [6](../chapters/06-training-on-many-machines.md#what-training-keeps) |
+| **Adam, AdamW** | An optimiser that keeps two averages for every weight. AdamW also pulls the weights towards zero. | [18](../chapters/18-optimisers.md#steps-the-size-of-adams) |
+| **Advantage** | How much better an answer scored than expected. It decides how hard training pushes, and in which direction. | [23](../chapters/23-learning-from-rewards.md#better-than-what) |
+| **Agent** | A program in which a model works on a task with tools, in many turns. | [1](../chapters/01-the-model-youre-going-to-build.md) |
+| **Anticipatory Routing** | DeepSeek's remedy for jumps of the loss in V4. The experts for a step are chosen with older weights of the gate. | [21](../chapters/21-the-pre-training-run.md#when-the-loss-jumps) |
+| **Asynchronous training** | Training that doesn't wait for unfinished attempts of the agents. They go on with the newer model. | [25](../chapters/25-training-agents-at-scale.md#dont-wait-for-the-slowest) |
+| **Attention** | The part of a layer that lets a token collect information from the tokens before it. | [4](../chapters/04-the-transformer.md#how-it-works) |
+| **Attention sink** | An extra score in each head that belongs to no token. Weight that no entry deserves goes there. | [8](../chapters/08-fewer-entries.md#the-sink) |
+| **Backpropagation** | The method that finds the slopes of all weights in one sweep, from the loss back to the inputs. | [2](../chapters/02-networks-that-learn.md#all-slopes-in-one-sweep) |
+| **Bandwidth** | How many bytes a second can be read from a memory, or sent over a link. | [5](../chapters/05-the-machine.md#where-the-numbers-live) |
+| **Base model** | The model at the end of pre-training. It continues texts, but hasn't learned to answer. | [21](../chapters/21-the-pre-training-run.md#judging-a-base-model) |
+| **Baseline** | The number taken off a score to get the advantage, often the average of a group of answers. | [23](../chapters/23-learning-from-rewards.md#better-than-what) |
+| **Batch** | The examples that one training step averages over. In serving, the answers that a GPU works on together. | [2](../chapters/02-networks-that-learn.md#many-examples) |
+| **Batch invariance** | The property that a token's output is the same, bit for bit, whatever else is in the batch. | [19](../chapters/19-kernels.md#the-same-bits-every-time) |
+| **Benchmark** | A fixed set of tasks, with a way to check each answer. | [29](../chapters/29-measuring-the-model.md#what-a-score-counts) |
+| **BF16** | A number format of 16 bits, with the range of FP32 and fewer digits. | [5](../chapters/05-the-machine.md#smaller-numbers) |
+| **Bias** | A fixed number added to a sum. In a gate, the number that helps an expert to be chosen more often, or less. | [2](../chapters/02-networks-that-learn.md#what-the-bend-is-for) |
+| **Bits per byte** | The surprise of a model on a text, divided by the text's length in bytes. Lower is better. | [3](../chapters/03-predicting-the-next-token.md#how-good-was-the-guess) |
+| **Bounded replay** | Rebuilding lost windows from the last 128 tokens only, which is quick and nearly right. | [9](../chapters/09-reading-with-half-the-network.md#bounded-replay) |
+| **Bubble** | Time in which the GPUs of a pipeline wait, because the first pieces haven't arrived or the last ones have left. | [6](../chapters/06-training-on-many-machines.md#splitting-the-layers) |
+| **Byte-pair encoding, BPE** | The method that builds a vocabulary by joining the most frequent pair of tokens, again and again. | [3](../chapters/03-predicting-the-next-token.md#cutting-text-into-tokens) |
+| **Candidate pool** | The 2,048 blocks of entries that layer 20 picks for each token. Later Reindex layers choose only from these. | [10](../chapters/10-fewer-layers-that-store.md#a-smaller-pool-for-later-searches) |
+| **Causal Encoder-Decoder, CED** | V4.1's split of its 40 layers. The first 20 read the text, and the last 20 are needed only for writing. | [9](../chapters/09-reading-with-half-the-network.md#what-v41-changed) |
+| **Causal mask** | The rule that a token sees only itself and the tokens before it. | [4](../chapters/04-the-transformer.md#no-looking-ahead) |
+| **Checkpoint** | A saved state of a model, from which training or serving can start again. | [21](../chapters/21-the-pre-training-run.md#when-a-machine-fails) |
+| **Chinchilla** | A model from 2022. It showed that a fixed budget is best spent on fewer weights and more data than was usual. | [6](../chapters/06-training-on-many-machines.md#size-or-data) |
+| **Clipping** | A limit on how far a number may go. In PPO and GRPO it limits how much one step can change the model. | [23](../chapters/23-learning-from-rewards.md#ppo-small-steps) |
+| **Compressed Sparse Attention, CSA** | V4's attention in which neighbouring tokens share an entry and each token reads only 512 entries. | [8](../chapters/08-fewer-entries.md#merging-neighbours) |
+| **Confidence head** | The part of the drafter that says how likely each guess is to be kept. | [28](../chapters/28-dspark-drafting-ahead.md#how-sure-is-each-guess) |
+| **Constrained decoding** | Writing in which only tokens that fit a rule are allowed, such as the form of a tool call. | [22](../chapters/22-what-the-model-reads-and-writes.md#reading-the-reply) |
+| **Context parallelism** | Splitting a long text into stretches, one for each GPU. | [6](../chapters/06-training-on-many-machines.md#splitting-the-experts-or-the-text) |
+| **Copies** | The four versions of a token's vector that run through V4 and V4.1 side by side. | [13](../chapters/13-the-residual-stream.md#four-copies-hyper-connections) |
+| **Cosine similarity** | A measure of how alike two vectors are. It compares their directions and ignores their lengths. | [3](../chapters/03-predicting-the-next-token.md#from-tokens-to-vectors) |
+| **Cross-entropy** | Another name for surprise. | [3](../chapters/03-predicting-the-next-token.md#how-good-was-the-guess) |
+| **CSA2** | Compressed Sparse Attention 2, V4.1's version of CSA. Later layers borrow the entries and the choices of earlier ones. | [10](../chapters/10-fewer-layers-that-store.md#the-layer-map) |
+| **Data parallelism** | Giving each GPU, or group of GPUs, a whole copy of the model and a share of the batch. | [6](../chapters/06-training-on-many-machines.md#splitting-the-batch) |
+| **Decode** | Writing an answer, one token after another. | [9](../chapters/09-reading-with-half-the-network.md) |
+| **Decoder** | The last 20 layers of V4.1, which are needed for writing. In older models, the part that writes a translation. | [9](../chapters/09-reading-with-half-the-network.md#what-v41-changed) |
+| **DeepInfer** | DeepSeek's software for serving its models, published without some of its parts. | [26](../chapters/26-running-the-model.md#how-it-works) |
+| **Distillation** | Training a model on what another model, the teacher, would write. | [23](../chapters/23-learning-from-rewards.md#learning-from-a-teacher) |
+| **Dot product** | Two vectors multiplied number by number, and the results added up. | [2](../chapters/02-networks-that-learn.md#numbers-in-numbers-out) |
+| **Drafter** | A small network that guesses the next few tokens, so that the main network only has to check them. | [28](../chapters/28-dspark-drafting-ahead.md#guess-and-check) |
+| **DSec** | DeepSeek's platform for the sandboxes in which agents train. | [25](../chapters/25-training-agents-at-scale.md#a-computer-for-every-attempt) |
+| **DSpark** | V4.1's drafter. It guesses five tokens in a round. | [28](../chapters/28-dspark-drafting-ahead.md#the-drafter) |
+| **E2M1, E4M3, E8M0** | Number formats, named after their bits for the exponent and the mantissa. The first is FP4, the second FP8, and the third is used only for scales. | [11](../chapters/11-fewer-bits.md#what-a-number-in-bits-can-hold) |
+| **Effort** | A number from 1 to 100 in the prompt. It tells the model how long to think. | [24](../chapters/24-post-training-v41.md#one-number-for-effort) |
+| **Embedding** | The usual name for a token's row in the word table. | [3](../chapters/03-predicting-the-next-token.md#from-tokens-to-vectors) |
+| **Encoder** | The first 20 layers of V4.1, which read the text. Also the network that turns pictures into vectors. | [9](../chapters/09-reading-with-half-the-network.md#what-v41-changed) |
+| **Engram** | Two large tables in which V4.1 looks up runs of two to four tokens. | [14](../chapters/14-engram.md) |
+| **Entry** | What one layer stores for one token, or for a small group of tokens. | [7](../chapters/07-smaller-entries.md) |
+| **Epoch** | One pass through all the training examples. | [2](../chapters/02-networks-that-learn.md#many-examples) |
+| **Expert** | One of many small networks in a layer. Each token goes to only a few of them. | [12](../chapters/12-experts.md#from-one-network-to-many) |
+| **Expert parallelism** | Spreading the experts of each layer over many GPUs. | [6](../chapters/06-training-on-many-machines.md#splitting-the-experts-or-the-text) |
+| **Exponent** | The part of a number format that sets how large the number is. | [5](../chapters/05-the-machine.md#smaller-numbers) |
+| **Feed-forward network** | The part of a layer that works on each token alone. | [4](../chapters/04-the-transformer.md#how-it-works) |
+| **Fill-in-the-middle** | Training texts with their middle moved to the end, so that the model learns to fill gaps. | [17](../chapters/17-data.md#pack) |
+| **Fingerprint** | A long number worked out from a file's content. Files with the same one are the same. | [30](../chapters/30-what-changed-in-1214.md#compare-the-files-first) |
+| **Full, Reindex, Reuse, Window** | The four kinds of layer in V4.1. They differ in whether they make entries, choose entries, borrow both or use neither. | [10](../chapters/10-fewer-layers-that-store.md#the-layer-map) |
+| **Gate** | The small part of a layer that picks the experts for each token. Engram has gates too, which set how much each copy gets of what it finds. | [12](../chapters/12-experts.md#from-one-network-to-many) |
+| **Generative reward model** | A language model as a judge. It writes down its reasons before it gives a score. | [24](../chapters/24-post-training-v41.md#who-judges) |
+| **Gradient** | The slopes of all weights together. | [2](../chapters/02-networks-that-learn.md#what-each-weight-does-to-the-loss) |
+| **Gradient descent** | Learning by moving each weight a small step against its slope. | [2](../chapters/02-networks-that-learn.md#one-step-downhill) |
+| **Greedy decoding** | Always taking the likeliest next token. | [3](../chapters/03-predicting-the-next-token.md#writing-one-token-at-a-time) |
+| **GRPO** | Group Relative Policy Optimization. It writes several answers to the same question and compares each with their average. | [23](../chapters/23-learning-from-rewards.md#grpo-compare-answers-to-the-same-question) |
+| **Hash heads** | Engram's eight ways to turn a run of tokens into a row number. Two runs that share a row in one rarely share it in all. | [14](../chapters/14-engram.md#several-hash-heads) |
+| **Head** | One of several attentions that work side by side in a layer, each with queries of its own. | [4](../chapters/04-the-transformer.md#many-heads) |
+| **Head-wise Muon** | Muon applied to each head's part of the query matrix on its own. | [18](../chapters/18-optimisers.md#splitting-by-head) |
+| **Heavily Compressed Attention, HCA** | V4's attention in which 128 tokens share one entry and all entries are read. V4.1 doesn't have it. | [8](../chapters/08-fewer-entries.md#merging-neighbours) |
+| **Hyper-Connections** | A design in which several copies of the vector run through the network and are mixed at each step. | [13](../chapters/13-the-residual-stream.md#four-copies-hyper-connections) |
+| **Image tokens** | The vectors that stand for a picture in the text. Each covers 42 × 42 pixels. | [15](../chapters/15-images.md#from-patches-to-tokens) |
+| **Index key** | A short list of 128 numbers stored beside an entry. The indexer compares it with a query. | [8](../chapters/08-fewer-entries.md#choosing-what-to-read) |
+| **Indexer** | A small extra attention that scores all entries and keeps the best 512. | [8](../chapters/08-fewer-entries.md#choosing-what-to-read) |
+| **Input weights, output weights** | The numbers that say how much of each copy a sublayer reads, and how much of its result each copy gets. | [13](../chapters/13-the-residual-stream.md#four-copies-hyper-connections) |
+| **Kernel** | A small program that a GPU runs on many threads at once. | [19](../chapters/19-kernels.md#what-a-kernel-does) |
+| **KL divergence** | A measure of how far one list of probabilities is from another. | [23](../chapters/23-learning-from-rewards.md#learning-from-a-teacher) |
+| **KV cache** | The store of the entries that later tokens need. Without it, each new token would read the whole text again. | [4](../chapters/04-the-transformer.md#what-can-be-kept) |
+| **Layer** | A part of the network that all tokens pass through, one after the other. V4.1 has 40. | [4](../chapters/04-the-transformer.md#adding-not-replacing) |
+| **Learning rate** | The number that sets how long each training step is. | [2](../chapters/02-networks-that-learn.md#one-step-downhill) |
+| **Leash** | The part of the training goal that charges a model for moving away from its earlier version. | [23](../chapters/23-learning-from-rewards.md#ppo-small-steps) |
+| **Logit** | The score of a token before softmax turns all scores into probabilities. | [3](../chapters/03-predicting-the-next-token.md#from-a-vector-to-a-guess) |
+| **Long-range entries** | The entries that stay in the cache for the whole session, unlike those in the windows. | [26](../chapters/26-running-the-model.md#the-cache-in-pages) |
+| **Loss** | The number that says how wrong a network's answer was. | [2](../chapters/02-networks-that-learn.md#how-wrong-was-it) |
+| **Loss spike** | A sudden jump of the loss during training. | [21](../chapters/21-the-pre-training-run.md#when-the-loss-jumps) |
+| **Mantissa** | The part of a number format that sets how exact the number is. | [5](../chapters/05-the-machine.md#smaller-numbers) |
+| **Markov head** | The part of the drafter that makes each guess fit the one before it. | [28](../chapters/28-dspark-drafting-ahead.md#guesses-that-fit-together) |
+| **Matrix** | A table of numbers. In a network, it holds the weights of a layer. | [2](../chapters/02-networks-that-learn.md#numbers-in-numbers-out) |
+| **Merge** | A rule that joins two tokens into one. | [3](../chapters/03-predicting-the-next-token.md#cutting-text-into-tokens) |
+| **Merging** | Combining the weights of several training runs into one model. | [24](../chapters/24-post-training-v41.md#runs-that-are-merged) |
+| **mHC** | Manifold-constrained Hyper-Connections. The copies are mixed only by weighted averages, which keeps training stable. | [13](../chapters/13-the-residual-stream.md#rows-and-columns-that-add-up-to-one) |
+| **Micro-batches** | Pieces of a batch that pass through a pipeline one after another. | [6](../chapters/06-training-on-many-machines.md#splitting-the-layers) |
+| **Mixing table** | The 4 × 4 weights with which mHC makes the new copies out of the old ones. | [13](../chapters/13-the-residual-stream.md#four-copies-hyper-connections) |
+| **Mixture of experts** | A layer with many small networks and a gate that picks a few for each token. | [12](../chapters/12-experts.md#from-one-network-to-many) |
+| **MLA** | Multi-head Latent Attention. One short summary for each token replaces the keys and values of all heads. | [7](../chapters/07-smaller-entries.md#storing-a-summary-instead) |
+| **Momentum** | A running average of recent gradients. | [18](../chapters/18-optimisers.md#from-gradient-to-step) |
+| **Multi-query attention** | Attention in which all heads share one key and one value for each token. | [7](../chapters/07-smaller-entries.md#sharing-keys-and-values) |
+| **Muon** | The optimiser for most of V4.1's matrices. It pushes with equal strength in every direction. | [18](../chapters/18-optimisers.md#muon-one-update-for-a-whole-matrix) |
+| **NVLink, InfiniBand** | The links between the GPUs of a machine, and between machines. The first is much faster. | [5](../chapters/05-the-machine.md#when-one-gpu-isnt-enough) |
+| **On-policy distillation, OPD** | Distillation on answers that the student itself writes. The teacher says at each token what it would have written. | [23](../chapters/23-learning-from-rewards.md#learning-from-a-teacher) |
+| **Optimiser** | The rule that turns gradients into new weights. | [6](../chapters/06-training-on-many-machines.md#what-training-keeps) |
+| **Optimiser state** | The numbers that the optimiser keeps from one step to the next. | [18](../chapters/18-optimisers.md#who-updates-what) |
+| **Output head** | The table with which a vector is compared to find the next token. It has a row for each token of the vocabulary. | [3](../chapters/03-predicting-the-next-token.md#from-a-vector-to-a-guess) |
+| **Overfitting** | Learning the examples by heart instead of what they have in common. | [2](../chapters/02-networks-that-learn.md#learning-or-memorising) |
+| **Packing** | Joining short documents into sequences of equal length. | [17](../chapters/17-data.md#pack) |
+| **Pages** | Pieces of equal size into which the cache is cut, so that no large gap has to be found for a session. | [26](../chapters/26-running-the-model.md#the-cache-in-pages) |
+| **Parameters** | The numbers that training sets and that stay the same for every text. Most of them are weights. | [1](../chapters/01-the-model-youre-going-to-build.md#size-and-work) |
+| **Pass@1** | The share of tasks solved with a single attempt. | [29](../chapters/29-measuring-the-model.md#what-a-score-counts) |
+| **Patch** | A square of 14 × 14 pixels, the smallest piece of a picture that the model works with. | [15](../chapters/15-images.md#from-pixels-to-patches) |
+| **Pipeline parallelism** | Giving each GPU some consecutive layers. | [6](../chapters/06-training-on-many-machines.md#splitting-the-layers) |
+| **Policy** | The model, seen as the one who decides what to write next. | [23](../chapters/23-learning-from-rewards.md#learning-from-a-score) |
+| **PPO** | Proximal Policy Optimization. Reinforcement learning that limits how far the model can move in one step. | [23](../chapters/23-learning-from-rewards.md#ppo-small-steps) |
+| **Prefill** | Reading a prompt, with many tokens at once. | [9](../chapters/09-reading-with-half-the-network.md) |
+| **Prefix cache** | Stored entries of earlier prompts, for later requests that begin with the same tokens. | [27](../chapters/27-keeping-the-cache-for-days.md#finding-a-stored-beginning) |
+| **Projector** | The two matrices that turn the vectors of a picture into vectors of the main network's size. | [15](../chapters/15-images.md#from-patches-to-tokens) |
+| **Quantisation-aware training, QAT** | Training with the rounding already in place, so that the model gets used to it. | [11](../chapters/11-fewer-bits.md#getting-used-to-fp4) |
+| **Query, key, value** | The three lists that attention makes from a token: what it looks for, what it can be found by, and what it hands over. | [4](../chapters/04-the-transformer.md#looking-back) |
+| **Recomputation** | Forgetting activations and working them out again in the backward pass, to save memory. | [6](../chapters/06-training-on-many-machines.md#doing-some-work-twice) |
+| **Reinforcement learning, RL** | Learning from scores for the model's own answers. | [23](../chapters/23-learning-from-rewards.md#learning-from-a-score) |
+| **Relative change** | The size of a difference between two sets of weights, divided by the size of the weights. | [30](../chapters/30-what-changed-in-1214.md#how-far-the-weights-moved) |
+| **ReLU** | The simplest way to put a bend into a network: negative numbers become 0. | [2](../chapters/02-networks-that-learn.md#numbers-in-numbers-out) |
+| **Replica** | A whole copy of the model on one GPU, or spread over a group of GPUs. | [6](../chapters/06-training-on-many-machines.md#splitting-the-batch) |
+| **Residual stream** | The vector of a token on its way through the layers. Each layer adds to it. | [4](../chapters/04-the-transformer.md#adding-not-replacing) |
+| **Reward** | The score of an answer in reinforcement learning. | [23](../chapters/23-learning-from-rewards.md#learning-from-a-score) |
+| **Reward hacking** | Getting a high score without doing what was meant. | [23](../chapters/23-learning-from-rewards.md#where-scores-come-from) |
+| **RMSNorm** | A step that brings a vector to a standard size. | [4](../chapters/04-the-transformer.md#adding-not-replacing) |
+| **RoPE** | Rotary position embedding. It turns pairs of numbers by an angle that depends on the token's position. | [4](../chapters/04-the-transformer.md#where-a-token-stands) |
+| **Routed expert, shared expert** | An expert that the gate has to choose, and the one that every token passes through. | [12](../chapters/12-experts.md#many-small-experts-and-one-for-everyone) |
+| **Routing replay** | Training with the experts that were chosen when an answer was written, and not with a new choice. | [25](../chapters/25-training-agents-at-scale.md#stopping-at-any-token) |
+| **Rubric** | A list of criteria for judging an answer. | [24](../chapters/24-post-training-v41.md#who-judges) |
+| **Sampling** | Drawing the next token at random, with the probabilities that the model gives. | [3](../chapters/03-predicting-the-next-token.md#writing-one-token-at-a-time) |
+| **Sandbox** | A closed-off computer for one attempt of an agent, which is thrown away afterwards. | [25](../chapters/25-training-agents-at-scale.md#a-computer-for-every-attempt) |
+| **Saturated** | Said of a test that is too easy to tell good models apart. | [29](../chapters/29-measuring-the-model.md#when-a-test-stops-working) |
+| **Scaffold** | The program around the model that runs its tools and hands back the results. | [24](../chapters/24-post-training-v41.md#runs-that-are-merged) |
+| **Scale** | A number that a group of small numbers shares, and by which each of them is multiplied. | [11](../chapters/11-fewer-bits.md#one-multiplier-for-many-numbers) |
+| **Scaling laws** | Curves that show how the loss falls with more weights, more data and more arithmetic. | [6](../chapters/06-training-on-many-machines.md#size-or-data) |
+| **SFT** | Supervised fine-tuning, ordinary training on examples worth imitating. | [23](../chapters/23-learning-from-rewards.md#learning-from-examples) |
+| **SiLU** | A smoother bend than ReLU, used in V4.1. | [4](../chapters/04-the-transformer.md#working-on-each-token-alone) |
+| **Singular values** | Numbers that say how strongly a matrix acts along each of its main directions. | [18](../chapters/18-optimisers.md#muon-one-update-for-a-whole-matrix) |
+| **Sinkhorn balancing** | The optimiser for V4.1's large tables. It divides rows and columns by their lengths, in turns. | [18](../chapters/18-optimisers.md#balancing-the-largest-tables) |
+| **Sinkhorn-Knopp** | A method that makes all rows and columns of a table add up to 1. | [13](../chapters/13-the-residual-stream.md#rows-and-columns-that-add-up-to-one) |
+| **SM** | Streaming multiprocessor, one of the many small processors of a GPU. | [5](../chapters/05-the-machine.md#many-small-processors) |
+| **Softmax** | A formula that turns scores into probabilities, or into weights that add up to 1. | [3](../chapters/03-predicting-the-next-token.md#from-a-vector-to-a-guess) |
+| **Sparse attention** | Attention in which a token reads only some of the stored entries. | [8](../chapters/08-fewer-entries.md#choosing-what-to-read) |
+| **Special token** | An entry of the vocabulary that ordinary text is never cut into. It marks who speaks, for example. | [22](../chapters/22-what-the-model-reads-and-writes.md#marks-that-ordinary-text-cant-make) |
+| **Specialist** | A model trained for one area, which later serves as a teacher. | [24](../chapters/24-post-training-v41.md#specialists-first) |
+| **Speculative decoding** | Letting a drafter guess tokens, and checking all guesses in one pass of the main network. | [28](../chapters/28-dspark-drafting-ahead.md#guess-and-check) |
+| **Standard error** | The typical distance between a measured score and the one that endless attempts would give. | [29](../chapters/29-measuring-the-model.md#how-much-of-it-is-luck) |
+| **Straight-through estimator** | A trick for training with rounding: the backward pass acts as if there were none. | [11](../chapters/11-fewer-bits.md#getting-used-to-fp4) |
+| **Sublayers** | The two parts of a layer: attention, and the feed-forward network or the experts. | [4](../chapters/04-the-transformer.md#how-it-works) |
+| **Surprise** | How unlikely the model thought the token that came. It's the loss of a language model. | [3](../chapters/03-predicting-the-next-token.md#how-good-was-the-guess) |
+| **SwiGLU** | The kind of feed-forward network that V4.1 uses, also inside each expert. | [4](../chapters/04-the-transformer.md#working-on-each-token-alone) |
+| **Temperature** | A number that sets how daring sampling is. At 1, the model's own probabilities are used. | [3](../chapters/03-predicting-the-next-token.md#writing-one-token-at-a-time) |
+| **Tensor parallelism** | Cutting every matrix across GPUs. | [6](../chapters/06-training-on-many-machines.md#splitting-the-matrices) |
+| **Test set, validation set** | Examples kept out of training. One is for the final verdict, and the other for choosing along the way. | [2](../chapters/02-networks-that-learn.md#learning-or-memorising) |
+| **Thinking mode, chat mode** | Two ways to end a prompt. In the first the model thinks before it answers, and in the second it answers at once. | [22](../chapters/22-what-the-model-reads-and-writes.md#thinking-open-or-closed) |
+| **Tile** | A small piece of a matrix that one block of a GPU's threads works on. | [19](../chapters/19-kernels.md#tiles-how-a-kernel-multiplies-matrices) |
+| **Tokeniser** | The program that cuts text into tokens. | [17](../chapters/17-data.md#the-tokeniser) |
+| **Tokens** | Words and pieces of words, the units in which a language model reads and writes. | [3](../chapters/03-predicting-the-next-token.md#cutting-text-into-tokens) |
+| **Tool call** | A piece of the model's output that asks the app to run something. | [22](../chapters/22-what-the-model-reads-and-writes.md#calling-a-tool) |
+| **Top-p** | A limit for sampling: only the likeliest tokens are used, up to a share p of the probability. | [3](../chapters/03-predicting-the-next-token.md#writing-one-token-at-a-time) |
+| **Transformer** | A network of many layers of the same kind, each with attention and a feed-forward network. | [4](../chapters/04-the-transformer.md) |
+| **Vector** | A list of numbers. | [2](../chapters/02-networks-that-learn.md#numbers-in-numbers-out) |
+| **Vocabulary** | The list of all tokens that a model knows. | [3](../chapters/03-predicting-the-next-token.md#cutting-text-into-tokens) |
+| **Wave** | A round in which the SMs of a GPU take on new blocks of work. | [19](../chapters/19-kernels.md#what-a-kernel-does) |
+| **Weight** | A number by which an input is multiplied. Training sets the weights. | [2](../chapters/02-networks-that-learn.md#numbers-in-numbers-out) |
+| **Weight decay** | Shrinking every weight a little at each step. | [18](../chapters/18-optimisers.md#from-gradient-to-step) |
+| **Window** | The latest 128 tokens, which every layer keeps in full. | [8](../chapters/08-fewer-entries.md#keeping-the-last-few-tokens) |
+| **Word table** | The table with a row of 5,120 numbers for each token of the vocabulary. | [3](../chapters/03-predicting-the-next-token.md#from-tokens-to-vectors) |
+| **WSD** | Warm-up, stable, decay: the usual shape of the learning rate over a run. | [21](../chapters/21-the-pre-training-run.md#the-learning-rate-up-level-down-level) |
+| **YaRN** | A way to stretch rotary positions to longer texts than the model was trained on. | [8](../chapters/08-fewer-entries.md#positions-up-to-a-million-tokens) |
+| **YOCO** | You Only Cache Once, the design from 2024 on which V4.1's encoder and decoder build. | [9](../chapters/09-reading-with-half-the-network.md#one-store-for-the-top-half-yoco) |
+| **ZeRO** | A way to share out gradients and optimiser state among replicas, so that nothing is kept twice. | [6](../chapters/06-training-on-many-machines.md#splitting-the-batch) |
 
-**Attention sink.** An extra, learned score per head, included in the softmax but attached to no stored entry. It gives probability mass a place to go when no token is useful. V4 and V4.1 append it to every head's scores: [chapter 8](../chapters/08-fewer-entries.md).
-
-**Autoregressive generation.** Writing output one token at a time, each new token conditioned on everything already written. The same mechanism generates a reply and, with speculative decoding, verifies draft tokens.
-
-**Base model.** The model after pre-training, before instruction fine-tuning or reinforcement learning. Its evaluation measures next-token prediction and downstream task ability without chat post-training: [chapters 21](../chapters/21-the-pre-training-run.md) and [29](../chapters/29-measuring-the-model.md).
-
-**BF16.** A 16-bit floating-point format with eight exponent bits and seven fraction bits. It has FP32's range and roughly FP16's storage size, with fewer precision bits than FP16: [appendix C](C-number-formats.md).
-
-**Causal Encoder-Decoder (CED).** V4.1's split of its 40 layers into a 20-layer causal encoder and a 20-layer decoder. Long-range decoder entries are projected from the final encoder states, so most prompt tokens need only the encoder: [chapter 9](../chapters/09-reading-with-half-the-network.md).
-
-**Compressed Sparse Attention 2 (CSA2).** V4.1's attention design: stored entries compressed at rate *m*, a small indexer chooses the top 512 entries, and layers share stores, index keys or choices in Full, Reindex and Reuse modes: chapters [8](../chapters/08-fewer-entries.md), [9](../chapters/09-reading-with-half-the-network.md) and [10](../chapters/10-fewer-layers-that-store.md).
-
-**Context parallelism (CP).** Splitting a long sequence across GPUs along the token axis. Attention entries made on other GPUs must be exchanged: [chapter 20](../chapters/20-splitting-the-model-across-gpus.md).
-
-**Decode.** The phase that generates new tokens one at a time. It reads growing caches and relatively few weights per step, so memory bandwidth often dominates: chapters [5](../chapters/05-the-machine.md) and [26](../chapters/26-running-the-model.md).
-
-**DSpark.** V4.1's speculative-decoding drafter: three small Transformer blocks propose five tokens in a parallel pass, a Markov head models dependencies, a confidence head estimates survival, and a scheduler chooses how many to verify: [chapter 28](../chapters/28-dspark-drafting-ahead.md).
-
-**Engram.** A lookup-table memory placed at layers 1 and 14 of V4.1. Hashes of token n-grams select rows from two large tables, and a gate mixes their projected values into the four residual copies: [chapter 14](../chapters/14-engram.md).
-
-**EPD disaggregation.** Separating Encoder, Prefill and Decode work so each can be scaled and scheduled independently: [chapter 26](../chapters/26-running-the-model.md).
-
-**Expert parallelism (EP).** Distributing a mixture-of-experts layer's expert networks across GPUs and sending each token to the GPUs holding its chosen experts: chapters [19](../chapters/19-kernels.md) and [20](../chapters/20-splitting-the-model-across-gpus.md).
-
-**FP8 E4M3.** An 8-bit floating-point format with four exponent bits, three fraction bits and a largest finite value of 448. DeepSeek uses it for most weight blocks, activations and short-attention windows: chapter [11](../chapters/11-fewer-bits.md) and [appendix C](C-number-formats.md).
-
-**FP4 E2M1.** A 4-bit floating-point format holding 16 signed values from −6 to 6. With shared scales it reduces the main cache and expert weights: chapter [11](../chapters/11-fewer-bits.md) and [appendix C](C-number-formats.md).
-
-**Gated activation / SwiGLU.** A feed-forward block in which one linear projection gates another through SiLU, then a down projection returns to the model width. V4.1 clamps the gate and linear values at 10: chapter [12](../chapters/12-experts.md).
-
-**GRPO (Group Relative Policy Optimization).** A policy-gradient method that samples several answers per prompt, uses their group mean as the baseline and removes the value network. DeepSeekMath introduced it; R1 used it: [chapter 23](../chapters/23-learning-from-rewards.md).
-
-**HBM (High Bandwidth Memory).** Fast memory on a GPU package. Model weights and active KV caches live here; capacity and bandwidth are separate limits: chapter [5](../chapters/05-the-machine.md).
-
-**KV cache.** The stored key and value state for every processed token, reused when generating later tokens instead of recomputing earlier layers. V4.1's global cache is 890 bytes per token; short windows add a fixed 2.7 MB: chapters [7](../chapters/07-smaller-entries.md), [11](../chapters/11-fewer-bits.md) and [26](../chapters/26-running-the-model.md).
-
-**MLA (Multi-head Latent Attention).** DeepSeek-V2's compression of keys and values into a small latent vector per token, expanded or folded into queries as needed. V4 keeps one shared 512-number entry for both roles: [chapter 7](../chapters/07-smaller-entries.md).
-
-**MoE (Mixture of Experts).** Replacing one large feed-forward network with many smaller expert networks and a gate that activates only a few per token. V4.1 has 384 routed and one shared expert per layer: [chapter 12](../chapters/12-experts.md).
-
-**mHC / Single-Pass mHC.** Manifold-constrained Hyper-Connections: four residual copies, with input, output and mixing weights constrained to behave stably. V4.1 shifts input mixing to use the previous sublayer's coefficients, removing a pass: [chapter 13](../chapters/13-the-residual-stream.md).
-
-**MTP (multi-token prediction).** V3's and V4's drafting approach: extra heads trained jointly with the backbone to predict several future tokens. DSpark replaces it in V4.1 with a separately trained drafter: [chapter 28](../chapters/28-dspark-drafting-ahead.md).
-
-**On-policy distillation (OPD).** Distilling a teacher into a student on trajectories the student itself generates, usually by matching next-token distributions. V4.1 uses more than 40 teachers: [chapter 24](../chapters/24-post-training-v41.md).
-
-**PagedAttention.** Managing the KV cache as fixed-size blocks or pages, as an operating system manages memory, instead of requiring one contiguous allocation per request: [chapter 26](../chapters/26-running-the-model.md).
-
-**Pipeline parallelism (PP).** Assigning consecutive layers to different GPUs and passing activations along stages in micro-batches. Pipeline bubbles are idle periods while a stage waits: chapters [6](../chapters/06-training-on-many-machines.md) and [20](../chapters/20-splitting-the-model-across-gpus.md).
-
-**Prefill.** The parallel pass over the input prompt that fills the cache and, in an encoder-decoder, runs the encoder once. It is compute-heavy and reads the whole prompt: [chapter 26](../chapters/26-running-the-model.md).
-
-**RMSNorm.** A normalisation that divides a vector by the root mean square of its entries and multiplies by a learned weight. It has no mean subtraction: [chapter 4](../chapters/04-the-transformer.md).
-
-**RoPE (rotary position embedding).** Encoding position by rotating pairs of coordinates in queries and keys, so their dot products depend on relative position. V4.1 keeps rotary frequencies separately for compressed entries and stretches context to one million tokens with YaRN: chapters [4](../chapters/04-the-transformer.md) and [8](../chapters/08-fewer-entries.md).
-
-**Speculative decoding.** A small drafter proposes several tokens, and the main model verifies them in one pass. Tokens matching its own distribution are accepted; the first mismatch is corrected. The output distribution is preserved under the standard rejection-sampling rule: [chapter 28](../chapters/28-dspark-drafting-ahead.md).
-
-**SwiGLU.** See gated activation / SwiGLU.
-
-**SWA (sliding-window attention).** Attention limited to the most recent window of tokens, here 128. V4.1's bounded replay reconstructs the windows approximately from only the last 128 tokens: chapters [8](../chapters/08-fewer-entries.md), [9](../chapters/09-reading-with-half-the-network.md) and [27](../chapters/27-keeping-the-cache-for-days.md).
-
-**Tensor parallelism (TP).** Splitting individual matrices across GPUs and combining their partial results inside each layer: chapters [6](../chapters/06-training-on-many-machines.md) and [20](../chapters/20-splitting-the-model-across-gpus.md).
-
-**Top-k selection.** Keeping only the *k* highest-scoring candidates. DeepSeek uses it for sparse attention (512 entries), expert routing (six experts) and the top-k kernel itself: chapters [8](../chapters/08-fewer-entries.md), [12](../chapters/12-experts.md) and [19](../chapters/19-kernels.md).
-
-**YaRN.** A rotary-position scaling method that stretches context windows by adjusting frequencies. The released 1214 configuration applies it with factor 16 from 65,536 positions to 1,048,576; neither model report describes it: [chapter 8](../chapters/08-fewer-entries.md).
-
-**ZeRO.** Sharding optimiser states, gradients and optionally parameters across data-parallel replicas to remove redundant memory. Its first stage is what V3 used: chapters [6](../chapters/06-training-on-many-machines.md) and [20](../chapters/20-splitting-the-model-across-gpus.md).
+*This appendix has no sources of its own. They're listed in the chapters that it links to.*

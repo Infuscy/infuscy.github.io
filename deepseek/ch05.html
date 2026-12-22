@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Chapter 5 · The machine — How DeepSeek Works</title>
-<meta name="description" content="DeepSeek-V4.1-Flash-1214 is 510 GB of numbers, and each token it writes must pass through about 16 billion of them. The arithmetic is fast: a datacenter…">
+<meta name="description" content="Models like V4.1 are trained and run on GPUs , chips that were first built to draw pictures and turned out to be good at multiplying matrices. This…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/ch05.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Chapter 5 · The machine — How DeepSeek Works">
-<meta property="og:description" content="DeepSeek-V4.1-Flash-1214 is 510 GB of numbers, and each token it writes must pass through about 16 billion of them. The arithmetic is fast: a datacenter…">
+<meta property="og:description" content="Models like V4.1 are trained and run on GPUs , chips that were first built to draw pictures and turned out to be good at multiplying matrices. This…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/ch05.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chapter 5 · The machine — How DeepSeek Works">
-<meta name="twitter:description" content="DeepSeek-V4.1-Flash-1214 is 510 GB of numbers, and each token it writes must pass through about 16 billion of them. The arithmetic is fast: a datacenter…">
+<meta name="twitter:description" content="Models like V4.1 are trained and run on GPUs , chips that were first built to draw pictures and turned out to be good at multiplying matrices. This…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="ch04.html">
@@ -42,210 +42,220 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 5</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-foundations">Part I · Foundations</a></p>
 <h1>The machine</h1>
-<p class="chapter-facts">3 figures · 27 min read</p>
+<p class="chapter-facts">3 figures · 11 min read</p>
 </header>
-<p class="chapter-meta"><em>Part I, Foundations. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
-<p class="lede">DeepSeek-V4.1-Flash-1214 is 510 GB of numbers, and each token it writes must pass through about 16 billion of them. The arithmetic is fast: a datacenter GPU can do nearly a thousand trillion operations a second. Fetching the numbers from memory is slower, and the gap between the two shapes the design of the model and of the service that runs it. This chapter explains the machine: what a GPU is good at, how its memory is arranged, why reading a prompt and writing an answer run into different limits, what the number formats from FP32 to FP4 trade, and how to put a time or a size on a step before running it.</p>
-<p><strong>Can you answer these three questions?</strong> If you can, skip this chapter.</p>
+<p class="chapter-meta"><em>Part I, Foundations. First draft, 22 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
+<p class="lede">Models like V4.1 are trained and run on <strong>GPUs</strong>, chips that were first built to draw pictures and turned out to be good at multiplying matrices. This chapter shows how a GPU works, and why it often waits for numbers instead of calculating with them. It also shows how to work out on paper how long a step takes and how much memory it needs. Many of V4.1's design choices only make sense with these numbers in mind.</p>
+<p><strong>Can you skip this chapter?</strong> Yes, if you can answer these three questions:</p>
 <ol>
-<li>For one request writing one token, does arithmetic or memory bandwidth set the pace, and what changes when a whole prompt is read at once?</li>
-<li>A dense model has 16 billion parameters in BF16. On an H100 SXM with 3.35 TB/s of memory bandwidth and 9.89 × 10¹⁴ BF16 FLOP/s, what is the least time to read its weights for one token, and how long would the arithmetic take?</li>
-<li>What do BF16, FP8 E4M3 and FP4 E2M1 spend their bits on, and why does FP4 need a scale shared by a group of values?</li>
+<li>A GPU writes the next token of a single text. Why does it spend most of that time waiting? (<a href="#the-time-of-a-step-on-paper">The time of a step, on paper</a>)</li>
+<li>Why can it do the same for 30 texts in hardly more time? (<a href="#many-texts-at-once">Many texts at once</a>)</li>
+<li>What does a number lose when it's stored in 8 bits instead of 16? (<a href="#smaller-numbers">Smaller numbers</a>)</li>
 </ol>
-<p>If you cannot answer one, read on. The chapter uses the Transformer layer and the KV cache from <a href="ch04.html">chapter 4</a> and the idea of a parameter from <a href="ch02.html">chapter 2</a>, and recalls each term where it first matters.</p>
-<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-readers-check"><span class="ib-n">03</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-this-chapter-leaves-out"><span class="ib-n">04</span> <span class="ib-name">What this chapter leaves out</span></a></li><li><a href="#sources"><span class="ib-n">05</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#where-v41-uses-this"><span class="ib-n">03</span> <span class="ib-name">Where V4.1 uses this</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#sources"><span class="ib-n">05</span> <span class="ib-name">Sources</span></a></li></ol></nav>
 <section class="chapter-sec sec-problem" aria-labelledby="the-problem">
 <h2 id="the-problem">The problem</h2>
-<p>An agent has finished a long turn in a codebase. The service has read a 200,000-token conversation: source files, test output and earlier attempts. Now it writes the next token. It does not read the conversation again. It keeps a record of each token seen so far, the <strong>KV cache</strong>, and runs the new token through the model's active weights. For DeepSeek-V4.1-Flash-1214 the report puts those at about 16 billion parameters for a token written and about 8 billion for a token read (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>).</p>
-<p>A single arithmetic step on these numbers is a <strong>floating-point operation</strong>, or FLOP; a multiply followed by an add counts two. At 16 billion parameters, each used in one multiply and one add, the token needs about 32 billion FLOPs. An H100 SXM, a datacenter GPU introduced in 2022, performs 9.89 × 10¹⁴ BF16 FLOPs a second at peak. Dividing one number by the other gives 3.2 × 10⁻⁵ seconds, about 0.032 ms (calculated). A service that ran at that pace would write 30,000 tokens a second for one request.</p>
-<p>It does not. The arithmetic cannot begin until the weights arrive. A modern GPU keeps its weights in <strong>high-bandwidth memory</strong>, or HBM, the fast memory beside the processor. Its <strong>bandwidth</strong>, the number of bytes it can deliver each second, is 3.35 TB/s on the H100 SXM, or 3.35 × 10¹² bytes a second. If the 16 billion parameters were BF16 numbers of 2 bytes each, they would occupy 32 GB, and reading them once would take 32 × 10⁹ ÷ (3.35 × 10¹²) = 9.55 ms (calculated). That is 295 times longer than the arithmetic. The input is ready long after the arithmetic units have finished and gone idle.</p>
-<p>The whole model makes the point louder. Its 763.2 billion parameters occupy 510.3 GB of tensor data, an average of 5.35 bits each (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a>; <a href="ch16.html">chapter 16</a>). Reading all 510 GB once at the H100's bandwidth would take 152 ms (calculated), even though the arithmetic for a single token is 32 billion FLOPs. The model does not fit in one H100's 80 GB of HBM, and the active part must be fetched again for every token and every request. The gap between faster arithmetic and slower memory is the <strong>memory wall</strong>. The question is which resource runs out first, and how to tell before running anything.</p>
+<p>DeepSeek-V1 67B, DeepSeek's first large model, has 67.0 billion weights (<a href="ch04.html">chapter 4</a>). For each token, every weight is multiplied once and added once. That makes 134 billion operations. A B200, a GPU made for this kind of work, can do 2.25 million billion of them a second (<a href="https://jax-ml.github.io/scaling-book/gpus/#summary-of-gpu-specs">How to Scale Your Model</a>). So the arithmetic for one token takes 60 microseconds, or millionths of a second. The GPU could write over 16,000 tokens a second.</p>
+<p>With a single text, it can't write more than 60. The weights aren't where the arithmetic happens. They lie in the GPU's memory, all 134 GB of them, and have to be fetched again for every token. At 8,000 GB a second, that takes 17 milliseconds, about 280 times as long as the arithmetic. For more than 99% of the time, the GPU waits.</p>
+<p>This is normal. DeepSeek's paper on the hardware lessons of V3 says that when a model writes, memory access becomes "the primary bottleneck" (<a href="https://arxiv.org/html/2505.09343v2#S2.SS1.SSS2">§2.1.2</a>). Whoever designs a model has to know where its numbers lie, how fast they can be moved, and how to move fewer of them.</p>
 </section>
 <section class="chapter-sec sec-how" aria-labelledby="how-it-works">
 <h2 id="how-it-works">How it works</h2>
-<p>Figure 5.1 is the ladder under everything that follows: where numbers live on a GPU and its neighbours, how much room each place has, how quickly it gives bytes back, and how far it sits from the arithmetic.</p>
-<figure class="fig" id="fig-05-1"><div class="fig-plate"><img src="figures/05-1-memory-ladder.svg" alt="Figure 5.1. A five-rung memory ladder for representative datacenter hardware, top to bottom, with an arrow from closer to the arithmetic to further, larger and slower. Each rung gives a level, a capacity bar on a log scale from 1 MB to 1 PB, a bandwidth and a rounded latency. On-chip registers, L1/shared memory and L2: 256 KB of registers and a 256 KB L1/shared pool per SM, about 120 MB across an H100 with its 50 MB L2, L2 measured near 5.5 TB/s, clock-scale latency. HBM: 80 GB and 3.35 TB/s on an H100 (2022), 141 GB and 4.8 TB/s on an H200, 192 GB and 8 TB/s on a B200 (2024), latency about 100 ns. Host DRAM: about 450 GiB in an example server beside 128 GiB of HBM; about 1 TB/s of node memory bandwidth would feed 160 PCIe 5.0 lanes; latency about 100 ns plus a PCIe crossing. SSD: DeepSeek's recommended KV-store server has 20 × 30.73 TB drives and at least 40 GB/s read, with latency of tens of microseconds or more. Network: no storage; 50 GB/s per 400 Gbit/s InfiniBand NIC, 450 GB/s each way per H100 NVLink, 400 GB/s of node egress, microseconds per hop." width="760" height="646" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 5.1.</span> The memory ladder: five rungs from on-chip SRAM to the network, with representative sizes, bandwidths and latencies.</figcaption></figure>
-<h3 id="the-memory-ladder">The memory ladder</h3>
-<p>A computer's memory is a hierarchy, not one store: fast memory is small and close to the arithmetic, and large memory is slow and far from it. Figure 5.1 arranges the rungs.</p>
-<p>At the top are the on-chip stores. Each of an H100's 132 streaming multiprocessors has 256 KB of registers and a 256 KB L1 cache/shared-memory pool; up to 228 KB of the pool can serve as shared memory, a programmable cache called <strong>SRAM</strong>. Registers and the pool each total about 33 MiB across the chip. A 50 MB L2 cache is shared by all the SMs, and its bandwidth has been measured at about 5.5 TB/s, greater than HBM's 3.35 TB/s (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model, Part 12</a>). These are the stores a kernel keeps its tile in before multiplying; their small size is why matrix multiplication is cut into tiles and loaded in pieces.</p>
-<p>HBM is the GPU's main memory: the weights, the caches of requests in flight and intermediate values. The representative parts in Figure 5.1 have 80 GB and 3.35 TB/s on an H100, 141 GB and 4.8 TB/s on an H200, and 192 GB and 8 TB/s on a B200 (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model, Part 12</a>; <a href="https://www.baseten.co/inference-engineering/book/03-hardware/gpu-architecture-generations/">Inference Engineering, §3.2</a>). Every compute unit reaches it through the same interface, whose bandwidth caps every layer that reloads weights or activations.</p>
-<p>Host DRAM is ordinary server memory: larger and much slower. The scaling book's example of an eight-accelerator server has 128 GiB of HBM and about 450 GiB of host DRAM, and calls host memory "much slower than HBM", too slow for a decode step but useful for keeping a cache between requests (<a href="https://jax-ml.github.io/scaling-book/inference/">Part 7</a>). DeepSeek's V3 hardware paper estimates that feeding 160 lanes of PCIe 5.0, the usual host-to-GPU link, would demand over 640 GB/s per node and about 1 TB/s of node memory bandwidth (<a href="https://arxiv.org/html/2505.09343v2#S6.SS2">Insights into DeepSeek-V3, §6.2</a>). Host memory is where a service parks data that need not arrive this microsecond.</p>
-<p>SSDs and the network are the outer rungs. DeepSeek's deployment notes recommend a KV-store server with 20 × 30.73 TB of SSDs, at least 40 GB/s of read and 5 GB/s of write throughput; the 3FS cluster holds about 100 PiB for the persistent cache (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L99-L101">deployment Q&amp;A, server sizing</a>, <a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L187">capacity</a>). The network moves data between machines and GPUs. On an H100 node, NVLink carries about 450 GB/s in each direction per GPU, and eight 400 Gbit/s InfiniBand cards carry 50 GB/s each, about 400 GB/s of node egress (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model, Part 12</a>; <a href="https://arxiv.org/html/2505.09343v2#S4.SS1">Insights into DeepSeek-V3, §4.1</a>). Vendors often quote the sum of both directions: the 900 GB/s NVLink figure is 450 GB/s each way, and Blackwell's 1,800 GB/s is 900 GB/s each way (<a href="https://www.baseten.co/inference-engineering/book/03-hardware/instances/">Inference Engineering, §3.3</a>).</p>
-<p>The details depend on the part and what is counted. DeepSeek does not name the GPUs its own service uses, so the specifications here are representatives from outside sources, not a description of its deployment. Two rules survive: moving down the ladder makes capacity larger and access slower by orders of magnitude, and the right home for data depends on how often it is read and how long it must live. Both return when the chapter turns to the KV cache.</p>
-<h3 id="what-a-gpu-is-good-at">What a GPU is good at</h3>
-<p>A central processing unit, or CPU, is built to finish one stream of instructions quickly: a few powerful cores, large caches, branch prediction and out-of-order execution. A graphics processing unit, or GPU, is built for the other job: to apply the same simple operation to thousands of independent pieces of data. Inference Engineering calls GPUs "throughput machines" and CPUs better at "complex sequential execution" (<a href="https://www.baseten.co/inference-engineering/book/03-hardware/gpu-architecture/">§3.1</a>). A Transformer is mostly matrix multiplication, which is exactly the many-identical-operations shape a GPU rewards.</p>
-<p>Inside a GPU are many <strong>streaming multiprocessors</strong>, or SMs: 132 on an H100 and 148 on a B200 (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model, Part 12</a>). Each SM has three kinds of arithmetic unit. <strong>CUDA cores</strong> do scalar and vector arithmetic. <strong>Tensor Cores</strong> do the matrix multiply-and-accumulate that the Transformer mostly needs. Special function units handle operations such as the exponentials inside softmax (<a href="https://www.baseten.co/inference-engineering/book/03-hardware/gpu-architecture/">Inference Engineering, §3.1</a>). The Tensor Cores dominate: an H100 can do about 990 trillion BF16 FLOPs a second through them, compared with about 66 trillion FP32 FLOPs through its vector cores, about 15 to one. Some sources quote 33.5 trillion for the vector cores by counting each fused multiply-add once; NVIDIA counts it as two FLOPs (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model, Part 12</a>).</p>
-<p>A GPU is therefore not simply a faster CPU. It wins by doing the same operation in bulk, and it pays for that with a need for bulk work. When one token arrives, each weight matrix does a matrix-vector product: one use of every weight and a single column of arithmetic. When a thousand tokens arrive together, the same weight is used a thousand times. The Tensor Cores are fed in both cases; only in the second is there enough arithmetic to occupy them.</p>
-<p>The CPU still matters. It tokenises text, prepares the next batch, launches the GPU's kernels and moves data across the host link. The V3 hardware paper notes that latency-sensitive kernel launches and network processing need CPUs with base frequencies above 4 GHz and enough cores per GPU (<a href="https://arxiv.org/html/2505.09343v2#S6.SS2">§6.2</a>). The CPU is the conductor; it does not play the notes.</p>
-<h3 id="bytes-flops-and-the-ridge-point">Bytes, FLOPs and the ridge point</h3>
-<p>A FLOP is an amount of arithmetic; FLOP/s is a rate. This book uses decimal units: 1 GB is 10⁹ bytes and 1 TB/s is 10¹² bytes a second. Where a source uses binary units, the chapter says GiB or MiB and means powers of 1,024.</p>
-<p>Specification sheets compound the confusion. They often quote a rate with 2:4 structured sparsity, which doubles the dense rate by skipping half the values; inference on dense weights gets no discount. The H100's 1.979 × 10¹⁵ BF16 FLOP/s is its sparse rate; 9.89 × 10¹⁴ is dense (<a href="https://jax-ml.github.io/scaling-book/roofline/">How to Scale Your Model, Part 1</a>; <a href="https://www.baseten.co/inference-engineering/book/03-hardware/gpu-architecture/">Inference Engineering, §3.1</a>). They also quote peaks that ordinary kernels do not reach: the scaling book estimates H100s and B200s typically achieve 80% to 85% of claimed peak (<a href="https://jax-ml.github.io/scaling-book/roofline/">Part 1</a>). Peak is a ceiling, not a forecast.</p>
-<div class="table-wrap table-scroll" role="region" aria-label="Table 1" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">GPU</th>
-<th scope="col">Introduced</th>
-<th scope="col" class="ta-r">HBM</th>
-<th scope="col" class="ta-r">HBM bandwidth</th>
-<th scope="col" class="ta-r">BF16 dense</th>
-<th scope="col" class="ta-r">FP8 dense</th>
-<th scope="col" class="ta-r">FP4 dense</th>
-<th scope="col" class="ta-r">BF16 ridge</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="GPU">H100 SXM</td>
-<td data-label="Introduced">2022</td>
-<td class="ta-r" data-label="HBM">80 GB</td>
-<td class="ta-r" data-label="HBM bandwidth">3.35 TB/s</td>
-<td class="ta-r" data-label="BF16 dense">9.89 × 10¹⁴ FLOP/s</td>
-<td class="ta-r" data-label="FP8 dense">1.98 × 10¹⁵ FLOP/s</td>
-<td class="ta-r" data-label="FP4 dense">none</td>
-<td class="ta-r" data-label="BF16 ridge">295 FLOPs/byte</td>
-</tr>
-<tr>
-<td data-label="GPU">H200</td>
-<td data-label="Introduced">2023</td>
-<td class="ta-r" data-label="HBM">141 GB</td>
-<td class="ta-r" data-label="HBM bandwidth">4.8 TB/s</td>
-<td class="ta-r" data-label="BF16 dense">9.89 × 10¹⁴ FLOP/s</td>
-<td class="ta-r" data-label="FP8 dense">1.98 × 10¹⁵ FLOP/s</td>
-<td class="ta-r" data-label="FP4 dense">none</td>
-<td class="ta-r" data-label="BF16 ridge">206 FLOPs/byte</td>
-</tr>
-<tr>
-<td data-label="GPU">B200</td>
-<td data-label="Introduced">2024</td>
-<td class="ta-r" data-label="HBM">192 GB</td>
-<td class="ta-r" data-label="HBM bandwidth">8.0 TB/s</td>
-<td class="ta-r" data-label="BF16 dense">2.25 × 10¹⁵ FLOP/s</td>
-<td class="ta-r" data-label="FP8 dense">4.50 × 10¹⁵ FLOP/s</td>
-<td class="ta-r" data-label="FP4 dense">9.0 × 10¹⁵ FLOP/s</td>
-<td class="ta-r" data-label="BF16 ridge">281 FLOPs/byte</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>From <a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model, Part 12</a> for the specifications. H100 and B200 dates are from <a href="https://www.baseten.co/inference-engineering/book/03-hardware/gpu-architecture-generations/">Inference Engineering, §3.2</a>; 2023 is the H200's announcement year. Dense means without sparsity. The H100 BF16 figure is 9.89 × 10¹⁴ in <a href="https://jax-ml.github.io/scaling-book/roofline/">Part 1</a> and rounds to 9.9 × 10¹⁴ in Part 12. Ridges are calculated: dense BF16 FLOP/s ÷ HBM bandwidth. Vendor figures vary with the SKU and clock.</em></p>
-<p>Divide peak FLOP/s by bandwidth: 9.89 × 10¹⁴ ÷ (3.35 × 10¹²) = 295 FLOPs per byte on the H100. This is the <strong>ridge point</strong>, the ratio of arithmetic to bytes at which a machine is equally limited by both. An algorithm doing fewer than 295 FLOPs per byte fetched is held back by the byte rate. The 295 matches the critical batch size the scaling book derives for a BF16 matrix multiplication on an H100 (<a href="https://jax-ml.github.io/scaling-book/roofline/">Part 1</a>). A lower-precision Tensor Core raises the ceiling: the H100's FP8 rate of 1.98 × 10¹⁵ FLOP/s doubles the ridge to 590 FLOPs per byte. B200's BF16 ridge is 2.25 × 10¹⁵ ÷ (8.0 × 10¹²) = 281 FLOPs per byte. The machine changed; the ridge stayed in the same neighbourhood.</p>
-<h3 id="arithmetic-intensity-and-the-roofline">Arithmetic intensity and the roofline</h3>
-<p>The other half belongs to the algorithm. Its <strong>arithmetic intensity</strong> is the FLOPs it performs divided by the bytes it reads from or writes to memory. A BF16 dot product of length <em>N</em> does 2<em>N</em> − 1 FLOPs for 4<em>N</em> + 2 bytes: about 0.5 FLOP per byte (<a href="https://jax-ml.github.io/scaling-book/roofline/">How to Scale Your Model, Part 1</a>). Decode attention has that shape, and 0.5 is far below 295.</p>
-<p>A matrix multiplication sits at the other end because each loaded number is reused. Multiply a batch of <em>B</em> token vectors <em>X</em> of shape <em>B</em> × <em>D</em> by a weight matrix <em>W</em> of shape <em>D</em> × <em>F</em>, in BF16. The arithmetic is 2<em>BDF</em> FLOPs; the bytes are 2(<em>BD</em> + <em>DF</em> + <em>BF</em>) for activations, weights and output. When <em>B</em> is much smaller than <em>D</em> and <em>F</em>, the weights dominate and the intensity is about <em>B</em> FLOPs per byte (<a href="https://jax-ml.github.io/scaling-book/roofline/">How to Scale Your Model, Part 1</a>). At 64 tokens, about 64; at 1,024 tokens, about 1,024. Only the second passes the H100's ridge. The batch counts tokens, not conversations: 64 sequences of 1,000 tokens make a token batch of 64,000 and an intensity in the thousands.</p>
-<p>Figure 5.2 draws the comparison as a <strong>roofline</strong>. On a log-log plot of attainable FLOP/s against intensity, the memory limit is a diagonal line, bandwidth times intensity, and the compute limit is a horizontal line, peak FLOP/s. The lower of the two is the ceiling. Left of the ridge the diagonal wins and the algorithm is memory-bandwidth-bound; right of it the flat line wins and it is compute-bound.</p>
-<figure class="fig" id="fig-05-2"><div class="fig-plate"><img src="figures/05-2-roofline.svg" alt="Figure 5.2. A log-log roofline chart for one H100 SXM, from 989 TFLOP/s of dense BF16 arithmetic and 3.35 TB/s of HBM bandwidth. The horizontal axis is arithmetic intensity in FLOPs per byte, 0.1 to 10,000; the vertical axis is attainable throughput in TFLOP/s, 0.1 to 2,000. The blue BF16 roof rises with the bandwidth line to 989 TFLOP/s at 295 FLOPs per byte, then runs flat. An orange dashed FP8 roof does the same to 590 FLOPs per byte and 1,978 TFLOP/s. The area left of the BF16 ridge is shaded pale blue, memory-bandwidth-bound; right is pale green, compute-bound. Three blue dots on the BF16 roof mark batch 1 at intensity 1 (3.35 TFLOP/s), a 64-token matrix at 64 FLOPs per byte (214 TFLOP/s), and a 1,024-token prefill matrix at 1,024 FLOPs per byte (989 TFLOP/s). A footer gives the source and B200's BF16 ridge of 281." width="760" height="492" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 5.2.</span> The H100's roofline in BF16 and FP8, with three points on the BF16 roof: a single token, a 64-token batch and a 1,024-token batch.</figcaption></figure>
-<p>A roofline is an upper bound, not a measurement. It assumes peak bandwidth for exactly the bytes listed, peak arithmetic and complete overlap. Real kernels fall short because they reload tiles, wait on dependencies or leave SMs idle. The roofline's use is to show which ceiling an algorithm is near, and therefore which number would pay to improve.</p>
-<p>Attention has its own curve. For one head with <em>T</em> queries and <em>S</em> keys of width <em>D</em>, the two matrix products <em>QK</em>ᵀ and <em>AV</em> perform about 4<em>STD</em> FLOPs. Reading the queries, keys, values and output at 2 bytes each moves 4<em>D</em>(<em>S</em> + <em>T</em>) bytes, so the arithmetic intensity is about <em>ST</em>/(<em>S</em> + <em>T</em>) (<a href="https://jax-ml.github.io/scaling-book/inference/">How to Scale Your Model, Part 7</a>). In prefill, <em>S</em> = <em>T</em> = the prompt length, so the intensity is about <em>T</em>/2: a 4,096-token prompt gives about 2,048 FLOPs per byte, well inside the compute-bound region. In decode, <em>T</em> = 1 and <em>S</em> is the cache length; <em>S</em>/(<em>S</em> + 1) approaches 1. Decode attention stays near 1 FLOP per byte whatever the context. Each request also has its own cache, so adding requests adds cache bytes as well as arithmetic. Attention during decode is therefore almost always memory-bandwidth-bound; the softmax and causal mask do not change the conclusion.</p>
-<h3 id="reading-a-prompt-and-writing-an-answer">Reading a prompt and writing an answer</h3>
-<p>The two phases of serving fall on opposite sides of the ridge. In <strong>prefill</strong>, the model reads the prompt: all its tokens are known, so they pass through each layer together as a matrix-matrix product with a large token batch. Its arithmetic intensity is high and its time is largely compute-bound; the wait is measured as <strong>time to first token</strong>, or TTFT. In <strong>decode</strong>, the model writes the answer: one token per step per request, each fed back as the next input. A token batch of one makes matrix-vector products with low intensity, and the step is memory-bandwidth-bound; the pace is measured as <strong>time per output token</strong>, or TPOT (<a href="https://arxiv.org/html/2401.09670v3#S2.SS1">DistServe, §2.1</a>; <a href="https://www.baseten.co/inference-engineering/book/02-models/calculating-inference-bottlenecks/">Inference Engineering, §2.4</a>).</p>
-<p>The asymmetry has a price tag. A dense 16-billion-parameter BF16 model, the size of V4.1's written-token count if every parameter were active and stored in 16 bits, is 32 GB of weights. At 3.35 TB/s that is 9.55 ms to read once for one token; its 32 billion FLOPs take 0.032 ms. Prefill of 4,096 tokens by a dense 8-billion-parameter BF16 model, the size of V4.1's read-token count in the same toy, does 2 × 8 × 10⁹ × 4,096 = 6.55 × 10¹³ FLOPs. At 9.89 × 10¹⁴ FLOP/s that is 66 ms, against 4.8 ms to read its 16 GB of weights once (calculated). The readiness of the arithmetic has flipped: the prompt is compute-bound. Even at a few hundred tokens, the scaling book finds dense prefill normally compute-bound, with decode the phase that struggles to fill the units (<a href="https://jax-ml.github.io/scaling-book/inference/">Part 7</a>).</p>
-<p>For a decode step at small batch, the scaling book gives a lower bound on the time: weight bytes read plus KV cache bytes read, divided by memory bandwidth (<a href="https://jax-ml.github.io/scaling-book/inference/">Part 7</a>). The weights are the same for every request; the cache belongs to each request. With no batching the weights dominate. The cache becomes a larger term as context grows, as concurrent requests grow, or as weights shrink. Prefill reads no existing cache for its new tokens, only writes new entries.</p>
-<p>V4.1's architecture moves both terms. Its 40 layers are split into 20 encoder and 20 decoder layers; most prompt tokens stop after layer 20, which the report says nearly halves prefill computation and is why about 8 billion parameters are active per token read versus 16 billion per token written (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS1">§2.1</a>; <a href="ch09.html">chapter 9</a>). Its cache takes 890 bytes per token, a quarter of V4-Flash's, so a million-token session holds 933 MB in HBM (<a href="https://arxiv.org/html/2609.19969v1#S0.F1">V4.1 report, Figure 1</a>; <a href="ch11.html">chapter 11</a>). The report's Figure 2 shows that extending context 256-fold, from 4K to 1M, adds only a quarter to single-token decode FLOPs once FP8 and FP4 operations are weighted by cost (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>). The cache still grows linearly, and every extra byte read has a bandwidth price.</p>
-<h3 id="batching-latency-and-throughput">Batching, latency and throughput</h3>
-<p>A serving GPU has two measures of success. <strong>Latency</strong> is the wait of one request: its time to first token and then its time per output token. <strong>Throughput</strong> is the number of tokens the whole machine produces per second, summed over every request. An offline evaluation may care only about throughput; a person waiting for an answer notices latency.</p>
-<p>Batching turns the machine's weakness into its strength. If <em>B</em> requests each contribute one token, the same weight read supplies all <em>B</em> tokens. The weight bytes stay roughly the same while the FLOPs grow <em>B</em>-fold, so the arithmetic intensity of the decode matrix rises from about 1 towards <em>B</em>. Throughput rises almost for free until the token batch crosses the ridge; after that, the arithmetic units are full and more tokens add time in proportion. The scaling book's worked example makes the trade concrete: a 30-billion-parameter dense model in int8 on a 16-chip TPU v5e slice, with an 8,192-token context and 100 kB/token caches, has a lower bound of 2.5 ms for a 4-token decode step and 21 ms for a 256-token step. The bigger step does 64 times the work in about 8 times the time, and delivers about 7.8 times the tokens a second from the source's unrounded lower bounds (printed values give 7.6) (calculated). Per-request latency worsened; service throughput improved (<a href="https://jax-ml.github.io/scaling-book/inference/">How to Scale Your Model, Part 7</a>).</p>
-<p>Two qualifications keep the picture honest. First, memory capacity bounds the batch. Each active request holds a KV cache in HBM; at 890 bytes per token, a million-token request takes 933 MB, so an 80 GB H100 can hold only a limited number beside the weights. The report's cache compression is what makes large batches of long requests possible. Second, a sparse mixture-of-experts layer splits its token batch across experts. V4.1 sends each token to 6 of 384 routed experts in each layer (<a href="https://arxiv.org/html/2609.19969v1#S2.SS1">V4.1 report, §2.1</a>; <a href="ch12.html">chapter 12</a>). The critical batch of about 295 tokens applies to one weight matrix, not to the server's whole batch: an expert that sees 32 tokens from a batch of 2,048 is still memory-bound. That is why serving systems use wide expert parallelism for decode (<a href="ch26.html">chapter 26</a>).</p>
-<p>Serving software also fills the gaps between requests. <strong>Continuous batching</strong> lets a request join the batch after the current step and a finished request leave, rather than waiting for a fixed batch to drain (<a href="https://arxiv.org/html/2309.06180v1#S2.SS3">PagedAttention, §2.3</a>). Prefill and decode interfere when they share a batch: a long prompt delays every decoding request, and continuous decoding stalls prefill's arithmetic. Disaggregating them, running prefill and decode on separate pools, is a common response (<a href="https://arxiv.org/html/2401.09670v3#S1">DistServe, §1</a>). All of it rests on the same roofline: prefill has many tokens and few bytes, decode few tokens and many bytes.</p>
-<h3 id="from-32-bits-down-to-4">From 32 bits down to 4</h3>
-<p>A floating-point number has a sign bit, an exponent field and a fraction field. For a normal value with <em>e</em> exponent bits, <em>f</em> fraction bits and bias <em>b</em>, it is (−1)^sign × (1 + fraction ÷ 2^f) × 2^(exponent − b). The leading 1 is implicit, so the format has <em>f</em> + 1 bits of precision. A smaller exponent means narrower range; a smaller fraction means coarser steps. <a href="appendix-c.html#how-a-floating-point-format-is-laid-out">Appendix C</a> gives the full tables.</p>
-<p>FP32, with 1 sign, 8 exponent and 23 fraction bits, has 24 bits of precision, a range to about 3.4 × 10³⁸, and 4 bytes. BF16 keeps 8 exponent bits and cuts the fraction to 7: 8 bits of precision, the same range, 2 bytes. FP16 has 5 exponent and 10 fraction bits: 11 bits of precision, a largest finite value of 65,504, 2 bytes. FP8 E4M3, with 4 and 3, holds at most 448 and has 4 bits of precision; E5M2, with 5 and 2, holds at most 57,344 and has 3 (<a href="https://arxiv.org/html/2209.05433v2#S3">FP8 Formats for Deep Learning, §3</a>). FP4 E2M1 has 2 exponent bits, 1 fraction bit and 2 bits of precision; its 16 codes run from −6 to 6, with steps that double as values grow (<a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">Introducing NVFP4</a>). Figure 5.3 draws the layouts and codes; <a href="appendix-c.html#the-formats-used-or-compared-here">appendix C</a> lists the ranges.</p>
-<figure class="fig" id="fig-05-3"><div class="fig-plate"><img src="figures/05-3-formats-and-scales.svg" alt="Figure 5.3. Three stacked panels on number formats. The top panel rows of one-bit boxes show FP32 (1 sign, 8 exponent, 23 fraction; 24 bits of precision; largest 3.4 × 10³⁸), BF16 (1, 8, 7; 8 bits; largest 3.4 × 10³⁸), FP16 (1, 5, 10; 11 bits; largest 65,504), FP8 E4M3 (1, 4, 3; 4 bits; largest 448) and FP4 E2M1 (1, 2, 1; 2 bits; largest 6). Sign boxes are orange, exponent boxes blue and fraction boxes green. The middle panel plots the eight non-negative FP4 codes on a line from 0 to 6: 0, 0.5, 1, 1.5, 2, 3, 4 and 6, with steps of 0.5 up to 2 and then 1, 1 and 2. The bottom panel shows 16 four-bit codes, each labelled q, sharing one byte labelled s, an E4M3 scale; decoded values are s × q. A line below works one V4.1 main KV entry: 512 codes = 32 groups, 256 B of codes plus 32 B of scales = 288 B." width="760" height="616" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 5.3.</span> Bits, FP4 codes and a shared scale: how FP32, BF16, FP16, FP8 and FP4 trade range for precision.</figcaption></figure>
-<p>V4.1 uses the wider formats for small, sensitive tensors: FP32 for mHC's fixed parameters, attention sinks and gate biases, and BF16 for normalisation weights and the rest. Most dense matrices are FP8, and the routed experts are FP4. The short sliding windows stay in FP8 and the main KV entry is FP4; the report calls the drop in quality from the FP4 cache marginal, while the window is more sensitive (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">V4.1 report, §2.4.4</a>; <a href="ch11.html">chapter 11</a>). A parameter takes 4 bytes in FP32, 2 in BF16 or FP16, 1 in FP8 and half a byte in FP4, before scales.</p>
-<p>FP4 needs help with range. Its non-zero codes run only from 0.5 to 6, so a weight of 0.003 has no 4-bit code. The fix is a <strong>scale</strong>, a multiplier shared by a group of neighbours: each value is stored as a code <em>q</em> and decoded as <em>s</em> × <em>q</em>. In V4.1's main cache, 16 values share one E4M3 scale; 512 values make 32 groups, or 256 bytes of codes and 32 bytes of scales. The largest possible value is the largest code times the largest scale, 6 × 448 = 2,688, far above the cache's values (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">V4.1 report, §2.4.4</a>; <a href="appendix-c.html#shared-scales">appendix C</a>). The OCP MX formats use one power-of-two E8M0 scale per 32 values; NVFP4 uses an E4M3 scale per 16 plus one FP32 scale for the tensor. V4.1's cache takes the 16-value grouping of NVFP4 without the global scale. Appendix C's <a href="appendix-c.html#which-scale-each-part-uses">table of scales</a> lists the scale for each part of the model.</p>
-<p>Formats buy speed in two places. Fewer bits mean fewer bytes, so the same bandwidth delivers more parameters a second and more fit in HBM. Lower precision also means a higher Tensor Core rate: the H100's FP8 rate is twice its BF16 rate, and the B200's FP4 rate is four times its BF16 rate. The gain is not a clean doubling: scales add bytes and take arithmetic to apply. Inference Engineering reports that moving down one precision step generally yields 30% to 50% better performance rather than 100% (<a href="https://www.baseten.co/inference-engineering/book/05-techniques/quantization/">§5.1</a>). V4.1's FP4 main cache is a storage and bandwidth saving above all: its values are dequantised before attention rather than multiplied in FP4 (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">V4.1 report, §2.4.4</a>). The roofline moves with the format: FP8 doubles the ridge, but if both the arithmetic and the weights drop to half their bytes, the critical batch is roughly unchanged.</p>
-<h3 id="the-memory-wall">The memory wall</h3>
-<p>The ladder is not a fixed backdrop. The V3 hardware paper reports that model memory demands have grown by more than 1,000% a year while high-speed memory capacity, HBM included, has grown by less than 50% a year (<a href="https://arxiv.org/html/2505.09343v2#S2.SS1">Insights into DeepSeek-V3, §2.1</a>).</p>
-<p>The effect is sharpest in decode. A matrix-matrix product in prefill is a <strong>GEMM</strong>, general matrix multiplication; one token's decode turns the same layer into a <strong>GEMV</strong>, a matrix-vector product. The paper describes the result: "the computation shifts from GEMM to GEMV, which has a much lower compute-to-memory ratio. With modern hardware offering hundreds of TFLOPS, GEMV quickly becomes limited by memory bandwidth" (<a href="https://arxiv.org/html/2505.09343v2#S2.SS1.SSS2">§2.1.2</a>). DeepSeek's models respond in the language of this chapter. Multi-head latent attention compresses the KV cache, FP8 halves the bytes of many weights, and sparse experts keep the active count small: V3 had 671 billion parameters but about 37 billion active per token (<a href="https://arxiv.org/html/2505.09343v2#S2.SS2">§2.2</a>). V4.1's backbone has 552 billion parameters, Engram another 196 billion, and about 8 or 16 billion active; its global cache is 890 bytes per token and its persistent cache about an eighth of V4-Flash's (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">§3.2.1</a>). The cache has been cut 437-fold from V1, but the gap between arithmetic and memory has not gone away.</p>
-<p>The ladder also appears inside a single service. V4.1 keeps the live global KV in HBM at 890 bytes per token; the short sliding-window states in a pool from 10% of host DRAM, with a lifetime of minutes; and the persistent global KV on SSD in a 3FS cluster, with a promised lifetime of at least 72 hours. Caches travel between prefill and decode machines over the network (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>; <a href="ch27.html">chapter 27</a>). Each home matches the speed of a rung to the lifetime and reuse of the data. Putting everything in HBM would run out of room or money; trusting SSDs for live decode would be too slow.</p>
-<h3 id="estimating-on-paper">Estimating on paper</h3>
-<p>The arithmetic of the roofline is simple enough to do in the margin. Count the bytes that must move, count the FLOPs, and divide each by the rate of the resource that must move it. The larger time is a lower bound on the step, approached when the two overlap. If a weight sits on a slower rung, use that rung's bandwidth.</p>
-<p>The same counts as formulas, where <em>B</em> is the number of tokens in a batch, <em>D</em> inputs and <em>F</em> outputs describe a weight matrix, and the factor 2 is one FLOP for a multiply and one for an add:</p>
-<pre><code class="language-text">T_math   = FLOPs ÷ (FLOPs per second)
-T_memory = bytes ÷ (bytes per second)
-T_step  ≥ max(T_math, T_memory)                  with perfect overlap
-
-intensity = FLOPs ÷ bytes
-ridge     = (FLOPs per second) ÷ (bytes per second)
-
-a BF16 matrix multiplication  X[B, D] × W[D, F] → Y[B, F]
-  FLOPs = 2·B·D·F
-  bytes = 2·(B·D + D·F + B·F)
-  intensity = B·D·F ÷ (B·D + D·F + B·F)  ≈ B   when B ≪ D, F
-
-decode at small batch, with a cache:
-  T_memory ≈ (weight bytes + batch × cache bytes per token) ÷ bandwidth
-  T_math   ≈ 2 × batch × active parameters ÷ (FLOPs per second)
-</code></pre>
-<p>The block leaves out attention's growing FLOPs, writes of activations and outputs, kernel start-up, imperfect overlap and the extra traffic of a model split across chips. "Small batch" matters because the cache term becomes comparable to the weights when the batch is large or the context is long. Every weight is assumed read once.</p>
-<p>A worked scale for V4.1: it writes a token with about 16 billion active parameters. At the checkpoint's average storage of 5.35 bits, they would take 16 × 10⁹ × 5.35 ÷ 8 = 10.7 GB (calculated). At the H100's 3.35 TB/s that reads in 3.2 ms; at the B200's 8 TB/s, in 1.34 ms. This is an order-of-magnitude check, not the real figure: the average mixes 4-bit experts, 8-bit matrices and 16- or 32-bit leftovers, the active subset may differ, and Engram's rows are read from host memory. <a href="ch16.html">Chapter 16</a> counts the actual active parameters, and <a href="ch26.html">chapter 26</a> gives measured serving times.</p>
-<p>DeepSeek's hardware paper shows how a paper estimate can steer a design. For V3's decode, with each device holding one expert and about 32 tokens a step, the two all-to-all communications over a 400 Gbit/s InfiniBand link take 120.96 µs. Under dual micro-batch overlap the paper counts two a layer: 61 × 2 × 120.96 µs = 14.76 ms per output token, about 67 tokens a second, as the communication-limited ceiling. With a GB200 NVL72 fabric at 900 GB/s the communication time falls to 6.72 µs, giving 0.82 ms a token, about 1,200 tokens a second (<a href="https://arxiv.org/html/2505.09343v2#S2.SS3.SSS2">Insights into DeepSeek-V3, §2.3.2</a>). The authors call the second figure "purely theoretical" and say real throughput is significantly lower because GPU efficiency drops at small batches. The estimate is a map of which rung will limit the design next.</p>
-</section>
-<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
-<h2 id="the-readers-check">The reader's check</h2>
-<p>Work out the least time an H100 SXM needs to read a dense model's weights for one token, and compare it with the time for the arithmetic. You need:</p>
+<p>The examples use V1 67B and a B200, because all tokens of V1 use the same weights. V4.1 comes back in the reader's check.</p>
+<h3 id="many-small-processors">Many small processors</h3>
+<p>The main processor of a computer, its CPU, has a few strong cores. NVIDIA's own machine for eight B200s has two CPUs with 56 cores each (<a href="https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html">NVIDIA</a>). Such cores are good at long chains of different steps, where each step depends on the one before.</p>
+<p>A GPU is built the other way round. It has many small processors, which NVIDIA calls streaming multiprocessors, or <strong>SMs</strong>. They're at their best when they all do the same simple step, each with its own numbers. A B200 has 148 of them (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model</a>).</p>
+<p>Inside each SM are units that can do only one thing, multiply two small matrices and add up the results. On an H100, an older GPU, they do 990 of its 1,056 trillion operations a second (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model</a>). That suits neural networks, whose layers are mostly large matrices (<a href="ch02.html">chapter 2</a>). A large multiplication is cut into tiles, and every SM works on some of them (<a href="ch19.html">chapter 19</a>).</p>
+<p>So a GPU is fast when it can work on one large multiplication. It's slow when the steps are small, when they depend on each other, or when the numbers come from far away.</p>
+<h3 id="where-the-numbers-live">Where the numbers live</h3>
+<p>Figure 5.1 shows four places for numbers. Going down, they get larger and slower.</p>
+<figure class="fig" id="fig-05-1"><div class="fig-plate"><img src="figures/05-1-memory-ladder.svg" alt="Figure 5.1. Four rows, from the smallest and fastest place to the largest and slowest, each with a bar for its size and one for its speed. On the chip itself, 126 MB hold the numbers in use right now, at a speed that isn't published. GPU memory holds 192 GB, the weights and the KV cache of texts in work, and is read at 8,000 GB a second. Ordinary memory holds 2 TB for eight GPUs, among it Engram's tables and windows for later, and is read at 64 GB a second. The SSDs of a storage machine hold 615 TB, the long-range entries of the last days, and are read at 40 GB a second or more." width="760" height="362" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 5.1.</span> The memory ladder, for a machine with B200 GPUs.</figcaption></figure>
 <ul>
-<li>A dense model with 16 billion parameters, each stored in BF16 at 2 bytes. Think of this as V4.1's written-token count in a simpler world where every parameter is active and all are BF16.</li>
-<li>H100 SXM figures: 3.35 TB/s of HBM bandwidth and 9.89 × 10¹⁴ BF16 FLOP/s dense, not the doubled sparse figure.</li>
-<li>Each parameter takes part in one multiply and one add per token, so 2 FLOPs per parameter.</li>
-<li>1 TB/s = 10¹² bytes a second and 1 ms = 10⁻³ seconds.</li>
+<li><strong>On the chip.</strong> Arithmetic can only use numbers that are here. Each SM has half a megabyte of its own, and all of them share 126 MB (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model</a>). That's less than a thousandth of V1's weights, so they come and go in pieces.</li>
+<li><strong>In GPU memory.</strong> This memory sits right next to the chip. The speed at which it can be read is its <strong>bandwidth</strong>, 8,000 GB a second on a B200. Whatever a step needs should be here: the weights, and the KV cache of every text in work.</li>
+<li><strong>In ordinary memory.</strong> This belongs to the machine around the GPUs, 2 TB for eight of them in NVIDIA's own (<a href="https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html">NVIDIA</a>). A GPU reaches it over a link of 16 lanes. In the current generation, 160 lanes carry 640 GB a second (<a href="https://arxiv.org/html/2505.09343v2#S6.SS2">Insights into V3, §6.2</a>), so 16 carry 64. That's 125 times as slow as GPU memory.</li>
+<li><strong>On SSDs.</strong> These drives keep their contents without power. DeepSeek recommends storage machines with 20 SSDs of 30.73 TB each, which deliver at least 40 GB a second (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L101">deployment Q&amp;A</a>).</li>
 </ul>
-<p>Try it before reading on.</p>
+<p>The differences are large enough to decide what's possible. Reading V1's weights once takes 17 milliseconds from GPU memory, 2.1 seconds from ordinary memory and 3.4 seconds from such a storage machine (calculated).</p>
+<h3 id="the-time-of-a-step-on-paper">The time of a step, on paper</h3>
+<p>Two divisions give a first estimate for any step:</p>
+<pre><code class="language-text">time to calculate = operations / operations per second
+time to read      = bytes / bytes per second
+</code></pre>
+<p>A GPU can do both at once, and read the next weights while it works with the last ones. So a step takes at least as long as the longer of the two, and at most as long as both together (<a href="https://jax-ml.github.io/scaling-book/roofline/">How to Scale Your Model</a>). For one token of V1 67B:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Step</th>
-<th scope="col">Working</th>
-<th scope="col" class="ta-r">Result</th>
+<th scope="col"></th>
+<th scope="col">Amount</th>
+<th scope="col">A B200's speed</th>
+<th scope="col">Time</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Step">Weight bytes</td>
-<td data-label="Working">16 × 10⁹ × 2</td>
-<td class="ta-r" data-label="Result">32 × 10⁹ bytes (32 GB)</td>
+<td data-label="">Calculate</td>
+<td data-label="Amount">134 billion operations</td>
+<td data-label="A B200&#x27;s speed">2.25 × 10¹⁵ a second</td>
+<td data-label="Time">0.06 ms</td>
 </tr>
 <tr>
-<td data-label="Step">Arithmetic for one token</td>
-<td data-label="Working">16 × 10⁹ × 2</td>
-<td class="ta-r" data-label="Result">32 × 10⁹ FLOPs (32 GFLOPs)</td>
-</tr>
-<tr>
-<td data-label="Step">Time to read the weights</td>
-<td data-label="Working">32 × 10⁹ ÷ (3.35 × 10¹²)</td>
-<td class="ta-r" data-label="Result">9.55 × 10⁻³ s (9.55 ms)</td>
-</tr>
-<tr>
-<td data-label="Step">Time for the arithmetic</td>
-<td data-label="Working">32 × 10⁹ ÷ (9.89 × 10¹⁴)</td>
-<td class="ta-r" data-label="Result">3.24 × 10⁻⁵ s (0.032 ms)</td>
-</tr>
-<tr>
-<td data-label="Step"><strong>Least time per token</strong></td>
-<td data-label="Working"><strong>max(9.55, 0.032)</strong></td>
-<td class="ta-r" data-label="Result"><strong>9.55 ms, at most about 105 tokens/s</strong></td>
+<td data-label="">Read</td>
+<td data-label="Amount">134 billion bytes</td>
+<td data-label="A B200&#x27;s speed">8 × 10¹² a second</td>
+<td data-label="Time">17 ms</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Calculated from the H100 SXM figures in the bullets above, with 1 TB/s = 10¹² bytes a second and 1 ms = 10⁻³ seconds. Times are rounded.</em></p>
-<p>The answer is a floor, not a forecast. It assumes one full pass over the weights, at full bandwidth, perfect overlap and no reads of the KV cache, activations or outputs. Under those assumptions a single request could write at most 1 ÷ 0.00955 = 104.7 tokens a second. The arithmetic finishes about 295 times sooner (9.55 ÷ 0.0324). That factor is the H100's ridge point divided by the algorithm's intensity: 295 FLOPs per byte for the machine, about 1 FLOP per byte for the batch-one matrix-vector product (2 FLOPs for each 2-byte weight). Memory dominates by exactly that ratio, which is why decode at small batch is memory-bound. A newer B200, at 8 TB/s and 2.25 × 10¹⁵ BF16 FLOP/s, would take 4.0 ms for the same weight pass. Real decode reads a cache and falls short of peak; the floor is what remains true whatever the kernel.</p>
-<p><strong>A second check.</strong> How large is V4.1's global KV cache at its full context, and how long would one end-to-end pass over it take? The report gives 890 bytes per token and a context of 1,048,576 tokens (<a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a>, <a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1</a>). The product is 890 × 1,048,576 = 933,232,640 bytes. That is 933 MB in decimal units, or exactly 890 MiB, since 890 × 2²⁰ = 933,232,640. At 3.35 TB/s the read takes 933,232,640 ÷ (3.35 × 10¹²) = 0.000279 s, or 0.279 ms. At the 40 GB/s read rate DeepSeek recommends for a KV-store server, the same bytes take 23.3 ms, 84 times longer (<a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md?plain=1#L101">deployment Q&amp;A</a>). A decode step does not read every byte of the cache; <a href="ch10.html">chapter 10</a> shows which entries are selected. The second check is the bandwidth-time rule again: time = bytes ÷ bandwidth, with the rung chosen by where the bytes live.</p>
-</section>
-<section class="chapter-sec sec-gaps" aria-labelledby="what-this-chapter-leaves-out">
-<h2 id="what-this-chapter-leaves-out">What this chapter leaves out</h2>
+<p>Real steps take longer. A B200 usually reaches only 80 to 85% of its promised operations (<a href="https://jax-ml.github.io/scaling-book/roofline/">How to Scale Your Model</a>). An estimate like this one is a limit that no program can beat. That's what makes it useful: a plan that's too slow on paper will be too slow in practice.</p>
+<p>Memory is even simpler, since it's the count of numbers times the bytes that each one takes. V1's weights take 67.0 billion × 2 bytes = 134 GB. They fit on a B200, with 58 GB to spare.</p>
+<h3 id="many-texts-at-once">Many texts at once</h3>
+<p>The weights are the same for every text. So the GPU can fetch some of them once and use them for the next token of many texts, before it fetches more. As in training, such a group is called a batch (<a href="ch02.html">chapter 2</a>). Reading the weights takes as long as before, and only the arithmetic grows. In Figure 5.2, everything up to 281 tokens costs almost no extra time.</p>
+<figure class="fig" id="fig-05-2"><div class="fig-plate"><img src="figures/05-2-tokens-at-once.svg" alt="Figure 5.2. A chart with both scales in steps of ten. The horizontal axis is the number of tokens in the step, from 1 to 10,000, and the vertical axis its time, from 10 microseconds to 1 second. Reading the weights takes 17 milliseconds, however many tokens there are, and is a flat line. Calculating takes 60 microseconds for each token, a rising line. They cross at 281 tokens. To the left, the GPU waits for its memory. There lies a dot for writing, with 36 texts and one token each. To the right, the GPU is busy calculating. There lies a dot for reading a prompt of 4,096 tokens, at 244 milliseconds. A thick line follows whichever takes longer." width="760" height="322" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 5.2.</span> The time of one step, for different numbers of tokens. Calculated from the weights alone, without the KV cache.</figcaption></figure>
+<p>This makes reading a prompt very different from writing an answer:</p>
 <ul>
-<li><strong>Real kernels and their overheads.</strong> The bounds assume peak bandwidth, peak arithmetic and perfect overlap. Real kernels tile their work, reload some data, launch many operations and wait on dependencies; <a href="ch19.html">chapter 19</a> opens them, and <a href="ch26.html">chapter 26</a> gives measured serving times.</li>
-<li><strong>A model split over many GPUs.</strong> The ladder treats one accelerator. Splitting weights and caches across GPUs adds collective communication, partly overlapped with arithmetic; <a href="ch06.html">chapter 6</a> introduces the ways to split, and <a href="ch20.html">chapter 20</a> gives DeepSeek's arrangement. The bounds here describe one rung of that larger machine.</li>
-<li><strong>A mixture of experts, in full.</strong> The batch-size rule is stated for one dense matrix. In V4.1, six of 384 routed experts per layer see each token, so a batch is divided among many weight matrices and each expert's batch is smaller than the nominal batch. <a href="ch12.html">Chapter 12</a> explains routing; <a href="ch26.html">chapter 26</a> shows why decode uses wide expert parallelism.</li>
-<li><strong>Training and optimiser state.</strong> Only inference is estimated: one forward pass, 2 FLOPs per parameter per token. Training adds a backward pass and an optimiser state, roughly three times the FLOPs and much more memory (<a href="ch18.html">chapter 18</a>; <a href="ch21.html">chapter 21</a>).</li>
-<li><strong>DeepSeek's production hardware.</strong> Neither the V4.1 report nor the 1214 files name the GPUs, memory sizes or achieved bandwidth of its serving system. The deployment notes describe pool sizes and parallelism but not the GPU model; every device specification in this chapter is an outside representative. <a href="ch26.html">Chapter 26</a> records what the deployment notes do say.</li>
+<li><strong>Reading.</strong> All tokens of a prompt are there from the start, so they're a batch by themselves. For 4,096 tokens, the arithmetic takes 15 times as long as reading the weights. The GPU is busy, and its operations per second set the pace.</li>
+<li><strong>Writing.</strong> Each text gives one token per step, because the next one depends on it. It takes many texts to keep the GPU busy, and its bandwidth sets the pace.</li>
 </ul>
+<p>How many texts can there be? They share the weights, but each has a KV cache of its own. V1 keeps 389,120 bytes for each token (<a href="ch04.html">chapter 4</a>), so a text of 4,096 tokens takes 1.6 GB. In the 58 GB that are left, there's room for 36 texts.</p>
+<p>These caches have to be read in every step as well. For 36 texts, the GPU reads 191 GB, which takes 24 milliseconds, and calculates for 2.1. So it's busy for 9% of the time (calculated). That's still far better than with one text, since a step that takes 1.4 times as long gives 36 tokens instead of one.</p>
+<p>This is the reason for Part II of this book. A smaller cache leaves room for more texts and takes less time to read. V4.1 keeps 890 bytes for each token.</p>
+<p>V4.1 also makes one thing harder. In each layer, a token uses only 6 of the 384 experts, and the next token may use others. So the tokens of a batch share less of the reading. <a href="ch26.html">Chapter 26</a> shows how DeepSeek gets enough tokens to every expert.</p>
+<h3 id="smaller-numbers">Smaller numbers</h3>
+<p>The other way to move fewer bytes is to make each number smaller. Computers store numbers with fractions as <strong>floating-point numbers</strong>, in three parts. The first is the sign. The <strong>exponent</strong> picks a power of two, which says how large the number is. The <strong>mantissa</strong> says where it lies between that power of two and the next.</p>
+<p>More bits for the exponent mean a wider range. More bits for the mantissa mean finer steps. Four formats matter in this book:</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 2" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Format</th>
+<th scope="col">Bytes for each number</th>
+<th scope="col">Values from 1 up to 2</th>
+<th scope="col">What 1.3 becomes</th>
+<th scope="col">Operations a second on a B200</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Format"><strong>FP32</strong></td>
+<td data-label="Bytes for each number">4</td>
+<td data-label="Values from 1 up to 2">8,388,608</td>
+<td data-label="What 1.3 becomes">1.29999995</td>
+<td data-label="Operations a second on a B200">not listed</td>
+</tr>
+<tr>
+<td data-label="Format"><strong>BF16</strong></td>
+<td data-label="Bytes for each number">2</td>
+<td data-label="Values from 1 up to 2">128</td>
+<td data-label="What 1.3 becomes">1.296875</td>
+<td data-label="Operations a second on a B200">2.25 × 10¹⁵</td>
+</tr>
+<tr>
+<td data-label="Format"><strong>FP8</strong></td>
+<td data-label="Bytes for each number">1</td>
+<td data-label="Values from 1 up to 2">8</td>
+<td data-label="What 1.3 becomes">1.25</td>
+<td data-label="Operations a second on a B200">4.5 × 10¹⁵</td>
+</tr>
+<tr>
+<td data-label="Format"><strong>FP4</strong></td>
+<td data-label="Bytes for each number">0.5</td>
+<td data-label="Values from 1 up to 2">2</td>
+<td data-label="What 1.3 becomes">1.5</td>
+<td data-label="Operations a second on a B200">9.0 × 10¹⁵</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>The speeds are from <a href="https://jax-ml.github.io/scaling-book/gpus/#summary-of-gpu-specs">How to Scale Your Model</a>, and the rest is calculated.</em></p>
+<p>Half the bits mean half the bytes to read, and on a B200 also twice as many operations a second. So both times of a step halve. The price is rounding, which Figure 5.3 shows for a whole curve.</p>
+<figure class="fig" id="fig-05-3"><div class="fig-plate"><img src="figures/05-3-formats.svg" alt="Figure 5.3. Three panels show the same smooth hill, rising from about 0 to 6 and falling again. In BF16, at 2 bytes for each number, it looks smooth. In FP8, at 1 byte, it has small steps, which are finer near 0 and coarser near the top. In FP4, at half a byte, only eight levels are left, 0, 0.5, 1, 1.5, 2, 3, 4 and 6, and the hill becomes a staircase. Rows of boxes show how each format spends its bits. BF16 has 1 for the sign, 8 for the exponent and 7 for the mantissa. FP8 has 1, 4 and 3. FP4 has 1, 2 and 1." width="760" height="296" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 5.3.</span> One curve in three formats. The grey line is the original. Calculated.</figcaption></figure>
+<p>FP4 can't hold anything above 6, and has nothing between 4 and 6. A model's weights vary far more than that. So neighbouring weights share a multiplier that brings them into range (<a href="ch11.html#one-multiplier-for-many-numbers">chapter 11</a>).</p>
+<p>How rough a number may be depends on its use. Weights that are only read can be quite rough. In training, each step changes a weight by very little, and in a rough format the change is lost: in BF16, 1 + 0.003 is still 1. So training keeps a fine copy of every weight in FP32, and makes the rough ones from it (<a href="ch11.html#training-in-fp8">chapter 11</a>).</p>
+<h3 id="when-one-gpu-isnt-enough">When one GPU isn't enough</h3>
+<p>1214's files hold 510 GB (<a href="ch16.html#counting-the-bytes">chapter 16</a>), and a B200 has 192. Engram's tables, 203 GB of them, can stay in ordinary memory (<a href="ch14.html#fetching-rows-ahead-of-time">chapter 14</a>). The other 307 GB still need two GPUs, before a single text has a cache.</p>
+<p>The eight GPUs of a machine are joined by <strong>NVLink</strong>, which carries 900 GB a second from each B200 to the others. Between machines there's often <strong>InfiniBand</strong>, with 50 GB a second for each card (<a href="https://jax-ml.github.io/scaling-book/gpus/">How to Scale Your Model</a>). GPU memory is 9 times as fast as the first, and 160 times as fast as the second. So a model has to be cut where little needs to cross. The next chapter shows five ways to do it.</p>
+<p>To go further, <a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a> estimates whole training runs with divisions like these. <a href="https://www.baseten.co/inference-engineering/">Inference Engineering</a> explains the same hardware for people who run models. DeepSeek's <a href="https://arxiv.org/abs/2505.09343">Insights into DeepSeek-V3</a> shows how a machine can shape a model.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="where-v41-uses-this">
+<h2 id="where-v41-uses-this">Where V4.1 uses this</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Idea</th>
+<th scope="col">In V4.1</th>
+<th scope="col">Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Idea">Less to keep for each text</td>
+<td data-label="In V4.1">890 bytes for each token, where V1 keeps 389,120</td>
+<td data-label="Chapter"><a href="ch07.html">7</a>, <a href="ch08.html">8</a>, <a href="ch10.html">10</a></td>
+</tr>
+<tr>
+<td data-label="Idea">Smaller numbers</td>
+<td data-label="In V4.1">Experts and cache entries in FP4, most other weights in FP8</td>
+<td data-label="Chapter"><a href="ch11.html">11</a></td>
+</tr>
+<tr>
+<td data-label="Idea">Weights that wait in ordinary memory</td>
+<td data-label="In V4.1">Engram's tables, of which a token needs 48 rows</td>
+<td data-label="Chapter"><a href="ch14.html">14</a></td>
+</tr>
+<tr>
+<td data-label="Idea">Staying on the chip</td>
+<td data-label="In V4.1">Several steps merged into one program for the GPU, so that fewer numbers go back to its memory</td>
+<td data-label="Chapter"><a href="ch19.html">19</a></td>
+</tr>
+<tr>
+<td data-label="Idea">Many tokens for each expert</td>
+<td data-label="In V4.1">Groups of GPUs that share out the experts</td>
+<td data-label="Chapter"><a href="ch26.html">26</a></td>
+</tr>
+<tr>
+<td data-label="Idea">Storage on SSDs</td>
+<td data-label="In V4.1">The entries of a session, for at least 72 hours</td>
+<td data-label="Chapter"><a href="ch27.html">27</a></td>
+</tr>
+<tr>
+<td data-label="Idea">Several tokens of one text in a step</td>
+<td data-label="In V4.1">A small network drafts up to 5 tokens, and the large one checks them together</td>
+<td data-label="Chapter"><a href="ch28.html">28</a></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
+<h2 id="the-readers-check">The reader's check</h2>
+<p>How fast can V4.1 write a single text, if only its memory sets the limit?</p>
+<p>You need:</p>
+<ul>
+<li>the weights V4.1 uses to write one token, 15.8 billion of them. In their formats, they take 12.7 GB (calculated from the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">released files</a>, without Engram's rows)</li>
+<li>two operations for each weight</li>
+<li>a B200 with 8,000 GB a second, and 4.5 × 10¹⁵ operations a second in FP8</li>
+</ul>
+<ol>
+<li>How long does it take to read the weights?</li>
+<li>How long does the arithmetic take?</li>
+<li>How many tokens a second is that at most, with one token for each step?</li>
+<li>How does it compare with V1 67B?</li>
+</ol>
+<p>Try it before reading on.</p>
+<ol>
+<li>12.7 GB ÷ 8,000 GB a second = 1.6 milliseconds.</li>
+<li>2 × 15.8 billion ÷ (4.5 × 10¹⁵) = 7 microseconds. Reading takes over 200 times as long.</li>
+<li>1 ÷ 0.0016 = about 630 tokens a second.</li>
+<li>V1 stays below 60. V4.1 has 763 billion weights, 11 times as many, and still needs only a tenth of the reading. Most of its weights rest at any moment, and those in use are small.</li>
+</ol>
+<p>This is a limit, and not a forecast. It leaves out the caches, and the weights don't even fit on one GPU.</p>
+<p><strong>A second check.</strong> What if the weights lay in ordinary memory? Then 12.7 GB ÷ 64 GB a second = 0.2 seconds for each token, or 5 tokens a second. From the storage machine it would be 0.32 seconds, or 3 a second. That's why only things that are rarely needed go down the ladder.</p>
 </section>
 <section class="chapter-sec sec-next" aria-labelledby="next">
 <h2 id="next">Next</h2>
-<p>One GPU holds tens of gigabytes and reads them at a few terabytes a second. A model with a 552-billion-parameter backbone, 196 billion Engram parameters and long caches does not stay within those limits, and training adds gradients and optimiser state to the same bill. <a href="ch06.html">Chapter 6</a> turns to the many-GPU machine: five ways to split a model, and what each split costs in communication.</p>
+<p><a href="ch06.html">Chapter 6</a> divides a model and its training among many such machines, in five ways.</p>
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -256,54 +266,34 @@ decode at small batch, with a cache:
 </thead>
 <tbody>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §1, §2.1, §2.4.4, §3.2.1, Figure 1, Figure 2</td>
-<td data-label="Used for">Active parameters, cache tiers, FP4 format, decode FLOPs with context</td>
-<td data-label="Key"><code>deepseek2026v41</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a>, <code>config.json</code>, weight files</td>
-<td data-label="Used for">Checkpoint formats and 510 GB of weight data</td>
-<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2505.09343">Insights into DeepSeek-V3</a>, §2.1, §2.2, §2.3.2, §4.1, §6.2, §6.6</td>
-<td data-label="Used for">Memory wall, GEMV, the V3 decode estimate, NVLink and PCIe, CPU limits</td>
-<td data-label="Key"><code>zhao2025insights</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a>, Parts 1, 7, 12</td>
-<td data-label="Used for">Rooflines, arithmetic intensity, inference bounds, GPU memory hierarchy and specs</td>
+<td data-label="Source"><a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a></td>
+<td data-label="Used for">How a GPU is built, its sizes and speeds, and estimates on paper</td>
 <td data-label="Key"><code>austin2025scaling</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://www.baseten.co/inference-engineering/">Inference Engineering</a>, §§2.4, 3.1 to 3.3, 5.1</td>
-<td data-label="Used for">GPU and CPU comparison, bottlenecks, memory hierarchy, links, number formats</td>
-<td data-label="Key"><code>kiely2026inference</code></td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2505.09343">Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures</a>, §2.1.2, §6.2</td>
+<td data-label="Used for">Why writing waits for memory, the speed of the link to ordinary memory, and the quotation</td>
+<td data-label="Key"><code>zhao2025insights</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2309.06180">PagedAttention</a>, §2.3</td>
-<td data-label="Used for">Continuous batching and paged KV cache</td>
-<td data-label="Key"><code>kwon2023paged</code></td>
+<td data-label="Source"><a href="https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html">Introduction to NVIDIA DGX B200 Systems</a></td>
+<td data-label="Used for">The parts of a machine with eight B200s</td>
+<td data-label="Key"><code>nvidia2026dgxb200</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2401.09670">DistServe</a>, §1, §2.1</td>
-<td data-label="Used for">Prefill and decode bottlenecks, TTFT and TPOT, disaggregation</td>
-<td data-label="Key"><code>zhong2024distserve</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2209.05433">FP8 Formats for Deep Learning</a>, §3</td>
-<td data-label="Used for">E4M3 and E5M2 layouts and ranges</td>
-<td data-label="Key"><code>micikevicius2022fp8</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">Introducing NVFP4</a></td>
-<td data-label="Used for">E2M1 codes and the per-16 E4M3 scale</td>
-<td data-label="Key"><code>nvidia2025nvfp4</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md">Deployment Q&amp;A</a>, SSD capacity and read rate</td>
-<td data-label="Used for">The recommended KV-store server</td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
+<td data-label="Used for">A storage machine for the cache</td>
 <td data-label="Key"><code>deepseek2026deployqa</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
+<td data-label="Used for">The weights that one token uses</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://www.baseten.co/inference-engineering/">Inference Engineering</a></td>
+<td data-label="Used for">The same hardware, for people who run models</td>
+<td data-label="Key"><code>kiely2026inference</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -315,7 +305,7 @@ decode at small batch, with a cache:
   <a class="pager-next" href="ch06.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 6 · Training on many machines</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

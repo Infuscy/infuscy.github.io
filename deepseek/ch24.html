@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Chapter 24 · Post-training V4.1 — How DeepSeek Works</title>
-<meta name="description" content="An agent is asked to fix a small bug. A direct answer of a few hundred tokens will do. The same model, asked to repair a whole repository, may need…">
+<meta name="description" content="Chapter 23 explained three ways to learn after the main run: from examples, from scores and from a teacher. This chapter puts them together as DeepSeek…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/ch24.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Chapter 24 · Post-training V4.1 — How DeepSeek Works">
-<meta property="og:description" content="An agent is asked to fix a small bug. A direct answer of a few hundred tokens will do. The same model, asked to repair a whole repository, may need…">
+<meta property="og:description" content="Chapter 23 explained three ways to learn after the main run: from examples, from scores and from a teacher. This chapter puts them together as DeepSeek…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/ch24.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chapter 24 · Post-training V4.1 — How DeepSeek Works">
-<meta name="twitter:description" content="An agent is asked to fix a small bug. A direct answer of a few hundred tokens will do. The same model, asked to repair a whole repository, may need…">
+<meta name="twitter:description" content="Chapter 23 explained three ways to learn after the main run: from examples, from scores and from a teacher. This chapter puts them together as DeepSeek…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="ch23.html">
@@ -42,305 +42,355 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 24</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-posttraining">Part V · Post-training</a></p>
 <h1>Post-training V4.1</h1>
-<p class="chapter-facts">3 figures · 29 min read</p>
+<p class="chapter-facts">3 figures · 15 min read</p>
 </header>
-<p class="chapter-meta"><em>Part V, Post-training. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
-<p class="lede">An agent is asked to fix a small bug. A direct answer of a few hundred tokens will do. The same model, asked to repair a whole repository, may need thousands of reasoning tokens, many tool calls and repeated tests. A fixed thinking budget wastes either money or accuracy. DeepSeek-V4.1-Flash answers both requests with one set of weights and a number in the prompt, an effort level from 1 to 100. How that number is taught is the subject of this chapter. It follows the three reported stages, fine-tuning, reinforcement learning and on-policy distillation, explains the effort-conditioned reward and the many-teacher distillation objective, and checks what the reported evaluations can and cannot show.</p>
-<p><strong>New to this?</strong> Read from the top. The chapter uses the prompt that carries the effort level from <a href="ch22.html">chapter 22</a> and the reward-learning terms from <a href="ch23.html">chapter 23</a>, and recalls each term where it's first needed.</p>
-<p><strong>Already know the standard SFT, RL and distillation pipeline?</strong> Start at <a href="#a-number-from-1-to-100">A number from 1 to 100</a>, or at <a href="#the-blueprint-page">the blueprint page</a>. The first derives the exponential effort schedule and the 1/e rule; the second gathers the equations, statuses and changes from V4.</p>
+<p class="chapter-meta"><em>Part V, Post-training. First draft, 21 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
+<p class="lede"><a href="ch23.html">Chapter 23</a> explained three ways to learn after the main run: from examples, from scores and from a teacher. This chapter puts them together as DeepSeek does. Many models are trained, each for one kind of task, and then a single student learns from all of them. On the way, the model also learns to think more or less when a number in its instructions says so.</p>
+<p><strong>New to this?</strong> Read <a href="ch23.html">chapter 23</a> first, for the words policy, reward, advantage and distillation.</p>
+<p><strong>Already know GRPO and on-policy distillation?</strong> Read <a href="#one-number-for-effort">One number for effort</a> and <a href="#one-token-or-the-whole-list">One token or the whole list</a>, then go to <a href="#the-blueprint-page">the blueprint page</a>.</p>
 <nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
 <section class="chapter-sec sec-problem" aria-labelledby="the-problem">
 <h2 id="the-problem">The problem</h2>
-<p>An agent is asked to fix a bug. The patch may be three lines, but the trace that finds it can run from a few hundred tokens to many thousands. The service pays for every generated token and the user waits for every second. The same weights should think briefly on the easy request and for much longer on the hard one.</p>
-<p>An answer's score is a poor guide to how long it should have been. On a hard question, a long correct trace deserves a high reward; on an easy one, the same trace wastes tokens, and a shorter correct one should win. One fixed length penalty cannot express both wishes. The answer in DeepSeek-V4.1-Flash is to make the requested effort an input: one checkpoint receives an effort level <em>b</em> from 1 to 100, the prompt states it, and the training reward depends on it. The final training stage then has to fold many specialised teachers into the same weights and keep that control.</p>
-<p>The <a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 report</a> calls the recipe standard: supervised fine-tuning (SFT), then reinforcement learning (RL), then on-policy distillation (OPD). It says it refrains from introducing novel post-training algorithms, and locates the change in the data and environment pipeline instead. Three things make that recipe hard to carry out at this scale:</p>
+<p>A model like V4.1 has to do many things well: maths, programming, long tasks with tools, plain conversation, good writing. Teaching all of that brings three problems:</p>
 <ul>
-<li><strong>A length dial that is fair.</strong> The reward must make shorter answers more attractive at low effort and longer answers more attractive at high effort, without comparing answers requested at different effort levels on one scale.</li>
-<li><strong>Many teachers, one set of weights.</strong> More than 40 teachers may differ in domain, training stage and architecture. The student must take what each can teach without the teachers' weights being merged.</li>
-<li><strong>A dense signal that is affordable.</strong> Reverse KL over the full vocabulary gives a less noisy gradient than a sampled-token estimate, but it needs a teacher distribution over more than 100,000 tokens at every position of long trajectories (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">V4 report, §5.1.2</a>, <a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS2">§5.2.2</a>).</li>
+<li><strong>Skills compete.</strong> A step that improves the model's maths can make its writing worse. Each area also has its own judges, and works best with its own settings.</li>
+<li><strong>Answers grow.</strong> The reward is for being right, and more thinking makes that more likely. So the model learns to think at length, even about a question that needs a quick answer.</li>
+<li><strong>Runs reach a limit.</strong> The tasks are many and slow, and one run of RL can only go so far.</li>
 </ul>
+<p>DeepSeek's solution has no new algorithm in it. The report is plain about that: "we refrain from introducing novel post-training algorithms" (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 report, §5.1</a>). It says that nearly all gains came from better and more varied tasks, which are the subject of <a href="ch25.html">chapter 25</a>. This chapter covers the recipe around them.</p>
+<p>The report describes that recipe briefly and gives almost no settings. V4's report explains more, and V4.1's builds on it. So this chapter says for each part which of the two it comes from.</p>
 </section>
 <section class="chapter-sec sec-how" aria-labelledby="how-it-works">
 <h2 id="how-it-works">How it works</h2>
-<p>Figure 24.1 shows the three stages and the pipeline that feeds the middle one. It is a map of the report's account, not a compute timeline: the arrows show order, and no box carries a duration or a data count because the report gives neither.</p>
-<h3 id="three-stages-in-order">Three stages in order</h3>
-<figure class="fig" id="fig-24-1"><div class="fig-plate"><img src="figures/24-1-pipeline.svg" alt="Figure 24.1. The post-training pipeline, read left to right. A grey box for the pre-trained base model, V4.1-Flash-Base, points to a blue box for stage 1, SFT, labelled imitate examples and data not described. A blue box for stage 2, RL, reads synthesised tasks and rewards + effort b. A blue box for stage 3, OPD, reads student's own tokens scored by over 40 teachers. Under the RL box, three pale green boxes form the data and environment pipeline: task synthesis, with problem, environment, verification, difficulty and correctness; filter and calibrate, with filtering and deduplication, difficulty calibration, curriculum balance; and rollouts at scale, with isolated DSec sandboxes, asynchronous generation and preemption-safe state. An upward arrow labelled feeds joins the middle box to the RL stage. Two lower panels summarise what each stage contributes. The left panel, Inside RL: the effort dial, lists: effort level b in 1 to 100 is added to the prompt; M responses sampled at each training effort level; rewards mean-centred within each (prompt, effort) group; length penalty r^len = −min{Cmax, k(b)·ℓ/Lnorm}; another effort value can be sent at inference. The right panel, Inside OPD: many teachers, one student, lists: over 40 teachers, different domains and stages; architectures may differ from each other and student; student samples its own trajectories, not teacher's; full-vocabulary reverse KL at each token position; mixture and active teachers may be reconfigured. A footer separates reported facts from withheld details. The drawing is not to scale; arrows show order, not compute." width="760" height="408" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 24.1.</span> The three post-training stages and the data pipeline that feeds RL.</figcaption></figure>
-<p>The sequence starts from the pre-trained base model, V4.1-Flash-Base. SFT comes first; the report gives only its place in the order, not its data, size or learning rate (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 report, §5.1</a>). Next comes RL. The policy samples responses in synthesised tasks and is rewarded by the task's verification system, with the effort-dependent length term added on top (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>). <a href="ch25.html">Chapter 25</a> covers the task pipeline, DSec sandboxes and asynchronous rollout that form this stage's infrastructure. Last comes OPD: datasets from all domains, over 40 teacher models scoring the student's own trajectories (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">§5.2.4</a>).</p>
+<p>The recipe has three stages: SFT, then RL, then on-policy distillation, or <strong>OPD</strong> (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 report, §5.1</a>). Figure 24.1 shows how they fit together.</p>
+<figure class="fig" id="fig-24-1"><div class="fig-plate"><img src="figures/24-1-pipeline.svg" alt="Figure 24.1. A diagram that runs from left to right. On the left is the base model. Arrows lead from it to five rows, one for each area: maths, programming, tasks with tools, writing, and more areas. In every row, a model first copies examples, which is SFT, and then tries answers and learns from scores, which is GRPO. Each row ends in a teacher, drawn as an orange dot. Over 40 teachers take part in V4.1. On the right is a single blue box, the student. In step 1 it writes an answer, which goes to the teacher of that area. In step 2 the teacher sends back how likely it finds every token. In step 3 the student moves closer to the teacher." width="760" height="326" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 24.1.</span> Many teachers, one student. The four areas shown are examples.</figcaption></figure>
+<h3 id="specialists-first">Specialists first</h3>
+<p>For V4, DeepSeek trained a separate model for each area, a <strong>specialist</strong>. Each one started with SFT. GRPO followed, with questions and judges chosen for its area (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>). V4's report doesn't list the areas, but V3.2's does. It names maths, programming, logic, general tasks with tools, programming with tools and search with tools, next to writing and general questions (<a href="https://arxiv.org/html/2512.02556v1#S3">V3.2 report, §3</a>).</p>
+<p>This way of working has two practical advantages:</p>
+<ul>
+<li><strong>Every area keeps its own settings.</strong> For maths, V3.2 did better with a weak leash or none at all (<a href="https://arxiv.org/html/2512.02556v1#S3.SS1">V3.2 report, §3.1</a>). The leash is <a href="ch23.html#ppo-small-steps">chapter 23's</a> charge for moving away from the reference.</li>
+<li><strong>Every area moves at its own speed.</strong> A specialist can be tested, dropped or trained again, and the others don't change.</li>
+</ul>
+<h3 id="who-judges">Who judges</h3>
+<p>Where a program can check the result, it does. Every task made for V4.1 comes with its own way of checking (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS1">V4.1 report, §5.1.1</a>).</p>
+<p>A letter or a piece of advice can't be checked like that. For those, V4 gave up reward models that only return a number. Its judge is a <strong>generative reward model</strong>. That's a language model that reads the answer together with a list of criteria, a <strong>rubric</strong>, and writes down its reasoning before it scores. Two choices stand out (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>):</p>
+<ul>
+<li><strong>The judge is the model itself.</strong> The same network writes answers and judges them.</li>
+<li><strong>Judging is trained too.</strong> It's one more skill that RL improves, and it needs only a few examples marked by people.</li>
+</ul>
+<p>An earlier DeepSeek paper shows how such a judge can work. First it writes down what a good answer to this question should do (<a href="https://arxiv.org/html/2504.02495v3#S3.SS1">the paper, §3.1</a>). Then it holds the answer against that, and only then it scores. Asking several times and combining the scores makes the result more reliable (<a href="https://arxiv.org/html/2504.02495v3#S4">§4</a>).</p>
+<p>V4.1's report doesn't say how answers like these are judged.</p>
+<h3 id="runs-that-are-merged">Runs that are merged</h3>
+<p>With the algorithm settled, V4.1 grew two other things: the amount of RL, and the number of scaffolds. A <strong>scaffold</strong> is the program around the model that runs its tools and hands back the results. Scores on programming tasks kept rising with more steps, both in one scaffold and across several (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS2">V4.1 report, §5.1.2</a>).</p>
+<p>To get further than one run can, DeepSeek uses <strong>merging</strong>. Several runs train side by side, with different scaffolds or settings. Their parameters are then combined into one model, and the next round of runs starts from it.</p>
+<p>The report doesn't say how the parameters are combined. The simplest way is an average, number by number. Olmo 3 is an open example: its fine-tuned model is a weighted average of two runs with different learning rates (<a href="https://arxiv.org/html/2512.13961v2#S4.SS2.SSS2">Olmo 3, §4.2.2</a>).</p>
+<h3 id="one-number-for-effort">One number for effort</h3>
+<p>V4 had three modes: no thinking, high and max. DeepSeek trained separate specialists for them, with a different price for length in each (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>). V4.1 has a number instead, from 1 to 100, the <strong>effort</strong>. It stands in a line at the start of the prompt, as <a href="ch22.html#how-hard-to-think">chapter 22</a> shows. What the number means is learned during RL (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">V4.1 report, §5.1.4</a>):</p>
+<ol>
+<li>The model answers each question several times at each of a few effort levels.</li>
+<li>Answers to the same question at the same level form a group. They're compared only with each other.</li>
+<li>An answer's score is its result, less a price for the tokens it spent on thinking. The price depends on the level.</li>
+</ol>
+<pre><code class="language-text">score = result − min(C_max, k(b) × tokens / L_norm)
+k(b)  = k₀ × exp(−(b − b_min) / τ)
+</code></pre>
+<p>Here b is the effort, and b_min is the lowest level used in training. At that level, L_norm tokens cost k₀. Each time the effort rises by τ, the price falls to 37%, or 1/e. No answer can lose more than C_max.</p>
+<p>DeepSeek hasn't published its constants, so the example below uses made-up ones: levels 25, 50, 75 and 100, τ = 50, and a price of 0.5 for 10,000 tokens at level 25. A right answer earns 1 and a wrong one 0. The model can think briefly and be right half of the time, or think at length and be right 80% of the time:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Stage</th>
-<th scope="col">What the model learns from</th>
-<th scope="col">Signal</th>
-<th scope="col">Where V4.1 reports it</th>
+<th scope="col">Effort</th>
+<th scope="col">Price of 10,000 tokens</th>
+<th scope="col">Average score with 2,000 tokens</th>
+<th scope="col">Average score with 10,000 tokens</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Stage">SFT</td>
-<td data-label="What the model learns from">Fixed examples</td>
-<td data-label="Signal">Per-token imitation</td>
-<td data-label="Where V4.1 reports it">§5.1, named only</td>
+<td data-label="Effort">25</td>
+<td data-label="Price of 10,000 tokens">0.50</td>
+<td data-label="Average score with 2,000 tokens"><strong>0.40</strong></td>
+<td data-label="Average score with 10,000 tokens">0.30</td>
 </tr>
 <tr>
-<td data-label="Stage">RL</td>
-<td data-label="What the model learns from">Its own rollouts in synthesised tasks and environments</td>
-<td data-label="Signal">Task reward plus an effort-indexed length penalty</td>
-<td data-label="Where V4.1 reports it">§5.1.2, §5.1.4</td>
+<td data-label="Effort">50</td>
+<td data-label="Price of 10,000 tokens">0.30</td>
+<td data-label="Average score with 2,000 tokens">0.44</td>
+<td data-label="Average score with 10,000 tokens"><strong>0.50</strong></td>
 </tr>
 <tr>
-<td data-label="Stage">OPD</td>
-<td data-label="What the model learns from">Its own trajectories, scored by teachers</td>
-<td data-label="Signal">Full next-token distributions from the active teacher</td>
-<td data-label="Where V4.1 reports it">§5.2.4</td>
+<td data-label="Effort">75</td>
+<td data-label="Price of 10,000 tokens">0.18</td>
+<td data-label="Average score with 2,000 tokens">0.46</td>
+<td data-label="Average score with 10,000 tokens"><strong>0.62</strong></td>
+</tr>
+<tr>
+<td data-label="Effort">100</td>
+<td data-label="Price of 10,000 tokens">0.11</td>
+<td data-label="Average score with 2,000 tokens">0.48</td>
+<td data-label="Average score with 10,000 tokens"><strong>0.69</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>The stage order is reported in V4.1 §5.1. Calling SFT off-policy imitation, RL outcome feedback and OPD dense per-token feedback is standard background (<a href="https://thinkingmachines.ai/blog/on-policy-distillation">On-Policy Distillation</a>), not a V4.1 claim.</em></p>
-<p>The report's explanation for why this plain recipe improved is blunt: "systematic improvements in the scale, diversity, and verifiability of synthesized data and environments account for essentially all of the observed gains" (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 report, §5.1</a>). It gives no ablation that separates those factors; the claim is treated below. Its statement that "we refrain from introducing novel post-training algorithms" is also worth keeping in view. Group Relative Policy Optimization (GRPO) was published in 2024 (<a href="https://arxiv.org/abs/2402.03300">GRPO</a>) and used by DeepSeek-R1 (<a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a>); MiniLLM studied on-policy distillation with reverse KL in 2023 (<a href="https://arxiv.org/abs/2306.08543">MiniLLM</a>). V4.1's contribution is how existing pieces are conditioned, scaled and fed.</p>
-<h3 id="what-the-data-pipeline-adds">What the data pipeline adds</h3>
-<p>The unit of construction is a task triplet: a problem, an environment and a verification system. Each task is judged on difficulty (is it non-trivial?) and correctness (are its three parts free of critical flaws?), and the model is trained iteratively to construct better tasks (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS1">V4.1 report, §5.1.1</a>). Once a task enters an RL run, the resulting trajectories become fresh evidence for another quality audit. For general agents the sources include internal and partner feedback, mocked tool interfaces and recorded failures. For coding agents they include filtered sessions and public GitHub repositories above a star threshold, turned into containerised tasks by agents that build, test, inspect and repair the environment (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS1">§5.1.1</a>). <a href="ch25.html">Chapter 25</a> follows that lifecycle; here only its place in the recipe matters.</p>
-<p>This is where the report says the gains are. It contrasts a "fixed and unremarkable optimization procedure" with investment in synthesis, environment construction, filtering, deduplication and difficulty calibration (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 report, §5.1</a>). The reasoning is easy to state: a reward is only as informative as the task that produces it. A verified task at the right difficulty supplies a useful gradient; a trivial or hackable one supplies noise. The report offers this as a conclusion from practice, not as a theorem, and gives no controlled decomposition. The sandbox controls in <a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS3">§5.1.3</a> and evaluation precautions in <a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS1">§5.3.1</a> show that the pipeline does not remove reward hacking; it observes attempts and constrains them.</p>
-<h3 id="what-v4-already-established">What V4 already established</h3>
-<p>DeepSeek-V4 described a two-stage paradigm: independent domain specialists, each trained with SFT then RL, followed by a single student trained by on-policy distillation (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>, <a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">§5.1.2</a>). V4's RL used GRPO, and its distillation used "more than ten" teachers. V4.1 keeps that broad order but presents it as one standard recipe and describes no separate effort specialists. The details that follow are V4's unless V4.1 is named.</p>
-<p>GRPO is the group-relative idea that V4.1 still uses. A prompt is answered several times; rewards within that group are compared with one another, and the group mean serves as a baseline, so no separate critic network is needed. V4.1 speaks of the "GRPO group size" (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS1">§5.2.1</a>) and mean-centres rewards within each prompt and effort subgroup (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>); it does not print a GRPO objective or the advantage scaling. <a href="ch23.html">Chapter 23</a> derives the algorithm from its original paper.</p>
-<p>V4 also described how it scored tasks that are hard to verify. Easy cases could use rule-based verifiers or test cases. For harder ones, V4 dispensed with a conventional scalar reward model and used a Generative Reward Model (GRM) with rubric-guided RL data. The actor network itself acts as the GRM, and RL is applied to the GRM as well as to generation, so judging and solving improve together (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>). A reward model that reasons before scoring is the broader idea studied by Liu et al. (<a href="https://arxiv.org/abs/2504.02495">Inference-Time Scaling for Generalist Reward Modeling</a>). V4.1 says its tasks carry a verification system and reward signals, but it does not mention a GRM (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS1">§5.1.1</a>). Whether V4's GRM survives in V4.1 is not stated.</p>
-<p>The last piece of V4 background is effort. V4 trained distinct specialists for three reasoning modes, non-think, Think High and Think Max, with different length penalties, context windows and response formats; Think Max also received a system instruction (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>). V4.1 instead makes effort a scalar input during RL and reports one checkpoint that can interpolate between its trained levels.</p>
+<p><em>Calculated, with example values. The better choice at each level is in bold.</em></p>
+<p>At 25, brief thinking wins. From 50 on, thinking at length wins, and by a growing margin. One set of parameters learns both habits, because the number in the prompt says which price applies.</p>
+<p>There's a trap here. In <a href="ch23.html#grpo-compare-answers-to-the-same-question">chapter 23</a>, GRPO divides each advantage by the spread of its group. Say that four answers are all right, and used 8,000, 10,000, 12,000 and 14,000 tokens. Then they differ only in their price, and dividing by the spread blows up even the smallest difference. The shortest answer gets 1.34 at effort 25, and 1.34 at effort 100 as well (calculated). The price would no longer matter. So only the average should be taken off, and that's what the report describes. V3.2's formula did the same (<a href="https://arxiv.org/html/2512.02556v1#S3.SS1">V3.2 report, §3.1</a>).</p>
+<h3 id="why-the-price-falls-this-way">Why the price falls this way</h3>
+<p>Why does the price fall by a fixed share, and not by a fixed amount? The report gives a reason (<a href="https://arxiv.org/html/2609.19969v1#A3">Appendix C</a>). Thinking has falling returns: the first thousand tokens help a lot, and the twentieth thousand hardly at all. The best length is where the gain from one more token equals its price.</p>
+<p>Suppose that the gain shrinks by the same share with every thousand tokens. If the price also shrinks by the same share with every step in effort, then every step adds the same amount of thinking. Figure 24.2 shows this for the example.</p>
+<figure class="fig" id="fig-24-2"><div class="fig-plate"><img src="figures/24-2-effort-price.svg" alt="Figure 24.2. Two charts, calculated with example values. The left one shows what 1,000 more tokens of thinking are worth for one problem. A blue curve for the gain falls quickly at first and then ever more slowly. Four orange level lines show the price at effort 25, 50, 75 and 100, each lower than the one before. The curve crosses them at 4,000, 6,000, 8,000 and 10,000 tokens, which are equal steps. Those are the best lengths. The right chart plots best length against effort. The same four points form a straight blue line. A second, black line belongs to a problem where thinking pays for longer. It's straight as well, but steeper, from 10,000 to 22,000 tokens." width="760" height="340" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 24.2.</span> Equal steps in effort give equal steps in length. Calculated, with example values.</figcaption></figure>
+<p>The line on the right is straight, so a user can guess what a number will do. It's steeper for a problem where thinking keeps paying for longer.</p>
+<p>DeepSeek's tests fit this picture. From effort 25 to 100, answers grew from 4,600 to 11,400 tokens on AIME 2026, and from 29,100 to 86,100 on the harder MathArena Apex. Over all eight reasoning tests, answers became 2.0 to 3.1 times as long (<a href="https://arxiv.org/html/2609.19969v1#A2.SS3">Appendix B.3</a>). In tasks with tools, the link is looser. Length still rises with effort, but success dips here and there on the way up (<a href="https://arxiv.org/html/2609.19969v1#A2.SS2">Appendix B.2</a>).</p>
+<p>Only a few levels are used in training, but the numbers between them work as well. The API's names are three points on the scale: low is 50, high is 75 and max is 100 (<a href="https://arxiv.org/html/2609.19969v1#S5.T2">Table 2</a>).</p>
 <h3 id="many-teachers-one-student">Many teachers, one student</h3>
-<p>V4.1's last stage is multi-teacher on-policy distillation. Figure 24.2 sketches its loop: the student writes a trajectory; a teacher chosen for the sample's domain supplies a distribution over the next token at every position; the student is moved towards those distributions; then it writes again. The bars in the figure are illustrative, not measurements. The important arrows are that the tokens come from the student, while the target distributions come from the teacher.</p>
-<figure class="fig" id="fig-24-2"><div class="fig-plate"><img src="figures/24-2-many-teachers.svg" alt="Figure 24.2. A top band headed Teacher pool: over 40 models contains six illustrative teacher chips, teacher 1 to teacher N with N &gt; 40, labelled earlier stage, another stage, other architecture, another stage and more domains. The note at the right says different domains, stages and architectures. Below, a left card for the active teacher for this sample says a dataset from all domains selects it and its architecture need not match the student's; it shows the distribution π_E(v | prefix) over every token v in V as illustrative bars. A right card for the student shows seven token cells s1 to sT it sampled itself and the distribution πθ(v | prefix) over every token, also illustrative bars. Both feed a central card headed Reverse KL at each sampled position, over every token v, with the formula D_t = sum_v πθ(v) [log πθ(v) − log π_E(v)], a note that this uses the whole vocabulary, not only the sampled token, and that student trajectories make the prefixes on-policy. An arrow leads to a card reading Gradient update to θ: lower the reverse KL; teacher weights stay fixed, and a loop returns to the student. The drawing is not to scale. A footer repeats that the bars are illustrative and cites V4.1 §5.2.4 and V4 §5.1.2." width="760" height="522" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 24.2.</span> The on-policy distillation loop: student tokens, teacher distributions over the full vocabulary, and an update to the student alone.</figcaption></figure>
-<p>The scale and heterogeneity are what V4.1 reports as changed. The final full-vocabulary OPD job uses datasets from all domains and "over 40 teacher models" (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">V4.1 report, §5.2.4</a>). Because training procedures differ across domains, the best teacher for a domain may come from a different stage of development, and teachers may differ architecturally from one another and from the student. V4 used "more than ten" (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">V4 report, §5.1.2</a>). Architecture can differ because the loss compares output distributions; no teacher hidden state needs to line up with the student's. V4 calls this consolidation "logits-level alignment" (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">§5.1.2</a>).</p>
-<p>A pool of that size is an infrastructure problem too. V4's scheduler stores teacher weights in centralised distributed storage, loads them on demand with ZeRO-like sharding, caches last-layer hidden states and reconstructs full logits through each teacher's prediction head, and orders samples by teacher so at most one head sits in device memory. A TileLang kernel computes the exact KL (<a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS2">V4 report, §5.2.2</a>). V4.1 says its framework supports "an effectively unbounded number of architecturally heterogeneous teachers", with switching at negligible cost, and that OPD also uses asynchronous generation (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">§5.2.4</a>).</p>
-<p>The OPD stage can also change while it runs. DeepSeek says it continuously tracks model capabilities and may adjust the dataset mixture, per-dataset concurrency limits and active teachers. Synchronous training has clean batch boundaries for such changes; with asynchronous generation, samples produced under different configurations can be in flight together, so the infrastructure must make transitions consistent without stopping rollout or training (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">V4.1 report, §5.2.4</a>). The report says this works; it does not say how a sample generated under an older mixture is assigned, scored or discarded.</p>
-<h3 id="on-policy-reverse-and-full-vocabulary">On-policy, reverse and full vocabulary</h3>
-<p>The loss behind Figure 24.2 is a reverse Kullback-Leibler (KL) divergence. V4 writes the multi-teacher objective as <em>L</em>_OPD(<em>θ</em>) = Σᵢ <em>w</em>ᵢ · <em>D</em>_KL(πθ ∥ πEᵢ), a weighted sum of divergences between the student πθ and each teacher πEᵢ (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">V4 report, §5.1.2</a>, Eq. 29). V4.1 does not restate the objective; it says that the final OPD stage is full-vocabulary and uses over 40 teachers (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">§5.2.4</a>). The student comes first inside the divergence, hence "reverse": it is <em>D</em>_KL(student ∥ teacher), not <em>D</em>_KL(teacher ∥ student). V4 says <em>w</em>ᵢ is typically set by the relative importance of the expert; no rule or values are given.</p>
-<p>On-policy means that the prefix at each position comes from a trajectory the student wrote. V4 says that computing this reverse KL requires sampling training trajectories from the student πθ, and that this makes the learning on-policy (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">§5.1.2</a>). The teacher does not generate the text; it grades every next-token choice at the state the student actually reached. The distinction is standard: <a href="https://thinkingmachines.ai/blog/on-policy-distillation">On-Policy Distillation</a> calls off-policy distillation learning from another model's states, and calls on-policy distillation dense per-token feedback on the student's own states. These are external descriptions of the method, not V4.1's evidence for it.</p>
-<p>Reverse KL is a deliberate direction. MiniLLM replaced the forward divergence with reverse KL so that a student would not overestimate the teacher's low-probability regions (<a href="https://arxiv.org/abs/2306.08543">MiniLLM</a>). Reverse KL is mode-seeking: putting student probability where the teacher has almost none is heavily penalised, while the student is not forced to spread mass over regions the teacher barely uses. V4 and V4.1 adopt this direction and cite the same line of work.</p>
-<p>At a single position, with prefix <em>s</em> from a student trajectory and vocabulary <em>V</em>, the reverse KL is <em>D</em> = Σᵥ πθ(<em>v</em> | <em>s</em>) · [log πθ(<em>v</em> | <em>s</em>) − log πE(<em>v</em> | <em>s</em>)], where the sum runs over every token <em>v</em>. V4 says earlier on-policy distillation work usually simplified this full-vocabulary loss to a token-level estimate, using the sampled token's log-ratio as a per-token advantage inside an RL loss. That is cheaper, but it gives high-variance gradient estimates and unstable training. V4 therefore computes full-vocabulary logit distillation, preserving the complete distribution (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">§5.1.2</a>). A two-token example shows the noise. Suppose the student gives 0.5 to each token and the teacher gives 0.9 and 0.1. The exact reverse KL is 0.5 × log(0.5 ÷ 0.9) + 0.5 × log(0.5 ÷ 0.1) = 0.511 nats. A one-token sample contributes either log(0.5 ÷ 0.9) = −0.588 or log(0.5 ÷ 0.1) = 1.609 (calculated). Averaged over samples it approaches 0.511, but each update sees one of two very different numbers. Full-vocabulary distillation evaluates the sum in one pass.</p>
-<p>Two kinds of averaging are worth keeping apart. Full vocabulary makes the average over next-token choices exact at each visited prefix; it does not make the average over prefixes exact, because those prefixes are still sampled from the student. Both choices are part of "on-policy full-vocabulary reverse KL". The teacher scheduler described above is how V4 makes full-vocabulary OPD affordable, and V4.1 says its infrastructure carries that to over 40 teachers.</p>
-<h3 id="a-number-from-1-to-100">A number from 1 to 100</h3>
-<p>V4.1 calls <em>b</em> a scalar effort level and an explicit conditioning signal during RL. It applies to both single-turn reasoning and multi-turn agentic tasks. The report prepends an instruction beginning <code>Reasoning Effort: {effort}</code> to the system prompt and says that the range is 1 to 100, with higher values requesting more thorough reasoning (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>).</p>
-<p>For each training prompt <em>x</em> and each training effort level <em>b</em> in a finite set B, the policy samples <em>M</em>ᵦ responses at that prompt and effort (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">V4.1 report, §5.1.4</a>, Eq. 8). Responses sharing the same prompt and effort form a subgroup. Rewards are mean-centred within that subgroup to compute group-relative advantages, so responses at different effort levels are never compared directly. The arrangement keeps each comparison between answers to the same question at the same request, and removes any term shared by every answer in the group. What remains is the difference between answers: their task outcomes and their lengths. Because the coefficient of the length term falls as <em>b</em> rises, the shorter of two otherwise comparable answers is relatively more attractive at low effort than at high effort.</p>
-<p>The reported part of the reward is the length penalty <em>r</em>^len = −min{Cmax, <em>k</em>(<em>b</em>) · <em>ℓ</em> ÷ Lnorm}, added to the response's reward (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>, Eq. 9). Here <em>ℓ</em> is the number of reasoning tokens, Lnorm is a reference length and Cmax caps the deduction. The coefficient is <em>k</em>(<em>b</em>) = k0 · exp(−(<em>b</em> − bmin) ÷ <em>τ</em>), with <em>τ</em> = <em>λ</em> · Δb̄ (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">Eq. 10</a>). bmin is the lowest training effort, Δb̄ is the average spacing between training effort levels, and <em>λ</em> controls how quickly the penalty decays. k0 sets the overall pressure towards shorter reasoning; a smaller <em>τ</em> makes the penalty decay faster as effort rises and tends to separate the effort levels more strongly (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>). The total reward also contains the task's own reward, whose form and weight are not given.</p>
-<p>The coefficient is a price, not a hard budget. A long correct answer can still earn more than a short wrong one. Cmax limits how much any trajectory can lose to this term, so an extremely long trajectory cannot be penalised without bound. At deployment, training uses only a finite set of effort levels, but intermediate values can elicit interpolated behaviour. The public API exposes three presets, low = 50, high = 75 and max = 100, while the scalar interface runs from 1 to 100; switching settings requires no change to the weights or decoding configuration (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.T2">Table 2</a>). The report does not say which effort levels made up B.</p>
-<h3 id="why-the-token-price-decays-exponentially">Why the token price decays exponentially</h3>
-<p>The name "token price" is a metaphor for <em>k</em>(<em>b</em>) ÷ Lnorm, the reward lost per reasoning token before the cap. Equation 10 has a direct consequence: raising <em>b</em> by <em>τ</em> multiplies <em>k</em> by e⁻¹ = 0.3679, so the price of a token falls to 36.79% of its previous value (calculated). That is the 1/e relation the reader's check exercises. Since <em>τ</em>, bmin and k0 are not published, the relation does not say what effort increase cuts the price to 37% in practice.</p>
-<p>Appendix C gives the schedule a marginal-utility motivation. Fix a problem <em>x</em> and let <em>p</em>ₓ(<em>ℓ</em>) be the probability that it is solved after <em>ℓ</em> reasoning tokens. In the uncapped region, the preferred length <code>ℓ*_x(b)</code> maximises <em>p</em>ₓ(<em>ℓ</em>) − <em>k</em>(<em>b</em>) · <em>ℓ</em> ÷ Lnorm (Eq. 13). At an interior optimum, the marginal gain in solve probability from one more token equals its price: the derivative <code>p′_x(ℓ*_x(b))</code> equals <em>k</em>(<em>b</em>) ÷ Lnorm (Eq. 14). Appendix C then assumes that the marginal gain itself decays exponentially, <em>p</em>′ₓ(<em>ℓ</em>) ≈ <em>a</em>ₓ · exp(−<em>ℓ</em> ÷ <em>s</em>ₓ), with <em>a</em>ₓ and <em>s</em>ₓ positive (Eq. 15). Substituting <em>k</em>(<em>b</em>) into the first-order condition, taking logs and solving gives <code>ℓ*_x(b)</code> ≈ <em>C</em>ₓ − <em>s</em>ₓ · log k0 + (<em>s</em>ₓ ÷ <em>τ</em>) · (<em>b</em> − bmin), where <em>C</em>ₓ = <em>s</em>ₓ · log(<em>a</em>ₓ · Lnorm) (Eq. 16).</p>
-<p>In words, the exponential price is the inverse of an exponential marginal benefit. If each extra token buys a factor e less solve probability every <em>s</em>ₓ tokens, then lowering the price by a factor e buys about <em>s</em>ₓ more tokens. Raising effort by <em>τ</em> lowers the price by exactly e⁻¹, so it adds about <em>s</em>ₓ predicted tokens. k0 shifts the whole schedule: a larger k0 shortens preferred reasoning at every effort. <em>τ</em> sets the slope: a larger <em>τ</em> means more effort is needed for the same change in price, so length responds less to a unit change in effort. Figure 24.3 draws both parts: the coefficient against effort, and the deduction against length with its cap.</p>
-<figure class="fig" id="fig-24-3"><div class="fig-plate"><img src="figures/24-3-effort-curves.svg" alt="Figure 24.3. Two stacked plots drawn from the report's equations with illustrative constants, not reported settings: bmin = 25, τ = 25, k0 = 0.5, Lnorm = 10,000 tokens and Cmax = 2 reward points. Panel A plots the normalised token-price coefficient k(b)/k0 from 0 to 1 against requested effort b from 25 to 100. A green curve falls from 1.000 at b = 25 to labelled values 0.368 at b = 50, 0.135 at b = 75 and 0.0498 at b = 100. A note says each step of τ multiplies k by 1/e; τ is 25 here. The API tiers low, high and max sit beneath b = 50, 75 and 100. Panel B plots the length deduction from 0 to 2 against reasoning tokens from 0 to 120k. Four rising lines then flatten at the dashed cap Cmax = 2: b = 25 in orange reaches the cap at 40k tokens, b = 50 in blue at 108.7k, while b = 75 in green and b = 100 in grey stay below the cap over the plotted range. A footer repeats the deduction formula, the uncapped local-model result that preferred length is affine in b with slope sx/τ, and the 1/e relation. The curves are equations, not measured model behaviour." width="760" height="598" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 24.3.</span> The effort dial from Equations 10 and 11, drawn with illustrative constants that are not DeepSeek's settings.</figcaption></figure>
-<p>The derivation assumes that the cap is inactive. The deduction reaches Cmax when <em>k</em>(<em>b</em>) · <em>ℓ</em> ÷ Lnorm reaches Cmax, at <em>ℓ</em> = Cmax · Lnorm ÷ <em>k</em>(<em>b</em>). Because <em>k</em> falls as effort rises, the cap binds earliest at the lowest effort. Once it binds, an extra token costs no reward at all; the first-order condition no longer describes the optimum, and Appendix C says the capped region must be treated separately. The illustrative numbers in Figure 24.3 put the crossing at 40,000 tokens for <em>b</em> = 25 and at 108,731 for <em>b</em> = 50, with the higher efforts not reaching it within the plot (calculated).</p>
-<p>Appendix C is careful about the status of this argument. It calls the derivation "a local reward-level approximation, not a claim that measured average lengths must be linear or pointwise monotonic". Realised behaviour can deviate because the effort instruction may itself change the reasoning strategy, generation is stochastic, agent trajectories contain different numbers of turns, and subgroup reward normalisation changes the strength of optimisation (<a href="https://arxiv.org/html/2609.19969v1#A3">Appendix C</a>). The smooth curves in Figure 24.3 come from the equations, not measurements.</p>
-<h3 id="what-the-evaluations-show">What the evaluations show</h3>
-<p>DeepSeek's evidence for the dial is its own evaluation of V4.1-Flash at effort values from 25 to 100 (<a href="https://arxiv.org/html/2609.19969v1#S5.F9">Figure 9</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS2">§5.3.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS3">§5.3.3</a>). The report's headline endpoints are in the table below.</p>
-<div class="table-wrap table-scroll" role="region" aria-label="Table 2" tabindex="0"><table>
+<p>The last stage turns the specialists into one model. V4 used more than ten teachers for this (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">V4 report, §5.1.2</a>), and V4.1 more than 40 (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">V4.1 report, §5.2.4</a>). It works as in <a href="ch23.html#learning-from-a-teacher">chapter 23</a>. The student writes, a teacher reads along, and at every token the student moves towards the teacher's probabilities. A maths question goes to the maths teacher, and a programming question to the programming teacher:</p>
+<pre><code class="language-text">loss = Σ wᵢ × KL(student ‖ teacher i)
+</code></pre>
+<p>The weight wᵢ says how much a teacher counts. A student learns fast this way, since it hears something about every token. In one test with small models, OPD matched the results of RL for a fraction of the cost (<a href="https://thinkingmachines.ai/blog/on-policy-distillation">Lu's introduction</a>).</p>
+<p>V3.2 did this part differently. Its specialists wrote examples for the student to imitate, and one more stage of RL on all areas mixed followed (<a href="https://arxiv.org/html/2512.02556v1#S3">V3.2 report, §3</a>). V4 replaced the mixed RL with OPD (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1">V4 report, §5.1</a>). Its report says that mixed RL often costs some of the specialists' ability, and so does merging their parameters.</p>
+<p>Three things make V4.1's version flexible:</p>
+<ul>
+<li><strong>Teachers can come from any stage.</strong> The best model for one area may be older than the best for another.</li>
+<li><strong>Teachers can be built differently.</strong> Their architecture may differ from the student's. The comparison only needs both to use the same list of tokens.</li>
+<li><strong>The mix can change during the run.</strong> DeepSeek keeps testing the student. It then changes the share of each dataset, how many answers are in progress for it, and which teachers take part.</li>
+</ul>
+<h3 id="one-token-or-the-whole-list">One token or the whole list</h3>
+<p>There's a cheap way to compare a student with a teacher, and a thorough one. The cheap way asks both how likely they found the one token that the student wrote. GLM-5, another open model, does that (<a href="https://arxiv.org/html/2602.15763v2#S3.SS5">GLM-5, §3.5</a>). The thorough way compares the probabilities of all 129,280 tokens in the vocabulary. DeepSeek has done that since V4.</p>
+<p>Take <a href="ch23.html#learning-from-a-teacher">chapter 23's example</a> again. The teacher gives three tokens 50%, 49% and 1%, and the student gives them 34%, 33% and 33%. Figure 24.3 shows what each way tells the student.</p>
+<figure class="fig" id="fig-24-3"><div class="fig-plate"><img src="figures/24-3-one-or-all.svg" alt="Figure 24.3. Two bar charts about the same position in an answer, with three possible tokens. On the left, the student is compared on the one token that it wrote. It writes token 1 in 34% of cases and then hears minus 0.39. It writes token 2 in 33% and hears minus 0.40. It writes token 3 in 33% and hears plus 3.50. The average is 0.89, but it never hears that number. On the right, all three tokens are compared together. They add minus 0.13, minus 0.13 and plus 1.15, which is always 0.89 in all, and almost all of it points at token 3." width="760" height="236" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 24.3.</span> One token against the whole list. Calculated.</figcaption></figure>
+<p>The whole list says 0.89 every time, and points at the third token. A single token says −0.39, −0.40 or +3.50, depending on chance. Its average is the same 0.89. But two times out of three, the student hears nothing about its real mistake. V4's report says that this makes training noisy and often unstable (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">V4 report, §5.1.2</a>).</p>
+<p>The thorough way has its own cost. A list of 129,280 numbers in BF16 takes 259 KB, for every token of every answer. V4's way out is to store something smaller (<a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS2">V4 report, §5.2.2</a>). A model works out its list from its last internal state, with one large table at the end. So DeepSeek stores the teacher's last state, and works out the list again when the student trains. In V4.1 that state has 5,120 numbers, which is 25 times smaller (calculated). The answers are also sorted by teacher, so only one teacher's table is in a GPU's memory at a time.</p>
+<h3 id="what-else-is-trained-now">What else is trained now</h3>
+<p>Several parts of the model get their final form only in this phase. They're trained as they will run:</p>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Evaluated set</th>
-<th scope="col">Metric</th>
-<th scope="col">Effort 25</th>
-<th scope="col">Effort 100</th>
-<th scope="col">Change</th>
+<th scope="col">Part</th>
+<th scope="col">What's new after the main run</th>
+<th scope="col">Chapter</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Evaluated set">Average of eight reasoning benchmarks</td>
-<td data-label="Metric">Pass@1</td>
-<td data-label="Effort 25">67.1%</td>
-<td data-label="Effort 100">76.3%</td>
-<td data-label="Change">+9.2 points (+13.7%)</td>
+<td data-label="Part">Global stores</td>
+<td data-label="What&#x27;s new after the main run">They're rounded to FP4, and training simulates the rounding (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">V4.1 report, §2.4.4</a>)</td>
+<td data-label="Chapter"><a href="ch11.html">11</a></td>
 </tr>
 <tr>
-<td data-label="Evaluated set">DeepSWE v1.1, mini-SWE</td>
-<td data-label="Metric">Resolved</td>
-<td data-label="Effort 25">66.0%</td>
-<td data-label="Effort 100">74.2%</td>
-<td data-label="Change">+8.2 points (+12.4%)</td>
+<td data-label="Part">Experts and index keys</td>
+<td data-label="What&#x27;s new after the main run">They were rounded to FP4 here in V4 (<a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS1">V4 report, §5.2.1</a>)</td>
+<td data-label="Chapter"><a href="ch11.html">11</a></td>
 </tr>
 <tr>
-<td data-label="Evaluated set">Terminal-Bench 2.1, DeepSeek Harness Minimal</td>
-<td data-label="Metric">Pass@1</td>
-<td data-label="Effort 25">82.4%</td>
-<td data-label="Effort 100">90.6%</td>
-<td data-label="Change">+8.2 points (+9.95%)</td>
+<td data-label="Part">Later indexers</td>
+<td data-label="What&#x27;s new after the main run">They search only a pool of blocks (<a href="https://arxiv.org/html/2609.19969v1#S2.SS3.SSS2">V4.1 report, §2.3.2</a>)</td>
+<td data-label="Chapter"><a href="ch10.html">10</a></td>
+</tr>
+<tr>
+<td data-label="Part">Decoder windows</td>
+<td data-label="What&#x27;s new after the main run">Training simulates the replay of a shortened window (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>)</td>
+<td data-label="Chapter"><a href="ch09.html">9</a></td>
+</tr>
+<tr>
+<td data-label="Part">DSpark</td>
+<td data-label="What&#x27;s new after the main run">It's trained alone first, with the rest frozen, and then alongside the model (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">V4.1 report, §2.4.3</a>)</td>
+<td data-label="Chapter"><a href="ch28.html">28</a></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Reported in V4.1 §5.3.2 and Figure 9; point and relative changes calculated. The eight benchmarks are AIME 2026, Apex 2025 Shortlist, GPQA Diamond, HLE, IMO-AnswerBench, LiveCodeBench, MathArena Apex and SimpleQA-Verified. The report states the cost of these comparisons as roughly 2.5× more output tokens.</em></p>
-<p>Those are rises of 9.2, 8.2 and 8.2 points, or 13.7%, 12.4% and 9.95% relative to the effort-25 score (calculated). The report puts the cost at about 2.5× more output tokens (<a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS2">§5.3.2</a>). It adds that gains are front-loaded: the 60 to 80 range already recovers most of the accuracy of the maximum setting at less than half its token budget, whereas the final step to effort 100 lengthens agent trajectories by 1.6 to 1.8× for only marginal improvements. The report suggests reserving max for the most challenging tasks. These statements describe <a href="https://arxiv.org/html/2609.19969v1#S5.F9">Figure 9</a>; the text prints no per-tier table, so only the endpoints above and the stated ranges can be checked from the text.</p>
-<p>The average hides very different responses. Appendix B.3 reports that raising effort from 25 to 100 scales output on each of the eight reasoning benchmarks by 2.0 to 3.1×; for example, AIME 2026 goes from 4,600 to 11,400 tokens per response and MathArena Apex 2025 from 29,100 to 86,100. Accuracy changes unevenly too: MathArena Apex 2025 gains 40.3 points, from 25.3% to 65.6%, while GPQA Diamond gains 1.3 points and LiveCodeBench 2.6; AIME 2026 reaches 100% (<a href="https://arxiv.org/html/2609.19969v1#A2.SS3">Appendix B.3</a>). One setting therefore does not buy the same improvement on every task.</p>
-<p>The report also says that effort control learned on single-response reasoning transfers "faithfully" to long-horizon agentic trajectories (<a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS2">§5.3.2</a>). Appendix B.2 qualifies that: across three scaffolds and two coding benchmarks, mean output tokens grew monotonically with effort in every pair, but Pass@1 tracked it only loosely and was not monotone at intermediate settings in most panels. Near saturation on Terminal-Bench 2.1, scaffold choice can matter as much as effort tier (<a href="https://arxiv.org/html/2609.19969v1#A2.SS2">Appendix B.2</a>). The monotone accuracy statement in §5.3.3 belongs to the report's stated setups, not every harness. All these are DeepSeek's own runs; <a href="ch29.html">chapter 29</a> takes up what benchmark scores can show.</p>
+<p>The order makes sense. RL needs huge numbers of answers, and all of these parts make writing them cheaper.</p>
+<p>One part is left alone, the biases that balance the experts. The released weights show it for V4's post-training, and for the training that led from September's version to 1214 (<a href="ch30.html#how-far-the-weights-moved">chapter 30</a>).</p>
 </section>
 <section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
 <h2 id="the-blueprint-page">The blueprint page</h2>
-<p>This page covers the reported post-training recipe for V4.1-Flash: the stage order, the effort-conditioned reward, the full-vocabulary distillation interface and the changes from V4. V4.1 supplies the effort and pipeline; V4 supplies the OPD objective and teacher scheduler. The report describes the September release, not the December 1214 weights.</p>
 <p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
 <h3 id="settings">Settings</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Setting in the V4.1 report</th>
+<th scope="col">Setting</th>
 <th scope="col">Value</th>
-<th scope="col">What it sets</th>
+<th scope="col">What it does</th>
 <th scope="col">Status</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Setting in the V4.1 report">Stage order</td>
-<td data-label="Value">SFT, then RL, then OPD</td>
-<td data-label="What it sets">The order of the three training stages</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+<td data-label="Setting"><code>vocab_size</code></td>
+<td data-label="Value">129280</td>
+<td data-label="What it does">Probabilities compared at every token during OPD</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting in the V4.1 report">Base model</td>
-<td data-label="Value">V4.1-Flash-Base</td>
-<td data-label="What it sets">The pre-trained model entering SFT</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Effort input</td>
-<td data-label="Value"><code>Reasoning Effort: {effort}</code> prepended to the system prompt</td>
-<td data-label="What it sets">The conditioning signal seen by the policy</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Effort scale</td>
-<td data-label="Value">integers from 1 to 100</td>
-<td data-label="What it sets">Requested effort; higher asks for more thorough reasoning</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Training effort set</td>
-<td data-label="Value">a finite set B</td>
-<td data-label="What it sets">Effort levels sampled during RL</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Reward subgroup</td>
-<td data-label="Value">responses with the same prompt and effort</td>
-<td data-label="What it sets">The set whose rewards are mean-centred for advantages</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Length penalty</td>
-<td data-label="Value">r^len = −min{Cmax, k(b)·ℓ/Lnorm}</td>
-<td data-label="What it sets">Deduction added to a response's reward</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Penalty coefficient</td>
-<td data-label="Value">k(b) = k0·exp(−(b − bmin)/τ)</td>
-<td data-label="What it sets">Coefficient of the length penalty</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Effort spacing</td>
-<td data-label="Value">τ = λ·Δb̄</td>
-<td data-label="What it sets">The effort step that multiplies the coefficient by e⁻¹</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Distillation stage</td>
-<td data-label="Value">final full-vocabulary OPD over datasets from all domains</td>
-<td data-label="What it sets">The last stage before deployment</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
-</tr>
-<tr>
-<td data-label="Setting in the V4.1 report">Teachers</td>
-<td data-label="Value">over 40 teacher models</td>
-<td data-label="What it sets">Models whose distributions the student matches</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span></td>
+<td data-label="Setting"><code>hidden_size</code></td>
+<td data-label="Value">5120</td>
+<td data-label="What it does">Numbers in a teacher's stored last state, if it's built like V4.1</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Status: reported in V4.1 §5.1, §5.1.4 and §5.2.4. The e⁻¹ factor follows from Equation 10 (calculated).</em></p>
 <h3 id="values-deepseek-reports">Values DeepSeek reports</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
+<th scope="col">What</th>
 <th scope="col">Value</th>
-<th scope="col">Reported</th>
 <th scope="col">Where</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Value">API effort values</td>
-<td data-label="Reported">low = 50, high = 75, max = 100</td>
-<td data-label="Where">V4.1 Table 2, §5.3.3</td>
+<td data-label="What">Stages</td>
+<td data-label="Value">SFT, then RL, then on-policy distillation</td>
+<td data-label="Where">V4.1 §5.1</td>
 </tr>
 <tr>
-<td data-label="Value">Effort values evaluated</td>
-<td data-label="Reported">25 to 100</td>
-<td data-label="Where">V4.1 Figure 9, §5.3.2</td>
+<td data-label="What">Method for RL</td>
+<td data-label="Value">GRPO, for V4's specialists</td>
+<td data-label="Where">V4 §5.1.1</td>
 </tr>
 <tr>
-<td data-label="Value">Teachers in the final OPD stage</td>
-<td data-label="Reported">over 40</td>
+<td data-label="What">Groups</td>
+<td data-label="Value">One question at one effort level, with only the average taken off</td>
+<td data-label="Where">V4.1 §5.1.4</td>
+</tr>
+<tr>
+<td data-label="What">Effort</td>
+<td data-label="Value">Whole numbers from 1 to 100</td>
+<td data-label="Where">V4.1 §5.1.4</td>
+</tr>
+<tr>
+<td data-label="What">Names in the API</td>
+<td data-label="Value">Low 50, high 75, max 100</td>
+<td data-label="Where">V4.1 §5.1.4, Table 2</td>
+</tr>
+<tr>
+<td data-label="What">Between RL runs</td>
+<td data-label="Value">Merged checkpoints from different scaffolds or settings</td>
+<td data-label="Where">V4.1 §5.1.2</td>
+</tr>
+<tr>
+<td data-label="What">Teachers</td>
+<td data-label="Value">More than 40, which may differ in stage and architecture</td>
 <td data-label="Where">V4.1 §5.2.4</td>
 </tr>
 <tr>
-<td data-label="Value">Teachers in V4's OPD</td>
-<td data-label="Reported">more than ten</td>
+<td data-label="What">Compared in OPD</td>
+<td data-label="Value">The whole vocabulary</td>
+<td data-label="Where">V4.1 §5.2.4</td>
+</tr>
+<tr>
+<td data-label="What">Direction of the KL divergence</td>
+<td data-label="Value">Reverse, on the student's own answers</td>
 <td data-label="Where">V4 §5.1.2</td>
-</tr>
-<tr>
-<td data-label="Value">Output-token growth, effort 25 to 100</td>
-<td data-label="Reported">2.0 to 3.1× on each reasoning benchmark</td>
-<td data-label="Where">V4.1 Appendix B.3</td>
-</tr>
-<tr>
-<td data-label="Value">Accuracy at 25 and 100</td>
-<td data-label="Reported">67.1% to 76.3% reasoning; 66.0% to 74.2% DeepSWE; 82.4% to 90.6% Terminal-Bench 2.1</td>
-<td data-label="Where">V4.1 §5.3.2</td>
-</tr>
-<tr>
-<td data-label="Value">Cost of those comparisons</td>
-<td data-label="Reported">about 2.5× more output tokens</td>
-<td data-label="Where">V4.1 §5.3.2</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Reported by DeepSeek in its own evaluations. The final column gives the report section; the values are not independently reproduced here.</em></p>
 <h3 id="order-of-steps">Order of steps</h3>
-<p class="status-note"><span class="status-cap">Status:</span> the stage order and the RL reward are reported in V4.1 §5.1 and §5.1.4; the OPD objective and the full-vocabulary argument are reported for V4 in §5.1.2, and V4.1 says its final stage is full-vocabulary OPD in §5.2.4. The training effort set B, the response counts, the SFT data and the optimiser settings are not given.</p>
 <ol>
-<li><strong>Fine-tune the base model.</strong> Start from V4.1-Flash-Base and run SFT. The report gives only the stage's place in the order.</li>
-<li><strong>Synthesise tasks and environments.</strong> Build task triplets of problem, environment and verification system; filter, deduplicate and calibrate difficulty. They feed RL and are re-audited from new trajectories (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">§5.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS1">§5.1.1</a>).</li>
-<li><strong>Sample effort-conditioned rollouts.</strong> For each training prompt <em>x</em> and each effort level <em>b</em> in B, sample <em>M</em>ᵦ responses from the policy conditioned on the effort instruction (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>, Eq. 8).</li>
-<li><strong>Score each response.</strong> Add the length penalty to the task reward. The deduction is capped at Cmax and grows with <em>ℓ</em> through <em>k</em>(<em>b</em>) (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">Eq. 9</a>).</li>
-<li><strong>Form group-relative advantages.</strong> Mean-centre rewards among responses that share the prompt and effort, never across effort levels (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>).</li>
-<li><strong>Update the policy and continue RL.</strong> The report describes large-scale asynchronous RL, model merging between runs, and a sandbox and worker that separate long-lived rollouts from training scheduling (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS2">§5.1.2</a>); <a href="ch25.html">chapter 25</a> gives details.</li>
-<li><strong>Run the final on-policy distillation.</strong> Sample student trajectories, choose the teacher for the sample's domain, and compute reverse KL over the full vocabulary at each position (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">V4.1 report, §5.2.4</a>; <a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">V4 report, §5.1.2</a>).</li>
-<li><strong>Update the student and reconfigure as needed.</strong> Teachers stay fixed. Dataset mixture, per-dataset concurrency limits and active teachers may change during training without stopping rollout or training (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">§5.2.4</a>).</li>
-<li><strong>Deploy at a chosen effort.</strong> Put the chosen effort in the system prompt. The API offers 50, 75 and 100; intermediate values are reported for inference, with no change to weights or decoding (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>).</li>
+<li><strong>Fine-tune</strong> the base model on examples written in the format of <a href="ch22.html">chapter 22</a>.</li>
+<li><strong>Prepare the running form.</strong> Switch on FP4, the pool and the replay, and train DSpark alongside from now on.</li>
+<li><strong>Train specialists</strong> with GRPO, each with the questions and judges of its area.</li>
+<li><strong>Teach effort</strong> in the same runs, with one group for each question and level, and a price for length.</li>
+<li><strong>Merge</strong> runs with different scaffolds or settings, and start the next round from the result.</li>
+<li><strong>Choose the teachers</strong>: for each area the best model, from any stage.</li>
+<li><strong>Distil</strong> them into one student, on its own answers and with the whole vocabulary.</li>
+<li><strong>Adjust</strong> the mix and the teachers while the run goes on, as tests of the student suggest.</li>
 </ol>
-<p>The same steps as formulas, with symbols defined after the block:</p>
-<pre><code class="language-text">Stage order: SFT → RL → OPD
-
-For each training prompt x and effort b ∈ B, sample M_b responses:
-  z_{b,j} ~ πθ(· | x, b),        b ∈ B,  j = 1, …, M_b                (V4.1 Eq. 8)
-  r^len_{b,j} = −min{ Cmax, k(b) · ℓ_{b,j} / Lnorm }                 (V4.1 Eq. 9)
-  k(b) = k0 · exp(−(b − bmin) / τ),        τ = λ · Δb̄              (V4.1 Eq. 10)
-  advantages: rewards mean-centred within each (x, b) subgroup
-  k(b + τ) / k(b) = e^−1 = 0.3679
-
-Appendix C, for a fixed problem x with solve probability p_x(ℓ):
-  ℓ*_x(b) ∈ argmax_{ℓ ≥ 0} [ p_x(ℓ) − k(b) · ℓ / Lnorm ]             (Eq. 13)
-  p'_x(ℓ*_x(b)) = k(b) / Lnorm                                       (Eq. 14)
-  p'_x(ℓ) ≈ a_x · exp(−ℓ / s_x),     a_x &gt; 0,  s_x &gt; 0            (Eq. 15)
-  ℓ*_x(b) ≈ C_x − s_x · log k0 + (s_x / τ) · (b − bmin)            (Eq. 16)
-  ℓ*_x(b2) − ℓ*_x(b1) ≈ (s_x / τ) · (b2 − b1)                      (Eq. 17)
-  C_x = s_x · log(a_x · Lnorm)
-
-Multi-teacher on-policy distillation (V4 Eq. 29; V4.1 uses full-vocabulary OPD):
-  L_OPD(θ) = Σ_{i=1}^{N} w_i · D_KL(πθ ∥ πE_i)
-  at one position t, prefix s_t from a student trajectory y ~ πθ:
-  D_t(θ) = Σ_{v ∈ V} πθ(v | s_t) · [ log πθ(v | s_t) − log πE(v | s_t) ]
+<p>DeepSeek describes these steps, but not when exactly step 2 begins.</p>
+<h3 id="formulas">Formulas</h3>
+<pre><code class="language-text">score(j)     = result(j) − min(C_max, k(b) × tokens(j) / L_norm)
+k(b)         = k₀ × exp(−(b − b_min) / τ)
+τ            = λ × average gap between the effort levels used in training
+advantage(j) = score(j) − average score in the group      one question, one effort level
+best length  ≈ C − s × ln(k₀) + (s / τ) × (b − b_min)     s: how slowly the gain shrinks
+loss of OPD  = Σ wᵢ × KL(student ‖ teacher i)             over the whole vocabulary
 </code></pre>
-<p>The block leaves out the rest of the reward, the exact advantage normalisation, the rule for weighting or assigning teachers and the teacher scheduler described above, because the reports do not give them or because they sit in V4's separate engineering section (<a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS2">§5.2.2</a>). The Appendix C lines assume an interior optimum with the penalty cap inactive.</p>
-<p>In the block, <em>x</em> is a training prompt, <em>b</em> an effort level, B the finite set of training effort levels, <em>M</em>ᵦ the number sampled at <em>b</em>, and <em>z</em>_{b,j} response <em>j</em>. <em>ℓ</em>_{b,j} is the number of reasoning tokens, Lnorm the reference length, Cmax the cap, k0 the coefficient at bmin, bmin the lowest training effort, Δb̄ the average spacing between training effort levels, and <em>λ</em> the decay rate, so <em>τ</em> has effort units. In Appendix C, <em>p</em>ₓ(<em>ℓ</em>) is the probability of solving problem <em>x</em>, <em>a</em>ₓ and <em>s</em>ₓ are positive constants, <em>p</em>′ₓ is the derivative of <em>p</em>ₓ, and <code>ℓ*_x(b)</code> is the preferred length. In the distillation lines, <em>N</em> is the number of teachers, <em>w</em>ᵢ their weights, πθ the student, πEᵢ teacher <em>i</em>, <em>t</em> a token position, <em>s</em>ₜ the prefix, <em>y</em> a student trajectory and <em>V</em> the vocabulary. Appendix C writes the deduction as Eq. 11 and the coefficient as Eq. 12; its <em>x</em> is the problem.</p>
+<h3 id="settings-from-open-recipes">Settings from open recipes</h3>
+<p>DeepSeek gives formulas without values, so these have to stand in. They come from comparable projects, and may differ from DeepSeek's own. For RL:</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 5" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">DeepSeek-R1-Zero</th>
+<th scope="col">GLM-5</th>
+<th scope="col">Olmo 3 Think, 32B</th>
+<th scope="col">Miles, for V4.1-Flash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Learning rate</td>
+<td data-label="DeepSeek-R1-Zero">3 × 10⁻⁶</td>
+<td data-label="GLM-5">Not given</td>
+<td data-label="Olmo 3 Think, 32B">2 × 10⁻⁶</td>
+<td data-label="Miles, for V4.1-Flash">10⁻⁶</td>
+</tr>
+<tr>
+<td data-label="">Answers for each question</td>
+<td data-label="DeepSeek-R1-Zero">16</td>
+<td data-label="GLM-5">32</td>
+<td data-label="Olmo 3 Think, 32B">8</td>
+<td data-label="Miles, for V4.1-Flash">8</td>
+</tr>
+<tr>
+<td data-label="">Questions in each step</td>
+<td data-label="DeepSeek-R1-Zero">32</td>
+<td data-label="GLM-5">Not clear</td>
+<td data-label="Olmo 3 Think, 32B">128</td>
+<td data-label="Miles, for V4.1-Flash">16</td>
+</tr>
+<tr>
+<td data-label="">Clipping, down and up</td>
+<td data-label="DeepSeek-R1-Zero">10, given for R1</td>
+<td data-label="GLM-5">0.2 and 0.28</td>
+<td data-label="Olmo 3 Think, 32B">0.2 and 0.272</td>
+<td data-label="Miles, for V4.1-Flash">0.2 and 0.28</td>
+</tr>
+<tr>
+<td data-label="">β, the price of distance</td>
+<td data-label="DeepSeek-R1-Zero">0.001</td>
+<td data-label="GLM-5">None</td>
+<td data-label="Olmo 3 Think, 32B">None</td>
+<td data-label="Miles, for V4.1-Flash">0</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Reported in <a href="https://arxiv.org/html/2501.12948v2#S2.SS1">R1, §2.1</a> and <a href="https://arxiv.org/html/2501.12948v2#S3.SS2.SSS1">§3.2.1</a>, <a href="https://arxiv.org/html/2602.15763v2#S3.SS2">GLM-5, §3.2</a>, <a href="https://arxiv.org/html/2512.13961v2#S4.SS4.SSS1">Olmo 3, §4.4.1</a> and <a href="https://arxiv.org/html/2512.13961v2#Ax2.T49">Table 49</a>, and <a href="https://miles.radixark.com/docs/models/deepseek/deepseek-v4-1-flash">the Miles guide</a>.</em></p>
+<p>Three of them let a probability rise a little further than it may fall. The idea comes from DAPO. With a limit of 0.2, a token at 1% can only reach 1.2% in one round, so rare ideas hardly get a chance (<a href="https://arxiv.org/html/2503.14476v2#S3.SS1">DAPO, §3.1</a>).</p>
+<p>The Miles guide is the closest to V4.1, since it trains V4.1-Flash itself, or 1214, on only 16 GPUs. It's a small example, with answers of up to 2,048 tokens. It also leaves out DSpark and pictures.</p>
+<p>For SFT:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">DeepSeek-R1</th>
+<th scope="col">Olmo 3 Think, 32B</th>
+<th scope="col">T-Rex, on V4-Flash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Learning rate</td>
+<td data-label="DeepSeek-R1">From 5 × 10⁻⁵ to 5 × 10⁻⁶</td>
+<td data-label="Olmo 3 Think, 32B">10⁻⁴ and 5 × 10⁻⁵, merged</td>
+<td data-label="T-Rex, on V4-Flash">From 5 × 10⁻⁶ to 5 × 10⁻⁸</td>
+</tr>
+<tr>
+<td data-label="">Passes over the data</td>
+<td data-label="DeepSeek-R1">2 to 3</td>
+<td data-label="Olmo 3 Think, 32B">2</td>
+<td data-label="T-Rex, on V4-Flash">Not given</td>
+</tr>
+<tr>
+<td data-label="">Longest example</td>
+<td data-label="DeepSeek-R1">32,768 tokens</td>
+<td data-label="Olmo 3 Think, 32B">32K</td>
+<td data-label="T-Rex, on V4-Flash">8,192 tokens</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Reported in <a href="https://arxiv.org/html/2501.12948v2#A2.SS4.SSS2">R1, Appendix B.4.2</a>, <a href="https://arxiv.org/html/2512.13961v2#S4.SS2.SSS2">Olmo 3, §4.2.2</a> and <a href="https://arxiv.org/html/2512.13961v2#Ax2.T47">Table 47</a>, and <a href="https://arxiv.org/html/2607.20145v3#A3.T19">T-Rex, Table 19</a>.</em></p>
 <h3 id="changed-since-v4">Changed since V4</h3>
 <div class="table-wrap"><table>
 <thead>
@@ -352,150 +402,69 @@ Multi-teacher on-policy distillation (V4 Eq. 29; V4.1 uses full-vocabulary OPD):
 </thead>
 <tbody>
 <tr>
-<td data-label="">Reported recipe</td>
-<td data-label="V4">Domain specialists, each SFT then RL with GRPO; then unified OPD (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 §5.1.1</a>, <a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">§5.1.2</a>)</td>
-<td data-label="V4.1">Standard SFT, then RL, then OPD; the report says it introduces no novel post-training algorithm and locates the change in data and environments (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 §5.1</a>)</td>
-</tr>
-<tr>
-<td data-label="">Reasoning effort</td>
-<td data-label="V4">Three modes (non-think, Think High, Think Max) as separate specialists, with different length penalties and context windows; Think Max adds a system instruction (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 §5.1.1</a>)</td>
-<td data-label="V4.1">One scalar <em>b</em> from 1 to 100, prepended to the system prompt during RL; API tiers 50, 75 and 100 (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">V4.1 §5.1.4</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.T2">Table 2</a>)</td>
-</tr>
-<tr>
-<td data-label="">Length control</td>
-<td data-label="V4">Per-mode length penalties and context windows; no shared formula printed</td>
-<td data-label="V4.1">Capped exponential penalty indexed by <em>b</em> (Eqs. 9 and 10); advantages mean-centred within each prompt and effort subgroup</td>
-</tr>
-<tr>
-<td data-label="">Hard-to-verify rewards</td>
-<td data-label="V4">Generative Reward Model: the actor acts as judge and is trained with RL on rubric-guided data (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 §5.1.1</a>)</td>
-<td data-label="V4.1">Tasks carry a verification system and reward signals (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS1">V4.1 §5.1.1</a>); no GRM is mentioned</td>
+<td data-label="">Effort</td>
+<td data-label="V4">Three modes, with separate specialists</td>
+<td data-label="V4.1">A number from 1 to 100 in one model</td>
 </tr>
 <tr>
 <td data-label="">Teachers</td>
-<td data-label="V4">More than ten domain-specific experts (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">V4 §5.1.2</a>)</td>
-<td data-label="V4.1">Over 40 teacher models from all domains, possibly from different stages and architectures (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">V4.1 §5.2.4</a>)</td>
+<td data-label="V4">More than 10</td>
+<td data-label="V4.1">More than 40, and they may be built differently</td>
 </tr>
 <tr>
-<td data-label="">Distillation</td>
-<td data-label="V4">Reverse KL on student trajectories; full-vocabulary logits; more than ten teachers (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS2">V4 §5.1.2</a>, <a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS2">§5.2.2</a>)</td>
-<td data-label="V4.1">Final full-vocabulary OPD with asynchronous generation; supports effectively unbounded heterogeneous teachers and dynamic reconfiguration (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">V4.1 §5.2.4</a>)</td>
+<td data-label="">Between RL runs</td>
+<td data-label="V4">Nothing reported</td>
+<td data-label="V4.1">Merged checkpoints</td>
 </tr>
 <tr>
-<td data-label="">Data</td>
-<td data-label="V4">Domain-specific SFT and RL data and reward signals; not counted</td>
-<td data-label="V4.1">Large-scale automated task synthesis, environments, filtering and difficulty calibration (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 §5.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS1">§5.1.1</a>)</td>
+<td data-label="">Judging open answers</td>
+<td data-label="V4">The model itself, with a rubric</td>
+<td data-label="V4.1">Not reported</td>
 </tr>
 <tr>
-<td data-label="">Effort at inference</td>
-<td data-label="V4">Separate mode checkpoints and response formats</td>
-<td data-label="V4.1">Same checkpoint takes <em>b</em> in the prompt; intermediate values at inference; no weight or decoding change (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">V4.1 §5.1.4</a>)</td>
+<td data-label="">Algorithms</td>
+<td data-label="V4">GRPO and OPD</td>
+<td data-label="V4.1">The same</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Status: reported in the sections cited. The effort-conditioned reward formula is V4.1's; V4 §5.1 prints no such equation.</em></p>
 </section>
 <section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
 <h2 id="the-readers-check">The reader's check</h2>
-<p>Work out what happens to the token-price coefficient when the requested effort rises by <em>τ</em>, and what the same arithmetic implies for a concrete scale. You need:</p>
+<p>This check uses the price of length with the example values from above.</p>
+<p>You need:</p>
 <ul>
-<li>The report's coefficient <em>k</em>(<em>b</em>) = k0 · exp(−(<em>b</em> − bmin) ÷ <em>τ</em>), with <em>τ</em> = <em>λ</em> · Δb̄ (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">V4.1 report, §5.1.4</a>, Eq. 10).</li>
-<li>Illustrative values bmin = 25, <em>τ</em> = 25, k0 = 0.5 reward points, Lnorm = 10,000 tokens and Cmax = 2 reward points. These are chosen for the arithmetic; none is a reported setting.</li>
-<li>The mapping of API tiers to effort: low = 50, high = 75, max = 100 (<a href="https://arxiv.org/html/2609.19969v1#S5.T2">Table 2</a>).</li>
-<li>The definition <em>r</em>^len = −min{Cmax, <em>k</em>(<em>b</em>) · <em>ℓ</em> ÷ Lnorm} (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">Eq. 9</a>).</li>
+<li>the price of 10,000 tokens at effort b, which is 0.5 × exp(−(b − 25) / 50)</li>
+<li>two ways to answer: 2,000 tokens and right half of the time, or 10,000 tokens and right 80% of the time</li>
 </ul>
+<ol>
+<li>How far has the price fallen at effort 75, and at effort 100?</li>
+<li>At which effort do the two ways score the same?</li>
+</ol>
 <p>Try it before reading on.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Rise in effort</th>
-<th scope="col">Working for the ratio</th>
-<th scope="col">Ratio to the original k</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Rise in effort"><em>b</em> to <em>b</em> + <em>τ</em></td>
-<td data-label="Working for the ratio">exp(−<em>τ</em> ÷ <em>τ</em>)</td>
-<td data-label="Ratio to the original k">e⁻¹ = 0.3679</td>
-</tr>
-<tr>
-<td data-label="Rise in effort"><em>b</em> to <em>b</em> + 2<em>τ</em></td>
-<td data-label="Working for the ratio">(e⁻¹)²</td>
-<td data-label="Ratio to the original k">e⁻² = 0.1353</td>
-</tr>
-<tr>
-<td data-label="Rise in effort"><em>b</em> to <em>b</em> + 3<em>τ</em></td>
-<td data-label="Working for the ratio">(e⁻¹)³</td>
-<td data-label="Ratio to the original k">e⁻³ = 0.04979</td>
-</tr>
-<tr>
-<td data-label="Rise in effort"><strong>Three steps of <em>τ</em></strong></td>
-<td data-label="Working for the ratio"><strong>(e⁻¹)³</strong></td>
-<td data-label="Ratio to the original k"><strong>0.04979, so 4.98% remains</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Calculated from Equation 10. The ratio depends on the effort step divided by τ, not on the starting effort.</em></p>
-<p>The answer is e⁻¹ = 0.3679, or 36.79%. The report states the same rule in words: "Increasing b by τ multiplies the penalty coefficient by e−1" (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">§5.1.4</a>). The step that gives this ratio is <em>τ</em>, not any fixed change in effort. For a general rise Δ<em>b</em>, the ratio is exp(−Δ<em>b</em> ÷ <em>τ</em>). Since <em>τ</em> = <em>λ</em> · Δb̄ is not published, the 37% step cannot be converted into effort points from the report alone.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Effort <em>b</em></th>
-<th scope="col"><em>k</em>(<em>b</em>), reward points</th>
-<th scope="col">Deduction on 10,000 tokens</th>
-<th scope="col">Cap binds at <em>ℓ</em> = Cmax · Lnorm ÷ <em>k</em>(<em>b</em>)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Effort b">25</td>
-<td data-label="k ( b ), reward points">0.5000</td>
-<td data-label="Deduction on 10,000 tokens">0.5000</td>
-<td data-label="Cap binds at ℓ = Cmax · Lnorm ÷ k ( b )">40,000</td>
-</tr>
-<tr>
-<td data-label="Effort b">50</td>
-<td data-label="k ( b ), reward points">0.1839</td>
-<td data-label="Deduction on 10,000 tokens">0.1839</td>
-<td data-label="Cap binds at ℓ = Cmax · Lnorm ÷ k ( b )">108,731</td>
-</tr>
-<tr>
-<td data-label="Effort b">75</td>
-<td data-label="k ( b ), reward points">0.06767</td>
-<td data-label="Deduction on 10,000 tokens">0.06767</td>
-<td data-label="Cap binds at ℓ = Cmax · Lnorm ÷ k ( b )">295,562</td>
-</tr>
-<tr>
-<td data-label="Effort b">100</td>
-<td data-label="k ( b ), reward points">0.02489</td>
-<td data-label="Deduction on 10,000 tokens">0.02489</td>
-<td data-label="Cap binds at ℓ = Cmax · Lnorm ÷ k ( b )">803,421</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Calculated from the illustrative values above. The coefficients are k0 × 1, k0 × e⁻¹, k0 × e⁻² and k0 × e⁻³; the cap columns are Cmax × Lnorm ÷ k(b). None of these settings is reported.</em></p>
-<p>The illustrative scale makes the 1/e rule visible. With bmin = 25 and <em>τ</em> = 25, the API tiers at 50, 75 and 100 sit at e⁻¹, e⁻² and e⁻³ of k0. That alignment is a convenience of the chosen numbers, not a reported property: bmin and <em>τ</em> are unknown. The table also shows the cap moving out of reach. At <em>b</em> = 25 it binds at 40,000 tokens; at <em>b</em> = 100 it would need 803,421.</p>
-<p><strong>A second check.</strong> Rebuild Appendix C's length slope from its first-order condition. You need <em>p</em>′ₓ(<em>ℓ</em>) ≈ <em>a</em>ₓ · exp(−<em>ℓ</em> ÷ <em>s</em>ₓ) from Eq. 15 and <code>p′_x(ℓ*_x(b))</code> = <em>k</em>(<em>b</em>) ÷ Lnorm from Eq. 14. Substitute <em>k</em>(<em>b</em>) = k0 · exp(−(<em>b</em> − bmin) ÷ <em>τ</em>), take natural logarithms and solve for <code>ℓ*_x(b)</code>. The left side gives log <em>a</em>ₓ − <code>ℓ*_x(b)</code> ÷ <em>s</em>ₓ; the right side gives log k0 − (<em>b</em> − bmin) ÷ <em>τ</em> − log Lnorm. Rearranging gives <code>ℓ*_x(b)</code> = <em>s</em>ₓ · log(<em>a</em>ₓ · Lnorm) − <em>s</em>ₓ · log k0 + (<em>s</em>ₓ ÷ <em>τ</em>) · (<em>b</em> − bmin), which is <em>C</em>ₓ − <em>s</em>ₓ · log k0 + (<em>s</em>ₓ ÷ <em>τ</em>) · (<em>b</em> − bmin). The slope is <em>s</em>ₓ ÷ <em>τ</em>, so <code>ℓ*_x(b₂) − ℓ*_x(b₁)</code> = (<em>s</em>ₓ ÷ <em>τ</em>) · (<em>b</em>₂ − <em>b</em>₁). If <em>s</em>ₓ = 1,500 tokens and <em>τ</em> = 25, an effort rise of 10 predicts 1,500 ÷ 25 × 10 = 600 more reasoning tokens (calculated). The factor is a fraction in the typeset Eq. 16 and in the HTML's MathML, <em>s</em>ₓ ÷ <em>τ</em>; a plain-text copy of the page can drop the fraction bar and make it look like a product.</p>
+<ol>
+<li>From 25 to 75 the effort rises by τ, so the price falls to 1/e, or 37%. That's 0.18. From 25 to 100 it rises by 1.5 τ, and exp(−1.5) is 22%, so the price is 0.11.</li>
+<li>The longer way earns 0.3 more and uses 8,000 more tokens. They tie when 8,000 tokens cost 0.3, so when 10,000 cost 0.375. That's at 25 + 50 × ln(0.5 ÷ 0.375) = 39. Below 39 the model should think briefly, and above it at length.</li>
+</ol>
+<p><strong>A second check.</strong> What happens to that point if k₀ doubles? The price has to fall to half once more, which takes 50 × ln 2 = 35 further points of effort. The tie moves to 74. So k₀ moves the whole scale, and τ stretches it.</p>
 </section>
 <section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
 <h2 id="what-isnt-public">What isn't public</h2>
 <ul>
-<li><strong>The SFT data and settings.</strong> V4.1 names SFT only as the first stage. It gives no dataset size, source, filtering rule, number of examples, epochs or learning rate, and does not say whether its SFT data resembles the high-quality domain-specific data V4 used for specialists (<a href="https://arxiv.org/html/2606.19348v1#S5.SS1.SSS1">V4 report, §5.1.1</a>).</li>
-<li><strong>Most of the RL objective and its settings.</strong> The report prints the length penalty but not the rest of the reward, its weight, <em>M</em>ᵦ, the members of B, group normalisation, clipping, a KL anchor, learning rate, batch size, rollout budget or compute. It mentions a "GRPO group size" in its dispatcher (<a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS1">§5.2.1</a>) without giving it. Open recipes such as <a href="https://arxiv.org/abs/2503.14476">DAPO</a> publish such choices, but they are not V4.1's.</li>
-<li><strong>Every constant in the effort schedule.</strong> k0, <em>λ</em>, Δb̄, <em>τ</em>, bmin, Lnorm and Cmax are not given, nor the training effort levels or how many responses each level sampled. The 1/e rule therefore cannot be turned into effort points or token counts, and the alignment of 50, 75 and 100 with e⁻¹, e⁻² and e⁻³ in Figure 24.3 and the reader's check is illustrative. No measurement of interpolation error between training levels is published.</li>
-<li><strong>The teacher list and the distillation rule.</strong> "Over 40" is the only count. The report does not identify the teachers, their sizes, architectures or training stages, the domain-to-teacher mapping, how teachers are chosen for a sample, how their weights are set, what is in "datasets from all domains", or how samples produced under different configurations during asynchronous reconfiguration are handled. It also does not say whether the GRM from V4 is still used for hard-to-verify tasks, so no attribution to a particular teacher or mixture is possible.</li>
-<li><strong>Evidence for the data-scale claim, and safeguards after training.</strong> V4.1 says the scale, diversity and verifiability of synthesized data and environments account for essentially all gains under a fixed optimisation procedure (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">§5.1</a>), but it publishes no ablation, no compute-matched comparison and no per-stage attribution. The report describes reward-hacking attempts and DSec controls during training (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS3">§5.1.3</a>) and evaluation precautions (<a href="https://arxiv.org/html/2609.19969v1#S5.SS3.SSS1">§5.3.1</a>); it gives no rates of hacking or details of safeguards in the hosted service.</li>
-<li><strong>A post-training report for 1214 and an independent test.</strong> The technical report describes the September V4.1-Flash release; the December 1214 checkpoint has no equivalent report, and <a href="ch30.html">chapter 30</a> can establish only what changed in its files and model card. All the effort trade-offs above are DeepSeek's own runs, with no independent replication and no raw per-effort table.</li>
+<li><strong>The constants of the effort formula.</strong> That covers k₀, λ, C_max, L_norm, the levels used in training, and the number of answers at each. Appendix C also mentions a normalisation inside the groups, without details.</li>
+<li><strong>The settings of SFT and RL.</strong> Neither report gives the examples used, learning rates, group sizes, clipping, number of steps or computing time.</li>
+<li><strong>The teachers.</strong> It's not known which areas they cover, which stage each comes from, how much each counts, or what the student starts from.</li>
+<li><strong>The merging.</strong> The formula, the number of runs at a time and the number of rounds are missing.</li>
+<li><strong>The judges of open answers.</strong> V4.1's report doesn't mention any. V4's gives the idea, but no rubric and no scale.</li>
 </ul>
 </section>
 <section class="chapter-sec sec-next" aria-labelledby="next">
 <h2 id="next">Next</h2>
-<p>One model now carries the effort dial, over 40 teachers have been folded into it, and the recipe has been followed without a new learning algorithm. None of that explains how the RL stage can sample enough long, tool-using tasks to train it. <a href="ch25.html">Chapter 25</a> follows the task lifecycle from synthesis and environment construction through DSec's sandboxes and the asynchronous scheduler that keeps slow rollouts from idling the GPUs.</p>
+<p><a href="ch25.html">Chapter 25</a> turns to the part that DeepSeek credits with nearly all of the gains: the tasks. It shows how they're made, where they run, and how training goes on while the slowest ones finish.</p>
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -506,44 +475,59 @@ Multi-teacher on-policy distillation (V4 Eq. 29; V4.1 uses full-vocabulary OPD):
 </thead>
 <tbody>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §5.1, §5.1.1, §5.1.3, §5.1.4, §5.2.1, §5.2.4, §5.3.1 to §5.3.3, Appendix B.2, Appendix B.3, Appendix C, Table 2, Figure 9</td>
-<td data-label="Used for">Pipeline, data emphasis, effort conditioning, reward equations, API tiers, teachers, evaluation endpoints, 1/e relation</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.3.2, §2.4.3, §2.4.4, §3.2.2, §5.1, §5.1.1, §5.1.2, §5.1.4, §5.2.4, Appendix B.2, Appendix B.3, Appendix C, Table 2</td>
+<td data-label="Used for">The three stages, merging, effort and the final distillation</td>
 <td data-label="Key"><code>deepseek2026v41</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §5.1.1, §5.1.2, §5.2.2</td>
-<td data-label="Used for">Specialists, reasoning modes, GRM, reverse-KL OPD, full-vocabulary rationale, teacher scheduling</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §5.1, §5.1.1, §5.1.2, §5.2.1, §5.2.2</td>
+<td data-label="Used for">Specialists, the model as judge, and distillation from the whole vocabulary</td>
 <td data-label="Key"><code>deepseek2026v4</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://thinkingmachines.ai/blog/on-policy-distillation">On-Policy Distillation</a></td>
-<td data-label="Used for">On-policy versus off-policy feedback, dense per-token signal, external background</td>
-<td data-label="Key"><code>lu2025opd</code></td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models</a>, §3, §3.1</td>
+<td data-label="Used for">The areas, and the recipe that came before</td>
+<td data-label="Key"><code>deepseek2025v32</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2306.08543">MiniLLM</a></td>
-<td data-label="Used for">Reverse KL for generative distillation, external background</td>
-<td data-label="Key"><code>gu2023minillm</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2402.03300">DeepSeekMath</a></td>
-<td data-label="Used for">GRPO background</td>
-<td data-label="Key"><code>shao2024grpo</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a></td>
-<td data-label="Used for">GRPO use before V4.1, background</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</a>, §2.1, §3.2.1, Appendix B.4.2</td>
+<td data-label="Used for">Comparable settings for SFT and RL</td>
 <td data-label="Key"><code>deepseek2025r1</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2504.02495">Inference-Time Scaling for Generalist Reward Modeling</a></td>
-<td data-label="Used for">Background on reward models that reason before scoring</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2504.02495">Inference-Time Scaling for Generalist Reward Modeling</a>, §3.1, §4</td>
+<td data-label="Used for">How a judge that reasons works</td>
 <td data-label="Key"><code>liu2025grm</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2503.14476">DAPO</a></td>
-<td data-label="Used for">An open RL recipe standing in for withheld settings, not V4.1's</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2602.15763">GLM-5: from Vibe Coding to Agentic Engineering</a>, §3.2, §3.5</td>
+<td data-label="Used for">Comparable settings, and distillation from one token</td>
+<td data-label="Key"><code>zeng2026glm5</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2512.13961">Olmo 3</a>, §4.2.2, §4.4.1, Table 47, Table 49</td>
+<td data-label="Used for">Comparable settings, and an average of two runs</td>
+<td data-label="Key"><code>olmo2025olmo3</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2503.14476">DAPO: An Open-Source LLM Reinforcement Learning System at Scale</a>, §3.1</td>
+<td data-label="Used for">Clipping that leaves more room to rise</td>
 <td data-label="Key"><code>yu2025dapo</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://miles.radixark.com/docs/models/deepseek/deepseek-v4-1-flash">DeepSeek-V4.1 Flash (Miles documentation)</a></td>
+<td data-label="Used for">A working RL setup for V4.1-Flash</td>
+<td data-label="Key"><code>radixark2026miles</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arxiv.org/abs/2607.20145">SLAI T-Rex: Full-Parameter Post-training of the DeepSeek-V4 Family on Ascend SuperPOD</a>, Table 19</td>
+<td data-label="Used for">SFT settings for V4-Flash</td>
+<td data-label="Key"><code>li2026trex</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://thinkingmachines.ai/blog/on-policy-distillation">On-Policy Distillation</a></td>
+<td data-label="Used for">What on-policy distillation costs next to RL</td>
+<td data-label="Key"><code>lu2025opd</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -555,7 +539,7 @@ Multi-teacher on-policy distillation (V4 Eq. 29; V4.1 uses full-vocabulary OPD):
   <a class="pager-next" href="ch25.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 25 · Training agents at scale</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

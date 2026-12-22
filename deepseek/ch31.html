@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Chapter 31 · The build plan — How DeepSeek Works</title>
-<meta name="description" content="The first thirty chapters took DeepSeek-V4.1-Flash-1214 apart: its 763,205,315,794 parameters, its 890-byte cache, the 45 trillion pre-training tokens and…">
+<meta name="description" content="Thirty chapters took DeepSeek-V4.1-Flash-1214 apart. This one puts the work of building it in order. It gathers what the blueprint pages fixed, marks…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/ch31.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Chapter 31 · The build plan — How DeepSeek Works">
-<meta property="og:description" content="The first thirty chapters took DeepSeek-V4.1-Flash-1214 apart: its 763,205,315,794 parameters, its 890-byte cache, the 45 trillion pre-training tokens and…">
+<meta property="og:description" content="Thirty chapters took DeepSeek-V4.1-Flash-1214 apart. This one puts the work of building it in order. It gathers what the blueprint pages fixed, marks…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/ch31.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chapter 31 · The build plan — How DeepSeek Works">
-<meta name="twitter:description" content="The first thirty chapters took DeepSeek-V4.1-Flash-1214 apart: its 763,205,315,794 parameters, its 890-byte cache, the 45 trillion pre-training tokens and…">
+<meta name="twitter:description" content="Thirty chapters took DeepSeek-V4.1-Flash-1214 apart. This one puts the work of building it in order. It gathers what the blueprint pages fixed, marks…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="ch30.html">
@@ -42,185 +42,144 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 31</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-release">Part VII · The 1214 release</a></p>
 <h1>The build plan</h1>
-<p class="chapter-facts">3 figures · 29 min read</p>
+<p class="chapter-facts">3 figures · 20 min read</p>
 </header>
-<p class="chapter-meta"><em>Part VII, The 1214 release. First draft, 20 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
-<p class="lede">The first thirty chapters took DeepSeek-V4.1-Flash-1214 apart: its 763,205,315,794 parameters, its 890-byte cache, the 45 trillion pre-training tokens and the stages that turned a base model into an assistant. This chapter puts the parts back into an order of work: what a builder settles first, which decisions wait on which, which numbers are reported and which come only from an open stand-in, and what a short run can show or cost. It ends with a smaller testbed, counted from its shapes, to show what a thousandth of the size can and cannot teach. None of this is a verified reproduction of DeepSeek's run.</p>
-<p><strong>New to this?</strong> Read from the top. The chapter uses the model's counts from <a href="ch16.html">chapter 16</a>, the pre-training schedule from <a href="ch21.html">chapter 21</a>, the post-training order from <a href="ch24.html">chapter 24</a> and the serving design from <a href="ch26.html">chapter 26</a>, and recalls each term where it's first needed.</p>
-<p><strong>Already know how large models are built?</strong> Start at <a href="#the-build-in-dependency-order">the build in dependency order</a>, or at <a href="#the-blueprint-page">the blueprint page</a>. The first shows what waits for what; the second gathers the decisions, gates and counts in one place.</p>
+<p class="chapter-meta"><em>Part VII, The 1214 release. First draft, 22 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
+<p class="lede">Thirty chapters took DeepSeek-V4.1-Flash-1214 apart. This one puts the work of building it in order. It gathers what the blueprint pages fixed, marks where the public record stops, and ends with a smaller version of the model, about a thousandth of the size, to try the plan on first. The order is this book's. DeepSeek hasn't published how it organised its own work.</p>
+<p><strong>New to this?</strong> Read <a href="ch01.html">chapter 1</a> for what the model does, and <a href="ch16.html">chapter 16</a> for all of its parts in one place.</p>
+<p><strong>Already know how large models are built?</strong> Skip to <a href="#choices-the-record-leaves-open">Choices the record leaves open</a> and <a href="#a-thousandth-of-the-size">A thousandth of the size</a>, then go to <a href="#the-blueprint-page">the blueprint page</a>.</p>
 <nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-problem"><span class="ib-n">01</span> <span class="ib-name">The problem</span></a></li><li><a href="#how-it-works"><span class="ib-n">02</span> <span class="ib-name">How it works</span></a></li><li><a href="#the-blueprint-page"><span class="ib-n">03</span> <span class="ib-name">The blueprint page</span></a></li><li><a href="#the-readers-check"><span class="ib-n">04</span> <span class="ib-name">The reader&#x27;s check</span></a></li><li><a href="#what-isnt-public"><span class="ib-n">05</span> <span class="ib-name">What isn&#x27;t public</span></a></li><li><a href="#sources"><span class="ib-n">06</span> <span class="ib-name">Sources</span></a></li></ol></nav>
 <section class="chapter-sec sec-problem" aria-labelledby="the-problem">
 <h2 id="the-problem">The problem</h2>
-<p>A team with a cluster, a budget and the released files can read every shape of DeepSeek-V4.1-Flash-1214. What it cannot read is a recipe. <code>config.json</code> says how wide each layer is, not why 384 experts and not 256. The report gives a pre-training schedule, not the data pipeline that fed it. The repository gives an encoder, not the tasks post-training used. Copying the final numbers alone mistakes the model's description for its construction.</p>
-<p>A smaller builder faces the same problem. A group with sixteen GPUs cannot train a 763-billion-parameter model, but it can test a component, a data contract or an evaluation method. Some mechanisms are fixed by arithmetic and survive any size; others depend on data, hardware or a fleet.</p>
-<p>Three things make the order of work non-obvious:</p>
+<p>A builder with every blueprint page of this book still faces four problems:</p>
 <ul>
-<li><strong>The public parts are the cheap parts.</strong> Shapes, inference code and the cache layout are public in detail; data preparation, training code, the cluster layout and the post-training data are not. Copying what is public leaves the longest-lead decisions untouched.</li>
-<li><strong>The choices are coupled.</strong> Entry width sets the cache per token, the layer map the number of entries, the expert count memory and arithmetic, the optimiser state the memory a shard needs. A dimension that leaves the cache alone can double the experts.</li>
-<li><strong>Evidence has grades.</strong> A number in the report, in a released tensor, derived from the two and taken from an outside recipe are not interchangeable. A plan without each grade cannot tell what is fixed from what needs a test.</li>
+<li><strong>The public parts aren't the hard parts.</strong> The settings, the weights and the code that runs the model are public down to the last number. The data, the training code and the tasks for post-training have to be made from scratch.</li>
+<li><strong>The choices are tied together.</strong> The shapes decide the memory, the memory decides how the model is split across GPUs, the split decides the speed, and the speed decides what the schedule costs.</li>
+<li><strong>The full run happens once.</strong> It takes about 447,000 steps and 4.3 × 10²⁴ operations (<a href="ch21.html">chapter 21</a>). A mistake found at the end costs the whole run.</li>
+<li><strong>The evidence comes in grades.</strong> Some values are reported, some are only in the code, some are worked out, some are borrowed from others, and some are missing. A plan has to keep them apart.</li>
 </ul>
 </section>
 <section class="chapter-sec sec-how" aria-labelledby="how-it-works">
 <h2 id="how-it-works">How it works</h2>
-<h3 id="the-build-in-dependency-order">The build in dependency order</h3>
-<p>Figure 31.1 shows the plan as a dependency chart: six stages on a spine, a gate after each, and five lanes that can run alongside. A stage is finished when its gate passes; the six gates and their cheapest tests are in <a href="#gates-and-parallel-work">the blueprint page</a>.</p>
-<figure class="fig" id="fig-31-1"><div class="fig-plate"><img src="figures/31-1-build-dependencies.svg" alt="Figure 31.1. A dependency chart: six numbered stages on a central spine, each followed by a gate diamond, and five orange dashed lanes of parallel work on the left. Stage 1, Interface and data contract, has tokeniser, prompt encoder, corpus and packing; gate G0: fixtures pass, batch counts close. Stage 2, Architecture and a one-GPU step: shapes and counts, one-GPU reference step, optimiser; G1: one step matches the reference. Stage 3, Split, kernels and proxy runs: parity, memory, throughput, short runs; G2: same weights and loss across layouts. Stage 4, Full pre-training: 45T tokens, fixed 100.6M batch, 64K then 1M from 34T; G3: base checks pass, resume rehearsed. Stage 5, Drafter and post-training: DSpark, SFT → RL → OPD; G4: task, effort and safety checks pass. Stage 6, Serve and measure: 890 bytes per token, bounded replay, draft verification; G5: cache and replay tests pass. The dashed lanes are Evaluation harness, Corpus pipeline, Kernel and hardware tests, Task synthesis and environments, and Serving prototype. Solid arrows are required steps, dashed boxes parallel lanes, and diamonds gates; the gates are this chapter's proposal, not DeepSeek's." width="760" height="584" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 31.1.</span> The build in dependency order, with its gates and the work that can run alongside.</figcaption></figure>
-<p>The spine follows the cost of being wrong. The interface comes first because a late change invalidates every token and every training example. The data contract comes next because it takes longest and fixes every later score; architecture starts once the interface is known and runs beside the corpus work. A one-GPU reference step must exist before a sharded step can be checked, and the optimiser and memory budget are settled with it. Only then can a short run measure anything, and only a stable one earns the long run. Post-training data work starts before training; serving can be prototyped from shapes alone.</p>
-<p>The dashed lanes start when their input is frozen: evaluation harness and corpus pipeline with the interface, kernel qualification with the shapes, task synthesis with the prompt format, serving prototype with the cache arithmetic. They shorten waits, not dependencies. Real projects loop; the chart shows which loop is cheap.</p>
-<h3 id="what-the-public-record-settles">What the public record settles</h3>
-<p>The evidence is strongest at the two ends. At the model end, 1214's <code>config.json</code>, inference code, tokeniser and shard headers fix the shapes, formats and parameter count; the totals are <a href="ch16.html">763,205,315,794 parameters</a> (calculated there). At the reporting end, the V4.1 report gives a detailed schedule: 45 trillion tokens, 100.6 million a batch, a 2,000-step warm-up, a cosine decay and a switch to million-token sequences at 34 trillion (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">V4.1 report, §4.2.2</a>). The report describes September; December gets a repository and a card, not a report (<a href="ch30.html">chapter 30</a>).</p>
-<p>The nearest open training code is NVIDIA's Megatron-LM port, <a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">pull request #7224</a>: a tracking branch that "will not be merged", covering the text backbone with Engram and excluding vision, DSpark and FP4 quantisation-aware training (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md#L1-L8">README</a>; <a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">pull-request body</a>). Its integration note calls it "not a new pull request or a released-model convergence claim"; validation is on 16-GPU proxies, and 128-shard training and end-to-end performance "still need qualification" (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/DSV41_INTEGRATION.md#L26-L31">integration note</a>; <a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md#L366">README</a>). It is a valuable test bed, not DeepSeek's run.</p>
+<p>The first part puts the work in order, and the second sorts the evidence. The next five follow the order, from the prompt format to serving. The last two list the choices the record leaves open, and show how to try the plan at a thousandth of the size.</p>
+<h3 id="six-stages-and-what-each-waits-for">Six stages and what each waits for</h3>
+<p>Figure 31.1 divides the work into six stages. Each one ends at a <strong>hold point</strong>, a test that must pass before the next stage begins. The stages follow what each needs from the one before:</p>
+<ol>
+<li><strong>The prompt format and the data.</strong> Every training example is written in the prompt format, so both come first.</li>
+<li><strong>The shapes.</strong> The settings decide the size of every matrix.</li>
+<li><strong>The memory and the split.</strong> The sizes decide how much memory training needs, and so how the model is spread over GPUs.</li>
+<li><strong>Short runs, then the long run.</strong> The speed of the split decides what the schedule costs.</li>
+<li><strong>After pre-training.</strong> The drafter and post-training start from the finished base model.</li>
+<li><strong>Serving.</strong> The final weights go into the serving engine, and its memory is measured.</li>
+</ol>
+<p>Five kinds of work run beside the stages, as the lanes in the lower half of the figure. Tests are written before the stages they judge. The data pipeline grows while the shapes are fixed. Trials with a smaller version start once the model code exists. Tasks for post-training can be built long before there's a base model to train on them. And the released weights let a serving engine be built and tested from the start.</p>
+<figure class="fig" id="fig-31-1"><div class="fig-plate"><img src="figures/31-1-build-dependencies.svg" alt="Figure 31.1. Six boxes in a row show the stages of the build, in order: the prompt format and the data, the shapes, the memory and the split, short runs and then the long run, after pre-training, and serving. Under each box, an orange mark names the hold point that ends the stage, with what must pass there. H1: the encoder's tests pass, typed marks stay text, and batches are as planned. H2: the counts come out exactly, and one layer matches the released code. H3: two layouts give the same loss and gradients, with memory and speed measured. H4: scores rise as planned, and a restart continues the same. H5: held-out scores, effort, and the builder's own tests for harmful requests. H6: the cache as calculated, a drafter that changes nothing, and the replay measured. Below, five lanes show work beside the stages. Tests and evaluation span all six stages. The data pipeline runs from stage 1 to 4, trials with the smaller version from stage 2 to 4, and tasks and checks for post-training from stage 2 to 5. A serving engine, built with the released weights, spans all six." width="760" height="425" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 31.1.</span> Six stages, six hold points, and the work that runs beside them.</figcaption></figure>
+<p>The released weights help in one more way. Loaded into the builder's own code, they allow a test at full size before any training. The same weights and the same text must give the same output as DeepSeek's own <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py">inference code</a>, up to rounding.</p>
+<h3 id="what-the-record-settles">What the record settles</h3>
+<p>Not every value in this book is equally firm. The status marks of the blueprint pages sort them, and they decide what a plan can take as given:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Rank</th>
-<th scope="col">What the evidence is</th>
+<th scope="col">Grade</th>
 <th scope="col">Example</th>
 <th scope="col">What it can settle</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Rank">1</td>
-<td data-label="What the evidence is"><span class="ev ev-reported">Reported</span>, and in the code</td>
-<td data-label="Example">40 layers of width 5,120; 890 bytes a token</td>
-<td data-label="What it can settle">The target shapes and capacity</td>
+<td data-label="Grade"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="Example">40 layers of 5,120 numbers, and 890 cache bytes per token</td>
+<td data-label="What it can settle">The shapes to build</td>
 </tr>
 <tr>
-<td data-label="Rank">2</td>
-<td data-label="What the evidence is">Reported for September</td>
-<td data-label="Example">45 trillion tokens; 100.6 million a batch; 7 tokens of text to 1 of mixed data</td>
-<td data-label="What it can settle">A starting schedule, not the 1214 recipe</td>
+<td data-label="Grade">Reported for September only</td>
+<td data-label="Example">45 trillion tokens, in batches of 100.6 million</td>
+<td data-label="What it can settle">A first schedule, not 1214's</td>
 </tr>
 <tr>
-<td data-label="Rank">3</td>
-<td data-label="What the evidence is">In the code only</td>
-<td data-label="Example">The layer map; the number formats; the prompt encoder's treatment of literal text</td>
-<td data-label="What it can settle">Mechanisms and interface tests</td>
+<td data-label="Grade">In the code only</td>
+<td data-label="Example">The layer map, the number formats, and how typed marks are read</td>
+<td data-label="What it can settle">How each part works, and tests of the prompt format</td>
 </tr>
 <tr>
-<td data-label="Rank">4</td>
-<td data-label="What the evidence is">Calculated from the releases</td>
-<td data-label="Example">763,205,315,794 parameters; 510,286,023,000 bytes; 4.32 × 10²⁴ training FLOPs</td>
-<td data-label="What it can settle">Budgets and arithmetic gates</td>
+<td data-label="Grade"><span class="ev ev-calculated">Calculated</span></td>
+<td data-label="Example">763,205,315,794 parameters, and 4.32 × 10²⁴ operations</td>
+<td data-label="What it can settle">Budgets of memory and compute</td>
 </tr>
 <tr>
-<td data-label="Rank">5</td>
-<td data-label="What the evidence is"><span class="ev ev-comparable">Comparable</span>, outside DeepSeek</td>
-<td data-label="Example">NVIDIA's 128-GPU recipe; Epoch AI's estimate; this book's proxies</td>
-<td data-label="What it can settle">Starting points to test, never DeepSeek's choices</td>
+<td data-label="Grade"><span class="ev ev-comparable">Comparable</span>, from others</td>
+<td data-label="Example">NVIDIA's port and its recipes, and Hugging Face's playbook</td>
+<td data-label="What it can settle">Starting points to test, not DeepSeek's choices</td>
 </tr>
 <tr>
-<td data-label="Rank">6</td>
-<td data-label="What the evidence is"><span class="ev ev-gap">Not public</span></td>
-<td data-label="Example">The data pipeline; the training framework and split; the post-training data; the 1214 recipe</td>
-<td data-label="What it can settle">Only a test can decide, and some cannot be recovered</td>
+<td data-label="Grade"><span class="ev ev-gap">Not public</span></td>
+<td data-label="Example">The data pipeline, DeepSeek's training code and split, the post-training data, and 1214's recipe</td>
+<td data-label="What it can settle">Only the builder's own tests</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Ranks are this chapter's ordering: 5 is a stand-in, 6 an absence.</em></p>
-<h3 id="fix-the-interface-and-the-data-contract-first">Fix the interface and the data contract first</h3>
-<p><code>tokenizer.json</code> has 129,280 entries, the same in V4-Flash, the September release and 1214: 128,000 base entries and 1,280 added, of which 59 are named and 1,221 placeholders (<a href="ch17.html">chapter 17</a>). The V4.1 encoder decides which occurrences of a control spelling become token IDs: in 1214, only spans tagged by the template, a genuine image placeholder or an assistant marker become controls; the same characters typed by a user stay text (<a href="ch22.html">chapter 22</a>; <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L946-L980"><code>encode_messages</code></a>). The 1214 release changed the encoder, template and callers while leaving the model and kernel code files byte-identical: the interface moves independently of the architecture (<a href="ch30.html">chapter 30</a>). The numeric effort line, <code>Reasoning Effort: b (range 1-100, ...)</code>, is part of it; low, high and max map to 50, 75 and 100 (<a href="ch22.html">chapter 22</a>; <a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">V4.1 report, §5.1.4</a>).</p>
-<p>The data contract has four parts: collection and filtering, mixture, packing and the split between training and evaluation. The report gives ratios and rules: 45 trillion tokens; 7 tokens of text to 1 of mixed data; a fixed batch of 100.6 million; at most one padding position in 10,000; attention masked between documents; long documents split before mixing (<a href="https://arxiv.org/html/2609.19969v1#S4.SS1">V4.1 report, §4.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>; <a href="ch17.html">chapter 17</a>). At 7 to 1 that is 39.375 trillion text and 5.625 trillion mixed tokens, or 88.0 million and 12.6 million a batch (calculated). Source shares, filters, thresholds, epoch counts, unique-token totals and sample order are not given; Common Crawl is the only named source.</p>
-<p>A builder must choose a data recipe, not copy one: start from open corpora, mark the pipeline <strong class="ev ev-comparable">comparable</strong>, and test it against a held-out set covering the target capabilities. The 7:1 ratio is an anchor, not a law; it counts tokens, so says nothing about documents or images.</p>
-<p>The long-context schedule is part of the contract: 65,536-token (64K) sequences from the start, then one million tokens (1M) at 34 trillion, with the batch fixed at 100.6 million; that cuts sequences a step from 1,535 to 96 (calculated; <a href="ch21.html">chapter 21</a>). The architecture must admit the range at step 1: RoPE is stretched by YaRN with factor 16 from a 65,536-token base, and sparse attention is used from the first step with no dense warm-up (<a href="ch08.html">chapter 8</a>; <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">V4.1 report, §4.2.2</a>).</p>
-<h3 id="fix-the-architecture-before-buying-the-cluster">Fix the architecture before buying the cluster</h3>
-<p>The settings are not independent knobs. Three numbers decide most of the budget: width 5,120, 40 layers, and 384 experts of width 2,304 with six chosen. Around them: 64 query heads of 512 with a 1,280-number query middle and an eight-group output of 1,024; four residual copies; four long-range stores costing 178, 178, 178 and 356 bytes per token plus a 128-entry window per layer; and two Engram tables at layers 1 and 14, holding 196.6 billion parameters (<a href="ch07.html">chapters 7</a>, <a href="ch10.html">10</a>, <a href="ch12.html">12</a>, <a href="ch13.html">13</a>, <a href="ch14.html">14</a> and <a href="ch16.html">16</a>).</p>
-<p>Two facts show the coupling. Routed experts and Engram's tables hold 543,581,798,400 and 196,613,849,600 parameters, 97.0% of the total (calculated; <a href="ch16.html">chapter 16</a>). Yet the cache is neither: 3 × 178 + 356 = 890 bytes per token, set by the 512-number entry and the layer map of <a href="ch10.html">chapter 10</a>. Change the map and the cache changes while parameters barely move; change the expert width and parameters jump while the cache stays.</p>
-<p>For reproduction, start with the public config: every dimension is reported or in the code, and the whole is counted to the tensor. For a different model, <a href="https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook">the Smol Training Playbook</a> prescribes changing one thing at a time against a baseline, keeping changes that help the target workload. Its warning cuts both ways: harm at small scale can be ruled out with some confidence; a gain needs a long enough run and a close enough proxy to be believed. The report gives no account of how these shapes were chosen; it names a "scaling ladder over model parameters and training data" without sizes, token budgets or results (<a href="https://arxiv.org/html/2609.19969v1#S4.SS1">V4.1 report, §4.1</a>; <a href="ch21.html">chapter 21</a>).</p>
-<p>Gates: close the parameter and cache totals before booking a GPU; match one layer's forward against the released reference on dummy weights; reproduce a hand-checkable gradient. The vision path (485,268,480 parameters) and drafter (14,225,362,530) are separate add-ons: the first is trained in two stages and unfrozen at 28 trillion tokens, the second after pre-training (<a href="ch15.html">chapter 15</a>, <a href="ch21.html">chapter 21</a>).</p>
-<h3 id="schedule-the-run-from-the-public-numbers">Schedule the run from the public numbers</h3>
-<p>The schedule is the most complete part of the recipe. For September the report gives 45 trillion tokens at a fixed batch of 100.6 million, or 447,316 steps; a 2,000-step linear warm-up to 2.6 × 10⁻⁴; that rate held to 28 trillion tokens, a cosine fall to 2.6 × 10⁻⁵ by 40 trillion, then held to 45 trillion; 64K sequences from step 1 and 1M from 34 trillion; sparse attention from the first step; the vision encoder frozen to 28 trillion and unfrozen at a smaller rate (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">V4.1 report, §4.2.2</a>; <a href="ch21.html">chapter 21</a>). These are September values: nothing in the December files gives a schedule for 1214 (<a href="ch30.html">chapter 30</a>). No ablations are reported. Fix the schedule in advance, run it on the largest affordable proxy, and change only what the proxy rejects.</p>
-<p>V4's record warns of instability. V4 raised its batch, switched from dense to sparse attention partway, and describes loss spikes with Anticipatory Routing and SwiGLU clamping as remedies (<a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2">V4 report, §4.2.2</a>, <a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3">§4.2.3</a>; <a href="ch21.html">chapter 21</a>). V4.1 reports "no instability" over 45 trillion tokens, uses a SwiGLU clamp of 10 and does not mention Anticipatory Routing (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">V4.1 report, §4.2.2</a>; <a href="ch21.html">chapter 21</a>). That is one report's statement, not a guarantee for new data or hardware. Plan loss, gradient-norm and update-size monitors, checkpoints and a rehearsed rollback; whether they will be needed is what a short proxy cannot tell.</p>
-<p>The compute estimate is 6 × 16 billion × 45 trillion = 4.32 × 10²⁴ FLOPs, or 4.36 × 10²⁴ with the exact 16,130,590,832 active parameters (calculated; <a href="ch16.html">chapter 16</a>, <a href="ch21.html">chapter 21</a>). Epoch AI records 4.3 × 10²⁴ FLOP, the same rule rounded, and lists hardware and time as unknown (<a href="https://epoch.ai/models/deepseek-v4-1-flash">Epoch AI</a>). It omits attention, the indexers, communication and reruns. The rule is the 6<em>ND</em> approximation of <a href="https://arxiv.org/html/2203.15556v1#S3.SS3">Chinchilla, §3.3</a>.</p>
-<p>A cost plan must carry its assumptions: the time is 4.32 × 10²⁴ ÷ (<em>N</em> × <em>F</em> × <em>u</em>) for <em>N</em> GPUs, delivered compute <em>F</em> per GPU and fraction <em>u</em> of peak. The changelog names "NVIDIA and Ascend 950DT GPUs" without a count, split, model or location, and the report gives no days, throughput, efficiency or price (<a href="https://api-docs.deepseek.com/updates/">Change Log</a>; <a href="ch21.html">chapter 21</a>). The last published bill was V3's: 2.788 million H800 GPU-hours in all, for a model trained on 14.8 trillion tokens, and $5.576 million at an assumed $2 an hour (<a href="https://arxiv.org/html/2412.19437v2#S1.T1">V3 report, §1, Table 1</a>; <a href="ch21.html">chapter 21</a>). It is history, not a V4.1 cost.</p>
-<h3 id="fit-the-optimiser-and-the-split-to-one-memory-budget">Fit the optimiser and the split to one memory budget</h3>
-<p>The optimiser belongs to the memory budget. V4.1 trains 550,629,801,984 parameters with Muon, 197,937,676,800 with Sinkhorn balancing (the embedding, the head and Engram's two tables) and 602,224 with AdamW, with head-wise Muon for the query weights and a five-fold Engram rate (<a href="ch18.html">chapter 18</a>; <a href="https://arxiv.org/html/2609.19969v1#S2.SS5">V4.1 report, §2.5</a>). With one state per Muon or Sinkhorn weight and two per AdamW weight, the optimiser state is 748,568,683,232 numbers; Adam on the tables, embedding and head would need 946,506,360,032 (calculated; <a href="ch18.html">chapter 18</a>). That is about 1.5 TB in BF16 or 3.0 TB in FP32 before gradients and activations; the formats are not public. NVIDIA's fine-tuning recipe budgets ten bytes a trainable parameter, about 117 GB a GPU over 64 GB200s, for BF16 weights, gradients, two moments and a 16-bit remainder (<a href="https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V4.1-Flash">NeMo AutoModel</a>; <a href="ch20.html">chapter 20</a>). That is one worked choice, not DeepSeek's.</p>
-<p>Optimiser and cluster are linked: Muon updates whole matrices and each head's block of the query weights; Sinkhorn needs the rows and columns of a table, tying Engram's 196.6 billion parameters to their row shards.</p>
-<p>The open recipe is NVIDIA's. Its 128-GPU GB300 run has no pipeline: eight replicas of 16 GPUs, context parallel 16, experts parallel 64, Engram rows split 128 ways, tensor parallel 1, micro-batch 1 and global batch 256 sequences of 65,536 tokens, 16.8 million tokens a step. It reports 871.3 TFLOP/s per GPU and 16.186 seconds a step on mock data with experts forced into balance; 40 of 50 iterations completed, with a transient cross-rack NCCL timeout at iteration 41 (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/moe_recipes/deepseek_v41_flash/gb300/mxfp8_THD64K_128GPU_TP1PP1EP64CP16.yaml#L9-L24">recipe</a>; <a href="ch20.html">chapter 20</a>). A 16-GPU 64K proxy with 48 experts and Engram took 18.02 seconds a step with its optimisations against 24.36 without; the 16K proxy omits Engram and CUDA graphs and does not measure the full 64K pruning ratio (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md#L601-L618">README</a>). DeepSeek's layout is not public; V3 used 2,048 H800s with 16 pipeline stages and no tensor parallelism (<a href="https://arxiv.org/html/2412.19437v2#S3.SS1">V3 report, §3.1</a>, <a href="https://arxiv.org/html/2412.19437v2#S3.SS2">§3.2</a>; <a href="ch20.html">chapter 20</a>).</p>
-<p>Memory and split are one decision, made once shapes and optimiser state are known. <a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a> puts the reason plainly: adding chips shortens computation until communication or bandwidth becomes the limit. Test correctness before speed: the same weights and batch must give the same loss and gradient norm under two layouts. The port separates that test from its smoke runs: "full cross-branch, same-weight gradient parity and released-model convergence are separate" (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md#L455-L468">README</a>).</p>
-<h3 id="treat-post-training-and-serving-as-part-of-the-build">Treat post-training and serving as part of the build</h3>
-<p>Post-training changes behaviour more than any single architectural choice. V4.1 says the recipe adds no new algorithm: SFT, then RL, then on-policy distillation (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 report, §5.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">§5.2.4</a>; <a href="ch24.html">chapter 24</a>). The change is in data and environments: synthesized tasks of problem, environment and verifier; difficulty calibration and re-audit; asynchronous rollout; an effort-conditioned length penalty; group-relative advantages; and final distillation from more than 40 teachers on student trajectories (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">V4.1 report, §5.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.SS2.SSS4">§5.2.4</a>; <a href="ch25.html">chapter 25</a>). One set of weights carries a dial: effort 1 to 100, with API tiers 50, 75 and 100 (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1.SSS4">V4.1 report, §5.1.4</a>, <a href="https://arxiv.org/html/2609.19969v1#S5.T2">Table 2</a>; <a href="ch24.html">chapter 24</a>).</p>
-<p>The objectives, order and length-penalty equation are public; the SFT data, task counts, RL hyperparameters, reward constants, rollout settings, teacher identities and mixture are not (<a href="ch24.html">chapter 24</a>, <a href="ch25.html">chapter 25</a>). A builder can implement the objective, not inherit the behaviour. The verifier is the builder's code, so the evaluation harness is a gate in a stronger sense than in pre-training.</p>
-<p>Cache is a design output: 890 bytes per token at 1,048,576 tokens is 933,232,640 bytes, plus 2,703,360 bytes for the 40 active windows; bounded replay runs the last 128 tokens through the relevant layers on a window miss (<a href="ch26.html">chapter 26</a>, <a href="ch27.html">chapter 27</a>; <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>). The approximations are not free: the report says post-training simulates the replay, <a href="ch27.html">chapter 27</a> records the outside tests and their limits, and no numeric error is published. A serving prototype can check cache arithmetic, replay bounds and kernel interfaces during training; final quality needs an exact comparison on the builder's prompts. <a href="ch28.html">Chapter 28</a> adds a drafter trained after pre-training, with its own gate.</p>
-<h3 id="decisions-the-record-cannot-settle">Decisions the record cannot settle</h3>
-<p>Where a choice is not public, a plan says so and proposes a test. Figure 31.2 and the table below cover seven ranked choices and the 1214 recipe. Options are ordered by the evidence behind them, strongest first; they are a builder's menu, not a claim about what DeepSeek tried.</p>
-<figure class="fig" id="fig-31-2"><div class="fig-plate"><img src="figures/31-2-decision-matrix.svg" alt="Figure 31.2. An eight-row decision matrix for choices DeepSeek has not disclosed, rows alternating white and pale blue. Columns: choice and evidence grade, options ranked by evidence, the public record, and the cheapest test. Its rows cover data mixes, width and depth, optimiser state format, parallel layout, stabilisers, FP4 training, post-training data and the undisclosed 1214 recipe. Each row ranks the candidate options, records what the public evidence establishes, and proposes a discriminating test. A footer says the ranking and tests are the chapter's." width="760" height="618" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 31.2.</span> Choices the record cannot settle, with the evidence for each and the cheapest test that would separate the options.</figcaption></figure>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Choice</th>
-<th scope="col">Options, strongest evidence first</th>
-<th scope="col">What the record gives</th>
-<th scope="col">Cheapest discriminating test</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Choice">Data shares and filters</td>
-<td data-label="Options, strongest evidence first">7:1 anchor with open corpora; an ablated mix; an unmeasured web mix</td>
-<td data-label="What the record gives">Ratio only; no shares or epochs (<a href="ch17.html">chapter 17</a>)</td>
-<td data-label="Cheapest discriminating test">Held-out bits per byte by domain</td>
-</tr>
-<tr>
-<td data-label="Choice">Width and depth</td>
-<td data-label="Options, strongest evidence first">Copy 40 layers of 5,120; fit a scaling law; shrink by guess</td>
-<td data-label="What the record gives">Final shapes; ladder named, results absent (<a href="ch21.html">chapter 21</a>)</td>
-<td data-label="Cheapest discriminating test">Three sizes on a token grid</td>
-</tr>
-<tr>
-<td data-label="Choice">Optimiser state and clipping</td>
-<td data-label="Options, strongest evidence first">BF16 states, FP32 masters, clip 1.0; all FP32; no clipping</td>
-<td data-label="What the record gives">Rates known; formats absent; NeMo's 10 bytes comparable (<a href="ch18.html">chapter 18</a>)</td>
-<td data-label="Cheapest discriminating test">Bytes per rank, then short-run stability</td>
-</tr>
-<tr>
-<td data-label="Choice">Parallel layout</td>
-<td data-label="Options, strongest evidence first">NVIDIA EP64/CP16/Engram128; DualPipe stages; one node</td>
-<td data-label="What the record gives">NVIDIA's recipe only; DeepSeek's split not public (<a href="ch20.html">chapter 20</a>)</td>
-<td data-label="Cheapest discriminating test">Same-weight gradients, then step time and memory</td>
-</tr>
-<tr>
-<td data-label="Choice">Stabilisers</td>
-<td data-label="Options, strongest evidence first">Clamp 10 and monitor; add Anticipatory Routing; rollback plan</td>
-<td data-label="What the record gives">Clamp 10 known; V4's routing and rollback; V4.1 silent on routing (<a href="ch21.html">chapter 21</a>)</td>
-<td data-label="Cheapest discriminating test">Longest affordable monitored run</td>
-</tr>
-<tr>
-<td data-label="Choice">FP4 training</td>
-<td data-label="Options, strongest evidence first">QAT as V4 plus stored entries; FP8 then quantise; BF16</td>
-<td data-label="What the record gives">FP4 weights; QAT scope reported; outside the open port (<a href="ch11.html">chapter 11</a>, <a href="ch20.html">chapter 20</a>)</td>
-<td data-label="Cheapest discriminating test">Post-quantisation loss and evaluation against BF16</td>
-</tr>
-<tr>
-<td data-label="Choice">Post-training data and teachers</td>
-<td data-label="Options, strongest evidence first">Reported SFT → RL → OPD; V4 specialist route; off-the-shelf RL</td>
-<td data-label="What the record gives">Objectives and 40+ teachers; data and settings absent (<a href="ch24.html">chapter 24</a>)</td>
-<td data-label="Cheapest discriminating test">Held-out agent tasks and effort curve</td>
-</tr>
-<tr>
-<td data-label="Choice">The 1214 recipe</td>
-<td data-label="Options, strongest evidence first">Retrain the September blueprint; wait for a report</td>
-<td data-label="What the record gives">Weight hashes and encoder change only (<a href="ch30.html">chapter 30</a>)</td>
-<td data-label="Cheapest discriminating test">None: not in the artefact</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Options are this chapter's ranking from the public evidence, not DeepSeek's list of alternatives; tests are proposed here.</em></p>
-<p>The first three rows matter most with limited compute: harm at small scale can rule an option out, but a win needs a long run.</p>
-<h3 id="what-a-thousandth-of-the-size-still-teaches">What a thousandth of the size still teaches</h3>
-<p>Figure 31.3 maps a smoke test of a few million parameters, the 16-layer testbed at 623,335,264, and the release at 763,205,315,794. The testbed is this book's design, not a release; its shapes are on <a href="#the-smaller-testbed">the blueprint page</a> and its count in <a href="#the-readers-check">the reader's check</a>.</p>
-<figure class="fig" id="fig-31-3"><div class="fig-plate"><img src="figures/31-3-testbed-map.svg" alt="Figure 31.3. A scaling map. Two stacked bars drawn to scale show where parameters sit. In the 763,205,315,794-parameter release: routed experts 71.2%, Engram tables 25.8%, all other parts 3.0%. In the illustrative 623,335,264-parameter testbed: routed experts 32.3%, Engram tables 41.1%, all other 26.6%, of which the 129,280-entry embedding and untied head alone are 21.2%. Below, an eight-row matrix compares a smoke test of a few million parameters, the testbed and the release. Tokeniser and prompt format: round-trip, round-trip, released and fixed. Layer map and cache: indices only, 712 bytes/token, 890 bytes/token. mHC, routing and Engram: unit tests, testable, used with recipe missing. Muon, Sinkhorn and AdamW: one step, testable, reported with formats unknown. Long-context sparse quality: no, limited, reported only. FP4 QAT and production kernels: no, matching GPU only, not public. Agent-scale RL: no, no, reported only. The 1214 recipe: no, no, not public. Pale blue cells: usable evidence; pale orange: partial; grey: none. A footer says 712 bytes per token is 80% of 890 despite 1,224 times fewer parameters, because cache size depends on entry width and store count." width="760" height="590" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 31.3.</span> What a thousandth of the size still tests, and where the parameter shares move.</figcaption></figure>
-<p>At testbed scale the mechanisms survive: the layer map still charges 178, 178 and 356 bytes a token; mHC keeps four copies and 20-round Sinkhorn mixing; the router still learns bias-adjusted top-k choices; Engram still hashes n-grams and gates its lookup; Muon, Sinkhorn and AdamW run as written. Most code and arithmetic can be exercised on a few GPUs.</p>
-<p>The cache is the exception to "smaller means less": the testbed has 1,224 times fewer parameters but still costs 712 bytes per token, 80% of 890, because an entry is 356 bytes and three layers still store. Cache size comes from entry width and store count, not parameter count; that is how the release cut its cache from 3,514 to 890 bytes while adding Engram and a drafter. Fewer storing layers, narrower entries or a coarser format would cut it; a smaller embedding table would not.</p>
-<p>What does not survive matters as much. Long-context sparse quality is a property of training at long sequences with many candidates; a 16-layer, 512-wide model can run the code, but its held-out loss at 1M tokens cannot say how the release behaves. Three small runs can price a curve, not recover DeepSeek's ladder. FP4 training and kernels need matching hardware; MXFP8 index selection in the port already requires SM100 or later and cuDNN (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md#L5-L8">README</a>). The 1214 recipe is not in the artefact.</p>
-<p>The smoke test does less: NVIDIA's README gives a single-GPU command with six V/E layers (three logical blocks), width 256, eight experts, a 1,024-token sequence and ten mock-data iterations; it exercises shapes, the packed path and forward and backward, and proves nothing about learning (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md#L13-L34">README</a>).</p>
+<p><em>The grades refine the five marks used across the book: reported, in the code, calculated, comparable and not public.</em></p>
+<p>The comparable row carries more weight than it seems. NVIDIA's port of V4.1 to Megatron-LM is the nearest thing to open training code (<a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">pull request #7224</a>). Its README calls it a draft for training the text model, without vision, DSpark or FP4 training (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L1-L5">README</a>). Its integration note adds that it isn't a claim to train the released model to the same result (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/DSV41_INTEGRATION.md?plain=1#L26-L27">note</a>). So the port shows one way the parts fit together, not DeepSeek's way.</p>
+<h3 id="first-the-prompt-format-and-the-data">First the prompt format and the data</h3>
+<p>The prompt format comes with the released files. They hold the tokeniser, with its 129,280 entries (<a href="ch17.html">chapter 17</a>), and the encoder that turns conversations, thinking and tool calls into tokens (<a href="ch22.html">chapter 22</a>). Effort is a whole number from 1 to 100 (<a href="ch22.html#how-hard-to-think">chapter 22</a>). Since 1214, marks typed by a user stay ordinary text (<a href="ch30.html#prompts-built-more-safely">chapter 30</a>). Training data has to be written in exactly this form, or the trained model won't fit the released programs.</p>
+<p>The data is the least public part. The V4.1 report gives its size, 45 trillion tokens (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>), and four of its rules (<a href="https://arxiv.org/html/2609.19969v1#S4.SS1">§4.1</a>):</p>
+<ul>
+<li><strong>Collect.</strong> Common Crawl is the only source named, as the new start of DeepSeek's crawl for pages with pictures.</li>
+<li><strong>Filter.</strong> Text written by less capable models, and poor machine translation, is taken out.</li>
+<li><strong>Mix.</strong> Text alone and text with pictures stand at 7 to 1. That makes 39.375 trillion tokens of text and 5.625 trillion of mixed data, or 88.0 million and 12.6 million in each batch of 100.6 million (calculated).</li>
+<li><strong>Pack.</strong> Documents fill the sequences so closely that at most 1 token in 10,000 is padding.</li>
+</ul>
+<p>Everything else, from the other sources to the thresholds of the filters, is the builder's to choose and test (<a href="ch17.html">chapter 17</a>). So the data pipeline starts at once, as a lane of its own in Figure 31.1, and has to be ready when the long run begins.</p>
+<p>The first hold point, H1, checks this stage. The encoder's own test program must pass, and typed marks must stay text. A packed batch, read back, must have its document masks and its padding as planned.</p>
+<h3 id="then-the-shapes-counted">Then the shapes, counted</h3>
+<p>Copying the released settings gives every shape. Counting them gives the first targets: 763,205,315,794 parameters, 510,286,023,000 bytes, and 890 cache bytes per token (<a href="ch16.html">chapter 16</a>). Almost all of the size, 97%, sits in the routed experts and Engram's tables (calculated).</p>
+<p>So the second hold point, H2, is a count that has to come out exactly. A layer of the builder's code must also match the released code. With the same weights and the same input, the two must give the same output, up to rounding.</p>
+<p>Changing a shape is harder than copying it. DeepSeek's report says only that "a scaling ladder over model parameters and training data" guided its large runs (<a href="https://arxiv.org/html/2609.19969v1#S4.SS1">§4.1</a>). It gives neither the sizes nor the results. Without them, the usual tool is a trial: a short run that changes one thing and keeps the rest.</p>
+<p>Hugging Face's Smol Training Playbook gives two rules for trials: change one thing at a time, and never change anything that hasn't been tested (<a href="https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook">playbook</a>). It also marks their limit. A change that hurts a small model can be ruled out for a large one. A change that helps a small model still has to prove itself over more tokens.</p>
+<p>That is the job of the smaller version in this plan (<a href="#a-thousandth-of-the-size">A thousandth of the size</a>). It can't choose the large model's shapes, but it can rule out changes cheaply.</p>
+<h3 id="memory-decides-the-split">Memory decides the split</h3>
+<p>Training holds far more than the weights. Each parameter also needs its gradient and the optimiser's running averages. Muon updates 72.1% of the parameters, Sinkhorn balancing 25.9%, and AdamW the few that remain (<a href="ch18.html#who-updates-what">chapter 18</a>). NVIDIA's fine-tuning recipe keeps 10 bytes for each trained parameter. At that rate, the training state comes to 7.48 TB. That fills at least 94 GPUs of 80 GB before a single activation is stored (<a href="ch20.html#the-readers-check">chapter 20</a>).</p>
+<p>How the state is spread follows from the parts. Muon needs each matrix whole on one GPU, the experts are dealt out among GPUs, and Engram's tables are divided by rows (<a href="ch20.html">chapter 20</a>). NVIDIA's benchmark recipe is one tested answer. It runs on 128 GB300 GPUs with no pipeline, at 871.3 TFLOP/s per GPU and 16.186 seconds a step. But it uses made-up data, with the experts forced into balance (<a href="ch20.html#the-nearest-open-version">chapter 20</a>).</p>
+<p>More GPUs aren't always faster. Each one has less arithmetic to do, but they have more to send each other. How to Scale Your Model, an open guide to such estimates, puts the limit plainly. Once the traffic takes longer than the arithmetic, adding chips no longer speeds things up as it should (<a href="https://jax-ml.github.io/scaling-book">guide</a>).</p>
+<p>The third hold point, H3, tests the split itself. The same weights and the same batch, run in two layouts, must give the same loss and gradients, up to rounding. The port's own integration test ran a cut-down model, 24 blocks and 48 experts with Engram switched off, for 12 steps on 16 GB200 GPUs (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/DSV41_INTEGRATION.md?plain=1#L34-L40">note</a>). Its notes add that the small checks don't show equal gradients for the full model (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/DSV41_INTEGRATION.md?plain=1#L53-L55">note</a>).</p>
+<p>So this test has to run at full size, for a few steps. It also measures the two numbers the schedule needs: the memory on each GPU, and the time of a step.</p>
+<h3 id="short-runs-before-the-long-one">Short runs before the long one</h3>
+<p>The schedule is September's, as chapter 21 sets it out. The batch is 100.6 million tokens from the first step to the last. The learning rate rises over 2,000 steps to 2.6 × 10⁻⁴, holds to 28 trillion tokens, falls to a tenth by 40 trillion and holds again. Sequences are 64K tokens long, and 1M from 34 trillion (<a href="ch21.html">chapter 21</a>).</p>
+<p>A few stretches at full size come first. They check what a smaller version can't: the memory at the real batch, the speed of the real split, and the loss over the first thousands of steps.</p>
+<p>Stability is the next risk. V4's run met loss spikes, and DeepSeek answered them with clamps inside the experts and with Anticipatory Routing, a mode that runs only after a spike (<a href="ch21.html#when-the-loss-jumps">chapter 21</a>). V4.1's report says its run had no instability (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>). The clamps stay, but whether the routing mode was on, ready or left out isn't known. A plan keeps it ready.</p>
+<p>The run's length follows from its speed. NVIDIA's benchmark reaches 8,098 tokens a second on each GPU. At that speed, 45 trillion tokens take 1.5 million GPU hours (<a href="ch21.html#what-it-cost">chapter 21</a>). On 1,024 GPUs that's about 63 days, if the speed held at that size (calculated). DeepSeek's own count of GPUs and days isn't public.</p>
+<p>Trials cost GPU hours too. For the Smol playbook's model, trials and debugging took 161,280 GPU hours, more than half the 276,480 of its main run (<a href="https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook">playbook</a>). A budget that leaves them out is too small.</p>
+<p>The fourth hold point, H4, comes during the long run. The base model is tested at fixed points, as in <a href="ch21.html#judging-a-base-model">chapter 21</a>, and the scores must rise as planned. A run restarted from a checkpoint must also continue with the same loss.</p>
+<h3 id="after-pre-training">After pre-training</h3>
+<p>The drafter comes first. Its three layers, with 14.2 billion parameters, train after pre-training while the main network stays frozen. During post-training, it goes on training beside the main network, without changing it (<a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">§2.4.3</a>, <a href="ch28.html#training-the-drafter">chapter 28</a>).</p>
+<p>Post-training has three stages: SFT, then RL, then on-policy distillation. DeepSeek says it introduced no new algorithm for them, and spent its effort on the data and the tasks instead (<a href="https://arxiv.org/html/2609.19969v1#S5.SS1">§5.1</a>). Each task is a problem, an environment and a check of the answer (<a href="ch25.html">chapter 25</a>). More than 40 teachers pass what they learned to one student (<a href="ch24.html#many-teachers-one-student">chapter 24</a>).</p>
+<p>So the tasks are the second long lane in Figure 31.1. They can be built and checked long before the base model exists, with the released model to try them on.</p>
+<p>The fifth hold point, H5, runs the same tests before and after each stage. They cover scores on held-out tasks, whether effort changes the length of thinking, and the builder's own tests for harmful requests. Neither the V4.1 report nor the V4 report describes tests of the last kind, so they can't be copied.</p>
+<p>The last stage is serving, and much of it can be checked by arithmetic. At a million tokens, one sequence's stores take 890 × 1,048,576 = 933,232,640 bytes (calculated). The windows of the 40 layers add 40 × 128 × 528 = 2,703,360, whatever the length (<a href="ch07.html#what-is-stored">chapter 7</a>).</p>
+<p>When the windows are dropped between turns, the last 128 tokens are read again, and the report gives no measure of the error this adds (<a href="ch27.html#when-the-windows-are-gone">chapter 27</a>). So the sixth hold point, H6, measures it. It runs the builder's own long prompts with and without the replay. It also checks the cache against the arithmetic, and that the drafter doesn't change the answers (<a href="ch28.html#why-the-answers-dont-change">chapter 28</a>).</p>
+<h3 id="choices-the-record-leaves-open">Choices the record leaves open</h3>
+<p>Eight choices can't be copied, because the record doesn't settle them. Figure 31.2 lists what the record gives for each, and the cheapest test that could decide it.</p>
+<figure class="fig" id="fig-31-2"><div class="fig-plate"><img src="figures/31-2-decision-matrix.svg" alt="Figure 31.2. A table of eight choices that the public record doesn't settle. For each, it gives what the record offers, the cheapest test that could decide it, and where that test runs. Four tests run on one GPU with the smaller version. They cover the data's shares and filters, where the record gives a 7 to 1 mix and one named source, width and depth, where it gives the final shapes and a ladder named without results, the formats of the optimiser's state, and FP4 training, where V4 describes quantisation-aware training. The split needs a few steps at full size, to compare the same weights in two layouts. Stability measures, and the data and teachers of post-training, need long runs at full size. 1214's recipe can't be tested, since only the path of its weights from October is known." width="760" height="466" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 31.2.</span> Eight open choices, what the record gives, and where the cheapest test runs.</figcaption></figure>
+<p>Four of them can be tried on one GPU with the smaller version: the data mix, a change of shape, the formats of the optimiser's state, and quantisation-aware training in FP4 (<a href="ch11.html#getting-used-to-fp4">chapter 11</a>). The split needs a few steps at full size. Stability and post-training show themselves only over long stretches at full size. And 1214's recipe can't be tested at all, since only the path of its weights is known (<a href="ch30.html#how-far-the-weights-moved">chapter 30</a>).</p>
+<p>A plan doesn't have to settle all eight at once. It copies the release where the record is clear, and tests one choice at a time where it isn't. Each result can then be traced to one change.</p>
+<h3 id="a-thousandth-of-the-size">A thousandth of the size</h3>
+<p>Two small versions exist already, and each tests something different:</p>
+<ul>
+<li><strong>The code's own model.</strong> The defaults in 1214's model code describe a small model that <code>python model.py</code> can run, not the released shapes (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L45-L48">code</a>). It has 5 layers of 1,024 numbers, with 8 experts of which 2 are chosen (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L56-L65">code</a>). The file's main block builds it on one GPU, without trained weights, and runs it on random tokens with a drafter (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L1298-L1312">code</a>). It shows that the code runs.</li>
+<li><strong>NVIDIA's smoke test.</strong> The port's README gives a configuration for one GPU. It has three blocks of 256 numbers, 8 experts of which 2 are chosen, and sequences of 1,024 tokens. It trains for 10 steps on made-up data, with a vocabulary of 256 (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L13-L34">README</a>). It shows that training runs.</li>
+</ul>
+<p>Neither learns from real text in the real format. The smaller version in Figure 31.3 is this book's design for that. It keeps every kind of part: windows, stores that merge pairs of tokens or keep every one, indexers, Engram, the experts, and mHC's four copies. It keeps the vocabulary of 129,280 entries too, so the tokeniser, the prompt format and the data pipeline are the real ones.</p>
+<p>Everything else shrinks. There are 16 layers of 512 numbers instead of 40 of 5,120, and 64 experts in each layer, of which 4 are chosen. Engram's rows hold 32 numbers instead of 256, and the drafter and the vision encoder are left out. The blueprint page lists every setting.</p>
+<figure class="fig" id="fig-31-3"><div class="fig-plate"><img src="figures/31-3-testbed-map.svg" alt="Figure 31.3. Three parts. The first shows where the parameters sit, as two bars of 100%. Of the release's 763,205,315,794 parameters, routed experts take 71.2%, Engram's tables 25.8%, the embedding and head 0.17%, and other parts 2.8%. Of the smaller version's 775,426,464, routed experts take 51.9%, Engram's tables 25.4%, the embedding and head 17.1%, and other parts 5.6%. The second part shows cache bytes per token. The release's 890 come from layers 2, 8 and 14, with 178 bytes each, and layer 20, with 356. The smaller version's 712, 80% as much, come from layers 2 and 5, with 178 each, and layer 8, with 356. The third part compares four sizes. The code's own model, 5 layers of 1,024 with 8 experts, runs untrained on one GPU and shows that the code runs. NVIDIA's smoke test, 3 blocks of 256, trains for 10 steps on made-up data. The smaller version learns from real data on one GPU and shows what a change does. The release needs at least 94 GPUs for its state alone, and only it shows the split, the speed, stability and quality." width="760" height="614" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 31.3.</span> Where the parameters sit at two sizes, the cache of each, and what each small version can test.</figcaption></figure>
+<p>The smaller version has 775,426,464 parameters, and the release has 984 times as many (<a href="#the-readers-check">the reader's check</a>). Its cache shrinks far less, to 712 bytes per token, 80% of the release's 890. An entry keeps its full size of 356 bytes, since the heads keep their 512 numbers and the indexer's keys their 128.</p>
+<p>Some things survive the shrinking. Every part's code runs as in the release, and the data pipeline, the prompt format, the schedule's shape and the optimisers' rules are the real ones. Hold points H1 and H2 can be rehearsed on it, with one layer compared against the released code on the same random weights.</p>
+<p>Other things don't. The shares change: the embedding and the head take 17% of the smaller version, against 0.17% of the release (calculated). Routing among 64 experts isn't routing among 384, and one GPU sends no traffic to others. On an older GPU, the port's MXFP8 path for the indexer can't be tried, since it needs NVIDIA's SM100 generation or later (<a href="https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/examples/deepseek_v41/README.md?plain=1#L5-L8">README</a>). And a small model's quality says little about a large one's. So the smaller version rules changes out, as the playbook advises, and the full size has the last word.</p>
 </section>
 <section class="chapter-sec sec-blueprint blueprint" aria-labelledby="the-blueprint-page">
 <h2 id="the-blueprint-page">The blueprint page</h2>
-<p>This page covers the build as decisions, gates and counts: the settings a close build inherits, the dependency-ordered sheet, the tests that let one stage start, the order of steps, the illustrative smaller testbed of <a href="#the-readers-check">the reader's check</a> and what changed since V4-Flash. It is not a recipe DeepSeek has published; it gathers the blueprint pages of chapters 7 to 22 and 24 to 30.</p>
 <p>Each value is marked as <strong class="ev ev-reported">reported</strong> (DeepSeek states it), <strong class="ev ev-code">in the code</strong> (read from its released files) or <strong class="ev ev-calculated">calculated</strong> (worked out here).</p>
-<h3 id="settings-that-a-close-build-inherits">Settings that a close build inherits</h3>
+<p>This page gathers the plan: the settings it starts from, the stages and their hold points, the smaller version, the order of steps and the formulas. The settings come from <code>config.json</code> (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json">1214 repository</a>).</p>
+<h3 id="settings-the-plan-starts-from">Settings the plan starts from</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -232,301 +191,254 @@
 </thead>
 <tbody>
 <tr>
-<td data-label="Setting">Layers and width</td>
-<td data-label="Value">40; 5,120</td>
-<td data-label="What it fixes">Depth and dense-matrix scale</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
-</tr>
-<tr>
-<td data-label="Setting">Attention and copies</td>
-<td data-label="Value">64 query heads of 512; query middle 1,280; output 8 × 1,024; 4 copies</td>
-<td data-label="What it fixes">Query, entry, output and mHC widths</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
-</tr>
-<tr>
-<td data-label="Setting">Indexer and window</td>
-<td data-label="Value">Window 128; 32 index heads of 128; top-k 512; 2,048 blocks of 8</td>
-<td data-label="What it fixes">Entries a query reads</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
-</tr>
-<tr>
-<td data-label="Setting">Layer map</td>
-<td data-label="Value">2 window-only; 4 Full stores at 2, 8, 14, 20; 8 indexers; 30 Reuse</td>
-<td data-label="What it fixes">Store count and cache per token</td>
+<td data-label="Setting"><code>vocab_size</code></td>
+<td data-label="Value">129,280</td>
+<td data-label="What it fixes">The tokeniser, the embedding and the head</td>
 <td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting">Experts</td>
-<td data-label="Value">384 routed, 6 chosen, width 2,304; 1 shared</td>
-<td data-label="What it fixes">543.6 billion routed parameters</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="Setting"><code>hidden_size</code></td>
+<td data-label="Value">5,120</td>
+<td data-label="What it fixes">The width of every layer</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting">Engram</td>
-<td data-label="Value">Layers 1 and 14; 384,006,168 and 384,016,682 rows of 256</td>
-<td data-label="What it fixes">196.6 billion parameters</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="Setting"><code>num_hidden_layers</code></td>
+<td data-label="Value">40</td>
+<td data-label="What it fixes">The depth</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting">Interface and context</td>
-<td data-label="Value">129,280 vocabulary, untied; 1,048,576 positions; 64K then 1M from 34 trillion</td>
-<td data-label="What it fixes">Embedding, head and positions</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="Setting"><code>n_routed_experts</code></td>
+<td data-label="Value">384</td>
+<td data-label="What it fixes">The routed experts in each layer</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 <tr>
-<td data-label="Setting">Totals</td>
-<td data-label="Value">763,205,315,794 parameters; 510,286,023,000 bytes; 890 bytes a token</td>
-<td data-label="What it fixes">The target counts</td>
-<td data-label="Status"><span class="ev ev-reported">Reported</span>, and in the code</td>
+<td data-label="Setting"><code>num_experts_per_tok</code></td>
+<td data-label="Value">6</td>
+<td data-label="What it fixes">The experts each token uses</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>moe_intermediate_size</code></td>
+<td data-label="Value">2,304</td>
+<td data-label="What it fixes">The width inside an expert</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>kv_source_layer_ids</code></td>
+<td data-label="Value"><code>[2, 8, 14, 20]</code></td>
+<td data-label="What it fixes">The four layers that store, and so the cache</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>engram_num_embeddings</code></td>
+<td data-label="Value"><code>[384006168, 384016682]</code></td>
+<td data-label="What it fixes">The rows of Engram's two tables</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>max_position_embeddings</code></td>
+<td data-label="Value">1,048,576</td>
+<td data-label="What it fixes">The longest sequence</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>num_nextn_predict_layers</code></td>
+<td data-label="Value">3</td>
+<td data-label="What it fixes">The drafter's layers</td>
+<td data-label="Status"><span class="ev ev-code">In the code</span></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>In the code, from <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json"><code>config.json</code></a> and <code>inference/model.py</code>, with reported values from <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">V4.1 report, §4.2.1</a> or chapter 16; schedule and optimiser settings are in chapters 21 and 18. Totals are calculated from the shard headers; 890 bytes is reported in <a href="https://arxiv.org/html/2609.19969v1#S1">V4.1 report, §1</a> and <a href="https://arxiv.org/html/2609.19969v1#S0.F1">Figure 1</a>.</em></p>
-<h3 id="the-build-sheet">The build sheet</h3>
-<p>The sheet is in dependency order. "Strongest evidence" names the best public support for the row; the row is not settled for the 1214 weights. Gates are defined below.</p>
+<h3 id="stages-and-hold-points">Stages and hold points</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Order</th>
 <th scope="col">Stage</th>
-<th scope="col">Strongest evidence</th>
-<th scope="col">Gate</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Order">1</td>
-<td data-label="Stage">Fix the interface</td>
-<td data-label="Strongest evidence"><span class="ev ev-reported">Reported</span>, and in the code</td>
-<td data-label="Gate">G0</td>
-</tr>
-<tr>
-<td data-label="Order">2</td>
-<td data-label="Stage">Write the data contract</td>
-<td data-label="Strongest evidence">Ratios reported; pipeline comparable</td>
-<td data-label="Gate">G0</td>
-</tr>
-<tr>
-<td data-label="Order">3</td>
-<td data-label="Stage">Freeze the shapes and count</td>
-<td data-label="Strongest evidence"><span class="ev ev-reported">Reported</span>, and in the code; totals calculated</td>
-<td data-label="Gate">G1</td>
-</tr>
-<tr>
-<td data-label="Order">4</td>
-<td data-label="Stage">Choose the optimiser and memory budget</td>
-<td data-label="Strongest evidence"><span class="ev ev-reported">Reported</span>; formats not public</td>
-<td data-label="Gate">G1</td>
-</tr>
-<tr>
-<td data-label="Order">5</td>
-<td data-label="Stage">Split and qualify</td>
-<td data-label="Strongest evidence">Comparable: NVIDIA's recipe and proxies</td>
-<td data-label="Gate">G2</td>
-</tr>
-<tr>
-<td data-label="Order">6</td>
-<td data-label="Stage">Run proxies, then the long run</td>
-<td data-label="Strongest evidence">Reported schedule; run recipe not public</td>
-<td data-label="Gate">G2, G3</td>
-</tr>
-<tr>
-<td data-label="Order">7</td>
-<td data-label="Stage">Train the drafter and post-train</td>
-<td data-label="Strongest evidence">Reported in part; data and settings not public</td>
-<td data-label="Gate">G4</td>
-</tr>
-<tr>
-<td data-label="Order">8</td>
-<td data-label="Stage">Serve and measure</td>
-<td data-label="Strongest evidence"><span class="ev ev-reported">Reported</span>, and in the code; production stack not public</td>
-<td data-label="Gate">G5</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>This order is this chapter's synthesis; the evidence ladder is above and the gates below.</em></p>
-<h3 id="gates-and-parallel-work">Gates and parallel work</h3>
-<p>Each gate needs a pass condition and a test far cheaper than the stage it protects. The tests are proposed here; DeepSeek has published none.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Gate</th>
-<th scope="col">Pass condition</th>
+<th scope="col">Hold point</th>
+<th scope="col">What must pass</th>
 <th scope="col">Cheapest test</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Gate">G0</td>
-<td data-label="Pass condition">Fixtures reproduce; literal text stays literal; one packed batch matches the contract</td>
-<td data-label="Cheapest test">Run released fixtures; check a 64K batch's tokens, masks and padding</td>
+<td data-label="Stage">1. The prompt format and the data</td>
+<td data-label="Hold point">H1</td>
+<td data-label="What must pass">The encoder's tests, typed marks read as text, and packed batches as planned</td>
+<td data-label="Cheapest test">The encoder's test program, and one batch read back</td>
 </tr>
 <tr>
-<td data-label="Gate">G1</td>
-<td data-label="Pass condition">Shape totals close; one step's loss and gradients match a reference on one GPU</td>
-<td data-label="Cheapest test">The count table plus a backward check on fixed random data</td>
+<td data-label="Stage">2. The shapes</td>
+<td data-label="Hold point">H2</td>
+<td data-label="What must pass">763,205,315,794 parameters, 890 cache bytes per token, and one layer that matches the released code</td>
+<td data-label="Cheapest test">One layer of the released weights, run in both programs</td>
 </tr>
 <tr>
-<td data-label="Gate">G2</td>
-<td data-label="Pass condition">Same weights under two layouts give the same loss and gradient norm; proxy bits per byte fall; throughput stable</td>
-<td data-label="Cheapest test">A 16-GPU smoke job against a one-GPU reference; a short proxy, one change at a time</td>
+<td data-label="Stage">3. The memory and the split</td>
+<td data-label="Hold point">H3</td>
+<td data-label="What must pass">The same loss and gradients in two layouts, with the memory and the speed measured</td>
+<td data-label="Cheapest test">A few steps at full size in each layout</td>
 </tr>
 <tr>
-<td data-label="Gate">G3</td>
-<td data-label="Pass condition">Base held-out bits per byte and task scores accepted; resume works</td>
-<td data-label="Cheapest test">The evaluation harness on the base</td>
+<td data-label="Stage">4. Short runs, then the long run</td>
+<td data-label="Hold point">H4</td>
+<td data-label="What must pass">Scores that rise as planned, and a restart that continues with the same loss</td>
+<td data-label="Cheapest test">Tests at fixed points, and one planned restart</td>
 </tr>
 <tr>
-<td data-label="Gate">G4</td>
-<td data-label="Pass condition">Post-trained task scores, effort response and safety checks pass</td>
-<td data-label="Cheapest test">The same harness before and after each stage</td>
+<td data-label="Stage">5. After pre-training</td>
+<td data-label="Hold point">H5</td>
+<td data-label="What must pass">Held-out scores, effort that changes the length of thinking, and the builder's own tests for harmful requests</td>
+<td data-label="Cheapest test">The same tests before and after each stage</td>
 </tr>
 <tr>
-<td data-label="Gate">G5</td>
-<td data-label="Pass condition">Cache arithmetic closes; exact and bounded replay agree to a stated tolerance</td>
-<td data-label="Cheapest test">A small-model exact-against-replay comparison; the 1M count by hand</td>
+<td data-label="Stage">6. Serving</td>
+<td data-label="Hold point">H6</td>
+<td data-label="What must pass">The cache as calculated, answers the drafter doesn't change, and the replay's error measured</td>
+<td data-label="Cheapest test">Long prompts, run with and without the replay</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Proposed here; none is a reported DeepSeek procedure. The 64K and 1M forms follow the schedule in V4.1 §4.2.2.</em></p>
-<p>Five lanes run beside the spine: an evaluation harness, a corpus pipeline, kernel and hardware qualification, task synthesis and environments, and a serving prototype. Each starts when its input is frozen; the lanes shorten a gate's wait but do not let a later stage start before the gate holds.</p>
-<h3 id="order-of-steps">Order of steps</h3>
-<p class="status-note"><span class="status-cap">Status:</span> this chapter's ordering, built from the reported schedule, the released settings and the open recipes in <a href="ch20.html">chapter 20</a> and the sources below. The order is the book's, not a sequence DeepSeek has published.</p>
-<ol>
-<li><strong>Fix the interface.</strong> Freeze the 129,280-token vocabulary, the prompt encoder and the literal-text rules; run the released fixtures; keep typed control spellings literal and the effort line at 1 to 100.</li>
-<li><strong>Write the data contract.</strong> Choose sources, filters, mixture, packing, document masks and the held-out set. Treat 7:1 as a hypothesis: 39.375 trillion text and 5.625 trillion mixed tokens.</li>
-<li><strong>Freeze the shapes and counts.</strong> Copy the released settings or change one at a time; close the parameter, byte and cache totals; check one layer against the released code.</li>
-<li><strong>Choose the optimiser and its state.</strong> Fix Muon's blocks, the Sinkhorn tables, the AdamW scalars and the formats of weights, gradients and state; compute memory per rank.</li>
-<li><strong>Split, qualify and time it.</strong> Choose a layout for experts, context, pipeline and Engram rows; test same-weight parity; measure step time and peak memory on the target.</li>
-<li><strong>Run proxies, then pre-train.</strong> Use short proxies to reject changes, one at a time; pre-register the base evaluation; run 45 trillion tokens with monitors, checkpoints and a rollback plan.</li>
-<li><strong>Train the drafter and post-train.</strong> Train DSpark; run SFT, RL and OPD with the effort-conditioned objective; build tasks and verifiers from the frozen prompt format.</li>
-<li><strong>Serve and measure.</strong> Check the cache arithmetic, bounded replay, the drafter and latency against exact answers; do not promise what the production stack does.</li>
-</ol>
-<p>The same counts as formulas, where <em>P</em> is a parameter count, <em>B</em> is bytes, <em>N</em> is the number of GPUs, <em>F</em> the delivered FLOP/s per GPU and <em>u</em> the fraction of peak it sustains. The cost lines are illustrative, not a report of DeepSeek's run.</p>
-<pre><code class="language-text">full model:  P = 763,205,315,794 parameters       B = 510,286,023,000 bytes
-
-cache:       per token = 3 × 178 + 356 = 890 bytes
-             at 1M = 890 × 1,048,576 = 933,232,640 bytes
-             all windows = 40 × 128 × 528 = 2,703,360 bytes per session
-
-compute:     6 × 16B × 45T = 4.32 × 10²⁴ FLOPs       steps = 45T ÷ 100.6M = 447,316
-
-cost:        time = FLOPs ÷ (N × F × u)       GPU-hours = N × time ÷ 3,600
-             cost = GPU-hours × price an hour
-
-testbed:     P = 623,335,264 parameters           1/1,224 of the release
-             cache = 2 × 178 + 356 = 712 bytes/token     80% of 890
-             at 1M = 712 × 1,048,576 = 746,586,112 bytes
-</code></pre>
-<p>The compute line uses the 6ND rule and omits attention, the indexers, communication and reruns; the testbed lines omit vision, the drafter and the fixed windows. Full-model P and B include everything counted in chapter 16. The cost formulas take assumed inputs; <a href="#the-readers-check">the reader's check</a> prices one example.</p>
-<h3 id="the-smaller-testbed">The smaller testbed</h3>
-<p>The reader's check uses a smaller V4.1-shaped design, labelled so its totals are never mistaken for a release. It keeps the block types, entry format and layer-map logic; dimensions, counts and two omissions change. These choices are this book's; none is from a DeepSeek file.</p>
+<p><em>This book's plan. Each stage starts when the hold point before it passes.</em></p>
+<h3 id="the-smaller-version">The smaller version</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th scope="col">Setting</th>
-<th scope="col">Testbed</th>
-<th scope="col">Full release</th>
+<th scope="col">Smaller version</th>
+<th scope="col">Release</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Setting">Layers and width</td>
-<td data-label="Testbed">16; 512</td>
-<td data-label="Full release">40; 5,120</td>
+<td data-label="Setting"><code>n_layers</code></td>
+<td data-label="Smaller version">16</td>
+<td data-label="Release">40</td>
 </tr>
 <tr>
-<td data-label="Setting">Attention and copies</td>
-<td data-label="Testbed">8 heads of 512; q-lora 128; output 4 × 32; 4 copies</td>
-<td data-label="Full release">64 heads of 512; q-lora 1,280; output 8 × 1,024; 4 copies</td>
+<td data-label="Setting"><code>dim</code></td>
+<td data-label="Smaller version">512</td>
+<td data-label="Release">5,120</td>
 </tr>
 <tr>
-<td data-label="Setting">Store map</td>
-<td data-label="Testbed">Full at 2, 6 (m = 2), 8 (m = 1 with pool); Reindex 10, 12, 14; window-only 0, 1</td>
-<td data-label="Full release">Full at 2, 8, 14, 20; Reindex 24, 28, 32, 36; window-only 0, 1</td>
+<td data-label="Setting"><code>n_heads</code></td>
+<td data-label="Smaller version">8</td>
+<td data-label="Release">64</td>
 </tr>
 <tr>
-<td data-label="Setting">Indexer and selection</td>
-<td data-label="Testbed">32 heads of 128; top-k 512; 2,048 candidate blocks of 8; remaining layers 3, 4, 5, 7, 9, 11, 13, 15 are Reuse</td>
-<td data-label="Full release">32 heads of 128; top-k 512; 2,048 candidate blocks of 8; layers 3 to 7, 9 to 13, 15 to 19, 21 to 23, 25 to 27, 29 to 31, 33 to 35, 37 to 39 are Reuse</td>
+<td data-label="Setting"><code>q_lora_rank</code></td>
+<td data-label="Smaller version">128</td>
+<td data-label="Release">1,280</td>
 </tr>
 <tr>
-<td data-label="Setting">Experts</td>
-<td data-label="Testbed">32 routed, top-4, width 256, 1 shared</td>
-<td data-label="Full release">384 routed, top-6, width 2,304, 1 shared</td>
+<td data-label="Setting"><code>o_groups</code> and <code>o_lora_rank</code></td>
+<td data-label="Smaller version">4 and 128</td>
+<td data-label="Release">8 and 1,024</td>
 </tr>
 <tr>
-<td data-label="Setting">Engram</td>
-<td data-label="Testbed">Layers 1, 12; 4,000,000 rows of 32; 8 heads; projection 2,560 × 768</td>
-<td data-label="Full release">Layers 1, 14; 384,006,168 and 384,016,682 rows of 256; projection 25,600 × 6,144</td>
+<td data-label="Setting"><code>n_routed_experts</code> and <code>n_activated_experts</code></td>
+<td data-label="Smaller version">64 and 4</td>
+<td data-label="Release">384 and 6</td>
 </tr>
 <tr>
-<td data-label="Setting">Vocabulary and omissions</td>
-<td data-label="Testbed">129,280 untied; no vision or drafter</td>
-<td data-label="Full release">129,280 untied; 485,268,480 vision; 14,225,362,530 drafter</td>
+<td data-label="Setting"><code>moe_inter_dim</code></td>
+<td data-label="Smaller version">256</td>
+<td data-label="Release">2,304</td>
+</tr>
+<tr>
+<td data-label="Setting"><code>compress_ratios</code></td>
+<td data-label="Smaller version">0 in layers 0 and 1, 2 in layers 2 to 7, 1 in layers 8 to 15</td>
+<td data-label="Release">0 in layers 0 and 1, 2 in layers 2 to 19, 1 in layers 20 to 39</td>
+</tr>
+<tr>
+<td data-label="Setting"><code>kv_source_layers</code></td>
+<td data-label="Smaller version"><code>[2, 5, 8]</code></td>
+<td data-label="Release"><code>[2, 8, 14, 20]</code></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>index_source_layers</code></td>
+<td data-label="Smaller version"><code>[2, 5, 8, 10, 12, 14]</code></td>
+<td data-label="Release"><code>[2, 8, 14, 20, 24, 28, 32, 36]</code></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>candidate_source_layer</code></td>
+<td data-label="Smaller version">8</td>
+<td data-label="Release">20</td>
+</tr>
+<tr>
+<td data-label="Setting"><code>engram_layer_ids</code></td>
+<td data-label="Smaller version"><code>[1, 5]</code></td>
+<td data-label="Release"><code>[1, 14]</code></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>engram_vocab_size</code></td>
+<td data-label="Smaller version">128,000</td>
+<td data-label="Release">16,000,000</td>
+</tr>
+<tr>
+<td data-label="Setting"><code>engram_num_embeddings</code></td>
+<td data-label="Smaller version"><code>[3076150, 3082124]</code></td>
+<td data-label="Release"><code>[384006168, 384016682]</code></td>
+</tr>
+<tr>
+<td data-label="Setting"><code>engram_head_dim</code></td>
+<td data-label="Smaller version">32</td>
+<td data-label="Release">256</td>
+</tr>
+<tr>
+<td data-label="Setting"><code>n_mtp_layers</code> and <code>vision_n_layers</code></td>
+<td data-label="Smaller version">0 and 0</td>
+<td data-label="Release">3 and 32</td>
+</tr>
+<tr>
+<td data-label="Setting"><strong>Parameters</strong></td>
+<td data-label="Smaller version"><strong>775,426,464</strong></td>
+<td data-label="Release"><strong>763,205,315,794</strong></td>
+</tr>
+<tr>
+<td data-label="Setting"><strong>Cache bytes per token</strong></td>
+<td data-label="Smaller version"><strong>712</strong></td>
+<td data-label="Release"><strong>890</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>This table is this chapter's design, not a release. Parameters count one per number, whatever format training or serving would use.</em></p>
-<p>The totals are 623,335,264 parameters and 712 bytes per token for the three long-range stores, plus fixed windows of 16 × 128 × 528 = 1,081,344 bytes a session. <a href="#the-readers-check">The reader's check</a> derives both and compares them with the release's 763,205,315,794 parameters and 890 bytes per token.</p>
-<h3 id="changed-since-v4-flash">Changed since V4-Flash</h3>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col"></th>
-<th scope="col">V4-Flash</th>
-<th scope="col">V4.1-Flash</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="">Layers and width</td>
-<td data-label="V4-Flash">43 of 4,096 numbers</td>
-<td data-label="V4.1-Flash">40 of 5,120 numbers</td>
-</tr>
-<tr>
-<td data-label="">Tokens and data</td>
-<td data-label="V4-Flash">32 trillion, text only</td>
-<td data-label="V4.1-Flash">45 trillion; 7 tokens of text to 1 of mixed data</td>
-</tr>
-<tr>
-<td data-label="">Sequences and sparse attention</td>
-<td data-label="V4-Flash">4K, 16K, 64K and 1M; dense for the first 1 trillion tokens</td>
-<td data-label="V4.1-Flash">64K at step 1, sparse from scratch; 1M from 34 trillion</td>
-</tr>
-<tr>
-<td data-label="">Optimisers for tables</td>
-<td data-label="V4-Flash">AdamW for the embedding and head</td>
-<td data-label="V4.1-Flash">Sinkhorn balancing for the embedding, head and Engram tables</td>
-</tr>
-<tr>
-<td data-label="">Cache per token</td>
-<td data-label="V4-Flash">3,514 bytes</td>
-<td data-label="V4.1-Flash">890 bytes</td>
-</tr>
-<tr>
-<td data-label="">Extra modules</td>
-<td data-label="V4-Flash">None</td>
-<td data-label="V4.1-Flash">Engram, 196.6 billion parameters at layers 1 and 14; a three-layer drafter</td>
-</tr>
-<tr>
-<td data-label="">Prompt format</td>
-<td data-label="V4-Flash">V4 tags; three named modes</td>
-<td data-label="V4.1-Flash">Spaced DSML tags; numeric effort; a System token</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Status: reported, and in the code, in the chapters cited: 7 to 18, 21, 22 and 30.</em></p>
+<p><em>The smaller version is this book's design, not a release, and its counts are calculated. Its other settings are the release's, among them <code>vocab_size</code>, <code>head_dim</code>, <code>hc_mult</code> and the indexer's. The release's values are in the code, in <code>inference/config.json</code>. In both, the rows of Engram's tables follow from <code>engram_vocab_size</code> by the rule in the model code.</em></p>
+<h3 id="order-of-steps">Order of steps</h3>
+<ol>
+<li><strong>Pin the release.</strong> Fetch 1214's files at a fixed commit, and run the encoder's test program.</li>
+<li><strong>Build the data pipeline</strong> in the prompt format, and set held-out text aside before anything is trained.</li>
+<li><strong>Write the model and count it.</strong> Match the parameters, the bytes and the cache, then one layer against the released code.</li>
+<li><strong>Try each open choice on the smaller version,</strong> one at a time, and drop what hurts.</li>
+<li><strong>Fix the formats and the split.</strong> Compare two layouts with the same weights, and measure the memory and the time of a step.</li>
+<li><strong>Run short stretches at full size, then the long run,</strong> with tests at fixed points and regular checkpoints.</li>
+<li><strong>Train the drafter, then post-train,</strong> with the same tests before and after each stage.</li>
+<li><strong>Serve and measure</strong> the cache, the drafter and the replay against exact runs.</li>
+</ol>
+<h3 id="formulas">Formulas</h3>
+<pre><code class="language-text">P              = 763,205,315,794                           parameters of the release
+P, smaller     = 775,426,464                               parameters of the smaller version
+cache          = 3 × 356 ÷ 2 + 356 = 890                   bytes per token, release
+cache, smaller = 2 × 356 ÷ 2 + 356 = 712                   bytes per token, smaller version
+at 1M tokens   = 890 × 1,048,576 = 933,232,640             bytes, plus 2,703,360 for the windows
+state          = 10 × 748,494,684,784 = 7.48 TB            at 10 bytes per trained parameter
+C              = 6 × 16 × 10⁹ × 45 × 10¹² = 4.32 × 10²⁴    operations in the run
+GPU hours      = 45 × 10¹² ÷ 8,098 ÷ 3,600 ≈ 1.5 × 10⁶     at the speed of NVIDIA's benchmark
+days           = GPU hours ÷ (24 × N)                      on N GPUs, if the speed holds
+</code></pre>
 </section>
 <section class="chapter-sec sec-check" aria-labelledby="the-readers-check">
 <h2 id="the-readers-check">The reader's check</h2>
-<p>Count the parameters and the long-range cache of the 16-layer testbed on <a href="#the-smaller-testbed">the blueprint page</a>, then compare both with the released model. Give parameters as an integer and the cache as bytes per token, excluding the fixed windows. You need:</p>
+<p>You need:</p>
 <ul>
-<li>16 layers, width 512; 129,280-token vocabulary; untied head and embedding; 4 copies; 8 attention heads of 512; indexer 32 heads of 128, top-k 512, 2,048 candidate blocks of 8.</li>
-<li>Per layer: query lora 128, output 4 groups of 32, one 128-entry window, 32 routed experts of width 256 (top-4) and one shared expert. Engram at layers 1 and 12 has 4,000,000 rows of 32, projection 2,560 × 768 and gate weights 2 × 4 × 512.</li>
-<li>Layer map: merging stores at 2 and 6 (m = 2); store at 8 (m = 1); Reindex at 10, 12, 14; window-only at 0, 1; Reuse at 3, 4, 5, 7, 9, 11, 13, 15.</li>
-<li>An entry is 288 + 68 = 356 bytes; a merging store pays 178 bytes per token, a one-to-one store 356. The release's comparators: 763,205,315,794 parameters and 890 bytes per token.</li>
+<li><strong>The smaller version's experts:</strong> 16 layers, each with 64 routed experts and 1 shared, every expert three matrices of 512 × 256.</li>
+<li><strong>Its embedding and head,</strong> each 129,280 × 512, kept apart.</li>
+<li><strong>Engram's rows,</strong> 3,076,150 and 3,082,124, each of 32 numbers.</li>
+<li><strong>Everything else,</strong> 37,034,336 parameters, given here: attention, the compressors and indexers, the gates, mHC, the norms and Engram's projections.</li>
+<li><strong>The stores:</strong> layers 2 and 5 merge pairs of tokens, layer 8 keeps every token, and an entry takes 356 bytes (<a href="ch10.html#what-sharing-saves-in-the-cache">chapter 10</a>).</li>
 </ul>
+<p>How many parameters does the smaller version have, and what share of the release is that? How many cache bytes does it keep per token?</p>
 <p>Try it before reading on.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -538,128 +450,58 @@ testbed:     P = 623,335,264 parameters           1/1,224 of the release
 </thead>
 <tbody>
 <tr>
+<td data-label="Part">Routed experts</td>
+<td data-label="Working">16 × 64 × 3 × 512 × 256</td>
+<td data-label="Parameters">402,653,184</td>
+</tr>
+<tr>
+<td data-label="Part">Shared experts</td>
+<td data-label="Working">16 × 3 × 512 × 256</td>
+<td data-label="Parameters">6,291,456</td>
+</tr>
+<tr>
 <td data-label="Part">Embedding and head</td>
 <td data-label="Working">2 × 129,280 × 512</td>
 <td data-label="Parameters">132,382,720</td>
 </tr>
 <tr>
-<td data-label="Part">Attention, 16 layers</td>
-<td data-label="Working">16 × (65,536 + 128 + 524,288 + 262,144 + 512 + 8 + 131,072 + 65,536) = 16 × 1,049,224</td>
-<td data-label="Parameters">16,787,584</td>
+<td data-label="Part">Engram's tables</td>
+<td data-label="Working">(3,076,150 + 3,082,124) × 32</td>
+<td data-label="Parameters">197,064,768</td>
 </tr>
 <tr>
-<td data-label="Part">Compressors and indexers</td>
-<td data-label="Working">2 × 1,131,136 + 868,992 + 3 × 540,672</td>
-<td data-label="Parameters">4,753,280</td>
-</tr>
-<tr>
-<td data-label="Part">Routed experts</td>
-<td data-label="Working">16 × 32 × 3 × 512 × 256</td>
-<td data-label="Parameters">201,326,592</td>
-</tr>
-<tr>
-<td data-label="Part">Shared expert</td>
-<td data-label="Working">16 × 3 × 512 × 256</td>
-<td data-label="Parameters">6,291,456</td>
-</tr>
-<tr>
-<td data-label="Part">Gates and base biases</td>
-<td data-label="Working">16 × (32 × 512 + 32)</td>
-<td data-label="Parameters">262,656</td>
-</tr>
-<tr>
-<td data-label="Part">Norms</td>
-<td data-label="Working">16 × 2 × 512</td>
-<td data-label="Parameters">16,384</td>
-</tr>
-<tr>
-<td data-label="Part">Final norm</td>
-<td data-label="Working">512</td>
-<td data-label="Parameters">512</td>
-</tr>
-<tr>
-<td data-label="Part">mHC</td>
-<td data-label="Working">16 × 2 × (24 × 2,048 + 24 + 3)</td>
-<td data-label="Parameters">1,573,728</td>
-</tr>
-<tr>
-<td data-label="Part">Engram tables</td>
-<td data-label="Working">2 × 4,000,000 × 32</td>
-<td data-label="Parameters">256,000,000</td>
-</tr>
-<tr>
-<td data-label="Part">Engram projections and gates</td>
-<td data-label="Working">2 × (2,560 × 768 + 2 × 4 × 512)</td>
-<td data-label="Parameters">3,940,352</td>
+<td data-label="Part">Everything else</td>
+<td data-label="Working">Given</td>
+<td data-label="Parameters">37,034,336</td>
 </tr>
 <tr>
 <td data-label="Part"><strong>In all</strong></td>
 <td data-label="Working"></td>
-<td data-label="Parameters"><strong>623,335,264</strong></td>
+<td data-label="Parameters"><strong>775,426,464</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Calculated from the shapes on the blueprint page. The testbed is this book's illustrative design; no published figure exists for it.</em></p>
-<p>The attention row is <code>wq_a</code>, <code>q_norm</code>, <code>wq_b</code>, <code>wkv</code>, <code>kv_norm</code>, eight sinks, <code>wo_a</code> and <code>wo_b</code>. The compressor row is two merging Full layers, layer 8's non-merging pair and three Reindex layers. An Engram projection gives 4 keys and 1 value of 512 numbers, so 2,560 outputs from 24 rows of 32, or 768 inputs. The total is 623,335,264 parameters, 1,224 times fewer than 763,205,315,794 (÷ = 1,224.4); against the 748.49 billion trainable parameters that <a href="ch20.html">chapter 20</a> counts without vision and drafter, the ratio is about 1,200.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th scope="col">Store</th>
-<th scope="col">Layer</th>
-<th scope="col">Working</th>
-<th scope="col">Bytes per token</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Store">Merging store, m = 2</td>
-<td data-label="Layer">2</td>
-<td data-label="Working">356 ÷ 2</td>
-<td data-label="Bytes per token">178</td>
-</tr>
-<tr>
-<td data-label="Store">Merging store, m = 2</td>
-<td data-label="Layer">6</td>
-<td data-label="Working">356 ÷ 2</td>
-<td data-label="Bytes per token">178</td>
-</tr>
-<tr>
-<td data-label="Store">Store, m = 1</td>
-<td data-label="Layer">8</td>
-<td data-label="Working">356</td>
-<td data-label="Bytes per token">356</td>
-</tr>
-<tr>
-<td data-label="Store"><strong>Three stores</strong></td>
-<td data-label="Layer"></td>
-<td data-label="Working"><strong>2 × 178 + 356</strong></td>
-<td data-label="Bytes per token"><strong>712</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Calculated from the entry format on the blueprint page and the layer map; fixed windows excluded.</em></p>
-<p>At 1,048,576 tokens the testbed's stores take 746,586,112 bytes, plus 1,081,344 bytes of windows. The release's 890 bytes per token is exact from 3 × 178 + 356; at a million tokens that is 933,232,640 bytes, plus 2,703,360 bytes of windows (<a href="ch11.html">chapter 11</a>, <a href="ch27.html">chapter 27</a>; <a href="https://arxiv.org/html/2609.19969v1#S0.F1">V4.1 report, Figure 1</a>). The testbed's 712 bytes are 80% of 890: the cache shrank by a fifth while parameters shrank 1,224-fold. Cache size follows entry width and store count.</p>
-<p><strong>A second check.</strong> A builder has 10,000 GPUs, assumes each delivers 500 TFLOP/s on the training mix at 40% of peak, and pays $2 per GPU-hour. Using 4.32 × 10²⁴ FLOPs, how long is the run, how many GPU-hours does it take and what does it cost? Is this DeepSeek's bill?</p>
-<p>4.32 × 10²⁴ ÷ (10,000 × 500 × 10¹² × 0.4) = 2.16 × 10⁶ seconds, or 25 days (calculated). That is 10,000 × 25 × 24 = 6,000,000 GPU-hours, and at $2 an hour, $12,000,000 (calculated). Every input is illustrative. The changelog names NVIDIA and Ascend 950DT GPUs without a count, split, time or price; Epoch AI records hardware and time as unknown. DeepSeek's last published bill is V3's: 2.788 million H800 GPU-hours in all, including 2.664 million for pre-training on 14.8 trillion tokens, and $5.576 million at an assumed $2 an hour (<a href="https://arxiv.org/html/2412.19437v2#S1.T1">V3 report, §1, Table 1</a>; <a href="ch21.html">chapter 21</a>). The arithmetic prices an assumption, not a fact.</p>
+<p>The release's 763,205,315,794 parameters are 984 times as many, so the smaller version has about a thousandth of the size. Its cache keeps 178 + 178 + 356 = 712 bytes per token, 80% of the release's 890. At a million tokens, that's 746,586,112 bytes against 933,232,640. The parameters shrink about a thousandfold and the cache only by a fifth, because an entry keeps its full size.</p>
+<p><strong>A second check.</strong> At NVIDIA's 10 bytes for each trained parameter, how many GPUs of 80 GB does the training state of each size fill? Leave the activations out.</p>
+<p>NVIDIA's recipe trains 748,494,684,784 of the release's parameters, all but the drafter and the vision encoder. Their state takes 7.48 TB and fills 93.6 GPUs, so at least 94 are needed (<a href="ch20.html#the-readers-check">chapter 20</a>). The smaller version trains all 775,426,464 of its parameters. Their state takes 7,754,264,640 bytes, about 7.8 GB, under a tenth of one GPU. So the smaller version's trials run on a single GPU, while the release's training state alone needs nearly a hundred.</p>
 </section>
 <section class="chapter-sec sec-gaps" aria-labelledby="what-isnt-public">
 <h2 id="what-isnt-public">What isn't public</h2>
 <ul>
-<li><strong>How the 1214 weights were trained.</strong> The 45-trillion-token recipe describes September's V4.1-Flash; October and December have no report. <a href="ch30.html">Chapter 30</a> finds the model, kernel, vision and Engram files byte-identical, <code>config.json</code> unchanged, all 48 weight-shard objects new and the encoder changed. The training process behind the new weights is missing.</li>
-<li><strong>What went into the data before tokenisation.</strong> The report names Common Crawl, a few filters, the 7:1 ratio, the padding limit and document masking, but not source shares, filter thresholds, epoch counts, unique tokens, sample order or decontamination (<a href="https://arxiv.org/html/2609.19969v1#S4.SS1">V4.1 report, §4.1</a>; <a href="ch17.html">chapter 17</a>). The 45 trillion tokens can be constrained, not rebuilt.</li>
-<li><strong>How the run was distributed and how long it took.</strong> The changelog says "jointly trained on NVIDIA and Ascend 950DT GPUs" and gives no counts, split, cluster, pipeline, expert, context or Engram sizes, throughput, wall-clock time or price (<a href="https://api-docs.deepseek.com/updates/">Change Log</a>; <a href="ch21.html">chapter 21</a>). Epoch AI records hardware and time as unknown. NVIDIA's 128-GPU layout is for its own GB300 hosts on mock data, not DeepSeek's.</li>
-<li><strong>The post-training data, teachers and settings.</strong> The report gives stage order, objectives, the effort penalty and "over 40" teachers, but no SFT data, task counts, RL hyperparameters, reward constants, teacher identities or environment details (<a href="ch24.html">chapter 24</a>, <a href="ch25.html">chapter 25</a>); 1214 has no report. A builder can implement the objective, not reproduce the behaviour it produced.</li>
-<li><strong>Why the shapes and mechanisms were chosen.</strong> The report names a scaling ladder but gives no sizes, budgets, results or ablations for the 384 experts, four stores, five-fold Engram rate or head-wise Muon (<a href="https://arxiv.org/html/2609.19969v1#S4.SS1">V4.1 report, §4.1</a>; <a href="ch21.html">chapter 21</a>). The alternatives DeepSeek tested are not listed, so evidence can rank options but cannot say which it rejected.</li>
-<li><strong>The production serving stack and the size of its approximations.</strong> The report and deployment notes give cache policy and replay bounds (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>; <a href="ch27.html">chapter 27</a>); the engine contains no store code, and no number is given for the quality loss from bounded replay. Production hit rates, service objectives, cluster sizes and latency targets are not public. The serving arithmetic is reproducible; the service's measured behaviour is not.</li>
+<li><strong>How 1214 was trained.</strong> The weights show that December's training went on from October's version (<a href="ch30.html#how-far-the-weights-moved">chapter 30</a>). The method, the data and the length of that training are missing.</li>
+<li><strong>The data before it became tokens.</strong> Apart from the mix of 7 to 1 and Common Crawl, the sources, shares, filters and number of passes are missing (<a href="ch17.html">chapter 17</a>).</li>
+<li><strong>The machines, the split and the time.</strong> DeepSeek names the kinds of GPU it used, but not how many, how the model was split across them, how long the run took or what it cost (<a href="ch21.html#what-it-cost">chapter 21</a>).</li>
+<li><strong>The post-training data and tasks.</strong> The examples, the tasks, the teachers and the settings of each stage are missing (<a href="ch24.html">chapter 24</a>, <a href="ch25.html">chapter 25</a>). Neither the V4.1 report nor the V4 report describes tests for harmful requests.</li>
+<li><strong>Why the shapes are what they are.</strong> The report names a ladder of sizes, but gives neither its steps nor its results (<a href="https://arxiv.org/html/2609.19969v1#S4.SS1">§4.1</a>).</li>
 </ul>
 </section>
 <section class="chapter-sec sec-next" aria-labelledby="next">
 <h2 id="next">Next</h2>
-<p>Part VII ends here, and so does the book. The blueprint pages hold the design, the counts and the exact defaults; this chapter has put them in the order in which a builder needs them, marked where the evidence stops and shown what a smaller testbed can and cannot settle. The reader who wants the reference alone can turn to <a href="appendix-a.html">Appendix A</a> to <a href="appendix-e.html">E</a>; the reader who wants to build has a first gate to pass.</p>
+<p>This is the last chapter. The appendices gather what a builder looks up most: every setting in <a href="appendix-a.html">Appendix A</a>, the worked numbers in <a href="appendix-b.html">Appendix B</a> and the number formats in <a href="appendix-c.html">Appendix C</a>. <a href="appendix-d.html">Appendix D</a> explains the symbols, <a href="appendix-e.html">Appendix E</a> puts every gap in one list, and <a href="appendix-f.html">Appendix F</a> gathers outside tests. A build starts at H1, with the released files pinned and their tests passing.</p>
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -670,59 +512,29 @@ testbed:     P = 623,335,264 parameters           1/1,224 of the release
 </thead>
 <tbody>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §1, §2.1, §2.5, §3.2.1, §4.1, §4.2.1, §4.2.2, §5.1, §5.1.4, §5.2.4, Figure 1, Table 2</td>
-<td data-label="Used for">Shapes, schedule, data, optimisers, post-training, cache and limits</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1 report</a>, §2.4.3, §4.1, §4.2.2, §5.1</td>
+<td data-label="Used for">The scaling ladder, the data's rules, the run's size and stability, the drafter's training and the post-training stages</td>
 <td data-label="Key"><code>deepseek2026v41</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4 report</a>, §1, §2.4, §3.4.2, §4.2.2, §4.2.3, §5.1.2</td>
-<td data-label="Used for">V4's schedule, loss spikes and remedies, specialist route and optimiser</td>
-<td data-label="Key"><code>deepseek2026v4</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a>, §1, §3.1, §3.2, Table 1</td>
-<td data-label="Used for">V3's last published training bill and its distributed layout</td>
-<td data-label="Key"><code>deepseek2024v3</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></td>
-<td data-label="Used for"><code>config.json</code>, <code>inference/model.py</code>, <code>encoding/encoding.py</code>, the tokeniser and the shard counts</td>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
+<td data-label="Used for">The settings, the inference code, and the model code's own small model</td>
 <td data-label="Key"><code>deepseek2026v41flash1214</code></td>
 </tr>
 <tr>
 <td data-label="Source"><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM pull request #7224</a></td>
-<td data-label="Used for">Open port's scope, recipe, proxies, smoke configuration and validation limits</td>
+<td data-label="Used for">The port's scope, its smoke test, its integration test and the limits of its checks</td>
 <td data-label="Key"><code>megatron2026v41</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://epoch.ai/models/deepseek-v4-1-flash">Epoch AI's DeepSeek V4.1 Flash entry</a></td>
-<td data-label="Used for">The independent 4.3 × 10²⁴ FLOP estimate, with hardware and time unknown</td>
-<td data-label="Key"><code>epoch2026v41</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a></td>
-<td data-label="Used for">Roofline and communication framing for the split and the cost</td>
-<td data-label="Key"><code>austin2025scaling</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook">The Smol Training Playbook</a></td>
-<td data-label="Used for">Ablation discipline, transfer limits and the cost of ablations</td>
+<td data-label="Source"><a href="https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook">The Smol Training Playbook: The Secrets to Building World-Class LLMs</a></td>
+<td data-label="Used for">Rules for trials, what small trials can rule out, and what trials cost</td>
 <td data-label="Key"><code>benallal2025smol</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://api-docs.deepseek.com/updates/">Change Log</a></td>
-<td data-label="Used for">The hardware sentence for V4.1-Flash</td>
-<td data-label="Key"><code>deepseek2026changelog</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2203.15556">Chinchilla</a>, §3.3</td>
-<td data-label="Used for">The 6<em>ND</em> rule of thumb</td>
-<td data-label="Key"><code>hoffmann2022chinchilla</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V4.1-Flash">NeMo AutoModel: DeepSeek-V4.1-Flash</a></td>
-<td data-label="Used for">Ten bytes a parameter in an open fine-tuning recipe</td>
-<td data-label="Key"><code>nvidia2026automodel</code></td>
+<td data-label="Source"><a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a></td>
+<td data-label="Used for">When adding GPUs stops speeding training up</td>
+<td data-label="Key"><code>austin2025scaling</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -734,7 +546,7 @@ testbed:     P = 623,335,264 parameters           1/1,224 of the release
   <a class="pager-next" href="appendix-a.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix A · config.json, field by field</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

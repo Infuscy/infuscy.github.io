@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 382" width="760" height="382" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 22.2. What happens to earlier thinking when a new question arrives</title>
+<desc id="d">Two cases, each with two rows of blocks, for a short chat when its third question arrives. Without tools, the cache holds the start, question 1, answer 1, question 2, thinking 2 and answer 2. The new prompt leaves out thinking 2, so only the 54 tokens up to question 2 can be reused. The last answer and the third question, 15 tokens, have to be read. With tools, the cache holds the start with the tools, and each question, thinking and answer in turn. The new prompt keeps all of it, so 347 tokens are reused and only the 7 tokens of the third question are new. The blocks aren't drawn to scale.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="382.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">The third question arrives</text>
+<line x1="16.00" y1="46.00" x2="744.00" y2="46.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="16" y="66" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Without tools</text>
+<text x="16" y="90" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Already in the cache</text>
+<text x="16" y="106" font-size="12" font-weight="400" fill="#666666" text-anchor="start">after the second answer</text>
+<rect x="196.00" y="76.00" width="62.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="227" y="98" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Start</text>
+<rect x="262.00" y="76.00" width="66.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="295" y="91" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Question</text>
+<text x="295" y="105.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="332.00" y="76.00" width="56.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="360" y="91" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Answer</text>
+<text x="360" y="105.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="392.00" y="76.00" width="66.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="425" y="91" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Question</text>
+<text x="425" y="105.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="462.00" y="76.00" width="66.00" height="36.00" fill="#fbd4c1" rx="4"/>
+<text x="495" y="91" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Thinking</text>
+<text x="495" y="105.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="532.00" y="76.00" width="56.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="560" y="91" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Answer</text>
+<text x="560" y="105.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<text x="16" y="140" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">The new prompt</text>
+<text x="16" y="156" font-size="12" font-weight="400" fill="#666666" text-anchor="start">for the third question</text>
+<rect x="196.00" y="126.00" width="62.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="227" y="148" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Start</text>
+<rect x="262.00" y="126.00" width="66.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="295" y="141" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Question</text>
+<text x="295" y="155.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="332.00" y="126.00" width="56.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="360" y="141" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Answer</text>
+<text x="360" y="155.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="392.00" y="126.00" width="66.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="425" y="141" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Question</text>
+<text x="425" y="155.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="462.00" y="126.00" width="66.00" height="36.00" fill="#ffffff" rx="4" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="495" y="148" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">dropped</text>
+<rect x="532.00" y="126.00" width="56.00" height="36.00" fill="#257de0" rx="4"/>
+<text x="560" y="141" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">Answer</text>
+<text x="560" y="155.5" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="592.00" y="126.00" width="66.00" height="36.00" fill="#257de0" rx="4"/>
+<text x="625" y="141" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">Question</text>
+<text x="625" y="155.5" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M 196 167 v 6 H 458 v -6" fill="none" stroke="#257de0" stroke-width="1.6"/>
+<text x="327" y="189" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">54 tokens reused</text>
+<path d="M 532 167 v 6 H 658 v -6" fill="none" stroke="#257de0" stroke-width="1.6"/>
+<text x="595" y="189" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">15 read again or new</text>
+<line x1="16.00" y1="216.00" x2="744.00" y2="216.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="16" y="236" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">With tools</text>
+<text x="16" y="260" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Already in the cache</text>
+<text x="16" y="276" font-size="12" font-weight="400" fill="#666666" text-anchor="start">after the second answer</text>
+<rect x="196.00" y="246.00" width="62.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="227" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Start</text>
+<text x="227" y="275.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">and tools</text>
+<rect x="262.00" y="246.00" width="66.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="295" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Question</text>
+<text x="295" y="275.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="332.00" y="246.00" width="66.00" height="36.00" fill="#fbd4c1" rx="4"/>
+<text x="365" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Thinking</text>
+<text x="365" y="275.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="402.00" y="246.00" width="56.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="430" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Answer</text>
+<text x="430" y="275.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="462.00" y="246.00" width="66.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="495" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Question</text>
+<text x="495" y="275.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="532.00" y="246.00" width="66.00" height="36.00" fill="#fbd4c1" rx="4"/>
+<text x="565" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Thinking</text>
+<text x="565" y="275.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="602.00" y="246.00" width="56.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="630" y="261" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Answer</text>
+<text x="630" y="275.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<text x="16" y="310" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">The new prompt</text>
+<text x="16" y="326" font-size="12" font-weight="400" fill="#666666" text-anchor="start">for the third question</text>
+<rect x="196.00" y="296.00" width="62.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="227" y="311" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Start</text>
+<text x="227" y="325.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">and tools</text>
+<rect x="262.00" y="296.00" width="66.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="295" y="311" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Question</text>
+<text x="295" y="325.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="332.00" y="296.00" width="66.00" height="36.00" fill="#fbd4c1" rx="4"/>
+<text x="365" y="311" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Thinking</text>
+<text x="365" y="325.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="402.00" y="296.00" width="56.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="430" y="311" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Answer</text>
+<text x="430" y="325.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">1</text>
+<rect x="462.00" y="296.00" width="66.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="495" y="311" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Question</text>
+<text x="495" y="325.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="532.00" y="296.00" width="66.00" height="36.00" fill="#fbd4c1" rx="4"/>
+<text x="565" y="311" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Thinking</text>
+<text x="565" y="325.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="602.00" y="296.00" width="56.00" height="36.00" fill="#bed8f6" rx="4"/>
+<text x="630" y="311" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">Answer</text>
+<text x="630" y="325.5" font-size="12" font-weight="400" fill="#191919" text-anchor="middle">2</text>
+<rect x="662.00" y="296.00" width="66.00" height="36.00" fill="#257de0" rx="4"/>
+<text x="695" y="311" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">Question</text>
+<text x="695" y="325.5" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M 196 337 v 6 H 658 v -6" fill="none" stroke="#257de0" stroke-width="1.6"/>
+<text x="427" y="359" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">347 tokens reused</text>
+<path d="M 662 337 v 6 H 728 v -6" fill="none" stroke="#257de0" stroke-width="1.6"/>
+<text x="695" y="359" font-size="12.5" font-weight="600" fill="#191919" text-anchor="middle">7 new</text>
+</svg>

@@ -1,78 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 584" width="760" height="584" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-<title id="t">Figure 31.1. The build in dependency order</title>
-<desc id="d">A dependency chart: six numbered stages on a central spine, each followed by a gate diamond, and five orange dashed lanes of parallel work on the left. Stage 1, Interface and data contract, has tokeniser, prompt encoder, corpus and packing; gate G0: fixtures pass, batch counts close. Stage 2, Architecture and a one-GPU step: shapes and counts, one-GPU reference step, optimiser; G1: one step matches the reference. Stage 3, Split, kernels and proxy runs: parity, memory, throughput, short runs; G2: same weights and loss across layouts. Stage 4, Full pre-training: 45T tokens, fixed 100.6M batch, 64K then 1M from 34T; G3: base checks pass, resume rehearsed. Stage 5, Drafter and post-training: DSpark, SFT → RL → OPD; G4: task, effort and safety checks pass. Stage 6, Serve and measure: 890 bytes per token, bounded replay, draft verification; G5: cache and replay tests pass. The dashed lanes are Evaluation harness, Corpus pipeline, Kernel and hardware tests, Task synthesis and environments, and Serving prototype. Solid arrows are required steps, dashed boxes parallel lanes, and diamonds gates; the gates are this chapter's proposal, not DeepSeek's.</desc>
-<rect x="0" y="0" width="760" height="584" fill="#ffffff"/>
-<defs><marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker></defs>
-<text x="16" y="26" font-size="14" font-weight="600" fill="#191919" text-anchor="start">The build in dependency order</text>
-<text x="744" y="26" font-size="9.2" font-weight="400" fill="#666666" text-anchor="end">solid arrow: waits for   diamond: gate   dashed: parallel lane</text>
-<text x="16" y="44" font-size="9.6" font-weight="400" fill="#666666" text-anchor="start">The six stages are this chapter's synthesis. A gate is a test, not a date.</text>
-<rect x="16" y="58" width="216" height="50" rx="4" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2" stroke-dasharray="5 3"/>
-<text x="26" y="79" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">Evaluation harness</text>
-<text x="26" y="95" font-size="9.3" font-weight="400" fill="#555555" text-anchor="start">validate before any run counts</text>
-<path d="M 232 83 H 261" fill="none" stroke="#f47230" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrowOrange)"/>
-<rect x="16" y="138" width="216" height="50" rx="4" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2" stroke-dasharray="5 3"/>
-<text x="26" y="159" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">Corpus pipeline</text>
-<text x="26" y="175" font-size="9.3" font-weight="400" fill="#555555" text-anchor="start">builds the batches that G0 tests</text>
-<path d="M 232 163 H 247 V 123 H 386" fill="none" stroke="#f47230" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrowOrange)"/>
-<rect x="16" y="218" width="216" height="50" rx="4" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2" stroke-dasharray="5 3"/>
-<text x="26" y="239" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">Kernel and hardware tests</text>
-<text x="26" y="255" font-size="9.3" font-weight="400" fill="#555555" text-anchor="start">start once the shapes are fixed</text>
-<path d="M 232 243 H 261" fill="none" stroke="#f47230" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrowOrange)"/>
-<rect x="16" y="378" width="216" height="50" rx="4" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2" stroke-dasharray="5 3"/>
-<text x="26" y="399" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">Task synthesis and environments</text>
-<text x="26" y="415" font-size="9.3" font-weight="400" fill="#555555" text-anchor="start">once the prompt format is frozen</text>
-<path d="M 232 403 H 261" fill="none" stroke="#f47230" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrowOrange)"/>
-<rect x="16" y="458" width="216" height="50" rx="4" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2" stroke-dasharray="5 3"/>
-<text x="26" y="479" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">Serving prototype</text>
-<text x="26" y="495" font-size="9.3" font-weight="400" fill="#555555" text-anchor="start">cache and replay from shapes alone</text>
-<path d="M 232 483 H 261" fill="none" stroke="#f47230" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrowOrange)"/>
-<rect x="262" y="58" width="266" height="50" rx="4" fill="#eef4fc" stroke="#257de0" stroke-width="1.3"/>
-<rect x="262" y="58" width="5" height="50" rx="2" fill="#257de0"/>
-<text x="278" y="79" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">1  Interface and data contract</text>
-<text x="278" y="96" font-size="9.4" font-weight="400" fill="#444444" text-anchor="start">tokeniser · prompt encoder · corpus · packing</text>
-<rect x="262" y="138" width="266" height="50" rx="4" fill="#eef4fc" stroke="#257de0" stroke-width="1.3"/>
-<rect x="262" y="138" width="5" height="50" rx="2" fill="#257de0"/>
-<text x="278" y="159" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">2  Architecture and a one-GPU step</text>
-<text x="278" y="176" font-size="9.4" font-weight="400" fill="#444444" text-anchor="start">shapes and counts · one-GPU reference step · optimiser</text>
-<rect x="262" y="218" width="266" height="50" rx="4" fill="#eef4fc" stroke="#257de0" stroke-width="1.3"/>
-<rect x="262" y="218" width="5" height="50" rx="2" fill="#257de0"/>
-<text x="278" y="239" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">3  Split, kernels and proxy runs</text>
-<text x="278" y="256" font-size="9.4" font-weight="400" fill="#444444" text-anchor="start">parity · memory · throughput · short runs</text>
-<rect x="262" y="298" width="266" height="50" rx="4" fill="#eef4fc" stroke="#257de0" stroke-width="1.3"/>
-<rect x="262" y="298" width="5" height="50" rx="2" fill="#257de0"/>
-<text x="278" y="319" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">4  Full pre-training: 45T tokens</text>
-<text x="278" y="336" font-size="9.4" font-weight="400" fill="#444444" text-anchor="start">fixed 100.6M batch · 64K, then 1M from 34T</text>
-<rect x="262" y="378" width="266" height="50" rx="4" fill="#eef4fc" stroke="#257de0" stroke-width="1.3"/>
-<rect x="262" y="378" width="5" height="50" rx="2" fill="#257de0"/>
-<text x="278" y="399" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">5  Drafter and post-training</text>
-<text x="278" y="416" font-size="9.4" font-weight="400" fill="#444444" text-anchor="start">DSpark · SFT → RL → OPD</text>
-<rect x="262" y="458" width="266" height="50" rx="4" fill="#eef4fc" stroke="#257de0" stroke-width="1.3"/>
-<rect x="262" y="458" width="5" height="50" rx="2" fill="#257de0"/>
-<text x="278" y="479" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">6  Serve and measure</text>
-<text x="278" y="496" font-size="9.4" font-weight="400" fill="#444444" text-anchor="start">890 B per token · bounded replay · draft verification</text>
-<line x1="395" y1="106" x2="395" y2="139" stroke="#257de0" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
-<path d="M 395 115 L 403 123 L 395 131 L 387 123 Z" fill="#ffffff" stroke="#00b894" stroke-width="1.6"/>
-<text x="544" y="126" font-size="9.5" font-weight="600" fill="#191919" text-anchor="start">G0  fixtures pass; batch counts close</text>
-<line x1="395" y1="186" x2="395" y2="219" stroke="#257de0" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
-<path d="M 395 195 L 403 203 L 395 211 L 387 203 Z" fill="#ffffff" stroke="#00b894" stroke-width="1.6"/>
-<text x="544" y="206" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">G1  one step matches the reference</text>
-<line x1="395" y1="266" x2="395" y2="299" stroke="#257de0" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
-<path d="M 395 275 L 403 283 L 395 291 L 387 283 Z" fill="#ffffff" stroke="#00b894" stroke-width="1.6"/>
-<text x="544" y="286" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">G2  same weights: loss and gradients agree</text>
-<line x1="395" y1="346" x2="395" y2="379" stroke="#257de0" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
-<path d="M 395 355 L 403 363 L 395 371 L 387 363 Z" fill="#ffffff" stroke="#00b894" stroke-width="1.6"/>
-<text x="544" y="366" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">G3  base checks pass; resume rehearsed</text>
-<line x1="395" y1="426" x2="395" y2="459" stroke="#257de0" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
-<path d="M 395 435 L 403 443 L 395 451 L 387 443 Z" fill="#ffffff" stroke="#00b894" stroke-width="1.6"/>
-<text x="544" y="446" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">G4  task, effort and safety checks pass</text>
-<line x1="395" y1="508" x2="395" y2="514" stroke="#257de0" stroke-width="1.5"/>
-<path d="M 395 515 L 403 523 L 395 531 L 387 523 Z" fill="#ffffff" stroke="#00b894" stroke-width="1.6"/>
-<text x="544" y="526" font-size="9.5" font-weight="400" fill="#191919" text-anchor="start">G5  cache and replay tests pass</text>
-<rect x="16" y="546" width="16" height="12" rx="2" fill="#eef4fc" stroke="#257de0"/>
-<text x="38" y="556" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">required step</text>
-<rect x="140" y="546" width="16" height="12" rx="2" fill="#fdf0e9" stroke="#f47230" stroke-dasharray="4 2"/>
-<text x="162" y="556" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">parallel lane</text>
-<path d="M 272 545 L 281 552 L 272 559 L 263 552 Z" fill="#ffffff" stroke="#00b894" stroke-width="1.4"/>
-<text x="288" y="556" font-size="9.4" font-weight="400" fill="#666666" text-anchor="start">gate: test before the next step</text>
-<text x="744" y="556" font-size="9.4" font-weight="400" fill="#666666" text-anchor="end">G0 to G5: this chapter's proposal</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 425" width="760" height="425" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 31.1. Six stages and what each waits for</title>
+<desc id="d">Six boxes in a row show the stages of the build, in order: the prompt format and the data, the shapes, the memory and the split, short runs and then the long run, after pre-training, and serving. Under each box, an orange mark names the hold point that ends the stage, with what must pass there. H1: the encoder's tests pass, typed marks stay text, and batches are as planned. H2: the counts come out exactly, and one layer matches the released code. H3: two layouts give the same loss and gradients, with memory and speed measured. H4: scores rise as planned, and a restart continues the same. H5: held-out scores, effort, and the builder's own tests for harmful requests. H6: the cache as calculated, a drafter that changes nothing, and the replay measured. Below, five lanes show work beside the stages. Tests and evaluation span all six stages. The data pipeline runs from stage 1 to 4, trials with the smaller version from stage 2 to 4, and tasks and checks for post-training from stage 2 to 5. A serving engine, built with the released weights, spans all six.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="425.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="8" y="24" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Six stages, each ending at a hold point</text>
+<rect x="8.00" y="40.00" width="114.00" height="66.00" fill="#e8f1fc" rx="6" stroke="#257de0" stroke-width="1.2"/>
+<text x="65" y="59" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">Stage 1</text>
+<text x="65" y="76" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">The prompt format</text>
+<text x="65" y="92" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">and the data</text>
+<line x1="123.00" y1="73.00" x2="133.00" y2="73.00" stroke="#257de0" stroke-width="1.4" marker-end="url(#arrowK)"/>
+<line x1="26.00" y1="106.00" x2="26.00" y2="117.00" stroke="#f47230" stroke-width="1.4"/>
+<circle cx="26.00" cy="128.00" r="12" fill="#f47230" stroke="#ffffff" stroke-width="0"/>
+<text x="26" y="132" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">H1</text>
+<text x="10" y="158" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Encoder tests pass.</text>
+<text x="10" y="173" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Typed marks stay</text>
+<text x="10" y="188" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">text. Batches as</text>
+<text x="10" y="203" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">planned.</text>
+<rect x="134.00" y="40.00" width="114.00" height="66.00" fill="#e8f1fc" rx="6" stroke="#257de0" stroke-width="1.2"/>
+<text x="191" y="59" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">Stage 2</text>
+<text x="191" y="80" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">The shapes</text>
+<line x1="249.00" y1="73.00" x2="259.00" y2="73.00" stroke="#257de0" stroke-width="1.4" marker-end="url(#arrowK)"/>
+<line x1="152.00" y1="106.00" x2="152.00" y2="117.00" stroke="#f47230" stroke-width="1.4"/>
+<circle cx="152.00" cy="128.00" r="12" fill="#f47230" stroke="#ffffff" stroke-width="0"/>
+<text x="152" y="132" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">H2</text>
+<text x="136" y="158" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Counts exact. One</text>
+<text x="136" y="173" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">layer matches the</text>
+<text x="136" y="188" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">released code.</text>
+<rect x="260.00" y="40.00" width="114.00" height="66.00" fill="#e8f1fc" rx="6" stroke="#257de0" stroke-width="1.2"/>
+<text x="317" y="59" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">Stage 3</text>
+<text x="317" y="76" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">The memory</text>
+<text x="317" y="92" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">and the split</text>
+<line x1="375.00" y1="73.00" x2="385.00" y2="73.00" stroke="#257de0" stroke-width="1.4" marker-end="url(#arrowK)"/>
+<line x1="278.00" y1="106.00" x2="278.00" y2="117.00" stroke="#f47230" stroke-width="1.4"/>
+<circle cx="278.00" cy="128.00" r="12" fill="#f47230" stroke="#ffffff" stroke-width="0"/>
+<text x="278" y="132" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">H3</text>
+<text x="262" y="158" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Same loss and</text>
+<text x="262" y="173" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">gradients in two</text>
+<text x="262" y="188" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">layouts. Memory and</text>
+<text x="262" y="203" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">speed measured.</text>
+<rect x="386.00" y="40.00" width="114.00" height="66.00" fill="#e8f1fc" rx="6" stroke="#257de0" stroke-width="1.2"/>
+<text x="443" y="59" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">Stage 4</text>
+<text x="443" y="76" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Short runs, then</text>
+<text x="443" y="92" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">the long run</text>
+<line x1="501.00" y1="73.00" x2="511.00" y2="73.00" stroke="#257de0" stroke-width="1.4" marker-end="url(#arrowK)"/>
+<line x1="404.00" y1="106.00" x2="404.00" y2="117.00" stroke="#f47230" stroke-width="1.4"/>
+<circle cx="404.00" cy="128.00" r="12" fill="#f47230" stroke="#ffffff" stroke-width="0"/>
+<text x="404" y="132" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">H4</text>
+<text x="388" y="158" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Scores rise as</text>
+<text x="388" y="173" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">planned. A restart</text>
+<text x="388" y="188" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">continues the same.</text>
+<rect x="512.00" y="40.00" width="114.00" height="66.00" fill="#e8f1fc" rx="6" stroke="#257de0" stroke-width="1.2"/>
+<text x="569" y="59" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">Stage 5</text>
+<text x="569" y="76" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">After</text>
+<text x="569" y="92" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">pre-training</text>
+<line x1="627.00" y1="73.00" x2="637.00" y2="73.00" stroke="#257de0" stroke-width="1.4" marker-end="url(#arrowK)"/>
+<line x1="530.00" y1="106.00" x2="530.00" y2="117.00" stroke="#f47230" stroke-width="1.4"/>
+<circle cx="530.00" cy="128.00" r="12" fill="#f47230" stroke="#ffffff" stroke-width="0"/>
+<text x="530" y="132" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">H5</text>
+<text x="514" y="158" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Held-out scores,</text>
+<text x="514" y="173" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">effort, and own tests</text>
+<text x="514" y="188" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">for harmful requests.</text>
+<rect x="638.00" y="40.00" width="114.00" height="66.00" fill="#e8f1fc" rx="6" stroke="#257de0" stroke-width="1.2"/>
+<text x="695" y="59" font-size="11.5" font-weight="400" fill="#666666" text-anchor="middle">Stage 6</text>
+<text x="695" y="80" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Serving</text>
+<line x1="656.00" y1="106.00" x2="656.00" y2="117.00" stroke="#f47230" stroke-width="1.4"/>
+<circle cx="656.00" cy="128.00" r="12" fill="#f47230" stroke="#ffffff" stroke-width="0"/>
+<text x="656" y="132" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">H6</text>
+<text x="640" y="158" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Cache as calculated.</text>
+<text x="640" y="173" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">Drafter changes</text>
+<text x="640" y="188" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">nothing. Replay</text>
+<text x="640" y="203" font-size="11.5" font-weight="400" fill="#191919" text-anchor="start">measured.</text>
+<text x="8" y="231" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Work beside the stages</text>
+<line x1="128.00" y1="241.00" x2="128.00" y2="417.00" stroke="#e7e7e7" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="254.00" y1="241.00" x2="254.00" y2="417.00" stroke="#e7e7e7" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="380.00" y1="241.00" x2="380.00" y2="417.00" stroke="#e7e7e7" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="506.00" y1="241.00" x2="506.00" y2="417.00" stroke="#e7e7e7" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="632.00" y1="241.00" x2="632.00" y2="417.00" stroke="#e7e7e7" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="8.00" y="243.00" width="744.00" height="28.00" fill="#f5f5f5" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="18" y="261.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Tests and evaluation, written before the stages they judge</text>
+<rect x="8.00" y="279.00" width="492.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="18" y="297.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">The data pipeline: collect, filter, mix and pack</text>
+<rect x="134.00" y="315.00" width="366.00" height="28.00" fill="#e8f1fc" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="144" y="333.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Trials with the smaller version</text>
+<rect x="134.00" y="351.00" width="492.00" height="28.00" fill="#fef0e8" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="144" y="369.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">Tasks and checks for post-training</text>
+<rect x="8.00" y="387.00" width="744.00" height="28.00" fill="#f5f5f5" rx="5" stroke="#c2c2c2" stroke-width="1"/>
+<text x="18" y="405.5" font-size="12" font-weight="400" fill="#191919" text-anchor="start">A serving engine, built with the released weights</text>
 </svg>

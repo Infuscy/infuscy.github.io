@@ -9,8 +9,8 @@
    warm mark: the square bullets, the reading-progress marker, the corner
    ticks of every figure plate and the emblem of the cover.
 
-   Its accents are the book's own, read from Figure 1.2 ("The route
-   through the book"): Start and the service/release parts are orange,
+   Its accents come from the route figure of the book's 20 December
+   edition: Start and the service/release parts are orange,
    Foundations grey, the two model-design parts blue, the two training
    parts green, appendices brown (the appendix rule of the book's own CSS).
    Each page sets data-part on <body>; --accent feeds the kicker, section
@@ -141,7 +141,7 @@
   }
 }
 
-/* each page's part decides its accent (the book's Figure 1.2 colours) */
+/* each page's part decides its accent (the route figure of the 20 December edition) */
 [data-part] { --accent: var(--a-blue); }
 [data-part="start"], [data-part="serving"], [data-part="release"] { --accent: var(--a-orange); }
 [data-part="foundations"] { --accent: var(--a-grey); }

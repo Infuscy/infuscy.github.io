@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
+<title>Sources — How DeepSeek Works</title>
+<meta name="description" content="These 179 sources cover what a reader needs to understand how DeepSeek-V4.1-Flash-1214 is designed and trained. Each entry says what the book needs that…">
+<meta name="author" content="Buse Florin-Emilian">
+<link rel="canonical" href="https://infuscy.github.io/deepseek/sources.html">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="Febuse — RSS" href="https://infuscy.github.io/feed.xml">
+<meta property="og:site_name" content="Febuse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Sources — How DeepSeek Works">
+<meta property="og:description" content="These 179 sources cover what a reader needs to understand how DeepSeek-V4.1-Flash-1214 is designed and trained. Each entry says what the book needs that…">
+<meta property="og:url" content="https://infuscy.github.io/deepseek/sources.html">
+<meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sources — How DeepSeek Works">
+<meta name="twitter:description" content="These 179 sources cover what a reader needs to understand how DeepSeek-V4.1-Flash-1214 is designed and trained. Each entry says what the book needs that…">
+<meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
+<link rel="stylesheet" href="/deepseek/book.css">
+</head>
+<body class="page-appendix page-reference" data-part="appendices">
+<a class="skip-link" href="#text">Skip to the text</a>
+<header class="topbar">
+  <a class="topbar-book" href="/deepseek/" aria-label="How DeepSeek Works"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="ds-frame" x="2.5" y="2.5" width="19" height="19" rx="1.4"/><path class="ds-grid" d="M2.5 8.833h19M2.5 15.167h19M8.833 2.5v19M15.167 2.5v19"/><rect class="ds-unit" x="8.833" y="8.833" width="6.334" height="6.334"/></svg><span><span class="tb-pre">How </span>DeepSeek Works</span></a>
+  <span class="font-controls"><button class="font-btn" id="fontDown" type="button" title="Smaller text" aria-label="Decrease font size">A−</button><button class="font-btn" id="fontUp" type="button" title="Larger text" aria-label="Increase font size">A+</button></span>
+</header>
+<main id="text" class="book-text">
+<header class="chapter-head">
+<p class="kicker"><span class="kicker-chap">Reference</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html">How DeepSeek Works</a></p>
+<h1>Sources for a book on building DeepSeek-V4.1-Flash-1214</h1>
+</header>
+<p class="lede">These 179 sources cover what a reader needs to understand how DeepSeek-V4.1-Flash-1214 is designed and trained. Each entry says what the book needs that source for.</p>
+<p>Titles, authors, dates, links and licences were checked on 14 and 15 December 2026, and those of later additions from 20 to 22 December. The 7 entries with a detail that couldn't be confirmed are marked <strong>To check</strong>. The catalogue links to everything and copies nothing. <a href="sources/references.bib">references.bib</a> holds the same sources under the same keys.</p>
+<p><strong>Contents</strong></p>
+<ul>
+<li><a href="#read-this-first">Read this first</a></li>
+<li><a href="#how-to-read-an-entry">How to read an entry</a></li>
+<li><a href="#reading-order-for-newcomers">Reading order for newcomers</a></li>
+<li><a href="#reading-order-for-experienced-readers">Reading order for experienced readers</a></li>
+<li><a href="#sources-by-topic">Sources by topic</a></li>
+<li><a href="#where-to-look-for-new-sources">Where to look for new sources</a></li>
+<li><a href="#known-gaps">Known gaps</a></li>
+<li><a href="#which-source-explains-what">Which source explains what</a></li>
+<li><a href="#worked-numbers">Worked numbers</a></li>
+<li><a href="#what-was-left-out">What was left out</a></li>
+</ul>
+
+<section class="chapter-sec sec-other" aria-labelledby="read-this-first">
+<h2 id="read-this-first">Read this first</h2>
+<ul>
+<li><strong>1214 is an update to the weights, not a new design.</strong> Its <code>config.json</code> and model code are identical to the September and October releases. What changed is the trained weights and the way prompts are turned into tokens.</li>
+<li><strong>Two reports carry the book.</strong> The <a href="https://arxiv.org/abs/2609.19969">V4.1 report</a> is the main source, but it's written as a list of changes to V4. Keep the <a href="https://arxiv.org/abs/2606.19348">V4 report</a> open next to it.</li>
+<li><strong>DeepSeek hasn't published everything.</strong> It doesn't say how 1214 was trained, what data went in, or what training cost. <a href="#known-gaps">Known gaps</a> lists what's missing and what to use instead, so the book can say "not disclosed" rather than guess.</li>
+<li><strong>The nearest thing to open training code isn't from DeepSeek.</strong> DeepSeek released code for running the model. <a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM's V4.1 branch</a> is an outside version of the training side, for text only.</li>
+<li><strong>Plan to draw your own diagrams.</strong> About half the papers here, including both DeepSeek reports, use arXiv's standard licence, which doesn't let others reuse their figures. The V4.1 report may be an exception: DeepSeek also includes its PDF in the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">September repository</a>, which is under the MIT licence. Ask DeepSeek (research@deepseek.com) before relying on that.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="how-to-read-an-entry">
+<h2 id="how-to-read-an-entry">How to read an entry</h2>
+<p>After each description come the author, date, level, licence and the key used in <code>references.bib</code>.</p>
+<ul>
+<li><strong>Must read (36), Supporting (114), Optional (29):</strong> how much the book depends on the source.</li>
+<li><strong>Foundation or Core:</strong> foundation sources teach general ideas that experienced machine learning readers can skip. Core sources bear directly on this model.</li>
+<li><strong>Section numbers</strong> such as §2.4.2 refer to the V4.1 report unless another report is named.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Licence</th>
+<th scope="col">What the book can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Licence">CC BY</td>
+<td data-label="What the book can do">Reuse text and figures with credit</td>
+</tr>
+<tr>
+<td data-label="Licence">CC BY-SA</td>
+<td data-label="What the book can do">The same, but adapted versions must carry the same licence</td>
+</tr>
+<tr>
+<td data-label="Licence">CC BY-NC-SA, CC BY-NC-ND</td>
+<td data-label="What the book can do">Nothing beyond normal quotation in a book that is sold, unless the author agrees</td>
+</tr>
+<tr>
+<td data-label="Licence">arXiv licence, or none stated</td>
+<td data-label="What the book can do">Cite and describe. Ask before reusing a figure, or draw your own</td>
+</tr>
+<tr>
+<td data-label="Licence">MIT, Apache-2.0, CC0</td>
+<td data-label="What the book can do">Quote code. MIT and Apache-2.0 require you to include the licence notice</td>
+</tr>
+</tbody>
+</table></div>
+<p>Have your publisher confirm before you reuse anything.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="reading-order-for-newcomers">
+<h2 id="reading-order-for-newcomers">Reading order for newcomers</h2>
+<p>For readers who can program but are new to machine learning.</p>
+<ol>
+<li><strong>Maths and neural networks, if needed.</strong> <a href="https://mml-book.github.io">Mathematics for Machine Learning</a> (chapters 2, 5 and 6), then <a href="https://karpathy.ai/zero-to-hero.html">Neural Networks: Zero to Hero</a> or <a href="https://udlbook.github.io/udlbook/">Understanding Deep Learning</a>.</li>
+<li><strong>A small language model.</strong> <a href="https://www.manning.com/books/build-a-large-language-model-from-scratch">Build a Large Language Model (From Scratch)</a> (chapters 2 to 7), with <a href="https://web.stanford.edu/~jurafsky/slp3/">Speech and Language Processing</a> as the reference. Then the parts V4.1 still uses: <a href="https://arxiv.org/abs/1706.03762">the Transformer paper</a>, <a href="https://arxiv.org/abs/2104.09864">rotary embeddings</a>, <a href="https://arxiv.org/abs/1910.07467">RMSNorm</a> and <a href="https://arxiv.org/abs/2002.05202">gated activations</a>.</li>
+<li><strong>Training at scale.</strong> <a href="https://cs336.stanford.edu">Stanford CS336</a> as the main course. Add <a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a> for rough calculations, <a href="https://arxiv.org/abs/2203.15556">Chinchilla</a> for training budgets and the <a href="https://huggingface.co/spaces/nanotron/ultrascale-playbook">Ultra-Scale Playbook</a> for splitting work across GPUs.</li>
+<li><strong>Post-training.</strong> <a href="https://www.manning.com/books/build-a-reasoning-model-from-scratch">Build a Reasoning Model (From Scratch)</a>, then <a href="https://rlhfbook.com/">Lambert's RLHF book</a>, <a href="https://arxiv.org/abs/2402.03300">GRPO</a> and <a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a>.</li>
+<li><strong>Serving.</strong> <a href="https://www.baseten.co/inference-engineering/">Inference Engineering</a>, then <a href="https://arxiv.org/abs/2309.06180">PagedAttention</a> and <a href="https://arxiv.org/abs/2211.17192">speculative decoding</a>.</li>
+<li><strong>The model itself.</strong> Continue with the order below.</li>
+</ol>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="reading-order-for-experienced-readers">
+<h2 id="reading-order-for-experienced-readers">Reading order for experienced readers</h2>
+<p>For readers who already know Transformers, mixture of experts and distributed training.</p>
+<ol>
+<li><strong>How DeepSeek got here.</strong> <a href="https://arxiv.org/abs/2405.04434">DeepSeek-V2</a>, <a href="https://arxiv.org/abs/2401.06066">DeepSeekMoE</a>, <a href="https://arxiv.org/abs/2408.15664">loss-free balancing</a>, <a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a>, <a href="https://arxiv.org/abs/2505.09343">Insights into V3</a>.</li>
+<li><strong>Sparse attention.</strong> <a href="https://arxiv.org/abs/2502.11089">NSA</a>, <a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2</a>, <a href="https://vllm.ai/blog/2026-04-24-deepseek-v4">vLLM's V4 post</a>, then §2.3 of the <a href="https://arxiv.org/abs/2606.19348">V4 report</a>.</li>
+<li><strong>The rest of V4.</strong> <a href="https://arxiv.org/abs/2512.24880">mHC</a>, <a href="https://kellerjordan.github.io/posts/muon/">Muon</a> and <a href="https://arxiv.org/abs/2502.16982">Muon at scale</a>, then the V4 report in full.</li>
+<li><strong>What V4.1 adds.</strong> <a href="https://arxiv.org/abs/2405.05254">YOCO</a>, <a href="https://arxiv.org/abs/2405.12981">Cross-Layer Attention</a>, <a href="https://arxiv.org/abs/2603.12201">IndexCache</a>, <a href="https://arxiv.org/abs/2603.28458">HISA</a>, <a href="https://arxiv.org/abs/2601.07372">Engram</a> and <a href="https://arxiv.org/abs/2607.05147">DSpark</a>, then the <a href="https://arxiv.org/abs/2609.19969">V4.1 report</a> in full, with <a href="https://arxiv.org/abs/2310.10537">microscaling formats</a> and <a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">NVFP4</a> next to §2.4.4.</li>
+<li><strong>Post-training.</strong> <a href="https://arxiv.org/abs/2402.03300">GRPO</a>, <a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a>, §5 of the V4 report, <a href="https://thinkingmachines.ai/blog/on-policy-distillation">On-Policy Distillation</a>, §5 of the V4.1 report, <a href="https://arxiv.org/abs/2602.15763">GLM-5</a>.</li>
+<li><strong>Training and serving it.</strong> <a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM's V4.1 branch</a>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a> and the <a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a>.</li>
+<li><strong>1214.</strong> The <a href="https://api-docs.deepseek.com/updates/">changelog</a> and <a href="https://api-docs.deepseek.com/news/news261214/">1214 announcement</a>, then <code>encoding/README.md</code> and <code>inference/model.py</code> in the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a>.</li>
+</ol>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="sources-by-topic">
+<h2 id="sources-by-topic">Sources by topic</h2>
+<h3 id="the-target-model">The target model</h3>
+<p>What DeepSeek itself has published about V4.1-Flash and its December update.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2609.19969">DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression</a></strong>. The main source for the book: architecture (§2), training and serving systems (§3), pre-training (§4) and post-training (§5). It describes the September release; 1214 has no report of its own. <em>DeepSeek-AI, Sep 2026. Core. arXiv licence.</em> <code>deepseek2026v41</code></li>
+<li><strong><a href="https://arxiv.org/abs/2606.19348">DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence</a></strong>. V4.1 is written as a set of changes to V4, so many mechanisms are only explained here: compressed attention (§2.3), Muon (§2.4), the training framework (§3.4) and FP4 training (§5.2.1). Submitted in April 2026 with the V4 release, although the arXiv number is from June. <em>DeepSeek-AI, Apr 2026. Core. arXiv licence.</em> <code>deepseek2026v4</code></li>
+<li><strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214 (model repository)</a></strong>. Model card, <code>config.json</code>, prompt encoder (<code>encoding/README.md</code>) and a readable reference implementation (<code>inference/model.py</code>, 1,312 lines). When the reports leave out a detail, this code settles it. <em>DeepSeek-AI, Dec 2026. Core. MIT.</em> <code>deepseek2026v41flash1214</code></li>
+<li><strong><a href="https://api-docs.deepseek.com/updates/">Change Log</a></strong>. Lists what each update changed. Its 14 December entry has the only official statement on training hardware: "jointly trained on NVIDIA and Ascend 950DT GPUs". <em>DeepSeek-AI, Dec 2026. Core. None stated.</em> <code>deepseek2026changelog</code></li>
+<li><strong><a href="https://api-docs.deepseek.com/news/news261214/">DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort</a></strong>. The release announcement: benchmark gains, computer use and parallel tool calls. It says nothing about how 1214 was trained. <em>DeepSeek-AI, Dec 2026. Core. None stated.</em> <code>deepseek2026news1214</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">DeepSeek-V4.1-Flash (model repository)</a></strong>. The September release. Holds the report PDF and <code>evaluation/README.md</code>, which the 1214 repository leaves out. <em>DeepSeek-AI, Sep 2026. Core. MIT.</em> <code>deepseek2026v41flashrepo</code></li>
+<li><strong><a href="https://api-docs.deepseek.com/news/news260910/">DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient</a></strong>. The September launch announcement: native multimodal support, the 552B backbone, 8B and 16B active parameters, cache ratios and API pricing. <em>DeepSeek-AI, Sep 2026. Core. None stated.</em> <code>deepseek2026news0910</code></li>
+<li><strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017">DeepSeek-V4.1-Flash-1017 (model repository)</a></strong>. The October weights. Its code and settings are the same as September's, file for file, except for the Jinja template. Its README carries the October benchmark table. <em>DeepSeek-AI, Oct 2026. Core. MIT.</em> <code>deepseek2026v41flash1017</code></li>
+<li><strong><a href="https://api-docs.deepseek.com/news/news261017/">DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real</a></strong>. The October update. Gives the only hint about training after the report: 1017 was improved with reinforcement learning that uses the model's own feedback. <em>DeepSeek-AI, Oct 2026. Core. None stated.</em> <code>deepseek2026news1017</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/deepseek-recipe">deepseek-recipe</a></strong>. The production version of the prompt format: turns chat requests into V4.1 prompts and token IDs, and parses the replies. For the chapter on prompt encoding, where 1214 differs from earlier releases. <em>DeepSeek-AI, Sep 2026. Core. MIT.</em> <code>deepseek2026recipe</code></li>
+</ul>
+<h3 id="deepseek-lineage">DeepSeek lineage</h3>
+<p>Where V4.1's parts came from. Read in release order.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2405.04434">DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model</a></strong>. Introduces Multi-head Latent Attention (MLA), DeepSeek's first step in shrinking the KV cache, the stored keys and values that let a model avoid re-reading its prompt. <em>DeepSeek-AI, May 2024. Core. arXiv licence.</em> <code>deepseek2024v2</code></li>
+<li><strong><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 Technical Report</a></strong>. The base design that V4 inherits (V4 §2.1): FP8 training, loss-free expert balancing and multi-token prediction. Also gives what the V4.1 report doesn't: a training bill, 2.788 million H800 GPU hours. <em>DeepSeek-AI, Dec 2024. Core. arXiv licence.</em> <code>deepseek2024v3</code></li>
+<li><strong><a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models</a></strong>. Introduces DeepSeek Sparse Attention (DSA), where a small indexer picks the past tokens most worth attending to. The compressed attention in V4 and V4.1 builds on it. <em>DeepSeek-AI, Dec 2025. Core. arXiv licence.</em> <code>deepseek2025v32</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2505.09343">Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures</a></strong>. DeepSeek's reflections on hardware after training V3 on 2,048 H800 GPUs. The reasoning behind designing model and machine together. <em>Chenggang Zhao et al., May 2025. Core. arXiv licence.</em> <code>zhao2025insights</code></li>
+<li><strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base">DeepSeek-V4-Flash-Base (model repository)</a></strong>. The nearest public base model, meaning one released before post-training. DeepSeek lists no base weights for V4.1. <em>DeepSeek-AI, Apr 2026. Core. MIT.</em> <code>deepseek2026v4flashbase</code></li>
+<li><strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">DeepSeek-V4-Flash (model repository)</a></strong>. V4's settings and a readable implementation of its attention. Comparing <code>inference/model.py</code> with 1214's copy shows what V4.1 changed, including a step that the V4.1 report doesn't mention. <em>DeepSeek-AI, Apr 2026. Core. MIT.</em> <code>deepseek2026v4flash</code></li>
+<li><strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp">DeepSeek-V3.2-Exp (model repository)</a></strong>. The code behind the V3.2 report. Shows how its cache is laid out, which the report leaves out: FP8 entries, a BF16 position key and a small indexer key. <em>DeepSeek-AI, Sep 2025. Core. MIT.</em> <code>deepseek2025v32exp</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2401.02954">DeepSeek LLM: Scaling Open-Source Language Models with Longtermism</a></strong>. One of DeepSeek's first models, with its own scaling-law study. Shows where the method started, though DeepSeek Coder came out before it. <em>DeepSeek-AI, Jan 2024. Core. arXiv licence.</em> <code>deepseek2024llm</code></li>
+<li><strong><a href="https://arxiv.org/abs/2406.11931">DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence</a></strong>. V4's section on training data (§4.1) points back to this paper. <em>DeepSeek-AI, Jun 2024. Core. CC BY 4.0.</em> <code>deepseek2024coderv2</code></li>
+</ul>
+<h3 id="attention-and-the-kv-cache">Attention and the KV cache</h3>
+<p>Start in the reports: V2 (Multi-head Latent Attention), V3.2 (DeepSeek Sparse Attention), V4 §2.3 (Compressed Sparse Attention, or CSA) and V4.1 §2.2–2.3 (the encoder-decoder split and CSA2).</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2502.11089">Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention</a></strong>. DeepSeek's first design for training sparse attention from the start instead of adding it later. V4.1 also trains sparse attention from scratch (§4.2.2). <em>Jingyang Yuan et al., Feb 2025. Core. arXiv licence.</em> <code>yuan2025nsa</code></li>
+<li><strong><a href="https://arxiv.org/abs/2405.05254">You Only Cache Once: Decoder-Decoder Architectures for Language Models</a></strong>. The first half of the network builds the cache and the second half reuses it. V4.1 names it as the inspiration for its Causal Encoder-Decoder (§2.2). <em>Yutao Sun et al., May 2024. Core. arXiv licence.</em> <code>sun2024yoco</code></li>
+<li><strong><a href="https://arxiv.org/abs/2405.12981">Reducing Transformer Key-Value Cache Size with Cross-Layer Attention</a></strong>. Shares keys and values between neighbouring layers. V4.1 §2.3 lists layer sharing as one of three ways to shrink the cache. <em>William Brandon et al., May 2024. Core. CC BY 4.0.</em> <code>brandon2024cla</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://vllm.ai/blog/2026-04-24-deepseek-v4">DeepSeek V4 in vLLM: Efficient Long-context Attention</a></strong>. Explains V4's compressed attention from first principles. A good first read before V4 §2.3. <em>vLLM Team, Apr 2026. Core. None stated.</em> <code>vllm2026v4</code></li>
+<li><strong><a href="https://arxiv.org/abs/2603.12201">IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse</a></strong>. Reuses one layer's choice of tokens in the layers after it. CSA2's index reuse (§2.3.1) follows the same idea. <em>Yushi Bai et al., Mar 2026. Core. arXiv licence.</em> <code>bai2026indexcache</code></li>
+<li><strong><a href="https://arxiv.org/abs/2606.06467">You Only Index Once: Cross-Layer Sparse Attention with Shared Routing</a></strong>. Computes the routing once and shares it across layers, on top of YOCO-style cache sharing. CSA2 combines the same two ideas. <em>Yutao Sun et al., Jun 2026. Core. arXiv licence.</em> <code>sun2026yoio</code></li>
+<li><strong><a href="https://arxiv.org/abs/2603.28458">HISA: Efficient Hierarchical Indexing for Fine-Grained Sparse Attention</a></strong>. A two-stage indexer that scores blocks first and tokens second. V4.1 cites it for the Hierarchical Sparse Indexer (§2.3.2). <em>Yufei Xu et al., Mar 2026. Core. CC BY 4.0.</em> <code>xu2026hisa</code></li>
+<li><strong><a href="https://arxiv.org/abs/2602.03560">HySparse: A Hybrid Sparse Attention Architecture with Oracle Token Selection and KV Cache Sharing</a></strong>. Sparse layers take both their token choice and their cache from an earlier full-attention layer. Cited beside IndexCache and YOIO in §2.3. <em>Yizhao Gao et al., Feb 2026. Core. arXiv licence.</em> <code>gao2026hysparse</code></li>
+<li><strong><a href="https://arxiv.org/abs/2503.03588">PowerAttention: Exponentially Scaling of Receptive Fields for Effective Sparse Attention</a></strong>. Analyses how far back stacked attention layers can really see. V4.1 uses this result to justify replaying only a short window of the prompt (§2.2, §3.2.2). <em>Lida Chen et al., Mar 2025. Core. CC BY-NC-SA 4.0.</em> <code>chen2025powerattention</code></li>
+<li><strong><a href="https://arxiv.org/abs/1911.02150">Fast Transformer Decoding: One Write-Head is All You Need</a></strong>. Multi-query attention: every head shares one set of keys and values. V4 and V4.1 use it (<code>num_key_value_heads: 1</code>). <em>Noam Shazeer, Nov 2019. Foundation. arXiv licence.</em> <code>shazeer2019mqa</code></li>
+<li><strong><a href="https://arxiv.org/abs/2305.13245">GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints</a></strong>. The middle ground between multi-head and multi-query attention, and a common baseline when comparing cache sizes. <em>Joshua Ainslie et al., May 2023. Foundation. CC BY 4.0.</em> <code>ainslie2023gqa</code></li>
+<li><strong><a href="https://arxiv.org/abs/2309.00071">YaRN: Efficient Context Window Extension of Large Language Models</a></strong>. Stretches rotary positions to longer contexts. The 1214 config uses it with factor 16, from 65,536 to 1,048,576 tokens. <em>Bowen Peng et al., Aug 2023. Core. CC BY 4.0.</em> <code>peng2023yarn</code></li>
+<li><strong><a href="https://arxiv.org/abs/2309.17453">Efficient Streaming Language Models with Attention Sinks</a></strong>. Explains attention sinks: why early tokens attract attention, and what breaks when a sliding window drops them. Cited in V4 §2.3.3. <em>Guangxuan Xiao et al., Sep 2023. Core. CC BY 4.0.</em> <code>xiao2023streaming</code></li>
+<li><strong><a href="https://arxiv.org/abs/2310.06825">Mistral 7B</a></strong>. A short, clear description of sliding-window attention, which V4.1 uses alone in its first two layers and as an extra branch elsewhere. <em>Albert Q. Jiang et al., Oct 2023. Foundation. CC BY 4.0.</em> <code>jiang2023mistral</code></li>
+</ul>
+<h3 id="mixture-of-experts">Mixture of experts</h3>
+<p>Start in the reports: V4 §2.1 and V4.1 §2.1. A mixture-of-experts (MoE) layer holds many small networks and runs only a few of them per token.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2401.06066">DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models</a></strong>. Many small experts plus a shared one that always runs. V4.1 keeps both ideas, with 384 routed experts, 6 active per token, and 1 shared. <em>Damai Dai et al., Jan 2024. Core. arXiv licence.</em> <code>dai2024deepseekmoe</code></li>
+<li><strong><a href="https://arxiv.org/abs/2408.15664">Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts</a></strong>. Balances the load with a per-expert bias instead of an extra loss term. V4.1 extends it with separate biases for text and image tokens (§2.1.1). <em>Lean Wang et al., Aug 2024. Core. arXiv licence.</em> <code>wang2024auxfree</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/1701.06538">Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer</a></strong>. The paper that made sparsely gated experts practical. Start here if the idea is new. <em>Noam Shazeer et al., Jan 2017. Foundation. arXiv licence.</em> <code>shazeer2017moe</code></li>
+<li><strong><a href="https://arxiv.org/abs/2101.03961">Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity</a></strong>. Simplifies routing to one expert per token and explains the balancing loss that DeepSeek later removed. <em>William Fedus et al., Jan 2021. Foundation. arXiv licence.</em> <code>fedus2021switch</code></li>
+<li><strong><a href="https://arxiv.org/abs/2006.16668">GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding</a></strong>. How experts are spread across many devices, the root of today's expert parallelism. <em>Dmitry Lepikhin et al., Jun 2020. Foundation. arXiv licence.</em> <code>lepikhin2020gshard</code></li>
+<li><strong><a href="https://arxiv.org/abs/2402.07871">Scaling Laws for Fine-Grained Mixture of Experts</a></strong>. Scaling laws that treat expert size as a variable. Helps explain the choice of many small experts. <em>Jakub Krajewski et al., Feb 2024. Core. arXiv licence.</em> <code>krajewski2024granularity</code></li>
+<li><strong><a href="https://arxiv.org/abs/2106.04426">Hash Layers For Large Sparse Models</a></strong>. Routes tokens by a fixed hash with no learned gate. V4 does this in its first blocks (§2.1), but the V4.1 code doesn't, so the two make a useful comparison. <em>Stephen Roller et al., Jun 2021. Core. arXiv licence.</em> <code>roller2021hash</code></li>
+</ul>
+<h3 id="residual-streams-and-conditional-memory">Residual streams and conditional memory</h3>
+<p>Start in the reports: V4 §2.2 (mHC), V4.1 §2.4.1 (Single-Pass mHC) and §2.4.2 (Engram).</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2512.24880">mHC: Manifold-Constrained Hyper-Connections</a></strong>. Widens the residual stream, the running sum that carries information between layers, and constrains how the copies mix so that training stays stable. V4.1 uses a cheaper single-pass version. <em>Zhenda Xie et al., Dec 2025. Core. arXiv licence.</em> <code>xie2025mhc</code></li>
+<li><strong><a href="https://arxiv.org/abs/2601.07372">Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models</a></strong>. Moves memorised facts into a lookup table keyed by short runs of tokens (n-grams). V4.1 drops this paper's causal convolution and trains the table differently (§2.4.2), so don't copy its diagram unchanged. Also in the ACL 2026 proceedings. <em>Xin Cheng et al., Jan 2026. Core. CC BY 4.0.</em> <code>cheng2026engram</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://github.com/deepseek-ai/Engram">Engram: Conditional Memory via Scalable Lookup (code)</a></strong>. Reference code for the paper's version of Engram. Compare it with <code>inference/engram.py</code> in the 1214 repository. <em>DeepSeek-AI, Jan 2026. Core. Apache-2.0.</em> <code>deepseek2026engramrepo</code></li>
+<li><strong><a href="https://arxiv.org/abs/2409.19606">Hyper-Connections</a></strong>. The design that mHC repairs. Read it first to see what went wrong at scale. <em>Defa Zhu et al., Sep 2024. Core. arXiv licence.</em> <code>zhu2024hyper</code></li>
+<li><strong><a href="https://doi.org/10.2140/pjm.1967.21.343">Concerning nonnegative matrices and doubly stochastic matrices</a></strong>. Proves that alternately scaling rows and columns makes both sum to one. mHC uses this directly, and V4.1's optimiser borrows it (§2.5). <em>Richard Sinkhorn and Paul Knopp, May 1967. Foundation. None stated.</em> <code>sinkhorn1967</code></li>
+</ul>
+<h3 id="optimisers">Optimisers</h3>
+<p>Start in the reports: V4 §2.4 and V4.1 §2.5. V4.1 uses Muon for most weight matrices, AdamW for small parameters, and a Sinkhorn-balanced update for the Engram tables, token embedding and prediction head.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://kellerjordan.github.io/posts/muon/">Muon: An optimizer for hidden layers in neural networks</a></strong>. The original description of Muon: make each weight matrix's update close to orthogonal, using a few steps of Newton-Schulz iteration. <em>Keller Jordan et al., Dec 2024. Core. None stated.</em> <code>jordan2024muon</code></li>
+<li><strong><a href="https://arxiv.org/abs/2502.16982">Muon is Scalable for LLM Training</a></strong>. Two fixes that made Muon work at scale: weight decay and a per-parameter update scale. V4.1 uses both, with a scale close to this paper's (§2.5). <em>Jingyuan Liu et al., Feb 2025. Core. CC BY-NC-ND 4.0.</em> <code>liu2025muon</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://jeremybernste.in/writing/deriving-muon">Deriving Muon</a></strong>. Derives Muon in four steps from a way of measuring linear layers. Useful for explaining why the method works. <em>Jeremy Bernstein, Mar 2025. Core. None stated.</em> <code>bernstein2025muon</code></li>
+<li><strong><a href="https://arxiv.org/abs/1711.05101">Decoupled Weight Decay Regularization</a></strong>. V4.1 still uses AdamW for normalisation weights, biases and scaling factors (§2.5). <em>Ilya Loshchilov and Frank Hutter, Nov 2017. Foundation. arXiv licence.</em> <code>loshchilov2017adamw</code></li>
+<li><strong><a href="https://arxiv.org/abs/2502.06742">Gradient Multi-Normalization for Stateless and Scalable LLM Training</a></strong>. Applies Sinkhorn balancing to the gradients of linear layers. V4.1 extends it to its largest tables (§2.5). <em>Meyer Scetbon et al., Feb 2025. Core. arXiv licence.</em> <code>scetbon2025sinkgd</code></li>
+<li><strong><a href="https://arxiv.org/abs/2402.16788">Why Transformers Need Adam: A Hessian Perspective</a></strong>. Shows that parts of a Transformer have very different curvature. V4.1 cites it to explain head-wise Muon, which treats each attention head separately. <em>Yushun Zhang et al., Feb 2024. Core. CC BY 4.0.</em> <code>zhang2024whyadam</code></li>
+<li><strong><a href="https://github.com/NVIDIA-NeMo/Emerging-Optimizers">Emerging-Optimizers</a></strong>. NVIDIA's library of newer optimisers, which Megatron-LM's recipe for V4.1 uses. It holds open versions of V4's Newton-Schulz coefficients and of V4.1's Sinkhorn-balanced update, written to the report's Algorithm 1. <em>NVIDIA, Aug 2025. Core. Apache-2.0.</em> <code>nvidia2025emergingopt</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2608.16760">On the Principles Behind Neural Network Optimizers</a></strong>. A thesis on why Adam works and what should follow it. Cited beside the previous paper for head-wise Muon. <em>Yushun Zhang, Aug 2026. Core. CC BY 4.0.</em> <code>zhang2026principles</code></li>
+<li><strong><a href="https://arxiv.org/abs/1804.04235">Adafactor: Adaptive Learning Rates with Sublinear Memory Cost</a></strong>. Keeps row and column statistics instead of one value per weight. V4.1 names this and the next six papers as relatives of Sinkhorn balancing (§2.5). <em>Noam Shazeer and Mitchell Stern, Apr 2018. Core. arXiv licence.</em> <code>shazeer2018adafactor</code></li>
+<li><strong><a href="https://arxiv.org/abs/2406.16793">Adam-mini: Use Fewer Learning Rates To Gain More</a></strong>. Gives each block of parameters one learning rate, about halving Adam's memory. <em>Yushun Zhang et al., Jun 2024. Core. CC BY 4.0.</em> <code>zhang2024adammini</code></li>
+<li><strong><a href="https://openreview.net/forum?id=BtQLBWr6zI">SRON: State-free LLM Training via Row-wise Gradient Normalization</a></strong>. Normalises each row of the gradient and stores no optimiser state. <em>Ziqing Wen et al., 2025. Core. None stated.</em> <strong>To check:</strong> OpenReview blocks automated visits, so the title and authors come from V4.1's reference list, not from the paper's own page. <code>wen2025sron</code></li>
+<li><strong><a href="https://arxiv.org/abs/2506.16659">Memory-Efficient LLM Pretraining via Minimalist Optimizer Design</a></strong>. Asks how little has to be added to plain SGD to match Adam, and starts with column-wise normalisation. <em>Athanasios Glentis et al., Jun 2025. Core. arXiv licence.</em> <code>glentis2025minimalist</code></li>
+<li><strong><a href="https://arxiv.org/abs/2603.20527">RMNP: Row-Momentum Normalized Preconditioning for Scalable Matrix-Based Optimization</a></strong>. Replaces Muon's Newton-Schulz step with row normalisation. <em>Shenyang Deng et al., Mar 2026. Core. CC BY 4.0.</em> <code>deng2026rmnp</code></li>
+<li><strong><a href="https://arxiv.org/abs/2605.03769">Nora: Normalized Orthogonal Row Alignment for Scalable Matrix Optimizer</a></strong>. A row-based alternative to Muon that aims to fix instability in RMNP. <em>Jinghui Yuan et al., May 2026. Core. CC BY 4.0.</em> <code>yuan2026nora</code></li>
+<li><strong><a href="https://arxiv.org/abs/2603.09952">On the Width Scaling of Neural Optimizers Under Matrix Operator Norms I: Row/Column Normalization and Hyperparameter Transfer</a></strong>. Compares optimisers by how their behaviour changes as a network gets wider. <em>Ruihan Xu et al., Mar 2026. Core. CC BY 4.0.</em> <code>xu2026width</code></li>
+<li><strong><a href="https://www.mathnet.ru/eng/dan46009">A method of solving a convex programming problem with convergence rate O(1/k^2)</a></strong>. The source of Nesterov momentum, which V4.1 applies to Muon. The link goes to the Russian original. <em>Yurii Nesterov, 1983. Foundation. None stated.</em> <code>nesterov1983</code></li>
+</ul>
+<h3 id="low-precision">Low precision</h3>
+<p>Start in the reports: V3 §3.3 (FP8 training), V4 §5.2.1 (FP4 quantisation-aware training), V4.1 §2.4.4 (FP4 cache).</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2310.10537">Microscaling Data Formats for Deep Learning</a></strong>. Defines the block formats behind FP4, where a group of values shares one scale. V4.1's indexer cache uses the standard version, MXFP4. <em>Bita Darvish Rouhani et al., Oct 2023. Core. arXiv licence.</em> <code>rouhani2023mx</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">Introducing NVFP4 for Efficient and Accurate Low-Precision Inference</a></strong>. NVIDIA's 4-bit format with one scale for every 16 values. V4.1's main cache follows it but leaves out the second, global scale (§2.4.4). <em>Eduardo Alvarez et al., Jun 2025. Core. None stated.</em> <code>nvidia2025nvfp4</code></li>
+<li><strong><a href="https://arxiv.org/abs/1712.05877">Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference</a></strong>. The source both reports cite for quantisation-aware training: simulate rounding during training so the weights learn to cope with it. <em>Benoit Jacob et al., Dec 2017. Foundation. arXiv licence.</em> <code>jacob2017qat</code></li>
+<li><strong><a href="https://arxiv.org/abs/2209.05433">FP8 Formats for Deep Learning</a></strong>. Defines the two FP8 formats, E4M3 and E5M2. <em>Paulius Micikevicius et al., Sep 2022. Foundation. CC BY 4.0.</em> <code>micikevicius2022fp8</code></li>
+<li><strong><a href="https://arxiv.org/abs/2508.10925">gpt-oss-120b &amp; gpt-oss-20b Model Card</a></strong>. Cited for clamping SwiGLU activations (V4.1 §4.2.1), FP4 training (V4 §5.2.1) and attention sinks (V4 §2.3.3). <em>OpenAI, Aug 2025. Core. CC BY 4.0.</em> <code>openai2025gptoss</code></li>
+<li><strong><a href="https://arxiv.org/abs/2512.20856">NVIDIA Nemotron 3: Efficient and Open Intelligence</a></strong>. An open report on large models trained in NVFP4. Also useful for comparing data and reinforcement learning choices. <em>NVIDIA, Dec 2025. Core. CC BY 4.0.</em> <code>nvidia2025nemotron3</code></li>
+<li><strong><a href="https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf">OCP Microscaling Formats (MX) Specification, Version 1.0</a></strong>. The formal bit layouts of FP8, FP6 and FP4, and the block scales they share. For an appendix on number formats. <em>Bita Darvish Rouhani et al., Sep 2023. Core. Open specification licence (OWFa 1.0).</em> <code>ocp2023mx</code></li>
+</ul>
+<h3 id="vision">Vision</h3>
+<p>Start in the reports: V4.1 §2.1.1 (DeepSeek-ViT), §3.1.1 (training systems) and §4.2.2 (training stages).</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2010.11929">An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale</a></strong>. Treats an image as a sequence of patches. DeepSeek-ViT starts from this design (§2.1.1). <em>Alexey Dosovitskiy et al., Oct 2020. Foundation. arXiv licence.</em> <code>dosovitskiy2020vit</code></li>
+<li><strong><a href="https://arxiv.org/abs/2303.15343">Sigmoid Loss for Language Image Pre-Training</a></strong>. The contrastive loss used in the vision encoder's first training stage, on about 47 billion image-text pairs (§4.2.2). <em>Xiaohua Zhai et al., Mar 2023. Core. CC BY 4.0.</em> <code>zhai2023siglip</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2403.13298">Rotary Position Embedding for Vision Transformer</a></strong>. Extends rotary positions to two dimensions, which DeepSeek-ViT uses in place of fixed position embeddings. <em>Byeongho Heo et al., Mar 2024. Core. CC BY 4.0.</em> <code>heo2024ropevit</code></li>
+<li><strong><a href="https://arxiv.org/abs/2412.10302">DeepSeek-VL2: Mixture-of-Experts Vision-Language Models for Advanced Multimodal Understanding</a></strong>. DeepSeek's earlier vision model, which cut images into tiles. V4.1 processes varying resolutions directly instead. <em>Zhiyu Wu et al., Dec 2024. Core. CC BY 4.0.</em> <code>wu2024vl2</code></li>
+<li><strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp">DeepSeek-V4-Flash-Vision-Exp (model repository)</a></strong>. The first vision model in the V4 family, made by adding an image encoder to V4-Flash and continuing its training. Compare its <code>inference/vision.py</code> with V4.1's. <em>DeepSeek-AI, Aug 2026. Core. MIT.</em> <code>deepseek2026v4vision</code></li>
+<li><strong><a href="https://arxiv.org/abs/2408.04275">DistTrain: Addressing Model and Data Heterogeneity with Disaggregated Training for Multimodal Large Language Models</a></strong>. Trains the vision encoder and the language model as separate jobs. V4.1 cites it for the problem this solves (§3.1.1). <em>Zili Zhang et al., Aug 2024. Core. CC BY-SA 4.0.</em> <code>zhang2024disttrain</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2511.00279">LongCat-Flash-Omni Technical Report</a></strong>. Cited in §3.1.1 as a recent system that keeps the encoder separate during training. <em>Meituan LongCat Team, Oct 2025. Core. arXiv licence.</em> <code>longcat2025omni</code></li>
+<li><strong><a href="https://arxiv.org/abs/2510.18234">DeepSeek-OCR: Contexts Optical Compression</a></strong>. DeepSeek's study of how few visual tokens a page of text needs. <em>Haoran Wei et al., Oct 2025. Core. CC BY 4.0.</em> <code>wei2025ocr</code></li>
+<li><strong><a href="https://arxiv.org/abs/2601.20552">DeepSeek-OCR 2: Visual Causal Flow</a></strong>. The follow-up, with an encoder that reorders visual tokens by meaning. <em>Haoran Wei et al., Jan 2026. Core. CC BY 4.0.</em> <code>wei2026ocr2</code></li>
+</ul>
+<h3 id="pre-training-data">Pre-training data</h3>
+<p>Start in the reports: V4 §4.1 and V4.1 §4.1. DeepSeek describes its methods but not its sources or mix, so the papers here are comparable examples, not what DeepSeek used.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2406.17557">The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale</a></strong>. Documents how 96 Common Crawl snapshots became a 15-trillion-token dataset, and tests each filtering choice. <em>Guilherme Penedo et al., Jun 2024. Core. CC BY 4.0.</em> <code>penedo2024fineweb</code></li>
+<li><strong><a href="https://arxiv.org/abs/2512.13961">Olmo 3</a></strong>. Releases every stage, checkpoint and data point of a modern model. A public stand-in for steps DeepSeek doesn't disclose. <em>Team Olmo, Dec 2025. Core. CC BY 4.0.</em> <code>olmo2025olmo3</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2406.11794">DataComp-LM: In search of the next generation of training sets for language models</a></strong>. Controlled experiments on filtering, deduplication and mixing, starting from a 240-trillion-token pool. <em>Jeffrey Li et al., Jun 2024. Core. CC BY 4.0.</em> <code>li2024dclm</code></li>
+<li><strong><a href="https://arxiv.org/abs/2404.10830">Fewer Truncations Improve Language Modeling</a></strong>. Packs documents into training sequences with fewer cuts. V4 cites it, and V4.1 says it improved its own best-fit packing (§4.1). <em>Hantian Ding et al., Apr 2024. Core. arXiv licence.</em> <code>ding2024truncations</code></li>
+<li><strong><a href="https://arxiv.org/abs/2306.16527">OBELICS: An Open Web-Scale Filtered Dataset of Interleaved Image-Text Documents</a></strong>. Builds documents that mix images and text from web pages, the same kind of data V4.1 describes. <em>Hugo Laurençon et al., Jun 2023. Core. CC BY 4.0.</em> <code>laurencon2023obelics</code></li>
+<li><strong><a href="https://arxiv.org/abs/2504.05299">SmolVLM: Redefining small and efficient multimodal models</a></strong>. V4.1 uses this small model to score the quality of its image-text data (§4.1). <em>Andrés Marafioti et al., Apr 2025. Core. CC BY 4.0.</em> <code>marafioti2025smolvlm</code></li>
+<li><strong><a href="https://arxiv.org/abs/2510.17269">FineVision: Open Data Is All You Need</a></strong>. 24 million curated image-text samples from more than 200 sources. Comparable to V4.1's domain-specific image data. <em>Luis Wiedmann et al., Oct 2025. Core. CC BY 4.0.</em> <code>wiedmann2025finevision</code></li>
+<li><strong><a href="https://arxiv.org/abs/2402.19173">StarCoder 2 and The Stack v2: The Next Generation</a></strong>. How The Stack v2 gathers source code and handles its licences. V4.1 describes its code data only in outline. <em>Anton Lozhkov et al., Feb 2024. Core. CC BY-SA 4.0.</em> <code>lozhkov2024starcoder2</code></li>
+<li><strong><a href="https://arxiv.org/abs/2506.05209">The Common Pile v0.1: An 8TB Dataset of Public Domain and Openly Licensed Text</a></strong>. 8 TB of openly licensed text. For the discussion of what can legally go into a corpus. <em>Nikhil Kandpal et al., Jun 2025. Core. CC BY 4.0.</em> <code>kandpal2025commonpile</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2412.14689">How to Synthesize Text Data without Model Collapse?</a></strong> Tests what happens when synthetic text enters the mix. Cited in V4 §4.1. <em>Xuekai Zhu et al., Dec 2024. Core. arXiv licence.</em> <code>zhu2024synthetic</code></li>
+<li><strong><a href="https://arxiv.org/abs/2210.08402">LAION-5B: An open large-scale dataset for training next generation image-text models</a></strong>. The best-known public set of web images with alt text, comparable to V4.1's 47 billion pairs. <em>Christoph Schuhmann et al., Oct 2022. Core. CC BY 4.0.</em> <code>schuhmann2022laion</code></li>
+</ul>
+<h3 id="scaling-and-training-systems">Scaling and training systems</h3>
+<p>Start in the reports: V3 §3, V4 §3 and V4.1 §3.1. DeepSeek publishes many kernels but no training framework.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://huggingface.co/spaces/nanotron/ultrascale-playbook">The Ultra-Scale Playbook: Training LLMs on GPU Clusters</a></strong>. Explains every kind of parallelism the book needs, with measurements from more than 4,000 runs on up to 512 GPUs. <em>Nouamane Tazi et al., 2025. Foundation. Apache-2.0.</em> <code>tazi2025ultrascale</code></li>
+<li><strong><a href="https://arxiv.org/abs/2203.15556">Training Compute-Optimal Large Language Models</a></strong>. How to split a fixed compute budget between model size and training data. <em>Jordan Hoffmann et al., Mar 2022. Foundation. arXiv licence.</em> <code>hoffmann2022chinchilla</code></li>
+<li><strong><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">[Tracking and Reference] DeepSeek-V4.1-Flash support (pull request #7224)</a></strong>. The nearest thing to open training code for V4.1. It covers cache sharing, single-pass mHC, Engram, FP8, head-wise Muon and Sinkhorn balancing, with a benchmark recipe for 128 GB300 GPUs. Vision, DSpark and FP4 training are out of scope. <em>NVIDIA Megatron-LM contributors, Sep 2026. Core. Mixed; see repository.</em> <code>megatron2026v41</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2408.14158">Fire-Flyer AI-HPC: A Cost-Effective Software-Hardware Co-Design for Deep Learning</a></strong>. DeepSeek's account of building a 10,000-GPU cluster. Older hardware, but a detailed look at its network and storage. <em>Wei An et al., Aug 2024. Core. arXiv licence.</em> <code>an2024fireflyer</code></li>
+<li><strong><a href="https://github.com/NVIDIA/Megatron-LM/issues/4468">DeepSeek-V4 training support (issue #4468)</a></strong>. The tracker for training V4 in Megatron-LM. Compressed attention, mHC, hash routing and Muon work in its development branch. FP4 training and vision are still open. <em>NVIDIA Megatron-LM contributors, Apr 2026. Core. Mixed; see repository.</em> <code>megatron2026issue4468</code></li>
+<li><strong><a href="https://docs.nvidia.com/nemo/megatron-bridge/latest/models/deepseek/deepseek-v4.html">DeepSeek V4 (Megatron Bridge documentation)</a></strong>. Tested recipes for pre-training, fine-tuning and long-context runs of V4 on NVIDIA GB200 systems. <em>NVIDIA, 2026. Core. None stated.</em> <code>nvidia2026bridge</code></li>
+<li><strong><a href="https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V4.1-Flash">DeepSeek-V4.1-Flash (NeMo AutoModel documentation)</a></strong>. Fine-tuning recipes for V4.1's text layers and Engram tables. Useful for its list of limits: it doesn't reproduce the report's Engram optimiser, and million-token training isn't supported. <em>NVIDIA, 2026. Core. None stated; code Apache-2.0.</em> <code>nvidia2026automodel</code></li>
+<li><strong><a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a></strong>. Teaches how to estimate memory, compute and communication by hand. Useful for every rough calculation in the book. <em>Jacob Austin et al., Feb 2025. Foundation. None stated.</em> <code>austin2025scaling</code></li>
+<li><strong><a href="https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html">Introduction to NVIDIA DGX B200 Systems</a></strong>. NVIDIA's list of parts for a machine with eight B200s: processors, GPU memory, ordinary memory, SSDs and network cards. <em>NVIDIA, Oct 2026. Foundation. None stated.</em> <code>nvidia2026dgxb200</code></li>
+<li><strong><a href="https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook">The Smol Training Playbook: The Secrets to Building World-Class LLMs</a></strong>. The decisions, tests and mistakes behind training a model from start to finish. <em>Loubna Ben Allal et al., Oct 2025. Foundation. None stated.</em> <code>benallal2025smol</code></li>
+<li><strong><a href="https://arxiv.org/abs/2001.08361">Scaling Laws for Neural Language Models</a></strong>. The earlier scaling laws. Read it before Chinchilla to see what changed. <em>Jared Kaplan et al., Jan 2020. Foundation. arXiv licence.</em> <code>kaplan2020scaling</code></li>
+<li><strong><a href="https://arxiv.org/abs/1812.06162">An Empirical Model of Large-Batch Training</a></strong>. Explains when a bigger batch stops paying off. Background for V4.1's batch of 100.6 million tokens. <em>Sam McCandlish et al., Dec 2018. Foundation. arXiv licence.</em> <code>mccandlish2018largebatch</code></li>
+<li><strong><a href="https://arxiv.org/abs/1909.08053">Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism</a></strong>. Splits each layer across GPUs (tensor parallelism). <em>Mohammad Shoeybi et al., Sep 2019. Foundation. arXiv licence.</em> <code>shoeybi2019megatron</code></li>
+<li><strong><a href="https://arxiv.org/abs/2104.04473">Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM</a></strong>. Adds pipeline parallelism and shows how to combine the methods. <em>Deepak Narayanan et al., Apr 2021. Foundation. arXiv licence.</em> <code>narayanan2021megatron</code></li>
+<li><strong><a href="https://arxiv.org/abs/1910.02054">ZeRO: Memory Optimizations Toward Training Trillion Parameter Models</a></strong>. Splits optimiser state across GPUs to save memory. Cited in V4 §3.4.1 for running Muon at scale. <em>Samyam Rajbhandari et al., Oct 2019. Foundation. arXiv licence.</em> <code>rajbhandari2019zero</code></li>
+<li><strong><a href="https://arxiv.org/abs/2502.19811">Comet: Fine-grained Computation-communication Overlapping for Mixture-of-Experts</a></strong>. Overlaps expert communication with computation in small slices. Cited in V4 §3.1, which takes the same approach. <em>Shulai Zhang et al., Feb 2025. Core. CC BY-SA 4.0.</em> <code>zhang2025comet</code></li>
+<li><strong><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/76fb92288bf90360c527efb0d1c2aba6-Abstract-Conference.html">TileLang: Bridge Programmability and Performance in Modern Neural Kernels</a></strong>. The language DeepSeek uses to write GPU kernels quickly (V4 §3.2). <em>Lei Wang et al., 2026. Core. None stated.</em> <code>wang2026tilelang</code></li>
+<li><strong><a href="https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/">Defeating Nondeterminism in LLM Inference</a></strong>. Why the same prompt can give different answers, and how to write kernels that avoid it. V4 §3.3 covers DeepSeek's version. <em>Horace He and Thinking Machines Lab, Sep 2025. Core. None stated.</em> <code>he2025nondeterminism</code></li>
+<li><strong><a href="https://arxiv.org/abs/2407.21783">The Llama 3 Herd of Models</a></strong>. A long, open report on training a 405-billion-parameter model. Useful where DeepSeek is silent, for example on hardware failures. <em>Aaron Grattafiori et al., Jul 2024. Core. arXiv licence.</em> <code>grattafiori2024llama3</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/DeepGEMM">DeepGEMM: clean and efficient BLAS kernel library on GPU</a></strong>. Matrix multiplication in FP8 and FP4, plus the fused Mega-MoE and Mega-mHC kernels named in V4.1 §3.2. <em>Chenggang Zhao et al., Feb 2025. Core. MIT.</em> <code>deepseek2025deepgemm</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/TileKernels">TileKernels</a></strong>. TileLang kernels for expert routing, Engram, quantisation and mHC. Named in V4.1 §3.2. <em>Xiangwen Wang et al., Apr 2026. Core. MIT.</em> <code>deepseek2026tilekernels</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/DeepSelect">DeepSelect: High-Performance TopK Kernels for DeepSeek Sparse Attention and Sampling</a></strong>. Fast top-k selection for sparse attention, with a written explanation of the algorithm. Named in V4.1 §3.2. <em>Yi Qian et al., Sep 2026. Core. MIT.</em> <code>deepseek2026deepselect</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/FlashMLA">FlashMLA: Efficient Multi-head Latent Attention Kernels</a></strong>. The attention kernels that run V4.1. Support for V3, V3.2 and V4 was removed on 30 September 2026, so use an older version to study those. <em>Jiashi Li et al., Feb 2025. Core. MIT.</em> <code>deepseek2025flashmla</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/3FS">Fire-Flyer File System (3FS)</a></strong>. DeepSeek's distributed file system. It holds the stored KV cache in production and is used by the sandbox platform (V4 §5.2.5). <em>DeepSeek-AI, Feb 2025. Core. MIT.</em> <code>deepseek2025threefs</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://github.com/deepseek-ai/DualPipe">DualPipe</a></strong>. The pipeline schedule from V3, with diagrams that explain it well. <em>DeepSeek-AI, Feb 2025. Core. MIT.</em> <code>deepseek2025dualpipe</code></li>
+</ul>
+<h3 id="post-training">Post-training</h3>
+<p>Start in the reports: V4 §5 and V4.1 §5. By its own account V4.1 adds no new algorithm here: supervised fine-tuning, then reinforcement learning, then on-policy distillation.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2402.03300">DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models</a></strong>. Introduces GRPO, the reinforcement learning algorithm used for R1, V4 and V4.1. <em>Zhihong Shao et al., Feb 2024. Core. arXiv licence.</em> <code>shao2024grpo</code></li>
+<li><strong><a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</a></strong>. Shows reasoning emerging from reinforcement learning on a base model. The <a href="https://doi.org/10.1038/s41586-025-09422-z">version in <em>Nature</em></a> is CC BY 4.0, so its figures can be reused with credit. <em>DeepSeek-AI, Jan 2025. Core. arXiv licence.</em> <code>deepseek2025r1</code></li>
+<li><strong><a href="https://thinkingmachines.ai/blog/on-policy-distillation">On-Policy Distillation</a></strong>. A clear introduction to on-policy distillation, where the student writes and the teacher grades every token. It is the last stage of V4.1's post-training (§5.2.4). <em>Kevin Lu and Thinking Machines Lab, Oct 2025. Core. None stated.</em> <code>lu2025opd</code></li>
+<li><strong><a href="https://rlhfbook.com/">Reinforcement Learning from Human Feedback</a></strong>. Textbook on instruction tuning, reward models, policy gradients, reasoning and distillation. <em>Nathan Lambert, Jul 2026. Foundation. CC BY-NC-SA 4.0 (chapters), MIT (code).</em> <code>lambert2026rlhf</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2602.15763">GLM-5: from Vibe Coding to Agentic Engineering</a></strong>. The open report closest to V4.1's approach: DeepSeek's sparse attention, asynchronous agent training and head-wise Muon. <em>GLM-5-Team, Feb 2026. Core. CC BY 4.0.</em> <code>zeng2026glm5</code></li>
+<li><strong><a href="https://arxiv.org/abs/2609.22978">DeepSeek Elastic Compute (DSec): A Sandbox Infrastructure for Effective Agentic Training at Scale</a></strong>. The platform that runs agents in isolated environments during training (V4.1 §5.1.3). <em>Jialiang Huang et al., Sep 2026. Core. arXiv licence.</em> <code>huang2026dsec</code></li>
+<li><strong><a href="https://arxiv.org/abs/2306.08543">MiniLLM: On-Policy Distillation of Large Language Models</a></strong>. Cited by both reports for on-policy distillation. Explains the choice of loss, reverse KL divergence. <em>Yuxian Gu et al., Jun 2023. Core. arXiv licence.</em> <code>gu2023minillm</code></li>
+<li><strong><a href="https://arxiv.org/abs/2504.02495">Inference-Time Scaling for Generalist Reward Modeling</a></strong>. Reward models that reason before they score. Background for the Generative Reward Model in V4 §5.1.1. <em>Zijun Liu et al., Apr 2025. Core. CC BY-SA 4.0.</em> <code>liu2025grm</code></li>
+<li><strong><a href="https://arxiv.org/abs/2503.14476">DAPO: An Open-Source LLM Reinforcement Learning System at Scale</a></strong>. An open reinforcement learning recipe that publishes its settings. Use it where DeepSeek gives formulas without values. <em>Qiying Yu et al., Mar 2025. Core. arXiv licence.</em> <code>yu2025dapo</code></li>
+<li><strong><a href="https://arxiv.org/abs/2505.24298">AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning</a></strong>. Fully asynchronous training: what it gains, and how to handle samples written by an older version of the model. Background for V4.1 §5.2. <em>Wei Fu et al., May 2025. Core. CC BY-NC-ND 4.0.</em> <code>fu2025areal</code></li>
+<li><strong><a href="https://arxiv.org/abs/2512.01374">Stabilizing Reinforcement Learning with LLMs: Formulation and Practices</a></strong>. Explains why sampling and training must agree, including on which experts are chosen. <em>Chujie Zheng et al., Dec 2025. Core. arXiv licence.</em> <code>zheng2025stabilizing</code></li>
+<li><strong><a href="https://arxiv.org/abs/2203.02155">Training language models to follow instructions with human feedback</a></strong>. The sequence of fine-tuning, reward model and reinforcement learning that later recipes vary. <em>Long Ouyang et al., Mar 2022. Foundation. arXiv licence.</em> <code>ouyang2022instructgpt</code></li>
+<li><strong><a href="https://arxiv.org/abs/1707.06347">Proximal Policy Optimization Algorithms</a></strong>. The algorithm that GRPO simplifies. <em>John Schulman et al., Jul 2017. Foundation. arXiv licence.</em> <code>schulman2017ppo</code></li>
+<li><strong><a href="https://miles.radixark.com/docs/models/deepseek/deepseek-v4-1-flash">DeepSeek-V4.1 Flash (Miles documentation)</a></strong>. A working open setup for reinforcement learning on V4.1-Flash. It freezes Engram and drops DSpark and vision, so it isn't DeepSeek's recipe. <em>RadixArk, Dec 2026. Core. Apache-2.0 (code).</em> <code>radixark2026miles</code></li>
+<li><strong><a href="https://arxiv.org/abs/2607.20145">SLAI T-Rex: Full-Parameter Post-training of the DeepSeek-V4 Family on Ascend SuperPOD</a></strong>. An outside team post-trains the V4 family on Ascend hardware and reports its efficiency. Relevant because V4.1 was trained partly on Ascend. <em>Dongfang Li et al., Jul 2026. Core. arXiv licence.</em> <code>li2026trex</code></li>
+<li><strong><a href="https://vllm.ai/blog/2026-11-06-zero-mismatch-async-rl">Zero Mismatch, Simple Async RL: REINFORCE Zero, DeepSeek-V4.1 and Kimi K3.1</a></strong>. Makes sampling and training compute the same numbers, with V4.1 as one of its test cases. <em>Ao Shen et al., Nov 2026. Core. None stated.</em> <code>shen2026zeromismatch</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2602.02276">Kimi K2.5: Visual Agentic Intelligence</a></strong>. Cited for asynchronous sampling (V4.1 §5.2) and for keeping the vision encoder separate (§3.1.1). <em>Kimi Team, Feb 2026. Core. CC BY-NC-ND 4.0.</em> <code>kimi2026k25</code></li>
+<li><strong><a href="https://arxiv.org/abs/2607.24653">Kimi K3: Open Frontier Intelligence</a></strong>. A 2.8-trillion-parameter model from the same year. Cited for head-wise Muon (V4.1 §2.5). <em>Kimi Team, Jul 2026. Core. CC BY-NC-ND 4.0.</em> <code>kimi2026k3</code></li>
+</ul>
+<h3 id="inference">Inference</h3>
+<p>Start in the reports: V4 §3.5, V4.1 §2.4.3 (DSpark) and §3.2 (stored cache and bounded replay). Serving has two stages: prefill reads the prompt, and decode writes the answer.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2607.05147">DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation</a></strong>. V4.1's speculative decoder: a small drafter proposes five tokens at once, and a scheduler decides how many to check, depending on load. <em>Xin Cheng et al., Jul 2026. Core. CC BY 4.0.</em> <code>cheng2026dspark</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer: High-performance, large-scale inference framework for DeepSeek models</a></strong>. The official inference framework. It leaves out the KV cache store, the split prefill and decode service, and the balancing of requests between GPUs. It does balance the experts. <em>DeepSeek-AI, Oct 2026. Core. Apache-2.0.</em> <code>deepseek2026deepinfer</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></strong>. How DeepSeek runs V4.1 in production: group sizes for prefill and decode, where Engram lives, and why cached prompts are kept for more than 72 hours. <em>DeepSeek-AI, 2026. Core. Apache-2.0.</em> <code>deepseek2026deployqa</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">SGLang and Miles Add Day-0 Support for DeepSeek-V4.1</a></strong>. A detailed outside explanation of cache sharing, sparse retrieval, Engram placement and bounded replay. <em>SGLang and Miles Teams, Sep 2026. Core. None stated.</em> <code>lmsys2026v41</code></li>
+<li><strong><a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">DeepSeek-V4.1-Flash on vLLM: 5x Agentic Throughput Since Day 0</a></strong>. A second outside view, covering CSA2, the FP4 cache and bounded replay. <em>Inferact and the vLLM Team, Oct 2026. Core. None stated.</em> <code>vllm2026v41</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview</a></strong>. DeepSeek's overview of how it served V3 and R1. The V4.1 deployment Q&amp;A builds on it. <em>DeepSeek-AI, Mar 2025. Core. CC0 1.0.</em> <code>deepseek2025infra</code></li>
+<li><strong><a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms</a></strong>. Code for training and testing draft models. One of the few places where DeepSeek publishes training code. <em>DeepSeek-AI, Jun 2026. Core. MIT.</em> <code>deepseek2026deepspec</code></li>
+<li><strong><a href="https://arxiv.org/abs/2211.17192">Fast Inference from Transformers via Speculative Decoding</a></strong>. The basic method: a small model drafts, the large model checks, and the results keep the same distribution. <em>Yaniv Leviathan et al., Nov 2022. Foundation. CC BY 4.0.</em> <code>leviathan2022speculative</code></li>
+<li><strong><a href="https://arxiv.org/abs/2404.19737">Better &amp; Faster Large Language Models via Multi-token Prediction</a></strong>. Multi-token prediction, used in V3 and V4. V4.1 replaces it with DSpark. <em>Fabian Gloeckle et al., Apr 2024. Core. CC BY 4.0.</em> <code>gloeckle2024mtp</code></li>
+<li><strong><a href="https://arxiv.org/abs/2602.06036">DFlash: Block Diffusion for Flash Speculative Decoding</a></strong>. A parallel drafter. The DSpark paper describes its own drafter as a minor change to this one. <em>Jian Chen et al., Feb 2026. Core. CC BY 4.0.</em> <code>chen2026dflash</code></li>
+<li><strong><a href="https://arxiv.org/abs/2309.06180">Efficient Memory Management for Large Language Model Serving with PagedAttention</a></strong>. Manages cache memory in pages, the design behind vLLM. <em>Woosuk Kwon et al., Sep 2023. Foundation. CC BY 4.0.</em> <code>kwon2023paged</code></li>
+<li><strong><a href="https://arxiv.org/abs/2401.09670">DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving</a></strong>. Explains why prefill and decode run on separate machines. <em>Yinmin Zhong et al., Jan 2024. Foundation. CC BY-SA 4.0.</em> <code>zhong2024distserve</code></li>
+<li><strong><a href="https://arxiv.org/abs/2407.00079">Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</a></strong>. A production service built around stored KV caches, for comparison with V4.1 §3.2.1. <em>Ruoyu Qin et al., Jun 2024. Core. arXiv licence.</em> <code>qin2024mooncake</code></li>
+<li><strong><a href="https://arxiv.org/abs/2602.21548">DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference</a></strong>. Loads stored caches through both prefill and decode machines to avoid a storage bottleneck. <em>Yongtong Wu et al., Feb 2026. Core. arXiv licence.</em> <code>wu2026dualpath</code></li>
+<li><strong><a href="https://www.baseten.co/inference-engineering/">Inference Engineering</a></strong>. Introduction to serving models: hardware, software and optimisation techniques. <em>Philip Kiely, 2026. Foundation. None stated.</em> <code>kiely2026inference</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2302.01318">Accelerating Large Language Model Decoding with Speculative Sampling</a></strong>. The same idea as Leviathan et al., developed separately. Read one of the two. <em>Charlie Chen et al., Feb 2023. Foundation. CC BY 4.0.</em> <code>chen2023speculative</code></li>
+<li><strong><a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">Serving DeepSeek-V4.1-Flash at Scale: vLLM Matches DeepInfer and Scales to GB300 NVL72</a></strong>. Compares vLLM with DeepInfer when prefill and decode run separately on large systems. <em>Inferact and the vLLM Team, Oct 2026. Core. None stated.</em> <code>vllm2026pd</code></li>
+</ul>
+<h3 id="foundations">Foundations</h3>
+<p>Readers who already know machine learning can skip this section.</p>
+<p><strong>Must read</strong></p>
+<ul>
+<li><strong><a href="https://www.manning.com/books/build-a-large-language-model-from-scratch">Build a Large Language Model (From Scratch)</a></strong>. Builds a small GPT model step by step. Suits readers who can program but are new to machine learning. <em>Sebastian Raschka, Sep 2024. Foundation. Commercial book; code Apache-2.0.</em> <code>raschka2024llm</code></li>
+<li><strong><a href="https://cs336.stanford.edu">CS336: Language Modeling from Scratch (Spring 2026)</a></strong>. A full course with assignments on basics, systems, scaling, data, and alignment with reasoning RL. Close to this book's own path. <em>Tatsunori Hashimoto and Percy Liang, 2026. Foundation. None stated.</em> <code>hashimoto2026cs336</code></li>
+<li><strong><a href="https://web.stanford.edu/~jurafsky/slp3/">Speech and Language Processing (3rd edition draft)</a></strong>. Free textbook. Chapters 2 and 5 to 8 cover tokens, embeddings, neural networks, Transformers and post-training. <em>Dan Jurafsky and James H. Martin, Aug 2026. Foundation. None stated.</em> <code>jurafsky2026slp3</code></li>
+<li><strong><a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a></strong>. The Transformer, the architecture everything else here modifies. <em>Ashish Vaswani et al., Jun 2017. Foundation. arXiv licence.</em> <code>vaswani2017attention</code></li>
+</ul>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2104.09864">RoFormer: Enhanced Transformer with Rotary Position Embedding</a></strong>. Rotary position embedding. V4 applies it to only part of each attention head (§2.3.3). <em>Jianlin Su et al., Apr 2021. Foundation. CC BY-NC-ND 4.0.</em> <code>su2021rope</code></li>
+<li><strong><a href="https://arxiv.org/abs/1910.07467">Root Mean Square Layer Normalization</a></strong>. The normalisation layer used in V4.1's language model and vision encoder. <em>Biao Zhang and Rico Sennrich, Oct 2019. Foundation. arXiv licence.</em> <code>zhang2019rmsnorm</code></li>
+<li><strong><a href="https://arxiv.org/abs/2002.05202">GLU Variants Improve Transformer</a></strong>. The gated activations that include SwiGLU, used in V4.1's experts and vision encoder. <em>Noam Shazeer, Feb 2020. Foundation. arXiv licence.</em> <code>shazeer2020glu</code></li>
+<li><strong><a href="https://arxiv.org/abs/1508.07909">Neural Machine Translation of Rare Words with Subword Units</a></strong>. Byte-pair encoding, the method behind DeepSeek's tokeniser and most others. <em>Rico Sennrich et al., Aug 2015. Foundation. CC BY 4.0.</em> <code>sennrich2015bpe</code></li>
+<li><strong><a href="https://karpathy.ai/zero-to-hero.html">Neural Networks: Zero to Hero</a></strong>. Video course that builds neural networks and a small GPT from nothing. <em>Andrej Karpathy, 2022. Foundation. None stated; code MIT.</em> <code>karpathy2022zero</code></li>
+<li><strong><a href="https://udlbook.github.io/udlbook/">Understanding Deep Learning</a></strong>. Free textbook on deep learning fundamentals with clear figures. <em>Simon J. D. Prince, 2023. Foundation. CC BY-NC-ND 4.0.</em> <code>prince2023udl</code></li>
+<li><strong><a href="https://www.manning.com/books/build-a-reasoning-model-from-scratch">Build a Reasoning Model (From Scratch)</a></strong>. Covers inference-time scaling, reinforcement learning with GRPO, and distillation, with code. <em>Sebastian Raschka, Jun 2026. Foundation. Commercial book; code Apache-2.0.</em> <code>raschka2026reasoning</code></li>
+<li><strong><a href="https://www.manning.com/books/build-a-deepseek-model-from-scratch">Build a DeepSeek Model (From Scratch)</a></strong>. The nearest existing book. It covers MLA, experts, multi-token prediction, FP8, GRPO and distillation, but not what is new in V4 and V4.1. <em>Raj Abhijit Dandekar et al., Nov 2026. Core. Commercial book.</em> <code>dandekar2026deepseek</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://mml-book.github.io">Mathematics for Machine Learning</a></strong>. Free textbook for readers who need the linear algebra, calculus and probability first. <em>Marc Peter Deisenroth et al., Apr 2020. Foundation. Commercial book; free PDF.</em> <code>deisenroth2020mml</code></li>
+<li><strong><a href="https://www.gutenberg.org/ebooks/11">Alice's Adventures in Wonderland</a></strong>. A text in the public domain. Chapter 3 counts its tokens to build the simplest possible language model. Chapter 4 watches attention heads read it, and chapter 1 uses its length as a measure. <em>Lewis Carroll, 1865. Foundation. Public domain in the USA.</em> <code>carroll1865alice</code></li>
+</ul>
+<h3 id="independent-analysis-and-chinese-language-sources">Independent analysis and Chinese-language sources</h3>
+<p>Use these to cross-check, not as the only evidence for a claim.</p>
+<p><strong>Supporting</strong></p>
+<ul>
+<li><strong><a href="https://epoch.ai/models/deepseek-v4-1-flash">DeepSeek V4.1 Flash (model database entry)</a></strong>. Estimates training compute at 4.3×10²⁴ FLOP and lists the hardware as unknown. The estimate agrees with a <a href="#training-steps-and-compute">hand calculation</a>. <em>Epoch AI, 2026. Core. None stated.</em> <code>epoch2026v41</code></li>
+<li><strong><a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">DeepSeek V4.1 Flash 1214: Intelligence, Performance and Price Analysis</a></strong>. Artificial Analysis's own index of nine tests, v5.1. At maximum effort, 1214 scores 38 and takes 16.4 minutes per task. <a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017">October's 1017</a> scores 31 and takes 11.8. Read on 21 December. <em>Artificial Analysis, Dec 2026. Core. None stated.</em> <code>artificialanalysis2026v41flash1214</code></li>
+<li><strong><a href="https://github.com/phuryn/bug-hunt-bench">Bug Hunt Bench: 105 real bugs in two production repos, graded blind</a></strong>. A coding test by one person, who publishes every run. At maximum effort, 1214 found 49.0 of 105 planted bugs on average (three runs), and 1017 found 42.7 (seven runs), both in DeepSeek Harness. The two programs with the bugs aren't public. Commit <code>24a4f04a6e08d4220d90500e23fb2738ad7870dd</code>. <em>Paweł Huryn, Dec 2026. Core. MIT.</em> <code>huryn2026bughunt</code></li>
+<li><strong><a href="https://livebench.ai/">LiveBench 2.0</a></strong>. A weighted average of seven kinds of tasks, with one run for each kind. In the release of 16 December, 1214 scores 70.2 and 1017 scores 67.6. <em>LiveBench, Dec 2026. Core. None stated.</em> <code>livebench2026v41flash1214</code></li>
+<li><strong><a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">DeepSeek V4.1 Flash 1214 Benchmarks and Cost</a></strong>. Vals AI's own index gives 1214 61.46% ± 1.30, and <a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1017">1017</a> 59.70% ± 1.11. It also ran <a href="https://www.vals.ai/benchmarks/terminal-bench-4-1">Terminal-Bench 4.1</a>, where its scores are far below DeepSeek's own. <em>Vals AI, Dec 2026. Core. CC BY 4.0.</em> <code>valsai2026v41flash1214</code></li>
+<li><strong><a href="https://arcprize.org/results/deepseek-v4-1-flash-1214">DeepSeek V4.1 Flash 1214: ARC-AGI Results</a></strong>. Puzzles that are kept partly secret. At maximum effort, 1214 scores 95.5% on ARC-AGI-1 and 80.8% on ARC-AGI-2. On ARC-AGI-3 it scores 16.1% with an adapter for DeepSeek, and 1.2% with the standard program. <a href="https://arcprize.org/results/deepseek-v4-1-flash-1017">1017</a> has a page too. <em>ARC Prize, Dec 2026. Core. None stated.</em> <code>arcprize2026v41flash1214</code></li>
+<li><strong><a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare">MathArena: DeepSeek-V4.1-Flash-1214 Results</a></strong>. Maths problems made from each month's new research papers, so that no model can have seen them. 1214 scores 50.70% ± 7.89 on ArXivMath, in Claude Code. <a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1017_dsh">1017</a> scores 35.34% ± 6.19, in DeepSeek Harness. <em>MathArena, Dec 2026. Core. None stated.</em> <code>matharena2026v41flash1214</code></li>
+<li><strong><a href="https://github.com/datacurve-ai/deep-swe">DeepSWE</a></strong>. The benchmark behind DeepSeek's main coding score: 113 tasks from real open-source projects, with known solutions and automatic checks. <em>Datacurve, 2026. Core. Apache-2.0.</em> <code>datacurve2026deepswe</code></li>
+<li><strong><a href="https://www.tbench.ai/news/terminal-bench-2-1">Terminal-Bench 2.1</a></strong>. The announcement of a test with 89 tasks, solved by typing commands. It repairs 28 tasks of version 2.0, and shows how faults in a test move the scores. <em>Terminal-Bench Team, May 2026. Core. None stated.</em> <code>tbench2026tb21</code></li>
+<li><strong><a href="https://matharena.ai/apex/">MathArena Apex: Unconquered Final-Answer Problems</a></strong>. The 12 very hard maths problems on which V4.1 gains the most from more effort. <em>Jasper Dekoninck et al., Aug 2025. Core. None stated.</em> <code>dekoninck2025apex</code></li>
+<li><strong><a href="https://sebastianraschka.com/llm-architecture-gallery/models/deepseek-v4-1-flash/">DeepSeek V4.1 Flash (LLM Architecture Gallery)</a></strong>. An independent summary of the architecture, for checking the book's own diagrams. <em>Sebastian Raschka, 2026. Core. None stated.</em> <code>raschka2026gallery</code></li>
+</ul>
+<p><strong>Optional</strong></p>
+<ul>
+<li><strong><a href="https://kexue.fm/archives/10091">From MHA, MQA, GQA to MLA: the tug-of-war between cache and performance</a></strong>. Walks from standard attention to MLA one step at a time, a good teaching order. <a href="https://rohin-garg.github.io/kexue-en/translations/translation_10091.html">Machine translation</a>. In Chinese. <em>Jianlin Su, May 2024. Core. None stated.</em> <strong>To check:</strong> Read in machine translation only; the original site blocks automated visits. <code>su2024mla</code></li>
+<li><strong><a href="https://kexue.fm/archives/10592">An appreciation of the Muon optimizer: from vectors to matrices</a></strong>. Explains Muon through matrix norms and shows where the Newton-Schulz step comes from. <a href="https://rohin-garg.github.io/kexue-en/translations/translation_10592.html">Machine translation</a>. In Chinese. <em>Jianlin Su, Dec 2024. Core. None stated.</em> <strong>To check:</strong> Read in machine translation only; the original site blocks automated visits. <code>su2024muon</code></li>
+<li><strong><a href="https://kexue.fm/archives/10757">MoE tour, part 3: a different approach to allocation</a></strong>. Derives DeepSeek's loss-free expert balancing, a step the original paper skips. <a href="https://rohin-garg.github.io/kexue-en/translations/translation_10757.html">Machine translation</a>. In Chinese. <em>Jianlin Su, Mar 2025. Core. None stated.</em> <strong>To check:</strong> Read in machine translation only; the original site blocks automated visits. <code>su2025moe</code></li>
+<li><strong><a href="https://zhuanlan.zhihu.com/p/2095560295930508953">DeepSeek V4.1 Flash inference system (Zhihu post)</a></strong>. DeepSeek's own description of the V4.1 inference system, linked from its deployment Q&amp;A. In Chinese. <em>DeepSeek-AI, 2026. Core. None stated.</em> <strong>To check:</strong> The site blocks automated visits, so this page hasn't been opened. The title is a description, not the real one. <code>deepseek2026zhihu</code></li>
+<li><strong><a href="https://zhuanlan.zhihu.com/p/2081390789737957346">DeepSeek V4.1 Flash report, taken apart and tested: cutting the KV cache by three quarters, and three problems left open</a></strong>. A critical reading, judging by its title. In Chinese. <em>Zhihu author, name to check, 2026. Core. None stated.</em> <strong>To check:</strong> The site blocks automated visits, so this page hasn't been opened. The title comes from a search result. <code>zhihu2026teardown</code></li>
+<li><strong><a href="https://zhuanlan.zhihu.com/p/2081473793592128921">Reading the DeepSeek-V4.1-Flash report: architecture, training, post-training RL and infrastructure</a></strong>. A section-by-section explanation, judging by its title. In Chinese. <em>Zhihu author, name to check, 2026. Core. None stated.</em> <strong>To check:</strong> The site blocks automated visits, so this page hasn't been opened. The title comes from a search result. <code>zhihu2026reading</code></li>
+</ul>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="where-to-look-for-new-sources">
+<h2 id="where-to-look-for-new-sources">Where to look for new sources</h2>
+<p>1214 came out on 14 December 2026, so more will appear.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Where</th>
+<th scope="col">What to look for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Where">DeepSeek's <a href="https://api-docs.deepseek.com/updates/">changelog</a></td>
+<td data-label="What to look for">New releases, and any detail on how 1214 was trained</td>
+</tr>
+<tr>
+<td data-label="Where">DeepSeek on <a href="https://huggingface.co/deepseek-ai">Hugging Face</a></td>
+<td data-label="What to look for">Model cards, code and, if released, base weights for V4.1</td>
+</tr>
+<tr>
+<td data-label="Where">DeepSeek on <a href="https://github.com/deepseek-ai">GitHub</a></td>
+<td data-label="What to look for">Kernels, inference code and tools</td>
+</tr>
+<tr>
+<td data-label="Where"><a href="https://arxiv.org/search/?query=DeepSeek-AI&amp;searchtype=author">arXiv, DeepSeek-AI as author</a></td>
+<td data-label="What to look for">A revised V4.1 report, or papers on single parts of the model</td>
+</tr>
+<tr>
+<td data-label="Where"><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM's V4.1 branch</a></td>
+<td data-label="What to look for">Progress on open training code</td>
+</tr>
+<tr>
+<td data-label="Where"><a href="https://vllm.ai/blog">vLLM</a> and <a href="https://www.lmsys.org/blog/">LMSYS</a> blogs</td>
+<td data-label="What to look for">Engineering explanations with measurements</td>
+</tr>
+<tr>
+<td data-label="Where"><a href="https://epoch.ai/models">Epoch AI</a></td>
+<td data-label="What to look for">Independent compute estimates and test results</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="known-gaps">
+<h2 id="known-gaps">Known gaps</h2>
+<p>None of this is public. In the book, mark anything that fills a gap as an estimate or a comparison. <a href="appendix-e.html">Appendix E</a> goes through the gaps in more detail.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Not public</th>
+<th scope="col">What is known</th>
+<th scope="col">What to use instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Not public">How 1214 was trained</td>
+<td data-label="What is known">The model card, changelog and announcement give results only. The <a href="https://api-docs.deepseek.com/news/news261017/">October announcement</a> mentions reinforcement learning that uses the model's own feedback. The weights show that December's training went on from October's (<a href="ch30.html#how-far-the-weights-moved">chapter 30</a>).</td>
+<td data-label="What to use instead">§5 of the <a href="https://arxiv.org/abs/2609.19969">V4.1 report</a> as the base</td>
+</tr>
+<tr>
+<td data-label="Not public">Data sources and mix</td>
+<td data-label="What is known">45 trillion tokens, with 7 text-only tokens for each multimodal one. Common Crawl is the only source named (V4.1 §4.1).</td>
+<td data-label="What to use instead"><a href="https://arxiv.org/abs/2406.17557">FineWeb</a> and <a href="https://arxiv.org/abs/2512.13961">Olmo 3</a> as public examples</td>
+</tr>
+<tr>
+<td data-label="Not public">How the vision encoder was trained</td>
+<td data-label="What is known">Its two stages before the main run, with their data in round numbers and their picture sizes (V4.1 §4.2.2), and when it's unfrozen (§2.5). Not the text side of the first stage, the 4-billion-parameter language model of the second, the encoder's optimiser or its learning rates. The report doesn't mention <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp">V4-Flash-Vision-Exp</a>, which has the same encoder design.</td>
+<td data-label="What to use instead"><a href="https://arxiv.org/abs/2303.15343">SigLIP</a>, which publishes the settings of its own training</td>
+</tr>
+<tr>
+<td data-label="Not public">Tasks used to train agents</td>
+<td data-label="What is known">The approach, not the tasks (V4.1 §5.1.1)</td>
+<td data-label="What to use instead"><a href="https://arxiv.org/abs/2602.15763">GLM-5</a>, as a comparable report</td>
+</tr>
+<tr>
+<td data-label="Not public">Reinforcement learning settings</td>
+<td data-label="What is known">Mostly formulas without values (V4.1 §5 and Appendix C)</td>
+<td data-label="What to use instead"><a href="https://arxiv.org/abs/2503.14476">DAPO</a>, which publishes its settings</td>
+</tr>
+<tr>
+<td data-label="Not public">Amount of hardware, time and cost</td>
+<td data-label="What is known">One sentence in the <a href="https://api-docs.deepseek.com/updates/">changelog</a> names NVIDIA and Ascend 950DT.</td>
+<td data-label="What to use instead"><a href="https://epoch.ai/models/deepseek-v4-1-flash">Epoch AI's estimate</a> for compute, and <a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a> for an older model's GPU hours</td>
+</tr>
+<tr>
+<td data-label="Not public">Training software</td>
+<td data-label="What is known">Kernels and inference code are public. The only recent training code is for draft models (<a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a>).</td>
+<td data-label="What to use instead"><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM's V4.1 branch</a> for text, without FP4 training, vision or DSpark</td>
+</tr>
+<tr>
+<td data-label="Not public">V4.1 base weights</td>
+<td data-label="What is known">None listed on Hugging Face</td>
+<td data-label="What to use instead"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base">V4-Flash-Base</a></td>
+</tr>
+<tr>
+<td data-label="Not public">Reasons for some settings</td>
+<td data-label="What is known"><code>inference/model.py</code> and <code>inference/engram.py</code> show what these settings do, but DeepSeek doesn't say why it chose their values: <code>routed_scaling_factor</code> (1.5), <code>dspark_n_routed_experts</code> (128), <code>dspark_num_experts_per_tok</code> (3), <code>weight_block_size</code> (32×32, where V4 used 128×128), <code>hc_mult</code> (4), <code>engram_vocab_size</code> (16,000,000) and <code>engram_max_ngram_size</code> (4). A comment in <code>inference/model.py</code> explains why <code>compress_rope_theta</code> exists, but not why it's 160,000. The V4.1 report also doesn't mention that the code drops V4's normalisation of each head's query (V4 §2.3.3), or that <code>rms_norm_eps</code> fell from V4's 10⁻⁶ to 10⁻²⁰. Engram's gate takes a signed square root that the Engram paper's formula leaves out, and no reason is given.</td>
+<td data-label="What to use instead">Describe what the code does and say the reason isn't public</td>
+</tr>
+<tr>
+<td data-label="Not public">Cost of bounded replay</td>
+<td data-label="What is known">DeepSeek calls the loss in quality negligible but gives no figures (V4.1 §3.2.2).</td>
+<td data-label="What to use instead">The tests in <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a> and <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a>, which found no meaningful difference</td>
+</tr>
+<tr>
+<td data-label="Not public">Parts of the serving system</td>
+<td data-label="What is known"><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a> leaves out the KV cache store, the split between reading and writing, and the balancing of requests between GPUs.</td>
+<td data-label="What to use instead">The <a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a>, which describes how DeepSeek runs them</td>
+</tr>
+</tbody>
+</table></div>
+<p>Outside tests of 1214 are no longer a gap. By 21 December 2026, six testers had measured both 1214 and 1017: <a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">Artificial Analysis</a>, <a href="https://github.com/phuryn/bug-hunt-bench">Bug Hunt Bench</a>, <a href="https://livebench.ai/">LiveBench 2.0</a>, <a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">Vals AI</a>, <a href="https://arcprize.org/results/deepseek-v4-1-flash-1214">ARC Prize</a> and <a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare">MathArena</a>. <a href="appendix-f.html">Appendix F</a> lists every test that both versions took.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="which-source-explains-what">
+<h2 id="which-source-explains-what">Which source explains what</h2>
+<p>Must-read sources are in <strong>bold</strong>. V3, V4 and V4.1 stand for those reports, followed by the section number.</p>
+<h3 id="the-v41-report-section-by-section">The V4.1 report, section by section</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Section</th>
+<th scope="col">Read with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Section">2.1.1 Multimodal architecture</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2010.11929">ViT</a></strong>, <strong><a href="https://arxiv.org/abs/2408.15664">loss-free balancing</a></strong>, <a href="https://arxiv.org/abs/2403.13298">RoPE for vision</a>, <a href="https://arxiv.org/abs/1910.07467">RMSNorm</a>, <a href="https://arxiv.org/abs/2002.05202">gated activations</a></td>
+</tr>
+<tr>
+<td data-label="Section">2.2 Causal Encoder-Decoder</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2405.05254">YOCO</a></strong>, <a href="https://arxiv.org/abs/2503.03588">PowerAttention</a></td>
+</tr>
+<tr>
+<td data-label="Section">2.3.1 Cross-layer reuse</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2</a></strong>, <strong><a href="https://arxiv.org/abs/2405.12981">Cross-Layer Attention</a></strong>, <a href="https://arxiv.org/abs/2603.12201">IndexCache</a>, <a href="https://arxiv.org/abs/2606.06467">YOIO</a>, <a href="https://arxiv.org/abs/2602.03560">HySparse</a></td>
+</tr>
+<tr>
+<td data-label="Section">2.3.2 Hierarchical Sparse Indexer</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2</a></strong>, <a href="https://arxiv.org/abs/2603.28458">HISA</a></td>
+</tr>
+<tr>
+<td data-label="Section">2.4.1 Single-Pass mHC</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2512.24880">mHC</a></strong>, <a href="https://arxiv.org/abs/2409.19606">Hyper-Connections</a>, <a href="https://doi.org/10.2140/pjm.1967.21.343">Sinkhorn and Knopp</a></td>
+</tr>
+<tr>
+<td data-label="Section">2.4.2 Engram</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2601.07372">Engram</a></strong>, <a href="https://github.com/deepseek-ai/Engram">Engram code</a></td>
+</tr>
+<tr>
+<td data-label="Section">2.4.3 DSpark</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2607.05147">DSpark</a></strong>, <a href="https://arxiv.org/abs/2602.06036">DFlash</a>, <a href="https://arxiv.org/abs/2404.19737">multi-token prediction</a></td>
+</tr>
+<tr>
+<td data-label="Section">2.4.4 FP4 cache</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2310.10537">microscaling formats</a></strong>, <a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">NVFP4</a>, <a href="https://arxiv.org/abs/1712.05877">quantisation-aware training</a></td>
+</tr>
+<tr>
+<td data-label="Section">2.5 Optimisation</td>
+<td data-label="Read with it"><strong><a href="https://kellerjordan.github.io/posts/muon/">Muon</a></strong>, <strong><a href="https://arxiv.org/abs/2502.16982">Muon at scale</a></strong>, <a href="https://arxiv.org/abs/2502.06742">SinkGD</a>, <a href="https://arxiv.org/abs/2402.16788">Why Transformers Need Adam</a>, <a href="https://arxiv.org/abs/1711.05101">AdamW</a>, <a href="https://github.com/NVIDIA-NeMo/Emerging-Optimizers">Emerging-Optimizers</a></td>
+</tr>
+<tr>
+<td data-label="Section">3.1.1 Multimodal training</td>
+<td data-label="Read with it"><strong><a href="https://huggingface.co/spaces/nanotron/ultrascale-playbook">Ultra-Scale Playbook</a></strong>, <a href="https://arxiv.org/abs/2408.04275">DistTrain</a>, <a href="https://arxiv.org/abs/2602.02276">Kimi K2.5</a>, <a href="https://arxiv.org/abs/2511.00279">LongCat-Flash-Omni</a></td>
+</tr>
+<tr>
+<td data-label="Section">3.1.2 Training with shared attention</td>
+<td data-label="Read with it"><strong>V4 §3.4.3</strong>, <strong><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM's V4.1 branch</a></strong></td>
+</tr>
+<tr>
+<td data-label="Section">3.1.3 Engram training</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2601.07372">Engram</a></strong>, <strong><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM's V4.1 branch</a></strong></td>
+</tr>
+<tr>
+<td data-label="Section">3.2 Inference kernels</td>
+<td data-label="Read with it"><strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <a href="https://github.com/deepseek-ai/DeepGEMM">DeepGEMM</a>, <a href="https://github.com/deepseek-ai/FlashMLA">FlashMLA</a>, <a href="https://github.com/deepseek-ai/TileKernels">TileKernels</a>, <a href="https://github.com/deepseek-ai/DeepSelect">DeepSelect</a></td>
+</tr>
+<tr>
+<td data-label="Section">3.2.1 Stored KV cache</td>
+<td data-label="Read with it"><strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <strong>V4 §3.5</strong>, <a href="https://github.com/deepseek-ai/3FS">3FS</a>, <a href="https://arxiv.org/abs/2407.00079">Mooncake</a>, <a href="https://arxiv.org/abs/2602.21548">DualPath</a></td>
+</tr>
+<tr>
+<td data-label="Section">3.2.2 Bounded replay</td>
+<td data-label="Read with it"><strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <a href="https://arxiv.org/abs/2503.03588">PowerAttention</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a></td>
+</tr>
+<tr>
+<td data-label="Section">4.1 Data</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2406.17557">FineWeb</a></strong>, <strong><a href="https://arxiv.org/abs/2512.13961">Olmo 3</a></strong>, <a href="https://arxiv.org/abs/2404.10830">Fewer Truncations</a>, <a href="https://arxiv.org/abs/2504.05299">SmolVLM</a>, <a href="https://arxiv.org/abs/2306.16527">OBELICS</a>; also a <a href="#known-gaps">known gap</a></td>
+</tr>
+<tr>
+<td data-label="Section">4.2.1 Model setup</td>
+<td data-label="Read with it"><code>config.json</code> in the <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>, <strong>V4 §4.2.1</strong>, <a href="https://arxiv.org/abs/2508.10925">gpt-oss</a></td>
+</tr>
+<tr>
+<td data-label="Section">4.2.2 Training setup</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2303.15343">SigLIP</a></strong>, <strong><a href="https://arxiv.org/abs/2203.15556">Chinchilla</a></strong>, <a href="https://arxiv.org/abs/1812.06162">large-batch training</a>; also a <a href="#known-gaps">known gap</a></td>
+</tr>
+<tr>
+<td data-label="Section">4.3, 5.3 and Appendix B, evaluation</td>
+<td data-label="Read with it">Model card in the <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>, <code>evaluation/README.md</code> in the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">September repository</a></td>
+</tr>
+<tr>
+<td data-label="Section">5.1.1 Task synthesis</td>
+<td data-label="Read with it"><a href="https://arxiv.org/abs/2602.15763">GLM-5</a>; also a <a href="#known-gaps">known gap</a></td>
+</tr>
+<tr>
+<td data-label="Section">5.1.2 Reinforcement learning</td>
+<td data-label="Read with it"><strong><a href="https://arxiv.org/abs/2402.03300">GRPO</a></strong>, <strong><a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a></strong>, <strong>V4 §5.1.1</strong></td>
+</tr>
+<tr>
+<td data-label="Section">5.1.3 DSec</td>
+<td data-label="Read with it"><strong>V4 §5.2.5</strong>, <a href="https://arxiv.org/abs/2609.22978">DSec</a></td>
+</tr>
+<tr>
+<td data-label="Section">5.1.4 and Appendix C, reasoning effort</td>
+<td data-label="Read with it"><strong>V4 §5.1.1</strong>; also a <a href="#known-gaps">known gap</a></td>
+</tr>
+<tr>
+<td data-label="Section">5.2.1 to 5.2.3 Asynchronous training</td>
+<td data-label="Read with it"><strong>V4 §5.2.3 and §5.2.4</strong>, <a href="https://arxiv.org/abs/2505.24298">AReaL</a>, <a href="https://arxiv.org/abs/2512.01374">Stabilizing RL</a>, <a href="https://arxiv.org/abs/2602.15763">GLM-5</a></td>
+</tr>
+<tr>
+<td data-label="Section">5.2.4 On-policy distillation</td>
+<td data-label="Read with it"><strong><a href="https://thinkingmachines.ai/blog/on-policy-distillation">On-Policy Distillation</a></strong>, <strong>V4 §5.1.2 and §5.2.2</strong>, <a href="https://arxiv.org/abs/2306.08543">MiniLLM</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="configjson-field-by-field"><code>config.json</code>, field by field</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Fields</th>
+<th scope="col">Explained in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Fields"><code>architectures</code>, <code>model_type</code>, <code>dtype</code>, <code>transformers_version</code>, <code>bos_token_id</code>, <code>eos_token_id</code>, <code>pad_token_id</code>, <code>image_token_id</code></td>
+<td data-label="Explained in">Names and token numbers. See <code>encoding/README.md</code> in the <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>.</td>
+</tr>
+<tr>
+<td data-label="Fields"><code>quant_method</code>, <code>activation_scheme</code>, <code>scale_fmt</code>, <code>expert_dtype</code></td>
+<td data-label="Explained in">V3 §3.3 and V4 §5.2.1, with <strong><a href="https://arxiv.org/abs/2310.10537">microscaling formats</a></strong> and <a href="https://arxiv.org/abs/2209.05433">FP8 formats</a></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>vocab_size</code>, <code>hidden_size</code>, <code>num_hidden_layers</code>, <code>moe_intermediate_size</code>, <code>num_attention_heads</code>, <code>head_dim</code></td>
+<td data-label="Explained in">V4.1 §4.2.1</td>
+</tr>
+<tr>
+<td data-label="Fields"><code>num_key_value_heads</code>, <code>q_lora_rank</code>, <code>o_lora_rank</code>, <code>o_groups</code></td>
+<td data-label="Explained in">V4 §2.3.1 and V4.1 §4.2.1, with <a href="https://arxiv.org/abs/1911.02150">multi-query attention</a></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>qk_rope_head_dim</code>, <code>rope_theta</code>, <code>rope_scaling</code>, <code>max_position_embeddings</code></td>
+<td data-label="Explained in">V4 §2.3.3, with <a href="https://arxiv.org/abs/2104.09864">rotary embeddings</a> and <a href="https://arxiv.org/abs/2309.00071">YaRN</a></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>hidden_act</code>, <code>swiglu_limit</code>, <code>rms_norm_eps</code></td>
+<td data-label="Explained in">V4 §4.2.3 and V4.1 §4.2.1, with <a href="https://arxiv.org/abs/2002.05202">gated activations</a>, <a href="https://arxiv.org/abs/2508.10925">gpt-oss</a> and <a href="https://arxiv.org/abs/1910.07467">RMSNorm</a></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>attention_bias</code>, <code>attention_dropout</code>, <code>initializer_range</code>, <code>use_cache</code>, <code>tie_word_embeddings</code></td>
+<td data-label="Explained in">Standard settings, not specific to this model. <strong><a href="https://www.manning.com/books/build-a-large-language-model-from-scratch">Build a Large Language Model (From Scratch)</a></strong> covers most of them.</td>
+</tr>
+<tr>
+<td data-label="Fields"><code>n_routed_experts</code>, <code>n_shared_experts</code>, <code>num_experts_per_tok</code>, <code>topk_method</code>, <code>norm_topk_prob</code></td>
+<td data-label="Explained in">V4.1 §4.2.1, with <strong><a href="https://arxiv.org/abs/2401.06066">DeepSeekMoE</a></strong> and <strong><a href="https://arxiv.org/abs/2408.15664">loss-free balancing</a></strong></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>scoring_func</code></td>
+<td data-label="Explained in">V4 §2.1</td>
+</tr>
+<tr>
+<td data-label="Fields"><code>sliding_window</code>, <code>compress_ratios</code></td>
+<td data-label="Explained in">V4.1 §2.2 and §4.2.1, with <a href="https://arxiv.org/abs/2310.06825">Mistral 7B</a></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>kv_source_layer_ids</code>, <code>index_source_layer_ids</code></td>
+<td data-label="Explained in">V4.1 §2.3.1</td>
+</tr>
+<tr>
+<td data-label="Fields"><code>index_n_heads</code>, <code>index_head_dim</code>, <code>index_topk</code></td>
+<td data-label="Explained in">V4.1 §4.2.1, with <strong><a href="https://arxiv.org/abs/2512.02556">DeepSeek-V3.2</a></strong></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>candidate_source_layer_id</code>, <code>candidate_topk_blocks</code>, <code>candidate_block_size</code></td>
+<td data-label="Explained in">V4.1 §2.3.2, with <a href="https://arxiv.org/abs/2603.28458">HISA</a></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>hc_mult</code>, <code>hc_sinkhorn_iters</code>, <code>hc_eps</code></td>
+<td data-label="Explained in">V4.1 §2.4.1 and §4.2.1, with <strong><a href="https://arxiv.org/abs/2512.24880">mHC</a></strong></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>engram_layer_ids</code>, <code>engram_num_embeddings</code>, <code>engram_max_ngram_size</code>, <code>engram_vocab_size</code>, <code>engram_n_heads</code>, <code>engram_head_dim</code>, <code>engram_pad_token_id</code>, <code>engram_compressed_vocab_size</code></td>
+<td data-label="Explained in">V4.1 §2.4.2 and <code>inference/engram.py</code>, with <strong><a href="https://arxiv.org/abs/2601.07372">Engram</a></strong></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>num_nextn_predict_layers</code>, <code>dspark_block_size</code>, <code>dspark_noise_token_id</code>, <code>dspark_target_layer_ids</code>, <code>dspark_markov_rank</code></td>
+<td data-label="Explained in">V4.1 §2.4.3, with <strong><a href="https://arxiv.org/abs/2607.05147">DSpark</a></strong></td>
+</tr>
+<tr>
+<td data-label="Fields">In <code>vision_config</code>: <code>num_hidden_layers</code>, <code>hidden_size</code>, <code>num_attention_heads</code>, <code>intermediate_size</code>, <code>patch_size</code>, <code>rope_theta</code>, <code>downsample_ratio</code>, <code>max_image_tokens</code>, <code>min_pixels</code>, <code>max_wh_ratio</code></td>
+<td data-label="Explained in">V4.1 §2.1.1, §4.2.1 and §4.2.2 and <code>inference/vision.py</code>, with <strong><a href="https://arxiv.org/abs/2010.11929">ViT</a></strong> and <a href="https://arxiv.org/abs/2403.13298">RoPE for vision</a></td>
+</tr>
+<tr>
+<td data-label="Fields"><code>weight_block_size</code>, <code>compress_rope_theta</code>, <code>routed_scaling_factor</code>, <code>dspark_n_routed_experts</code>, <code>dspark_num_experts_per_tok</code></td>
+<td data-label="Explained in"><code>inference/model.py</code> in the <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> shows what each one does. The reasons for the values aren't public: see <a href="#known-gaps">Known gaps</a>.</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="worked-numbers">
+<h2 id="worked-numbers">Worked numbers</h2>
+<p>The headline numbers can mostly be rebuilt from <code>config.json</code>, so the book can show where they come from.</p>
+<h3 id="890-bytes-of-cache-per-token">890 bytes of cache per token</h3>
+<p>V4.1 says it stores about 890 bytes of global KV cache for each token. A cache entry has two parts:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Values, at 4 bits each</th>
+<th scope="col">Scales, at 1 byte each</th>
+<th scope="col">Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Keys and values</td>
+<td data-label="Values, at 4 bits each">512 values = 256 bytes</td>
+<td data-label="Scales, at 1 byte each">One per 16 values = 32 bytes</td>
+<td data-label="Size">288 bytes</td>
+</tr>
+<tr>
+<td data-label="Part">Indexer key</td>
+<td data-label="Values, at 4 bits each">128 values = 64 bytes</td>
+<td data-label="Scales, at 1 byte each">One per 32 values = 4 bytes</td>
+<td data-label="Size">68 bytes</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>One entry</strong></td>
+<td data-label="Values, at 4 bits each"></td>
+<td data-label="Scales, at 1 byte each"></td>
+<td data-label="Size"><strong>356 bytes</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Only four layers store entries: 2, 8, 14 and 20. The first three store one entry for every two tokens, and layer 20 stores one for every token. That gives 3 × 356 ÷ 2 + 356 = <strong>890 bytes</strong>.</p>
+<h3 id="763-billion-parameters">763 billion parameters</h3>
+<p>Hugging Face shows 763B parameters, while the report gives 552B plus 196B. Most of the difference is in DSpark, the part that drafts tokens ahead.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Working</th>
+<th scope="col">Parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Main network</td>
+<td data-label="Working">From the report</td>
+<td data-label="Parameters">552B</td>
+</tr>
+<tr>
+<td data-label="Part">Engram tables</td>
+<td data-label="Working">(384,006,168 + 384,016,682) × 256</td>
+<td data-label="Parameters">196.6B</td>
+</tr>
+<tr>
+<td data-label="Part">DSpark experts</td>
+<td data-label="Working">3 layers × 128 experts × 35.4M</td>
+<td data-label="Parameters">13.6B</td>
+</tr>
+<tr>
+<td data-label="Part"><strong>Sum</strong></td>
+<td data-label="Working"></td>
+<td data-label="Parameters"><strong>762.2B</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>One expert has 3 × 5,120 × 2,304 = 35.4 million parameters. The last 1B is smaller parts that this sum doesn't itemise, such as the vision encoder.</p>
+<h3 id="training-steps-and-compute">Training steps and compute</h3>
+<ul>
+<li><strong>Steps:</strong> 45 trillion tokens ÷ 100.6 million tokens per batch ≈ 447,000.</li>
+<li><strong>Compute:</strong> 45 trillion tokens × 16 billion active parameters × 6 ≈ 4.3 × 10²⁴ operations, which matches <a href="https://epoch.ai/models/deepseek-v4-1-flash">Epoch AI's estimate</a>. The 6 is the usual rule of thumb: 2 operations per parameter for the forward pass and 4 for the backward pass.</li>
+</ul>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="what-was-left-out">
+<h2 id="what-was-left-out">What was left out</h2>
+<p>The V4.1 report cites 99 works. The 52 that explain how something works are all here; one of them, Engram, is cited twice. The other 47 are 41 benchmarks and 6 agent tools, which the book only needs to name. The report's own reference list has their details.</p>
+<p>Of the 179 entries, 173 stand in the source table of a chapter or an appendix. The other six are background reading: the <a href="https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf">OCP specification</a>, <a href="https://sebastianraschka.com/llm-architecture-gallery/models/deepseek-v4-1-flash/">Raschka's architecture gallery</a>, <a href="https://api-docs.deepseek.com/news/news260910/">DeepSeek's September announcement</a>, and three Chinese articles marked <strong>To check</strong>.</p>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+  <span class="pager-prev pager-empty"></span>
+  <a class="pager-toc" href="/deepseek/">Contents</a>
+  <span class="pager-next pager-empty"></span>
+</nav>
+<footer class="book-foot">
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
+</footer>
+<script src="/js/reader-font.js"></script>
+</body>
+</html>

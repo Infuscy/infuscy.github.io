@@ -1,6 +1,6 @@
 # 13. The residual stream: Single-Pass mHC
 
-*Part III, The rest of the network. First draft, 17 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part III, The rest of the network. First draft, 17 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 Every attention layer and every expert layer of DeepSeek-V4.1-Flash-1214 reads its input from a running sum, the **residual stream**, and adds its output back to it. In most Transformers the stream is one vector per token. In DeepSeek-V4 and V4.1 it's four copies, which in 1214 hold 5,120 numbers each. Around every attention layer and every expert layer the copies are mixed, with weights that the copies themselves predict. This chapter starts with the single stream and what a wider one offers. It follows the first wide design, **Hyper-Connections**, to the instability it showed in large models, and explains how mHC made it stable by restricting the mixing to weighted averages. It ends with V4.1's change, which does in one pass over the four copies what V4 needed several for, and halves the numbers moved to and from memory.
 
@@ -168,12 +168,12 @@ v     = X laid end to end                            20,480 numbers, in FP32
 z     = (W · v) / sqrt(mean(v²) + 1e-20)             24 numbers, W is 24 × 20,480
 a     = sigmoid(f1 · z[0..3] + s[0..3]) + 1e-6       input weights, for the next sublayer
 c     = 2 · sigmoid(f2 · z[4..7] + s[4..7])          output weights
-B     = Sinkhorn(R)                                  4 × 4, rows and columns add up to 1
+B     = Sinkhorn(M)                                  4 × 4, rows and columns add up to 1
 u     = sum of a_prev[i] · X[i] over the 4 copies    a_prev from the sublayer before
 y     = F(RMSNorm(u))                                attention or the expert layer
-X'[j] = c[j] · y + sum of B[i][j] · X[i] over i      the 4 new copies
+X'[j] = c[j] · y + sum of B[j][i] · X[i] over i      the 4 new copies
 
-R[i][j] = z[8 + 4i + j] is the raw weight of old copy i in new copy j; B keeps old as its row index and new as its column.
+M[j][i] = f3 · z[8 + 4i + j] + s[8 + 4i + j], the raw weight of old copy i in new copy j.
 Sinkhorn(M): E = e^M, then 20 times, divide each column of E by its sum, then each row.
 ```
 

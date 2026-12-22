@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Appendix D · Symbols and glossary — How DeepSeek Works</title>
-<meta name="description" content="Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and…">
+<meta name="description" content="This appendix has two lists for looking things up. The first explains the letters in the formulas, and the second the words that the book uses in a…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-d.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Appendix D · Symbols and glossary — How DeepSeek Works">
-<meta property="og:description" content="Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and…">
+<meta property="og:description" content="This appendix has two lists for looking things up. The first explains the letters in the formulas, and the second the words that the book uses in a…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-d.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Appendix D · Symbols and glossary — How DeepSeek Works">
-<meta name="twitter:description" content="Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and…">
+<meta name="twitter:description" content="This appendix has two lists for looking things up. The first explains the letters in the formulas, and the second the words that the book uses in a…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="appendix-c.html">
@@ -42,573 +42,1580 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Appendix D</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-appendices">Appendices</a></p>
 <h1>Symbols and glossary</h1>
-<p class="chapter-facts">12 min read</p>
+<p class="chapter-facts">19 min read</p>
 </header>
-<p class="chapter-meta"><em>A reference to the notation and terms used in this book. First draft, 20 December 2026.</em></p>
-<p class="lede">Mathematics is easier to follow when the same letter keeps its job. This appendix collects the symbols used in the formula blocks of chapters 7 to 31 and gives short definitions of the technical terms. Each row names the chapter or chapters where the notation is used. Symbols are local to a chapter unless a row says otherwise; page-wide notation is deliberately not imposed where two subjects would collide. For example, <em>b</em> is an effort level in reinforcement learning, a token's position within a block in sparse indexing, and a gate bias in a mixture of experts. The chapter says which one is meant.</p>
-<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#symbols"><span class="ib-n">01</span> <span class="ib-name">Symbols</span></a></li><li><a href="#glossary"><span class="ib-n">02</span> <span class="ib-name">Glossary</span></a></li></ol></nav>
-<section class="chapter-sec sec-other" aria-labelledby="symbols">
-<h2 id="symbols">Symbols</h2>
-<h3 id="shapes-positions-and-data">Shapes, positions and data</h3>
+<p class="chapter-meta"><em>Appendix. First draft, 22 December 2026. <a href="outline.html">The outline</a> lists all chapters and appendices.</em></p>
+<p class="lede">This appendix has two lists for looking things up. The first explains the letters in the formulas, and the second the words that the book uses in a special sense. Both link to the chapter where the full explanation is.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#signs-with-one-meaning"><span class="ib-n">01</span> <span class="ib-name">Signs with one meaning</span></a></li><li><a href="#letters-chapter-by-chapter"><span class="ib-n">02</span> <span class="ib-name">Letters, chapter by chapter</span></a></li><li><a href="#glossary"><span class="ib-n">03</span> <span class="ib-name">Glossary</span></a></li></ol></nav>
+<section class="chapter-sec sec-other" aria-labelledby="signs-with-one-meaning">
+<h2 id="signs-with-one-meaning">Signs with one meaning</h2>
+<p>These mean the same in every chapter.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th scope="col">Symbol</th>
-<th scope="col">Meaning</th>
-<th scope="col">Used in</th>
+<th scope="col">Sign</th>
+<th scope="col">What it stands for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Symbol"><em>t</em></td>
-<td data-label="Meaning">Position of the token currently being processed, or its index in a sequence</td>
-<td data-label="Used in">7, 8, 9, 10, 13, 14</td>
+<td data-label="Sign"><code>·</code></td>
+<td data-label="What it stands for">The dot product of two vectors, or a vector times a matrix. Between two plain numbers it multiplies</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>N</em></td>
-<td data-label="Meaning">Number of tokens in the input sequence; in chapter 31, number of GPUs</td>
-<td data-label="Used in">9, 15, 26, 31</td>
+<td data-label="Sign"><code>⊙</code>, <code>*</code></td>
+<td data-label="What it stands for">Two lists multiplied number by number</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>x</em>, <em>x_t</em></td>
-<td data-label="Meaning">The vector of numbers representing a token or patch; its width is given by the context</td>
-<td data-label="Used in">7, 8, 9, 12, 13, 14, 15</td>
+<td data-label="Sign"><code>Σ</code></td>
+<td data-label="What it stands for">The sum of what follows</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>d</em></td>
-<td data-label="Meaning">Width of a vector: 5,120 for a residual copy in chapter 13; 2,304 for an expert in chapter 19, where <em>h</em> is 5,120</td>
-<td data-label="Used in">13, 19</td>
+<td data-label="Sign"><code>√</code>, <code>sqrt</code></td>
+<td data-label="What it stands for">The square root</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>L</em></td>
-<td data-label="Meaning">Number of layers; 40 in the backbone</td>
-<td data-label="Used in">9, 27</td>
+<td data-label="Sign"><code>‖X‖</code></td>
+<td data-label="What it stands for">The length of a vector or a matrix: the root of the sum of its squares</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>L</em>/2</td>
-<td data-label="Meaning">Number of decoder layers: half the layers, 20 when <em>L</em> = 40</td>
-<td data-label="Used in">9, 27</td>
+<td data-label="Sign"><code>⌈x⌉</code>, <code>ceil(x)</code></td>
+<td data-label="What it stands for">x rounded up to a whole number</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>n</em>_win, <em>W</em></td>
-<td data-label="Meaning">Width of the short sliding window; 128 tokens</td>
-<td data-label="Used in">8, 9, 27</td>
+<td data-label="Sign"><code>e^x</code>, <code>exp(x)</code></td>
+<td data-label="What it stands for">The number e, about 2.718, to the power of x</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>n</em>_h, <em>n</em>_w</td>
-<td data-label="Meaning">Number of image tokens down and across after downsampling</td>
-<td data-label="Used in">15</td>
+<td data-label="Sign"><code>ln</code>, <code>log₂</code></td>
+<td data-label="What it stands for">Logarithms: the power of e, or of 2, that gives the number</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>h</em>, <em>w</em></td>
-<td data-label="Meaning">Number of 14-pixel patches down and across an image</td>
-<td data-label="Used in">15</td>
+<td data-label="Sign"><code>max</code>, <code>min</code></td>
+<td data-label="What it stands for">The largest and the smallest</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>T</em></td>
-<td data-label="Meaning">Number of training tokens, or number of sampled tokens in a trajectory, according to context</td>
-<td data-label="Used in">17, 21, 24, 28</td>
+<td data-label="Sign"><code>sign(x)</code></td>
+<td data-label="What it stands for">1 for a positive number, −1 for a negative one</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>B</em></td>
-<td data-label="Meaning">Training batch in tokens per optimiser step; a set of training effort levels; a verification batch in chapter 28; or bytes in chapter 31. The context distinguishes them</td>
-<td data-label="Used in">21, 24, 28, 31</td>
+<td data-label="Sign"><code>clip(x, a, b)</code></td>
+<td data-label="What it stands for">x, but at least a and at most b</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>θ</em></td>
-<td data-label="Meaning">Model parameters, or the policy they define</td>
-<td data-label="Used in">18, 24</td>
+<td data-label="Sign"><code>softmax</code></td>
+<td data-label="What it stands for">Turns a list of scores into shares that add up to 1 (<a href="ch03.html#from-a-vector-to-a-guess">chapter 3</a>)</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>G</em></td>
-<td data-label="Meaning">Group size: answers sampled for one prompt in GRPO</td>
-<td data-label="Used in">23, 24, 25</td>
+<td data-label="Sign"><code>sigmoid(x)</code></td>
+<td data-label="What it stands for">Squeezes any number into the range from 0 to 1</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>M</em>_b</td>
-<td data-label="Meaning">Number of responses sampled for one prompt at effort level <em>b</em></td>
-<td data-label="Used in">24</td>
+<td data-label="Sign"><code>SiLU(x)</code></td>
+<td data-label="What it stands for">The smoother bend: x times <code>sigmoid(x)</code> (<a href="ch04.html#working-on-each-token-alone">chapter 4</a>)</td>
+</tr>
+<tr>
+<td data-label="Sign"><code>mod</code>, <code>xor</code></td>
+<td data-label="What it stands for">The remainder of a division, and a comparison of two numbers bit by bit</td>
+</tr>
+<tr>
+<td data-label="Sign"><code>x_t</code>, <code>x[t]</code></td>
+<td data-label="What it stands for">One item of a list, here number t</td>
 </tr>
 </tbody>
 </table></div>
-<h3 id="attention-compression-and-the-cache">Attention, compression and the cache</h3>
+<p>K and M need some care. For the length of a text, 64K means 65,536 tokens and 1M means 1,048,576, which are powers of two. Everywhere else, M means a million. B is a billion, and T a trillion, 10¹².</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="letters-chapter-by-chapter">
+<h2 id="letters-chapter-by-chapter">Letters, chapter by chapter</h2>
+<p>A letter belongs to its chapter. The same one can stand for something else in another, because each chapter stays close to the reports and the papers that it explains. The first six chapters explain their few letters on the spot.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
+<th scope="col">Chapter</th>
 <th scope="col">Symbol</th>
-<th scope="col">Meaning</th>
-<th scope="col">Used in</th>
+<th scope="col">What it stands for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Symbol"><em>q</em>, <em>k</em>, <em>v</em></td>
-<td data-label="Meaning">Query, key and value vectors in attention</td>
-<td data-label="Used in">4, 7, 8</td>
+<td data-label="Chapter"><a href="ch07.html#order-of-steps">7</a></td>
+<td data-label="Symbol"><code>x</code></td>
+<td data-label="What it stands for">A token's vector, 5,120 numbers</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>q_h</em></td>
-<td data-label="Meaning">Query vector of head <em>h</em>; <em>e_j</em> is the stored entry at position <em>j</em></td>
-<td data-label="Used in">7</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>u</code></td>
+<td data-label="What it stands for">The same, shortened to 1,280 numbers for the queries</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>u</em></td>
-<td data-label="Meaning">The compressed query vector before expansion to heads</td>
-<td data-label="Used in">7</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>q_h</code></td>
+<td data-label="What it stands for">The query of head h</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>e_t</em></td>
-<td data-label="Meaning">The 512-number entry a layer stores for token <em>t</em></td>
-<td data-label="Used in">7, 8</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>e_t</code>, <code>e_j</code></td>
+<td data-label="What it stands for">The stored entry of token t, or of token j</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>s_hj</em></td>
-<td data-label="Meaning">Attention score of head <em>h</em> against entry <em>j</em></td>
-<td data-label="Used in">7, 8</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>rot(t, …)</code></td>
+<td data-label="What it stands for">Turns the numbers that carry position by the angles of token t</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>a_hj</em></td>
-<td data-label="Meaning">Softmax weight that head <em>h</em> gives entry <em>j</em></td>
-<td data-label="Used in">7, 8</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s_hj</code>, <code>a_hj</code></td>
+<td data-label="What it stands for">The score that head h gives to entry j, and its weight after the softmax</td>
 </tr>
 <tr>
-<td data-label="Symbol">sink_h</td>
-<td data-label="Meaning">Per-head attention sink score included in the softmax denominator</td>
-<td data-label="Used in">7, 8</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>sink_h</code></td>
+<td data-label="What it stands for">The sink of head h</td>
 </tr>
 <tr>
-<td data-label="Symbol">rot(<em>t</em>, <em>v</em>)</td>
-<td data-label="Meaning">Rotate the designated position pairs of vector <em>v</em> by the angles for position <em>t</em></td>
-<td data-label="Used in">7, 8</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>o_h</code></td>
+<td data-label="What it stands for">What head h collects</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>m</em></td>
-<td data-label="Meaning">Compression ratio: tokens per stored entry. Encoder long-range layers use 2, decoder layers 1</td>
-<td data-label="Used in">8, 9, 10, 27</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>p_g</code></td>
+<td data-label="What it stands for">The shortened results of the heads in group g</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>c_t</em>, <em>z_t</em></td>
-<td data-label="Meaning">Content and gate vectors made from a token for a compressed entry</td>
-<td data-label="Used in">8</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>y</code></td>
+<td data-label="What it stands for">The result of attention</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>j</em>, <em>b</em></td>
-<td data-label="Meaning">Index of a stored entry, or index of a block in a candidate pool; <em>b</em> here is not bias</td>
-<td data-label="Used in">8, 10</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>Wq_a</code>, <code>Wq_b</code>, <code>Wkv</code>, <code>Wo_a</code>, <code>Wo_b</code></td>
+<td data-label="What it stands for">The matrices for the queries, the entry and the results</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>k_j</em></td>
-<td data-label="Meaning">The 128-number index key stored beside entry <em>j</em></td>
-<td data-label="Used in">8, 10</td>
+<td data-label="Chapter"><a href="ch08.html#order-of-steps">8</a></td>
+<td data-label="Symbol"><code>c_t</code>, <code>z_t</code></td>
+<td data-label="What it stands for">What token t brings to a merged entry, and how much it counts there</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>I_l,j</em></td>
-<td data-label="Meaning">Index score that layer <em>l</em> gives entry or block <em>j</em></td>
-<td data-label="Used in">8, 10</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>e_j</code>, <code>ê_j</code></td>
+<td data-label="What it stands for">Merged entry j, before and after rounding</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>w_h</em></td>
-<td data-label="Meaning">Scalar weight the indexer gives head <em>h</em></td>
-<td data-label="Used in">8, 10</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>k_j</code></td>
+<td data-label="What it stands for">Its index key</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>S_l,t</em></td>
-<td data-label="Meaning">The set of 512 entries layer <em>l</em> selects for token <em>t</em></td>
-<td data-label="Used in">8, 10</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>round4</code></td>
+<td data-label="What it stands for">Rounds to FP4</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>pool_t</em></td>
-<td data-label="Meaning">The candidate pool of 2,048 blocks available to token <em>t</em> in a Reindex layer</td>
-<td data-label="Used in">10</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>q_h</code>, <code>w_h</code></td>
+<td data-label="What it stands for">The index query of head h, and the weight of that head</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>b</em>, <em>s_b</em></td>
-<td data-label="Meaning">Block index <em>b</em> covers positions 8<em>b</em> to 8<em>b</em>+7; <em>s_b</em> is the highest layer-20 index score in it</td>
-<td data-label="Used in">10</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>I_j</code></td>
+<td data-label="What it stands for">The total score of entry j</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>m</em> (in <em>m</em>-HC)</td>
-<td data-label="Meaning">Number of residual copies; 4. Not the compression ratio in the same sentence</td>
-<td data-label="Used in">13</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>S_t</code></td>
+<td data-label="What it stands for">The 512 entries chosen for token t</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>X</em>, <em>X[l]</em></td>
-<td data-label="Meaning">The four residual copies, or a single stored entry according to context</td>
-<td data-label="Used in">13</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>view</code></td>
+<td data-label="What it stands for">All entries that token t reads</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>a</em>, <em>c</em></td>
-<td data-label="Meaning">Input-mixing weights and output weights of a sublayer</td>
-<td data-label="Used in">13</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>Wc</code>, <code>Wg</code>, <code>Wk</code>, <code>WqI</code>, <code>Ww</code></td>
+<td data-label="What it stands for">The matrices for these steps</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>B</em>, <em>z</em></td>
-<td data-label="Meaning">The 4 × 4 residual mixing matrix and the 24 raw coefficients from which <em>a</em>, <em>c</em>, <em>B</em> are made</td>
-<td data-label="Used in">13</td>
+<td data-label="Chapter"><a href="ch09.html#order-of-steps">9</a></td>
+<td data-label="Symbol"><code>h_t</code></td>
+<td data-label="What it stands for">Layer 19's output for token t</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>K</em></td>
-<td data-label="Meaning">Number of draft tokens in one DSpark proposal; 5 in V4.1</td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>mix</code></td>
+<td data-label="What it stands for">Adds up the four copies</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>p_k^d</em>, <em>p_k^t</em></td>
-<td data-label="Meaning">Draft and target distributions at draft position <em>k</em></td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>c_t</code></td>
+<td data-label="What it stands for">Layer 20's entry for token t</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>U_k</em>, <em>B_k</em></td>
-<td data-label="Meaning">Base logits at draft position <em>k</em>; Markov bias added to them</td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>N</code></td>
+<td data-label="What it stands for">Tokens in the prompt</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>W</em>₁, <em>W</em>₂</td>
-<td data-label="Meaning">Markov-head embedding table and projection (distinct from the expert matrices)</td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s</code></td>
+<td data-label="What it stands for">Where the replay starts</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>c_k</em></td>
-<td data-label="Meaning">Predicted confidence at draft position <em>k</em></td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>window(i)</code></td>
+<td data-label="What it stands for">The window of token i</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>a_j</em></td>
-<td data-label="Meaning">Prefix survival probability through draft position <em>j</em></td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"><a href="ch10.html#order-of-steps">10</a></td>
+<td data-label="Symbol"><code>b</code>, <code>s_b</code></td>
+<td data-label="What it stands for">A block of 8 entries, and its score</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>ℓ_r</em></td>
-<td data-label="Meaning">Number of draft positions verified for request <em>r</em></td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>pool_t</code></td>
+<td data-label="What it stands for">The candidate pool of token t</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>τ_r</em></td>
-<td data-label="Meaning">Expected accepted tokens for request <em>r</em></td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>I20_j</code>, <code>I_l,j</code></td>
+<td data-label="What it stands for">The score that layer 20, or layer l, gives to entry j</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>R</em></td>
-<td data-label="Meaning">Number of requests in a verification batch</td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>k20_j</code></td>
+<td data-label="What it stands for">Layer 20's index key for entry j</td>
 </tr>
 <tr>
-<td data-label="Symbol">SPS(<em>B</em>), Θ</td>
-<td data-label="Meaning">Engine steps per second for verification batch <em>B</em>, and expected token throughput</td>
-<td data-label="Used in">28</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>S_l,t</code></td>
+<td data-label="What it stands for">The 512 entries that layer l chooses for token t</td>
 </tr>
-</tbody>
-</table></div>
-<h3 id="experts-engram-and-the-token-path">Experts, Engram and the token path</h3>
-<div class="table-wrap"><table>
-<thead>
 <tr>
-<th scope="col">Symbol</th>
-<th scope="col">Meaning</th>
-<th scope="col">Used in</th>
+<td data-label="Chapter"><a href="ch11.html#order-of-steps">11</a></td>
+<td data-label="Symbol"><code>g</code></td>
+<td data-label="What it stands for">A group of numbers that share a scale</td>
 </tr>
-</thead>
-<tbody>
 <tr>
-<td data-label="Symbol"><em>z_i</em></td>
-<td data-label="Meaning">Gate logit for routed expert <em>i</em></td>
-<td data-label="Used in">12</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>a</code></td>
+<td data-label="What it stands for">The largest of them, without its sign</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>s_i</em></td>
-<td data-label="Meaning">Gate score, √(ln(1 + e^<em>z_i</em>)) in V4.1</td>
-<td data-label="Used in">12</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s</code>, <code>c</code></td>
+<td data-label="What it stands for">The scale, and the code stored for a number</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>b_i</em></td>
-<td data-label="Meaning">Learned or updated correction bias for expert <em>i</em></td>
-<td data-label="Used in">12</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>x'</code></td>
+<td data-label="What it stands for">The number read back</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>S</em></td>
-<td data-label="Meaning">The six routed experts chosen for a token</td>
-<td data-label="Used in">12</td>
+<td data-label="Chapter"><a href="ch12.html#order-of-steps">12</a></td>
+<td data-label="Symbol"><code>w_i</code>, <code>z_i</code></td>
+<td data-label="What it stands for">Row i of the gate, and its sum for a token</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>g_i</em></td>
-<td data-label="Meaning">Routing weight of chosen expert <em>i</em>, scaled so the weights sum to 1.5</td>
-<td data-label="Used in">12</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s_i</code>, <code>b_i</code></td>
+<td data-label="What it stands for">The score of expert i, and its bias</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>E_i</em>(<em>x</em>)</td>
-<td data-label="Meaning">Output of expert <em>i</em> on token vector <em>x</em></td>
-<td data-label="Used in">12</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>S</code></td>
+<td data-label="What it stands for">The 6 experts chosen</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>W</em>_1, <em>W</em>_3, <em>W</em>_2</td>
-<td data-label="Meaning">Gate, linear and down projections of an expert</td>
-<td data-label="Used in">12</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>g_i</code></td>
+<td data-label="What it stands for">The weight of chosen expert i</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>X</em> (expert count)</td>
-<td data-label="Meaning">Parameters in one expert; three matrices of 5,120 × 2,304</td>
-<td data-label="Used in">16</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>E_i</code>, <code>E_shared</code></td>
+<td data-label="What it stands for">Expert i, and the shared expert</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>x</em>[<em>t</em>]</td>
-<td data-label="Meaning">Engram's compressed group for token <em>t</em>, one of 99,092</td>
-<td data-label="Used in">14</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>W1</code>, <code>W2</code>, <code>W3</code></td>
+<td data-label="What it stands for">The three matrices of an expert</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>g</em>[<em>k</em>]</td>
-<td data-label="Meaning">Token group at offset <em>k</em> in an n-gram; padding group beyond an edge</td>
-<td data-label="Used in">14</td>
+<td data-label="Chapter"><a href="ch13.html#order-of-steps">13</a></td>
+<td data-label="Symbol"><code>X</code>, <code>X'</code></td>
+<td data-label="What it stands for">The four copies before and after a sublayer</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>m</em>[<em>n</em>]</td>
-<td data-label="Meaning">Hash of the <em>n</em>-gram, for orders 2, 3 and 4</td>
-<td data-label="Used in">14</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>v</code></td>
+<td data-label="What it stands for">All four, laid end to end</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>r</em>[<em>n</em>, <em>j</em>]</td>
-<td data-label="Meaning">Row index chosen by order <em>n</em>, head <em>j</em></td>
-<td data-label="Used in">14</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>z</code></td>
+<td data-label="What it stands for">24 raw numbers made from them</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>p</em>[<em>n</em>, <em>j</em>], start[<em>n</em>, <em>j</em>]</td>
-<td data-label="Meaning">Prime number of rows for a hash head, and its starting row in the table</td>
-<td data-label="Used in">14</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>W</code>, <code>f1</code>, <code>f2</code>, <code>f3</code>, <code>s</code></td>
+<td data-label="What it stands for">Learned weights</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>e</em></td>
-<td data-label="Meaning">Concatenation of the 24 looked-up rows, with scales applied</td>
-<td data-label="Used in">14</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>a</code>, <code>a_prev</code></td>
+<td data-label="What it stands for">The input weights for the next sublayer, and those from the one before</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>h</em>[<em>c</em>], <em>s</em>[<em>c</em>], <em>a</em>[<em>c</em>]</td>
-<td data-label="Meaning">Residual copy <em>c</em> before the lookup, its Engram gate score, and the resulting gate</td>
-<td data-label="Used in">14</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>c</code></td>
+<td data-label="What it stands for">The output weights</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>V</em></td>
-<td data-label="Meaning">Vocabulary, or the set of token IDs a distribution covers; <em>v</em> is one token in it</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>M</code>, <code>B</code></td>
+<td data-label="What it stands for">The mixing table, raw and balanced</td>
 </tr>
-</tbody>
-</table></div>
-<h3 id="learning-optimisation-and-rewards">Learning, optimisation and rewards</h3>
-<div class="table-wrap"><table>
-<thead>
 <tr>
-<th scope="col">Symbol</th>
-<th scope="col">Meaning</th>
-<th scope="col">Used in</th>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>u</code>, <code>y</code></td>
+<td data-label="What it stands for">What the sublayer reads and what it gives</td>
 </tr>
-</thead>
-<tbody>
 <tr>
-<td data-label="Symbol"><em>η</em></td>
-<td data-label="Meaning">Learning rate: scale factor on an optimiser step</td>
-<td data-label="Used in">18, 21</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>F</code></td>
+<td data-label="What it stands for">The sublayer itself</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>M</em>, <em>G</em>, <em>X</em>, <em>U</em></td>
-<td data-label="Meaning">Momentum buffer, gradient matrix, Muon's Nesterov-normalised update, and the Sinkhorn update before balancing</td>
-<td data-label="Used in">18</td>
+<td data-label="Chapter"><a href="ch14.html#order-of-steps">14</a></td>
+<td data-label="Symbol"><code>x[t]</code></td>
+<td data-label="What it stands for">The group of tokens with the same plain text that token t belongs to</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>m</em>, <em>v</em>, <em>g</em>, <em>w</em></td>
-<td data-label="Meaning">In AdamW's lower-case notation: first moment, second moment, gradient and weight of one element</td>
-<td data-label="Used in">18</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>g[k]</code></td>
+<td data-label="What it stands for">The group of the token k places back</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>σ</em></td>
-<td data-label="Meaning">Singular value of a matrix, or sigmoid function; the context distinguishes them</td>
-<td data-label="Used in">13, 18</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>M0</code></td>
+<td data-label="What it stands for">The first of four fixed multipliers for hashing</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>w</em></td>
-<td data-label="Meaning">Weight-decay coefficient, or a scalar weight on a teacher or loss term according to context</td>
-<td data-label="Used in">18, 24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>m[n]</code></td>
+<td data-label="What it stands for">The hash of the last n tokens</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>r</em></td>
-<td data-label="Meaning">Reward of a response; <em>r</em>^len is its length-penalty term</td>
-<td data-label="Used in">23, 24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>p[n, j]</code>, <code>start[n, j]</code></td>
+<td data-label="What it stands for">For run length n and hash head j: the prime number of rows, and the first row</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>b</em></td>
-<td data-label="Meaning">Requested effort level, an integer from 1 to 100</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>r[n, j]</code></td>
+<td data-label="What it stands for">The row to read</td>
 </tr>
 <tr>
-<td data-label="Symbol">B</td>
-<td data-label="Meaning">The finite set of effort levels used during training</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>e</code></td>
+<td data-label="What it stands for">The 24 rows, end to end</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>b</em>_min</td>
-<td data-label="Meaning">Lowest effort level in B</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>k0..k3</code>, <code>v</code></td>
+<td data-label="What it stands for">Four keys and one value made from them</td>
 </tr>
 <tr>
-<td data-label="Symbol">Δ<em>b</em>̄</td>
-<td data-label="Meaning">Average gap between training effort levels</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>h[c]</code>, <code>h'[c]</code></td>
+<td data-label="What it stands for">Copy c before and after</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>k</em>(<em>b</em>)</td>
-<td data-label="Meaning">Effort-dependent coefficient of the length penalty</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s[c]</code>, <code>a[c]</code></td>
+<td data-label="What it stands for">The score and the gate of copy c</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>k</em>₀</td>
-<td data-label="Meaning">Value of <em>k</em>(<em>b</em>) at <em>b</em>_min</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>R</code></td>
+<td data-label="What it stands for">RMSNorm</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>τ</em>, <em>λ</em></td>
-<td data-label="Meaning">Decay scale of the effort penalty, and the multiplier setting it from Δ<em>b</em>̄</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"><a href="ch15.html#order-of-steps">15</a></td>
+<td data-label="Symbol"><code>H</code>, <code>W</code></td>
+<td data-label="What it stands for">Height and width of the picture in pixels</td>
 </tr>
 <tr>
-<td data-label="Symbol">ℓ, ℓ_<em>b,j</em></td>
-<td data-label="Meaning">Number of reasoning tokens in a response</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>h</code>, <code>w</code></td>
+<td data-label="What it stands for">Patches down and across</td>
 </tr>
 <tr>
-<td data-label="Symbol">L_norm</td>
-<td data-label="Meaning">Reference reasoning length in the penalty</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>n_h</code>, <code>n_w</code></td>
+<td data-label="What it stands for">Image tokens down and across</td>
 </tr>
 <tr>
-<td data-label="Symbol">Cmax</td>
-<td data-label="Meaning">Cap on the length deduction</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>x[i]</code>, <code>z[i]</code></td>
+<td data-label="What it stands for">The pixels of patch i, and its vector</td>
 </tr>
 <tr>
-<td data-label="Symbol">πθ, πE</td>
-<td data-label="Meaning">The student policy and a teacher policy</td>
-<td data-label="Used in">23, 24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>P</code>, <code>p</code></td>
+<td data-label="What it stands for">The matrix and the bias that turn one into the other</td>
 </tr>
 <tr>
-<td data-label="Symbol">D_KL(πθ ∥ πE)</td>
-<td data-label="Meaning">Reverse Kullback-Leibler divergence, with the student first: Σᵥ πθ(<em>v</em>) log(πθ(<em>v</em>) ÷ πE(<em>v</em>)) at a prefix</td>
-<td data-label="Used in">24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>u[j]</code>, <code>t[j]</code></td>
+<td data-label="What it stands for">The nine patches of block j end to end, and the image token made from them</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>A</em>_i</td>
-<td data-label="Meaning">Advantage of response <em>i</em> within its group or batch</td>
-<td data-label="Used in">23, 24</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>A</code>, <code>a</code>, <code>B</code>, <code>b</code></td>
+<td data-label="What it stands for">Matrices and biases of the projector</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>ρ</em>_i(θ)</td>
-<td data-label="Meaning">Importance ratio between the new and old policy in a policy-gradient step</td>
-<td data-label="Used in">23</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>angle[k]</code></td>
+<td data-label="What it stands for">How far pair k of a head's numbers is turned</td>
 </tr>
-</tbody>
-</table></div>
-<h3 id="systems-bandwidth-and-time">Systems, bandwidth and time</h3>
-<div class="table-wrap"><table>
-<thead>
 <tr>
-<th scope="col">Symbol</th>
-<th scope="col">Meaning</th>
-<th scope="col">Used in</th>
+<td data-label="Chapter"><a href="ch16.html#order-of-steps">16</a></td>
+<td data-label="Symbol"><code>X</code></td>
+<td data-label="What it stands for">Parameters of one expert</td>
 </tr>
-</thead>
-<tbody>
 <tr>
-<td data-label="Symbol"><em>C</em></td>
-<td data-label="Meaning">Arithmetic operations performed for a token, or compute throughput of a device; units are stated locally</td>
-<td data-label="Used in">19, 20</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>A</code></td>
+<td data-label="What it stands for">Parameters of attention in a layer</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>ρ</em></td>
-<td data-label="Meaning">Bytes of raw input per token (for example image bytes per text token)</td>
-<td data-label="Used in">20</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>P</code></td>
+<td data-label="What it stands for">Parameters of the whole model</td>
 </tr>
 <tr>
-<td data-label="Symbol">B_IO, B_GPU</td>
-<td data-label="Meaning">Bandwidth of the file system or input path and of the GPU</td>
-<td data-label="Used in">20</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>T</code></td>
+<td data-label="What it stands for">Parameters in Engram's tables</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>P</em></td>
-<td data-label="Meaning">Number of parameters in a model, or a projection matrix according to context</td>
-<td data-label="Used in">15, 20, 21, 31</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>work(n)</code></td>
+<td data-label="What it stands for">Arithmetic for a token after n others, weighted by format</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>F</em></td>
-<td data-label="Meaning">Delivered FLOP/s per GPU in the cost-plan formula</td>
-<td data-label="Used in">31</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>M</code>, <code>R</code>, <code>S(n)</code></td>
+<td data-label="What it stands for">Its parts: matrices, entries read and entries scored</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>u</em></td>
-<td data-label="Meaning">Fraction of peak compute sustained in the cost-plan formula</td>
-<td data-label="Used in">31</td>
+<td data-label="Chapter"><a href="ch17.html#order-of-steps">17</a></td>
+<td data-label="Symbol"><code>s</code></td>
+<td data-label="What it stands for">How alike two documents are, from 0 to 1</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>P</em>(V4), <em>P</em>(V4.1)</td>
-<td data-label="Meaning">Persistent cache footprint of a model version, in bytes</td>
-<td data-label="Used in">27</td>
+<td data-label="Chapter"><a href="ch18.html#order-of-steps">18</a></td>
+<td data-label="Symbol"><code>W</code>, <code>G</code></td>
+<td data-label="What it stands for">A matrix of weights, and its gradient</td>
 </tr>
 <tr>
-<td data-label="Symbol"><em>α</em></td>
-<td data-label="Meaning">Share of V4's persistent cache that is short-window KV, about one half in the report</td>
-<td data-label="Used in">27</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>M</code></td>
+<td data-label="What it stands for">The momentum</td>
 </tr>
 <tr>
-<td data-label="Symbol">MFU</td>
-<td data-label="Meaning">Model FLOPs utilisation: useful model arithmetic as a share of peak hardware arithmetic</td>
-<td data-label="Used in">20</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>X</code>, <code>U</code></td>
+<td data-label="What it stands for">The update on its way to the weights</td>
 </tr>
 <tr>
-<td data-label="Symbol">PP, EP, CP, TP, DP</td>
-<td data-label="Meaning">Pipeline, expert, context, tensor and data parallelism sizes</td>
-<td data-label="Used in">6, 20</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>η</code></td>
+<td data-label="What it stands for">The learning rate</td>
 </tr>
 <tr>
-<td data-label="Symbol">TFLOP/s</td>
-<td data-label="Meaning">Trillions of floating-point operations per second; a throughput, not a capacity</td>
-<td data-label="Used in">5, 19, 20</td>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>σ</code></td>
+<td data-label="What it stands for">A singular value of the update</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>n</code>, <code>m</code></td>
+<td data-label="What it stands for">The sides of the matrix</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>w</code>, <code>g</code>, <code>m</code>, <code>v</code></td>
+<td data-label="What it stands for">For AdamW: a weight, its gradient and the two averages</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s</code></td>
+<td data-label="What it stands for">5 for Engram's tables, otherwise 1</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch19.html#order-of-steps">19</a></td>
+<td data-label="Symbol"><code>h</code>, <code>d</code></td>
+<td data-label="What it stands for">The widths outside and inside an expert</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>V_comp</code>, <code>V_comm</code></td>
+<td data-label="What it stands for">Arithmetic for a token, and bytes sent for it</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>C / B</code></td>
+<td data-label="What it stands for">Arithmetic per second for each byte per second</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>k</code>, <code>N</code></td>
+<td data-label="What it stands for">How many scores to keep, and out of how many</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>B</code>, <code>B₂</code></td>
+<td data-label="What it stands for">The size of a block, and the room beyond k</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>W</code></td>
+<td data-label="What it stands for">How many candidates the cuts handle</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>Hₘ</code></td>
+<td data-label="What it stands for">1 + 1/2 + … + 1/m</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch20.html#order-of-steps">20</a></td>
+<td data-label="Symbol"><code>m</code></td>
+<td data-label="What it stands for">Tokens that share an entry</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s</code></td>
+<td data-label="What it stands for">Tokens on each GPU</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>cp_size</code></td>
+<td data-label="What it stands for">GPUs that share a text</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>ρ</code>, <code>C</code></td>
+<td data-label="What it stands for">Bytes to load and arithmetic to do for a token</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>B_IO</code>, <code>B_GPU</code></td>
+<td data-label="What it stands for">How fast each of these goes</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>PP</code></td>
+<td data-label="What it stands for">Pipeline stages</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>F</code>, <code>B</code>, <code>W</code></td>
+<td data-label="What it stands for">Times of the forward pass, the backward pass, and the backward pass for the weights alone</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>P</code></td>
+<td data-label="What it stands for">Trained parameters</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch21.html#formulas">21</a></td>
+<td data-label="Symbol"><code>T</code></td>
+<td data-label="What it stands for">Tokens read so far</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>step(T)</code>, <code>rate(T)</code></td>
+<td data-label="What it stands for">The number of the step, and its learning rate</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>x</code></td>
+<td data-label="What it stands for">How far the decay has come, from 0 to 1</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>C</code></td>
+<td data-label="What it stands for">The arithmetic of a run</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s</code></td>
+<td data-label="What it stands for">The share of the run with Anticipatory Routing</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch24.html#formulas">24</a></td>
+<td data-label="Symbol"><code>b</code>, <code>b_min</code></td>
+<td data-label="What it stands for">The effort, and the lowest one used in training</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>k(b)</code>, <code>k₀</code></td>
+<td data-label="What it stands for">The price of length at effort b, and at the lowest</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>τ</code></td>
+<td data-label="What it stands for">How much the effort must rise for the price to fall to 1/e</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>λ</code></td>
+<td data-label="What it stands for">Sets τ from the gaps between the efforts used</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>L_norm</code></td>
+<td data-label="What it stands for">The number of tokens that costs k(b)</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>C_max</code></td>
+<td data-label="What it stands for">The most that length can cost</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>wᵢ</code></td>
+<td data-label="What it stands for">How much teacher i counts</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch25.html#formulas">25</a></td>
+<td data-label="Symbol"><code>score(j)</code></td>
+<td data-label="What it stands for">The score of attempt j</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch27.html#formulas">27</a></td>
+<td data-label="Symbol"><code>L</code></td>
+<td data-label="What it stands for">Tokens in the prompt</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>P</code></td>
+<td data-label="What it stands for">The place from which reading starts</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch28.html#formulas">28</a></td>
+<td data-label="Symbol"><code>h_k</code></td>
+<td data-label="What it stands for">The drafter's vector at place k</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>W1</code>, <code>W2</code></td>
+<td data-label="What it stands for">The two narrow tables of the Markov head</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>w</code></td>
+<td data-label="What it stands for">The weights of the confidence head</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>p</code>, <code>q</code></td>
+<td data-label="What it stands for">The probabilities of the main network and of the drafter</td>
+</tr>
+<tr>
+<td data-label="Chapter"><a href="ch30.html#formulas">30</a></td>
+<td data-label="Symbol"><code>a</code>, <code>b</code></td>
+<td data-label="What it stands for">The same weights in two versions</td>
+</tr>
+<tr>
+<td data-label="Chapter"></td>
+<td data-label="Symbol"><code>s₁</code>, <code>s₂</code></td>
+<td data-label="What it stands for">The standard errors of two scores</td>
 </tr>
 </tbody>
 </table></div>
 </section>
 <section class="chapter-sec sec-other" aria-labelledby="glossary">
 <h2 id="glossary">Glossary</h2>
-<p>The terms below are listed alphabetically. A bold term that appears first in a chapter is defined there; this list is a quick reminder and a pointer.</p>
-<p><strong>Attention.</strong> The operation in which each token forms a query and compares it with keys of tokens it is allowed to see, then collects a weighted sum of their values. The weights come from a softmax of the scores.</p>
-<p><strong>Attention sink.</strong> An extra, learned score per head, included in the softmax but attached to no stored entry. It gives probability mass a place to go when no token is useful. V4 and V4.1 append it to every head's scores: <a href="ch08.html">chapter 8</a>.</p>
-<p><strong>Autoregressive generation.</strong> Writing output one token at a time, each new token conditioned on everything already written. The same mechanism generates a reply and, with speculative decoding, verifies draft tokens.</p>
-<p><strong>Base model.</strong> The model after pre-training, before instruction fine-tuning or reinforcement learning. Its evaluation measures next-token prediction and downstream task ability without chat post-training: <a href="ch21.html">chapters 21</a> and <a href="ch29.html">29</a>.</p>
-<p><strong>BF16.</strong> A 16-bit floating-point format with eight exponent bits and seven fraction bits. It has FP32's range and roughly FP16's storage size, with fewer precision bits than FP16: <a href="appendix-c.html">appendix C</a>.</p>
-<p><strong>Causal Encoder-Decoder (CED).</strong> V4.1's split of its 40 layers into a 20-layer causal encoder and a 20-layer decoder. Long-range decoder entries are projected from the final encoder states, so most prompt tokens need only the encoder: <a href="ch09.html">chapter 9</a>.</p>
-<p><strong>Compressed Sparse Attention 2 (CSA2).</strong> V4.1's attention design: stored entries compressed at rate <em>m</em>, a small indexer chooses the top 512 entries, and layers share stores, index keys or choices in Full, Reindex and Reuse modes: chapters <a href="ch08.html">8</a>, <a href="ch09.html">9</a> and <a href="ch10.html">10</a>.</p>
-<p><strong>Context parallelism (CP).</strong> Splitting a long sequence across GPUs along the token axis. Attention entries made on other GPUs must be exchanged: <a href="ch20.html">chapter 20</a>.</p>
-<p><strong>Decode.</strong> The phase that generates new tokens one at a time. It reads growing caches and relatively few weights per step, so memory bandwidth often dominates: chapters <a href="ch05.html">5</a> and <a href="ch26.html">26</a>.</p>
-<p><strong>DSpark.</strong> V4.1's speculative-decoding drafter: three small Transformer blocks propose five tokens in a parallel pass, a Markov head models dependencies, a confidence head estimates survival, and a scheduler chooses how many to verify: <a href="ch28.html">chapter 28</a>.</p>
-<p><strong>Engram.</strong> A lookup-table memory placed at layers 1 and 14 of V4.1. Hashes of token n-grams select rows from two large tables, and a gate mixes their projected values into the four residual copies: <a href="ch14.html">chapter 14</a>.</p>
-<p><strong>EPD disaggregation.</strong> Separating Encoder, Prefill and Decode work so each can be scaled and scheduled independently: <a href="ch26.html">chapter 26</a>.</p>
-<p><strong>Expert parallelism (EP).</strong> Distributing a mixture-of-experts layer's expert networks across GPUs and sending each token to the GPUs holding its chosen experts: chapters <a href="ch19.html">19</a> and <a href="ch20.html">20</a>.</p>
-<p><strong>FP8 E4M3.</strong> An 8-bit floating-point format with four exponent bits, three fraction bits and a largest finite value of 448. DeepSeek uses it for most weight blocks, activations and short-attention windows: chapter <a href="ch11.html">11</a> and <a href="appendix-c.html">appendix C</a>.</p>
-<p><strong>FP4 E2M1.</strong> A 4-bit floating-point format holding 16 signed values from −6 to 6. With shared scales it reduces the main cache and expert weights: chapter <a href="ch11.html">11</a> and <a href="appendix-c.html">appendix C</a>.</p>
-<p><strong>Gated activation / SwiGLU.</strong> A feed-forward block in which one linear projection gates another through SiLU, then a down projection returns to the model width. V4.1 clamps the gate and linear values at 10: chapter <a href="ch12.html">12</a>.</p>
-<p><strong>GRPO (Group Relative Policy Optimization).</strong> A policy-gradient method that samples several answers per prompt, uses their group mean as the baseline and removes the value network. DeepSeekMath introduced it; R1 used it: <a href="ch23.html">chapter 23</a>.</p>
-<p><strong>HBM (High Bandwidth Memory).</strong> Fast memory on a GPU package. Model weights and active KV caches live here; capacity and bandwidth are separate limits: chapter <a href="ch05.html">5</a>.</p>
-<p><strong>KV cache.</strong> The stored key and value state for every processed token, reused when generating later tokens instead of recomputing earlier layers. V4.1's global cache is 890 bytes per token; short windows add a fixed 2.7 MB: chapters <a href="ch07.html">7</a>, <a href="ch11.html">11</a> and <a href="ch26.html">26</a>.</p>
-<p><strong>MLA (Multi-head Latent Attention).</strong> DeepSeek-V2's compression of keys and values into a small latent vector per token, expanded or folded into queries as needed. V4 keeps one shared 512-number entry for both roles: <a href="ch07.html">chapter 7</a>.</p>
-<p><strong>MoE (Mixture of Experts).</strong> Replacing one large feed-forward network with many smaller expert networks and a gate that activates only a few per token. V4.1 has 384 routed and one shared expert per layer: <a href="ch12.html">chapter 12</a>.</p>
-<p><strong>mHC / Single-Pass mHC.</strong> Manifold-constrained Hyper-Connections: four residual copies, with input, output and mixing weights constrained to behave stably. V4.1 shifts input mixing to use the previous sublayer's coefficients, removing a pass: <a href="ch13.html">chapter 13</a>.</p>
-<p><strong>MTP (multi-token prediction).</strong> V3's and V4's drafting approach: extra heads trained jointly with the backbone to predict several future tokens. DSpark replaces it in V4.1 with a separately trained drafter: <a href="ch28.html">chapter 28</a>.</p>
-<p><strong>On-policy distillation (OPD).</strong> Distilling a teacher into a student on trajectories the student itself generates, usually by matching next-token distributions. V4.1 uses more than 40 teachers: <a href="ch24.html">chapter 24</a>.</p>
-<p><strong>PagedAttention.</strong> Managing the KV cache as fixed-size blocks or pages, as an operating system manages memory, instead of requiring one contiguous allocation per request: <a href="ch26.html">chapter 26</a>.</p>
-<p><strong>Pipeline parallelism (PP).</strong> Assigning consecutive layers to different GPUs and passing activations along stages in micro-batches. Pipeline bubbles are idle periods while a stage waits: chapters <a href="ch06.html">6</a> and <a href="ch20.html">20</a>.</p>
-<p><strong>Prefill.</strong> The parallel pass over the input prompt that fills the cache and, in an encoder-decoder, runs the encoder once. It is compute-heavy and reads the whole prompt: <a href="ch26.html">chapter 26</a>.</p>
-<p><strong>RMSNorm.</strong> A normalisation that divides a vector by the root mean square of its entries and multiplies by a learned weight. It has no mean subtraction: <a href="ch04.html">chapter 4</a>.</p>
-<p><strong>RoPE (rotary position embedding).</strong> Encoding position by rotating pairs of coordinates in queries and keys, so their dot products depend on relative position. V4.1 keeps rotary frequencies separately for compressed entries and stretches context to one million tokens with YaRN: chapters <a href="ch04.html">4</a> and <a href="ch08.html">8</a>.</p>
-<p><strong>Speculative decoding.</strong> A small drafter proposes several tokens, and the main model verifies them in one pass. Tokens matching its own distribution are accepted; the first mismatch is corrected. The output distribution is preserved under the standard rejection-sampling rule: <a href="ch28.html">chapter 28</a>.</p>
-<p><strong>SwiGLU.</strong> See gated activation / SwiGLU.</p>
-<p><strong>SWA (sliding-window attention).</strong> Attention limited to the most recent window of tokens, here 128. V4.1's bounded replay reconstructs the windows approximately from only the last 128 tokens: chapters <a href="ch08.html">8</a>, <a href="ch09.html">9</a> and <a href="ch27.html">27</a>.</p>
-<p><strong>Tensor parallelism (TP).</strong> Splitting individual matrices across GPUs and combining their partial results inside each layer: chapters <a href="ch06.html">6</a> and <a href="ch20.html">20</a>.</p>
-<p><strong>Top-k selection.</strong> Keeping only the <em>k</em> highest-scoring candidates. DeepSeek uses it for sparse attention (512 entries), expert routing (six experts) and the top-k kernel itself: chapters <a href="ch08.html">8</a>, <a href="ch12.html">12</a> and <a href="ch19.html">19</a>.</p>
-<p><strong>YaRN.</strong> A rotary-position scaling method that stretches context windows by adjusting frequencies. The released 1214 configuration applies it with factor 16 from 65,536 positions to 1,048,576; neither model report describes it: <a href="ch08.html">chapter 8</a>.</p>
-<p><strong>ZeRO.</strong> Sharding optimiser states, gradients and optionally parameters across data-parallel replicas to remove redundant memory. Its first stage is what V3 used: chapters <a href="ch06.html">6</a> and <a href="ch20.html">20</a>.</p>
+<p>The link leads to the place where the book introduces the word.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Word</th>
+<th scope="col">Meaning</th>
+<th scope="col">Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Word"><strong>Ablation</strong></td>
+<td data-label="Meaning">A trial that changes one thing and keeps the rest, to see what that one thing does.</td>
+<td data-label="Chapter"><a href="ch21.html#trials-at-smaller-sizes">21</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Activations</strong></td>
+<td data-label="Meaning">The numbers that a network works out on its way. Training keeps many of them for the backward pass.</td>
+<td data-label="Chapter"><a href="ch06.html#what-training-keeps">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Adam, AdamW</strong></td>
+<td data-label="Meaning">An optimiser that keeps two averages for every weight. AdamW also pulls the weights towards zero.</td>
+<td data-label="Chapter"><a href="ch18.html#steps-the-size-of-adams">18</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Advantage</strong></td>
+<td data-label="Meaning">How much better an answer scored than expected. It decides how hard training pushes, and in which direction.</td>
+<td data-label="Chapter"><a href="ch23.html#better-than-what">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Agent</strong></td>
+<td data-label="Meaning">A program in which a model works on a task with tools, in many turns.</td>
+<td data-label="Chapter"><a href="ch01.html">1</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Anticipatory Routing</strong></td>
+<td data-label="Meaning">DeepSeek's remedy for jumps of the loss in V4. The experts for a step are chosen with older weights of the gate.</td>
+<td data-label="Chapter"><a href="ch21.html#when-the-loss-jumps">21</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Asynchronous training</strong></td>
+<td data-label="Meaning">Training that doesn't wait for unfinished attempts of the agents. They go on with the newer model.</td>
+<td data-label="Chapter"><a href="ch25.html#dont-wait-for-the-slowest">25</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Attention</strong></td>
+<td data-label="Meaning">The part of a layer that lets a token collect information from the tokens before it.</td>
+<td data-label="Chapter"><a href="ch04.html#how-it-works">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Attention sink</strong></td>
+<td data-label="Meaning">An extra score in each head that belongs to no token. Weight that no entry deserves goes there.</td>
+<td data-label="Chapter"><a href="ch08.html#the-sink">8</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Backpropagation</strong></td>
+<td data-label="Meaning">The method that finds the slopes of all weights in one sweep, from the loss back to the inputs.</td>
+<td data-label="Chapter"><a href="ch02.html#all-slopes-in-one-sweep">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Bandwidth</strong></td>
+<td data-label="Meaning">How many bytes a second can be read from a memory, or sent over a link.</td>
+<td data-label="Chapter"><a href="ch05.html#where-the-numbers-live">5</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Base model</strong></td>
+<td data-label="Meaning">The model at the end of pre-training. It continues texts, but hasn't learned to answer.</td>
+<td data-label="Chapter"><a href="ch21.html#judging-a-base-model">21</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Baseline</strong></td>
+<td data-label="Meaning">The number taken off a score to get the advantage, often the average of a group of answers.</td>
+<td data-label="Chapter"><a href="ch23.html#better-than-what">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Batch</strong></td>
+<td data-label="Meaning">The examples that one training step averages over. In serving, the answers that a GPU works on together.</td>
+<td data-label="Chapter"><a href="ch02.html#many-examples">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Batch invariance</strong></td>
+<td data-label="Meaning">The property that a token's output is the same, bit for bit, whatever else is in the batch.</td>
+<td data-label="Chapter"><a href="ch19.html#the-same-bits-every-time">19</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Benchmark</strong></td>
+<td data-label="Meaning">A fixed set of tasks, with a way to check each answer.</td>
+<td data-label="Chapter"><a href="ch29.html#what-a-score-counts">29</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>BF16</strong></td>
+<td data-label="Meaning">A number format of 16 bits, with the range of FP32 and fewer digits.</td>
+<td data-label="Chapter"><a href="ch05.html#smaller-numbers">5</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Bias</strong></td>
+<td data-label="Meaning">A fixed number added to a sum. In a gate, the number that helps an expert to be chosen more often, or less.</td>
+<td data-label="Chapter"><a href="ch02.html#what-the-bend-is-for">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Bits per byte</strong></td>
+<td data-label="Meaning">The surprise of a model on a text, divided by the text's length in bytes. Lower is better.</td>
+<td data-label="Chapter"><a href="ch03.html#how-good-was-the-guess">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Bounded replay</strong></td>
+<td data-label="Meaning">Rebuilding lost windows from the last 128 tokens only, which is quick and nearly right.</td>
+<td data-label="Chapter"><a href="ch09.html#bounded-replay">9</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Bubble</strong></td>
+<td data-label="Meaning">Time in which the GPUs of a pipeline wait, because the first pieces haven't arrived or the last ones have left.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-layers">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Byte-pair encoding, BPE</strong></td>
+<td data-label="Meaning">The method that builds a vocabulary by joining the most frequent pair of tokens, again and again.</td>
+<td data-label="Chapter"><a href="ch03.html#cutting-text-into-tokens">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Candidate pool</strong></td>
+<td data-label="Meaning">The 2,048 blocks of entries that layer 20 picks for each token. Later Reindex layers choose only from these.</td>
+<td data-label="Chapter"><a href="ch10.html#a-smaller-pool-for-later-searches">10</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Causal Encoder-Decoder, CED</strong></td>
+<td data-label="Meaning">V4.1's split of its 40 layers. The first 20 read the text, and the last 20 are needed only for writing.</td>
+<td data-label="Chapter"><a href="ch09.html#what-v41-changed">9</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Causal mask</strong></td>
+<td data-label="Meaning">The rule that a token sees only itself and the tokens before it.</td>
+<td data-label="Chapter"><a href="ch04.html#no-looking-ahead">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Checkpoint</strong></td>
+<td data-label="Meaning">A saved state of a model, from which training or serving can start again.</td>
+<td data-label="Chapter"><a href="ch21.html#when-a-machine-fails">21</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Chinchilla</strong></td>
+<td data-label="Meaning">A model from 2022. It showed that a fixed budget is best spent on fewer weights and more data than was usual.</td>
+<td data-label="Chapter"><a href="ch06.html#size-or-data">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Clipping</strong></td>
+<td data-label="Meaning">A limit on how far a number may go. In PPO and GRPO it limits how much one step can change the model.</td>
+<td data-label="Chapter"><a href="ch23.html#ppo-small-steps">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Compressed Sparse Attention, CSA</strong></td>
+<td data-label="Meaning">V4's attention in which neighbouring tokens share an entry and each token reads only 512 entries.</td>
+<td data-label="Chapter"><a href="ch08.html#merging-neighbours">8</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Confidence head</strong></td>
+<td data-label="Meaning">The part of the drafter that says how likely each guess is to be kept.</td>
+<td data-label="Chapter"><a href="ch28.html#how-sure-is-each-guess">28</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Constrained decoding</strong></td>
+<td data-label="Meaning">Writing in which only tokens that fit a rule are allowed, such as the form of a tool call.</td>
+<td data-label="Chapter"><a href="ch22.html#reading-the-reply">22</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Context parallelism</strong></td>
+<td data-label="Meaning">Splitting a long text into stretches, one for each GPU.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-experts-or-the-text">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Copies</strong></td>
+<td data-label="Meaning">The four versions of a token's vector that run through V4 and V4.1 side by side.</td>
+<td data-label="Chapter"><a href="ch13.html#four-copies-hyper-connections">13</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Cosine similarity</strong></td>
+<td data-label="Meaning">A measure of how alike two vectors are. It compares their directions and ignores their lengths.</td>
+<td data-label="Chapter"><a href="ch03.html#from-tokens-to-vectors">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Cross-entropy</strong></td>
+<td data-label="Meaning">Another name for surprise.</td>
+<td data-label="Chapter"><a href="ch03.html#how-good-was-the-guess">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>CSA2</strong></td>
+<td data-label="Meaning">Compressed Sparse Attention 2, V4.1's version of CSA. Later layers borrow the entries and the choices of earlier ones.</td>
+<td data-label="Chapter"><a href="ch10.html#the-layer-map">10</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Data parallelism</strong></td>
+<td data-label="Meaning">Giving each GPU, or group of GPUs, a whole copy of the model and a share of the batch.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-batch">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Decode</strong></td>
+<td data-label="Meaning">Writing an answer, one token after another.</td>
+<td data-label="Chapter"><a href="ch09.html">9</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Decoder</strong></td>
+<td data-label="Meaning">The last 20 layers of V4.1, which are needed for writing. In older models, the part that writes a translation.</td>
+<td data-label="Chapter"><a href="ch09.html#what-v41-changed">9</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>DeepInfer</strong></td>
+<td data-label="Meaning">DeepSeek's software for serving its models, published without some of its parts.</td>
+<td data-label="Chapter"><a href="ch26.html#how-it-works">26</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Distillation</strong></td>
+<td data-label="Meaning">Training a model on what another model, the teacher, would write.</td>
+<td data-label="Chapter"><a href="ch23.html#learning-from-a-teacher">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Dot product</strong></td>
+<td data-label="Meaning">Two vectors multiplied number by number, and the results added up.</td>
+<td data-label="Chapter"><a href="ch02.html#numbers-in-numbers-out">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Drafter</strong></td>
+<td data-label="Meaning">A small network that guesses the next few tokens, so that the main network only has to check them.</td>
+<td data-label="Chapter"><a href="ch28.html#guess-and-check">28</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>DSec</strong></td>
+<td data-label="Meaning">DeepSeek's platform for the sandboxes in which agents train.</td>
+<td data-label="Chapter"><a href="ch25.html#a-computer-for-every-attempt">25</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>DSpark</strong></td>
+<td data-label="Meaning">V4.1's drafter. It guesses five tokens in a round.</td>
+<td data-label="Chapter"><a href="ch28.html#the-drafter">28</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>E2M1, E4M3, E8M0</strong></td>
+<td data-label="Meaning">Number formats, named after their bits for the exponent and the mantissa. The first is FP4, the second FP8, and the third is used only for scales.</td>
+<td data-label="Chapter"><a href="ch11.html#what-a-number-in-bits-can-hold">11</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Effort</strong></td>
+<td data-label="Meaning">A number from 1 to 100 in the prompt. It tells the model how long to think.</td>
+<td data-label="Chapter"><a href="ch24.html#one-number-for-effort">24</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Embedding</strong></td>
+<td data-label="Meaning">The usual name for a token's row in the word table.</td>
+<td data-label="Chapter"><a href="ch03.html#from-tokens-to-vectors">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Encoder</strong></td>
+<td data-label="Meaning">The first 20 layers of V4.1, which read the text. Also the network that turns pictures into vectors.</td>
+<td data-label="Chapter"><a href="ch09.html#what-v41-changed">9</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Engram</strong></td>
+<td data-label="Meaning">Two large tables in which V4.1 looks up runs of two to four tokens.</td>
+<td data-label="Chapter"><a href="ch14.html">14</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Entry</strong></td>
+<td data-label="Meaning">What one layer stores for one token, or for a small group of tokens.</td>
+<td data-label="Chapter"><a href="ch07.html">7</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Epoch</strong></td>
+<td data-label="Meaning">One pass through all the training examples.</td>
+<td data-label="Chapter"><a href="ch02.html#many-examples">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Expert</strong></td>
+<td data-label="Meaning">One of many small networks in a layer. Each token goes to only a few of them.</td>
+<td data-label="Chapter"><a href="ch12.html#from-one-network-to-many">12</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Expert parallelism</strong></td>
+<td data-label="Meaning">Spreading the experts of each layer over many GPUs.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-experts-or-the-text">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Exponent</strong></td>
+<td data-label="Meaning">The part of a number format that sets how large the number is.</td>
+<td data-label="Chapter"><a href="ch05.html#smaller-numbers">5</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Feed-forward network</strong></td>
+<td data-label="Meaning">The part of a layer that works on each token alone.</td>
+<td data-label="Chapter"><a href="ch04.html#how-it-works">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Fill-in-the-middle</strong></td>
+<td data-label="Meaning">Training texts with their middle moved to the end, so that the model learns to fill gaps.</td>
+<td data-label="Chapter"><a href="ch17.html#pack">17</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Fingerprint</strong></td>
+<td data-label="Meaning">A long number worked out from a file's content. Files with the same one are the same.</td>
+<td data-label="Chapter"><a href="ch30.html#compare-the-files-first">30</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Full, Reindex, Reuse, Window</strong></td>
+<td data-label="Meaning">The four kinds of layer in V4.1. They differ in whether they make entries, choose entries, borrow both or use neither.</td>
+<td data-label="Chapter"><a href="ch10.html#the-layer-map">10</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Gate</strong></td>
+<td data-label="Meaning">The small part of a layer that picks the experts for each token. Engram has gates too, which set how much each copy gets of what it finds.</td>
+<td data-label="Chapter"><a href="ch12.html#from-one-network-to-many">12</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Generative reward model</strong></td>
+<td data-label="Meaning">A language model as a judge. It writes down its reasons before it gives a score.</td>
+<td data-label="Chapter"><a href="ch24.html#who-judges">24</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Gradient</strong></td>
+<td data-label="Meaning">The slopes of all weights together.</td>
+<td data-label="Chapter"><a href="ch02.html#what-each-weight-does-to-the-loss">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Gradient descent</strong></td>
+<td data-label="Meaning">Learning by moving each weight a small step against its slope.</td>
+<td data-label="Chapter"><a href="ch02.html#one-step-downhill">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Greedy decoding</strong></td>
+<td data-label="Meaning">Always taking the likeliest next token.</td>
+<td data-label="Chapter"><a href="ch03.html#writing-one-token-at-a-time">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>GRPO</strong></td>
+<td data-label="Meaning">Group Relative Policy Optimization. It writes several answers to the same question and compares each with their average.</td>
+<td data-label="Chapter"><a href="ch23.html#grpo-compare-answers-to-the-same-question">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Hash heads</strong></td>
+<td data-label="Meaning">Engram's eight ways to turn a run of tokens into a row number. Two runs that share a row in one rarely share it in all.</td>
+<td data-label="Chapter"><a href="ch14.html#several-hash-heads">14</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Head</strong></td>
+<td data-label="Meaning">One of several attentions that work side by side in a layer, each with queries of its own.</td>
+<td data-label="Chapter"><a href="ch04.html#many-heads">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Head-wise Muon</strong></td>
+<td data-label="Meaning">Muon applied to each head's part of the query matrix on its own.</td>
+<td data-label="Chapter"><a href="ch18.html#splitting-by-head">18</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Heavily Compressed Attention, HCA</strong></td>
+<td data-label="Meaning">V4's attention in which 128 tokens share one entry and all entries are read. V4.1 doesn't have it.</td>
+<td data-label="Chapter"><a href="ch08.html#merging-neighbours">8</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Hyper-Connections</strong></td>
+<td data-label="Meaning">A design in which several copies of the vector run through the network and are mixed at each step.</td>
+<td data-label="Chapter"><a href="ch13.html#four-copies-hyper-connections">13</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Image tokens</strong></td>
+<td data-label="Meaning">The vectors that stand for a picture in the text. Each covers 42 × 42 pixels.</td>
+<td data-label="Chapter"><a href="ch15.html#from-patches-to-tokens">15</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Index key</strong></td>
+<td data-label="Meaning">A short list of 128 numbers stored beside an entry. The indexer compares it with a query.</td>
+<td data-label="Chapter"><a href="ch08.html#choosing-what-to-read">8</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Indexer</strong></td>
+<td data-label="Meaning">A small extra attention that scores all entries and keeps the best 512.</td>
+<td data-label="Chapter"><a href="ch08.html#choosing-what-to-read">8</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Input weights, output weights</strong></td>
+<td data-label="Meaning">The numbers that say how much of each copy a sublayer reads, and how much of its result each copy gets.</td>
+<td data-label="Chapter"><a href="ch13.html#four-copies-hyper-connections">13</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Kernel</strong></td>
+<td data-label="Meaning">A small program that a GPU runs on many threads at once.</td>
+<td data-label="Chapter"><a href="ch19.html#what-a-kernel-does">19</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>KL divergence</strong></td>
+<td data-label="Meaning">A measure of how far one list of probabilities is from another.</td>
+<td data-label="Chapter"><a href="ch23.html#learning-from-a-teacher">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>KV cache</strong></td>
+<td data-label="Meaning">The store of the entries that later tokens need. Without it, each new token would read the whole text again.</td>
+<td data-label="Chapter"><a href="ch04.html#what-can-be-kept">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Layer</strong></td>
+<td data-label="Meaning">A part of the network that all tokens pass through, one after the other. V4.1 has 40.</td>
+<td data-label="Chapter"><a href="ch04.html#adding-not-replacing">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Learning rate</strong></td>
+<td data-label="Meaning">The number that sets how long each training step is.</td>
+<td data-label="Chapter"><a href="ch02.html#one-step-downhill">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Leash</strong></td>
+<td data-label="Meaning">The part of the training goal that charges a model for moving away from its earlier version.</td>
+<td data-label="Chapter"><a href="ch23.html#ppo-small-steps">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Logit</strong></td>
+<td data-label="Meaning">The score of a token before softmax turns all scores into probabilities.</td>
+<td data-label="Chapter"><a href="ch03.html#from-a-vector-to-a-guess">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Long-range entries</strong></td>
+<td data-label="Meaning">The entries that stay in the cache for the whole session, unlike those in the windows.</td>
+<td data-label="Chapter"><a href="ch26.html#the-cache-in-pages">26</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Loss</strong></td>
+<td data-label="Meaning">The number that says how wrong a network's answer was.</td>
+<td data-label="Chapter"><a href="ch02.html#how-wrong-was-it">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Loss spike</strong></td>
+<td data-label="Meaning">A sudden jump of the loss during training.</td>
+<td data-label="Chapter"><a href="ch21.html#when-the-loss-jumps">21</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Mantissa</strong></td>
+<td data-label="Meaning">The part of a number format that sets how exact the number is.</td>
+<td data-label="Chapter"><a href="ch05.html#smaller-numbers">5</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Markov head</strong></td>
+<td data-label="Meaning">The part of the drafter that makes each guess fit the one before it.</td>
+<td data-label="Chapter"><a href="ch28.html#guesses-that-fit-together">28</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Matrix</strong></td>
+<td data-label="Meaning">A table of numbers. In a network, it holds the weights of a layer.</td>
+<td data-label="Chapter"><a href="ch02.html#numbers-in-numbers-out">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Merge</strong></td>
+<td data-label="Meaning">A rule that joins two tokens into one.</td>
+<td data-label="Chapter"><a href="ch03.html#cutting-text-into-tokens">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Merging</strong></td>
+<td data-label="Meaning">Combining the weights of several training runs into one model.</td>
+<td data-label="Chapter"><a href="ch24.html#runs-that-are-merged">24</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>mHC</strong></td>
+<td data-label="Meaning">Manifold-constrained Hyper-Connections. The copies are mixed only by weighted averages, which keeps training stable.</td>
+<td data-label="Chapter"><a href="ch13.html#rows-and-columns-that-add-up-to-one">13</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Micro-batches</strong></td>
+<td data-label="Meaning">Pieces of a batch that pass through a pipeline one after another.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-layers">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Mixing table</strong></td>
+<td data-label="Meaning">The 4 × 4 weights with which mHC makes the new copies out of the old ones.</td>
+<td data-label="Chapter"><a href="ch13.html#four-copies-hyper-connections">13</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Mixture of experts</strong></td>
+<td data-label="Meaning">A layer with many small networks and a gate that picks a few for each token.</td>
+<td data-label="Chapter"><a href="ch12.html#from-one-network-to-many">12</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>MLA</strong></td>
+<td data-label="Meaning">Multi-head Latent Attention. One short summary for each token replaces the keys and values of all heads.</td>
+<td data-label="Chapter"><a href="ch07.html#storing-a-summary-instead">7</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Momentum</strong></td>
+<td data-label="Meaning">A running average of recent gradients.</td>
+<td data-label="Chapter"><a href="ch18.html#from-gradient-to-step">18</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Multi-query attention</strong></td>
+<td data-label="Meaning">Attention in which all heads share one key and one value for each token.</td>
+<td data-label="Chapter"><a href="ch07.html#sharing-keys-and-values">7</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Muon</strong></td>
+<td data-label="Meaning">The optimiser for most of V4.1's matrices. It pushes with equal strength in every direction.</td>
+<td data-label="Chapter"><a href="ch18.html#muon-one-update-for-a-whole-matrix">18</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>NVLink, InfiniBand</strong></td>
+<td data-label="Meaning">The links between the GPUs of a machine, and between machines. The first is much faster.</td>
+<td data-label="Chapter"><a href="ch05.html#when-one-gpu-isnt-enough">5</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>On-policy distillation, OPD</strong></td>
+<td data-label="Meaning">Distillation on answers that the student itself writes. The teacher says at each token what it would have written.</td>
+<td data-label="Chapter"><a href="ch23.html#learning-from-a-teacher">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Optimiser</strong></td>
+<td data-label="Meaning">The rule that turns gradients into new weights.</td>
+<td data-label="Chapter"><a href="ch06.html#what-training-keeps">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Optimiser state</strong></td>
+<td data-label="Meaning">The numbers that the optimiser keeps from one step to the next.</td>
+<td data-label="Chapter"><a href="ch18.html#who-updates-what">18</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Output head</strong></td>
+<td data-label="Meaning">The table with which a vector is compared to find the next token. It has a row for each token of the vocabulary.</td>
+<td data-label="Chapter"><a href="ch03.html#from-a-vector-to-a-guess">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Overfitting</strong></td>
+<td data-label="Meaning">Learning the examples by heart instead of what they have in common.</td>
+<td data-label="Chapter"><a href="ch02.html#learning-or-memorising">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Packing</strong></td>
+<td data-label="Meaning">Joining short documents into sequences of equal length.</td>
+<td data-label="Chapter"><a href="ch17.html#pack">17</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Pages</strong></td>
+<td data-label="Meaning">Pieces of equal size into which the cache is cut, so that no large gap has to be found for a session.</td>
+<td data-label="Chapter"><a href="ch26.html#the-cache-in-pages">26</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Parameters</strong></td>
+<td data-label="Meaning">The numbers that training sets and that stay the same for every text. Most of them are weights.</td>
+<td data-label="Chapter"><a href="ch01.html#size-and-work">1</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Pass@1</strong></td>
+<td data-label="Meaning">The share of tasks solved with a single attempt.</td>
+<td data-label="Chapter"><a href="ch29.html#what-a-score-counts">29</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Patch</strong></td>
+<td data-label="Meaning">A square of 14 × 14 pixels, the smallest piece of a picture that the model works with.</td>
+<td data-label="Chapter"><a href="ch15.html#from-pixels-to-patches">15</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Pipeline parallelism</strong></td>
+<td data-label="Meaning">Giving each GPU some consecutive layers.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-layers">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Policy</strong></td>
+<td data-label="Meaning">The model, seen as the one who decides what to write next.</td>
+<td data-label="Chapter"><a href="ch23.html#learning-from-a-score">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>PPO</strong></td>
+<td data-label="Meaning">Proximal Policy Optimization. Reinforcement learning that limits how far the model can move in one step.</td>
+<td data-label="Chapter"><a href="ch23.html#ppo-small-steps">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Prefill</strong></td>
+<td data-label="Meaning">Reading a prompt, with many tokens at once.</td>
+<td data-label="Chapter"><a href="ch09.html">9</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Prefix cache</strong></td>
+<td data-label="Meaning">Stored entries of earlier prompts, for later requests that begin with the same tokens.</td>
+<td data-label="Chapter"><a href="ch27.html#finding-a-stored-beginning">27</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Projector</strong></td>
+<td data-label="Meaning">The two matrices that turn the vectors of a picture into vectors of the main network's size.</td>
+<td data-label="Chapter"><a href="ch15.html#from-patches-to-tokens">15</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Quantisation-aware training, QAT</strong></td>
+<td data-label="Meaning">Training with the rounding already in place, so that the model gets used to it.</td>
+<td data-label="Chapter"><a href="ch11.html#getting-used-to-fp4">11</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Query, key, value</strong></td>
+<td data-label="Meaning">The three lists that attention makes from a token: what it looks for, what it can be found by, and what it hands over.</td>
+<td data-label="Chapter"><a href="ch04.html#looking-back">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Recomputation</strong></td>
+<td data-label="Meaning">Forgetting activations and working them out again in the backward pass, to save memory.</td>
+<td data-label="Chapter"><a href="ch06.html#doing-some-work-twice">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Reinforcement learning, RL</strong></td>
+<td data-label="Meaning">Learning from scores for the model's own answers.</td>
+<td data-label="Chapter"><a href="ch23.html#learning-from-a-score">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Relative change</strong></td>
+<td data-label="Meaning">The size of a difference between two sets of weights, divided by the size of the weights.</td>
+<td data-label="Chapter"><a href="ch30.html#how-far-the-weights-moved">30</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>ReLU</strong></td>
+<td data-label="Meaning">The simplest way to put a bend into a network: negative numbers become 0.</td>
+<td data-label="Chapter"><a href="ch02.html#numbers-in-numbers-out">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Replica</strong></td>
+<td data-label="Meaning">A whole copy of the model on one GPU, or spread over a group of GPUs.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-batch">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Residual stream</strong></td>
+<td data-label="Meaning">The vector of a token on its way through the layers. Each layer adds to it.</td>
+<td data-label="Chapter"><a href="ch04.html#adding-not-replacing">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Reward</strong></td>
+<td data-label="Meaning">The score of an answer in reinforcement learning.</td>
+<td data-label="Chapter"><a href="ch23.html#learning-from-a-score">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Reward hacking</strong></td>
+<td data-label="Meaning">Getting a high score without doing what was meant.</td>
+<td data-label="Chapter"><a href="ch23.html#where-scores-come-from">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>RMSNorm</strong></td>
+<td data-label="Meaning">A step that brings a vector to a standard size.</td>
+<td data-label="Chapter"><a href="ch04.html#adding-not-replacing">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>RoPE</strong></td>
+<td data-label="Meaning">Rotary position embedding. It turns pairs of numbers by an angle that depends on the token's position.</td>
+<td data-label="Chapter"><a href="ch04.html#where-a-token-stands">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Routed expert, shared expert</strong></td>
+<td data-label="Meaning">An expert that the gate has to choose, and the one that every token passes through.</td>
+<td data-label="Chapter"><a href="ch12.html#many-small-experts-and-one-for-everyone">12</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Routing replay</strong></td>
+<td data-label="Meaning">Training with the experts that were chosen when an answer was written, and not with a new choice.</td>
+<td data-label="Chapter"><a href="ch25.html#stopping-at-any-token">25</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Rubric</strong></td>
+<td data-label="Meaning">A list of criteria for judging an answer.</td>
+<td data-label="Chapter"><a href="ch24.html#who-judges">24</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Sampling</strong></td>
+<td data-label="Meaning">Drawing the next token at random, with the probabilities that the model gives.</td>
+<td data-label="Chapter"><a href="ch03.html#writing-one-token-at-a-time">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Sandbox</strong></td>
+<td data-label="Meaning">A closed-off computer for one attempt of an agent, which is thrown away afterwards.</td>
+<td data-label="Chapter"><a href="ch25.html#a-computer-for-every-attempt">25</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Saturated</strong></td>
+<td data-label="Meaning">Said of a test that is too easy to tell good models apart.</td>
+<td data-label="Chapter"><a href="ch29.html#when-a-test-stops-working">29</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Scaffold</strong></td>
+<td data-label="Meaning">The program around the model that runs its tools and hands back the results.</td>
+<td data-label="Chapter"><a href="ch24.html#runs-that-are-merged">24</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Scale</strong></td>
+<td data-label="Meaning">A number that a group of small numbers shares, and by which each of them is multiplied.</td>
+<td data-label="Chapter"><a href="ch11.html#one-multiplier-for-many-numbers">11</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Scaling laws</strong></td>
+<td data-label="Meaning">Curves that show how the loss falls with more weights, more data and more arithmetic.</td>
+<td data-label="Chapter"><a href="ch06.html#size-or-data">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>SFT</strong></td>
+<td data-label="Meaning">Supervised fine-tuning, ordinary training on examples worth imitating.</td>
+<td data-label="Chapter"><a href="ch23.html#learning-from-examples">23</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>SiLU</strong></td>
+<td data-label="Meaning">A smoother bend than ReLU, used in V4.1.</td>
+<td data-label="Chapter"><a href="ch04.html#working-on-each-token-alone">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Singular values</strong></td>
+<td data-label="Meaning">Numbers that say how strongly a matrix acts along each of its main directions.</td>
+<td data-label="Chapter"><a href="ch18.html#muon-one-update-for-a-whole-matrix">18</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Sinkhorn balancing</strong></td>
+<td data-label="Meaning">The optimiser for V4.1's large tables. It divides rows and columns by their lengths, in turns.</td>
+<td data-label="Chapter"><a href="ch18.html#balancing-the-largest-tables">18</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Sinkhorn-Knopp</strong></td>
+<td data-label="Meaning">A method that makes all rows and columns of a table add up to 1.</td>
+<td data-label="Chapter"><a href="ch13.html#rows-and-columns-that-add-up-to-one">13</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>SM</strong></td>
+<td data-label="Meaning">Streaming multiprocessor, one of the many small processors of a GPU.</td>
+<td data-label="Chapter"><a href="ch05.html#many-small-processors">5</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Softmax</strong></td>
+<td data-label="Meaning">A formula that turns scores into probabilities, or into weights that add up to 1.</td>
+<td data-label="Chapter"><a href="ch03.html#from-a-vector-to-a-guess">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Sparse attention</strong></td>
+<td data-label="Meaning">Attention in which a token reads only some of the stored entries.</td>
+<td data-label="Chapter"><a href="ch08.html#choosing-what-to-read">8</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Special token</strong></td>
+<td data-label="Meaning">An entry of the vocabulary that ordinary text is never cut into. It marks who speaks, for example.</td>
+<td data-label="Chapter"><a href="ch22.html#marks-that-ordinary-text-cant-make">22</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Specialist</strong></td>
+<td data-label="Meaning">A model trained for one area, which later serves as a teacher.</td>
+<td data-label="Chapter"><a href="ch24.html#specialists-first">24</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Speculative decoding</strong></td>
+<td data-label="Meaning">Letting a drafter guess tokens, and checking all guesses in one pass of the main network.</td>
+<td data-label="Chapter"><a href="ch28.html#guess-and-check">28</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Standard error</strong></td>
+<td data-label="Meaning">The typical distance between a measured score and the one that endless attempts would give.</td>
+<td data-label="Chapter"><a href="ch29.html#how-much-of-it-is-luck">29</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Straight-through estimator</strong></td>
+<td data-label="Meaning">A trick for training with rounding: the backward pass acts as if there were none.</td>
+<td data-label="Chapter"><a href="ch11.html#getting-used-to-fp4">11</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Sublayers</strong></td>
+<td data-label="Meaning">The two parts of a layer: attention, and the feed-forward network or the experts.</td>
+<td data-label="Chapter"><a href="ch04.html#how-it-works">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Surprise</strong></td>
+<td data-label="Meaning">How unlikely the model thought the token that came. It's the loss of a language model.</td>
+<td data-label="Chapter"><a href="ch03.html#how-good-was-the-guess">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>SwiGLU</strong></td>
+<td data-label="Meaning">The kind of feed-forward network that V4.1 uses, also inside each expert.</td>
+<td data-label="Chapter"><a href="ch04.html#working-on-each-token-alone">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Temperature</strong></td>
+<td data-label="Meaning">A number that sets how daring sampling is. At 1, the model's own probabilities are used.</td>
+<td data-label="Chapter"><a href="ch03.html#writing-one-token-at-a-time">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Tensor parallelism</strong></td>
+<td data-label="Meaning">Cutting every matrix across GPUs.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-matrices">6</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Test set, validation set</strong></td>
+<td data-label="Meaning">Examples kept out of training. One is for the final verdict, and the other for choosing along the way.</td>
+<td data-label="Chapter"><a href="ch02.html#learning-or-memorising">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Thinking mode, chat mode</strong></td>
+<td data-label="Meaning">Two ways to end a prompt. In the first the model thinks before it answers, and in the second it answers at once.</td>
+<td data-label="Chapter"><a href="ch22.html#thinking-open-or-closed">22</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Tile</strong></td>
+<td data-label="Meaning">A small piece of a matrix that one block of a GPU's threads works on.</td>
+<td data-label="Chapter"><a href="ch19.html#tiles-how-a-kernel-multiplies-matrices">19</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Tokeniser</strong></td>
+<td data-label="Meaning">The program that cuts text into tokens.</td>
+<td data-label="Chapter"><a href="ch17.html#the-tokeniser">17</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Tokens</strong></td>
+<td data-label="Meaning">Words and pieces of words, the units in which a language model reads and writes.</td>
+<td data-label="Chapter"><a href="ch03.html#cutting-text-into-tokens">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Tool call</strong></td>
+<td data-label="Meaning">A piece of the model's output that asks the app to run something.</td>
+<td data-label="Chapter"><a href="ch22.html#calling-a-tool">22</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Top-p</strong></td>
+<td data-label="Meaning">A limit for sampling: only the likeliest tokens are used, up to a share p of the probability.</td>
+<td data-label="Chapter"><a href="ch03.html#writing-one-token-at-a-time">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Transformer</strong></td>
+<td data-label="Meaning">A network of many layers of the same kind, each with attention and a feed-forward network.</td>
+<td data-label="Chapter"><a href="ch04.html">4</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Vector</strong></td>
+<td data-label="Meaning">A list of numbers.</td>
+<td data-label="Chapter"><a href="ch02.html#numbers-in-numbers-out">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Vocabulary</strong></td>
+<td data-label="Meaning">The list of all tokens that a model knows.</td>
+<td data-label="Chapter"><a href="ch03.html#cutting-text-into-tokens">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Wave</strong></td>
+<td data-label="Meaning">A round in which the SMs of a GPU take on new blocks of work.</td>
+<td data-label="Chapter"><a href="ch19.html#what-a-kernel-does">19</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Weight</strong></td>
+<td data-label="Meaning">A number by which an input is multiplied. Training sets the weights.</td>
+<td data-label="Chapter"><a href="ch02.html#numbers-in-numbers-out">2</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Weight decay</strong></td>
+<td data-label="Meaning">Shrinking every weight a little at each step.</td>
+<td data-label="Chapter"><a href="ch18.html#from-gradient-to-step">18</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Window</strong></td>
+<td data-label="Meaning">The latest 128 tokens, which every layer keeps in full.</td>
+<td data-label="Chapter"><a href="ch08.html#keeping-the-last-few-tokens">8</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>Word table</strong></td>
+<td data-label="Meaning">The table with a row of 5,120 numbers for each token of the vocabulary.</td>
+<td data-label="Chapter"><a href="ch03.html#from-tokens-to-vectors">3</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>WSD</strong></td>
+<td data-label="Meaning">Warm-up, stable, decay: the usual shape of the learning rate over a run.</td>
+<td data-label="Chapter"><a href="ch21.html#the-learning-rate-up-level-down-level">21</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>YaRN</strong></td>
+<td data-label="Meaning">A way to stretch rotary positions to longer texts than the model was trained on.</td>
+<td data-label="Chapter"><a href="ch08.html#positions-up-to-a-million-tokens">8</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>YOCO</strong></td>
+<td data-label="Meaning">You Only Cache Once, the design from 2024 on which V4.1's encoder and decoder build.</td>
+<td data-label="Chapter"><a href="ch09.html#one-store-for-the-top-half-yoco">9</a></td>
+</tr>
+<tr>
+<td data-label="Word"><strong>ZeRO</strong></td>
+<td data-label="Meaning">A way to share out gradients and optimiser state among replicas, so that nothing is kept twice.</td>
+<td data-label="Chapter"><a href="ch06.html#splitting-the-batch">6</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>This appendix has no sources of its own. They're listed in the chapters that it links to.</em></p>
 </section>
 </main>
 <nav class="pager" aria-label="Pages">
@@ -617,7 +1624,7 @@
   <a class="pager-next" href="appendix-e.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix E · What isn&#x27;t public</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 288" width="760" height="288" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 27.1. What one turn of a conversation adds to the store</title>
+<desc id="d">A bar chart with three pairs of bars, for turns that add 500, 2,000 and 10,000 tokens. The upper bar of each pair is V4-Flash and the lower one V4.1-Flash. V4-Flash's bars have a blue part for the long-range entries, which grows with the turn, and an orange part for the windows at two places, which is always 6.4 MB. The totals are 8.2, 13.5 and 41.6 MB. In the turn of 500 tokens nearly everything is windows, and in the turn of 2,000 tokens nearly half. V4.1-Flash stores no windows on SSDs, so its bars are only blue and much shorter: 0.4, 1.8 and 8.9 MB.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="288.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">What one turn adds to the SSDs, in MB</text>
+<rect x="16.00" y="39.00" width="14.00" height="14.00" fill="#257de0" rx="2"/>
+<text x="38" y="51" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">long-range entries</text>
+<rect x="160.00" y="39.00" width="14.00" height="14.00" fill="#f47230" rx="2"/>
+<text x="182" y="51" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">windows at two places</text>
+<text x="16" y="107" font-size="13" font-weight="600" fill="#191919" text-anchor="start">500 new tokens</text>
+<text x="202" y="90" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">V4-Flash</text>
+<rect x="210.00" y="76.00" width="20.08" height="19.00" fill="#257de0" rx="2"/>
+<rect x="231.58" y="76.00" width="71.97" height="19.00" fill="#f47230" rx="2"/>
+<text x="310.551" y="90" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">8.2</text>
+<text x="202" y="116" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">V4.1-Flash</text>
+<rect x="210.00" y="102.00" width="5.09" height="19.00" fill="#257de0" rx="2"/>
+<text x="222.086" y="116" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">0.4</text>
+<text x="16" y="181" font-size="13" font-weight="600" fill="#191919" text-anchor="start">2,000 new tokens</text>
+<text x="202" y="164" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">V4-Flash</text>
+<rect x="210.00" y="150.00" width="80.32" height="19.00" fill="#257de0" rx="2"/>
+<rect x="291.82" y="150.00" width="71.97" height="19.00" fill="#f47230" rx="2"/>
+<text x="370.791" y="164" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">13.5</text>
+<text x="202" y="190" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">V4.1-Flash</text>
+<rect x="210.00" y="176.00" width="20.34" height="19.00" fill="#257de0" rx="2"/>
+<text x="237.343" y="190" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">1.8</text>
+<text x="16" y="255" font-size="13" font-weight="600" fill="#191919" text-anchor="start">10,000 new tokens</text>
+<text x="202" y="238" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">V4-Flash</text>
+<rect x="210.00" y="224.00" width="401.60" height="19.00" fill="#257de0" rx="2"/>
+<rect x="613.10" y="224.00" width="71.97" height="19.00" fill="#f47230" rx="2"/>
+<text x="692.071" y="238" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">41.6</text>
+<text x="202" y="264" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">V4.1-Flash</text>
+<rect x="210.00" y="250.00" width="101.71" height="19.00" fill="#257de0" rx="2"/>
+<text x="318.714" y="264" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">8.9</text>
+</svg>

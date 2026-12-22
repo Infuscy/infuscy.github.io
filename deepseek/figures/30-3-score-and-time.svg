@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 352" width="760" height="352" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 30.3. Score against time</title>
+<desc id="d">Two line charts of the score against the minutes one task takes. Each version has a line with three points, for low, high and maximum effort. On DeepSWE v1.1, 1017 scores 74% in 28, 76% in 34, 80% in 48 minutes, and 1214 scores 81% in 14, 83% in 19, 83% in 21 minutes. On Terminal-Bench 4.1, 1017 scores 33% in 67, 33% in 82, 39% in 88 minutes, and 1214 scores 48% in 39, 51% in 50, 61% in 58 minutes. In both charts, the orange line of 1214 lies above the blue line of 1017 and to its left, so it scores more in less time. The values are read from the chart in the model card.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="352.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Score in %, against minutes for one task</text>
+<circle cx="486.00" cy="21.00" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="497" y="26" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">1017, October</text>
+<circle cx="612.00" cy="21.00" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="623" y="26" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">1214, December</text>
+<text x="177" y="58" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">DeepSWE v1.1</text>
+<rect x="32.00" y="72.00" width="298.00" height="232.00" fill="#f5f5f5" rx="6"/>
+<line x1="36.00" y1="290.00" x2="326.00" y2="290.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="36.00" y1="222.67" x2="326.00" y2="222.67" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="36.00" y1="155.33" x2="326.00" y2="155.33" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="36.00" y1="88.00" x2="326.00" y2="88.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="26" y="294" font-size="12" font-weight="400" fill="#666666" text-anchor="end">70</text>
+<text x="26" y="226.667" font-size="12" font-weight="400" fill="#666666" text-anchor="end">75</text>
+<text x="26" y="159.333" font-size="12" font-weight="400" fill="#666666" text-anchor="end">80</text>
+<text x="26" y="92" font-size="12" font-weight="400" fill="#666666" text-anchor="end">85</text>
+<text x="42" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">10</text>
+<text x="110" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">20</text>
+<text x="178" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">30</text>
+<text x="246" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">40</text>
+<text x="314" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">50</text>
+<line x1="166.98" y1="231.42" x2="205.74" y2="207.45" stroke="#257de0" stroke-width="2"/>
+<line x1="205.74" y1="207.45" x2="297.14" y2="149.95" stroke="#257de0" stroke-width="2"/>
+<circle cx="166.98" cy="231.42" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="166.984" y="251.42" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">low</text>
+<circle cx="205.74" cy="207.45" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="215.744" y="223.449" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">high</text>
+<circle cx="297.14" cy="149.95" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="288.136" y="141.947" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">maximum</text>
+<line x1="71.10" y1="147.25" x2="104.15" y2="113.86" stroke="#f47230" stroke-width="2"/>
+<line x1="104.15" y1="113.86" x2="120.06" y2="116.82" stroke="#f47230" stroke-width="2"/>
+<circle cx="71.10" cy="147.25" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="70.104" y="168.253" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">low</text>
+<circle cx="104.15" cy="113.86" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="101.152" y="101.856" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">high</text>
+<circle cx="120.06" cy="116.82" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="131.064" y="121.819" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">maximum</text>
+<text x="569" y="58" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">Terminal-Bench 4.1</text>
+<rect x="424.00" y="72.00" width="298.00" height="232.00" fill="#f5f5f5" rx="6"/>
+<line x1="428.00" y1="290.00" x2="718.00" y2="290.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="428.00" y1="239.50" x2="718.00" y2="239.50" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="428.00" y1="189.00" x2="718.00" y2="189.00" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="428.00" y1="138.50" x2="718.00" y2="138.50" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="428.00" y1="88.00" x2="718.00" y2="88.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="418" y="294" font-size="12" font-weight="400" fill="#666666" text-anchor="end">30</text>
+<text x="418" y="243.5" font-size="12" font-weight="400" fill="#666666" text-anchor="end">40</text>
+<text x="418" y="193" font-size="12" font-weight="400" fill="#666666" text-anchor="end">50</text>
+<text x="418" y="142.5" font-size="12" font-weight="400" fill="#666666" text-anchor="end">60</text>
+<text x="418" y="92" font-size="12" font-weight="400" fill="#666666" text-anchor="end">70</text>
+<text x="434" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">30</text>
+<text x="502" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">45</text>
+<text x="570" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">60</text>
+<text x="638" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">75</text>
+<text x="706" y="322" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">90</text>
+<line x1="603.73" y1="274.70" x2="670.64" y2="273.54" stroke="#257de0" stroke-width="2"/>
+<line x1="670.64" y1="273.54" x2="695.39" y2="245.06" stroke="#257de0" stroke-width="2"/>
+<circle cx="603.73" cy="274.70" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="603.728" y="295.698" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">low</text>
+<circle cx="670.64" cy="273.54" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="670.64" y="294.537" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">high</text>
+<circle cx="695.39" cy="245.06" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="703.392" y="233.055" font-size="12.5" font-weight="400" fill="#191919" text-anchor="end">maximum</text>
+<line x1="476.98" y1="200.97" x2="525.12" y2="181.88" stroke="#f47230" stroke-width="2"/>
+<line x1="525.12" y1="181.88" x2="562.11" y2="134.11" stroke="#f47230" stroke-width="2"/>
+<circle cx="476.98" cy="200.97" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="476.976" y="221.968" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">low</text>
+<circle cx="525.12" cy="181.88" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="529.12" y="202.88" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">high</text>
+<circle cx="562.11" cy="134.11" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="562.112" y="121.107" font-size="12.5" font-weight="400" fill="#191919" text-anchor="middle">maximum</text>
+<text x="380" y="342" font-size="12.5" font-weight="400" fill="#666666" text-anchor="middle">minutes for one task</text>
+</svg>

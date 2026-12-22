@@ -1,6 +1,6 @@
 # 8. Fewer entries: compressed sparse attention
 
-*Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part II, A smaller memory. First draft, 15 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 [Chapter 7](07-smaller-entries.md) made each entry small. This chapter makes entries fewer, and lets each new token read only a few hundred of them. It follows DeepSeek from sparse attention built into training from the start (NSA), through a small scorer that picks which tokens to read (V3.2), to V4, which merges neighbouring tokens into one entry before anything is stored. It ends with DeepSeek-V4.1-Flash-1214, where a new token reads at most 640 entries in each layer, whether its session holds a thousand tokens or a million.
 

@@ -1,6 +1,6 @@
 # 11. Fewer bits: FP8 and FP4
 
-*Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part II, A smaller memory. First draft, 15 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 [Chapter 10](10-fewer-layers-that-store.md) left DeepSeek-V4.1-Flash-1214 with 2.5 stored entries per token. This chapter makes each entry smaller by spending fewer bits on each number. V4.1 keeps its stores in 4-bit numbers, its windows in 8-bit numbers, and nearly all its weights in one or the other. It gets there in two steps: it trains with 8-bit arithmetic, then rounds to 4 bits during post-training so that the model learns to live with them. The last recalculation of the book's main number lands on 890 bytes per token.
 
@@ -92,7 +92,7 @@ DeepSeek-V3, released in December 2024, was trained in FP8 ([§3.3](https://arxi
 - **Scales from current values.** Each group's scale comes from its largest value at that moment, not from a history of earlier steps ([§3.3.2](https://arxiv.org/html/2412.19437v2#S3.SS3.SSS2)).
 - **Sums moved to FP32.** On the H800, the sums inside an FP8 multiplication keep only about 14 bits, which gave errors of up to nearly 2% on sums of 4,096 products. So every 128 products, the partial sum is added into FP32 ([§3.3.2](https://arxiv.org/html/2412.19437v2#S3.SS3.SSS2)).
 
-Tested at two smaller sizes on about a trillion tokens, the loss stayed within 0.25% of the loss of BF16 training ([Appendix B.1](https://arxiv.org/html/2412.19437v2#A2.SS1)).
+Tested at two smaller sizes on about a trillion tokens, the loss stayed within 0.25% of the loss of BF16 training ([§3.3](https://arxiv.org/html/2412.19437v2#S3.SS3)).
 
 The V4 and V4.1 reports say little about the precision of pre-training. V4's refers to "the existing FP8 training framework" when it adds FP4 ([V4 report, §5.2.1](https://arxiv.org/html/2606.19348v1#S5.SS2.SSS1)). V4.1's adds only that during training, the tables of Engram ([chapter 14](14-engram.md)) are stored and read in FP8 ([§3.1.3](https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3)). The released checkpoint shows the formats that training produced. In 1214's, the attention projections, the weights that make index queries and the shared expert are in E4M3, with one E8M0 scale for every block of 32 × 32 weights. The compressor, the weights that make index keys, the gate, the embeddings, the output head and the norms are in BF16, and a few small parameters in FP32 ([one of its files](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model-00005-of-00048.safetensors)).
 
@@ -285,7 +285,7 @@ Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../s
 |---|---|---|
 | [DeepSeek-V4.1 report](https://arxiv.org/abs/2609.19969), §1, §2.4.2, §2.4.4, §3.1.3, Figures 1 and 2 | The FP4 stores, the bound on their numbers, the window in FP8, QAT, the 890 bytes | `deepseek2026v41` |
 | [DeepSeek-V4 report](https://arxiv.org/abs/2606.19348), §1, §5.2.1 | QAT for experts and the indexer, the straight-through estimator, FP4 speed | `deepseek2026v4` |
-| [DeepSeek-V3 report](https://arxiv.org/abs/2412.19437), §3.3, Appendix B.1 | Training in FP8; FP8 loss comparison | `deepseek2024v3` |
+| [DeepSeek-V3 report](https://arxiv.org/abs/2412.19437), §3.3 | Training in FP8 | `deepseek2024v3` |
 | [1214 repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | Settings, the rounding code, the checkpoint's formats | `deepseek2026v41flash1214` |
 | [V4-Flash repository](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) | V4's blocks, groups and Hadamard transform | `deepseek2026v4flash` |
 | [FP8 Formats for Deep Learning](https://arxiv.org/abs/2209.05433) | E4M3 and E5M2 | `micikevicius2022fp8` |

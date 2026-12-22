@@ -1,13 +1,24 @@
 #!/usr/bin/env python3
 """Build the web edition of HOW DEEPSEEK WORKS for infuscy.github.io.
 
-Source: deepseek/chapters/[0-9][0-9]-*.md and deepseek/appendices/[A-F]-*.md, copied
-from the book's repository (https://github.com/Infuscy/DeepSeekBook, commit 7fec20e);
-deepseek/figures/*.svg are its 93 original figures and deepseek/How-DeepSeek-Works.pdf
-its 425-page PDF. Each chapter and appendix becomes one reader page in deepseek/:
+Source: the book's repository (C:/GIT/DeepSeekBook, private on GitHub), copied into
+deepseek/ at commit 3bb0859, the edition of 22 December 2026:
+
+    chapters/[0-9][0-9]-*.md, appendices/[A-F]-*.md, outline.md, sources/catalogue.md
+    sources/references.bib           served as it is
+    figures/*.svg                    the figures (chapters/figures/ in the book)
+    How-DeepSeek-Works.pdf           the PDF (dist/how-deepseek-works.pdf in the book)
+
+To bring in a newer edition, copy those files again, delete the figures the book no
+longer uses (the audit names them), and set EDITION, EDITION_NOTE and TRANSPARENCY. Then
+run scripts/make_deepseek_card.py too: the share image shows the edition's date.
+
+Each chapter and appendix becomes one reader page in deepseek/:
 
     ch01.html … ch31.html            "1. The model you're going to build" …
     appendix-a.html … appendix-f.html  the six appendices
+    outline.html, sources.html       the outline and the source catalogue, outside the
+                                     reading order: no previous/next, not in the contents
 
 plus deepseek/index.html (cover and contents, with Jekyll front matter so the book is
 in feed.xml and the sitemap) and _data/deepseek_pages.json (the page list the sitemap
@@ -28,19 +39,24 @@ The text is never rewritten, only marked up for reading:
   * every H2 section                           -> a .chapter-sec.sec-* section; "The
     blueprint page" becomes the blueprint sheet (.blueprint), and an "In this chapter"
     list links all its H2s
-  * links between chapters and appendices      -> the page URLs; links to the upstream
-    outline, catalogue, bibliography and helper script -> pinned GitHub URLs
+  * links between the book's files              -> the page URLs, and the served .bib.
+    Nothing links to the book's repository: it is private, so readers would get a 404
+  * a chapter's file name as link text (outline)  -> "Chapter 7"
   * cross-page fragments                       -> verified against the target page's ids
 
 Every page sits in a part (data-part on <body>), which sets its accent: the colours of
-the book's own route figure — Start and the service/release parts orange, Foundations
-grey, the two model-design parts blue, the two training parts green, appendices brown.
+the route figure in the edition of 20 December — Start and the service/release parts
+orange, Foundations grey, the two model-design parts blue, the two training parts green,
+appendices (and the outline and sources) brown.
 Pages share deepseek/book.css and /js/reader-font.js (the A−/A+ buttons); the cover also
 loads /js/deepseek-toc.js for its contents filter. CSP is script-src 'self' and
 style-src 'self': the pages carry no inline scripts or styles.
 
 Usage:
-    py scripts/build_deepseek.py [--src "C:/GIT/DeepSeekBook - DSH"]
+    py scripts/build_deepseek.py [--src "C:/GIT/DeepSeekBook"]
+
+--src reads the text from another copy of the book; figures, .bib and PDF always come
+from deepseek/.
 
 Requires Python 3 + the `markdown` package (pip install markdown).
 """
@@ -70,17 +86,13 @@ BASE = "/deepseek/"
 SHORT = "How DeepSeek Works"
 SUBTITLE = "A blueprint of DeepSeek-V4.1-Flash-1214"
 AUTHOR = "Buse Florin-Emilian"
-PUBLISHED = datetime.date(2026, 12, 20)
+PUBLISHED = datetime.date(2026, 12, 20)  # first on the site: feed.xml keeps this date
+EDITION = datetime.date(2026, 12, 22)    # of the book's text, shown on the cover
 WORDS_PER_MINUTE = 230
 
-# The upstream book, pinned: links to files the web edition does not carry (the outline,
-# catalogue, bibliography, verification script) go to these exact versions on GitHub.
-UPSTREAM_COMMIT = "7fec20ebfca41302252390d9139f7d567bcb39d0"
-UPSTREAM = f"https://github.com/Infuscy/DeepSeekBook/blob/{UPSTREAM_COMMIT}/"
-
-# The parts are the book's own (scripts/build_book.py PARTS). The glosses are its Figure
-# 1.2 wording; the accents follow that figure: Start and the service/release parts
-# orange, Foundations grey, model design blue, training green.
+# The parts are the book's own (its Figure 1.3). The glosses and the accents come from the
+# route figure of the 20 December edition: Start and the service/release parts orange,
+# Foundations grey, model design blue, training green.
 PARTS = [
     ("start", "Start", "Start",
      "The cache, the map, and how to read the book.", [1]),
@@ -108,11 +120,18 @@ APPENDICES = [
     ("C", "Number formats", "appendix-c.html"),
     ("D", "Symbols and glossary", "appendix-d.html"),
     ("E", "What isn't public", "appendix-e.html"),
-    ("F", "Outside evaluations on 20 December", "appendix-f.html"),
+    ("F", "Outside evaluations", "appendix-f.html"),
 ]
 APPENDIX_BY_LETTER = {a[0]: a for a in APPENDICES}
 
-# Evidence labels of the book (chapter 1, "How the book marks what it knows").
+# The book's own reference files, on the site because its repository is private.
+REFERENCES = [
+    ("Outline", "outline.md", "outline.html"),
+    ("Sources", "sources/catalogue.md", "sources.html"),
+]
+BIB_NAME = "sources/references.bib"
+
+# Evidence labels of the book (chapter 1, "What is known, and how").
 EV_CLASS = {
     "reported": "ev-reported",
     "in the code": "ev-code",
@@ -122,24 +141,22 @@ EV_CLASS = {
 }
 
 # Voluntary AI transparency note (EU AI Act art. 50; see CLAUDE.md, Compliance): on every
-# page's footer and on the cover with the article reference. The wording follows the
-# book's README: chapters 7–20 were originally written by Claude Opus 5.5; the first
-# review wrote the other 17 chapters and five appendices; the corrected edition was
-# independently re-reviewed. It does not claim the reviewers were human.
+# page's footer and on the cover with the article reference. Who wrote what follows the
+# book's README and the co-author lines of its commits (b0428cd, 0ee3d12, 3bb0859); the
+# checks are the ones its outline describes. It does not claim a human checked the facts.
 TRANSPARENCY = (
-    "<strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were "
-    "originally written by Claude Opus 5.5; the other chapters and appendices were added in "
-    "the first-review continuation, and the whole book was independently re-reviewed for this "
-    "corrected edition (<a href=\"https://github.com/Infuscy/DeepSeekBook/blob/"
-    f"{UPSTREAM_COMMIT}/README.md\">the book’s README</a>). The author directed the work "
-    "and holds editorial responsibility: Buse Florin-Emilian (<a href=\"/#contact\">contact</a>)."
+    "<strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote "
+    "chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. "
+    "Scripts compared the numbers, the quoted words and the links with DeepSeek’s released "
+    "files and with saved copies of the sources. The author directed the work and holds "
+    "editorial responsibility: Buse Florin-Emilian (<a href=\"/#contact\">contact</a>)."
 )
 TRANSPARENCY_COVER = (TRANSPARENCY + " A transparency statement under Article 50 of "
                       "Regulation (EU) 2024/1689 (the AI Act).")
 EDITION_NOTE = (
-    "Independent and unaffiliated with DeepSeek. A corrected review draft, not a "
-    "peer-reviewed publication; the external pages it cites are date-bound to "
-    "20 December 2026."
+    "Independent and unaffiliated with DeepSeek. A complete first draft, not a "
+    "peer-reviewed publication. The outside pages it cites were read between 14 and "
+    "22 December 2026."
 )
 
 COVER_DESCRIPTION = (
@@ -205,7 +222,13 @@ def description(text, limit=155):
     return text
 
 
+def date_text(d):
+    return f"{d.day} {d.strftime('%B')} {d.year}"
+
+
 def nav_title(page):
+    if page["kind"] == "reference":
+        return page["kicker"]
     if page["kind"] == "chapter":
         return f"Chapter {page['num']} · {page['name']}"
     return f"Appendix {page['num']} · {page['name']}"
@@ -269,6 +292,12 @@ def collect_pages(src_root):
             "part": "appendices", "kicker": f"Appendix {letter}",
             "src": os.path.join(app_dir, hits[0]),
         })
+    for label, name, file in REFERENCES:
+        path = os.path.join(src_root, *name.split("/"))
+        pages.append({
+            "kind": "reference", "num": "", "name": read(path).splitlines()[0].lstrip("# ").strip(),
+            "file": file, "part": "appendices", "kicker": label, "src": path,
+        })
     return pages
 
 
@@ -281,16 +310,12 @@ def split_title(raw, page):
 
 # ----------------------------------------------------------------- links
 
-UPSTREAM_LINKS = {
-    "outline.md": UPSTREAM + "outline.md",
-    "catalogue.md": UPSTREAM + "sources/catalogue.md",
-    "references.bib": UPSTREAM + "sources/references.bib",
-    "verify_encoding.py": UPSTREAM + "scripts/verify_encoding.py",
-}
+REFERENCE_LINKS = {os.path.basename(name): file for _label, name, file in REFERENCES}
+REFERENCE_LINKS[os.path.basename(BIB_NAME)] = BIB_NAME
 
 
 def rewrite_links(text, where, warnings):
-    """Point every local Markdown link at its web page or pinned upstream file.
+    """Point every local Markdown link at its web page, or at the served bibliography.
 
     Images are protected first: some alt texts contain square brackets. External links
     and same-page #fragments are left alone (the renderer gives headings the same slugs).
@@ -313,12 +338,14 @@ def rewrite_links(text, where, warnings):
         suffix = ("#" + frag) if frag else ""
         mm = re.match(r"^(\d{2})-.*\.md$", name)
         if mm:
+            if label == path_part:
+                label = f"Chapter {int(mm.group(1))}"
             return f"[{label}](ch{mm.group(1)}.html{suffix})"
         mm = re.match(r"^([A-F])-.*\.md$", name)
         if mm:
             return f"[{label}](appendix-{mm.group(1).lower()}.html{suffix})"
-        if name in UPSTREAM_LINKS:
-            return f"[{label}]({UPSTREAM_LINKS[name]})"
+        if name in REFERENCE_LINKS:
+            return f"[{label}]({REFERENCE_LINKS[name]}{suffix})"
         warnings.append(f"{where}: local link left as written: {target}")
         return m.group(0)
 
@@ -501,6 +528,8 @@ def markup_body(body, page, warnings):
         nxt = body.find("<p>", close)
         if nxt != -1:
             body = body[:nxt] + '<p class="lede">' + body[nxt + 3:]
+    elif page["kind"] == "reference" and body.startswith("<p>"):
+        body = '<p class="lede">' + body[3:]
     else:
         warnings.append(f"{page['file']}: no italic opening line")
 
@@ -525,13 +554,14 @@ def markup_body(body, page, warnings):
             toc.append((hid, text))
 
     in_book = ""
-    if toc:
+    if toc and "<strong>Contents</strong>" not in preamble:  # the catalogue has its own list
         items = "".join(
             f'<li><a href="#{hid}"><span class="ib-n">{i + 1:02d}</span> <span class="ib-name">{attr(text)}</span></a></li>'
             for i, (hid, text) in enumerate(toc)
         )
+        cap = "On this page" if page["kind"] == "reference" else "In this chapter"
         in_book = (
-            '<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p>'
+            f'<nav class="in-book" aria-label="{cap}"><p class="in-book-cap">{cap}</p>'
             f"<ol>{items}</ol></nav>"
         )
     body_html = preamble.rstrip() + "\n" + in_book + "\n" + "\n".join(sections)
@@ -596,6 +626,15 @@ def head_html(title, desc, url, og_type):
 
 
 def chapter_head(page):
+    if page["kind"] == "reference":
+        return (
+            '<header class="chapter-head">\n'
+            '<p class="kicker"><span class="kicker-chap">Reference</span>'
+            '<span class="kicker-sep" aria-hidden="true"> · </span>'
+            f'<a class="kicker-part" href="index.html">{SHORT}</a></p>\n'
+            f'<h1>{attr(page["name"])}</h1>\n'
+            '</header>'
+        )
     part = PART_BY_KEY[page["part"]]
     part_label = part[2]
     facts = []
@@ -637,7 +676,7 @@ def render_page(page, body, prev_page, next_page):
 <head>
 {head}{rel}
 </head>
-<body class="page-{page['kind']}" data-part="{page['part']}">
+<body class="{'page-appendix page-reference' if page['kind'] == 'reference' else 'page-' + page['kind']}" data-part="{page['part']}">
 {TOPBAR.format(mark=emblem("mark"), controls=FONT_CONTROLS)}
 <main id="text" class="book-text">
 {chapter_head(page)}
@@ -675,8 +714,10 @@ def render_cover(pages, total_words):
     chapters = [p for p in pages if p["kind"] == "chapter"]
     appendices = [p for p in pages if p["kind"] == "appendix"]
     total_min = minutes(total_words)
+    n_figs = sum(p["figures"] for p in pages)
+    pdf_mb = os.path.getsize(os.path.join(BOOK_DIR, PDF_NAME)) / 1e6
     facts = (
-        f'{len(chapters)} chapters · {len(appendices)} appendices · 93 figures · '
+        f'{len(chapters)} chapters · {len(appendices)} appendices · {n_figs} figures · '
         f'{total_words:,} words · {reading_time(total_min)}'
     )
 
@@ -702,6 +743,7 @@ def render_cover(pages, total_words):
         "alternativeHeadline": SUBTITLE,
         "author": {"@type": "Person", "name": AUTHOR, "url": f"{SITE_URL}/"},
         "datePublished": PUBLISHED.isoformat(),
+        "dateModified": EDITION.isoformat(),
         "inLanguage": "en",
         "url": url,
         "bookFormat": "https://schema.org/EBook",
@@ -709,19 +751,21 @@ def render_cover(pages, total_words):
         "genre": "Technical non-fiction",
         "abstract": COVER_DESCRIPTION,
         "hasPart": [
-            {"@type": "Chapter", "name": nav_title(p), "url": f"{url}{p['file']}"} for p in pages
+            {"@type": "Chapter", "name": nav_title(p), "url": f"{url}{p['file']}"}
+            for p in chapters + appendices
         ],
     }
     ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     front = (
         f'---\nlayout: null\ntitle: "{SHORT}"\n'
         f'description: "{COVER_DESCRIPTION}"\n'
-        f"lang: en\ndate_published: {PUBLISHED.isoformat()}\nfeed_category: Book\n---\n"
+        f"lang: en\ndate_published: {PUBLISHED.isoformat()}\n"
+        f"date_modified: {EDITION.isoformat()}\nfeed_category: Book\n---\n"
     )
     legend_chips = "".join(
         f'<span class="ev {EV_CLASS[k]}">{k}</span>' for k in EV_CLASS
     )
-    date_label = f"{PUBLISHED.day} {PUBLISHED.strftime('%B')} {PUBLISHED.year}"
+    date_label = date_text(EDITION)
     return front + "{% raw %}" + f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -735,31 +779,31 @@ def render_cover(pages, total_words):
 </header>
 <div class="cover">
   <div class="cover-inner">
-    <p class="cover-eyebrow">A technical book · second review</p>
+    <p class="cover-eyebrow">A technical book</p>
     {emblem("large", "cover-emblem")}
     <p class="cover-emblem-cap" aria-hidden="true">one square = 890 bytes</p>
     <h1>How DeepSeek Works</h1>
     <p class="cover-sub">A blueprint of DeepSeek-V4.1-Flash-1214</p>
     <p class="cover-byline"><span>{AUTHOR}</span><span class="by-sep" aria-hidden="true"> · </span><span>{date_label}</span></p>
     <dl class="cover-titleblock">
-      <div><dt>Edition</dt><dd>Second-review corrected · 20 December 2026</dd></div>
-      <div><dt>Scope</dt><dd>31 chapters · 6 appendices · 93 original figures</dd></div>
+      <div><dt>Edition</dt><dd>Complete first draft · {date_label}</dd></div>
+      <div><dt>Scope</dt><dd>{len(chapters)} chapters · {len(appendices)} appendices · {n_figs} original figures</dd></div>
     </dl>
   </div>
 </div>
 <main id="contents" class="book-text cover-main">
 <figure class="legend-plate">
-  <blockquote><p>“Every value is marked as reported, in the code, calculated, comparable or not public.”</p></blockquote>
+  <blockquote><p>“Every number in the book comes with its origin.”</p></blockquote>
   <p class="legend-chips" aria-hidden="true">{legend_chips}</p>
-  <figcaption>How DeepSeek Works, the book’s cover · <a href="ch01.html#how-the-book-marks-what-it-knows">Chapter 1: how the book marks what it knows</a></figcaption>
+  <figcaption><a href="ch01.html#what-is-known-and-how">Chapter 1: what is known, and how</a></figcaption>
 </figure>
 <p class="cover-blurb">{BLURB_1}</p>
 <p class="cover-blurb">{BLURB_2}</p>
-<p class="cover-actions"><a class="btn-begin" href="ch01.html">Begin reading</a><a class="btn-alt" href="{PDF_NAME}" download>Download PDF <span class="btn-small">13.9 MB</span></a></p>
+<p class="cover-actions"><a class="btn-begin" href="ch01.html">Begin reading</a><a class="btn-alt" href="{PDF_NAME}" download>Download PDF <span class="btn-small">{pdf_mb:.1f} MB</span></a></p>
 <p class="cover-facts">{facts}</p>
 <p class="cover-note" id="transparency">{TRANSPARENCY_COVER}</p>
 <p class="cover-note cover-status">{EDITION_NOTE}</p>
-<p class="cover-note cover-source">The book’s source, catalogue and reading plan are in <a href="{UPSTREAM}">its GitHub repository</a>.</p>
+<p class="cover-note cover-source">Also here: <a href="outline.html">the outline</a>, with a summary of every chapter and three ways to read the book, <a href="sources.html">the source catalogue</a>, and <a href="{BIB_NAME}" download>the bibliography in BibTeX</a>.</p>
 <h2 class="contents-title">Contents</h2>
 <div class="toc-filter">
   <label for="tocSearch">Filter the contents</label>
@@ -801,7 +845,7 @@ def audit(pages):
             target, _, frag = link.partition("#")
             if target == "":
                 target = name
-            elif target.startswith("figures/") or target.lower().endswith(".pdf"):
+            elif target.startswith("figures/") or target.lower().endswith((".pdf", ".bib")):
                 if not os.path.isfile(os.path.join(BOOK_DIR, target.replace("/", os.sep))):
                     errors.append(f"{name}: missing {kind} target {link!r}")
                 continue
@@ -844,11 +888,15 @@ def main():
         page["figures"] = n_figs
         lede = re.search(r'<p class="lede">(.*?)</p>', body, re.S)
         page["desc"] = description(plain(lede.group(1) if lede else body))
-        total_words += words
+        if page["kind"] != "reference":
+            total_words += words
 
-    for i, page in enumerate(pages):
-        prev_page = pages[i - 1] if i > 0 else None
-        next_page = pages[i + 1] if i + 1 < len(pages) else None
+    # the outline and the sources stand outside the reading order
+    order = [p for p in pages if p["kind"] != "reference"]
+    for page in pages:
+        i = order.index(page) if page in order else None
+        prev_page = order[i - 1] if i else None
+        next_page = order[i + 1] if i is not None and i + 1 < len(order) else None
         html = render_page(page, page["body"], prev_page, next_page)
         with open(os.path.join(BOOK_DIR, page["file"]), "w", encoding="utf-8", newline="\n") as fh:
             fh.write(html)
@@ -870,7 +918,8 @@ def main():
     errors, stats = audit(pages)
     n_ch = sum(1 for p in pages if p["kind"] == "chapter")
     n_app = sum(1 for p in pages if p["kind"] == "appendix")
-    print(f"pages written: {len(pages)} ({n_ch} chapters, {n_app} appendices) + index.html")
+    n_ref = sum(1 for p in pages if p["kind"] == "reference")
+    print(f"pages written: {len(pages)} ({n_ch} chapters, {n_app} appendices, {n_ref} reference) + index.html")
     print(f"figures:       {stats.get('figures', 0)} referenced")
     print(f"words:         {total_words:,} (~{reading_time(minutes(total_words))})")
     for w in warnings:

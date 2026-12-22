@@ -44,7 +44,7 @@
 <h1>Fewer bits: FP8 and FP4</h1>
 <p class="chapter-facts">3 figures · 22 min read</p>
 </header>
-<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede"><a href="ch10.html">Chapter 10</a> left DeepSeek-V4.1-Flash-1214 with 2.5 stored entries per token. This chapter makes each entry smaller by spending fewer bits on each number. V4.1 keeps its stores in 4-bit numbers, its windows in 8-bit numbers, and nearly all its weights in one or the other. It gets there in two steps: it trains with 8-bit arithmetic, then rounds to 4 bits during post-training so that the model learns to live with them. The last recalculation of the book's main number lands on 890 bytes per token.</p>
 <p><strong>New to this?</strong> Read from the top. <a href="ch05.html">Chapter 5</a> introduces number formats, and this chapter repeats what it needs.</p>
 <p><strong>Already know FP8 training and 4-bit block formats?</strong> Start at <a href="#the-main-cache-in-4-bits">The main cache in 4 bits</a>, or at <a href="#the-blueprint-page">the blueprint page</a>.</p>
@@ -192,7 +192,7 @@
 <li><strong>Scales from current values.</strong> Each group's scale comes from its largest value at that moment, not from a history of earlier steps (<a href="https://arxiv.org/html/2412.19437v2#S3.SS3.SSS2">§3.3.2</a>).</li>
 <li><strong>Sums moved to FP32.</strong> On the H800, the sums inside an FP8 multiplication keep only about 14 bits, which gave errors of up to nearly 2% on sums of 4,096 products. So every 128 products, the partial sum is added into FP32 (<a href="https://arxiv.org/html/2412.19437v2#S3.SS3.SSS2">§3.3.2</a>).</li>
 </ul>
-<p>Tested at two smaller sizes on about a trillion tokens, the loss stayed within 0.25% of the loss of BF16 training (<a href="https://arxiv.org/html/2412.19437v2#A2.SS1">Appendix B.1</a>).</p>
+<p>Tested at two smaller sizes on about a trillion tokens, the loss stayed within 0.25% of the loss of BF16 training (<a href="https://arxiv.org/html/2412.19437v2#S3.SS3">§3.3</a>).</p>
 <p>The V4 and V4.1 reports say little about the precision of pre-training. V4's refers to "the existing FP8 training framework" when it adds FP4 (<a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS1">V4 report, §5.2.1</a>). V4.1's adds only that during training, the tables of Engram (<a href="ch14.html">chapter 14</a>) are stored and read in FP8 (<a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">§3.1.3</a>). The released checkpoint shows the formats that training produced. In 1214's, the attention projections, the weights that make index queries and the shared expert are in E4M3, with one E8M0 scale for every block of 32 × 32 weights. The compressor, the weights that make index keys, the gate, the embeddings, the output head and the norms are in BF16, and a few small parameters in FP32 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model-00005-of-00048.safetensors">one of its files</a>).</p>
 <p>In the code, every number entering a linear layer with FP8 or FP4 weights is first rounded to E4M3, with one power-of-two scale for every 32 numbers (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L181"><code>linear</code></a>). That's MXFP8. V4 used blocks of 128 × 128 and groups of 128 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L17">V4 code</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/config.json">V4 config</a>).</p>
 <h3 id="getting-used-to-fp4">Getting used to FP4</h3>
@@ -556,7 +556,7 @@ windows:      32 numbers per group,   s = 2^ceil(log2(a ÷ 448)), c = E4M3(x ÷ 
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -577,8 +577,8 @@ windows:      32 numbers per group,   s = 2^ceil(log2(a ÷ 448)), c = E4M3(x ÷ 
 <td data-label="Key"><code>deepseek2026v4</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a>, §3.3, Appendix B.1</td>
-<td data-label="Used for">Training in FP8; FP8 loss comparison</td>
+<td data-label="Source"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 report</a>, §3.3</td>
+<td data-label="Used for">Training in FP8</td>
 <td data-label="Key"><code>deepseek2024v3</code></td>
 </tr>
 <tr>
@@ -651,7 +651,7 @@ windows:      32 numbers per group,   s = 2^ceil(log2(a ÷ 448)), c = E4M3(x ÷ 
   <a class="pager-next" href="ch12.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 12 · Experts</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

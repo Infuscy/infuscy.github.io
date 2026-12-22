@@ -1,6 +1,6 @@
 # 17. Data
 
-*Part IV, Pre-training. First draft, 18 December 2026. Chapters are linked directly; [the outline](../outline.md) gives each one's longer summary.*
+*Part IV, Pre-training. First draft, 18 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
 Parts II and III took the finished model apart. Part IV follows how it was made, starting with what it learnt from. DeepSeek-V4.1-Flash was trained on 45 trillion tokens, with seven tokens of text alone for every token of **mixed data**, text with images in it. This chapter follows that data from the web to the training batch through six steps: collect, filter, remove duplicates, score, mix and pack. DeepSeek describes each step in a sentence or two and names almost none of its sources, so each step is also shown on an open dataset that documents it. The chapter ends with the tokeniser, which turns text into the token numbers of [chapter 16](16-the-whole-model.md).
 
@@ -66,7 +66,7 @@ DeepSeek's own filters target text written by machines. V4 removes web content g
 
 ### Remove duplicates
 
-The web repeats itself. A page is crawled again for each snapshot, copied across sites, and wrapped in the same headers and footers as its neighbours. Exact copies are easy to find by hashing each document. Near copies need **MinHash**. FineWeb's version cuts each document into its runs of 5 words and hashes every run with 112 hash functions. For each function it keeps the smallest hash over the document, so the document gets a signature of 112 numbers ([FineWeb, §3.4](https://arxiv.org/html/2406.17557v2#S3.SS4)). For any one function, two documents keep the same smallest hash with a chance equal to their **Jaccard similarity** s: the number of runs they share, divided by the number of runs in their union.
+The web repeats itself. A page is crawled again for each snapshot, copied across sites, and wrapped in the same headers and footers as its neighbours. Exact copies are easy to find by hashing each document. Near copies need **MinHash**. FineWeb's version cuts each document into its runs of 5 words and hashes every run with 112 hash functions. For each function it keeps the smallest hash over the document, so the document gets a signature of 112 numbers ([FineWeb, §3.4](https://arxiv.org/html/2406.17557v2#S3.SS4)). For any one function, two documents keep the same smallest hash with a chance equal to their **Jaccard similarity** s: the number of runs they share, divided by the number of different runs in the two together.
 
 FineWeb splits the 112 numbers into 14 buckets of 8, and two documents are duplicates if all 8 numbers of any bucket agree. A bucket agrees with a chance of s⁸, so two documents are matched with a chance of 1 − (1 − s⁸)¹⁴. That's 77% for documents 75% alike and 98.8% for documents 85% alike ([FineWeb, Appendix E.1](https://arxiv.org/html/2406.17557v2#A5.SS1)). Documents that match, directly or through others, form a group, and one document of each group is kept.
 

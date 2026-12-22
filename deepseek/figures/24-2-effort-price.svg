@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t">Figure 24.2. Equal steps in effort give equal steps in length</title>
+<desc id="d">Two charts, calculated with example values. The left one shows what 1,000 more tokens of thinking are worth for one problem. A blue curve for the gain falls quickly at first and then ever more slowly. Four orange level lines show the price at effort 25, 50, 75 and 100, each lower than the one before. The curve crosses them at 4,000, 6,000, 8,000 and 10,000 tokens, which are equal steps. Those are the best lengths. The right chart plots best length against effort. The same four points form a straight blue line. A second, black line belongs to a problem where thinking pays for longer. It's straight as well, but steeper, from 10,000 to 22,000 tokens.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="340.00" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#666666"/></marker><marker id="arrowK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#257de0"/></marker><marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f47230"/></marker><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c2c2c2" stroke-width="2"/></pattern></defs>
+<text x="16" y="26" font-size="15" font-weight="600" fill="#191919" text-anchor="start">The best length is where one more token stops being worth its price</text>
+<text x="58" y="56" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Gain and price of 1,000 more tokens</text>
+<text x="58" y="72" font-size="12" font-weight="400" fill="#666666" text-anchor="start">for one problem</text>
+<line x1="58.00" y1="292.00" x2="358.00" y2="292.00" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="50" y="296" font-size="12" font-weight="400" fill="#666666" text-anchor="end">0.00</text>
+<text x="50" y="196" font-size="12" font-weight="400" fill="#666666" text-anchor="end">0.05</text>
+<text x="50" y="96" font-size="12" font-weight="400" fill="#666666" text-anchor="end">0.10</text>
+<line x1="58.00" y1="92.00" x2="358.00" y2="92.00" stroke="#e7e7e7" stroke-width="1"/>
+<polyline points="84.30,92.00 87.72,99.83 91.14,107.35 94.57,114.57 97.99,121.51 101.41,128.18 104.83,134.59 108.25,140.75 111.67,146.67 115.09,152.36 118.51,157.82 121.94,163.07 125.36,168.12 128.78,172.96 132.20,177.62 135.62,182.10 139.04,186.40 142.46,190.53 145.88,194.50 149.31,198.31 152.73,201.98 156.15,205.50 159.57,208.89 162.99,212.14 166.41,215.26 169.83,218.27 173.25,221.15 176.67,223.92 180.10,226.59 183.52,229.15 186.94,231.61 190.36,233.97 193.78,236.24 197.20,238.42 200.62,240.52 204.04,242.53 207.47,244.47 210.89,246.33 214.31,248.12 217.73,249.83 221.15,251.48 224.57,253.07 227.99,254.59 231.41,256.05 234.84,257.46 238.26,258.81 241.68,260.11 245.10,261.36 248.52,262.56 251.94,263.71 255.36,264.82 258.78,265.88 262.21,266.90 265.63,267.88 269.05,268.83 272.47,269.73 275.89,270.61 279.31,271.44 282.73,272.25 286.15,273.02 289.58,273.76 293.00,274.48 296.42,275.16 299.84,275.82 303.26,276.45 306.68,277.06 310.10,277.65 313.52,278.21 316.95,278.75 320.37,279.27 323.79,279.76 327.21,280.24 330.63,280.70 334.05,281.15 337.47,281.57 340.89,281.98 344.32,282.37 347.74,282.75 351.16,283.11 354.58,283.46 358.00,283.79" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="58.00" y1="192.00" x2="358.00" y2="192.00" stroke="#f47230" stroke-width="1.5"/>
+<text x="364" y="196" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">25</text>
+<line x1="143.71" y1="197.00" x2="143.71" y2="292.00" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="143.7" cy="192.0" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="143.714" y="309" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">4k</text>
+<line x1="58.00" y1="231.35" x2="358.00" y2="231.35" stroke="#f47230" stroke-width="1.5"/>
+<text x="364" y="235.347" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">50</text>
+<line x1="186.57" y1="236.35" x2="186.57" y2="292.00" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="186.6" cy="231.3" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="186.571" y="309" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">6k</text>
+<line x1="58.00" y1="255.21" x2="358.00" y2="255.21" stroke="#f47230" stroke-width="1.5"/>
+<text x="364" y="259.212" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">75</text>
+<line x1="229.43" y1="260.21" x2="229.43" y2="292.00" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="229.4" cy="255.2" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="229.429" y="309" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">8k</text>
+<line x1="58.00" y1="269.69" x2="358.00" y2="269.69" stroke="#f47230" stroke-width="1.5"/>
+<text x="364" y="273.687" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">100</text>
+<line x1="272.29" y1="274.69" x2="272.29" y2="292.00" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="272.3" cy="269.7" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="272.286" y="309" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">10k</text>
+<text x="364" y="178" font-size="12" font-weight="400" fill="#666666" text-anchor="start">effort</text>
+<text x="111.571" y="128" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">gain</text>
+<text x="356" y="186" font-size="12" font-weight="400" fill="#191919" text-anchor="end">price at effort 25</text>
+<text x="208" y="327" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">Tokens of thinking</text>
+<text x="458" y="56" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Best length at each effort</text>
+<text x="458" y="72" font-size="12" font-weight="400" fill="#666666" text-anchor="start">for two problems</text>
+<line x1="462.00" y1="292.00" x2="694.00" y2="292.00" stroke="#c2c2c2" stroke-width="1"/>
+<text x="454" y="296" font-size="12" font-weight="400" fill="#666666" text-anchor="end">0</text>
+<line x1="462.00" y1="225.33" x2="694.00" y2="225.33" stroke="#e7e7e7" stroke-width="1"/>
+<text x="454" y="229.333" font-size="12" font-weight="400" fill="#666666" text-anchor="end">8k</text>
+<line x1="462.00" y1="158.67" x2="694.00" y2="158.67" stroke="#e7e7e7" stroke-width="1"/>
+<text x="454" y="162.667" font-size="12" font-weight="400" fill="#666666" text-anchor="end">16k</text>
+<line x1="462.00" y1="92.00" x2="694.00" y2="92.00" stroke="#e7e7e7" stroke-width="1"/>
+<text x="454" y="96" font-size="12" font-weight="400" fill="#666666" text-anchor="end">24k</text>
+<polyline points="462.00,258.67 539.33,242.00 616.67,225.33 694.00,208.67" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="462.0" cy="258.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="539.3" cy="242.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="616.7" cy="225.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="694.0" cy="208.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<polyline points="462.00,208.67 539.33,175.33 616.67,142.00 694.00,108.67" fill="none" stroke="#191919" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="462.0" cy="208.7" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="539.3" cy="175.3" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="616.7" cy="142.0" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="694.0" cy="108.7" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="694" y="265.333" font-size="12" font-weight="400" fill="#191919" text-anchor="end">the problem on the left</text>
+<text x="468" y="125.333" font-size="12" font-weight="400" fill="#191919" text-anchor="start">thinking pays for longer</text>
+<text x="462" y="309" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">25</text>
+<text x="539.333" y="309" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">50</text>
+<text x="616.667" y="309" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">75</text>
+<text x="694" y="309" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">100</text>
+<text x="578" y="327" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">Effort</text>
+</svg>

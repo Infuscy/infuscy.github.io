@@ -44,7 +44,7 @@
 <h1>Fewer layers that store: CSA2</h1>
 <p class="chapter-facts">3 figures · 19 min read</p>
 </header>
-<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. Chapters are linked directly; <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/outline.md">the outline</a> gives each one's longer summary.</em></p>
+<p class="chapter-meta"><em>Part II, A smaller memory. First draft, 15 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede"><a href="ch08.html">Chapter 8</a> gave a long-range layer a store and an indexer, and <a href="ch09.html">chapter 9</a> split the network into an encoder and a decoder. This chapter shrinks the cache in a third way: across layers. DeepSeek-V4.1-Flash-1214 has 38 long-range layers, but it builds only 4 stores and runs only 8 indexers. The last 4 of those indexers search a small pool that an earlier layer picked out. V4.1's report calls the design <strong>Compressed Sparse Attention 2</strong>, or CSA2.</p>
 <p><strong>New to this?</strong> Read from the top. The chapter uses stores, index keys and the indexer from <a href="ch08.html">chapter 8</a>, and the encoder and decoder from <a href="ch09.html">chapter 9</a>.</p>
 <p><strong>Already know cross-layer sharing?</strong> Start at <a href="#three-jobs">Three jobs</a>, or at <a href="#the-blueprint-page">the blueprint page</a>. <a href="#a-smaller-pool-for-later-searches">A smaller pool for later searches</a> covers the part that differs most from earlier designs.</p>
@@ -283,7 +283,7 @@
 </tbody>
 </table></div>
 <p>The report describes the same layout in words (<a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>). A layer is long-range when its value in <code>compress_ratios</code> is above 0 (chapter 8).</p>
-<h3 id="the-layer-map-in-the-blueprint">The layer map in the blueprint</h3>
+<h3 id="layer-map">Layer map</h3>
 <div class="table-wrap table-scroll" role="region" aria-label="Table 5" tabindex="0"><table>
 <thead>
 <tr>
@@ -575,7 +575,7 @@ S_l,t     = the 512 values of j with the highest I_l,j
 <ul>
 <li><strong>How the layout was chosen.</strong> The report compares no other layouts. It doesn't say why the encoder's groups have 6 layers and the decoder's 4, why only the decoder has Reindex layers, or why there are 4 stores.</li>
 <li><strong>How a shared indexer learns to choose for other layers.</strong> IndexCache and YOIO train each indexer against the attention of all the layers it serves. V4.1's report doesn't say whether it does the same, and chapter 8 found its indexer training undescribed.</li>
-<li><strong>What the pool costs in quality:</strong> no results with and without it, no post-training data, duration or schedule for it, and no reason for 2,048 blocks of 8.</li>
+<li><strong>What the pool costs in quality:</strong> no results with and without it, no data, length or schedule for its post-training, and no reason for 2,048 blocks of 8.</li>
 <li><strong>Which weights the training system shares.</strong> §3.1.2 describes shadow copies of shared indexer weights on each machine, without naming the weights.</li>
 <li><strong>What sharing saves in DeepSeek's service.</strong> Apart from the kernel counts, the report gives no measurements.</li>
 </ul>
@@ -586,7 +586,7 @@ S_l,t     = the 512 values of j with the highest I_l,j
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>. Links to code in this chapter point to fixed versions of each file, so later updates can't move the lines.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -651,7 +651,7 @@ S_l,t     = the 512 values of j with the highest I_l,j
   <a class="pager-next" href="ch11.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 11 · Fewer bits: FP8 and FP4</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

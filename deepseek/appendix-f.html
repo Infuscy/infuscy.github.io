@@ -8,8 +8,8 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
-<title>Appendix F · Outside evaluations on 20 December — How DeepSeek Works</title>
-<meta name="description" content="The first review described two outside evaluations of DeepSeek-V4.1-Flash-1214: Artificial Analysis and Bug Hunt Bench. A fresh check on 20 December 2026…">
+<title>Appendix F · Outside evaluations — How DeepSeek Works</title>
+<meta name="description" content="Six testers outside DeepSeek have measured both 1214 and the version before it, 1017. This appendix lists their results and the conditions behind them.…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-f.html">
 <link rel="icon" href="/img/profile.png">
@@ -17,16 +17,16 @@
 <meta property="og:site_name" content="Febuse">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Appendix F · Outside evaluations on 20 December — How DeepSeek Works">
-<meta property="og:description" content="The first review described two outside evaluations of DeepSeek-V4.1-Flash-1214: Artificial Analysis and Bug Hunt Bench. A fresh check on 20 December 2026…">
+<meta property="og:title" content="Appendix F · Outside evaluations — How DeepSeek Works">
+<meta property="og:description" content="Six testers outside DeepSeek have measured both 1214 and the version before it, 1017. This appendix lists their results and the conditions behind them.…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-f.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Appendix F · Outside evaluations on 20 December — How DeepSeek Works">
-<meta name="twitter:description" content="The first review described two outside evaluations of DeepSeek-V4.1-Flash-1214: Artificial Analysis and Bug Hunt Bench. A fresh check on 20 December 2026…">
+<meta name="twitter:title" content="Appendix F · Outside evaluations — How DeepSeek Works">
+<meta name="twitter:description" content="Six testers outside DeepSeek have measured both 1214 and the version before it, 1017. This appendix lists their results and the conditions behind them.…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="appendix-e.html">
@@ -40,75 +40,495 @@
 <main id="text" class="book-text">
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Appendix F</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-appendices">Appendices</a></p>
-<h1>Outside evaluations on 20 December</h1>
-<p class="chapter-facts">3 min read</p>
+<h1>Outside evaluations</h1>
+<p class="chapter-facts">6 min read</p>
 </header>
-<p class="chapter-meta"><em>Part VII reference table. First draft, 20 December 2026.</em></p>
-<p class="lede">The first review described two outside evaluations of DeepSeek-V4.1-Flash-1214: Artificial Analysis and Bug Hunt Bench. A fresh check on 20 December 2026 found four more independent publishers with 1214 results. This appendix records the six directly verified sets. It is a snapshot, not a ranking: the evaluators use different tasks, harnesses and dates, and none reproduces DeepSeek's benchmark rows.</p>
-<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-six-directly-verified-sets"><span class="ib-n">01</span> <span class="ib-name">The six directly verified sets</span></a></li><li><a href="#what-the-additional-results-do-and-do-not-show"><span class="ib-n">02</span> <span class="ib-name">What the additional results do and do not show</span></a></li><li><a href="#provenance"><span class="ib-n">03</span> <span class="ib-name">Provenance</span></a></li><li><a href="#sources"><span class="ib-n">04</span> <span class="ib-name">Sources</span></a></li></ol></nav>
-<section class="chapter-sec sec-other" aria-labelledby="the-six-directly-verified-sets">
-<h2 id="the-six-directly-verified-sets">The six directly verified sets</h2>
-<div class="table-wrap"><table>
+<p class="chapter-meta"><em>Appendix. First draft, 22 December 2026. <a href="outline.html">The outline</a> lists all chapters and appendices.</em></p>
+<p class="lede">Six testers outside DeepSeek have measured both 1214 and the version before it, 1017. This appendix lists their results and the conditions behind them. <a href="ch29.html#how-much-of-it-is-luck">Chapter 29</a> explains how to read such numbers. The pages were read on 21 and 22 December 2026, and may have changed since.</p>
+<nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-testers"><span class="ib-n">01</span> <span class="ib-name">The testers</span></a></li><li><a href="#every-test-that-both-versions-took"><span class="ib-n">02</span> <span class="ib-name">Every test that both versions took</span></a></li><li><a href="#what-the-list-shows"><span class="ib-n">03</span> <span class="ib-name">What the list shows</span></a></li><li><a href="#the-same-test-at-different-testers"><span class="ib-n">04</span> <span class="ib-name">The same test at different testers</span></a></li><li><a href="#effort-time-and-cost"><span class="ib-n">05</span> <span class="ib-name">Effort, time and cost</span></a></li><li><a href="#what-these-tests-cant-tell"><span class="ib-n">06</span> <span class="ib-name">What these tests can&#x27;t tell</span></a></li><li><a href="#sources"><span class="ib-n">07</span> <span class="ib-name">Sources</span></a></li></ol></nav>
+<section class="chapter-sec sec-other" aria-labelledby="the-testers">
+<h2 id="the-testers">The testers</h2>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 1" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Publisher</th>
-<th scope="col">1214 result</th>
-<th scope="col">Does it show 1017?</th>
-<th scope="col">Method and main caveat</th>
+<th scope="col">Tester</th>
+<th scope="col">What it tests</th>
+<th scope="col">Attempts at each task</th>
+<th scope="col">Program around the model</th>
+<th scope="col">What ± stands for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Publisher"><a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">Artificial Analysis</a></td>
-<td data-label="1214 result">Intelligence Index v5.1 <strong>38 at max</strong>, 36 at high; 16.4 minutes and $0.97 per task at max</td>
-<td data-label="Does it show 1017?">Yes: 1017 max <strong>31</strong>, 11.7 minutes, $0.69</td>
-<td data-label="Method and main caveat">Nine-evaluation composite on its own harness. No interval printed in the snapshot.</td>
+<td data-label="Tester">Artificial Analysis (<a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017">1017</a>, <a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">1214</a>, <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking">method</a>)</td>
+<td data-label="What it tests">Office work, code, science and facts</td>
+<td data-label="Attempts at each task">1 to 5</td>
+<td data-label="Program around the model">mini-swe-agent for Terminal-Bench 4.1, its own for others</td>
+<td data-label="What ± stands for">Given for one test only</td>
 </tr>
 <tr>
-<td data-label="Publisher"><a href="https://github.com/phuryn/bug-hunt-bench/tree/24a4f04a6e08d4220d90500e23fb2738ad7870dd">Bug Hunt Bench</a></td>
-<td data-label="1214 result"><strong>49.0 of 105</strong> planted bugs at max, mean of 3 runs; 47.3 high, 46.3 low</td>
-<td data-label="Does it show 1017?">Yes: 1017 max <strong>42.7</strong>, mean of 7 runs; high 39.2, low 34.8</td>
-<td data-label="Method and main caveat">Private, single-maintainer set of two TypeScript repositories; blind judge. Models ran through DeepSeek Harness and API; the harness versions differ.</td>
+<td data-label="Tester">Vals AI (<a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1017">1017</a>, <a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">1214</a>, <a href="https://www.vals.ai/benchmarks/terminal-bench-4-1">method</a>)</td>
+<td data-label="What it tests">Finance, law and programming</td>
+<td data-label="Attempts at each task">3 on Terminal-Bench 4.1</td>
+<td data-label="Program around the model">mini-swe-agent for Terminal-Bench 4.1</td>
+<td data-label="What ± stands for">One standard error</td>
 </tr>
 <tr>
-<td data-label="Publisher"><a href="https://livebench.ai/">LiveBench 2.0</a></td>
-<td data-label="1214 result">Overall <strong>70.2</strong> in the 16 December release; suite scores 45.8 agentic, 77.3 design, 67.3 coding, 70.8 browser, 79.4 data, 82.4 research, 91.1 reasoning</td>
-<td data-label="Does it show 1017?">Yes: 1017 overall <strong>67.6</strong> in the same table</td>
-<td data-label="Method and main caveat">Own long-horizon suites and grading; each suite score is from a single run. Sponsored by Abacus.AI. The weighted mean from the displayed scores is 70.24.</td>
+<td data-label="Tester"><a href="https://livebench.ai/">LiveBench 2.0</a></td>
+<td data-label="What it tests">Seven kinds of tasks</td>
+<td data-label="Attempts at each task">1</td>
+<td data-label="Program around the model">Not given</td>
+<td data-label="What ± stands for">Not given</td>
 </tr>
 <tr>
-<td data-label="Publisher"><a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">Vals AI</a></td>
-<td data-label="1214 result">Vals Index <strong>61.46% ± 1.30</strong> across 10 benchmarks; $0.872 per test</td>
-<td data-label="Does it show 1017?">No 1017 result on the 1214 page</td>
-<td data-label="Method and main caveat">Its own finance, legal, coding and tax benchmark suite; the page was modified on 19 December.</td>
+<td data-label="Tester">ARC Prize (<a href="https://arcprize.org/results/deepseek-v4-1-flash-1017">1017</a>, <a href="https://arcprize.org/results/deepseek-v4-1-flash-1214">1214</a>)</td>
+<td data-label="What it tests">Puzzles and small games with coloured squares</td>
+<td data-label="Attempts at each task">Not given</td>
+<td data-label="Program around the model">A standard one, or DeepSeek's adapter</td>
+<td data-label="What ± stands for">Not given</td>
 </tr>
 <tr>
-<td data-label="Publisher"><a href="https://arcprize.org/results/deepseek-v4-1-flash-1214">ARC Prize</a></td>
-<td data-label="1214 result">At max: <strong>95.5%</strong> on ARC-AGI-1 ($0.04/task), <strong>80.8%</strong> on ARC-AGI-2 ($0.11/task); 16.1% on ARC-AGI-3 with the DeepSeek provider adapter, 1.2% with the standard harness</td>
-<td data-label="Does it show 1017?">Its chart data include 1017, but no 1017 headline is given here</td>
-<td data-label="Method and main caveat">Semi-private sets; five harness configurations. The adapter difference on ARC-AGI-3 is larger than most quoted gaps and shows how much harness choice matters.</td>
+<td data-label="Tester">MathArena (<a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1017_dsh">1017</a>, <a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare">1214</a>)</td>
+<td data-label="What it tests">Maths from new research papers</td>
+<td data-label="Attempts at each task">1 or 2 (calculated)</td>
+<td data-label="Program around the model">DeepSeek Harness for 1017, Claude Code for 1214</td>
+<td data-label="What ± stands for">About two standard errors (calculated)</td>
 </tr>
 <tr>
-<td data-label="Publisher"><a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare">MathArena</a></td>
-<td data-label="1214 result"><strong>50.70% ± 7.89</strong> on ArXivMath</td>
-<td data-label="Does it show 1017?">No 1017 result on the 1214 page</td>
-<td data-label="Method and main caveat">Recent competition mathematics with a reported 95% interval; added on 15 December.</td>
+<td data-label="Tester"><a href="https://github.com/phuryn/bug-hunt-bench">Bug Hunt Bench</a></td>
+<td data-label="What it tests">105 bugs, planted in two programs</td>
+<td data-label="Attempts at each task">3 to 7</td>
+<td data-label="Program around the model">DeepSeek Harness, a newer build for 1214</td>
+<td data-label="What ± stands for">Not given, but every run is listed</td>
 </tr>
 </tbody>
 </table></div>
 </section>
-<section class="chapter-sec sec-other" aria-labelledby="what-the-additional-results-do-and-do-not-show">
-<h2 id="what-the-additional-results-do-and-do-not-show">What the additional results do and do not show</h2>
-<p>The same direction appears in the sets that place both weights together: Artificial Analysis 38 to 31, LiveBench 70.2 to 67.6 and Bug Hunt Bench 49.0 to 42.7. The other three describe 1214 alone. ARC Prize's high numbers are on its own semi-private reasoning puzzles, Vals AI's percentage is on its finance- and law-heavy index, and MathArena's interval is wide on a deliberately hard mathematics suite. None can be substituted for a DeepSeek table row, and their percentages cannot be ranked against one another as though they measured one quantity.</p>
-<p>Three cautions apply to all six. First, an outside organisation can still use the vendor's API, and Bug Hunt Bench explicitly runs in DeepSeek Harness; independence of the task and grading is not independence of the harness. Second, a published score may have no interval, one run or a selected configuration. LiveBench reports one run per suite, Vals AI gives an interval, and ARC Prize reports the adapter and standard-harness outcomes separately. Third, these pages are date-bound. Scores can be revised as tasks, harnesses or leaderboard rules change.</p>
+<section class="chapter-sec sec-other" aria-labelledby="every-test-that-both-versions-took">
+<h2 id="every-test-that-both-versions-took">Every test that both versions took</h2>
+<p>All of these ran at maximum effort. A higher number is always better.</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 2" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tester</th>
+<th scope="col">Test</th>
+<th scope="col">1017</th>
+<th scope="col">1214</th>
+<th scope="col">Ahead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Tester">Artificial Analysis</td>
+<td data-label="Test">AA-Briefcase v1.1: office projects, as a rating</td>
+<td data-label="1017">1,570</td>
+<td data-label="1214">1,634</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">AutomationBench-AA v1.5: steps across office programs</td>
+<td data-label="1017">73.5%</td>
+<td data-label="1214">75.8%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">GDP.pdf v1.1: long professional documents</td>
+<td data-label="1017">34.6%</td>
+<td data-label="1214">38.8%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">MLCR-AA: long medical records</td>
+<td data-label="1017">26.7%</td>
+<td data-label="1214">32.2%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">FrontierCode-AA 2.0: changes to open-source projects</td>
+<td data-label="1017">28.2%</td>
+<td data-label="1214">28.4%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Terminal-Bench 4.1: hard tasks on a command line</td>
+<td data-label="1017">32.3%</td>
+<td data-label="1214">53.0%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Terminal-Bench-Science 0.1: the same, in science</td>
+<td data-label="1017">12.9%</td>
+<td data-label="1214">30.5%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">FrontierPhysics: research tasks in physics</td>
+<td data-label="1017">1.1%</td>
+<td data-label="1214">3.1%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">CritPt v2, the hard part: problems in physics</td>
+<td data-label="1017">25.0%</td>
+<td data-label="1214">42.0%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">HLE-Diamond: questions for experts</td>
+<td data-label="1017">25.3%</td>
+<td data-label="1214">33.1%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">AA-Omniscience v1.1: facts, share of right answers</td>
+<td data-label="1017">39.6%</td>
+<td data-label="1214">38.8%</td>
+<td data-label="Ahead">1017</td>
+</tr>
+<tr>
+<td data-label="Tester">Vals AI</td>
+<td data-label="Test">Terminal-Bench 4.1</td>
+<td data-label="1017">30.3% ± 3.2</td>
+<td data-label="1214">45.0% ± 5.2</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Finance Agent v2.1: the work of an analyst</td>
+<td data-label="1017">62.9% ± 2.0</td>
+<td data-label="1214">65.2% ± 2.0</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">HLAB-Vals 1.1: legal work with documents</td>
+<td data-label="1017">14.2% ± 2.8</td>
+<td data-label="1214">15.8% ± 3.1</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">EMB v1.1: financial models in Excel</td>
+<td data-label="1017">69.2% ± 2.4</td>
+<td data-label="1214">69.3% ± 2.4</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Vibe Code Bench v1.1.1: web applications from scratch</td>
+<td data-label="1017">74.6% ± 3.6</td>
+<td data-label="1214">72.9% ± 4.1</td>
+<td data-label="Ahead">1017</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Tax Agent Bench: US company tax</td>
+<td data-label="1017">44.4% ± 3.6</td>
+<td data-label="1214">41.8% ± 3.6</td>
+<td data-label="Ahead">1017</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Legal Research Bench v2: research in US law</td>
+<td data-label="1017">51.0% ± 3.5</td>
+<td data-label="1214">44.2% ± 3.5</td>
+<td data-label="Ahead">1017</td>
+</tr>
+<tr>
+<td data-label="Tester">LiveBench 2.0</td>
+<td data-label="Test">Long tasks for agents</td>
+<td data-label="1017">38.8</td>
+<td data-label="1214">45.8</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Coding</td>
+<td data-label="1017">64.1</td>
+<td data-label="1214">67.3</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Working in a browser</td>
+<td data-label="1017">67.2</td>
+<td data-label="1214">70.8</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Research</td>
+<td data-label="1017">78.6</td>
+<td data-label="1214">82.4</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Reasoning</td>
+<td data-label="1017">89.1</td>
+<td data-label="1214">91.1</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Data analysis</td>
+<td data-label="1017">79.5</td>
+<td data-label="1214">79.4</td>
+<td data-label="Ahead">1017</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">Design</td>
+<td data-label="1017">80.2</td>
+<td data-label="1214">77.3</td>
+<td data-label="Ahead">1017</td>
+</tr>
+<tr>
+<td data-label="Tester">ARC Prize</td>
+<td data-label="Test">ARC-AGI-1: puzzles</td>
+<td data-label="1017">93.5%</td>
+<td data-label="1214">95.5%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">ARC-AGI-2: harder puzzles</td>
+<td data-label="1017">78.1%</td>
+<td data-label="1214">80.8%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">ARC-AGI-3: games, in the standard program</td>
+<td data-label="1017">0.2%</td>
+<td data-label="1214">1.2%</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester">MathArena</td>
+<td data-label="Test">ArXivMath: results from new papers</td>
+<td data-label="1017">35.3% ± 6.2</td>
+<td data-label="1214">50.7% ± 7.9</td>
+<td data-label="Ahead">1214</td>
+</tr>
+<tr>
+<td data-label="Tester"></td>
+<td data-label="Test">BrokenArXiv: noticing that a statement is false (<a href="https://matharena.ai/brokenarxiv/">idea</a>)</td>
+<td data-label="1017">47.3% ± 6.1</td>
+<td data-label="1214">45.6% ± 7.5</td>
+<td data-label="Ahead">1017</td>
+</tr>
+<tr>
+<td data-label="Tester">Bug Hunt Bench</td>
+<td data-label="Test">Bugs found, of 105</td>
+<td data-label="1017">42.7</td>
+<td data-label="1214">49.0</td>
+<td data-label="Ahead">1214</td>
+</tr>
+</tbody>
+</table></div>
+<p>Artificial Analysis also rates the model's personality. Those ratings have no better or worse, so they're left out. On ARC-AGI-3, DeepSeek's own adapter brings far more than the standard program: 5.8% for 1017 and 16.1% for 1214.</p>
+<p>Some testers sum up their tests in one number. Artificial Analysis's index went from 31 to 38, Vals AI's from 59.7% to 61.5%, and LiveBench's from 67.6 to 70.2.</p>
 </section>
-<section class="chapter-sec sec-other" aria-labelledby="provenance">
-<h2 id="provenance">Provenance</h2>
-<p>Artificial Analysis and Bug Hunt Bench were copied as on 20 December 2026 at the snapshots named in <a href="ch29.html">chapter 29</a>. The four additional sets were fetched on the same day: LiveBench's release selector and its data files identify release <code>20261216</code> (16 December 2026); Vals AI's page gives <code>dateModified</code> 19 December 2026; ARC Prize's model page is dated 14 December 2026; and MathArena's home page announces the addition on 15 December 2026. The surrounding evidence and review method are recorded in the project's second-review notes.</p>
+<section class="chapter-sec sec-other" aria-labelledby="what-the-list-shows">
+<h2 id="what-the-list-shows">What the list shows</h2>
+<p>1214 is ahead in 24 of the 31 tests, and 1017 in 7. If the two were equally good, each test would be like a toss of a coin. So uneven a result would then come up about once in 600 times (calculated). The real chance is somewhat larger, because some of the tests resemble each other, and Terminal-Bench 4.1 is there twice.</p>
+<p>A single gap says less. Six of them are larger than two standard errors, as far as these are given or can be worked out:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Test</th>
+<th scope="col">Gap in points</th>
+<th scope="col">Two standard errors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Test">Terminal-Bench 4.1, Artificial Analysis</td>
+<td data-label="Gap in points">20.7</td>
+<td data-label="Two standard errors">9.7</td>
+</tr>
+<tr>
+<td data-label="Test">Terminal-Bench-Science 0.1</td>
+<td data-label="Gap in points">17.6</td>
+<td data-label="Two standard errors">7.9</td>
+</tr>
+<tr>
+<td data-label="Test">CritPt v2, the hard part</td>
+<td data-label="Gap in points">17.0</td>
+<td data-label="Two standard errors">9.3</td>
+</tr>
+<tr>
+<td data-label="Test">ArXivMath</td>
+<td data-label="Gap in points">15.4</td>
+<td data-label="Two standard errors">10.0</td>
+</tr>
+<tr>
+<td data-label="Test">Terminal-Bench 4.1, Vals AI</td>
+<td data-label="Gap in points">14.7</td>
+<td data-label="Two standard errors">12.1</td>
+</tr>
+<tr>
+<td data-label="Test">HLE-Diamond</td>
+<td data-label="Gap in points">7.8</td>
+<td data-label="Two standard errors">4.0</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Calculated from the scores, the number of attempts and the ± above.</em></p>
+<p>All six are gains, in work on a command line, in science and in maths. For ArXivMath, the program around the model changed as well. Five of the seven losses can be tested in the same way, and none of them passes. So the evidence is good that 1214 is better at some things, and thin that it's worse at any.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="the-same-test-at-different-testers">
+<h2 id="the-same-test-at-different-testers">The same test at different testers</h2>
+<p>DeepSeek's <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md?plain=1#L45-L55">model card</a> reports two of these tests too:</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 4" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tester</th>
+<th scope="col">Program around the model</th>
+<th scope="col">Terminal-Bench 4.1: 1017</th>
+<th scope="col">1214</th>
+<th scope="col">Terminal-Bench-Science 0.1: 1017</th>
+<th scope="col">1214</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Tester">DeepSeek</td>
+<td data-label="Program around the model">Claude Code</td>
+<td data-label="Terminal-Bench 4.1: 1017">39.2</td>
+<td data-label="1214">61.1</td>
+<td data-label="Terminal-Bench-Science 0.1: 1017">11.3</td>
+<td data-label="1214">46.5</td>
+</tr>
+<tr>
+<td data-label="Tester">Artificial Analysis</td>
+<td data-label="Program around the model">mini-swe-agent</td>
+<td data-label="Terminal-Bench 4.1: 1017">32.3</td>
+<td data-label="1214">53.0</td>
+<td data-label="Terminal-Bench-Science 0.1: 1017">12.9</td>
+<td data-label="1214">30.5</td>
+</tr>
+<tr>
+<td data-label="Tester">Vals AI</td>
+<td data-label="Program around the model">mini-swe-agent</td>
+<td data-label="Terminal-Bench 4.1: 1017">30.3</td>
+<td data-label="1214">45.0</td>
+<td data-label="Terminal-Bench-Science 0.1: 1017"></td>
+<td data-label="1214"></td>
+</tr>
+</tbody>
+</table></div>
+<p>Everyone sees a large step. The level is another matter. Artificial Analysis and Vals AI use the same small program, and the 8 points between them for 1214 are within luck. DeepSeek's own numbers for 1214 are the highest in both tests. It used a program with more tools, but doesn't state how many runs it made, so the reason stays open.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="effort-time-and-cost">
+<h2 id="effort-time-and-cost">Effort, time and cost</h2>
+<p>Two of the testers also tried lower efforts:</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 5" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Test</th>
+<th scope="col">Version</th>
+<th scope="col">Low</th>
+<th scope="col">High</th>
+<th scope="col">Max</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Test">ARC-AGI-2</td>
+<td data-label="Version">1017</td>
+<td data-label="Low">73.6%</td>
+<td data-label="High">68.6%</td>
+<td data-label="Max">78.1%</td>
+</tr>
+<tr>
+<td data-label="Test"></td>
+<td data-label="Version">1214</td>
+<td data-label="Low">73.2%</td>
+<td data-label="High">78.9%</td>
+<td data-label="Max">80.8%</td>
+</tr>
+<tr>
+<td data-label="Test">Bug Hunt Bench</td>
+<td data-label="Version">1017</td>
+<td data-label="Low">34.8</td>
+<td data-label="High">39.2</td>
+<td data-label="Max">42.7</td>
+</tr>
+<tr>
+<td data-label="Test"></td>
+<td data-label="Version">1214</td>
+<td data-label="Low">46.3</td>
+<td data-label="High">47.3</td>
+<td data-label="Max">49.0</td>
+</tr>
+</tbody>
+</table></div>
+<p>In Bug Hunt Bench, 1214 finds more at low effort than 1017 did at maximum. <a href="ch30.html#what-got-better">Chapter 30</a> finds the same in DeepSeek's own test of code.</p>
+<p>Three testers give the time and the cost, here at maximum effort:</p>
+<div class="table-wrap table-scroll" role="region" aria-label="Table 6" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tester</th>
+<th scope="col">Measured for</th>
+<th scope="col">Minutes: 1017</th>
+<th scope="col">1214</th>
+<th scope="col">Cost: 1017</th>
+<th scope="col">1214</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Tester">Artificial Analysis</td>
+<td data-label="Measured for">One task of the index</td>
+<td data-label="Minutes: 1017">11.8</td>
+<td data-label="1214">16.4</td>
+<td data-label="Cost: 1017">$0.69</td>
+<td data-label="1214">$0.97</td>
+</tr>
+<tr>
+<td data-label="Tester">Vals AI</td>
+<td data-label="Measured for">One task, average of the seven tests (calculated)</td>
+<td data-label="Minutes: 1017">26.2</td>
+<td data-label="1214">16.3</td>
+<td data-label="Cost: 1017">$0.52</td>
+<td data-label="1214">$0.44</td>
+</tr>
+<tr>
+<td data-label="Tester">Bug Hunt Bench</td>
+<td data-label="Measured for">One run</td>
+<td data-label="Minutes: 1017">62.1</td>
+<td data-label="1214">48.7</td>
+<td data-label="Cost: 1017">$1.84</td>
+<td data-label="1214">$3.25</td>
+</tr>
+</tbody>
+</table></div>
+<p>So 1214 isn't simply faster or cheaper. It depends on the work. ARC Prize gives costs as well, but it counted 1214 at a lower price per token than 1017, so the two can't be compared directly.</p>
+</section>
+<section class="chapter-sec sec-other" aria-labelledby="what-these-tests-cant-tell">
+<h2 id="what-these-tests-cant-tell">What these tests can't tell</h2>
+<ul>
+<li><strong>They test services, not files.</strong> Artificial Analysis, Vals AI and Bug Hunt Bench used DeepSeek's own service. MathArena had other companies run the weights, Together for 1017 and Cloudflare for 1214.</li>
+<li><strong>They don't say why.</strong> The testers see only the answers. How 1214 was trained isn't public (<a href="appendix-e.html#the-release-of-december">appendix E</a>).</li>
+<li><strong>Some judges are models.</strong> In FrontierPhysics and Bug Hunt Bench, among others, another model grades the work.</li>
+<li><strong>Tests change.</strong> When Terminal-Bench 4.1 replaced version 4.0, Artificial Analysis and Vals AI didn't run the older models again. They graded the saved work with the new checks.</li>
+</ul>
 </section>
 <section class="chapter-sec sec-sources" aria-labelledby="sources">
 <h2 id="sources">Sources</h2>
-<p>Keys refer to <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/catalogue.md">the catalogue</a> and <a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/sources/references.bib">references.bib</a>. Pages were read on 20 December 2026.</p>
+<p>Keys refer to <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -119,34 +539,39 @@
 </thead>
 <tbody>
 <tr>
-<td data-label="Source"><a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">Artificial Analysis</a></td>
-<td data-label="Used for">Intelligence Index v5.1, time, cost, nine-evaluation composition</td>
+<td data-label="Source"><a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash">DeepSeek V4.1 Flash 1214: Intelligence, Performance and Price Analysis</a></td>
+<td data-label="Used for">Eleven tests, the index, time and cost</td>
 <td data-label="Key"><code>artificialanalysis2026v41flash1214</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/phuryn/bug-hunt-bench/tree/24a4f04a6e08d4220d90500e23fb2738ad7870dd">Bug Hunt Bench</a></td>
-<td data-label="Used for">Planted-bug score, run counts, harness and limits</td>
-<td data-label="Key"><code>huryn2026bughunt</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://livebench.ai/">LiveBench 2.0</a></td>
-<td data-label="Used for">Release 20261216 overall and seven suite scores, 1214 and 1017</td>
-<td data-label="Key"><code>livebench2026v41flash1214</code></td>
-</tr>
-<tr>
-<td data-label="Source"><a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">Vals AI</a></td>
-<td data-label="Used for">Vals Index and interval, benchmark scope</td>
+<td data-label="Source"><a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">DeepSeek V4.1 Flash 1214 Benchmarks and Cost</a></td>
+<td data-label="Used for">Seven tests, their errors, time and cost</td>
 <td data-label="Key"><code>valsai2026v41flash1214</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://arcprize.org/results/deepseek-v4-1-flash-1214">ARC Prize</a></td>
-<td data-label="Used for">ARC-AGI-1, -2 and -3 scores and harness configurations</td>
+<td data-label="Source"><a href="https://livebench.ai/">LiveBench 2.0</a></td>
+<td data-label="Used for">Seven kinds of tasks and their average</td>
+<td data-label="Key"><code>livebench2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://arcprize.org/results/deepseek-v4-1-flash-1214">DeepSeek V4.1 Flash 1214: ARC-AGI Results</a></td>
+<td data-label="Used for">Three tests, by effort and program</td>
 <td data-label="Key"><code>arcprize2026v41flash1214</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare">MathArena</a></td>
-<td data-label="Used for">ArXivMath score and interval, addition date</td>
+<td data-label="Source"><a href="https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare">MathArena: DeepSeek-V4.1-Flash-1214 Results</a></td>
+<td data-label="Used for">Two tests, their errors and settings</td>
 <td data-label="Key"><code>matharena2026v41flash1214</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://github.com/phuryn/bug-hunt-bench">Bug Hunt Bench: 105 real bugs in two production repos, graded blind</a></td>
+<td data-label="Used for">Every run on the planted bugs</td>
+<td data-label="Key"><code>huryn2026bughunt</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214</a></td>
+<td data-label="Used for">DeepSeek's own scores, on the model card</td>
+<td data-label="Key"><code>deepseek2026v41flash1214</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -158,7 +583,7 @@
   <span class="pager-next pager-empty"></span>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this is an AI-assisted review draft. Chapters 7–20 were originally written by Claude Opus 5.5; the other chapters and appendices were added in the first-review continuation, and the whole book was independently re-reviewed for this corrected edition (<a href="https://github.com/Infuscy/DeepSeekBook/blob/7fec20ebfca41302252390d9139f7d567bcb39d0/README.md">the book’s README</a>). The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

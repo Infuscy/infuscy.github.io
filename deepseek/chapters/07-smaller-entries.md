@@ -2,22 +2,22 @@
 
 *Part II, A smaller memory. First draft, 15 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
-As a model reads, it stores a record of every token, and in a long session that record can outgrow the GPU it runs on. This chapter is about the size of one entry in that record. It follows DeepSeek from 2,048 numbers per entry in DeepSeek-V1 67B to 512 in DeepSeek-V4.1-Flash-1214, and shows what each step saves and what it costs.
+As a model reads, it keeps a record of every token. In a long session, that record can outgrow the GPU it runs on. This chapter is about the size of one entry in it. DeepSeek-V1 67B kept 2,048 numbers for an entry, and DeepSeek-V4.1-Flash-1214 keeps 512. What did each step on the way save, and what did it cost?
 
-**New to this?** Read from the top. The chapter uses queries, keys and values from [chapter 4](04-the-transformer.md) and number formats from [chapter 5](05-the-machine.md), and recalls each one where it's first needed.
+**New to this?** Read [chapter 4](04-the-transformer.md) first, for queries, keys and values, and [chapter 5](05-the-machine.md) for number formats.
 
-**Already know MLA?** Start at [the blueprint page](#the-blueprint-page). It flags a step that V4's report describes and V4.1's code leaves out.
+**Already know MLA?** Skip to [One entry for both jobs](#one-entry-for-both-jobs), then go to [the blueprint page](#the-blueprint-page). It flags a step that V4's report describes and V4.1's code leaves out.
 
 ## The problem
 
-An agent is fixing a bug. It has opened source files, run the tests and read the logs, and its session now holds 100,000 tokens, about the length of a short novel. To write its next word, the model has to take all of that into account.
+An agent is fixing a bug. It has opened source files, run the tests and read the logs. By now, its session holds 100,000 tokens, about as much as a short novel. To write the next word, the model has to take all of that into account.
 
 It doesn't read the session again for every word. When a token first arrives, each layer of the network works out two lists of numbers for it:
 
 - a **key**, which later tokens compare themselves with to decide how much this token matters to them
 - a **value**, which is what they take from this token if it does
 
-Each new token brings a third list, its **query**, and compares it with the keys of the tokens before it. A token's key and value never change once they've been worked out, so the model stores them and looks them up. That store is the **KV cache**: K for keys, V for values. In this book, what one layer stores for one token is called an **entry**.
+Each new token also brings a third list, its **query**, and compares it with the keys of the tokens before it. Keys and values never change once they've been worked out. So the model stores them and looks them up. That store is the **KV cache**: K for keys, V for values. What one layer stores for one token is called an **entry** in this book.
 
 Entries add up. DeepSeek-V1 67B, where this story starts, stores 389,120 bytes for each token, counted over all 95 of its layers. At that rate the agent's session takes 38.9 GB. An H100, a common data-centre GPU, has [80 GB of memory](https://jax-ml.github.io/scaling-book/gpus/#summary-of-gpu-specs). Two such sessions would nearly fill it, with the model itself still to load.
 
@@ -30,13 +30,13 @@ Later DeepSeek models need far less:
 | DeepSeek-V4-Flash, April 2026 | 3,514 bytes | 351 MB | 3.7 GB |
 | DeepSeek-V4.1-Flash, September 2026 | 890 bytes | 89 MB | 933 MB |
 
-*The bytes per token are reported, in [Figure 1 of the V4.1 report](https://arxiv.org/html/2609.19969v1#S0.F1). The totals are calculated. Some of them show what a layout would need, not a session anyone could run: V1 stopped at 4,096 tokens, and of these four only V4 and V4.1 accept a million.*
+*The bytes per token are reported, in [Figure 1 of the V4.1 report](https://arxiv.org/html/2609.19969v1#S0.F1). The totals are calculated. Not all of these sessions could really be run. V1 stopped at 4,096 tokens, and of these four only V4 and V4.1 accept a million.*
 
 On V4.1-Flash the agent's session fits in 89 MB. This chapter and the four after it explain how.
 
 ### Why storage now matters more than calculation
 
-Holding the cache in GPU memory is only the first cost. Caches are also saved to ordinary memory and SSDs, so that the next request in a session doesn't have to read everything again, and they are moved between machines. The V4.1 report counts all of these as limits on what a system can serve: GPU memory for the caches in use, SSDs and ordinary memory for the saved ones, and the links between them for moving caches around ([§1](https://arxiv.org/html/2609.19969v1#S1)).
+GPU memory is only the first place where the cache costs something. Caches are also saved to ordinary memory and SSDs, so that the next request in a session doesn't have to read everything again. And they're moved between machines. The V4.1 report counts all of this as limits on what a system can serve: the GPU memory, the storage and the links between them ([§1](https://arxiv.org/html/2609.19969v1#S1)).
 
 Calculation used to be the bigger worry, because every new token was compared with every earlier one. Sparse attention, the subject of [chapter 8](08-fewer-entries.md), removed most of those comparisons. The storage stayed.
 
@@ -48,7 +48,7 @@ The cache needed for each token of a session is a product of four numbers:
 
 For V1 67B that's 95 × 1 × 2,048 × 2 = 389,120 bytes.
 
-Because the four multiply, so do the savings: halve any two, and the cache shrinks to a quarter. The V4.1 report names the first three as the directions open to a designer ([§2.3](https://arxiv.org/html/2609.19969v1#S2.SS3)) and deals with number formats separately ([§2.4.4](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4)). Part II takes them one at a time:
+Since the four multiply, the savings do too. Halve any two, and the cache shrinks to a quarter. The V4.1 report names the first three as the directions open to a designer ([§2.3](https://arxiv.org/html/2609.19969v1#S2.SS3)), and treats number formats separately ([§2.4.4](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4)). Part II takes them one at a time:
 
 | | V1 67B | V4.1-Flash | Covered in |
 |---|---|---|---|
@@ -75,7 +75,7 @@ In the plainest design, **multi-head attention**, every head stores its own key 
 
 ### Sharing keys and values
 
-V1 67B doesn't store that much, because its heads share. Noam Shazeer proposed the extreme version of this in 2019: keep all the queries, but let every head use the same key and the same value ([§3](https://arxiv.org/html/1911.02150v1#S3)). This is **multi-query attention**. The heads still ask different questions, but they all read the same notes. An entry drops to 256 numbers, 64 times smaller.
+V1 67B doesn't store that much, because its heads share. Noam Shazeer proposed the extreme version of this in 2019 ([§3](https://arxiv.org/html/1911.02150v1#S3)). Every head keeps its own queries, but all of them use the same key and the same value. This is **multi-query attention**. The heads still ask different questions, but they all read the same notes. An entry drops to 256 numbers, 64 times smaller.
 
 The cost is quality. Shazeer's own tests showed a slight loss. DeepSeek found a larger one when it trained three models of about 7 billion parameters. They were alike except for this choice and the number of layers, which was adjusted to keep their sizes equal ([V2 report, Appendix D.1](https://arxiv.org/html/2405.04434v5#A4.SS1)):
 
@@ -98,7 +98,9 @@ Sharing is a straight trade. The fewer keys and values a model keeps, the smalle
 
 DeepSeek-V2 found a way around that trade in 2024, with **Multi-head Latent Attention**, or MLA.
 
-Start with how much a key and a value can say. V2 has 128 heads, so a full set of keys and values for one token is 32,768 numbers in each layer. But every one of them is calculated from the same 5,120 numbers: the token's vector, the list that stands for the token as it enters the layer. The matrices that do this are the same for every token. (A matrix is a grid of learned numbers that turns one list into another.) So the 32,768 numbers can't say anything about the token that wasn't already in the 5,120. Storing the vector itself, and working out keys and values from it when they're needed, would already be 6.4 times smaller.
+How much can keys and values say at all? V2 has 128 heads, so a full set of them for one token is 32,768 numbers in each layer. But all of these are calculated from the same 5,120 numbers, the token's vector. That's the list that stands for the token as it enters the layer. The matrices that do the calculation are the same for every token. (A matrix is a grid of learned numbers that turns one list into another.)
+
+So the 32,768 numbers can't say anything about the token that wasn't already in the 5,120. The model could just store the vector, and work out keys and values from it when they're needed. That alone would take 6.4 times less room.
 
 MLA goes further. It squeezes the 5,120 numbers to 512 and stores only those ([V2 report, §2.1.2](https://arxiv.org/html/2405.04434v5#S2.SS1.SSS2)). Three matrices do the work:
 
@@ -112,9 +114,9 @@ The difference from multi-query attention is that each head still gets a key and
 
 ### Leaving it packed
 
-An entry stored this way is small, but it has to be expanded before it can be used. For each new token, that would mean expanding the entries of all 100,000 tokens before it, in every layer. For the keys of one head in one layer, that's 512 × 128 = 65,536 multiplications per entry, or 6.6 billion to get through the session once. The next token would need all of it again.
+An entry stored this way is small, but it has to be expanded before it can be used. Does every new token have to expand the entries of all 100,000 tokens before it, in every layer? For the keys of one head in one layer, that's 512 × 128 = 65,536 multiplications per entry. One pass through the session would take 6.6 billion of them. And the next token would need all of it again.
 
-Changing the order of the multiplications avoids all of it. A small example shows how. Say an entry holds 2 numbers, (2, 1), and a matrix with the rows (1, 0), (3, 1) and (0, 2) expands it to a key of 3 numbers. The new token's query is (1, 1, 2). To compare two lists, multiply them number by number and add up the results. This is called a dot product, and the total is the score.
+A different order of the multiplications avoids all of it. Here's a small example. An entry holds 2 numbers, (2, 1). A matrix with the rows (1, 0), (3, 1) and (0, 2) expands it to a key of 3 numbers. The new token's query is (1, 1, 2). To compare two lists, multiply them number by number and add up the results. This is called a dot product, and the total is the score.
 
 ![Figure 7.2. Two routes to the same score. Route 1 expands the entry (2, 1) into the key (2, 7, 2) and compares it with the query (1, 1, 2), giving 13. This has to be repeated for every stored entry. Route 2 folds the matrix into the query, giving (4, 5), and compares that with the entry (2, 1), also giving 13. The folding is done once for each new token.](figures/07-2-two-routes.svg)
 
@@ -127,15 +129,22 @@ The two always agree, because in a chain of matrix multiplications it doesn't ma
 
 Values get the same treatment at the other end. Instead of adding up expanded values, each head adds up the entries themselves and expands the total once.
 
-Route 2 isn't free. Each comparison now covers 512 numbers rather than 128, four times as many. So the better route depends on the job. A model that writes one token at a time is far better off folding. A model that reads a whole prompt at once can expand each entry a single time and use it for every token that follows, so there route 1 does less work. DeepSeek-V3.1-Terminus switched between them: route 1 for training and for reading prompts, route 2 for writing ([V3.2 report, Appendix A](https://arxiv.org/html/2512.02556v1#A1)).
+Route 2 isn't free. Each comparison now covers 512 numbers instead of 128, four times as many. So the better route depends on the job:
+
+- **Writing one token at a time:** folding wins by far.
+- **Reading a whole prompt at once:** each entry is expanded a single time, and then serves every token that follows. So route 1 does less work.
+
+DeepSeek-V3.1-Terminus switched between them. It used route 1 for training and for reading prompts, and route 2 for writing ([V3.2 report, Appendix A](https://arxiv.org/html/2512.02556v1#A1)).
 
 Route 2 also shows what MLA comes down to. Every head compares its query with the same 512 numbers and collects the same 512 numbers. That's multi-query attention again, with one wider entry for all the heads to share. DeepSeek calls it the multi-query mode of MLA.
 
-This time quality held up. DeepSeek trained two pairs of models, of about 16 and 250 billion parameters. In each pair, one model used MLA and the other had a separate key and value for every head. MLA scored higher in 7 of the 8 comparisons, and in the larger pair it did so with 4% of the cache ([V2 report, Appendix D.2](https://arxiv.org/html/2405.04434v5#A4.SS2)).
+This time, quality held up. DeepSeek trained two pairs of models, of about 16 and 250 billion parameters. In each pair, one model used MLA and the other had a separate key and value for every head. MLA scored higher in 7 of the 8 comparisons. In the larger pair, it did so with 4% of the cache ([V2 report, Appendix D.2](https://arxiv.org/html/2405.04434v5#A4.SS2)).
 
 ### Where position goes
 
-One part of the key can't be folded. [Chapter 4](04-the-transformer.md) introduced rotary position embedding, or **RoPE**: before a query meets a key, pairs of numbers in both are rotated by an angle that depends on the token's position, so that the comparison reflects how far apart the two tokens are. The rotation applies to the finished key, so it comes after the expansion, and it's different for every stored token. Folding it into the query would give a different query for each entry, and the saving would be gone.
+One part of the key can't be folded. [Chapter 4](04-the-transformer.md) introduced rotary position embedding, or **RoPE**. Before a query meets a key, pairs of numbers in both are rotated by an angle that depends on the token's position. That way, the comparison shows how far apart the two tokens are.
+
+The rotation is applied to the finished key, after the expansion, and it's different for every stored token. Folded into the query, it would give a different query for each entry. The saving would be gone.
 
 So MLA handles position separately ([V2 report, §2.1.3](https://arxiv.org/html/2405.04434v5#S2.SS1.SSS3)). Each token gets a second, small key of 64 numbers, calculated straight from its vector, rotated once and stored that way. All the heads share it. Each head then makes two comparisons, one with the entry and one with the position key, and adds the two scores.
 
@@ -143,17 +152,17 @@ That brings an MLA entry to 512 + 64 = 576 numbers, the fourth row of Figure 7.1
 
 ### One entry for both jobs
 
-DeepSeek-V4 makes route 2 the design itself. If a folded query can work directly with the entry, the matrices that expand entries into keys and values can be left out from the start. In V4, each head's query is 512 numbers long, the same as the entry, and is compared with the entry as it is. What the head collects is a mixture of those same entries. One list of 512 numbers is both key and value, for every head ([V4 report, §2.3.1](https://arxiv.org/html/2606.19348v1#S2.SS3.SSS1)).
+DeepSeek-V4 makes route 2 the design itself. If a folded query can work with the entry directly, why expand entries into keys and values at all? V4 leaves those matrices out. Each head's query is 512 numbers long, just like the entry, and is compared with it as it is. What the head collects is a mixture of those same entries. So one list of 512 numbers is both key and value, for every head ([V4 report, §2.3.1](https://arxiv.org/html/2606.19348v1#S2.SS3.SSS1)).
 
 Seeing this as MLA with the expansion taken out is this book's reading. The V4 report calls it multi-query attention with a shared key and value, and never mentions MLA. But [V4-Flash's code](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L437) describes the layer as Multi-head Latent Attention, and the V4.1 report calls the 512 numbers a latent ([§2.4.4](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4)).
 
-Position now fits inside the entry. With no matrix between the query and the entry, the entry itself can be rotated, so the separate position key isn't needed any more. V4 rotates the last 64 of the 512 numbers before storing them and leaves the other 448 alone ([V4 report, §2.3.3](https://arxiv.org/html/2606.19348v1#S2.SS3.SSS3)). That's the last row of Figure 7.1.
+Position now fits inside the entry. With no matrix between the query and the entry, the entry itself can be rotated. The separate position key isn't needed any more. V4 rotates the last 64 of the 512 numbers before storing them and leaves the other 448 alone ([V4 report, §2.3.3](https://arxiv.org/html/2606.19348v1#S2.SS3.SSS3)). That's the last row of Figure 7.1.
 
-This has a side effect. Since the entry is also the value, whatever a head collects includes numbers that were rotated to match the position of the token they came from. V4 corrects for this afterwards, by rotating the last 64 numbers of each head's result backwards by the position of the token that is asking. An entry stored at position 90 and read from position 100 ends up rotated by −10. Only the distance is left, which is what RoPE is there to provide.
+This has a side effect. The entry is also the value, so what a head collects includes numbers that were rotated for the position of the token they came from. V4 corrects this afterwards. It rotates the last 64 numbers of each head's result backwards, by the position of the token that's asking. An entry stored at position 90 and read from position 100 ends up rotated by −10. Only the distance is left, and that's what RoPE is for.
 
 ### What the small entry costs
 
-The price is paid in the parts that aren't stored. With 64 heads of 512 numbers, the queries for one token come to 32,768 numbers, and the results that the heads bring back come to another 32,768. Each is 6.4 times as wide as the token's own vector, which is 5,120 numbers in V4.1. Converting between the two with a single matrix would take 168 million weights in each direction, in every layer.
+The price is paid in the parts that aren't stored. With 64 heads of 512 numbers, one token's queries come to 32,768 numbers. The results that the heads bring back are another 32,768. Each is 6.4 times as wide as the token's own vector, which has 5,120 numbers in V4.1. A single matrix between the two would have 168 million weights, for each direction and in every layer.
 
 V4 and V4.1 bring that down in two ways. The figures here are V4.1's:
 
@@ -168,7 +177,7 @@ Figure 7.3 puts the whole step together, with every width to scale. The entries 
 
 ## The blueprint page
 
-This page covers one attention layer of DeepSeek-V4.1-Flash-1214. All 40 layers have these shapes, and so do the 3 blocks of its drafting module ([chapter 28](28-dspark-drafting-ahead.md)).
+All 40 layers of DeepSeek-V4.1-Flash-1214 have the shapes on this page, and so do the 3 layers of its drafter ([chapter 28](28-dspark-drafting-ahead.md)).
 
 Each value is marked as **reported** (DeepSeek states it), **in the code** (read from its released files) or **calculated** (worked out here).
 
@@ -220,7 +229,9 @@ Status: in the code, from [`Attention.forward`](https://huggingface.co/deepseek-
 9. **Rotate back.** Undo the rotation for position *t* on the last 64 numbers of each result.
 10. **Project.** Multiply each group of 8 heads, 4,096 numbers, by its own part of `wo_a` to get 1,024. Join the 8 groups and multiply by `wo_b` to get 5,120.
 
-The same steps as formulas, where `rot(t, v)` rotates the last 64 numbers of `v` for position `t`:
+### Formulas
+
+The same steps again. `rot(t, v)` rotates the last 64 numbers of `v` for position `t`:
 
 ```text
 u    = RMSNorm(x · Wq_a)                           1,280
@@ -265,7 +276,7 @@ FP8 uses 1 byte per number and FP4 half a byte. Both need scales, small multipli
 
 *Status: in the code.*
 
-The fourth row matters to anyone who works from the V4 report. It lists that normalisation as part of the design, there to keep the scores from growing out of control ([§2.3.3](https://arxiv.org/html/2606.19348v1#S2.SS3.SSS3)). [V4-Flash's code](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L498) has it. The code released with V4.1 doesn't, the separate serving code [switches it off](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/hugging_face/config.py#L45), and the V4.1 report doesn't mention the change.
+The fourth row matters to anyone who works from the V4 report. That report lists the normalisation as part of the design, to keep the scores from growing out of control ([§2.3.3](https://arxiv.org/html/2606.19348v1#S2.SS3.SSS3)). [V4-Flash's code](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L498) has it. The code released with V4.1 doesn't, and the separate serving code [switches it off](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/deepinfer/hugging_face/config.py#L45). The V4.1 report doesn't mention the change.
 
 ## The reader's check
 
@@ -304,7 +315,7 @@ MLA's own share is the first row. The rest comes from FP8 and from a network wit
 
 ## What isn't public
 
-- **Why V4.1 stopped normalising each head's query.** The report does describe another change to the queries, this one in training: the optimiser now updates each head's query weights separately ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5), [chapter 18](18-optimisers.md)). It doesn't say whether the two are connected.
+- **Why V4.1 stopped normalising each head's query.** The report does describe another change to the queries, in training. The optimiser now updates each head's query weights separately ([§2.5](https://arxiv.org/html/2609.19969v1#S2.SS5), [chapter 18](18-optimisers.md)). It doesn't say whether the two are connected.
 - **What the shared entry costs in quality, if anything.** Neither report compares it with MLA's separate keys and values.
 - **How the widths were chosen:** 512 for the entry, 1,280 and 1,024 for the narrow middles.
 

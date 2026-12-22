@@ -2,7 +2,7 @@
 
 *A blueprint of DeepSeek-V4.1-Flash-1214. Working title, complete first draft, 22 December 2026.*
 
-This book takes a reader who can program to a full understanding of how DeepSeek-V4.1-Flash-1214 is designed, trained and served. It has 31 chapters, about 360 pages: an opening chapter, then seven parts. At the end the reader has a complete build sheet: every shape, setting and training step that DeepSeek has made public, next to a clear list of what it hasn't. The book explains the whole process but contains no runnable training code.
+This book takes a reader who can program to a full understanding of how DeepSeek-V4.1-Flash-1214 is designed, trained and served. It has 31 chapters, about 370 pages: an opening chapter, then seven parts. At the end the reader has a complete build sheet: every shape, setting and training step that DeepSeek has made public, next to a clear list of what it hasn't. The book explains the whole process but contains no runnable training code.
 
 The sources are in [the catalogue](sources/catalogue.md) and [references.bib](sources/references.bib).
 
@@ -14,13 +14,13 @@ The page counts are those of the PDF. They show the balance between the parts.
 |---|---|---|
 | Start | [1 The model you're going to build](#1-the-model-youre-going-to-build) | 9 |
 | Part I. Foundations | [2 Networks that learn](#2-networks-that-learn) · [3 Predicting the next token](#3-predicting-the-next-token) · [4 The Transformer](#4-the-transformer) · [5 The machine](#5-the-machine) · [6 Training on many machines](#6-training-on-many-machines) | 41 |
-| Part II. A smaller memory | [7 Smaller entries](#7-smaller-entries-from-multi-query-attention-to-mla) · [8 Fewer entries](#8-fewer-entries-compressed-sparse-attention) · [9 Reading with half the network](#9-reading-with-half-the-network-the-causal-encoder-decoder) · [10 Fewer layers that store](#10-fewer-layers-that-store-csa2) · [11 Fewer bits](#11-fewer-bits-fp8-and-fp4) | 65 |
-| Part III. The rest of the network | [12 Experts](#12-experts) · [13 The residual stream](#13-the-residual-stream-single-pass-mhc) · [14 Engram](#14-engram-facts-in-a-lookup-table) · [15 Images](#15-images-deepseek-vit) · [16 The whole model, counted](#16-the-whole-model-counted) | 65 |
-| Part IV. Pre-training | [17 Data](#17-data) · [18 Optimisers](#18-optimisers) · [19 Kernels](#19-kernels) · [20 Splitting the model across GPUs](#20-splitting-the-model-across-gpus) · [21 The pre-training run](#21-the-pre-training-run) | 76 |
+| Part II. A smaller memory | [7 Smaller entries](#7-smaller-entries-from-multi-query-attention-to-mla) · [8 Fewer entries](#8-fewer-entries-compressed-sparse-attention) · [9 Reading with half the network](#9-reading-with-half-the-network-the-causal-encoder-decoder) · [10 Fewer layers that store](#10-fewer-layers-that-store-csa2) · [11 Fewer bits](#11-fewer-bits-fp8-and-fp4) | 67 |
+| Part III. The rest of the network | [12 Experts](#12-experts) · [13 The residual stream](#13-the-residual-stream-single-pass-mhc) · [14 Engram](#14-engram-facts-in-a-lookup-table) · [15 Images](#15-images-deepseek-vit) · [16 The whole model, counted](#16-the-whole-model-counted) | 66 |
+| Part IV. Pre-training | [17 Data](#17-data) · [18 Optimisers](#18-optimisers) · [19 Kernels](#19-kernels) · [20 Splitting the model across GPUs](#20-splitting-the-model-across-gpus) · [21 The pre-training run](#21-the-pre-training-run) | 79 |
 | Part V. Post-training | [22 What the model reads and writes](#22-what-the-model-reads-and-writes) · [23 Learning from rewards](#23-learning-from-rewards) · [24 Post-training V4.1](#24-post-training-v41) · [25 Training agents at scale](#25-training-agents-at-scale) | 42 |
 | Part VI. Serving | [26 Running the model](#26-running-the-model) · [27 Keeping the cache for days](#27-keeping-the-cache-for-days) · [28 DSpark](#28-dspark-drafting-ahead) | 30 |
 | Part VII. The 1214 release | [29 Measuring the model](#29-measuring-the-model) · [30 What changed in 1214](#30-what-changed-in-1214) · [31 The build plan](#31-the-build-plan) | 34 |
-| **Total, without appendices** | **31 chapters** | **362** |
+| **Total, without appendices** | **31 chapters** | **368** |
 
 **Also here:** [the main thread](#the-main-thread), [how each chapter works](#how-each-chapter-works), [three ways to read it](#three-ways-to-read-it), [numbers already checked](#numbers-already-checked), [where the writing stands](#where-the-writing-stands) and [coverage](#coverage).
 
@@ -177,7 +177,7 @@ An agent reads far more than it writes, so V4.1 makes reading cheap. Most of a p
 
 ### 10. Fewer layers that store: CSA2
 
-*About 12 pages. Builds on chapters [8](#8-fewer-entries-compressed-sparse-attention) and [9](#9-reading-with-half-the-network-the-causal-encoder-decoder).*
+*About 13 pages. Builds on chapters [8](#8-fewer-entries-compressed-sparse-attention) and [9](#9-reading-with-half-the-network-the-causal-encoder-decoder).*
 
 Most layers don't need a store of their own. CSA2 gives each long-range layer one of three jobs: build a store and search it, search a store built earlier, or reuse an earlier search. The Hierarchical Sparse Indexer, added only in post-training, then narrows up to a million positions to 16,384 candidates, so that the last four searches no longer grow with the context. Also covers the designs that shared layers before V4.1, what sharing saves in the cache and in scoring, how training copes when shared layers sit on different machines, and why the saving in scoring needs a kernel that skips the rest of the context.
 
@@ -188,7 +188,7 @@ Most layers don't need a store of their own. CSA2 gives each long-range layer on
 
 ### 11. Fewer bits: FP8 and FP4
 
-*About 13 pages. Builds on chapter [10](#10-fewer-layers-that-store-csa2).*
+*About 14 pages. Builds on chapter [10](#10-fewer-layers-that-store-csa2).*
 
 What 8-bit and 4-bit numbers can hold, and why groups of them share a scale. How DeepSeek trains in FP8, then gets the model used to FP4 by simulating the rounding during post-training. Which parts use which format, and why the short window stays in FP8. The last recalculation reaches 890 bytes. Also covers the MX and NVFP4 formats, what a fitted scale gains over a power of two, NVIDIA's pre-training in 4 bits, and how FlashMLA, DeepInfer, SGLang and vLLM handle the FP4 cache.
 
@@ -240,7 +240,7 @@ A quarter of the model's parameters sit in two tables that it looks up instead o
 
 ### 15. Images: DeepSeek-ViT
 
-*About 13 pages. Builds on chapter [4](#4-the-transformer).*
+*About 14 pages. Builds on chapter [4](#4-the-transformer).*
 
 How a picture becomes at most 1,024 positions in the prompt: image tokens, plus a marker after each row and at either end. Explains how the code sizes a picture and cuts it into patches of 14 × 14 pixels, how an encoder of 32 blocks with 2D RoPE reads them, and how a projector turns each 3 × 3 block of patches into one image token. Covers the encoder's own two training stages: first it learns to match images with their captions, then to feed a small language model that writes about them. Then how it joins the main network, where it stays frozen until the learning rate starts to fall, and what V4.1 changed from DeepSeek's first vision model in the V4 family.
 
@@ -267,7 +267,7 @@ From raw text and images to a base model.
 
 ### 17. Data
 
-*About 16 pages. Builds on chapters [3](#3-predicting-the-next-token) and [15](#15-images-deepseek-vit).*
+*About 17 pages. Builds on chapters [3](#3-predicting-the-next-token) and [15](#15-images-deepseek-vit).*
 
 V4.1 was trained on 45 trillion tokens, with seven from text alone for every one from data that mixes text and images. Walks through the pipeline: collect, filter, remove duplicates, score, mix and pack. Also covers the tokeniser, which V4 took over from V3 with a few new special tokens. DeepSeek describes its methods but not its sources, so each stage is shown on an open dataset and marked as comparable.
 
@@ -291,7 +291,7 @@ Three ways to update weights, each used where it fits: Muon for most weight matr
 
 ### 19. Kernels
 
-*About 14 pages. Builds on chapters [5](#5-the-machine), [11](#11-fewer-bits-fp8-and-fp4) and [12](#12-experts).*
+*About 15 pages. Builds on chapters [5](#5-the-machine), [11](#11-fewer-bits-fp8-and-fp4) and [12](#12-experts).*
 
 A kernel is a small program that runs on the GPU. Shows why DeepSeek merges many steps into a few large kernels, how it writes them (in a language called TileLang), and why the same input must always give the same bits. Covers the ones the reports name: matrix multiplication, attention, top-k selection, experts and the residual stream.
 
@@ -302,7 +302,7 @@ A kernel is a small program that runs on the GPU. Shows why DeepSeek merges many
 
 ### 20. Splitting the model across GPUs
 
-*About 17 pages. Builds on chapters [6](#6-training-on-many-machines), [10](#10-fewer-layers-that-store-csa2), [14](#14-engram-facts-in-a-lookup-table) and [18](#18-optimisers).*
+*About 18 pages. Builds on chapters [6](#6-training-on-many-machines), [10](#10-fewer-layers-that-store-csa2), [14](#14-engram-facts-in-a-lookup-table) and [18](#18-optimisers).*
 
 Why V4.1 is harder to split than an ordinary model, and what DeepSeek does about each problem. Muon needs whole matrices. mHC sends four streams between GPUs instead of one. Layers that share a cache can sit on different GPUs. The Engram tables have to be divided. The vision encoder has its own turn at the start and end of every training step.
 

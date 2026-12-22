@@ -2,7 +2,8 @@
 """Build the web edition of HOW DEEPSEEK WORKS for infuscy.github.io.
 
 Source: the book's repository (C:/GIT/DeepSeekBook, private on GitHub), copied into
-deepseek/ on 22 December 2026, as c8b430d plus corrections that weren't committed yet:
+deepseek/ on 22 December 2026, as af0e8b8 plus the style rework of chapters 7–20, which
+wasn't committed yet:
 
     chapters/[0-9][0-9]-*.md, appendices/[A-F]-*.md, outline.md, sources/catalogue.md
     sources/references.bib           served as it is
@@ -143,14 +144,16 @@ EV_CLASS = {
 # Voluntary AI transparency note (EU AI Act art. 50; see CLAUDE.md, Compliance): on every
 # page's footer and on the cover with the article reference. Who wrote what follows the
 # book's README and the co-author lines of its commits (b0428cd, 0ee3d12, 3bb0859); who
-# reviewed and corrected it follows the log of the session of 22 December 2026 that did so.
-# The checks are the ones its outline describes. It does not claim a human checked the facts.
+# reviewed and corrected it, the co-author line of af0e8b8; who reworked the style of
+# chapters 7–20, the log of the session of 22 December 2026 that did so. The checks are the
+# ones its outline describes. It does not claim a human checked the facts.
 TRANSPARENCY = (
     "<strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote "
     "chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, "
-    "then reviewed the whole book and corrected errors in it. Scripts compared the numbers, "
-    "the quoted words and the links with DeepSeek’s released files and with saved copies of "
-    "the sources. The author directed the work and holds editorial responsibility: "
+    "then reviewed the whole book, corrected errors in it and reworked the style of chapters "
+    "7–20. Scripts compared the numbers, the quoted words and the links with DeepSeek’s "
+    "released files and with saved copies of the sources. The author directed the work and "
+    "holds editorial responsibility: "
     "Buse Florin-Emilian (<a href=\"/#contact\">contact</a>)."
 )
 TRANSPARENCY_COVER = (TRANSPARENCY + " A transparency statement under Article 50 of "

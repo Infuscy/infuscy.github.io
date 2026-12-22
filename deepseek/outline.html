@@ -42,7 +42,7 @@
 <h1>Outline: How DeepSeek Works</h1>
 </header>
 <p class="chapter-meta"><em>A blueprint of DeepSeek-V4.1-Flash-1214. Working title, complete first draft, 22 December 2026.</em></p>
-<p class="lede">This book takes a reader who can program to a full understanding of how DeepSeek-V4.1-Flash-1214 is designed, trained and served. It has 31 chapters, about 360 pages: an opening chapter, then seven parts. At the end the reader has a complete build sheet: every shape, setting and training step that DeepSeek has made public, next to a clear list of what it hasn't. The book explains the whole process but contains no runnable training code.</p>
+<p class="lede">This book takes a reader who can program to a full understanding of how DeepSeek-V4.1-Flash-1214 is designed, trained and served. It has 31 chapters, about 370 pages: an opening chapter, then seven parts. At the end the reader has a complete build sheet: every shape, setting and training step that DeepSeek has made public, next to a clear list of what it hasn't. The book explains the whole process but contains no runnable training code.</p>
 <p>The sources are in <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>.</p>
 <nav class="in-book" aria-label="On this page"><p class="in-book-cap">On this page</p><ol><li><a href="#the-book-at-a-glance"><span class="ib-n">01</span> <span class="ib-name">The book at a glance</span></a></li><li><a href="#the-main-thread"><span class="ib-n">02</span> <span class="ib-name">The main thread</span></a></li><li><a href="#how-each-chapter-works"><span class="ib-n">03</span> <span class="ib-name">How each chapter works</span></a></li><li><a href="#three-ways-to-read-it"><span class="ib-n">04</span> <span class="ib-name">Three ways to read it</span></a></li><li><a href="#start"><span class="ib-n">05</span> <span class="ib-name">Start</span></a></li><li><a href="#part-i-foundations"><span class="ib-n">06</span> <span class="ib-name">Part I. Foundations</span></a></li><li><a href="#part-ii-a-smaller-memory"><span class="ib-n">07</span> <span class="ib-name">Part II. A smaller memory</span></a></li><li><a href="#part-iii-the-rest-of-the-network"><span class="ib-n">08</span> <span class="ib-name">Part III. The rest of the network</span></a></li><li><a href="#part-iv-pre-training"><span class="ib-n">09</span> <span class="ib-name">Part IV. Pre-training</span></a></li><li><a href="#part-v-post-training"><span class="ib-n">10</span> <span class="ib-name">Part V. Post-training</span></a></li><li><a href="#part-vi-serving"><span class="ib-n">11</span> <span class="ib-name">Part VI. Serving</span></a></li><li><a href="#part-vii-the-1214-release"><span class="ib-n">12</span> <span class="ib-name">Part VII. The 1214 release</span></a></li><li><a href="#appendices"><span class="ib-n">13</span> <span class="ib-name">Appendices</span></a></li><li><a href="#numbers-already-checked"><span class="ib-n">14</span> <span class="ib-name">Numbers already checked</span></a></li><li><a href="#where-the-writing-stands"><span class="ib-n">15</span> <span class="ib-name">Where the writing stands</span></a></li><li><a href="#coverage"><span class="ib-n">16</span> <span class="ib-name">Coverage</span></a></li></ol></nav>
 <section class="chapter-sec sec-other" aria-labelledby="the-book-at-a-glance">
@@ -70,17 +70,17 @@
 <tr>
 <td data-label="Part">Part II. A smaller memory</td>
 <td data-label="Chapters"><a href="#7-smaller-entries-from-multi-query-attention-to-mla">7 Smaller entries</a> · <a href="#8-fewer-entries-compressed-sparse-attention">8 Fewer entries</a> · <a href="#9-reading-with-half-the-network-the-causal-encoder-decoder">9 Reading with half the network</a> · <a href="#10-fewer-layers-that-store-csa2">10 Fewer layers that store</a> · <a href="#11-fewer-bits-fp8-and-fp4">11 Fewer bits</a></td>
-<td data-label="Pages">65</td>
+<td data-label="Pages">67</td>
 </tr>
 <tr>
 <td data-label="Part">Part III. The rest of the network</td>
 <td data-label="Chapters"><a href="#12-experts">12 Experts</a> · <a href="#13-the-residual-stream-single-pass-mhc">13 The residual stream</a> · <a href="#14-engram-facts-in-a-lookup-table">14 Engram</a> · <a href="#15-images-deepseek-vit">15 Images</a> · <a href="#16-the-whole-model-counted">16 The whole model, counted</a></td>
-<td data-label="Pages">65</td>
+<td data-label="Pages">66</td>
 </tr>
 <tr>
 <td data-label="Part">Part IV. Pre-training</td>
 <td data-label="Chapters"><a href="#17-data">17 Data</a> · <a href="#18-optimisers">18 Optimisers</a> · <a href="#19-kernels">19 Kernels</a> · <a href="#20-splitting-the-model-across-gpus">20 Splitting the model across GPUs</a> · <a href="#21-the-pre-training-run">21 The pre-training run</a></td>
-<td data-label="Pages">76</td>
+<td data-label="Pages">79</td>
 </tr>
 <tr>
 <td data-label="Part">Part V. Post-training</td>
@@ -100,7 +100,7 @@
 <tr>
 <td data-label="Part"><strong>Total, without appendices</strong></td>
 <td data-label="Chapters"><strong>31 chapters</strong></td>
-<td data-label="Pages"><strong>362</strong></td>
+<td data-label="Pages"><strong>368</strong></td>
 </tr>
 </tbody>
 </table></div>
@@ -282,7 +282,7 @@
 <li><strong>Draft:</strong> <a href="ch09.html">Chapter 9</a>, 15 December 2026</li>
 </ul>
 <h3 id="10-fewer-layers-that-store-csa2">10. Fewer layers that store: CSA2</h3>
-<p><em>About 12 pages. Builds on chapters <a href="#8-fewer-entries-compressed-sparse-attention">8</a> and <a href="#9-reading-with-half-the-network-the-causal-encoder-decoder">9</a>.</em></p>
+<p><em>About 13 pages. Builds on chapters <a href="#8-fewer-entries-compressed-sparse-attention">8</a> and <a href="#9-reading-with-half-the-network-the-causal-encoder-decoder">9</a>.</em></p>
 <p>Most layers don't need a store of their own. CSA2 gives each long-range layer one of three jobs: build a store and search it, search a store built earlier, or reuse an earlier search. The Hierarchical Sparse Indexer, added only in post-training, then narrows up to a million positions to 16,384 candidates, so that the last four searches no longer grow with the context. Also covers the designs that shared layers before V4.1, what sharing saves in the cache and in scoring, how training copes when shared layers sit on different machines, and why the saving in scoring needs a kernel that skips the rest of the context.</p>
 <ul>
 <li><strong>Main figure:</strong> all 40 layers, coloured by job.</li>
@@ -291,7 +291,7 @@
 <li><strong>Draft:</strong> <a href="ch10.html">Chapter 10</a>, 15 December 2026</li>
 </ul>
 <h3 id="11-fewer-bits-fp8-and-fp4">11. Fewer bits: FP8 and FP4</h3>
-<p><em>About 13 pages. Builds on chapter <a href="#10-fewer-layers-that-store-csa2">10</a>.</em></p>
+<p><em>About 14 pages. Builds on chapter <a href="#10-fewer-layers-that-store-csa2">10</a>.</em></p>
 <p>What 8-bit and 4-bit numbers can hold, and why groups of them share a scale. How DeepSeek trains in FP8, then gets the model used to FP4 by simulating the rounding during post-training. Which parts use which format, and why the short window stays in FP8. The last recalculation reaches 890 bytes. Also covers the MX and NVFP4 formats, what a fitted scale gains over a power of two, NVIDIA's pre-training in 4 bits, and how FlashMLA, DeepInfer, SGLang and vLLM handle the FP4 cache.</p>
 <ul>
 <li><strong>Main figure:</strong> the 356 bytes of one entry.</li>
@@ -335,7 +335,7 @@
 <li><strong>Draft:</strong> <a href="ch14.html">Chapter 14</a>, 17 December 2026</li>
 </ul>
 <h3 id="15-images-deepseek-vit">15. Images: DeepSeek-ViT</h3>
-<p><em>About 13 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
+<p><em>About 14 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
 <p>How a picture becomes at most 1,024 positions in the prompt: image tokens, plus a marker after each row and at either end. Explains how the code sizes a picture and cuts it into patches of 14 × 14 pixels, how an encoder of 32 blocks with 2D RoPE reads them, and how a projector turns each 3 × 3 block of patches into one image token. Covers the encoder's own two training stages: first it learns to match images with their captions, then to feed a small language model that writes about them. Then how it joins the main network, where it stays frozen until the learning rate starts to fall, and what V4.1 changed from DeepSeek's first vision model in the V4 family.</p>
 <ul>
 <li><strong>Main figure:</strong> from pixels, to patches, to image tokens.</li>
@@ -358,7 +358,7 @@
 <h2 id="part-iv-pre-training">Part IV. Pre-training</h2>
 <p>From raw text and images to a base model.</p>
 <h3 id="17-data">17. Data</h3>
-<p><em>About 16 pages. Builds on chapters <a href="#3-predicting-the-next-token">3</a> and <a href="#15-images-deepseek-vit">15</a>.</em></p>
+<p><em>About 17 pages. Builds on chapters <a href="#3-predicting-the-next-token">3</a> and <a href="#15-images-deepseek-vit">15</a>.</em></p>
 <p>V4.1 was trained on 45 trillion tokens, with seven from text alone for every one from data that mixes text and images. Walks through the pipeline: collect, filter, remove duplicates, score, mix and pack. Also covers the tokeniser, which V4 took over from V3 with a few new special tokens. DeepSeek describes its methods but not its sources, so each stage is shown on an open dataset and marked as comparable.</p>
 <ul>
 <li><strong>Main figure:</strong> the text and image pipelines, side by side.</li>
@@ -378,7 +378,7 @@
 <li><strong>Draft:</strong> <a href="ch18.html">Chapter 18</a>, 19 December 2026</li>
 </ul>
 <h3 id="19-kernels">19. Kernels</h3>
-<p><em>About 14 pages. Builds on chapters <a href="#5-the-machine">5</a>, <a href="#11-fewer-bits-fp8-and-fp4">11</a> and <a href="#12-experts">12</a>.</em></p>
+<p><em>About 15 pages. Builds on chapters <a href="#5-the-machine">5</a>, <a href="#11-fewer-bits-fp8-and-fp4">11</a> and <a href="#12-experts">12</a>.</em></p>
 <p>A kernel is a small program that runs on the GPU. Shows why DeepSeek merges many steps into a few large kernels, how it writes them (in a language called TileLang), and why the same input must always give the same bits. Covers the ones the reports name: matrix multiplication, attention, top-k selection, experts and the residual stream.</p>
 <ul>
 <li><strong>Main figure:</strong> one expert layer on a timeline, with and without overlapping calculation and communication.</li>
@@ -387,7 +387,7 @@
 <li><strong>Draft:</strong> <a href="ch19.html">Chapter 19</a>, 19 December 2026</li>
 </ul>
 <h3 id="20-splitting-the-model-across-gpus">20. Splitting the model across GPUs</h3>
-<p><em>About 17 pages. Builds on chapters <a href="#6-training-on-many-machines">6</a>, <a href="#10-fewer-layers-that-store-csa2">10</a>, <a href="#14-engram-facts-in-a-lookup-table">14</a> and <a href="#18-optimisers">18</a>.</em></p>
+<p><em>About 18 pages. Builds on chapters <a href="#6-training-on-many-machines">6</a>, <a href="#10-fewer-layers-that-store-csa2">10</a>, <a href="#14-engram-facts-in-a-lookup-table">14</a> and <a href="#18-optimisers">18</a>.</em></p>
 <p>Why V4.1 is harder to split than an ordinary model, and what DeepSeek does about each problem. Muon needs whole matrices. mHC sends four streams between GPUs instead of one. Layers that share a cache can sit on different GPUs. The Engram tables have to be divided. The vision encoder has its own turn at the start and end of every training step.</p>
 <ul>
 <li><strong>Main figure:</strong> what has to cross each boundary between GPUs.</li>
@@ -851,7 +851,7 @@
   <span class="pager-next pager-empty"></span>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book, corrected errors in it and reworked the style of chapters 7–20. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

@@ -4,27 +4,33 @@
 
 [Chapter 17](17-data.md) ended with the data packed into sequences. Training reads them a batch at a time. After each batch, backpropagation gives every weight a **gradient**: how fast the loss would rise if that weight grew a little. An **optimiser** turns the gradients into a change of the weights, once per batch, about 447,000 times in all. DeepSeek-V4.1-Flash uses three optimisers, each for the parameters it suits. This chapter explains each one, the two changes V4.1 made to V4's choices, and the settings.
 
-**New to this?** Read from the top. [Chapter 2](02-networks-that-learn.md) explains the loss, gradients and the simplest optimiser, gradient descent.
+**New to this?** Read [chapter 2](02-networks-that-learn.md) first, for the loss, gradients and the simplest optimiser, gradient descent.
 
-**Already know how optimisers work?** Start at [Splitting by head](#splitting-by-head) and [Balancing the largest tables](#balancing-the-largest-tables), the two changes V4.1 made, or at [the blueprint page](#the-blueprint-page).
+**Already know how optimisers work?** Skip to the two changes V4.1 made, [Splitting by head](#splitting-by-head) and [Balancing the largest tables](#balancing-the-largest-tables). Then go to [the blueprint page](#the-blueprint-page).
 
 ## The problem
 
-Each step gives gradients for nearly all of the model's 763 billion parameters ([below](#who-updates-what)). The simplest rule moves each weight against its gradient by a fixed fraction of it. In a model like V4.1 that rule meets three problems:
+Each step gives gradients for nearly all of the model's 763 billion parameters ([below](#who-updates-what)). The simplest rule moves each weight against its gradient by a fixed fraction of it. In a model like V4.1, that rule meets three problems:
 
-- **One step size doesn't fit every weight.** Parts of a Transformer differ in how sharply the loss curves around them ([Zhang et al.](https://arxiv.org/abs/2402.16788)). So no single **learning rate**, the fraction of the gradient that each step takes, suits them all. **Adam** gives each number its own step size, set by the typical size of its own gradient, at the cost of two extra numbers for every weight.
-- **A few directions take over.** For a weight matrix, the update that gradients suggest is lopsided: a few directions carry nearly all of it, and directions that matter but are rarely pushed get almost nothing ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). **Muon** rebuilds each matrix's update so that it pushes equally in every direction.
+- **One step size doesn't fit every weight.** Parts of a Transformer differ in how sharply the loss curves around them ([Zhang et al.](https://arxiv.org/abs/2402.16788)). So no single **learning rate**, the fraction of the gradient that each step takes, suits them all. **Adam** gives each number its own step size, set by the typical size of its own gradient. That costs two extra numbers for every weight.
+- **A few directions take over.** For a weight matrix, the update that gradients suggest is lopsided. A few directions carry nearly all of it. Directions that matter but are rarely pushed get almost nothing ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). **Muon** rebuilds each matrix's update so that it pushes equally in every direction.
 - **Memory.** Adam's two numbers for each of the 196.6 billion entries in Engram's tables come to 393 billion numbers, 786 GB even in BF16 (calculated).
 
-V4 answered the first two problems with Muon for most of its matrices and **AdamW**, Adam with a separate pull towards zero, for the rest ([V4 report, §2.4](https://arxiv.org/html/2606.19348v1#S2.SS4)). V4.1 keeps both and splits Muon's update by attention head. For the third problem it adds **Sinkhorn balancing**, an update for its largest tables that keeps one number for each entry instead of Adam's two ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
+V4 answered the first two problems with two optimisers ([V4 report, §2.4](https://arxiv.org/html/2606.19348v1#S2.SS4)). Muon takes most of its matrices. **AdamW**, which is Adam with a separate pull towards zero, takes the rest. V4.1 keeps both, and splits Muon's update by attention head. For the third problem, it adds **Sinkhorn balancing**, an update for its largest tables. That keeps one number for each entry instead of Adam's two ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
 
 ## How it works
 
+The first subsection covers momentum and Adam. The next four explain Muon, and the two after that explain the balanced update for the tables. The last two say which optimiser updates which part of the model, and how the learning rate changes over the run.
+
 ### From gradient to step
 
-The simplest optimiser, gradient descent, subtracts the learning rate times the gradient from each weight. The gradient of a single batch is noisy, so most optimisers keep **momentum**, a running average of recent gradients, and step along that instead. Muon and Sinkhorn balancing keep 95% of the old average each step, and AdamW 90% ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). At 95%, a gradient's weight in the average halves in about 14 steps (calculated). Muon and Sinkhorn balancing also use **Nesterov momentum** ([Nesterov](https://www.mathnet.ru/eng/dan46009)), which steps along a mix of the average and the newest gradient. The mix nearly doubles the newest gradient's share of the step, from 0.05 to 0.0975 (calculated from the [V4.1 report's Algorithm 1](https://arxiv.org/html/2609.19969v1#S2.SS5)).
+The simplest optimiser, gradient descent, subtracts the learning rate times the gradient from each weight. But the gradient of a single batch is noisy. So most optimisers keep **momentum**, a running average of recent gradients, and step along that instead. Muon and Sinkhorn balancing keep 95% of the old average each step, and AdamW 90% ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). At 95%, a gradient's weight in the average halves in about 14 steps (calculated).
 
-Adam keeps a second running average, of each gradient's square, and divides the first average by the square root of the second, number by number. A weight whose gradients are always tiny then moves about as far as one whose gradients are large. Before the learning rate is applied, the **root mean square** of Adam's update, the square root of the average of its squared numbers, is usually 0.2 to 0.4 ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). A small number, ε, is added to the square root to stop division by zero. V4 and V4.1 set it to 10⁻²⁰, small enough to change nothing else ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)).
+Muon and Sinkhorn balancing also use **Nesterov momentum** ([Nesterov](https://www.mathnet.ru/eng/dan46009)), which steps along a mix of the average and the newest gradient. The mix nearly doubles the newest gradient's share of the step, from 0.05 to 0.0975 (calculated from the [V4.1 report's Algorithm 1](https://arxiv.org/html/2609.19969v1#S2.SS5)).
+
+Adam keeps a second running average, of each gradient's square. It divides the first average by the square root of the second, number by number. So a weight whose gradients are always tiny moves about as far as one whose gradients are large. A small number, ε, is added to the square root to stop division by zero. V4 and V4.1 set it to 10⁻²⁰, small enough to change nothing else ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)).
+
+How large is such an update? The usual measure is its **root mean square**, the square root of the average of its squared numbers. For Adam, before the learning rate is applied, that's usually 0.2 to 0.4 ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)).
 
 **Weight decay** shrinks every weight by a small fraction each step, so that weights the gradients don't need drift back towards zero. Added to the gradient, the decay would pass through Adam's division and be distorted by it. AdamW applies it separately, which makes the best amount of decay depend far less on the learning rate ([Loshchilov and Hutter](https://arxiv.org/abs/1711.05101)). V4.1 decays by 0.1 times the learning rate each step.
 
@@ -32,21 +38,27 @@ Adam's price is memory: two averages for every weight, on top of the weights and
 
 ### Muon: one update for a whole matrix
 
-The singular value decomposition writes any matrix as U S Vᵀ. The columns of V are directions in the input, and the columns of U are the directions in the output that they map to. The **singular values** on the diagonal of S say how strongly each one is pushed. Muon replaces the update by U Vᵀ: the same directions, with every singular value set to 1. A matrix whose singular values are all 1 is **orthogonal**, so Muon is said to orthogonalise the update. Its name stands for momentum orthogonalised by **Newton-Schulz**, the method of the next section ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). Figure 18.1 shows one update, before and after.
+The singular value decomposition, or SVD, writes any matrix as U S Vᵀ. The columns of V are directions in the input, and the columns of U are the directions in the output that they map to. The **singular values** on the diagonal of S say how strongly each one is pushed.
+
+Muon replaces the update by U Vᵀ: the same directions, with every singular value set to 1. A matrix whose singular values are all 1 is **orthogonal**, so Muon is said to orthogonalise the update. Its name stands for momentum orthogonalised by **Newton-Schulz**, the method of the next section ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). Figure 18.1 shows one update, before and after.
 
 ![Figure 18.1. On the left, a momentum matrix turns a circle of inputs into a long, thin ellipse: it pushes with a strength of 0.97 along one direction and 0.24 along the other. On the right, Muon keeps both directions and turns the ellipse into a circle, so the update pushes with a strength of 1 along each. Below, the strengths of an example update in 16 directions, falling from 0.8 to 0.0004 before, and all within 0.0006 of 1 after V4's 10 Newton-Schulz steps.](figures/18-1-muon-update.svg)
 
 *Figure 18.1. Muon keeps the directions of an update and makes every strength 1.*
 
-Jordan et al. found that the updates of gradient descent with momentum, and of Adam, for a Transformer's matrices are nearly low rank: a few directions dominate them. They suggest that orthogonalising scales up rare directions, which are small in the update but matter for learning ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). Jeremy Bernstein derives the same update from another start. It is the steepest step downhill when a step's size is measured by how much it can change the layer's outputs ([Bernstein](https://jeremybernste.in/writing/deriving-muon)). Jianlin Su, writing in Chinese, adds two properties: multiplying the loss by a constant changes nothing, and for a matrix of one column, orthogonalising just divides it by its length ([Su, in machine translation](https://rohin-garg.github.io/kexue-en/translations/translation_10592.html)).
+Why does that help? Jordan et al. looked at the updates that gradient descent with momentum, and Adam, make for a Transformer's matrices. These are nearly low rank: a few directions dominate them. The authors suggest that orthogonalising scales up rare directions, which are small in the update but matter for learning ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)).
+
+Jeremy Bernstein derives the same update from another start. It's the steepest step downhill when a step's size is measured by how much it can change the layer's outputs ([Bernstein](https://jeremybernste.in/writing/deriving-muon)). Jianlin Su, writing in Chinese, adds two properties. Multiplying the loss by a constant changes nothing. And for a matrix of one column, orthogonalising just divides it by its length ([Su, in machine translation](https://rohin-garg.github.io/kexue-en/translations/translation_10592.html)).
 
 Muon is for the matrices of linear layers, whose inputs are dense vectors of numbers. Vectors such as normalisation weights and biases have nothing to orthogonalise and stay with AdamW. Muon's authors also found it better to train the embedding and the output head with AdamW, though they are matrices ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). An embedding's input is a single token rather than a dense vector, which puts it outside Bernstein's derivation ([Bernstein](https://jeremybernste.in/writing/deriving-muon)).
 
 ### Newton-Schulz: orthogonalising without an SVD
 
-Working out U and V for every matrix at every step would be far too slow. A Newton-Schulz iteration gets close to U Vᵀ with matrix multiplications alone. Each step computes aX + b(XXᵀ)X + c(XXᵀ)²X, which leaves the directions alone and turns each singular value σ into aσ + bσ³ + cσ⁵ ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). Dividing the matrix first by the square root of the sum of its squares puts every singular value between 0 and 1, and repeating the step pushes them all towards 1.
+Working out U and V for every matrix at every step would be far too slow. A Newton-Schulz iteration gets close to U Vᵀ with matrix multiplications alone. First, the matrix is divided by the square root of the sum of its squares, which puts every singular value between 0 and 1. Then each step computes aX + b(XXᵀ)X + c(XXᵀ)²X. That leaves the directions alone and turns each singular value σ into aσ + bσ³ + cσ⁵ ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). Repeating the step pushes them all towards 1.
 
-Muon's authors chose (a, b, c) = (3.4445, −4.7750, 2.0315). The slope at 0 is 3.4445, so small values grow fast: 8 steps multiply a value near 0 by up to 19,816 (calculated). But these coefficients don't settle at 1. The polynomial sends 1 to 0.701 and peaks at 1.202, so values keep bouncing between about 0.7 and 1.2 (calculated). That is by design. The authors made the slope at 0 as large as they could, asking only that repeated steps end between 0.7 and 1.3, and found 5 steps enough ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)).
+Muon's authors chose (a, b, c) = (3.4445, −4.7750, 2.0315). The slope at 0 is 3.4445, so small values grow fast: 8 steps multiply a value near 0 by up to 19,816 (calculated). But these coefficients don't settle at 1. The polynomial sends 1 to 0.701 and peaks at 1.202, so values keep bouncing between about 0.7 and 1.2 (calculated).
+
+That's by design. The authors made the slope at 0 as large as they could, asking only that repeated steps end between 0.7 and 1.3. They found 5 steps enough ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)).
 
 V4 runs 10, in two stages: 8 with Jordan's coefficients, then 2 with (2, −1.5, 0.5) ([V4 report, §2.4](https://arxiv.org/html/2606.19348v1#S2.SS4)). The second polynomial sends 1 to 1 with a slope of 0, so a value near 1 lands nearer still: 0.7 goes to 0.970 and then to 1.0004 (calculated). V4 calls this **hybrid Newton-Schulz**. Figure 18.2 follows six starting values through the 10 steps.
 
@@ -54,35 +66,47 @@ V4 runs 10, in two stages: 8 with Jordan's coefficients, then 2 with (2, −1.5,
 
 *Figure 18.2. Eight fast steps bring singular values near 1, and two settling steps put them there.*
 
-After the 10 steps, every singular value that started above 2.4 × 10⁻⁵ ends within 1% of 1, and every one that started above 10⁻³ ends within 0.06% (calculated). After Jordan's 5 steps, those above 10⁻³ end anywhere from 0.47 to 1.20. Moonlight, a large model trained with Muon, found that 10 steps orthogonalise more exactly than 5 but don't train better ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). The V4 report gives each stage's purpose but no measurement of what the change gained.
+How close do the values get? After the 10 steps, every singular value that started above 2.4 × 10⁻⁵ ends within 1% of 1. Every one that started above 10⁻³ ends within 0.06% (calculated). After Jordan's 5 steps, those above 10⁻³ end anywhere from 0.47 to 1.20.
 
-Each step costs 4nm² + 2m³ operations for an n × m matrix, with m the smaller side ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). For every matrix that V4.1-Flash updates with Muon, with the query matrix split by head, 10 steps come to 6.2 × 10¹⁶ operations per training step. That is 0.64% of the 9.7 × 10¹⁸ operations of a step's multiplications by weights, leaving out attention's own work (calculated). The experts take nearly all of it. Each expert sees only about 1.6 million of a step's 100.6 million tokens, so Muon's fixed work weighs more beside the expert's own.
+Does that train a better model? Moonlight, a large model trained with Muon, found that 10 steps orthogonalise more exactly than 5 but don't train better ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). The V4 report gives each stage's purpose but no measurement of what the change gained.
+
+What does it cost? Each step takes 4nm² + 2m³ operations for an n × m matrix, with m the smaller side ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). Take every matrix that V4.1-Flash updates with Muon, with the query matrix split by head. For all of them, 10 steps come to 6.2 × 10¹⁶ operations per training step. That's 0.64% of the 9.7 × 10¹⁸ operations of a step's multiplications by weights, leaving out attention's own work (calculated).
+
+The experts take nearly all of it. Each expert sees only about 1.6 million of a step's 100.6 million tokens, so Muon's fixed work weighs more beside the expert's own.
 
 V4 found the iteration stable with multiplications in BF16. Because Muon needs each gradient matrix whole, it also complicates splitting the optimiser's work across GPUs ([V4 report, §3.4.1](https://arxiv.org/html/2606.19348v1#S3.SS4.SSS1), [chapter 20](20-splitting-the-model-across-gpus.md)).
 
 ### Steps the size of Adam's
 
-An orthogonal matrix of n × m has a root mean square of 1/√max(n, m) ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). An expert's matrix of 2,304 × 5,120 would get updates of 0.014 on average, and a block of 512 × 1,280 updates of 0.028 (calculated). V4 multiplies each update by √max(n, m), which brings every matrix to 1, and then by 0.18 to match the size of AdamW's updates ([V4 report, §2.4](https://arxiv.org/html/2606.19348v1#S2.SS4)). One learning rate then serves both optimisers. Moonlight, which brought in the rule, used 0.2 ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)).
+An orthogonal matrix of n × m has a root mean square of 1/√max(n, m) ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). So an expert's matrix of 2,304 × 5,120 would get updates of 0.014 on average. A block of 512 × 1,280 would get updates of 0.028 (calculated).
 
-Moonlight also added weight decay to Muon. Without it, weights and layer outputs grew until they left the range that BF16 holds precisely. With it, Muon beat both AdamW and Muon without decay ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). V4.1 decays Muon's matrices by 0.1 and applies Nesterov momentum with 0.95 ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5), [§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). V4 doesn't use QK-Clip, which other users of Muon add to stop attention logits growing. Its queries and keys are normalised, which keeps the logits in check ([V4 report, §2.4](https://arxiv.org/html/2606.19348v1#S2.SS4)).
+V4 multiplies each update by √max(n, m), which brings every matrix to 1. Then it multiplies by 0.18, to match the size of AdamW's updates ([V4 report, §2.4](https://arxiv.org/html/2606.19348v1#S2.SS4)). That way, one learning rate serves both optimisers. Moonlight, which brought in the rule, used 0.2 ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)).
+
+Moonlight also added weight decay to Muon. Without it, weights and layer outputs grew until they left the range that BF16 holds precisely. With it, Muon beat both AdamW and Muon without decay ([Liu et al., §2.2](https://arxiv.org/html/2502.16982v1#S2.SS2)). V4.1 decays Muon's matrices by 0.1 and applies Nesterov momentum with 0.95 ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5), [§4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)).
+
+Other users of Muon add QK-Clip, to stop attention logits growing. V4 doesn't. Its queries and keys are normalised, which keeps the logits in check ([V4 report, §2.4](https://arxiv.org/html/2606.19348v1#S2.SS4)).
 
 ### Splitting by head
 
-The query matrix of each layer, `wq_b`, has 32,768 rows and 1,280 columns: 64 heads of 512 rows, all reading the same 1,280 numbers ([chapter 7](07-smaller-entries.md)). One Muon update for the whole matrix shares at most 1,280 directions among 64 heads. **Head-wise Muon** splits the update by head into 64 matrices of 512 × 1,280, and orthogonalises and scales each on its own ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
+The query matrix of each layer, `wq_b`, has 32,768 rows and 1,280 columns. That's 64 heads of 512 rows, all reading the same 1,280 numbers ([chapter 7](07-smaller-entries.md)). One Muon update for the whole matrix shares at most 1,280 directions among 64 heads. **Head-wise Muon** splits the update by head into 64 matrices of 512 × 1,280, and orthogonalises and scales each on its own ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
 
-The report explains this through a **preconditioner**, a transformation of the gradient that sets how far each direction moves. Seen as preconditioned gradient descent, one update for the whole matrix applies one preconditioner to all the heads, while head-wise Muon gives each head its own. Heads differ from each other, and the report cites [Zhang et al.](https://arxiv.org/abs/2402.16788) and Zhang's §3 for that. There, heads working side by side add a block structure to how the loss curves ([Zhang, §3.2](https://arxiv.org/html/2608.16760v2#S3.SS2)). Kimi K3 gives a plainer reason. In one shared update, heads with larger gradients dominate the directions, and quieter heads get updates that are too small ([Kimi K3, §2.5](https://arxiv.org/html/2607.24653v2#S2.SS5)).
+Why split? The report explains this through a **preconditioner**, a transformation of the gradient that sets how far each direction moves. One update for the whole matrix applies one preconditioner to all the heads. Head-wise Muon gives each head its own. Heads differ from each other, and the report cites [Zhang et al.](https://arxiv.org/abs/2402.16788) and Zhang's §3 for that. There, heads working side by side add a block structure to how the loss curves ([Zhang, §3.2](https://arxiv.org/html/2608.16760v2#S3.SS2)).
 
-A small case shows it. Two heads read the same input direction, one with the gradient row [6, 8, 0] and the other with [0.6, 0.8, 0]. Stacked, they form a matrix of rank 1, which orthogonalising simply divides by its length, √101 ≈ 10.05. The loud head gets [0.597, 0.796, 0] and the quiet one [0.0597, 0.0796, 0], so it still moves a tenth as far. Split by head, each row is divided by its own length, and both get [0.6, 0.8, 0] (calculated). Had the quiet head pointed elsewhere, at [0, 0, 1], one update would already give both rows a length of 1. The trouble comes from shared directions, and 64 heads that read the same 1,280 numbers share many.
+Kimi K3 gives a plainer reason. In one shared update, heads with larger gradients dominate the directions, and quieter heads get updates that are too small ([Kimi K3, §2.5](https://arxiv.org/html/2607.24653v2#S2.SS5)).
+
+A small case shows it. Two heads read the same input direction, one with the gradient row [6, 8, 0] and the other with [0.6, 0.8, 0]. Stacked, they form a matrix of rank 1. Orthogonalising just divides it by its length, √101 ≈ 10.05. The loud head gets [0.597, 0.796, 0] and the quiet one [0.0597, 0.0796, 0], so it still moves a tenth as far. Split by head, each row is divided by its own length, and both get [0.6, 0.8, 0] (calculated).
+
+What if the quiet head had pointed elsewhere, at [0, 0, 1]? Then one update would already give both rows a length of 1. So the trouble comes from shared directions, and 64 heads that read the same 1,280 numbers share many.
 
 Each head's block is also scaled by √1,280 ≈ 35.8, rather than by √32,768 ≈ 181 for the whole matrix (calculated). Both bring the update to a root mean square of 0.18, but head-wise Muon gives that size to every head, not just on average.
 
-The report says head-wise Muon did better than one update for each matrix, without numbers. GLM-5, which calls it Muon Split, reports some. With MLA, it raised 6 of 7 benchmarks, among them C-Eval from 59.7 to 62.1 and HumanEval from 33.5 to 36.7, and attention logits stayed stable without clipping ([GLM-5, §2.1](https://arxiv.org/html/2602.15763v2#S2.SS1)). Kimi K3 splits its query, key and value matrices by head too ([Kimi K3, §2.5](https://arxiv.org/html/2607.24653v2#S2.SS5)).
+Does it train better? The report says so, without numbers. GLM-5, which calls it Muon Split, reports some. With MLA, it raised 6 of 7 benchmarks, among them C-Eval from 59.7 to 62.1 and HumanEval from 33.5 to 36.7. Attention logits stayed stable without clipping ([GLM-5, §2.1](https://arxiv.org/html/2602.15763v2#S2.SS1)). Kimi K3 splits its query, key and value matrices by head too ([Kimi K3, §2.5](https://arxiv.org/html/2607.24653v2#S2.SS5)).
 
-The report splits query and key weights. V4.1-Flash has a single key head, so its key matrix `wkv`, of 512 × 5,120, is one head's already, and splitting changes nothing (calculated from the shapes). NVIDIA's open port of V4.1 to Megatron-LM leaves that matrix whole for this reason ([code](https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/deepseek_v4_hybrid_attention.py#L1175-L1183)). It also splits the indexer's 32 query heads ([code](https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/csa2.py#L912-L914)), and keeps the 8 groups of the output projection as one matrix ([code](https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/dsv4_batched_linear.py#L46-L52)). The report doesn't say what DeepSeek splits beyond the queries.
+The report splits query and key weights. But V4.1-Flash has a single key head. Its key matrix `wkv`, of 512 × 5,120, is one head's already, so splitting changes nothing (calculated from the shapes). NVIDIA's open port of V4.1 to Megatron-LM leaves that matrix whole for this reason ([code](https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/deepseek_v4_hybrid_attention.py#L1175-L1183)). It also splits the indexer's 32 query heads ([code](https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/csa2.py#L912-L914)), and keeps the 8 groups of the output projection as one matrix ([code](https://github.com/hxbai/Megatron-LM/blob/2c9ea68672580b1e7f75230feb4852c452109e30/megatron/core/transformer/experimental_attention_variant/dsv4_batched_linear.py#L46-L52)). The report doesn't say what DeepSeek splits beyond the queries.
 
 ### Balancing the largest tables
 
-Three sets of weights are tables rather than layers. The token embedding and the output head each hold 129,280 rows of 5,120 numbers, and Engram's two tables about 384 million rows of 256 ([chapter 14](14-engram.md)). Each row belongs to one token or one n-gram, and each column is one feature. Together they hold 197.9 billion parameters, a quarter of the model (calculated). Adam would keep two numbers for each. The report names that memory, for Engram's new tables above all, as the reason for replacing it ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
+Three sets of weights are tables rather than layers. The token embedding and the output head each hold 129,280 rows of 5,120 numbers. Engram's two tables each hold about 384 million rows of 256 ([chapter 14](14-engram.md)). A row belongs to one token or one n-gram, and a column is one feature. Together they hold 197.9 billion parameters, a quarter of the model (calculated). Adam would keep two numbers for each. The report names that memory, for Engram's new tables above all, as the reason for replacing it ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
 
 Sinkhorn balancing follows Muon's plan with a different middle. It keeps momentum and takes the Nesterov mix, then balances the result instead of orthogonalising it ([V4.1 report, Algorithm 1](https://arxiv.org/html/2609.19969v1#S2.SS5)):
 
@@ -91,29 +115,33 @@ Sinkhorn balancing follows Muon's plan with a different middle. It keeps momentu
 3. **Scale** by √n, the square root of the number of columns, so that each row has a root mean square of 1. That's √5,120 ≈ 71.6 for the embedding and the head, and 16 for Engram's tables.
 4. **Step** by the learning rate times 0.18, the same factor as Muon's, without weight decay. Engram's tables take 5 times the learning rate ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)).
 
-After balancing, every row and every column of the update has a root mean square close to 1 ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)). The row of a common token, whose gradient is large, moves no further than the row of a rare one. Like Adam, the update sizes each part's step from that part's own gradients. Unlike Adam, it keeps one number for each entry, the momentum. In the report's words, "Like Muon, this approach requires only a momentum buffer while empirically outperforming Adam." Figure 18.3 balances a small update for six tokens and four features.
+After balancing, every row and every column of the update has a root mean square close to 1 ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)). The row of a common token, whose gradient is large, moves no further than the row of a rare one.
+
+Like Adam, the update sizes each part's step from that part's own gradients. Unlike Adam, it keeps one number for each entry, the momentum. In the report's words, "Like Muon, this approach requires only a momentum buffer while empirically outperforming Adam." Figure 18.3 balances a small update for six tokens and four features.
 
 ![Figure 18.3. A small update for six tokens and four features, before and after Sinkhorn balancing. Before, the row of the common token 'the' has a root mean square of 5.48, and that of the rare token 'zebra' 0.031. The row of 'aardvark', a token not seen for many steps, is shorter than 10⁻³ of the average row and is masked to zero. After 11 divisions, by rows and columns in turn, and scaling by √4 = 2, every other row, and every column over the five rows left, has a root mean square of 1.00.](figures/18-3-sinkhorn.svg)
 
 *Figure 18.3. Balancing gives every row and every column of an update the same size, and leaves faded rows at zero.*
 
-The name comes from the Sinkhorn-Knopp algorithm, which scales the rows and columns of a table of positive numbers in turn until each adds up to what it should ([Scetbon et al., §4](https://arxiv.org/html/2502.06742v1#S4)). Balancing does the same to the squares of the update. mHC uses the original algorithm on its mixing tables ([chapter 13](13-the-residual-stream.md)).
+The name comes from the Sinkhorn-Knopp algorithm. That scales the rows and columns of a table of positive numbers in turn, until each adds up to what it should ([Scetbon et al., §4](https://arxiv.org/html/2502.06742v1#S4)). Balancing does the same to the squares of the update. mHC uses the original algorithm on its mixing tables ([chapter 13](13-the-residual-stream.md)).
 
-The mask is for rows that have faded. A token that hasn't appeared for a while gets no new gradient, and its row of momentum shrinks by 0.95 each step. Dividing such a row by its tiny length would blow it back up to full size, repeating its last direction long after the token was seen. With the mask, the row drops out once it is small enough. On its own, a row's momentum falls below 10⁻³ of its last size 135 steps after its token last appeared (calculated), though the threshold is set against the average row. The open version that Megatron-LM's recipe uses says the mask keeps such rows at zero instead of amplifying their noise ([Emerging-Optimizers](https://github.com/NVIDIA-NeMo/Emerging-Optimizers/blob/6ea4840300b7a0baea01ae45e04c7cba71f8e665/emerging_optimizers/orthogonalized_optimizers/sinkhorn_utils.py#L74-L91)).
+What is the mask for? For rows that have faded. A token that hasn't appeared for a while gets no new gradient, and its row of momentum shrinks by 0.95 each step. Dividing such a row by its tiny length would blow it back up to full size. It would repeat its last direction long after the token was seen. With the mask, the row drops out once it's small enough.
+
+On its own, a row's momentum falls below 10⁻³ of its last size 135 steps after its token last appeared (calculated). The threshold, though, is set against the average row. The open version that Megatron-LM's recipe uses says the mask keeps such rows at zero instead of amplifying their noise ([Emerging-Optimizers](https://github.com/NVIDIA-NeMo/Emerging-Optimizers/blob/6ea4840300b7a0baea01ae45e04c7cba71f8e665/emerging_optimizers/orthogonalized_optimizers/sinkhorn_utils.py#L74-L91)).
 
 Balancing rows and columns comes from SinkGD, which applies it to the gradients of linear layers with no momentum and no state at all. Training models of up to 1 billion parameters, its authors report a speed-up of 3 times over Adam, with far less memory ([Scetbon et al.](https://arxiv.org/abs/2502.06742)). V4.1 adds momentum and uses balancing on its tables, not its layers ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
 
-Engram's 5 times follows the Engram paper, which trained its tables with Adam at 5 times the learning rate and without weight decay ([Engram paper, §4.1](https://arxiv.org/html/2601.07372v2#S4.SS1)). The V4.1 report doesn't say why the tables take no weight decay. At the peak learning rate, decay of 0.1 would halve a number that no gradient touches every 26,660 steps, about 2.7 trillion tokens, and five times as fast at Engram's rate (calculated). Rows of rare tokens and n-grams would shrink between the batches that use them.
+Engram's 5 times follows the Engram paper, which trained its tables with Adam at 5 times the learning rate and without weight decay ([Engram paper, §4.1](https://arxiv.org/html/2601.07372v2#S4.SS1)). Why do the tables take no weight decay? The V4.1 report doesn't say. But take a number that no gradient touches. At the peak learning rate, decay of 0.1 would halve it every 26,660 steps, about 2.7 trillion tokens. At Engram's rate, that would go five times as fast (calculated). Rows of rare tokens and n-grams would shrink between the batches that use them.
 
 ### Relatives of the balanced update
 
-The report names seven related methods and leaves a comparison for later, noting that they may differ in how well they train and in how much they send between GPUs ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)):
+The report names seven related methods and leaves a comparison for later. It notes that they may differ in how well they train and in how much they send between GPUs ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)):
 
-- **Adafactor** replaces Adam's average square for every weight with their sums over each row and each column, and estimates each weight's average from those sums ([Shazeer and Stern](https://arxiv.org/abs/1804.04235)).
+- **Adafactor** replaces Adam's average square for every weight with their sums over each row and each column. It estimates each weight's average from those sums ([Shazeer and Stern](https://arxiv.org/abs/1804.04235)).
 - **Adam-mini** gives each block of parameters one learning rate instead of one for each number, which halves Adam's memory ([Zhang et al.](https://arxiv.org/abs/2406.16793)). The report notes that it normalises the rows of the embedding and the head in its own way.
 - **SRON** normalises each row of the gradient and keeps no state. Its paper couldn't be checked here, so this comes from its title in the report's list ([SRON](https://openreview.net/forum?id=BtQLBWr6zI)).
 - **SCALE** normalises each column of the gradient and keeps momentum only for the output layer. It matches Adam with 35% to 45% of the memory ([Glentis et al.](https://arxiv.org/abs/2506.16659)).
-- **RMNP** replaces Muon's Newton-Schulz steps with normalising rows, whose work grows with the size of the matrix rather than its size times its smaller side ([Deng et al.](https://arxiv.org/abs/2603.20527)).
+- **RMNP** replaces Muon's Newton-Schulz steps with normalising rows. The work then grows with the size of the matrix, rather than its size times its smaller side ([Deng et al.](https://arxiv.org/abs/2603.20527)).
 - **Nora** also works row by row, and keeps the length of each row of weights steady ([Yuan et al.](https://arxiv.org/abs/2605.03769)).
 - **MOGA** normalises rows or columns, chosen so that the best learning rate stays the same as a network gets wider ([Xu et al.](https://arxiv.org/abs/2603.09952)).
 
@@ -125,17 +153,22 @@ Put together, the report's rules give every part of the model one optimiser ([V4
 - **Sinkhorn balancing** takes the token embedding, the output head and Engram's tables.
 - **AdamW** takes normalisation weights, biases, scaling factors and the other small parameters that aren't matrices.
 - **No optimiser** trains the gates' biases. The load-balancing rule of [chapter 12](12-experts.md) adjusts them.
-- **The vision encoder** stays frozen until the learning rate starts to fall, except its final RMSNorm, which trains from the start, like the projector. Then the whole encoder trains with a smaller rate, by an optimiser that isn't named ([chapter 15](15-images.md)). **The drafter** trains after pre-training ([V4.1 report, §2.1](https://arxiv.org/html/2609.19969v1#S2.SS1), [chapter 28](28-dspark-drafting-ahead.md)).
+- **The vision encoder** stays frozen until the learning rate starts to fall. Only its final RMSNorm trains from the start, like the projector. After that, the whole encoder trains with a smaller rate, by an optimiser that isn't named ([chapter 15](15-images.md)).
+- **The drafter** trains after pre-training ([V4.1 report, §2.1](https://arxiv.org/html/2609.19969v1#S2.SS1), [chapter 28](28-dspark-drafting-ahead.md)).
 
-Counted from the shard headers, Muon updates 550.6 billion parameters, 72.1% of the model, Sinkhorn balancing 197.9 billion, 25.9%, and AdamW only 602,224 (calculated, [the table below](#what-each-optimiser-updates)). The **optimiser state**, the numbers kept from one step to the next, comes to 748.6 billion numbers. With Adam on the tables, the embedding and the head, it would be 946.5 billion. Muon's matrices and the normalisation weights take weight decay, while biases, scaling factors and the tables don't ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
+How much is that for each? Counted from the shard headers, Muon updates 550.6 billion parameters, 72.1% of the model, and Sinkhorn balancing 197.9 billion, 25.9%. AdamW updates only 602,224 (calculated, [the table below](#what-each-optimiser-updates)). Muon's matrices and the normalisation weights take weight decay. Biases, scaling factors and the tables don't ([V4.1 report, §2.5](https://arxiv.org/html/2609.19969v1#S2.SS5)).
+
+The **optimiser state**, the numbers kept from one step to the next, comes to 748.6 billion numbers. With Adam on the tables, the embedding and the head, it would be 946.5 billion.
 
 ### The learning rate
 
-All three optimisers follow one schedule ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). The rate rises over the first 2,000 steps to 2.6 × 10⁻⁴ and holds until 28 trillion tokens. It falls along a cosine to 2.6 × 10⁻⁵ by 40 trillion, and holds there until 45 trillion. With a fixed batch of 100.6 million tokens, those points fall at steps 278,330, 397,614 and 447,316 (calculated). At the peak, a step of Muon or of Sinkhorn balancing moves the weights by 4.7 × 10⁻⁵ on average, and Engram's tables by 2.3 × 10⁻⁴ (calculated). [Chapter 21](21-the-pre-training-run.md) follows the run itself.
+All three optimisers follow one schedule ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). The rate rises over the first 2,000 steps to 2.6 × 10⁻⁴ and holds until 28 trillion tokens. It falls along a cosine to 2.6 × 10⁻⁵ by 40 trillion, and holds there until 45 trillion. With a fixed batch of 100.6 million tokens, those points fall at steps 278,330, 397,614 and 447,316 (calculated).
+
+How far does a step move the weights? At the peak, Muon and Sinkhorn balancing move them by 4.7 × 10⁻⁵ on average, and Engram's tables move by 2.3 × 10⁻⁴ (calculated). [Chapter 21](21-the-pre-training-run.md) follows the run itself.
 
 ## The blueprint page
 
-This page covers the optimisers: the settings that shape them, the values DeepSeek reports, the order of steps, the formulas, what each optimiser updates and what changed since V4. DeepSeek's training code isn't public. The settings come from `config.json` ([1214 repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)), and the nearest open training code is NVIDIA's port to Megatron-LM ([pull request #7224](https://github.com/NVIDIA/Megatron-LM/pull/7224)).
+This page has the optimisers: the settings that shape them, the values DeepSeek reports, the order of steps, the formulas, what each optimiser updates, and what changed since V4. DeepSeek's training code isn't public. The settings come from `config.json` ([1214 repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)), and the nearest open training code is NVIDIA's port to Megatron-LM ([pull request #7224](https://github.com/NVIDIA/Megatron-LM/pull/7224)).
 
 Each value is marked as **reported** (DeepSeek states it), **in the code** (read from its released files) or **calculated** (worked out here).
 
@@ -180,14 +213,16 @@ Each value is marked as **reported** (DeepSeek states it), **in the code** (read
 
 Status: reported, from the V4.1 report's §2.5 and §4.2.2 and the V4 report's §2.4. The order of the groups is a choice made here. Each group updates only its own parameters from its own gradients, so the order doesn't change the result.
 
-1. **Gradients**: run the backward pass over the batch of 100.6 million tokens, and sum each gradient across GPUs ([chapter 20](20-splitting-the-model-across-gpus.md)).
-2. **Muon**, for each weight matrix and for each head's block of the query matrix: update the momentum, take the Nesterov mix, divide it by its length and run 10 Newton-Schulz steps. Multiply by √max(n, m) × 0.18, then decay the weights and step.
-3. **Sinkhorn balancing**, for the embedding, the head and Engram's two tables: update the momentum, take the Nesterov mix, mask faded rows, divide rows and columns 11 times and multiply by √n. Then step by 0.18 times the learning rate, 5 times more for Engram.
-4. **AdamW**, for the rest: update both averages, step, and decay the normalisation weights.
-5. **Balance the experts**: adjust each gate's biases by the load-balancing rule ([chapter 12](12-experts.md)).
+1. **Gradients.** Run the backward pass over the batch of 100.6 million tokens, and sum each gradient across GPUs ([chapter 20](20-splitting-the-model-across-gpus.md)).
+2. **Muon**, for each weight matrix and for each head's block of the query matrix. Update the momentum, take the Nesterov mix, divide it by its length and run 10 Newton-Schulz steps. Multiply by √max(n, m) × 0.18, then decay the weights and step.
+3. **Sinkhorn balancing**, for the embedding, the head and Engram's two tables. Update the momentum, take the Nesterov mix and mask faded rows. Divide rows and columns 11 times and multiply by √n. Then step by 0.18 times the learning rate, 5 times more for Engram.
+4. **AdamW**, for the rest. Update both averages, step, and decay the normalisation weights.
+5. **Balance the experts.** Adjust each gate's biases by the load-balancing rule ([chapter 12](12-experts.md)).
 6. **Set the learning rate** for the next step from the schedule.
 
-The same steps as formulas:
+### Formulas
+
+The same steps again, where `G` and `g` are gradients and `η` is the learning rate:
 
 ```text
 Muon, for each matrix of n × m, and for each head's block of the query matrix:
@@ -232,7 +267,11 @@ The two kinds of momentum differ only by a factor of 0.05, which the division by
 | Trained after pre-training | The drafter | 14,225,362,530 | Not stated | Not stated |
 | **In all** | | **763,205,315,794** | | |
 
-*Calculated from the shard headers of 1214, with the rules of V4.1 §2.5 and §4.2.2 and V4 §2.4. Three placements are readings of those rules rather than statements: mHC's mixing weights with Muon, and with AdamW the image markers and Engram's gate weights, which are stored as 4 × 5,120 but start at 1 and scale normalised vectors, as normalisation weights do ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L347-L360)). The 1,024 weights of the vision encoder's final RMSNorm are with AdamW because they train from the start (§2.5). Under this map, the optimisers keep 748,568,683,232 numbers between steps. With Adam on the tables, the embedding and the head, they would keep 946,506,360,032.*
+*Calculated from the shard headers of 1214, with the rules of V4.1 §2.5 and §4.2.2 and V4 §2.4.*
+
+Three placements are readings of those rules rather than statements. mHC's mixing weights are with Muon. The image markers and Engram's gate weights are with AdamW. The gate weights are stored as 4 × 5,120, but they start at 1 and scale normalised vectors, as normalisation weights do ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L347-L360)). The 1,024 weights of the vision encoder's final RMSNorm are with AdamW because they train from the start (§2.5).
+
+Under this map, the optimisers keep 748,568,683,232 numbers between steps. With Adam on the tables, the embedding and the head, they would keep 946,506,360,032 (calculated).
 
 ### Changed since V4
 
@@ -254,7 +293,7 @@ The two kinds of momentum differ only by a factor of 0.05, which the division by
 
 ## The reader's check
 
-Work out the memory that Sinkhorn balancing saves on Engram's tables. You need:
+How much memory does Sinkhorn balancing save on Engram's tables? You need:
 
 - 196,613,849,600 parameters in the two tables ([chapter 14](14-engram.md)).
 - Adam keeps two numbers for each parameter, and a momentum update keeps one.
@@ -277,15 +316,15 @@ The stacked matrix has rank 1, so orthogonalising divides it by its length, √(
 
 ## What isn't public
 
-- **The formats of the optimiser state.** V3 kept Adam's averages in BF16 and the master copy of the weights in FP32 ([V3 report, §3.3.3](https://arxiv.org/html/2412.19437v2#S3.SS3.SSS3)), and V4 keeps master weights in FP32 for its experts ([V4 report, §5.2.1](https://arxiv.org/html/2606.19348v1#S5.SS2.SSS1)). V4.1 gives no formats, so its state alone could take 1.5 TB in BF16 or 3.0 TB in FP32 (calculated).
-- **The optimisers of the encoder and the drafter:** which optimiser trains the vision encoder once it is unfrozen, how much smaller its learning rate is, and how the drafter is trained after pre-training. The report changed the encoder's patch embedding so that Muon could train it ([V4.1 report, §2.1.1](https://arxiv.org/html/2609.19969v1#S2.SS1.SSS1)), which suggests Muon.
-- **Exactly what is split and balanced.** The report doesn't say whether the indexer's queries and the groups of the output projection are split by head. It doesn't say whether each layer's Engram table is balanced whole or in its 24 ranges, one for each run length and hash head. Nor does it say whether 5 times the learning rate covers Engram's projections or only its tables.
+- **The formats of the optimiser state.** V3 kept Adam's averages in BF16 and the master copy of the weights in FP32 ([V3 report, §3.3.3](https://arxiv.org/html/2412.19437v2#S3.SS3.SSS3)). V4 keeps master weights in FP32 for its experts ([V4 report, §5.2.1](https://arxiv.org/html/2606.19348v1#S5.SS2.SSS1)). V4.1 gives no formats. Its state alone could take 1.5 TB in BF16 or 3.0 TB in FP32 (calculated).
+- **The optimisers of the encoder and the drafter.** Which optimiser trains the vision encoder once it's unfrozen, and how much smaller is its learning rate? DeepSeek changed the encoder's patch embedding so that Muon could train it ([V4.1 report, §2.1.1](https://arxiv.org/html/2609.19969v1#S2.SS1.SSS1)), which suggests Muon. How the drafter is trained after pre-training isn't stated either.
+- **Exactly what is split and balanced.** Are the indexer's queries and the groups of the output projection split by head? Is each layer's Engram table balanced whole, or in its 24 ranges, one for each run length and hash head? Does 5 times the learning rate cover Engram's projections, or only its tables? The report doesn't say.
 - **Gradient clipping.** V3 capped the total length of the gradients at 1.0 ([V3 report, §4.2](https://arxiv.org/html/2412.19437v2#S4.SS2)). The V4 and V4.1 reports don't mention clipping. Megatron-LM's benchmark recipe caps it at 1.0, but its schedule is a short test, not DeepSeek's.
 - **The evidence.** The report says head-wise Muon beat one update for each matrix and that Sinkhorn balancing beat Adam, without numbers. It doesn't say whether V4.1 changed V4's Newton-Schulz steps. GLM-5's table is the nearest public measurement of splitting by head.
 
 ## Next
 
-The optimisers finish the recipe for a training step: a batch in, gradients out, every weight changed. [Chapter 19](19-kernels.md) turns to the kernels, the small programs on the GPUs that do the work of each step, from the experts' multiplications to Muon's.
+The optimisers finish the recipe for a training step: a batch in, gradients out, every weight changed. [Chapter 19](19-kernels.md) turns to the kernels, the small programs on the GPUs. They do the work of each step, from the experts' multiplications to Muon's.
 
 ## Sources
 

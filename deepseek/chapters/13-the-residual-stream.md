@@ -2,29 +2,33 @@
 
 *Part III, The rest of the network. First draft, 17 December 2026. [The outline](../outline.md) has a longer summary of every chapter.*
 
-Every attention layer and every expert layer of DeepSeek-V4.1-Flash-1214 reads its input from a running sum, the **residual stream**, and adds its output back to it. In most Transformers the stream is one vector per token. In DeepSeek-V4 and V4.1 it's four copies, which in 1214 hold 5,120 numbers each. Around every attention layer and every expert layer the copies are mixed, with weights that the copies themselves predict. This chapter starts with the single stream and what a wider one offers. It follows the first wide design, **Hyper-Connections**, to the instability it showed in large models, and explains how mHC made it stable by restricting the mixing to weighted averages. It ends with V4.1's change, which does in one pass over the four copies what V4 needed several for, and halves the numbers moved to and from memory.
+Every attention layer and every expert layer of DeepSeek-V4.1-Flash-1214 reads its input from a running sum, the **residual stream**, and adds its output back to it. In most Transformers, the stream is one vector per token. In V4 and V4.1, it's four copies, mixed around every such layer. **Hyper-Connections**, the first design of this kind, became unstable in large models. mHC made it stable by restricting the mixing to weighted averages. V4.1 now does in one pass what V4 needed several for, and halves the numbers moved to and from memory.
 
-**New to this?** Read from the top. [Chapter 4](04-the-transformer.md) introduces RMSNorm and the two sublayers of a Transformer layer, and this chapter repeats what it needs.
+**New to this?** Read [chapter 4](04-the-transformer.md) first, for RMSNorm and the two sublayers of a Transformer layer. This chapter repeats what it needs.
 
-**Already know Hyper-Connections and mHC?** Start at [One pass instead of two](#one-pass-instead-of-two), or at [the blueprint page](#the-blueprint-page).
+**Already know Hyper-Connections and mHC?** Skip to [One pass instead of two](#one-pass-instead-of-two), then go to [the blueprint page](#the-blueprint-page).
 
 ## The problem
 
-A Transformer of 40 layers, like 1214, has 80 sublayers: attention and a feed-forward or expert layer in each layer. In the usual design, no sublayer replaces the token's vector. Each reads the vector, passes it through RMSNorm, works out a change and adds the change to the vector it read ([chapter 4](04-the-transformer.md)). So the vector that leaves the last layer is the token's embedding plus 80 changes, and the vector that enters any sublayer is the embedding plus the changes made below it. Nothing on the way multiplies the stream, so the embedding reaches the top unchanged, and the gradient travels back down the same way. The mHC paper calls this property the **identity mapping**, and, after earlier research, credits it with keeping training stable and efficient at large scale ([mHC, §1](https://arxiv.org/html/2512.24880v2#S1)).
+A Transformer of 40 layers, like 1214, has 80 sublayers: attention and a feed-forward or expert layer in each layer. In the usual design, no sublayer replaces the token's vector. Each reads the vector, passes it through RMSNorm, works out a change and adds the change to the vector it read ([chapter 4](04-the-transformer.md)). So the vector that enters any sublayer is the token's embedding plus the changes made below it. The one that leaves the last layer is the embedding plus 80 changes.
 
-The single stream is also a constraint. Every change is added with the same weight, and every sublayer reads the same vector. The authors of Hyper-Connections describe a seesaw. Normalising each sublayer's input, as V4.1 does, keeps gradients from fading in deep networks but tends to make the vectors of deeper layers more and more alike, so that extra layers add less. Normalising after the addition avoids that, but brings back the fading gradients ([Hyper-Connections, §1](https://arxiv.org/html/2409.19606v3#S1)).
+Nothing on the way multiplies the stream. So the embedding reaches the top unchanged, and the gradient travels back down the same way. The mHC paper calls this property the **identity mapping**. Following earlier research, it credits this property with keeping training stable and efficient at large scale ([mHC, §1](https://arxiv.org/html/2512.24880v2#S1)).
+
+But the single stream is also a constraint. Every change is added with the same weight, and every sublayer reads the same vector. The authors of Hyper-Connections describe a seesaw. Normalising each sublayer's input, as V4.1 does, keeps gradients from fading in deep networks. But it tends to make the vectors of deeper layers more and more alike, so that extra layers add less. Normalising after the addition avoids that, but brings back the fading gradients ([Hyper-Connections, §1](https://arxiv.org/html/2409.19606v3#S1)).
 
 V4 and V4.1 widen the stream to several vectors and let each sublayer choose how to read them and how to write to them. Widening raises three problems:
 
-- **Stability.** If the vectors are mixed by learned weights around every sublayer, a signal crossing the 80 sublayers is multiplied by 80 sets of mixing weights, and small gains compound.
+- **Stability.** Learned weights mix the vectors around every sublayer. So a signal crossing the 80 sublayers is multiplied by 80 sets of mixing weights, and small gains compound.
 - **Memory traffic.** Four vectors are four times the numbers to read and write around every sublayer. These steps do little arithmetic for each number they move, so memory, not arithmetic, sets their speed ([mHC, §3.2](https://arxiv.org/html/2512.24880v2#S3.SS2)).
 - **Order.** The weights that turn the vectors into a sublayer's input are worked out from all of them. So the vectors have to be read once to work out the weights, and again to use them ([V4.1 report, §2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)).
 
 ## How it works
 
+The first two subsections introduce the idea, and what went wrong with it in large models. The third gives DeepSeek's answer, and the next three show how V4 and V4.1 run it. The last two look at the released weights, and at the cost in training.
+
 ### Four copies: Hyper-Connections
 
-Zhu et al. published Hyper-Connections in September 2024 ([abstract](https://arxiv.org/abs/2409.19606)). The stream holds n copies of the token's vector instead of one. At the start, the embedding is copied n times, and at the end the copies are added up and passed to the final normalisation and the output head ([§2.1](https://arxiv.org/html/2409.19606v3#S2.SS1)). Around each sublayer, three sets of learned weights decide how the copies are used:
+Zhu et al. published Hyper-Connections in September 2024 ([abstract](https://arxiv.org/abs/2409.19606)). The stream holds n copies of the token's vector instead of one. At the start, the embedding is copied n times. At the end, the copies are added up and passed to the final normalisation and the output head ([§2.1](https://arxiv.org/html/2409.19606v3#S2.SS1)). Around each sublayer, three sets of learned weights decide how the copies are used:
 
 - The **input weights**, one for each copy, add the copies up into the sublayer's input.
 - The **output weights**, one for each copy, say how much of the sublayer's output each copy receives.
@@ -36,21 +40,25 @@ Each new copy is then the old copies mixed by its row of the table, plus the sub
 
 *Figure 13.1. One sublayer with four copies: input weights, output weights and a mixing table.*
 
-The sublayer itself doesn't change. It still reads and writes vectors of the model's width, so the stream can hold n times as much while the sublayers cost the same ([V4 report, §2.2](https://arxiv.org/html/2606.19348v1#S2.SS2)). In the dynamic version of Hyper-Connections, the weights depend on the token. A projection of the normalised copies is passed through tanh, scaled by a learned factor that starts small, and added to fixed learned values ([§2.2](https://arxiv.org/html/2409.19606v3#S2.SS2)). The extra cost is small: in a model of 1 billion parameters, 4 copies added 0.03% to the parameters and 0.2% to the operations ([Appendix B](https://arxiv.org/html/2409.19606v3#A2)).
+The sublayer itself doesn't change. It still reads and writes vectors of the model's width. So the stream can hold n times as much while the sublayers cost the same ([V4 report, §2.2](https://arxiv.org/html/2606.19348v1#S2.SS2)).
 
-With one copy, the dynamic weights did worse than the baseline. With 2 or more, models of 1 billion parameters trained better than the baseline, and going from 4 copies to 8 added little ([§4.1](https://arxiv.org/html/2409.19606v3#S4.SS1)). With more than one copy, the weights can even place two sublayers side by side, both reading the same input, instead of one after the other ([§3.2](https://arxiv.org/html/2409.19606v3#S3.SS2)). On OLMoE-1B-7B, a mixture-of-experts model, 4 copies converged 1.8 times faster and scored 6 points higher on ARC-Challenge after 500 billion tokens ([§1](https://arxiv.org/html/2409.19606v3#S1), [§4.4](https://arxiv.org/html/2409.19606v3#S4.SS4)). The authors also saw no loss spikes with dynamic weights, while their 7-billion-parameter baseline had frequent ones ([§4.1](https://arxiv.org/html/2409.19606v3#S4.SS1), [§4.3](https://arxiv.org/html/2409.19606v3#S4.SS3)).
+In the dynamic version of Hyper-Connections, the weights depend on the token. A projection of the normalised copies is passed through tanh, scaled by a learned factor that starts small, and added to fixed learned values ([§2.2](https://arxiv.org/html/2409.19606v3#S2.SS2)). The extra cost is small. In a model of 1 billion parameters, 4 copies added 0.03% to the parameters and 0.2% to the operations ([Appendix B](https://arxiv.org/html/2409.19606v3#A2)).
+
+Did it help? With one copy, the dynamic weights did worse than the baseline. With 2 or more, models of 1 billion parameters trained better than the baseline, and going from 4 copies to 8 added little ([§4.1](https://arxiv.org/html/2409.19606v3#S4.SS1)). On OLMoE-1B-7B, a mixture-of-experts model, 4 copies converged 1.8 times faster. They scored 6 points higher on ARC-Challenge after 500 billion tokens ([§1](https://arxiv.org/html/2409.19606v3#S1), [§4.4](https://arxiv.org/html/2409.19606v3#S4.SS4)). The authors also saw no loss spikes with dynamic weights, while their 7-billion-parameter baseline had frequent ones ([§4.1](https://arxiv.org/html/2409.19606v3#S4.SS1), [§4.3](https://arxiv.org/html/2409.19606v3#S4.SS3)).
+
+With more than one copy, the weights can even place two sublayers side by side. Both then read the same input, instead of one after the other ([§3.2](https://arxiv.org/html/2409.19606v3#S3.SS2)).
 
 ### What went wrong at scale
 
 DeepSeek tried Hyper-Connections with 4 copies in mixture-of-experts models modelled on V3 ([mHC, §5.1](https://arxiv.org/html/2512.24880v2#S5.SS1)). At 27 billion parameters, training loss surged around step 12,000, together with instability in the size of the gradients ([§3.1](https://arxiv.org/html/2512.24880v2#S3.SS1)). V4's report puts it plainly: training frequently became numerically unstable when many layers were stacked ([§2.2](https://arxiv.org/html/2606.19348v1#S2.SS2)).
 
-The mixing table is the cause. Follow a signal from a low sublayer to a high one: on the way, it's multiplied by every mixing table in between, and nothing keeps their product near 1 ([mHC, §1](https://arxiv.org/html/2512.24880v2#S1)). The paper measured the product's largest row sum, in absolute value, which shows how much it can amplify a signal going up, and its largest column sum, for a gradient coming down. Both should stay close to 1. In the 27-billion-parameter model they peaked at about 3,000 ([§3.1](https://arxiv.org/html/2512.24880v2#S3.SS1)).
+The mixing table is the cause. Follow a signal from a low sublayer to a high one. On the way, it's multiplied by every mixing table in between, and nothing keeps their product near 1 ([mHC, §1](https://arxiv.org/html/2512.24880v2#S1)). The paper measured how much that product can amplify. Its largest row sum, in absolute value, is the limit for a signal going up. Its largest column sum is the limit for a gradient coming down. Both should stay close to 1. In the 27-billion-parameter model, they peaked at about 3,000 ([§3.1](https://arxiv.org/html/2512.24880v2#S3.SS1)).
 
 Yet the mixing table is also where most of the gain comes from. In the paper's tests, the mixing table alone gave 0.022 of the 0.027 by which full Hyper-Connections lowered their model's loss ([§3](https://arxiv.org/html/2512.24880v2#S3)).
 
 ### Rows and columns that add up to one
 
-mHC, which DeepSeek published on the last day of 2025 ([abstract](https://arxiv.org/abs/2512.24880)), keeps the copies and the three sets of weights, and restricts them ([§4.1](https://arxiv.org/html/2512.24880v2#S4.SS1)). The input and output weights can't be negative, so copies can't cancel each other out. The mixing table must be **doubly stochastic**: no negative entries, and every row and every column adds up to 1.
+DeepSeek published mHC on the last day of 2025 ([abstract](https://arxiv.org/abs/2512.24880)). It keeps the copies and the three sets of weights, but restricts them ([§4.1](https://arxiv.org/html/2512.24880v2#S4.SS1)). The input and output weights can't be negative, so copies can't cancel each other out. The mixing table must be **doubly stochastic**: no negative entries, and every row and every column adds up to 1.
 
 Read each row of the table as the recipe for one new copy, and each column as the way one old copy is shared out. Rows that add up to 1 make each new copy a weighted average of the old ones. Columns that add up to 1 share each old copy out in full, so the copies keep their sum. Three properties follow ([§4.1](https://arxiv.org/html/2512.24880v2#S4.SS1)):
 
@@ -58,9 +66,13 @@ Read each row of the table as the recipe for one new copy, and each column as th
 - **Closed under products.** The product of two such tables is another one, so the product of all the tables between two sublayers is one too.
 - **The old stream as a special case.** With a single copy, the only such table is the number 1, and mHC becomes the ordinary residual connection.
 
-To turn 16 numbers into such a table, mHC uses the **Sinkhorn-Knopp** algorithm. It raises e to the power of each number, which makes them all positive, then divides each column by its sum and each row by its sum, and repeats ([§4.2](https://arxiv.org/html/2512.24880v2#S4.SS2)). Sinkhorn and Knopp proved in 1967 that alternately scaling the rows and columns of a matrix of positive numbers converges to a doubly stochastic one ([Sinkhorn and Knopp](https://doi.org/10.2140/pjm.1967.21.343)). mHC stops after 20 rounds, and so do V4 and V4.1 ([§4.2](https://arxiv.org/html/2512.24880v2#S4.SS2), [V4 report, §4.2.1](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS1), [V4.1 report, §4.2.1](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1)). The table in Figure 13.1 was made this way. Each round ends with the rows, so their sums are exact, and the column sums close in: after one round they lie between 0.87 and 1.09, after three between 0.977 and 1.016, and after 20 they differ from 1 by less than 10⁻⁷ (calculated).
+How do 16 numbers become such a table? mHC uses the **Sinkhorn-Knopp** algorithm. It raises e to the power of each number, which makes them all positive. Then it divides each column by its sum and each row by its sum, and repeats ([§4.2](https://arxiv.org/html/2512.24880v2#S4.SS2)). Sinkhorn and Knopp proved in 1967 that this converges. For a matrix of positive numbers, alternately scaling the rows and columns leads to a doubly stochastic one ([Sinkhorn and Knopp](https://doi.org/10.2140/pjm.1967.21.343)).
 
-At 27 billion parameters, the restriction worked. With mHC, the largest gain of the product across the layers peaked at about 1.6, not 3,000. It isn't exactly 1 because 20 rounds leave each table only nearly doubly stochastic ([§5.4](https://arxiv.org/html/2512.24880v2#S5.SS4)). The model ended training with a loss 0.021 below the baseline's. Of 8 benchmarks, it beat the baseline on all 8 and Hyper-Connections on 7. On BBH, a set of reasoning tasks, it scored 51.0, against 48.9 with Hyper-Connections and 43.8 for the baseline ([§5.2](https://arxiv.org/html/2512.24880v2#S5.SS2)).
+mHC stops after 20 rounds, and so do V4 and V4.1 ([§4.2](https://arxiv.org/html/2512.24880v2#S4.SS2), [V4 report, §4.2.1](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS1), [V4.1 report, §4.2.1](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1)). The table in Figure 13.1 was made this way. Each round ends with the rows, so their sums are exact, and the column sums close in. After one round, they lie between 0.87 and 1.09, and after three between 0.977 and 1.016. After 20, they differ from 1 by less than 10⁻⁷ (calculated).
+
+At 27 billion parameters, the restriction worked. With mHC, the largest gain of the product across the layers peaked at about 1.6, not 3,000. It isn't exactly 1 because 20 rounds leave each table only nearly doubly stochastic ([§5.4](https://arxiv.org/html/2512.24880v2#S5.SS4)).
+
+The model ended training with a loss 0.021 below the baseline's. Of 8 benchmarks, it beat the baseline on all 8 and Hyper-Connections on 7. On BBH, a set of reasoning tasks, it scored 51.0, against 48.9 with Hyper-Connections and 43.8 for the baseline ([§5.2](https://arxiv.org/html/2512.24880v2#S5.SS2)).
 
 ### How V4 and V4.1 work out the weights
 
@@ -68,12 +80,12 @@ V4 adopted mHC with 4 copies ([V4 report, §2.2](https://arxiv.org/html/2606.193
 
 1. Lay the four copies end to end, 20,480 numbers.
 2. Multiply them by a matrix of 24 × 20,480, and divide the 24 results by the root mean square of the 20,480 numbers.
-3. Multiply the first 4 results by one learned factor, the next 4 by a second and the last 16 by a third, and add a learned fixed value to each of the 24.
+3. Multiply the first 4 results by one learned factor, the next 4 by a second and the last 16 by a third. Add a learned fixed value to each of the 24.
 4. Pass the first 4 through a sigmoid. They become the input weights, between 0 and 1. Pass the next 4 through a sigmoid and double them. They become the output weights, between 0 and 2. Put the last 16 through 20 rounds of Sinkhorn-Knopp. They become the mixing table.
 
-Dividing every input by one number divides every output by it too, so the division can come after the multiplication. V4.1's report notes that this lets a single pass over the copies gather both the products and the sum of squares ([§2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)). The factors start small ([V4 report, §2.2](https://arxiv.org/html/2606.19348v1#S2.SS2)). Unlike Hyper-Connections, which worked out each copy's weights from that copy alone ([mHC, §3](https://arxiv.org/html/2512.24880v2#S3)), mHC reads the four copies as one vector ([§4.2](https://arxiv.org/html/2512.24880v2#S4.SS2)).
+Why divide after multiplying? Dividing every input by one number divides every output by it too, so the result is the same. V4.1's report notes that a single pass over the copies can then gather both the products and the sum of squares ([§2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)). The factors start small ([V4 report, §2.2](https://arxiv.org/html/2606.19348v1#S2.SS2)). Hyper-Connections worked out each copy's weights from that copy alone ([mHC, §3](https://arxiv.org/html/2512.24880v2#S3)). mHC reads the four copies as one vector ([§4.2](https://arxiv.org/html/2512.24880v2#S4.SS2)).
 
-In 1214's code, the 24 numbers come from one projection ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L956)), and one GPU kernel, a program that runs on the GPU, turns them into the three sets ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/kernel.py#L427-L458)). The sublayer's output then goes back with the output weights: each new copy is the old copies mixed by its row of the table, plus the output times the copy's output weight ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L967)).
+In 1214's code, the 24 numbers come from one projection ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L956)). One GPU kernel, a program that runs on the GPU, turns them into the three sets ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/kernel.py#L427-L458)). The sublayer's output then goes back with the output weights. Each new copy is the old copies mixed by its row of the table, plus the output times the copy's output weight ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L967)).
 
 ### One pass instead of two
 
@@ -86,15 +98,17 @@ V4.1's report counts the numbers moved to and from memory for one token around o
 
 That's (3n + 2)d read and (n + 2)d written, (4n + 4)d in all. The least any implementation could move is (n + 1)d each way: read the old copies and the output once, and write the new copies and the normalised input once. V4's kernels move twice that.
 
-The first two steps can share a pass. The residual update works on each part of the vector on its own, so each piece of the new copies can feed the sums that the weights need as soon as it's made. The input mixing can't join them. It needs this sublayer's input weights, and those exist only once the sums over all 20,480 numbers are complete. So even when fused, mHC takes two passes, (3n + 2)d ([§2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)).
+Which of these steps can share a pass? The first two can. The residual update works on each part of the vector on its own, so each piece of the new copies can feed the sums for the weights as soon as it's made. The input mixing can't join them. It needs this sublayer's input weights, and those exist only once the sums over all 20,480 numbers are complete. So even when fused, mHC takes two passes, (3n + 2)d ([§2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)).
 
-V4.1's **Single-Pass mHC** removes the wait: each sublayer uses the input weights that the sublayer before it worked out ([§2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)). Its mixing table and output weights still come from the copies that reach it. With its input weights known in advance, each piece of the copies can go into the input as soon as it's made, while the sums for the other weights build up. One kernel, **Mega-mHC**, does all of it in a single pass: the residual update, the input mixing, the next weights, the RMSNorm and the conversion of the input to FP8 ([chapter 11](11-fewer-bits.md)). It moves (2n + 2)d, half of V4's (4n + 4)d. Figure 13.2 compares the three ways.
+V4.1's **Single-Pass mHC** removes the wait. Each sublayer uses the input weights that the sublayer before it worked out ([§2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)). Its mixing table and output weights still come from the copies that reach it. With the input weights known in advance, each piece of the copies can go into the input as soon as it's made. Meanwhile, the sums for the other weights build up.
+
+One kernel, **Mega-mHC**, does all of it in a single pass: the residual update, the input mixing, the next weights, the RMSNorm and the conversion of the input to FP8 ([chapter 11](11-fewer-bits.md)). It moves (2n + 2)d, half of V4's (4n + 4)d. Figure 13.2 compares the three ways.
 
 ![Figure 13.2. The numbers moved to and from memory for one token around one sublayer, with 4 copies of d numbers, drawn as bars in the order the steps run. Top, V4's four kernels: the residual update reads 5d and writes 4d, working out the weights reads 4d, the input mixing reads 4d and writes d, and RMSNorm reads d and writes d, 20d in all. The input mixing has to wait until the weights are complete, which needs all 20,480 numbers. Middle, mHC fused into two passes: the first pass does the residual update and the weights, reading 5d and writing 4d, and the second does the input mixing and RMSNorm, reading 4d and writing d, 14d in all. Bottom, V4.1's Single-Pass mHC in one kernel, Mega-mHC, which reads 5d and writes 5d, 10d in all, the least possible, because each sublayer uses input weights worked out one sublayer earlier.](figures/13-2-reads-and-writes.svg)
 
 *Figure 13.2. The order of reads and writes around one sublayer, before and after Single-Pass mHC.*
 
-The report gives no measurements of what the shift costs, only this: "Empirically, this shift incurs negligible performance degradation" ([§2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)). Pre-training kept V4's separate kernels, since the shift changes only which input weights each sublayer uses. Mega-mHC is for serving. It's in DeepGEMM, DeepSeek's library of GPU kernels ([V4.1 report, §3.2](https://arxiv.org/html/2609.19969v1#S3.SS2)), whose test checks it against a short reference in PyTorch that shows each step ([DeepGEMM test](https://github.com/deepseek-ai/DeepGEMM/blob/09e7d8e7edfb12b84042526bff814844b2c1dbbf/tests/test_mega_mhc.py#L123-L204)).
+What does the shift cost? The report gives no measurements, only this: "Empirically, this shift incurs negligible performance degradation" ([§2.4.1](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS1)). Pre-training kept V4's separate kernels, because the shift changes only which input weights each sublayer uses. Mega-mHC is for serving. It's in DeepGEMM, DeepSeek's library of GPU kernels ([V4.1 report, §3.2](https://arxiv.org/html/2609.19969v1#S3.SS2)). A test there checks it against a short reference in PyTorch that shows each step ([DeepGEMM test](https://github.com/deepseek-ai/DeepGEMM/blob/09e7d8e7edfb12b84042526bff814844b2c1dbbf/tests/test_mega_mhc.py#L123-L204)).
 
 1214's code shows the shift in each layer ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L984-L996)). The layer's attention takes its input weights from the expert layer of the layer below. Its expert layer takes them from its own attention, and passes its own on to the next layer. V4's code works out a sublayer's input weights and uses them in the same step ([V4 code](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/inference/model.py#L673-L681)).
 
@@ -112,26 +126,36 @@ V4's code has a separate set of weights for that last step, worked out from the 
 
 ### What the released weights show
 
-Each of the 24 numbers in step 3 above is the sum of two parts: a fixed value, the same for every token, and a part worked out from the token. The checkpoint holds the fixed values of all 80 sublayers ([its index](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model.safetensors.index.json) lists where each is stored). Read alone, as if the part worked out from the token were 0, they give a set of weights for each sublayer, and these follow a clear pattern (calculated):
+Each of the 24 numbers in step 3 above is the sum of two parts. One is a fixed value, the same for every token. The other is worked out from the token. The checkpoint holds the fixed values of all 80 sublayers ([its index](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/model.safetensors.index.json) lists where each is stored). Suppose the part worked out from the token were 0. Then the fixed values alone give a set of weights for each sublayer, and these follow a clear pattern (calculated):
 
-- **Each layer favours one copy.** In all 40 layers, the input weights that the fixed values give favour the same copy in both of the layer's sets: copy 0 in layers 0, 4, 8 and so on, copy 1 in layers 1, 5, 9 and so on, then copies 2 and 3. In 74 of the 80 sets, the favoured copy's weight is above 0.8, and in 77, every other copy's is below 0.2.
+- **Each layer favours one copy.** In all 40 layers, the input weights that the fixed values give favour the same copy in both of the layer's sets. It's copy 0 in layers 0, 4, 8 and so on, copy 1 in layers 1, 5, 9 and so on, then copies 2 and 3. In 74 of the 80 sets, the favoured copy's weight is above 0.8. In 77, every other copy's is below 0.2.
 - **The fixed mixing keeps the copies apart.** In 74 of the 80 mixing tables that the fixed values give, every copy keeps at least 0.9 of itself.
 
-Because of the shift, the input weights worked out around a layer's attention serve its expert layer, and those worked out around its expert layer serve the next layer's attention. So each copy is read mainly by two sublayers in a row. Figure 13.3 shows the input weights that the fixed values give each sublayer.
+Because of the shift, the input weights worked out around a layer's attention serve its expert layer. Those worked out around its expert layer serve the next layer's attention. So each copy is read mainly by two sublayers in a row. Figure 13.3 shows the input weights that the fixed values give each sublayer.
 
 ![Figure 13.3. A grid with one column for each of the 80 sublayers in the order they run, attention 0, expert layer 0, attention 1 and so on up to expert layer 39, plus a last column for the output head, and one row for each of the 4 copies. Each cell is shaded by the input weight that the fixed values in 1214's released weights give that copy, from almost white for 0 to dark blue for 1. In almost every column one cell is dark and the other three are light. The dark cells form a staircase: attention 0, set by the code, expert layer 0 and attention 1 read copy 0, the next two sublayers read copy 1, the next two copy 2, the next two copy 3, and then the pattern repeats every 8 sublayers up to the head, which reads copy 3.](figures/13-3-released-input-weights.svg)
 
 *Figure 13.3. Which copy each sublayer reads, from the fixed values in the released weights.*
 
-The input weights and the mixing resemble the starting point that Hyper-Connections proposed. There, layer k reads only copy k mod n, the remainder when k is divided by n. The mixing table leaves each copy as it is, and every copy receives the whole output, so training starts from an ordinary residual stream ([Hyper-Connections, §2.3](https://arxiv.org/html/2409.19606v3#S2.SS3)). The released output weights fit that picture less well: in layers 0 to 4, those the fixed values give lie between 0 and 0.87, and in layers 30 to 39 between 0.79 and 1.27 (calculated). Whether V4.1 started from Hyper-Connections' values isn't public. How much each token actually mixes the copies depends on the part worked out from it, which the weights alone don't show.
+The input weights and the mixing resemble the starting point that Hyper-Connections proposed. There, layer k reads only copy k mod n, the remainder when k is divided by n. The mixing table leaves each copy as it is, and every copy receives the whole output. So training starts from an ordinary residual stream ([Hyper-Connections, §2.3](https://arxiv.org/html/2409.19606v3#S2.SS3)).
+
+The released output weights fit that picture less well. Those the fixed values give lie between 0 and 0.87 in layers 0 to 4, and between 0.79 and 1.27 in layers 30 to 39 (calculated). Whether V4.1 started from Hyper-Connections' values isn't public. How much each token actually mixes the copies depends on the part worked out from it, which the weights alone don't show.
 
 ### What it costs in training
 
-The copies mean more activations to keep for the backward pass, and more data to send between the GPUs that hold consecutive layers ([V4 report, §3.4.2](https://arxiv.org/html/2606.19348v1#S3.SS4.SSS2)). V4 used fused kernels for training as well as serving. In the backward pass it recomputed most of the states passed between layers and all the normalised sublayer inputs instead of storing them, and it adjusted its DualPipe schedule to make room for the extra communication ([chapter 20](20-splitting-the-model-across-gpus.md)). Together these held mHC's cost to 6.7% of the time of a pipeline stage ([§3.4.2](https://arxiv.org/html/2606.19348v1#S3.SS4.SSS2)). The mHC paper describes the same measures, and its recomputation stores only the input to the first of each run of layers ([mHC, §4.3](https://arxiv.org/html/2512.24880v2#S4.SS3)). The nearest thing to open training code for V4.1 is a reference branch of Megatron-LM, NVIDIA's training library. The pull request that tracks it lists Single-Pass mHC among the parts done, and says the branch itself won't be merged ([pull request #7224](https://github.com/NVIDIA/Megatron-LM/pull/7224)).
+The copies mean more activations to keep for the backward pass, and more data to send between the GPUs that hold consecutive layers ([V4 report, §3.4.2](https://arxiv.org/html/2606.19348v1#S3.SS4.SSS2)). V4 took three measures against that:
+
+- **Fused kernels.** V4 merged mHC's steps into fewer kernels, for training as well as serving.
+- **Recomputing instead of storing.** In the backward pass, V4 recomputed most of the states passed between layers and all the normalised sublayer inputs.
+- **An adjusted schedule.** V4 changed its DualPipe schedule to make room for the extra communication ([chapter 20](20-splitting-the-model-across-gpus.md)).
+
+Together, these held mHC's cost to 6.7% of the time of a pipeline stage ([§3.4.2](https://arxiv.org/html/2606.19348v1#S3.SS4.SSS2)). The mHC paper describes the same measures. Its recomputation stores only the input to the first of each run of layers ([mHC, §4.3](https://arxiv.org/html/2512.24880v2#S4.SS3)).
+
+Is there open training code for V4.1? The nearest thing is a reference branch of Megatron-LM, NVIDIA's training library. The pull request that tracks it lists Single-Pass mHC among the parts done, and says the branch itself won't be merged ([pull request #7224](https://github.com/NVIDIA/Megatron-LM/pull/7224)).
 
 ## The blueprint page
 
-This page covers the residual stream of DeepSeek-V4.1-Flash-1214: its settings, the steps around one sublayer, what the mixing holds and what changed since V4. Each of the 40 layers mixes the copies twice, around attention and around the expert layer ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L984-L995)).
+This page has the residual stream of DeepSeek-V4.1-Flash-1214: its settings, the steps around one sublayer, what the mixing holds, and what changed since V4. Each of the 40 layers mixes the copies twice, around attention and around the expert layer ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/model.py#L984-L995)).
 
 Each value is marked as **reported** (DeepSeek states it), **in the code** (read from its released files) or **calculated** (worked out here).
 
@@ -153,14 +177,16 @@ These settings sit under `text_config` ([`config.json`](https://huggingface.co/d
 Status: in the code, from `Block`, `Transformer` and `make_identity_pre_mix` in `inference/model.py` and `hc_split_sinkhorn` in `inference/kernel.py`. The steps take one token through one sublayer, attention or the expert layer, with 4 copies of 5,120 numbers.
 
 1. **Project.** Lay the 4 copies end to end, 20,480 numbers in FP32. Multiply them by the sublayer's 24 × 20,480 matrix, and divide the 24 results by the root mean square of the 20,480 numbers.
-2. **Split.** Multiply the first 4 results by the first factor, the next 4 by the second and the last 16 by the third, and add the 24 fixed values. The input weights are the sigmoids of the first 4, plus 10⁻⁶. The output weights are twice the sigmoids of the next 4. The mixing table is the last 16 after 20 rounds of Sinkhorn-Knopp.
+2. **Split.** Multiply the first 4 results by the first factor, the next 4 by the second and the last 16 by the third. Add the 24 fixed values. The input weights are the sigmoids of the first 4, plus 10⁻⁶. The output weights are twice the sigmoids of the next 4. The mixing table is the last 16 after 20 rounds of Sinkhorn-Knopp.
 3. **Collapse.** Add up the 4 copies, each times the input weight from the sublayer before. The first sublayer takes copy 0 alone.
 4. **Normalise.** Pass the result through the sublayer's RMSNorm.
 5. **Run** the sublayer.
 6. **Expand.** Make each new copy from the old copies with its row of the mixing table, and add the sublayer's output times the copy's output weight.
 7. **Pass on** the input weights from step 2 to the next sublayer. After the last sublayer, they collapse the copies for the final RMSNorm and the output head.
 
-The same steps as formulas, for one token:
+### Formulas
+
+The same steps again, for one token:
 
 ```text
 X     = the 4 copies, X[0] to X[3], 5,120 numbers each
@@ -223,21 +249,23 @@ Try it before reading on.
 | **V4, four kernels** | **14d** | **6d** |
 | **V4.1, Mega-mHC** | **5d** | **5d** |
 
-The 24 weights are too few to count next to d = 5,120 numbers, and the report leaves them out too. V4 moves 20d and V4.1 10d. With d = 5,120, that's 102,400 numbers against 51,200, and over the 80 sublayers, 8,192,000 against 4,096,000 for each token (calculated). Counted the same way, a single stream would move 4d: read the vector and the output, write the new vector and the normalised input. So the four copies still cost 2.5 times the traffic of one stream, where V4's kernels cost 5 times.
+The 24 weights are too few to count next to d = 5,120 numbers, and the report leaves them out too. V4 moves 20d and V4.1 10d. With d = 5,120, that's 102,400 numbers against 51,200. Over the 80 sublayers, it's 8,192,000 against 4,096,000 for each token (calculated).
 
-**A second check.** Each sublayer's mixing holds a 24 × 20,480 matrix, 24 fixed values and 3 factors, 491,547 parameters. The 80 sublayers hold 80 × 491,547 = 39,323,760, about 0.007% of the backbone's 552 billion. Working out the weights takes one multiply-add per number of the 80 matrices, 80 × 491,520 = 39,321,600 per token. The experts a token uses hold 9.9 billion parameters, one multiply-add each ([chapter 12](12-experts.md)), so the mixing adds about 0.4% to their work (calculated).
+And with a single stream? Counted the same way, it would move 4d: read the vector and the output, write the new vector and the normalised input. So the four copies still cost 2.5 times the traffic of one stream. V4's kernels cost 5 times.
+
+**A second check.** Each sublayer's mixing holds a 24 × 20,480 matrix, 24 fixed values and 3 factors, 491,547 parameters. The 80 sublayers hold 80 × 491,547 = 39,323,760, about 0.007% of the backbone's 552 billion. Working out the weights takes one multiply-add per number of the 80 matrices, 80 × 491,520 = 39,321,600 per token. The experts a token uses hold 9.9 billion parameters, one multiply-add each ([chapter 12](12-experts.md)). So the mixing adds about 0.4% to their work (calculated).
 
 ## What isn't public
 
 - **How much the shift costs.** V4.1's report calls the drop in performance negligible, and gives no measurements of the model with the shift or without it.
 - **Why four copies.** V4 and V4.1 use 4 without comparing other numbers. In the Hyper-Connections paper, going from 4 copies to 8 added little at 1 billion parameters, and the mHC paper tested only 4.
-- **How the mixing was initialised:** the reports say only that the factors start small. The fixed input weights and mixing in the released weights resemble the starting point of Hyper-Connections, but how training began, and how far the values moved, isn't known.
+- **How the mixing was initialised.** The reports say only that the factors start small. The fixed input weights and mixing in the released weights resemble the starting point of Hyper-Connections. But how training began, and how far the values moved, isn't known.
 - **Why the output weights can reach 2, and why 20 rounds.** Neither the papers nor the reports explain the factor of 2 or compare other numbers of rounds. The mHC paper calls 20 a practical value.
 - **Why the value added before normalising fell to 10⁻²⁰.** V4's configuration adds 10⁻⁶ to the mean square, in every RMSNorm and in the mixing, and 1214's adds 10⁻²⁰. Neither report mentions the change. Both give 10⁻²⁰ only as a constant of the optimisers, a separate setting ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2), [V4 report, §4.2.2](https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2)).
 
 ## Next
 
-Before two of the 40 layers, the copies receive more than the sublayers' outputs. Engram turns the last few tokens into addresses in tables that hold 196.6 billion parameters, and adds the rows it finds into the copies, each copy through a gate of its own. It's the subject of [chapter 14](14-engram.md).
+Before two of the 40 layers, the copies receive more than the sublayers' outputs. Engram turns the last few tokens into addresses in tables that hold 196.6 billion parameters. It adds the rows it finds into the copies, each copy through a gate of its own. [Chapter 14](14-engram.md) shows how.
 
 ## Sources
 

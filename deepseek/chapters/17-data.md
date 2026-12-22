@@ -124,7 +124,7 @@ Training reads sequences of a fixed length: 64K tokens at first, and 1M from 34 
 
 *Figure 17.2. Cutting a stream of documents, and packing them by best fit.*
 
-On real data, best fit needed no more than 0.01% more sequences than cutting the stream, at contexts of 2K and 8K tokens, for text and for code ([Ding et al., §3](https://arxiv.org/html/2404.10830v2#S3)). Models trained this way did better, by a relative 4.7% in reading comprehension for example, and hallucinated less, by up to 58.3% ([Ding et al.](https://arxiv.org/abs/2404.10830)).
+On real data, best fit needed no more than 0.01% more sequences than cutting the stream, at contexts of 2K and 8K tokens, for text and for code ([Ding et al., §3](https://arxiv.org/html/2404.10830v2#S3)). Models trained this way did better, by a relative 4.7% in reading comprehension for example ([Ding et al.](https://arxiv.org/abs/2404.10830)). In the programs they wrote, names that had never been defined turned up less often, by up to 58.3% ([§4.6](https://arxiv.org/html/2404.10830v2#S4.SS6)).
 
 V3 already packed documents after Ding et al., but let each token attend across the boundaries between them ([V3 report, §4.1](https://arxiv.org/html/2412.19437v2#S4.SS1)). V4 added **sample-level masking**, so that a token attends only to tokens of its own document ([V4 report, §4.1](https://arxiv.org/html/2606.19348v1#S4.SS1)), and V4.1 keeps it ([V4.1 report, §4.2.2](https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2)). V4.1 also improved its best-fit packing until at most one position in 10,000 is padding ([V4.1 report, §4.1](https://arxiv.org/html/2609.19969v1#S4.SS1)). In a sequence of 65,536 tokens, that's 6.6 positions at most, on average (calculated).
 
@@ -159,7 +159,7 @@ What the 128,000 entries hold hints at the text the tokeniser was built from, wh
 | Cyrillic letters | 5,251 |
 | Arabic letters | 3,133 |
 | Letters of other scripts, such as Thai, Korean, Greek, Hebrew and Japanese kana, or of more than one | 6,291 |
-| Punctuation, symbols and other characters, 781 of them ending in line breaks | 3,642 |
+| Punctuation, symbols and other characters, 799 of them ending in line breaks | 3,642 |
 | Parts of a character, bytes that only make sense together | 1,470 |
 | Digits only, one to three of them | 1,110 |
 | Spaces and line breaks only | 157 |

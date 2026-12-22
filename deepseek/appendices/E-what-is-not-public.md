@@ -2,7 +2,7 @@
 
 *Appendix. First draft, 22 December 2026. [The outline](../outline.md) lists all chapters and appendices.*
 
-Each chapter from 7 on ends with a list of what DeepSeek hasn't published about its part of the model. This appendix puts these lists together, so that the gaps can be seen side by side. It rests on the reports, the released files, DeepSeek's website and its posts, as they were on 22 December 2026.
+Each chapter from 7 on, except chapter 23, ends with a list of what DeepSeek hasn't published about its part of the model. This appendix puts these lists together, so that the gaps can be seen side by side. It rests on the reports, the released files, DeepSeek's website and its posts, as they were on 22 December 2026.
 
 *What stands in* is what this book uses in place of the missing information. Sometimes that's another team's open report, and sometimes a calculation. It's never evidence of what DeepSeek did.
 
@@ -34,10 +34,10 @@ This is the largest gap. The methods are described, but the data, the machines a
 | The course of the loss, and whether Anticipatory Routing was in use | That there was no instability | Nothing | [12](../chapters/12-experts.md#what-isnt-public), [21](../chapters/21-the-pre-training-run.md#what-isnt-public) |
 | The finer points of the optimisers: formats, clipping, what exactly is split, and the rule for the encoder and the drafter | The three methods, their formulas and their settings | [V3's](https://arxiv.org/abs/2412.19437) formats and clipping, and [GLM-5](https://arxiv.org/abs/2602.15763)'s test of splitting by head | [16](../chapters/16-the-whole-model.md#what-isnt-public), [18](../chapters/18-optimisers.md#what-isnt-public) |
 | How the network was trained in FP8 | V4 mentions a framework, and V4.1 only Engram's tables | [V3's](https://arxiv.org/abs/2412.19437) detailed description | [11](../chapters/11-fewer-bits.md#what-isnt-public) |
-| How the experts' biases were trained | The step, 0.001, and that the biases stood still after pre-training, as the files show | [V3's](https://arxiv.org/abs/2412.19437) schedule | [12](../chapters/12-experts.md#what-isnt-public), [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
+| How the experts' biases were trained | The step, 0.001. The files show that the biases hardly changed in V4's post-training, and not at all in V4.1 from September's release on | [V3's](https://arxiv.org/abs/2412.19437) schedule | [12](../chapters/12-experts.md#what-isnt-public), [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
 | The hardware, the time and the cost | Two kinds of GPU, NVIDIA's and Ascend's, in one sentence of the [changelog](https://api-docs.deepseek.com/updates/) | [Epoch AI's](https://epoch.ai/models/deepseek-v4-1-flash) figure for the arithmetic, and [V3's](https://arxiv.org/abs/2412.19437) GPU hours | [20](../chapters/20-splitting-the-model-across-gpus.md#what-isnt-public), [21](../chapters/21-the-pre-training-run.md#what-isnt-public) |
 | How the model was split across GPUs, and how fast it ran | The methods in words, and two of V4's measurements | NVIDIA's settings and speeds, in its [port to Megatron-LM](https://github.com/NVIDIA/Megatron-LM/pull/7224) | [10](../chapters/10-fewer-layers-that-store.md#what-isnt-public), [20](../chapters/20-splitting-the-model-across-gpus.md#what-isnt-public) |
-| The training software and its kernels | The kernels for serving, and DualPipe, an example of V3's pipeline | The same [port](https://github.com/NVIDIA/Megatron-LM/pull/7224), which leaves out pictures and the drafter | [19](../chapters/19-kernels.md#what-isnt-public), [20](../chapters/20-splitting-the-model-across-gpus.md#what-isnt-public) |
+| The training software and its kernels | The kernels for serving, and DualPipe, an example of V3's pipeline | The same [port](https://github.com/NVIDIA/Megatron-LM/pull/7224), which leaves out pictures and the drafter, and NVIDIA's [recipe](https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding) for the drafter | [19](../chapters/19-kernels.md#what-isnt-public), [20](../chapters/20-splitting-the-model-across-gpus.md#what-isnt-public) |
 | The weights before post-training | Their scores | [V4-Flash-Base](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base), the nearest public model | [21](../chapters/21-the-pre-training-run.md#what-isnt-public) |
 
 ## Post-training and testing
@@ -62,12 +62,12 @@ Much of the software for serving is public. How the service runs day by day is k
 
 | Not public | What is known | What stands in | Chapter |
 |---|---|---|---|
-| Parts of the software: the store, the dispatchers, the split into groups, and some kernels | Their work, described in DeepSeek's [Q&A](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) | Nothing | [26](../chapters/26-running-the-model.md#what-isnt-public), [27](../chapters/27-keeping-the-cache-for-days.md#what-isnt-public) |
+| Parts of the software: the store, the dispatchers, the split into groups, and some kernels | Their work, described in DeepSeek's [Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md) | Nothing | [26](../chapters/26-running-the-model.md#what-isnt-public), [27](../chapters/27-keeping-the-cache-for-days.md#what-isnt-public) |
 | The size of the service, and its targets for waiting | One cluster handles 155 trillion tokens a day | Nothing | [26](../chapters/26-running-the-model.md#what-isnt-public) |
 | How much the stored cache saves, and how often the windows are gone | The share for V3 and R1 on one day of 2025, 56% | That share | [27](../chapters/27-keeping-the-cache-for-days.md#what-isnt-public) |
 | What V4.1's kernels and shared layers gain | How many kernels a layer needs | Timings by [LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41) and [vLLM](https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep) | [10](../chapters/10-fewer-layers-that-store.md#what-isnt-public), [19](../chapters/19-kernels.md#what-isnt-public) |
 | Whether training and serving give the same bits | That V4 aimed at it | Nothing | [19](../chapters/19-kernels.md#what-isnt-public) |
-| How the drafter was trained, and how many guesses pass in daily use | The formulas, and shares measured on one set of prompts | [DeepSpec](https://github.com/deepseek-ai/DeepSpec), the training program for smaller models | [28](../chapters/28-dspark-drafting-ahead.md#what-isnt-public) |
+| How the drafter was trained, and how many guesses pass in daily use | The formulas, and shares measured on one set of prompts | [DeepSpec](https://github.com/deepseek-ai/DeepSpec), the training program for smaller models, and NVIDIA's [recipe](https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding) for V4.1's drafter | [28](../chapters/28-dspark-drafting-ahead.md#what-isnt-public) |
 | What DeepSeek's app tells the model, and how it handles faulty output | The form of the prompts | Nothing | [22](../chapters/22-what-the-model-reads-and-writes.md#what-isnt-public) |
 
 ## The release of December
@@ -124,12 +124,13 @@ Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../s
 | [DeepSeek-V4.1 report](https://arxiv.org/abs/2609.19969) | What DeepSeek says about V4.1 | `deepseek2026v41` |
 | [Change Log](https://api-docs.deepseek.com/updates/) | The two kinds of GPU | `deepseek2026changelog` |
 | [DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real](https://api-docs.deepseek.com/news/news261017/) | Self-feedback | `deepseek2026news1017` |
-| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) | The parts of the service that aren't released | `deepseek2026deployqa` |
+| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md) | The parts of the service that aren't released | `deepseek2026deployqa` |
 | [DeepSeek-V3 report](https://arxiv.org/abs/2412.19437) | FP8 training, the step of the biases, formats, clipping and GPU hours | `deepseek2024v3` |
 | [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](https://arxiv.org/abs/2512.02556) | The training of an indexer | `deepseek2025v32` |
 | [DeepSeek LLM: Scaling Open-Source Language Models with Longtermism](https://arxiv.org/abs/2401.02954) | Curves for the batch size and the learning rate | `deepseek2024llm` |
 | [DeepSeek-V4-Flash-Base (model repository)](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base) | The nearest public base model | `deepseek2026v4flashbase` |
 | [DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms](https://github.com/deepseek-ai/DeepSpec) | How DeepSeek trains drafters for smaller models | `deepseek2026deepspec` |
+| [Train a DSpark Drafter for Speculative Decoding (NeMo AutoModel documentation)](https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding) | A recipe for V4.1's drafter | `nvidia2026dsparkrecipe` |
 | [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](https://arxiv.org/abs/2601.07372) | Tests of Engram | `cheng2026engram` |
 | [Hyper-Connections](https://arxiv.org/abs/2409.19606) | How the mixing of copies can start | `zhu2024hyper` |
 | [Sigmoid Loss for Language Image Pre-Training](https://arxiv.org/abs/2303.15343) | Settings for training a vision encoder | `zhai2023siglip` |

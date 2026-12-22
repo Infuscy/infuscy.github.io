@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#eef3f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1624" media="(prefers-color-scheme: dark)">
 <title>Appendix E · What isn&#x27;t public — How DeepSeek Works</title>
-<meta name="description" content="Each chapter from 7 on ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists together, so that…">
+<meta name="description" content="Each chapter from 7 on, except chapter 23, ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists…">
 <meta name="author" content="Buse Florin-Emilian">
 <link rel="canonical" href="https://infuscy.github.io/deepseek/appendix-e.html">
 <link rel="icon" href="/img/profile.png">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Appendix E · What isn&#x27;t public — How DeepSeek Works">
-<meta property="og:description" content="Each chapter from 7 on ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists together, so that…">
+<meta property="og:description" content="Each chapter from 7 on, except chapter 23, ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists…">
 <meta property="og:url" content="https://infuscy.github.io/deepseek/appendix-e.html">
 <meta property="og:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="How DeepSeek Works: the title on a dark blueprint grid, beside a five-by-five grid of cells with one orange square">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Appendix E · What isn&#x27;t public — How DeepSeek Works">
-<meta name="twitter:description" content="Each chapter from 7 on ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists together, so that…">
+<meta name="twitter:description" content="Each chapter from 7 on, except chapter 23, ends with a list of what DeepSeek hasn&#x27;t published about its part of the model. This appendix puts these lists…">
 <meta name="twitter:image" content="https://infuscy.github.io/img/social-card-deepseek.png">
 <link rel="stylesheet" href="/deepseek/book.css">
 <link rel="prev" href="appendix-d.html">
@@ -45,7 +45,7 @@
 <p class="chapter-facts">9 min read</p>
 </header>
 <p class="chapter-meta"><em>Appendix. First draft, 22 December 2026. <a href="outline.html">The outline</a> lists all chapters and appendices.</em></p>
-<p class="lede">Each chapter from 7 on ends with a list of what DeepSeek hasn't published about its part of the model. This appendix puts these lists together, so that the gaps can be seen side by side. It rests on the reports, the released files, DeepSeek's website and its posts, as they were on 22 December 2026.</p>
+<p class="lede">Each chapter from 7 on, except chapter 23, ends with a list of what DeepSeek hasn't published about its part of the model. This appendix puts these lists together, so that the gaps can be seen side by side. It rests on the reports, the released files, DeepSeek's website and its posts, as they were on 22 December 2026.</p>
 <p><em>What stands in</em> is what this book uses in place of the missing information. Sometimes that's another team's open report, and sometimes a calculation. It's never evidence of what DeepSeek did.</p>
 <nav class="in-book" aria-label="In this chapter"><p class="in-book-cap">In this chapter</p><ol><li><a href="#the-design"><span class="ib-n">01</span> <span class="ib-name">The design</span></a></li><li><a href="#data-and-pre-training"><span class="ib-n">02</span> <span class="ib-name">Data and pre-training</span></a></li><li><a href="#post-training-and-testing"><span class="ib-n">03</span> <span class="ib-name">Post-training and testing</span></a></li><li><a href="#serving"><span class="ib-n">04</span> <span class="ib-name">Serving</span></a></li><li><a href="#the-release-of-december"><span class="ib-n">05</span> <span class="ib-name">The release of December</span></a></li><li><a href="#values-without-a-reason"><span class="ib-n">06</span> <span class="ib-name">Values without a reason</span></a></li><li><a href="#what-looks-like-a-gap-but-isnt"><span class="ib-n">07</span> <span class="ib-name">What looks like a gap, but isn&#x27;t</span></a></li><li><a href="#sources"><span class="ib-n">08</span> <span class="ib-name">Sources</span></a></li></ol></nav>
 <section class="chapter-sec sec-other" aria-labelledby="the-design">
@@ -169,7 +169,7 @@
 </tr>
 <tr>
 <td data-label="Not public">How the experts' biases were trained</td>
-<td data-label="What is known">The step, 0.001, and that the biases stood still after pre-training, as the files show</td>
+<td data-label="What is known">The step, 0.001. The files show that the biases hardly changed in V4's post-training, and not at all in V4.1 from September's release on</td>
 <td data-label="What stands in"><a href="https://arxiv.org/abs/2412.19437">V3's</a> schedule</td>
 <td data-label="Chapter"><a href="ch12.html#what-isnt-public">12</a>, <a href="ch30.html#what-isnt-public">30</a></td>
 </tr>
@@ -188,7 +188,7 @@
 <tr>
 <td data-label="Not public">The training software and its kernels</td>
 <td data-label="What is known">The kernels for serving, and DualPipe, an example of V3's pipeline</td>
-<td data-label="What stands in">The same <a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">port</a>, which leaves out pictures and the drafter</td>
+<td data-label="What stands in">The same <a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">port</a>, which leaves out pictures and the drafter, and NVIDIA's <a href="https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding">recipe</a> for the drafter</td>
 <td data-label="Chapter"><a href="ch19.html#what-isnt-public">19</a>, <a href="ch20.html#what-isnt-public">20</a></td>
 </tr>
 <tr>
@@ -285,7 +285,7 @@
 <tbody>
 <tr>
 <td data-label="Not public">Parts of the software: the store, the dispatchers, the split into groups, and some kernels</td>
-<td data-label="What is known">Their work, described in DeepSeek's <a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">Q&amp;A</a></td>
+<td data-label="What is known">Their work, described in DeepSeek's <a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">Q&amp;A</a></td>
 <td data-label="What stands in">Nothing</td>
 <td data-label="Chapter"><a href="ch26.html#what-isnt-public">26</a>, <a href="ch27.html#what-isnt-public">27</a></td>
 </tr>
@@ -316,7 +316,7 @@
 <tr>
 <td data-label="Not public">How the drafter was trained, and how many guesses pass in daily use</td>
 <td data-label="What is known">The formulas, and shares measured on one set of prompts</td>
-<td data-label="What stands in"><a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a>, the training program for smaller models</td>
+<td data-label="What stands in"><a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a>, the training program for smaller models, and NVIDIA's <a href="https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding">recipe</a> for V4.1's drafter</td>
 <td data-label="Chapter"><a href="ch28.html#what-isnt-public">28</a></td>
 </tr>
 <tr>
@@ -510,7 +510,7 @@
 <td data-label="Key"><code>deepseek2026news1017</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
 <td data-label="Used for">The parts of the service that aren't released</td>
 <td data-label="Key"><code>deepseek2026deployqa</code></td>
 </tr>
@@ -538,6 +538,11 @@
 <td data-label="Source"><a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms</a></td>
 <td data-label="Used for">How DeepSeek trains drafters for smaller models</td>
 <td data-label="Key"><code>deepseek2026deepspec</code></td>
+</tr>
+<tr>
+<td data-label="Source"><a href="https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding">Train a DSpark Drafter for Speculative Decoding (NeMo AutoModel documentation)</a></td>
+<td data-label="Used for">A recipe for V4.1's drafter</td>
+<td data-label="Key"><code>nvidia2026dsparkrecipe</code></td>
 </tr>
 <tr>
 <td data-label="Source"><a href="https://arxiv.org/abs/2601.07372">Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models</a></td>
@@ -609,7 +614,7 @@
   <a class="pager-next" href="appendix-f.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Appendix F · Outside evaluations</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

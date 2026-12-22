@@ -12,7 +12,7 @@ DeepSeek-V4.1-Flash-1214 reads text and pictures, and writes text. It can hold a
 
 Picture a program that finds faults in other programs. It hands a language model some tools and lets it work alone. The model opens a file, reads it, opens the next, runs the tests, reads what they print, and changes a line. Such a program is called an **agent**. After an hour, the model may have written a few pages and read hundreds. For its next step, it needs all of them.
 
-Reading everything again before every word would take far too long. So the model keeps notes on each token that it reads, and looks at the notes instead. These notes are large. In V1 67B, a DeepSeek model from 2023, they would take 38.9 GB for a session of 100,000 tokens, or about 74,000 words. The B200, the GPU with which this book calculates, has 192 GB of memory, and the model itself takes 134 of them. So there would be room for one such session (calculated).
+Reading everything again before every word would take far too long. So the model keeps notes on each token that it reads, and looks at the notes instead. These notes are large. In V1 67B, a DeepSeek model from 2023, they would take 38.9 GB for a session of 100,000 tokens, or about 74,000 words. The B200, the GPU with which this book calculates, has 180 GB of memory, and the model itself takes 134 of them. So there would be room for one such session (calculated).
 
 DeepSeek-V4.1-Flash keeps the same session in 89 MB. How it does that without losing track is the main story of this book.
 
@@ -203,7 +203,7 @@ Try it before reading on.
 These are the largest gaps. Each chapter lists its own.
 
 - **How 1214 was trained.** Its card and its announcement say what got better, but not what was done ([chapter 30](30-what-changed-in-1214.md)).
-- **The training data.** DeepSeek names one source, Common Crawl, and gives no shares ([chapter 17](17-data.md)).
+- **The training data.** DeepSeek names one source, Common Crawl, and one share: seven tokens of text alone for each one of mixed data ([chapter 17](17-data.md)).
 - **Hardware, time and cost.** Two kinds of GPU are named, but not how many ran, or for how long ([chapter 21](21-the-pre-training-run.md)).
 - **The settings of post-training.** The formulas are published, most of the values aren't ([chapter 24](24-post-training-v41.md), [chapter 25](25-training-agents-at-scale.md)).
 - **The base model.** The weights from before post-training, on which others could build, haven't been released ([chapter 21](21-the-pre-training-run.md)).

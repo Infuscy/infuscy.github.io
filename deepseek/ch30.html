@@ -83,14 +83,14 @@
 <p>All 48 weight files are new. How new are they? Each version takes 510 GB, so downloading all three would mean 1.5 TB. But the list at the start of each file also says where each tensor lies. So a program can fetch single slices. This chapter compares the same 329 slices of each version, 19 MB for each.</p>
 <p>The measure is the <strong>relative change</strong>: the size of the difference, divided by the size of the weights. It's 0% if nothing changed. Two unrelated matrices of the same size would give about 141%.</p>
 <p>Figure 30.2 shows it for nine parts of the model. The grey marks give a scale. They show how far V4-Flash moved in its whole post-training, from its public <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base">base model</a> to its <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">final version</a>. V4.1's base model isn't public.</p>
-<figure class="fig" id="fig-30-2"><div class="fig-plate"><img src="figures/30-2-how-far.svg" alt="Figure 30.2. On the left, a dot plot of the relative change of nine parts of the model, on a scale from 0 to 14%. A blue dot marks the step from September to October, an orange dot the step from October to December, and a grey bar V4's whole post-training. The orange dot is always furthest to the right. Shared experts: 8.5 and 12.9, V4 7.7. Attention: 6.5 and 10.5, V4 5.4. Vision encoder: 4.4 and 6.6, not measured in V4. Word table: 1.8 and 2.4, V4 1.4. Engram tables: 1.3 and 1.7, not measured in V4. On the right, the word table's path is a triangle drawn to scale. September to October measures 1.76%, October to December 2.36%, and September to December 2.94%. The right angle lies at October, where the second step began." width="760" height="398" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 30.2.</span> How far each part moved, and the path of the word table drawn to scale. Calculated from slices of the released files.</figcaption></figure>
+<figure class="fig" id="fig-30-2"><div class="fig-plate"><img src="figures/30-2-how-far.svg" alt="Figure 30.2. On the left, a dot plot of the relative change of nine parts of the model, on a scale from 0 to 14%. A blue dot marks the step from September to October, an orange dot the step from October to December, and a grey bar V4's whole post-training. The orange dot is always furthest to the right. Shared experts: 8.5 and 12.8, V4 7.7. Attention: 6.5 and 10.5, V4 5.4. Vision encoder: 4.4 and 6.6, not measured in V4. Word table: 1.8 and 2.4, V4 1.4. Engram tables: 1.3 and 1.7, not measured in V4. On the right, the word table's path is a triangle drawn to scale. September to October measures 1.76%, October to December 2.36%, and September to December 2.94%. The right angle lies at October, where the second step began." width="760" height="398" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 30.2.</span> How far each part moved, and the path of the word table drawn to scale. Calculated from slices of the released files.</figcaption></figure>
 <p>Two things stand out:</p>
 <ul>
 <li><strong>Every part that learns moved,</strong> from the word table to the vision encoder. Even the Engram tables did, with their 768 million rows. All 3,072 rows sampled are different.</li>
 <li><strong>December's step was the longest.</strong> It was 1.2 to 1.7 times as long as October's, and about 1.5 to 2.5 times as long as V4's whole post-training. Attention, for example, moved by 5.4% in V4, by 6.5% in October and by 10.5% in December.</li>
 </ul>
-<p>The drafter moved furthest: its first layer by 70%, and then by 24%. It has to learn to follow each new version of the main network (<a href="ch28.html#training-the-drafter">chapter 28</a>).</p>
-<p>One part didn't move at all. The balancing biases spread the tokens evenly over the experts (<a href="ch12.html#spreading-the-load">chapter 12</a>). All 80 lists of them are the same in October and December, bit for bit. V4's post-training left its biases alone too, apart from one almost equal shift in each layer, which changes no choice. So the balancing works in pre-training only. DeepSeek's reports don't say so, but a builder has to know.</p>
+<p>Three parts moved too far for this scale. The drafter's first layer changed by 70%, and then by 24%. It has to learn to follow each new version of the main network (<a href="ch28.html#training-the-drafter">chapter 28</a>). The other two made their longer step in December. The indexer of layer 20, which picks the earlier tokens to read (<a href="ch08.html">chapter 8</a>), changed by 25%, and then by 39%. The projections that turn Engram's rows into keys and values (<a href="ch14.html#from-rows-to-the-copies">chapter 14</a>) changed by 24%, and then by 32%. DeepSeek doesn't say why.</p>
+<p>One part didn't move at all. The balancing biases spread the tokens evenly over the experts (<a href="ch12.html#spreading-the-load">chapter 12</a>). All 80 lists of them are the same in October and December, bit for bit. V4's post-training left its biases alone too, apart from one almost equal shift in each layer. An equal shift changes no choice. So the balancing works in pre-training only. DeepSeek's reports don't say so, but a builder has to know.</p>
 <p><strong>Did December's training start from October's weights, or from September's again?</strong> The distances can tell. Two unrelated changes to millions of numbers are almost exactly at right angles to each other. So the three versions form a triangle, and its right angle lies where the second step began. For the word table, October's step was 1.76%, and the two possible paths give:</p>
 <pre><code class="language-text">from October on:          √(1.76² + 2.36²) = 2.94%      expected from September to December
 from September again:     √(1.76² + 2.94²) = 3.43%      expected from October to December
@@ -101,7 +101,7 @@ from September again:     √(1.76² + 2.94²) = 3.43%      expected from Octobe
 <p>On the five tests in its model card, 1214 beats 1017 by wide margins. Terminal-Bench 4.1, for example, rises from 39.2 to 61.1 (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md?plain=1#L45-L55">card</a>). DeepSeek adds that the model "still trails leading proprietary models" (<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md?plain=1#L41">card</a>).</p>
 <p>The <a href="https://api-docs.deepseek.com/news/news261214/">announcement</a> names one more aim. 1214 should help with its own training, by writing kernels and designing training software. DeepSeek built two tests of its own to measure this. Nobody outside can repeat them.</p>
 <p>It's also faster, the card says. 1214 writes about as much as 1017, but asks for several tools at once. So it waits less often for their results. Figure 30.3 redraws DeepSeek's chart of the effect.</p>
-<figure class="fig" id="fig-30-3"><div class="fig-plate"><img src="figures/30-3-score-and-time.svg" alt="Figure 30.3. Two line charts of the score against the minutes one task takes. Each version has a line with three points, for low, high and maximum effort. On DeepSWE v1.1, 1017 scores 74% in 28, 76% in 34, 80% in 48 minutes, and 1214 scores 81% in 14, 83% in 19, 83% in 21 minutes. On Terminal-Bench 4.1, 1017 scores 33% in 67, 33% in 82, 39% in 88 minutes, and 1214 scores 48% in 39, 51% in 50, 61% in 58 minutes. In both charts, the orange line of 1214 lies above the blue line of 1017 and to its left, so it scores more in less time. The values are read from the chart in the model card." width="760" height="352" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 30.3.</span> Score against time for one task, at three levels of effort. Values read from the chart in the model card.</figcaption></figure>
+<figure class="fig" id="fig-30-3"><div class="fig-plate"><img src="figures/30-3-score-and-time.svg" alt="Figure 30.3. Two line charts of the score against the minutes one task takes. Each version has a line with three points, for low, high and maximum effort. On DeepSWE v1.1, 1017 scores 74% in 28, 76% in 34 and 80.5% in 48 minutes, and 1214 scores 80.5% in 14, 83% in 19 and 83% in 21 minutes. On Terminal-Bench 4.1, 1017 scores 33% in 67, 33% in 82, 39% in 88 minutes, and 1214 scores 48% in 39, 51% in 50, 61% in 58 minutes. In both charts, the orange line of 1214 lies above the blue line of 1017 and to its left, so it scores more in less time. The values are read from the chart in the model card." width="760" height="352" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 30.3.</span> Score against time for one task, at three levels of effort. Values read from the chart in the model card.</figcaption></figure>
 <p>On DeepSWE, 1214 at low effort scores as much as 1017 did at maximum effort. It takes 14 minutes for a task instead of 48.</p>
 <p>Do these gains hold elsewhere? Vals AI, an outside tester, has run seven of its tests with both versions (<a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1017">1017</a>, <a href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214">1214</a>):</p>
 <div class="table-wrap table-scroll" role="region" aria-label="Table 1" tabindex="0"><table>
@@ -314,14 +314,32 @@ from September again:     √(1.76² + 2.94²) = 3.43%      expected from Octobe
 </thead>
 <tbody>
 <tr>
+<td data-label="Part">Indexer of layer 20</td>
+<td data-label="V4&#x27;s post-training">Not measured</td>
+<td data-label="September to October">25%</td>
+<td data-label="October to December">39%</td>
+</tr>
+<tr>
+<td data-label="Part">Engram's projections</td>
+<td data-label="V4&#x27;s post-training">Not in V4</td>
+<td data-label="September to October">24%</td>
+<td data-label="October to December">32%</td>
+</tr>
+<tr>
+<td data-label="Part">Drafter, first layer</td>
+<td data-label="V4&#x27;s post-training">Not measured</td>
+<td data-label="September to October">70%</td>
+<td data-label="October to December">24%</td>
+</tr>
+<tr>
 <td data-label="Part">Shared experts</td>
 <td data-label="V4&#x27;s post-training">7.7%</td>
 <td data-label="September to October">8.5%</td>
-<td data-label="October to December">12.9%</td>
+<td data-label="October to December">12.8%</td>
 </tr>
 <tr>
 <td data-label="Part">Experts</td>
-<td data-label="V4&#x27;s post-training">7.2%</td>
+<td data-label="V4&#x27;s post-training">7.3%</td>
 <td data-label="September to October">7.7%</td>
 <td data-label="October to December">10.9%</td>
 </tr>
@@ -369,13 +387,13 @@ from September again:     √(1.76² + 2.94²) = 3.43%      expected from Octobe
 </tr>
 <tr>
 <td data-label="Part">Balancing biases</td>
-<td data-label="V4&#x27;s post-training">One equal shift per layer</td>
+<td data-label="V4&#x27;s post-training">One almost equal shift per layer</td>
 <td data-label="September to October">Rounding only</td>
 <td data-label="October to December">0%</td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Calculated from slices. Weights stored in 8 or 4 bits are rounded, which makes small changes look larger. For attention, the experts and Engram, the table corrects for this with a simulation.</em></p>
+<p><em>Calculated from slices. Weights stored in 8 or 4 bits are rounded, which makes small changes look larger. For attention, the experts and Engram's tables, the table corrects for this with a simulation. That leaves an uncertainty of up to half a point. The first three rows are as measured, because rounding adds only about one point to them.</em></p>
 <h3 id="order-of-steps">Order of steps</h3>
 <ol>
 <li><strong>Pin</strong> both versions by their commits.</li>
@@ -492,7 +510,7 @@ from September      = √(step₁² + total²)            expected distance from
   <a class="pager-next" href="ch31.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 31 · The build plan</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

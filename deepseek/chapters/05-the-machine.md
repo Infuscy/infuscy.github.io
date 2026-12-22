@@ -7,7 +7,7 @@ Models like V4.1 are trained and run on **GPUs**, chips that were first built to
 **Can you skip this chapter?** Yes, if you can answer these three questions:
 
 1. A GPU writes the next token of a single text. Why does it spend most of that time waiting? ([The time of a step, on paper](#the-time-of-a-step-on-paper))
-2. Why can it do the same for 30 texts in hardly more time? ([Many texts at once](#many-texts-at-once))
+2. Why can it do the same for 28 texts in hardly more time? ([Many texts at once](#many-texts-at-once))
 3. What does a number lose when it's stored in 8 bits instead of 16? ([Smaller numbers](#smaller-numbers))
 
 ## The problem
@@ -36,12 +36,12 @@ So a GPU is fast when it can work on one large multiplication. It's slow when th
 
 Figure 5.1 shows four places for numbers. Going down, they get larger and slower.
 
-![Figure 5.1. Four rows, from the smallest and fastest place to the largest and slowest, each with a bar for its size and one for its speed. On the chip itself, 126 MB hold the numbers in use right now, at a speed that isn't published. GPU memory holds 192 GB, the weights and the KV cache of texts in work, and is read at 8,000 GB a second. Ordinary memory holds 2 TB for eight GPUs, among it Engram's tables and windows for later, and is read at 64 GB a second. The SSDs of a storage machine hold 615 TB, the long-range entries of the last days, and are read at 40 GB a second or more.](figures/05-1-memory-ladder.svg)
+![Figure 5.1. Four rows, from the smallest and fastest place to the largest and slowest, each with a bar for its size and one for its speed. On the chip itself, 126 MB hold the numbers in use right now, at a speed that isn't published. GPU memory holds 180 GB, the weights and the KV cache of texts in work, and is read at 8,000 GB a second. Ordinary memory holds 2 TB for eight GPUs, among it Engram's tables and windows for later, and is read at 64 GB a second. The SSDs of a storage machine hold 615 TB, the long-range entries of the last days, and are read at 40 GB a second or more.](figures/05-1-memory-ladder.svg)
 
 *Figure 5.1. The memory ladder, for a machine with B200 GPUs.*
 
 - **On the chip.** Arithmetic can only use numbers that are here. Each SM has half a megabyte of its own, and all of them share 126 MB ([How to Scale Your Model](https://jax-ml.github.io/scaling-book/gpus/)). That's less than a thousandth of V1's weights, so they come and go in pieces.
-- **In GPU memory.** This memory sits right next to the chip. The speed at which it can be read is its **bandwidth**, 8,000 GB a second on a B200. Whatever a step needs should be here: the weights, and the KV cache of every text in work.
+- **In GPU memory.** This memory sits right next to the chip. NVIDIA's own machine has 1,440 GB of it for eight B200s, 180 GB each ([NVIDIA](https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html)). [How to Scale Your Model](https://jax-ml.github.io/scaling-book/gpus/#summary-of-gpu-specs) lists 192. The speed at which it can be read is its **bandwidth**, 8,000 GB a second on a B200. Whatever a step needs should be here: the weights, and the KV cache of every text in work.
 - **In ordinary memory.** This belongs to the machine around the GPUs, 2 TB for eight of them in NVIDIA's own ([NVIDIA](https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html)). A GPU reaches it over a link of 16 lanes. In the current generation, 160 lanes carry 640 GB a second ([Insights into V3, §6.2](https://arxiv.org/html/2505.09343v2#S6.SS2)), so 16 carry 64. That's 125 times as slow as GPU memory.
 - **On SSDs.** These drives keep their contents without power. DeepSeek recommends storage machines with 20 SSDs of 30.73 TB each, which deliver at least 40 GB a second ([deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L101)).
 
@@ -65,13 +65,13 @@ A GPU can do both at once, and read the next weights while it works with the las
 
 Real steps take longer. A B200 usually reaches only 80 to 85% of its promised operations ([How to Scale Your Model](https://jax-ml.github.io/scaling-book/roofline/)). An estimate like this one is a limit that no program can beat. That's what makes it useful: a plan that's too slow on paper will be too slow in practice.
 
-Memory is even simpler, since it's the count of numbers times the bytes that each one takes. V1's weights take 67.0 billion × 2 bytes = 134 GB. They fit on a B200, with 58 GB to spare.
+Memory is even simpler, since it's the count of numbers times the bytes that each one takes. V1's weights take 67.0 billion × 2 bytes = 134 GB. They fit on a B200, with 46 GB to spare.
 
 ### Many texts at once
 
 The weights are the same for every text. So the GPU can fetch some of them once and use them for the next token of many texts, before it fetches more. As in training, such a group is called a batch ([chapter 2](02-networks-that-learn.md)). Reading the weights takes as long as before, and only the arithmetic grows. In Figure 5.2, everything up to 281 tokens costs almost no extra time.
 
-![Figure 5.2. A chart with both scales in steps of ten. The horizontal axis is the number of tokens in the step, from 1 to 10,000, and the vertical axis its time, from 10 microseconds to 1 second. Reading the weights takes 17 milliseconds, however many tokens there are, and is a flat line. Calculating takes 60 microseconds for each token, a rising line. They cross at 281 tokens. To the left, the GPU waits for its memory. There lies a dot for writing, with 36 texts and one token each. To the right, the GPU is busy calculating. There lies a dot for reading a prompt of 4,096 tokens, at 244 milliseconds. A thick line follows whichever takes longer.](figures/05-2-tokens-at-once.svg)
+![Figure 5.2. A chart with both scales in steps of ten. The horizontal axis is the number of tokens in the step, from 1 to 10,000, and the vertical axis its time, from 10 microseconds to 1 second. Reading the weights takes 17 milliseconds, however many tokens there are, and is a flat line. Calculating takes 60 microseconds for each token, a rising line. They cross at 281 tokens. To the left, the GPU waits for its memory. There lies a dot for writing, with 28 texts and one token each. To the right, the GPU is busy calculating. There lies a dot for reading a prompt of 4,096 tokens, at 244 milliseconds. A thick line follows whichever takes longer.](figures/05-2-tokens-at-once.svg)
 
 *Figure 5.2. The time of one step, for different numbers of tokens. Calculated from the weights alone, without the KV cache.*
 
@@ -80,9 +80,9 @@ This makes reading a prompt very different from writing an answer:
 - **Reading.** All tokens of a prompt are there from the start, so they're a batch by themselves. For 4,096 tokens, the arithmetic takes 15 times as long as reading the weights. The GPU is busy, and its operations per second set the pace.
 - **Writing.** Each text gives one token per step, because the next one depends on it. It takes many texts to keep the GPU busy, and its bandwidth sets the pace.
 
-How many texts can there be? They share the weights, but each has a KV cache of its own. V1 keeps 389,120 bytes for each token ([chapter 4](04-the-transformer.md)), so a text of 4,096 tokens takes 1.6 GB. In the 58 GB that are left, there's room for 36 texts.
+How many texts can there be? They share the weights, but each has a KV cache of its own. V1 keeps 389,120 bytes for each token ([chapter 4](04-the-transformer.md)), so a text of 4,096 tokens takes 1.6 GB. In the 46 GB that are left, there's room for 28 texts.
 
-These caches have to be read in every step as well. For 36 texts, the GPU reads 191 GB, which takes 24 milliseconds, and calculates for 2.1. So it's busy for 9% of the time (calculated). That's still far better than with one text, since a step that takes 1.4 times as long gives 36 tokens instead of one.
+These caches have to be read in every step as well. For 28 texts, the GPU reads 179 GB, which takes 22 milliseconds, and calculates for 1.7. So it's busy for 7% of the time (calculated). That's still far better than with one text, since a step that takes 1.3 times as long gives 28 tokens instead of one.
 
 This is the reason for Part II of this book. A smaller cache leaves room for more texts and takes less time to read. V4.1 keeps 890 bytes for each token.
 
@@ -115,7 +115,7 @@ How rough a number may be depends on its use. Weights that are only read can be 
 
 ### When one GPU isn't enough
 
-1214's files hold 510 GB ([chapter 16](16-the-whole-model.md#counting-the-bytes)), and a B200 has 192. Engram's tables, 203 GB of them, can stay in ordinary memory ([chapter 14](14-engram.md#fetching-rows-ahead-of-time)). The other 307 GB still need two GPUs, before a single text has a cache.
+1214's files hold 510 GB ([chapter 16](16-the-whole-model.md#counting-the-bytes)), and a B200 has 180. Engram's tables, 203 GB of them, can stay in ordinary memory ([chapter 14](14-engram.md#fetching-rows-ahead-of-time)). The other 307 GB still need two GPUs, before a single text has a cache.
 
 The eight GPUs of a machine are joined by **NVLink**, which carries 900 GB a second from each B200 to the others. Between machines there's often **InfiniBand**, with 50 GB a second for each card ([How to Scale Your Model](https://jax-ml.github.io/scaling-book/gpus/)). GPU memory is 9 times as fast as the first, and 160 times as fast as the second. So a model has to be cut where little needs to cross. The next chapter shows five ways to do it.
 
@@ -126,7 +126,7 @@ To go further, [How to Scale Your Model](https://jax-ml.github.io/scaling-book) 
 | Idea | In V4.1 | Chapter |
 |---|---|---|
 | Less to keep for each text | 890 bytes for each token, where V1 keeps 389,120 | [7](07-smaller-entries.md), [8](08-fewer-entries.md), [10](10-fewer-layers-that-store.md) |
-| Smaller numbers | Experts and cache entries in FP4, most other weights in FP8 | [11](11-fewer-bits.md) |
+| Smaller numbers | Experts and long-range cache entries in FP4, windows and most other weights in FP8 | [11](11-fewer-bits.md) |
 | Weights that wait in ordinary memory | Engram's tables, of which a token needs 48 rows | [14](14-engram.md) |
 | Staying on the chip | Several steps merged into one program for the GPU, so that fewer numbers go back to its memory | [19](19-kernels.md) |
 | Many tokens for each expert | Groups of GPUs that share out the experts | [26](26-running-the-model.md) |
@@ -171,7 +171,7 @@ Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../s
 |---|---|---|
 | [How to Scale Your Model](https://jax-ml.github.io/scaling-book) | How a GPU is built, its sizes and speeds, and estimates on paper | `austin2025scaling` |
 | [Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures](https://arxiv.org/abs/2505.09343), §2.1.2, §6.2 | Why writing waits for memory, the speed of the link to ordinary memory, and the quotation | `zhao2025insights` |
-| [Introduction to NVIDIA DGX B200 Systems](https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html) | The parts of a machine with eight B200s | `nvidia2026dgxb200` |
-| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) | A storage machine for the cache | `deepseek2026deployqa` |
+| [Introduction to NVIDIA DGX B200 Systems](https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html) | The parts of a machine with eight B200s, and their memory | `nvidia2026dgxb200` |
+| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md) | A storage machine for the cache | `deepseek2026deployqa` |
 | [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | The weights that one token uses | `deepseek2026v41flash1214` |
 | [Inference Engineering](https://www.baseten.co/inference-engineering/) | The same hardware, for people who run models | `kiely2026inference` |

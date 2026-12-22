@@ -57,7 +57,7 @@ Here is how `ouse` could look back at three tokens, with example numbers. Its qu
 
 Two thirds of what `ouse` collects come from `␣dorm`. After this step, its vector doesn't just stand for four letters. It can stand for the whole animal, and the next layer works with that. Nobody writes these queries and keys by hand. The three matrices are weights, and training sets them like all others.
 
-Why the division? A dot product adds up as many products as a key has numbers. In V4.1 that's 512, so the scores would lie far apart, and softmax would give almost everything to the highest one. For random queries and 128 random keys, the highest score gets 99.6% of the weight without the division, and 6% with it (simulated). When one token has everything, small changes no longer make a difference, and training gets no slopes to work with ([§3.2.1](https://arxiv.org/html/1706.03762v7#S3.SS2.SSS1)).
+Why the division? A dot product adds up as many products as a key has numbers. In V4.1 that's 512, so the scores would lie far apart, and softmax would give almost everything to the highest one. For random queries and 128 random keys, the highest score typically gets 99.6% of the weight without the division, and 6% with it (medians of a simulation). When one token has everything, small changes no longer make a difference, and training gets no slopes to work with ([§3.2.1](https://arxiv.org/html/1706.03762v7#S3.SS2.SSS1)).
 
 ### No looking ahead
 
@@ -116,8 +116,8 @@ change  = C · (SiLU(A · x) ⊙ (B · x))
 SiLU(z) = z / (1 + e^(−z))
 
 x        the token's vector
-A, B     two matrices that widen it
-C        a matrix that brings it back
+A, B     two matrices that change its length
+C        a matrix that changes it back
 ⊙        multiplies two vectors number by number
 ```
 
@@ -125,7 +125,7 @@ So every unit has a gate. Matrix A decides how far it opens, and matrix B what g
 
 Why does a gate help? Noam Shazeer, who tried several kinds in 2020, kept the number of weights the same and found better predictions ([§2](https://arxiv.org/html/2002.05202v1#S2), [§4](https://arxiv.org/html/2002.05202v1#S4)). The paper gives no reason: "we attribute their success, as all else, to divine benevolence".
 
-Most of a Transformer's weights sit in these networks. In DeepSeek-V1 67B, a model from 2023, they hold 78% of each layer's weights (calculated). That makes them the first place to look for savings. [Chapter 12](12-experts.md) shows how V4.1 replaces each one with hundreds of smaller networks, and runs only a few of them for each token.
+Most of a Transformer's weights sit in these networks. In DeepSeek-V1 67B, a model from 2023, they hold 78% of each layer's weights (calculated). That makes them the first place to look for savings. [Chapter 12](12-experts.md) shows how V4.1 replaces each one with hundreds of smaller networks, and runs only a few of them for each token. In most models, A and B make the vector longer. In V4.1's small networks they make it shorter, 2,304 numbers instead of 5,120.
 
 ### Adding, not replacing
 

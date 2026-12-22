@@ -51,7 +51,7 @@
 <section class="chapter-sec sec-problem" aria-labelledby="the-problem">
 <h2 id="the-problem">The problem</h2>
 <p>Picture a program that finds faults in other programs. It hands a language model some tools and lets it work alone. The model opens a file, reads it, opens the next, runs the tests, reads what they print, and changes a line. Such a program is called an <strong>agent</strong>. After an hour, the model may have written a few pages and read hundreds. For its next step, it needs all of them.</p>
-<p>Reading everything again before every word would take far too long. So the model keeps notes on each token that it reads, and looks at the notes instead. These notes are large. In V1 67B, a DeepSeek model from 2023, they would take 38.9 GB for a session of 100,000 tokens, or about 74,000 words. The B200, the GPU with which this book calculates, has 192 GB of memory, and the model itself takes 134 of them. So there would be room for one such session (calculated).</p>
+<p>Reading everything again before every word would take far too long. So the model keeps notes on each token that it reads, and looks at the notes instead. These notes are large. In V1 67B, a DeepSeek model from 2023, they would take 38.9 GB for a session of 100,000 tokens, or about 74,000 words. The B200, the GPU with which this book calculates, has 180 GB of memory, and the model itself takes 134 of them. So there would be room for one such session (calculated).</p>
 <p>DeepSeek-V4.1-Flash keeps the same session in 89 MB. How it does that without losing track is the main story of this book.</p>
 <p>There's a second problem, and it's the reader's. DeepSeek publishes the model's weights, code to run it, and a report on how it was made. But the report is written for researchers. It leans on an earlier report, on V4, and cites 99 other works. Some things it doesn't say at all. This book puts together what's known, explains it from the beginning, and marks where the knowledge ends.</p>
 </section>
@@ -371,7 +371,7 @@ operations to train = 6 × parameters at work × tokens
 <p>These are the largest gaps. Each chapter lists its own.</p>
 <ul>
 <li><strong>How 1214 was trained.</strong> Its card and its announcement say what got better, but not what was done (<a href="ch30.html">chapter 30</a>).</li>
-<li><strong>The training data.</strong> DeepSeek names one source, Common Crawl, and gives no shares (<a href="ch17.html">chapter 17</a>).</li>
+<li><strong>The training data.</strong> DeepSeek names one source, Common Crawl, and one share: seven tokens of text alone for each one of mixed data (<a href="ch17.html">chapter 17</a>).</li>
 <li><strong>Hardware, time and cost.</strong> Two kinds of GPU are named, but not how many ran, or for how long (<a href="ch21.html">chapter 21</a>).</li>
 <li><strong>The settings of post-training.</strong> The formulas are published, most of the values aren't (<a href="ch24.html">chapter 24</a>, <a href="ch25.html">chapter 25</a>).</li>
 <li><strong>The base model.</strong> The weights from before post-training, on which others could build, haven't been released (<a href="ch21.html">chapter 21</a>).</li>
@@ -443,7 +443,7 @@ operations to train = 6 × parameters at work × tokens
   <a class="pager-next" href="ch02.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 2 · Networks that learn</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

@@ -42,7 +42,7 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 28</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-serving">Part VI · Serving</a></p>
 <h1>DSpark: drafting ahead</h1>
-<p class="chapter-facts">3 figures · 14 min read</p>
+<p class="chapter-facts">3 figures · 15 min read</p>
 </header>
 <p class="chapter-meta"><em>Part VI, Serving. First draft, 21 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede">Writing an answer is slow, because the whole network has to run once for every token. <strong>DSpark</strong> is a small network beside the main one that guesses five tokens ahead. The main network checks these guesses in one go, and keeps the ones that pass. This chapter shows how the guessing works, and why the answers stay as good as without it.</p>
@@ -386,7 +386,7 @@ aim for the chance    = 1 − |q − p| / 2                            summed ov
 <h2 id="what-isnt-public">What isn't public</h2>
 <ul>
 <li><strong>Why these sizes.</strong> The drafter has 128 experts per layer, with 3 active. DeepSeek doesn't say what else it tried.</li>
-<li><strong>How V4.1's drafter was trained.</strong> The paper gives formulas and standard weights. The data and the length of the training aren't given. The program <a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a> shows how DeepSeek trains drafters for smaller models from other makers.</li>
+<li><strong>How V4.1's drafter was trained.</strong> The paper gives formulas and standard weights. The data and the length of the training aren't given. The program <a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a> shows how DeepSeek trains drafters for smaller models from other makers. NVIDIA has written a <a href="https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding">recipe</a> for V4.1's own drafter, which starts it afresh next to the frozen main network. But its confidence head reads normalised vectors, unlike the released one. And whether training stays stable at full size still has to be tested, NVIDIA says.</li>
 <li><strong>How many drafts pass in daily use.</strong> The numbers come from one collection of prompts. They may be higher for programs and lower for chats.</li>
 <li><strong>The gain for V4.1's users.</strong> The 60 to 85% were measured with V4-Flash. DeepSeek hasn't compared V4.1 with a version that guesses only one token.</li>
 <li><strong>The newest drafter.</strong> DeepSeek's own service uses a slightly newer one, and says that the difference is small (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L320">deployment Q&amp;A</a>).</li>
@@ -434,7 +434,7 @@ aim for the chance    = 1 − |q − p| / 2                            summed ov
 <td data-label="Key"><code>cheng2026dspark</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
 <td data-label="Used for">Measurements with V4.1</td>
 <td data-label="Key"><code>deepseek2026deployqa</code></td>
 </tr>
@@ -463,6 +463,11 @@ aim for the chance    = 1 − |q − p| / 2                            summed ov
 <td data-label="Used for">A public program for training drafters</td>
 <td data-label="Key"><code>deepseek2026deepspec</code></td>
 </tr>
+<tr>
+<td data-label="Source"><a href="https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding">Train a DSpark Drafter for Speculative Decoding (NeMo AutoModel documentation)</a></td>
+<td data-label="Used for">A recipe for V4.1's drafter, and its limits</td>
+<td data-label="Key"><code>nvidia2026dsparkrecipe</code></td>
+</tr>
 </tbody>
 </table></div>
 </section>
@@ -473,7 +478,7 @@ aim for the chance    = 1 − |q − p| / 2                            summed ov
   <a class="pager-next" href="ch29.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 29 · Measuring the model</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

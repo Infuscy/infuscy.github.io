@@ -56,7 +56,7 @@
 <section class="chapter-sec sec-problem" aria-labelledby="the-problem">
 <h2 id="the-problem">The problem</h2>
 <p>V1 67B read 2 trillion tokens in training (<a href="https://arxiv.org/html/2401.02954v1#S2.T2">DeepSeek LLM, Table 2</a>). Each token takes two operations for every weight on the way forwards, and four on the way back (<a href="ch02.html">chapter 2</a>). With 67.0 billion weights, that makes 8 × 10²³ operations. A B200 at its full promised speed would need 11 years for them (calculated).</p>
-<p>Memory is the second problem. The weights fit on a B200, but training also needs a gradient for each of them, and more numbers that the next section counts. In all they take 1,072 GB. Five B200s together hold 960.</p>
+<p>Memory is the second problem. The weights fit on a B200, but training also needs a gradient for each of them, and more numbers that the next section counts. In all they take 1,072 GB. Five B200s together hold 900.</p>
 <p>So a training run uses many GPUs, and two questions decide how well that works. Which numbers does each GPU hold, and which have to travel between them? Every link between GPUs is slower than a GPU's own memory, by 9 times inside a machine and by 160 times between machines (<a href="ch05.html#when-one-gpu-isnt-enough">chapter 5</a>). A GPU that waits for numbers from elsewhere does nothing.</p>
 <p>The Ultra-Scale Playbook, Hugging Face's guide to this subject, opens with what everyone is after: "Thousands of GPUs humming in perfect harmony" (<a href="https://huggingface.co/spaces/nanotron/ultrascale-playbook">playbook</a>).</p>
 </section>
@@ -284,7 +284,7 @@
 <li>With 20 tokens for each weight, the operations are 6 × 20 × weights². So weights² = 4.3 × 10²⁴ ÷ 120. That's a model of 190 billion weights, which reads 3.8 trillion tokens.</li>
 </ol>
 <p>Which of the two models would be better, the rule can't say. It doesn't cover models with experts. But the one with 190 billion weights would need 12 times as much work for every token, for as long as it's in use.</p>
-<p><strong>A second check.</strong> Can eight B200s hold V1 67B for training, with data parallelism and ZeRO alone? Together they have 1,536 GB, and the weights with everything kept for them take 1,072. But if only averages and fine copies are shared out, each GPU still holds all weights and gradients, 268 GB. With the gradients shared out too, it's 251 GB. It only fits when the weights are shared out as well: 1,072 ÷ 8 = 134 GB, which leaves 58 GB of each GPU for activations.</p>
+<p><strong>A second check.</strong> Can eight B200s hold V1 67B for training, with data parallelism and ZeRO alone? Together they have 1,440 GB, and the weights with everything kept for them take 1,072. But if only averages and fine copies are shared out, each GPU still holds all weights and gradients, 268 GB. With the gradients shared out too, it's 251 GB. It only fits when the weights are shared out as well: 1,072 ÷ 8 = 134 GB, which leaves 46 GB of each GPU for activations.</p>
 </section>
 <section class="chapter-sec sec-next" aria-labelledby="next">
 <h2 id="next">Next</h2>
@@ -362,7 +362,7 @@
   <a class="pager-next" href="ch07.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 7 · Smaller entries: from multi-query attention to MLA</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

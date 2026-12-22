@@ -242,7 +242,7 @@ Try it before reading on.
 ## What isn't public
 
 - **Why these sizes.** The drafter has 128 experts per layer, with 3 active. DeepSeek doesn't say what else it tried.
-- **How V4.1's drafter was trained.** The paper gives formulas and standard weights. The data and the length of the training aren't given. The program [DeepSpec](https://github.com/deepseek-ai/DeepSpec) shows how DeepSeek trains drafters for smaller models from other makers.
+- **How V4.1's drafter was trained.** The paper gives formulas and standard weights. The data and the length of the training aren't given. The program [DeepSpec](https://github.com/deepseek-ai/DeepSpec) shows how DeepSeek trains drafters for smaller models from other makers. NVIDIA has written a [recipe](https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding) for V4.1's own drafter, which starts it afresh next to the frozen main network. But its confidence head reads normalised vectors, unlike the released one. And whether training stays stable at full size still has to be tested, NVIDIA says.
 - **How many drafts pass in daily use.** The numbers come from one collection of prompts. They may be higher for programs and lower for chats.
 - **The gain for V4.1's users.** The 60 to 85% were measured with V4-Flash. DeepSeek hasn't compared V4.1 with a version that guesses only one token.
 - **The newest drafter.** DeepSeek's own service uses a slightly newer one, and says that the difference is small ([deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L320)).
@@ -262,9 +262,10 @@ Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../s
 | [DeepSeek-V3 report](https://arxiv.org/abs/2412.19437), §5.4.3 | V3's drafter, and how often its guesses passed | `deepseek2024v3` |
 | [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | The settings, and the path through the drafter | `deepseek2026v41flash1214` |
 | [DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation](https://arxiv.org/abs/2607.05147), §2.2, §3.1, §3.2.1, §3.2.2, §3.3, §4.2, §4.3.2, §5.2, §5.4 | How DSpark works, how it's trained, and its results with V4 | `cheng2026dspark` |
-| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) | Measurements with V4.1 | `deepseek2026deployqa` |
+| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md) | Measurements with V4.1 | `deepseek2026deployqa` |
 | [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192), §2.3 | The rule for checking a draft | `leviathan2022speculative` |
 | [Accelerating Large Language Model Decoding with Speculative Sampling](https://arxiv.org/abs/2302.01318), §4.2 | The proof that the answers don't change | `chen2023speculative` |
 | [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/abs/2404.19737), §1 | Why learning to look ahead helps the main network | `gloeckle2024mtp` |
 | [DFlash: Block Diffusion for Flash Speculative Decoding](https://arxiv.org/abs/2602.06036) | Guessing all places in one pass | `chen2026dflash` |
 | [DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms](https://github.com/deepseek-ai/DeepSpec) | A public program for training drafters | `deepseek2026deepspec` |
+| [Train a DSpark Drafter for Speculative Decoding (NeMo AutoModel documentation)](https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding) | A recipe for V4.1's drafter, and its limits | `nvidia2026dsparkrecipe` |

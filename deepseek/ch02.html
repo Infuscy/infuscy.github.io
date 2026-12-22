@@ -42,7 +42,7 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 2</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-foundations">Part I · Foundations</a></p>
 <h1>Networks that learn</h1>
-<p class="chapter-facts">3 figures · 12 min read</p>
+<p class="chapter-facts">3 figures · 13 min read</p>
 </header>
 <p class="chapter-meta"><em>Part I, Foundations. First draft, 22 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede">DeepSeek-V4.1-Flash-1214 is a program and 763 billion numbers. People wrote the program. The numbers were found by training, and nobody could say what most of them do. This chapter shows how training finds them. It uses a network with six numbers, small enough to follow with a pencil.</p>
@@ -80,7 +80,7 @@ answer = 1 × 2 + 2 × 1    = 4
 <h3 id="what-the-bend-is-for">What the bend is for</h3>
 <p>The bend looks like a detail, but without it more layers would be pointless. Leave it out of Figure 2.1, and the two layers together come to −1 × the first input + 2.5 × the second. One layer can do that alone. However many layers are stacked, sums of sums stay sums.</p>
 <p>With the bend, a network can follow curves. Take a network with a single input. Each of its units gives a flat line up to some point, and a slanted one after it. The answer adds up many such lines, each bent in another place, and that makes a shape with many corners. With enough units, it can come as close to any curve as needed. <em>Understanding Deep Learning</em> shows this in pictures, in its chapter 3 (<a href="https://udlbook.github.io/udlbook/">book</a>).</p>
-<p>To put the corners where they're needed, a unit also needs a fixed number that it adds to its sum, the <strong>bias</strong>. The language layers of V4.1 do without one. They also use a smoother bend, which <a href="ch04.html">chapter 4</a> introduces.</p>
+<p>To put the corners where they're needed, a unit also needs a fixed number that it adds to its sum, the <strong>bias</strong>. The networks of this kind in V4.1's language layers do without one. They also use a smoother bend, which <a href="ch04.html">chapter 4</a> introduces.</p>
 <h3 id="how-wrong-was-it">How wrong was it?</h3>
 <p>Suppose the right answer was 3. Training needs to know how bad a 4 is, as a single number. This number is the <strong>loss</strong>. A common choice is the square of the difference:</p>
 <pre><code class="language-text">loss = (answer − right answer)² = (4 − 3)² = 1
@@ -295,7 +295,7 @@ answer = 1 × 2 + 2 × 1    = 4
   <a class="pager-next" href="ch03.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 3 · Predicting the next token</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

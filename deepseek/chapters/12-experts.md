@@ -24,7 +24,7 @@ Three things make this hard:
 
 ### From one network to many
 
-The feed-forward network that V4.1 uses is a **SwiGLU** network ([chapter 4](04-the-transformer.md)). It multiplies a token's vector of 5,120 numbers by two matrices, giving two vectors of a larger hidden size. One passes through the SiLU function and then scales the other, number by number. A third matrix brings the result back to 5,120 numbers. With a hidden size h, the three matrices hold 3 × 5,120 × h parameters.
+The feed-forward network that V4.1 uses is a **SwiGLU** network ([chapter 4](04-the-transformer.md)). It multiplies a token's vector of 5,120 numbers by two matrices, giving two vectors of another length, the **hidden size**. One passes through the SiLU function and then scales the other, number by number. A third matrix brings the result back to 5,120 numbers. With a hidden size h, the three matrices hold 3 × 5,120 × h parameters.
 
 In 2017, Shazeer et al. replaced one such network with many, each called an expert, and added a small trainable network that picks a few of them for each token: the **gate** ([§2](https://arxiv.org/html/1701.06538v1#S2)). Their gate gave each expert a score, kept the k highest and turned them into weights with a softmax over the k kept. The layer's output is the chosen experts' outputs, weighted and added ([§2.1](https://arxiv.org/html/1701.06538v1#S2.SS1)). They called the whole a sparsely gated **mixture of experts**, built layers with up to thousands of experts, and raised their models' capacity more than a thousandfold at a small cost in efficiency ([abstract](https://arxiv.org/abs/1701.06538)).
 

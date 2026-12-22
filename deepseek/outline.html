@@ -42,12 +42,12 @@
 <h1>Outline: How DeepSeek Works</h1>
 </header>
 <p class="chapter-meta"><em>A blueprint of DeepSeek-V4.1-Flash-1214. Working title, complete first draft, 22 December 2026.</em></p>
-<p class="lede">This book takes a reader who can program to a full understanding of how DeepSeek-V4.1-Flash-1214 is designed, trained and served. It has 31 chapters, about 550 pages: an opening chapter, then seven parts. At the end the reader has a complete build sheet: every shape, setting and training step that DeepSeek has made public, next to a clear list of what it hasn't. The book explains the whole process but contains no runnable training code.</p>
+<p class="lede">This book takes a reader who can program to a full understanding of how DeepSeek-V4.1-Flash-1214 is designed, trained and served. It has 31 chapters, about 360 pages: an opening chapter, then seven parts. At the end the reader has a complete build sheet: every shape, setting and training step that DeepSeek has made public, next to a clear list of what it hasn't. The book explains the whole process but contains no runnable training code.</p>
 <p>The sources are in <a href="sources.html">the catalogue</a> and <a href="sources/references.bib">references.bib</a>.</p>
 <nav class="in-book" aria-label="On this page"><p class="in-book-cap">On this page</p><ol><li><a href="#the-book-at-a-glance"><span class="ib-n">01</span> <span class="ib-name">The book at a glance</span></a></li><li><a href="#the-main-thread"><span class="ib-n">02</span> <span class="ib-name">The main thread</span></a></li><li><a href="#how-each-chapter-works"><span class="ib-n">03</span> <span class="ib-name">How each chapter works</span></a></li><li><a href="#three-ways-to-read-it"><span class="ib-n">04</span> <span class="ib-name">Three ways to read it</span></a></li><li><a href="#start"><span class="ib-n">05</span> <span class="ib-name">Start</span></a></li><li><a href="#part-i-foundations"><span class="ib-n">06</span> <span class="ib-name">Part I. Foundations</span></a></li><li><a href="#part-ii-a-smaller-memory"><span class="ib-n">07</span> <span class="ib-name">Part II. A smaller memory</span></a></li><li><a href="#part-iii-the-rest-of-the-network"><span class="ib-n">08</span> <span class="ib-name">Part III. The rest of the network</span></a></li><li><a href="#part-iv-pre-training"><span class="ib-n">09</span> <span class="ib-name">Part IV. Pre-training</span></a></li><li><a href="#part-v-post-training"><span class="ib-n">10</span> <span class="ib-name">Part V. Post-training</span></a></li><li><a href="#part-vi-serving"><span class="ib-n">11</span> <span class="ib-name">Part VI. Serving</span></a></li><li><a href="#part-vii-the-1214-release"><span class="ib-n">12</span> <span class="ib-name">Part VII. The 1214 release</span></a></li><li><a href="#appendices"><span class="ib-n">13</span> <span class="ib-name">Appendices</span></a></li><li><a href="#numbers-already-checked"><span class="ib-n">14</span> <span class="ib-name">Numbers already checked</span></a></li><li><a href="#where-the-writing-stands"><span class="ib-n">15</span> <span class="ib-name">Where the writing stands</span></a></li><li><a href="#coverage"><span class="ib-n">16</span> <span class="ib-name">Coverage</span></a></li></ol></nav>
 <section class="chapter-sec sec-other" aria-labelledby="the-book-at-a-glance">
 <h2 id="the-book-at-a-glance">The book at a glance</h2>
-<p>Page counts are rough guesses, there to show the balance between the parts.</p>
+<p>The page counts are those of the PDF. They show the balance between the parts.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -60,47 +60,47 @@
 <tr>
 <td data-label="Part">Start</td>
 <td data-label="Chapters"><a href="#1-the-model-youre-going-to-build">1 The model you're going to build</a></td>
-<td data-label="Pages">14</td>
+<td data-label="Pages">9</td>
 </tr>
 <tr>
 <td data-label="Part">Part I. Foundations</td>
 <td data-label="Chapters"><a href="#2-networks-that-learn">2 Networks that learn</a> · <a href="#3-predicting-the-next-token">3 Predicting the next token</a> · <a href="#4-the-transformer">4 The Transformer</a> · <a href="#5-the-machine">5 The machine</a> · <a href="#6-training-on-many-machines">6 Training on many machines</a></td>
-<td data-label="Pages">94</td>
+<td data-label="Pages">41</td>
 </tr>
 <tr>
 <td data-label="Part">Part II. A smaller memory</td>
 <td data-label="Chapters"><a href="#7-smaller-entries-from-multi-query-attention-to-mla">7 Smaller entries</a> · <a href="#8-fewer-entries-compressed-sparse-attention">8 Fewer entries</a> · <a href="#9-reading-with-half-the-network-the-causal-encoder-decoder">9 Reading with half the network</a> · <a href="#10-fewer-layers-that-store-csa2">10 Fewer layers that store</a> · <a href="#11-fewer-bits-fp8-and-fp4">11 Fewer bits</a></td>
-<td data-label="Pages">92</td>
+<td data-label="Pages">65</td>
 </tr>
 <tr>
 <td data-label="Part">Part III. The rest of the network</td>
 <td data-label="Chapters"><a href="#12-experts">12 Experts</a> · <a href="#13-the-residual-stream-single-pass-mhc">13 The residual stream</a> · <a href="#14-engram-facts-in-a-lookup-table">14 Engram</a> · <a href="#15-images-deepseek-vit">15 Images</a> · <a href="#16-the-whole-model-counted">16 The whole model, counted</a></td>
-<td data-label="Pages">84</td>
+<td data-label="Pages">65</td>
 </tr>
 <tr>
 <td data-label="Part">Part IV. Pre-training</td>
 <td data-label="Chapters"><a href="#17-data">17 Data</a> · <a href="#18-optimisers">18 Optimisers</a> · <a href="#19-kernels">19 Kernels</a> · <a href="#20-splitting-the-model-across-gpus">20 Splitting the model across GPUs</a> · <a href="#21-the-pre-training-run">21 The pre-training run</a></td>
-<td data-label="Pages">98</td>
+<td data-label="Pages">76</td>
 </tr>
 <tr>
 <td data-label="Part">Part V. Post-training</td>
 <td data-label="Chapters"><a href="#22-what-the-model-reads-and-writes">22 What the model reads and writes</a> · <a href="#23-learning-from-rewards">23 Learning from rewards</a> · <a href="#24-post-training-v41">24 Post-training V4.1</a> · <a href="#25-training-agents-at-scale">25 Training agents at scale</a></td>
-<td data-label="Pages">74</td>
+<td data-label="Pages">42</td>
 </tr>
 <tr>
 <td data-label="Part">Part VI. Serving</td>
 <td data-label="Chapters"><a href="#26-running-the-model">26 Running the model</a> · <a href="#27-keeping-the-cache-for-days">27 Keeping the cache for days</a> · <a href="#28-dspark-drafting-ahead">28 DSpark</a></td>
-<td data-label="Pages">52</td>
+<td data-label="Pages">30</td>
 </tr>
 <tr>
 <td data-label="Part">Part VII. The 1214 release</td>
 <td data-label="Chapters"><a href="#29-measuring-the-model">29 Measuring the model</a> · <a href="#30-what-changed-in-1214">30 What changed in 1214</a> · <a href="#31-the-build-plan">31 The build plan</a></td>
-<td data-label="Pages">40</td>
+<td data-label="Pages">34</td>
 </tr>
 <tr>
 <td data-label="Part"><strong>Total, without appendices</strong></td>
 <td data-label="Chapters"><strong>31 chapters</strong></td>
-<td data-label="Pages"><strong>548</strong></td>
+<td data-label="Pages"><strong>362</strong></td>
 </tr>
 </tbody>
 </table></div>
@@ -190,7 +190,7 @@
 <section class="chapter-sec sec-other" aria-labelledby="start">
 <h2 id="start">Start</h2>
 <h3 id="1-the-model-youre-going-to-build">1. The model you're going to build</h3>
-<p><em>About 14 pages.</em></p>
+<p><em>About 9 pages.</em></p>
 <p>Introduces DeepSeek-V4.1-Flash-1214. It reads text and images, writes text, and can hold up to a million tokens at once. Its main network has 552 billion parameters, but only about 8 billion work on each token it reads and 16 billion on each token it writes. The chapter also shows what the cache costs in a long session, why 1214 is new weights on a design from September, and how the book marks what is known and what isn't.</p>
 <ul>
 <li><strong>Main figure:</strong> the four cache sizes above, drawn to scale.</li>
@@ -203,7 +203,7 @@
 <h2 id="part-i-foundations">Part I. Foundations</h2>
 <p>For readers who are new to machine learning.</p>
 <h3 id="2-networks-that-learn">2. Networks that learn</h3>
-<p><em>Foundation, about 20 pages.</em></p>
+<p><em>Foundation, about 8 pages.</em></p>
 <p>What a neural network is: numbers go in, pass through layers of simple arithmetic, and come out as a prediction. How it measures its mistakes and adjusts its weights to make them smaller (loss, gradients, backpropagation, gradient descent). Why it has to be tested on data it hasn't seen.</p>
 <ul>
 <li><strong>Main figure:</strong> a tiny network with six weights, taken through one training step.</li>
@@ -212,7 +212,7 @@
 <li><strong>Draft:</strong> <a href="ch02.html">Chapter 2</a>, 22 December 2026</li>
 </ul>
 <h3 id="3-predicting-the-next-token">3. Predicting the next token</h3>
-<p><em>Foundation, about 16 pages. Builds on chapter <a href="#2-networks-that-learn">2</a>.</em></p>
+<p><em>Foundation, about 8 pages. Builds on chapter <a href="#2-networks-that-learn">2</a>.</em></p>
 <p>How text is cut into tokens, how tokens become vectors, and why guessing the next token is enough to train a language model. How to score the guesses in bits per byte, one of the measures DeepSeek uses to compare its base models. How an answer is written one token at a time.</p>
 <ul>
 <li><strong>Main figure:</strong> one sentence as text, as tokens, as numbers and as vectors.</li>
@@ -221,7 +221,7 @@
 <li><strong>Draft:</strong> <a href="ch03.html">Chapter 3</a>, 22 December 2026</li>
 </ul>
 <h3 id="4-the-transformer">4. The Transformer</h3>
-<p><em>Foundation, about 22 pages. Builds on chapter <a href="#3-predicting-the-next-token">3</a>.</em></p>
+<p><em>Foundation, about 9 pages. Builds on chapter <a href="#3-predicting-the-next-token">3</a>.</em></p>
 <p>Builds attention from queries, keys and values. Then adds the version of each part that V4.1 uses: rotary positions, RMSNorm, gated activations, and the residual stream that carries information from layer to layer. Ends with the KV cache, the stored keys and values of every token read so far, which is where Part II begins.</p>
 <ul>
 <li><strong>Main figure:</strong> one Transformer layer, with each part labelled by the chapter that changes it.</li>
@@ -230,16 +230,16 @@
 <li><strong>Draft:</strong> <a href="ch04.html">Chapter 4</a>, 22 December 2026</li>
 </ul>
 <h3 id="5-the-machine">5. The machine</h3>
-<p><em>Foundation, about 16 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
+<p><em>Foundation, about 7 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
 <p>What GPUs are good at and what slows them down, which is often moving numbers rather than calculating with them. Compares GPU memory, ordinary memory and SSDs by size and speed, introduces number formats from 32 bits down to 4, and shows how to estimate time and memory on paper.</p>
 <ul>
 <li><strong>Main figure:</strong> the memory ladder, with sizes and speeds.</li>
 <li><strong>Reader's check:</strong> the least time a GPU needs just to read the weights used for one token: 12.7 GB at 8,000 GB a second take 1.6 milliseconds.</li>
-<li><strong>Sources:</strong> <a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a>, <a href="https://arxiv.org/abs/2505.09343">Insights into V3</a>, <a href="https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html">NVIDIA's guide to the DGX B200</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> (<code>config.json</code> and the sizes of its weights), <a href="https://www.baseten.co/inference-engineering/">Inference Engineering</a></li>
+<li><strong>Sources:</strong> <a href="https://jax-ml.github.io/scaling-book">How to Scale Your Model</a>, <a href="https://arxiv.org/abs/2505.09343">Insights into V3</a>, <a href="https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html">NVIDIA's guide to the DGX B200</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> (<code>config.json</code> and the sizes of its weights), <a href="https://www.baseten.co/inference-engineering/">Inference Engineering</a></li>
 <li><strong>Draft:</strong> <a href="ch05.html">Chapter 5</a>, 22 December 2026</li>
 </ul>
 <h3 id="6-training-on-many-machines">6. Training on many machines</h3>
-<p><em>Foundation, about 20 pages. Builds on chapter <a href="#5-the-machine">5</a>.</em></p>
+<p><em>Foundation, about 8 pages. Builds on chapter <a href="#5-the-machine">5</a>.</em></p>
 <p>Why a large model has to be split across GPUs, and five ways to do it: by data, by layer, within a layer, by expert and along the sequence. How to save memory by recomputing values instead of storing them. How to divide a budget between model size and training data.</p>
 <ul>
 <li><strong>Main figure:</strong> one model, split five ways.</li>
@@ -252,7 +252,7 @@
 <h2 id="part-ii-a-smaller-memory">Part II. A smaller memory</h2>
 <p>The heart of the book. Each chapter removes one reason for the cache to be large.</p>
 <h3 id="7-smaller-entries-from-multi-query-attention-to-mla">7. Smaller entries: from multi-query attention to MLA</h3>
-<p><em>About 14 pages. Builds on chapters <a href="#4-the-transformer">4</a> and <a href="#5-the-machine">5</a>.</em></p>
+<p><em>About 13 pages. Builds on chapters <a href="#4-the-transformer">4</a> and <a href="#5-the-machine">5</a>.</em></p>
 <p>Why storage, rather than calculation, now limits long sessions. Sets out the three ways to shrink the cache that the V4.1 report names: smaller entries, fewer entries, and fewer layers that store them. Then takes the first: attention heads that share keys and values, DeepSeek-V2's compressed entries (Multi-head Latent Attention, or MLA), and V4's single 512-value entry that serves as key and value at once.</p>
 <ul>
 <li><strong>Main figure:</strong> one token's entry under each scheme, drawn to scale.</li>
@@ -262,7 +262,7 @@
 <li><strong>Draft:</strong> <a href="ch07.html">Chapter 7</a>, 15 December 2026</li>
 </ul>
 <h3 id="8-fewer-entries-compressed-sparse-attention">8. Fewer entries: compressed sparse attention</h3>
-<p><em>About 24 pages. Builds on chapter <a href="#7-smaller-entries-from-multi-query-attention-to-mla">7</a>.</em></p>
+<p><em>About 14 pages. Builds on chapter <a href="#7-smaller-entries-from-multi-query-attention-to-mla">7</a>.</em></p>
 <p>How a model can hold a million tokens while looking at a few hundred. Follows DeepSeek's path: sparse attention trained from the start (NSA), then a small indexer that picks which tokens to read (V3.2), then V4, which first merges neighbouring tokens into one entry. Some of V4's layers merge 4 tokens and pick the best entries, others merge 128 and read every entry, and all of them keep the last 128 tokens in full. V4.1 merges 2 tokens or none, and makes its index keys from the merged entries. Also covers attention sinks, the position a merged entry is given, and stretching positions to a million tokens (YaRN).</p>
 <ul>
 <li><strong>Main figure:</strong> what one new token looks at: the last 128 tokens and 512 chosen entries.</li>
@@ -272,17 +272,17 @@
 <li><strong>Draft:</strong> <a href="ch08.html">Chapter 8</a>, 15 December 2026</li>
 </ul>
 <h3 id="9-reading-with-half-the-network-the-causal-encoder-decoder">9. Reading with half the network: the Causal Encoder-Decoder</h3>
-<p><em>About 14 pages. Builds on chapter <a href="#8-fewer-entries-compressed-sparse-attention">8</a>.</em></p>
+<p><em>About 12 pages. Builds on chapter <a href="#8-fewer-entries-compressed-sparse-attention">8</a>.</em></p>
 <p>An agent reads far more than it writes, so V4.1 makes reading cheap. Most of a prompt passes through the first 20 layers only, and the other 20 take their long-range keys and values from the result. Starts with YOCO, the paper behind the idea, then shows what V4.1 changed: each upper layer still computes its own short window, which is rebuilt from the last 128 tokens before writing starts. Also covers what an exact rebuild would cost, why the replay's error can stay small, and how DeepInfer, SGLang and vLLM cut the work.</p>
 <ul>
 <li><strong>Main figure:</strong> which layers run for which tokens, first while reading, then while writing.</li>
 <li><strong>Reader's check:</strong> a 100,000-token prompt takes 4.0 million layer steps in an ordinary 40-layer network and 2.0 million here. Rebuilding the upper layers' windows exactly would take 24,150 layer steps, against 2,560 for bounded replay.</li>
 <li><strong>Not public:</strong> how large the replay's error is. DeepSeek calls it negligible without publishing numbers, and doesn't say how it simulated the replay in post-training.</li>
-<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#A2.T10">Table 10</a>; <strong><a href="https://arxiv.org/abs/2405.05254">YOCO</a></strong>, <a href="https://arxiv.org/abs/2503.03588">PowerAttention</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a>, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>; <code>Indexer</code> and <code>Transformer.forward</code> in <code>inference/model.py</code></li>
+<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S2.SS2">§2.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#A2.T10">Table 10</a>; <strong><a href="https://arxiv.org/abs/2405.05254">YOCO</a></strong>, <a href="https://arxiv.org/abs/2503.03588">PowerAttention</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a>, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>; <code>Indexer</code> and <code>Transformer.forward</code> in <code>inference/model.py</code></li>
 <li><strong>Draft:</strong> <a href="ch09.html">Chapter 9</a>, 15 December 2026</li>
 </ul>
 <h3 id="10-fewer-layers-that-store-csa2">10. Fewer layers that store: CSA2</h3>
-<p><em>About 22 pages. Builds on chapters <a href="#8-fewer-entries-compressed-sparse-attention">8</a> and <a href="#9-reading-with-half-the-network-the-causal-encoder-decoder">9</a>.</em></p>
+<p><em>About 12 pages. Builds on chapters <a href="#8-fewer-entries-compressed-sparse-attention">8</a> and <a href="#9-reading-with-half-the-network-the-causal-encoder-decoder">9</a>.</em></p>
 <p>Most layers don't need a store of their own. CSA2 gives each long-range layer one of three jobs: build a store and search it, search a store built earlier, or reuse an earlier search. The Hierarchical Sparse Indexer, added only in post-training, then narrows up to a million positions to 16,384 candidates, so that the last four searches no longer grow with the context. Also covers the designs that shared layers before V4.1, what sharing saves in the cache and in scoring, how training copes when shared layers sit on different machines, and why the saving in scoring needs a kernel that skips the rest of the context.</p>
 <ul>
 <li><strong>Main figure:</strong> all 40 layers, coloured by job.</li>
@@ -291,13 +291,13 @@
 <li><strong>Draft:</strong> <a href="ch10.html">Chapter 10</a>, 15 December 2026</li>
 </ul>
 <h3 id="11-fewer-bits-fp8-and-fp4">11. Fewer bits: FP8 and FP4</h3>
-<p><em>About 18 pages. Builds on chapter <a href="#10-fewer-layers-that-store-csa2">10</a>.</em></p>
+<p><em>About 13 pages. Builds on chapter <a href="#10-fewer-layers-that-store-csa2">10</a>.</em></p>
 <p>What 8-bit and 4-bit numbers can hold, and why groups of them share a scale. How DeepSeek trains in FP8, then gets the model used to FP4 by simulating the rounding during post-training. Which parts use which format, and why the short window stays in FP8. The last recalculation reaches 890 bytes. Also covers the MX and NVFP4 formats, what a fitted scale gains over a power of two, NVIDIA's pre-training in 4 bits, and how FlashMLA, DeepInfer, SGLang and vLLM handle the FP4 cache.</p>
 <ul>
 <li><strong>Main figure:</strong> the 356 bytes of one entry.</li>
 <li><strong>Reader's check:</strong> 890 bytes per token (<a href="sources.html#890-bytes-of-cache-per-token">working</a>). Also the largest value the cache format can hold, 448 × 6 = 2,688, when training stayed around 10. The windows of all 40 layers take 2,703,360 bytes, however long the session.</li>
 <li><strong>Not public:</strong> why weights share a scale in blocks of 32×32 (<code>weight_block_size</code>), where V4 used 128×128. Also how V4 and V4.1 were trained in FP8, which other 4-bit formats were tried, and what FP4 costs in quality.</li>
-<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">§2.4.4</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">§3.1.3</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S1">§1</a>, <a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS1">§5.2.1</a>; <strong><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a></strong> §3.3, <a href="https://arxiv.org/abs/2209.05433">FP8 formats</a>, <strong><a href="https://arxiv.org/abs/2310.10537">microscaling formats</a></strong>, <a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">NVFP4</a>, <a href="https://arxiv.org/abs/1712.05877">quantisation-aware training</a>, <a href="https://arxiv.org/abs/2512.20856">Nemotron 3</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a>, <a href="https://github.com/deepseek-ai/FlashMLA">FlashMLA</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a>, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>; <code>linear</code> and <code>Attention</code> in <code>inference/model.py</code>, <code>fp4_quant_kernel</code> in <code>inference/kernel.py</code></li>
+<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S1">§1</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS4">§2.4.4</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">§3.1.3</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S1">§1</a>, <a href="https://arxiv.org/html/2606.19348v1#S5.SS2.SSS1">§5.2.1</a>; <strong><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a></strong> §3.3, <a href="https://arxiv.org/abs/2209.05433">FP8 formats</a>, <strong><a href="https://arxiv.org/abs/2310.10537">microscaling formats</a></strong>, <a href="https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/">NVFP4</a>, <a href="https://arxiv.org/abs/1712.05877">quantisation-aware training</a>, <a href="https://arxiv.org/abs/2512.20856">Nemotron 3</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a>, <a href="https://github.com/deepseek-ai/FlashMLA">FlashMLA</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a>, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>; <code>linear</code> and <code>Attention</code> in <code>inference/model.py</code>, <code>fp4_quant_kernel</code> in <code>inference/kernel.py</code></li>
 <li><strong>Draft:</strong> <a href="ch11.html">Chapter 11</a>, 15 December 2026</li>
 </ul>
 </section>
@@ -305,17 +305,17 @@
 <h2 id="part-iii-the-rest-of-the-network">Part III. The rest of the network</h2>
 <p>Everything in a layer besides attention, the image encoder, and then the whole model added up.</p>
 <h3 id="12-experts">12. Experts</h3>
-<p><em>About 18 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
+<p><em>About 13 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
 <p>A mixture-of-experts layer holds 384 small networks and runs 6 of them per token, plus one that always runs. Covers why many small experts work better than a few large ones, how a gate scores them, how a bias does most of the work of spreading the load, and what V4.1 changes: separate biases for text and images, and no more fixed routing in the first layers. Also covers why extreme values are clipped at 10, the gate's Sqrt(Softplus) scores and the factor of 1.5 on its weights, the line from Shazeer's gate through GShard and Switch, granularity, what the released biases show, DSpark's experts, and how DeepSeek's service spreads the experts over GPUs.</p>
 <ul>
 <li><strong>Main figure:</strong> one token choosing its six experts, with and without the bias.</li>
 <li><strong>Reader's check:</strong> one expert has 3 × 5,120 × 2,304 = 35,389,440 parameters. The experts take 545.0 billion of the backbone's 552 billion parameters, and a written token uses 9.9 billion of them. DSpark's 3 × 128 experts hold exactly as many parameters as one layer's 384.</li>
 <li><strong>Not public:</strong> why the routed experts' outputs are multiplied by 1.5 (<code>routed_scaling_factor</code>). Also why V4 changed the score function and V4.1 dropped hash routing, how the biases were updated in training, whether V4.1 needed Anticipatory Routing, and how the sizes of the experts were chosen.</li>
-<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S2.SS1.SSS1">§2.1.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S2.SS1">§2.1</a>, <a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS1">§4.2.1</a>, <a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2">§4.2.2</a>, <a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3">§4.2.3</a>; <strong><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a></strong> §2.1.2, §4.2, §4.5.2, §4.5.3, <strong><a href="https://arxiv.org/abs/2401.06066">DeepSeekMoE</a></strong>, <strong><a href="https://arxiv.org/abs/2408.15664">loss-free balancing</a></strong>, <a href="https://arxiv.org/abs/1701.06538">Shazeer et al.</a>, <a href="https://arxiv.org/abs/2006.16668">GShard</a>, <a href="https://arxiv.org/abs/2101.03961">Switch Transformers</a>, <a href="https://arxiv.org/abs/2402.07871">scaling laws for experts</a>, <a href="https://arxiv.org/abs/2106.04426">Hash Layers</a>, <a href="https://arxiv.org/abs/2508.10925">gpt-oss</a>, <a href="https://kexue.fm/archives/10757">Su on expert balancing</a> (to check), <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp">V3.2-Exp repository</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>; <code>Gate</code>, <code>Expert</code> and <code>MoE</code> in <code>inference/model.py</code></li>
+<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S2.SS1.SSS1">§2.1.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS1">§4.2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S2.SS1">§2.1</a>, <a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS1">§4.2.1</a>, <a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS2">§4.2.2</a>, <a href="https://arxiv.org/html/2606.19348v1#S4.SS2.SSS3">§4.2.3</a>; <strong><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a></strong> §2.1.2, §4.2, §4.5.2, §4.5.3, <strong><a href="https://arxiv.org/abs/2401.06066">DeepSeekMoE</a></strong>, <strong><a href="https://arxiv.org/abs/2408.15664">loss-free balancing</a></strong>, <a href="https://arxiv.org/abs/1701.06538">Shazeer et al.</a>, <a href="https://arxiv.org/abs/2006.16668">GShard</a>, <a href="https://arxiv.org/abs/2101.03961">Switch Transformers</a>, <a href="https://arxiv.org/abs/2402.07871">scaling laws for experts</a>, <a href="https://arxiv.org/abs/2106.04426">Hash Layers</a>, <a href="https://arxiv.org/abs/2508.10925">gpt-oss</a>, <a href="https://kexue.fm/archives/10757">Su on expert balancing</a> (to check), <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp">V3.2-Exp repository</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>; <code>Gate</code>, <code>Expert</code> and <code>MoE</code> in <code>inference/model.py</code></li>
 <li><strong>Draft:</strong> <a href="ch12.html">Chapter 12</a>, 16 December 2026</li>
 </ul>
 <h3 id="13-the-residual-stream-single-pass-mhc">13. The residual stream: Single-Pass mHC</h3>
-<p><em>About 16 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
+<p><em>About 12 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
 <p>Widens the stream between layers to four copies. Shows why the first version, Hyper-Connections, makes large models unstable to train, how mHC fixes that by making the mixing weights in every row and column add up to one, and how V4.1 halves the memory traffic by having each sublayer use the input weights that the sublayer before it worked out. Also covers the seesaw between normalising before and after the sum, how Sinkhorn-Knopp makes rows and columns add up to one, how the weights are worked out for each token, where the copies begin and end, what the released fixed values show, and what the copies cost in training.</p>
 <ul>
 <li><strong>Main figure:</strong> the order of reads and writes, before and after.</li>
@@ -325,17 +325,17 @@
 <li><strong>Draft:</strong> <a href="ch13.html">Chapter 13</a>, 17 December 2026</li>
 </ul>
 <h3 id="14-engram-facts-in-a-lookup-table">14. Engram: facts in a lookup table</h3>
-<p><em>About 14 pages. Builds on chapter <a href="#13-the-residual-stream-single-pass-mhc">13</a>.</em></p>
+<p><em>About 12 pages. Builds on chapter <a href="#13-the-residual-stream-single-pass-mhc">13</a>.</em></p>
 <p>A quarter of the model's parameters sit in two tables that it looks up instead of calculating. Explains how the last two, three or four tokens become row numbers, how a gate decides how much of the result to use, and what V4.1 changed from the published design. Addresses depend only on the input, so rows can be fetched from slower memory ahead of time. Also covers how tokens that differ only in case or accents are merged, why each run is looked up by 8 heads, each with a prime number of rows, where Engram sits, what the paper found, and how the tables are trained.</p>
 <ul>
 <li><strong>Main figure:</strong> from a run of tokens, to rows of a table, to the four copies of the residual stream.</li>
 <li><strong>Reader's check:</strong> (384,006,168 + 384,016,682) rows × 256 values = 196.6 billion parameters. Each token reads 2 × 24 rows of 256 bytes, plus 8 bytes of scales for each, 12,672 bytes in all. Engram's projections add about 3.2% to the work of the experts a token uses.</li>
 <li><strong>Not public:</strong> what Engram adds to V4.1, which the report doesn't measure, and why the tables have about 16 million rows a head and look up runs of 4. Also what dropping the convolution cost, why the gate takes a signed square root, how often runs share rows in practice and how many rows training ever changed.</li>
-<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S2.SS1">§2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS5">§2.5</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">§3.1.3</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>; <strong><a href="https://arxiv.org/abs/2601.07372">Engram</a></strong>, <a href="https://github.com/deepseek-ai/Engram">Engram code</a>, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a>, <strong><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM's V4.1 branch</a></strong>; <code>inference/engram.py</code>, and <code>ParallelEngramEmbedding</code>, <code>Engram</code> and <code>Transformer</code> in <code>inference/model.py</code></li>
+<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S2.SS1">§2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS2">§2.4.2</a>, <a href="https://arxiv.org/html/2609.19969v1#S2.SS5">§2.5</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS1.SSS3">§3.1.3</a>, <a href="https://arxiv.org/html/2609.19969v1#S4.SS2.SSS2">§4.2.2</a>; <strong><a href="https://arxiv.org/abs/2601.07372">Engram</a></strong>, <a href="https://github.com/deepseek-ai/Engram">Engram code</a>, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash">V4-Flash repository</a>, <strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a>, <strong><a href="https://github.com/NVIDIA/Megatron-LM/pull/7224">Megatron-LM's V4.1 branch</a></strong>; <code>inference/engram.py</code>, and <code>ParallelEngramEmbedding</code>, <code>Engram</code> and <code>Transformer</code> in <code>inference/model.py</code></li>
 <li><strong>Draft:</strong> <a href="ch14.html">Chapter 14</a>, 17 December 2026</li>
 </ul>
 <h3 id="15-images-deepseek-vit">15. Images: DeepSeek-ViT</h3>
-<p><em>About 18 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
+<p><em>About 13 pages. Builds on chapter <a href="#4-the-transformer">4</a>.</em></p>
 <p>How a picture becomes at most 1,024 positions in the prompt: image tokens, plus a marker after each row and at either end. Explains how the code sizes a picture and cuts it into patches of 14 × 14 pixels, how an encoder of 32 blocks with 2D RoPE reads them, and how a projector turns each 3 × 3 block of patches into one image token. Covers the encoder's own two training stages: first it learns to match images with their captions, then to feed a small language model that writes about them. Then how it joins the main network, where it stays frozen until the learning rate starts to fall, and what V4.1 changed from DeepSeek's first vision model in the V4 family.</p>
 <ul>
 <li><strong>Main figure:</strong> from pixels, to patches, to image tokens.</li>
@@ -345,7 +345,7 @@
 <li><strong>Draft:</strong> <a href="ch15.html">Chapter 15</a>, 17 December 2026</li>
 </ul>
 <h3 id="16-the-whole-model-counted">16. The whole model, counted</h3>
-<p><em>About 18 pages. Builds on chapters <a href="#11-fewer-bits-fp8-and-fp4">11</a>, <a href="#12-experts">12</a>, <a href="#13-the-residual-stream-single-pass-mhc">13</a>, <a href="#14-engram-facts-in-a-lookup-table">14</a> and <a href="#15-images-deepseek-vit">15</a>.</em></p>
+<p><em>About 14 pages. Builds on chapters <a href="#11-fewer-bits-fp8-and-fp4">11</a>, <a href="#12-experts">12</a>, <a href="#13-the-residual-stream-single-pass-mhc">13</a>, <a href="#14-engram-facts-in-a-lookup-table">14</a> and <a href="#15-images-deepseek-vit">15</a>.</em></p>
 <p>Puts chapters <a href="#7-smaller-entries-from-multi-query-attention-to-mla">7</a> to <a href="#15-images-deepseek-vit">15</a> together. Follows one token being read and one being written through every layer, reads <code>config.json</code> from top to bottom, and counts parameters and bytes until both totals match the released files. Then counts what a token costs: the parameters it uses, and the work of writing it as the context grows.</p>
 <ul>
 <li><strong>Main figure:</strong> the whole model, every part in place, with what each part holds.</li>
@@ -358,7 +358,7 @@
 <h2 id="part-iv-pre-training">Part IV. Pre-training</h2>
 <p>From raw text and images to a base model.</p>
 <h3 id="17-data">17. Data</h3>
-<p><em>About 20 pages. Builds on chapters <a href="#3-predicting-the-next-token">3</a> and <a href="#15-images-deepseek-vit">15</a>.</em></p>
+<p><em>About 16 pages. Builds on chapters <a href="#3-predicting-the-next-token">3</a> and <a href="#15-images-deepseek-vit">15</a>.</em></p>
 <p>V4.1 was trained on 45 trillion tokens, with seven from text alone for every one from data that mixes text and images. Walks through the pipeline: collect, filter, remove duplicates, score, mix and pack. Also covers the tokeniser, which V4 took over from V3 with a few new special tokens. DeepSeek describes its methods but not its sources, so each stage is shown on an open dataset and marked as comparable.</p>
 <ul>
 <li><strong>Main figure:</strong> the text and image pipelines, side by side.</li>
@@ -368,7 +368,7 @@
 <li><strong>Draft:</strong> <a href="ch17.html">Chapter 17</a>, 18 December 2026</li>
 </ul>
 <h3 id="18-optimisers">18. Optimisers</h3>
-<p><em>About 20 pages. Builds on chapters <a href="#2-networks-that-learn">2</a> and <a href="#14-engram-facts-in-a-lookup-table">14</a>.</em></p>
+<p><em>About 16 pages. Builds on chapters <a href="#2-networks-that-learn">2</a> and <a href="#14-engram-facts-in-a-lookup-table">14</a>.</em></p>
 <p>Three ways to update weights, each used where it fits: Muon for most weight matrices, AdamW for small parameters such as normalisation weights, and a Sinkhorn-balanced update for the largest tables. Explains Muon as reshaping an update so that it pushes equally in every direction, why V4.1 treats attention heads separately, and what it saves by dropping Adam for its largest tables.</p>
 <ul>
 <li><strong>Main figure:</strong> one update, before and after Muon reshapes it.</li>
@@ -378,7 +378,7 @@
 <li><strong>Draft:</strong> <a href="ch18.html">Chapter 18</a>, 19 December 2026</li>
 </ul>
 <h3 id="19-kernels">19. Kernels</h3>
-<p><em>About 16 pages. Builds on chapters <a href="#5-the-machine">5</a>, <a href="#11-fewer-bits-fp8-and-fp4">11</a> and <a href="#12-experts">12</a>.</em></p>
+<p><em>About 14 pages. Builds on chapters <a href="#5-the-machine">5</a>, <a href="#11-fewer-bits-fp8-and-fp4">11</a> and <a href="#12-experts">12</a>.</em></p>
 <p>A kernel is a small program that runs on the GPU. Shows why DeepSeek merges many steps into a few large kernels, how it writes them (in a language called TileLang), and why the same input must always give the same bits. Covers the ones the reports name: matrix multiplication, attention, top-k selection, experts and the residual stream.</p>
 <ul>
 <li><strong>Main figure:</strong> one expert layer on a timeline, with and without overlapping calculation and communication.</li>
@@ -387,7 +387,7 @@
 <li><strong>Draft:</strong> <a href="ch19.html">Chapter 19</a>, 19 December 2026</li>
 </ul>
 <h3 id="20-splitting-the-model-across-gpus">20. Splitting the model across GPUs</h3>
-<p><em>About 24 pages. Builds on chapters <a href="#6-training-on-many-machines">6</a>, <a href="#10-fewer-layers-that-store-csa2">10</a>, <a href="#14-engram-facts-in-a-lookup-table">14</a> and <a href="#18-optimisers">18</a>.</em></p>
+<p><em>About 17 pages. Builds on chapters <a href="#6-training-on-many-machines">6</a>, <a href="#10-fewer-layers-that-store-csa2">10</a>, <a href="#14-engram-facts-in-a-lookup-table">14</a> and <a href="#18-optimisers">18</a>.</em></p>
 <p>Why V4.1 is harder to split than an ordinary model, and what DeepSeek does about each problem. Muon needs whole matrices. mHC sends four streams between GPUs instead of one. Layers that share a cache can sit on different GPUs. The Engram tables have to be divided. The vision encoder has its own turn at the start and end of every training step.</p>
 <ul>
 <li><strong>Main figure:</strong> what has to cross each boundary between GPUs.</li>
@@ -397,8 +397,8 @@
 <li><strong>Draft:</strong> <a href="ch20.html">Chapter 20</a>, 20 December 2026</li>
 </ul>
 <h3 id="21-the-pre-training-run">21. The pre-training run</h3>
-<p><em>About 18 pages. Builds on chapters <a href="#17-data">17</a>, <a href="#18-optimisers">18</a> and <a href="#20-splitting-the-model-across-gpus">20</a>.</em></p>
-<p>The run from first step to last: trials at smaller sizes, a fixed batch of 100.6 million tokens, sequences of 64,000 tokens from the start and a million from 34 trillion tokens on, and the point where the vision encoder is unfrozen. What can go wrong, using the loss spikes DeepSeek met while training V4. How to judge a model before post-training.</p>
+<p><em>About 12 pages. Builds on chapters <a href="#17-data">17</a>, <a href="#18-optimisers">18</a> and <a href="#20-splitting-the-model-across-gpus">20</a>.</em></p>
+<p>The run from first step to last: trials at smaller sizes, a fixed batch of 100.6 million tokens, sequences of 65,536 tokens from the start and a million from 34 trillion tokens on, and the point where the vision encoder is unfrozen. What can go wrong, using the loss spikes DeepSeek met while training V4. How to judge a model before post-training.</p>
 <ul>
 <li><strong>Main figure:</strong> the whole run on one timeline.</li>
 <li><strong>Reader's check:</strong> 45 trillion ÷ 100.6 million ≈ 447,000 steps. The total comes to 4.3 × 10²⁴ operations, which matches Epoch AI's estimate.</li>
@@ -411,7 +411,7 @@
 <h2 id="part-v-post-training">Part V. Post-training</h2>
 <p>From a base model to one that answers questions, reasons and uses tools.</p>
 <h3 id="22-what-the-model-reads-and-writes">22. What the model reads and writes</h3>
-<p><em>About 12 pages. Builds on chapter <a href="#3-predicting-the-next-token">3</a>.</em></p>
+<p><em>About 11 pages. Builds on chapter <a href="#3-predicting-the-next-token">3</a>.</em></p>
 <p>A chat is turned into one long run of tokens before the model sees it. Covers the special tokens, roles, thinking blocks, tool calls, images, and the line that sets how hard the model should think. Also why text from a user can look like a special token, and how 1214 deals with it. It opens this part because every later stage trains on this format.</p>
 <ul>
 <li><strong>Main figure:</strong> one conversation, as the user sees it and as the model sees it.</li>
@@ -421,7 +421,7 @@
 <li><strong>Draft:</strong> <a href="ch22.html">Chapter 22</a>, 21 December 2026</li>
 </ul>
 <h3 id="23-learning-from-rewards">23. Learning from rewards</h3>
-<p><em>Foundation, about 22 pages. Builds on chapters <a href="#3-predicting-the-next-token">3</a> and <a href="#4-the-transformer">4</a>.</em></p>
+<p><em>Foundation, about 10 pages. Builds on chapters <a href="#3-predicting-the-next-token">3</a> and <a href="#4-the-transformer">4</a>.</em></p>
 <p>How a model that continues text becomes one that answers questions. Starts with fine-tuning on examples, then moves to rewards: why a score is enough to learn from, and how GRPO simplifies the older PPO by comparing a group of answers to the same question. Ends with DeepSeek-R1, and with learning from a teacher model (distillation).</p>
 <ul>
 <li><strong>Main figure:</strong> one round of GRPO.</li>
@@ -430,7 +430,7 @@
 <li><strong>Draft:</strong> <a href="ch23.html">Chapter 23</a>, 21 December 2026</li>
 </ul>
 <h3 id="24-post-training-v41">24. Post-training V4.1</h3>
-<p><em>About 20 pages. Builds on chapters <a href="#11-fewer-bits-fp8-and-fp4">11</a>, <a href="#22-what-the-model-reads-and-writes">22</a> and <a href="#23-learning-from-rewards">23</a>.</em></p>
+<p><em>About 11 pages. Builds on chapters <a href="#11-fewer-bits-fp8-and-fp4">11</a>, <a href="#22-what-the-model-reads-and-writes">22</a> and <a href="#23-learning-from-rewards">23</a>.</em></p>
 <p>DeepSeek says it adds no new algorithm here. The recipe is fine-tuning, then reinforcement learning, then distillation that merges more than 40 teacher models into one student. Covers each stage, who judges the answers, how one number from 1 to 100 teaches the model to think less or more, and what else is trained in this phase.</p>
 <ul>
 <li><strong>Main figure:</strong> many teachers, one student.</li>
@@ -440,7 +440,7 @@
 <li><strong>Draft:</strong> <a href="ch24.html">Chapter 24</a>, 21 December 2026</li>
 </ul>
 <h3 id="25-training-agents-at-scale">25. Training agents at scale</h3>
-<p><em>About 20 pages. Builds on chapters <a href="#20-splitting-the-model-across-gpus">20</a> and <a href="#24-post-training-v41">24</a>.</em></p>
+<p><em>About 9 pages. Builds on chapters <a href="#20-splitting-the-model-across-gpus">20</a> and <a href="#24-post-training-v41">24</a>.</em></p>
 <p>How a model learns from long tasks that use tools. Covers where the tasks come from, in outline; the isolated environments they run in (DSec); and asynchronous training, which keeps GPUs busy while slow tasks finish. Also the two side effects DeepSeek reports, and how it limits them: short answers come back first, and some answers were written by an older version of the model.</p>
 <ul>
 <li><strong>Main figure:</strong> two timelines, one that waits for the slowest task and one that doesn't.</li>
@@ -454,33 +454,33 @@
 <h2 id="part-vi-serving">Part VI. Serving</h2>
 <p>How the model runs once it's trained, and why that shaped its design.</p>
 <h3 id="26-running-the-model">26. Running the model</h3>
-<p><em>About 20 pages. Builds on chapters <a href="#5-the-machine">5</a> and <a href="#10-fewer-layers-that-store-csa2">10</a>.</em></p>
+<p><em>About 10 pages. Builds on chapters <a href="#5-the-machine">5</a> and <a href="#10-fewer-layers-that-store-csa2">10</a>.</em></p>
 <p>From weights to a working service. Opens with the basics: one step for many answers, and a cache in pages. Then shows why reading gets in the way of writing, and how V4.1's service gives images, prompts and answers to separate groups of machines. Also covers how the load is spread over the experts, why nothing waits for the CPU, and what happens when a machine fails.</p>
 <ul>
 <li><strong>Main figure:</strong> one request's path through the service.</li>
 <li><strong>Reader's check:</strong> the long-range cache of a million-token session. 890 bytes × 1,048,576 = 933 MB, where DeepSeek-V1's layout would need 408 GB. Also how long each takes to hand over from one group of machines to the next.</li>
 <li><strong>Not public:</strong> the parts that DeepInfer, the released framework, leaves out: the cache store, the dispatchers, and the split into separate groups.</li>
-<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S3.SS2">§3.2</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS1">§3.5.1</a>; <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> (<code>config.json</code>), <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <a href="https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">V3/R1 inference overview</a>, <a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM and DeepInfer compared</a>, <a href="https://arxiv.org/abs/2309.06180">PagedAttention</a>, <a href="https://arxiv.org/abs/2401.09670">DistServe</a></li>
+<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S3.SS2">§3.2</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS1">§3.5.1</a>; <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> (<code>config.json</code>), <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer">DeepInfer</a></strong>, <a href="https://github.com/deepseek-ai/open-infra-index/blob/3122a25220273cb0806f591e52c4171bd869d8ad/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">V3/R1 inference overview</a>, <a href="https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep">vLLM and DeepInfer compared</a>, <a href="https://arxiv.org/abs/2309.06180">PagedAttention</a>, <a href="https://arxiv.org/abs/2401.09670">DistServe</a></li>
 <li><strong>Draft:</strong> <a href="ch26.html">Chapter 26</a>, 21 December 2026</li>
 </ul>
 <h3 id="27-keeping-the-cache-for-days">27. Keeping the cache for days</h3>
-<p><em>About 16 pages. Builds on chapters <a href="#9-reading-with-half-the-network-the-causal-encoder-decoder">9</a> and <a href="#26-running-the-model">26</a>.</em></p>
+<p><em>About 9 pages. Builds on chapters <a href="#9-reading-with-half-the-network-the-causal-encoder-decoder">9</a> and <a href="#26-running-the-model">26</a>.</em></p>
 <p>Agents come back to the same long prompt many times, so a stored cache saves most of the work. Covers what V4 stored, and why its short windows took up nearly half the space. Then V4.1's answer: keep the windows for minutes instead of days and, when they're gone, replay the last 128 tokens and accept a small error (SWA Bounded Replay). Post-training imitates part of this replay, so the model learns to cope with it.</p>
 <ul>
 <li><strong>Main figure:</strong> what is kept in GPU memory, host memory and SSD, and for how long.</li>
 <li><strong>Reader's check:</strong> a session of 64,000 tokens in 100 turns. Its entries take 57 MB, and its windows would take 280 MB. After a long pause, the replay reads 384 tokens instead of 2,816.</li>
-<li><strong>Not public:</strong> DeepSeek's own measurements of that error, which it calls negligible. Outside tests agree: LMSYS counted 453 correct answers out of 480 with replay on and with it off, and vLLM saw no meaningful difference.</li>
-<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">§3.2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS2">§3.5.2</a>; <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> (<code>config.json</code>), <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://github.com/deepseek-ai/3FS">3FS</a>, <a href="https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">V3/R1 inference overview</a>, <a href="https://arxiv.org/abs/2602.21548">DualPath</a>, <a href="https://arxiv.org/abs/2407.00079">Mooncake</a>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a></li>
+<li><strong>Not public:</strong> DeepSeek's own measurements of that error, which it calls negligible. Outside tests agree: vLLM saw no meaningful difference, and LMSYS counted 453 correct answers out of 480 with a replay on and with it off. It doesn't say which of its two replays it was.</li>
+<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">§3.2.1</a>, <a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">§3.2.2</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S3.SS5.SSS2">§3.5.2</a>; <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> (<code>config.json</code>), <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://github.com/deepseek-ai/3FS">3FS</a>, <a href="https://github.com/deepseek-ai/open-infra-index/blob/3122a25220273cb0806f591e52c4171bd869d8ad/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">V3/R1 inference overview</a>, <a href="https://arxiv.org/abs/2602.21548">DualPath</a>, <a href="https://arxiv.org/abs/2407.00079">Mooncake</a>, <a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS's V4.1 post</a>, <a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM's V4.1 post</a></li>
 <li><strong>Draft:</strong> <a href="ch27.html">Chapter 27</a>, 21 December 2026</li>
 </ul>
 <h3 id="28-dspark-drafting-ahead">28. DSpark: drafting ahead</h3>
-<p><em>About 16 pages. Builds on chapters <a href="#12-experts">12</a> and <a href="#26-running-the-model">26</a>.</em></p>
+<p><em>About 10 pages. Builds on chapters <a href="#12-experts">12</a> and <a href="#26-running-the-model">26</a>.</em></p>
 <p>A small drafter suggests five tokens at a time, and the main model checks them in one pass. Explains the basic method, the simpler version that V3 and V4 used, DSpark's drafter and its confidence score, and the scheduler that decides how many drafts to check when the service is busy. Also how it's trained: after pre-training, and without ever changing the main network.</p>
 <ul>
 <li><strong>Main figure:</strong> one round: draft, score, check, accept.</li>
 <li><strong>Reader's check:</strong> if each drafted token is right 80% of the time, one pass yields about 3.7 tokens instead of 1.</li>
 <li><strong>Not public:</strong> why the drafter's layers have 128 experts with 3 active, and how many drafts pass in daily use.</li>
-<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">§2.4.3</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S2.SS1">§2.1</a>; <strong><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a></strong> §5.4.3, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> (<code>DSparkBlock</code> in <code>inference/model.py</code>), <strong><a href="https://arxiv.org/abs/2607.05147">DSpark</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://arxiv.org/abs/2211.17192">speculative decoding</a>, <a href="https://arxiv.org/abs/2302.01318">speculative sampling</a>, <a href="https://arxiv.org/abs/2404.19737">multi-token prediction</a>, <a href="https://arxiv.org/abs/2602.06036">DFlash</a>, <a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a></li>
+<li><strong>Sources:</strong> <strong>V4.1</strong> <a href="https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3">§2.4.3</a>; <strong>V4</strong> <a href="https://arxiv.org/html/2606.19348v1#S2.SS1">§2.1</a>; <strong><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a></strong> §5.4.3, <strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">1214 repository</a></strong> (<code>DSparkBlock</code> in <code>inference/model.py</code>), <strong><a href="https://arxiv.org/abs/2607.05147">DSpark</a></strong>, <strong><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">deployment Q&amp;A</a></strong>, <a href="https://arxiv.org/abs/2211.17192">speculative decoding</a>, <a href="https://arxiv.org/abs/2302.01318">speculative sampling</a>, <a href="https://arxiv.org/abs/2404.19737">multi-token prediction</a>, <a href="https://arxiv.org/abs/2602.06036">DFlash</a>, <a href="https://github.com/deepseek-ai/DeepSpec">DeepSpec</a>, <a href="https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dspark-speculative-decoding">NVIDIA's drafter recipe</a></li>
 <li><strong>Draft:</strong> <a href="ch28.html">Chapter 28</a>, 21 December 2026</li>
 </ul>
 </section>
@@ -488,7 +488,7 @@
 <h2 id="part-vii-the-1214-release">Part VII. The 1214 release</h2>
 <p>What the December release adds, and how to put the whole project together.</p>
 <h3 id="29-measuring-the-model">29. Measuring the model</h3>
-<p><em>About 14 pages. Builds on chapter <a href="#24-post-training-v41">24</a>.</em></p>
+<p><em>About 10 pages. Builds on chapter <a href="#24-post-training-v41">24</a>.</em></p>
 <p>What benchmark scores show and what they don't, starting with how much of a score is luck. Reads DeepSeek's results closely: one model scores differently at different effort levels, inside different agent software, and even across versions of the same software. Also the limits the report admits: sparse search and replay could fail in cases nobody has tested, and a gap remains on the hardest tasks.</p>
 <ul>
 <li><strong>Main figure:</strong> score and answer length, plotted against effort.</li>
@@ -508,7 +508,7 @@
 <li><strong>Draft:</strong> <a href="ch30.html">Chapter 30</a>, 22 December 2026</li>
 </ul>
 <h3 id="31-the-build-plan">31. The build plan</h3>
-<p><em>About 16 pages. Builds on chapters <a href="#16-the-whole-model-counted">16</a>, <a href="#20-splitting-the-model-across-gpus">20</a>, <a href="#21-the-pre-training-run">21</a>, <a href="#24-post-training-v41">24</a> and <a href="#30-what-changed-in-1214">30</a>.</em></p>
+<p><em>About 13 pages. Builds on chapters <a href="#16-the-whole-model-counted">16</a>, <a href="#20-splitting-the-model-across-gpus">20</a>, <a href="#21-the-pre-training-run">21</a>, <a href="#24-post-training-v41">24</a> and <a href="#30-what-changed-in-1214">30</a>.</em></p>
 <p>Gathers the blueprint pages into one plan and puts the work in order. Six stages each end at a hold point, a test that must pass before the next stage begins, and other work runs beside them. Sorts the evidence by how firm it is, and lists the eight choices the public record leaves open, each with the cheapest test that could decide it. Closes with a smaller version at a thousandth of the size: what it can test, and what only the full size shows.</p>
 <ul>
 <li><strong>Main figure:</strong> six stages and their hold points, with the work that runs beside them.</li>
@@ -636,7 +636,7 @@
 </section>
 <section class="chapter-sec sec-other" aria-labelledby="coverage">
 <h2 id="coverage">Coverage</h2>
-<p>A script checked that every technical section of the V4 and V4.1 reports, every setting in 1214's <code>config.json</code>, and every <a href="sources.html#known-gaps">known gap</a> belongs to at least one chapter. Of the 179 sources in the catalogue, 173 stand in the source table of a chapter or an appendix. The other six are background reading: the <a href="https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf">OCP specification</a>, <a href="https://sebastianraschka.com/llm-architecture-gallery/models/deepseek-v4-1-flash/">Raschka's architecture gallery</a>, <a href="https://api-docs.deepseek.com/news/news260910/">DeepSeek's September announcement</a>, and three articles in Chinese: <a href="https://zhuanlan.zhihu.com/p/2095560295930508953">DeepSeek's Zhihu post</a> (to check), <a href="https://zhuanlan.zhihu.com/p/2081390789737957346">a critical reading of the report</a> (to check) and <a href="https://zhuanlan.zhihu.com/p/2081473793592128921">a section-by-section explanation</a> (to check).</p>
+<p>A script checked that every technical section of the V4 and V4.1 reports, every setting in 1214's <code>config.json</code>, and every <a href="sources.html#known-gaps">known gap</a> belongs to at least one chapter. Of the 180 sources in the catalogue, 174 stand in the source table of a chapter or an appendix. The other six are background reading: the <a href="https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf">OCP specification</a>, <a href="https://sebastianraschka.com/llm-architecture-gallery/models/deepseek-v4-1-flash/">Raschka's architecture gallery</a>, <a href="https://api-docs.deepseek.com/news/news260910/">DeepSeek's September announcement</a>, and three articles in Chinese: <a href="https://zhuanlan.zhihu.com/p/2095560295930508953">DeepSeek's Zhihu post</a> (to check), <a href="https://zhuanlan.zhihu.com/p/2081390789737957346">a critical reading of the report</a> (to check) and <a href="https://zhuanlan.zhihu.com/p/2081473793592128921">a section-by-section explanation</a> (to check).</p>
 <h3 id="the-v41-report-section-by-section">The V4.1 report, section by section</h3>
 <div class="table-wrap"><table>
 <thead>
@@ -851,7 +851,7 @@
   <span class="pager-next pager-empty"></span>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

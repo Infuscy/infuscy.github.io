@@ -55,7 +55,7 @@ V4.1 gives each kind the place that suits it ([V4.1 report, §3.2.1](https://arx
 
 ![Figure 27.2. A diagram with three grey rows, for GPU memory, ordinary memory and SSDs, and two columns, for the long-range entries in blue and the windows in orange. The example is a session of 100,000 tokens. In GPU memory are 89 MB of long-range entries and the windows of all 40 layers, 2.8 MB, but only while the answer is written. In ordinary memory, where every machine gives 10%, are the windows of the first 20 layers, 1.4 MB for each place, for minutes. On SSDs, about 100 PiB in 3FS, are the 89 MB of long-range entries in pages of 128 tokens, 3 days for agents and 7 days for chats. Arrows marked save and load join the GPU memory with the SSDs for the entries, and with ordinary memory for the windows.](figures/27-2-three-places.svg)
 
-*Figure 27.2. What is kept where, and for how long.*
+*Figure 27.2. What is kept where, and for how long. The windows are counted at 134 tokens each, which leaves room for drafts. At 128 tokens, all 40 take 2.7 MB.*
 
 **The long-range entries stay on SSDs**, for at least 72 hours. They're now a quarter of V4's size, 890 bytes per token.
 
@@ -83,7 +83,7 @@ So a missing window is no longer a disaster, only a small delay. That's what all
 
 The rebuilt windows are not quite the original ones. The first tokens of the stretch miss neighbours that they had before. The new tokens are then read with these windows, and their own entries come out slightly different too. Those entries are stored, and used for days.
 
-So the same conversation can lead to slightly different numbers, depending on where a pause fell. The report says so openly ([V4.1 report, §3.2.2](https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2)). It adds that the replay "barely compromises response quality". It gives no measurements, but others have made some. In LMSYS's test on a maths contest, V4.1-Flash got 453 of 480 answers right with the replay and without it ([LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41)). vLLM's team found no meaningful difference on two other tests ([vLLM](https://vllm.ai/blog/2026-10-07-deepseek-v41-flash)).
+So the same conversation can lead to slightly different numbers, depending on where a pause fell. The report says so openly ([V4.1 report, §3.2.2](https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2)). It adds that the replay "barely compromises response quality". It gives no measurements, but others have made some. vLLM uses this replay and the one for the upper half, and found no meaningful difference on tests such as GSM8K and GPQA ([vLLM](https://vllm.ai/blog/2026-10-07-deepseek-v41-flash)). In LMSYS's test on a maths contest, V4.1-Flash got 453 of 480 answers right with a replay and without it ([LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41)). LMSYS doesn't say which of the two it was.
 
 ### The store on SSDs
 
@@ -130,6 +130,7 @@ These are in the model's [own settings](https://huggingface.co/deepseek-ai/DeepS
 | Protection against failures | 10 parts and 2 extra ones | Q&A, Cluster & storage |
 | A storage machine | 20 SSDs of 30.73 TB, reading at 40 GB/s or more and writing at 5 GB/s or more | Q&A, Cluster & storage |
 | Space for each GPU | About 14.4 TB | Q&A, Cluster & storage |
+| Recommended space in all | Enough for 24 hours of data, less than DeepSeek itself keeps | Q&A, Cluster & storage |
 
 *Q&A* stands for the [deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1), followed by the heading to look under.
 
@@ -216,9 +217,9 @@ Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../s
 | [DeepSeek-V4.1 report](https://arxiv.org/abs/2609.19969), §3.2.1, §3.2.2 | What is kept where, and bounded replay | `deepseek2026v41` |
 | [DeepSeek-V4 report](https://arxiv.org/abs/2606.19348), §3.5.2 | What V4 stored | `deepseek2026v4` |
 | [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | The settings | `deepseek2026v41flash1214` |
-| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) | The store, its sizes and lifetimes, and the rules for a hit | `deepseek2026deployqa` |
+| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md) | The store, its sizes and lifetimes, and the rules for a hit | `deepseek2026deployqa` |
 | [Fire-Flyer File System (3FS)](https://github.com/deepseek-ai/3FS) | The file system behind the store | `deepseek2025threefs` |
-| [Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview](https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md) | The share of tokens found for V3 and R1 | `deepseek2025infra` |
+| [Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview](https://github.com/deepseek-ai/open-infra-index/blob/3122a25220273cb0806f591e52c4171bd869d8ad/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md) | The share of tokens found for V3 and R1 | `deepseek2025infra` |
 | [DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference](https://arxiv.org/abs/2602.21548), §1, §2.2 | How much agents read again, and loading over two paths | `wu2026dualpath` |
 | [Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](https://arxiv.org/abs/2407.00079), §3 | Naming pages by what came before them | `qin2024mooncake` |
 | [SGLang and Miles Add Day-0 Support for DeepSeek-V4.1](https://www.lmsys.org/blog/2026-09-10-deepseek-v41) | A test of the replay, and SGLang's settings | `lmsys2026v41` |

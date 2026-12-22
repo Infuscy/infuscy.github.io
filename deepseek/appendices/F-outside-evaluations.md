@@ -13,7 +13,7 @@ Six testers outside DeepSeek have measured both 1214 and the version before it, 
 | [LiveBench 2.0](https://livebench.ai/) | Seven kinds of tasks | 1 | Not given | Not given |
 | ARC Prize ([1017](https://arcprize.org/results/deepseek-v4-1-flash-1017), [1214](https://arcprize.org/results/deepseek-v4-1-flash-1214)) | Puzzles and small games with coloured squares | Not given | A standard one, or DeepSeek's adapter | Not given |
 | MathArena ([1017](https://matharena.ai/models/deepseek_deepseek_v41_flash_1017_dsh), [1214](https://matharena.ai/models/deepseek_deepseek_v41_flash_1214_claude_cloudflare)) | Maths from new research papers | 1 or 2 (calculated) | DeepSeek Harness for 1017, Claude Code for 1214 | About two standard errors (calculated) |
-| [Bug Hunt Bench](https://github.com/phuryn/bug-hunt-bench) | 105 bugs, planted in two programs | 3 to 7 | DeepSeek Harness, a newer build for 1214 | Not given, but every run is listed |
+| [Bug Hunt Bench](https://github.com/phuryn/bug-hunt-bench) | 105 bugs, planted in two programs | 3 to 7 | DeepSeek Harness, for 1017 on a Windows laptop, for 1214 in a newer build on Linux ([notes](https://github.com/phuryn/bug-hunt-bench/blob/24a4f04a6e08d4220d90500e23fb2738ad7870dd/results/run-notes.md)) | Not given, but every run is listed |
 
 ## Every test that both versions took
 
@@ -59,7 +59,7 @@ Some testers sum up their tests in one number. Artificial Analysis's index went 
 
 ## What the list shows
 
-1214 is ahead in 24 of the 31 tests, and 1017 in 7. If the two were equally good, each test would be like a toss of a coin. So uneven a result would then come up about once in 600 times (calculated). The real chance is somewhat larger, because some of the tests resemble each other, and Terminal-Bench 4.1 is there twice.
+1214 is ahead in 24 of the 31 tests, and 1017 in 7. If the two were equally good, each test would be like a toss of a coin. A result as uneven as this, in either direction, would then come up about once in 300 times (calculated). The real chance is somewhat larger, because some of the tests resemble each other, and Terminal-Bench 4.1 is there twice.
 
 A single gap says less. Six of them are larger than two standard errors, as far as these are given or can be worked out:
 
@@ -108,6 +108,8 @@ Three testers give the time and the cost, here at maximum effort:
 | Artificial Analysis | One task of the index | 11.8 | 16.4 | $0.69 | $0.97 |
 | Vals AI | One task, average of the seven tests (calculated) | 26.2 | 16.3 | $0.52 | $0.44 |
 | Bug Hunt Bench | One run | 62.1 | 48.7 | $1.84 | $3.25 |
+
+Two of these times need care. Artificial Analysis doesn't time its tests. It divides the length of the answers by the speed of the service, which it measures anew every six hours. The table has its values of 21 December 2026. Bug Hunt Bench ran 1017 on a laptop that some of the runs had to share, and 1214 on cloud machines of its own ([notes](https://github.com/phuryn/bug-hunt-bench/blob/24a4f04a6e08d4220d90500e23fb2738ad7870dd/results/run-notes.md)).
 
 So 1214 isn't simply faster or cheaper. It depends on the work. ARC Prize gives costs as well, but it counted 1214 at a lower price per token than 1017, so the two can't be compared directly.
 

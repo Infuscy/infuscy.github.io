@@ -90,7 +90,7 @@ surprise in bits = −log₂(probability it gave to the token that came)
 
 A probability of 1/2 is a surprise of 1 bit, 1/4 is 2 bits and 1/8 is 3 bits. Every halving adds one. So `␣Alice` was a surprise of 2 bits here. If the model had been certain, and right, it would have been 0. A model that knows nothing and gives all 129,280 tokens the same chance is surprised by 17 bits every time (calculated).
 
-The loss is the average surprise over all tokens. It's also called **cross-entropy**. Its slopes are simple. For the logit of the token that came, the slope is its probability − 1. For every other token, it's just the probability. So a step of training raises the logit of the right token, the more so the less likely it seemed. It lowers all others, the likeliest most.
+The loss is the average surprise over all tokens. It's also called **cross-entropy**. Training takes the natural logarithm instead of log₂. That makes every surprise 0.69 times as large, and changes nothing else. The slopes are then simple. For the logit of the token that came, the slope is its probability − 1. For every other token, it's just the probability. So a step of training raises the logit of the right token, the more so the less likely it seemed. It lowers all others, the likeliest most.
 
 There's one problem with an average per token. A model with longer tokens makes fewer guesses, but harder ones, so two models with different vocabularies can't be compared. The remedy is to add up all surprises, and divide by the length of the text in bytes. The result is **bits per byte**.
 

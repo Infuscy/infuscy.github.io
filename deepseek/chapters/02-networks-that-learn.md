@@ -52,7 +52,7 @@ The bend looks like a detail, but without it more layers would be pointless. Lea
 
 With the bend, a network can follow curves. Take a network with a single input. Each of its units gives a flat line up to some point, and a slanted one after it. The answer adds up many such lines, each bent in another place, and that makes a shape with many corners. With enough units, it can come as close to any curve as needed. *Understanding Deep Learning* shows this in pictures, in its chapter 3 ([book](https://udlbook.github.io/udlbook/)).
 
-To put the corners where they're needed, a unit also needs a fixed number that it adds to its sum, the **bias**. The language layers of V4.1 do without one. They also use a smoother bend, which [chapter 4](04-the-transformer.md) introduces.
+To put the corners where they're needed, a unit also needs a fixed number that it adds to its sum, the **bias**. The networks of this kind in V4.1's language layers do without one. They also use a smoother bend, which [chapter 4](04-the-transformer.md) introduces.
 
 ### How wrong was it?
 

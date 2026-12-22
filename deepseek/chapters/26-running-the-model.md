@@ -17,7 +17,7 @@ Someone sends a program of 100,000 tokens and asks why it crashes. For a moment 
 
 A service wants a short wait and fast writing. It also wants a low price, and the price falls with every further answer that a GPU works on. But every further answer also slows the others down a little.
 
-One more thing makes it hard. The files don't fit on a single GPU. A B200, a common one, has 192 GB of memory. So even a single answer needs several GPUs that work together.
+One more thing makes it hard. The files don't fit on a single GPU. A B200, a common one, has 180 GB of memory. So even a single answer needs several GPUs that work together.
 
 ## How it works
 
@@ -255,9 +255,9 @@ Keys refer to [the catalogue](../sources/catalogue.md) and [references.bib](../s
 | [DeepSeek-V4.1 report](https://arxiv.org/abs/2609.19969), §3.2 | The three groups, and the number of kernels | `deepseek2026v41` |
 | [DeepSeek-V4 report](https://arxiv.org/abs/2606.19348), §3.5.1 | How V4's service kept two kinds of cache | `deepseek2026v4` |
 | [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | The settings | `deepseek2026v41flash1214` |
-| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) | Groups, balancing, scheduling and all other values of the service | `deepseek2026deployqa` |
+| [DeepSeek V4.1 Flash Inference Deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md) | Groups, balancing, scheduling and all other values of the service | `deepseek2026deployqa` |
 | [DeepInfer: High-performance, large-scale inference framework for DeepSeek models](https://github.com/deepseek-ai/DeepInfer) | Its settings | `deepseek2026deepinfer` |
-| [Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview](https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md) | The service for V3 and R1 | `deepseek2025infra` |
+| [Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview](https://github.com/deepseek-ai/open-infra-index/blob/3122a25220273cb0806f591e52c4171bd869d8ad/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md) | The service for V3 and R1 | `deepseek2025infra` |
 | [Serving DeepSeek-V4.1-Flash at Scale: vLLM Matches DeepInfer and Scales to GB300 NVL72](https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep) | Measured speeds, and what limits a large group | `vllm2026pd` |
 | [Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180), §1, §2.3 | Batches and pages | `kwon2023paged` |
 | [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](https://arxiv.org/abs/2401.09670), §2.3 | Why reading and writing are separated | `zhong2024distserve` |

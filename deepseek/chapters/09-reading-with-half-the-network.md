@@ -84,7 +84,7 @@ Three things limit the damage.
 
 **The model is trained for it.** The same replay is simulated during post-training, so the model learns to work with the cut windows ([§3.2.2](https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2)).
 
-DeepSeek publishes no measurements of the error. Two outside teams have measured it. The SGLang team ran AIME 2026 on four GB300 GPUs with the replay off and on, and got 453 of 480 answers right both times ([LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41)). The vLLM team saw no meaningful difference on GSM8K and GPQA, with gaps within about 1.5 standard errors ([vLLM](https://vllm.ai/blog/2026-10-07-deepseek-v41-flash)).
+DeepSeek publishes no measurements of the error. Two outside teams have measured it. The SGLang team ran AIME 2026 on four GB300 GPUs with the replay off and on, and got 453 of 480 answers right both times ([LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41)). Its post doesn't say whether this was the decoder's replay, the encoder's ([chapter 27](27-keeping-the-cache-for-days.md#when-the-windows-are-gone)) or both. The vLLM team saw no meaningful difference on GSM8K and GPQA, with gaps within about 1.5 standard errors ([vLLM](https://vllm.ai/blog/2026-10-07-deepseek-v41-flash)).
 
 ### Where the replay fits
 

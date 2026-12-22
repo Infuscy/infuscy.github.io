@@ -117,7 +117,7 @@ result = sum of weight × value
 </tbody>
 </table></div>
 <p>Two thirds of what <code>ouse</code> collects come from <code>␣dorm</code>. After this step, its vector doesn't just stand for four letters. It can stand for the whole animal, and the next layer works with that. Nobody writes these queries and keys by hand. The three matrices are weights, and training sets them like all others.</p>
-<p>Why the division? A dot product adds up as many products as a key has numbers. In V4.1 that's 512, so the scores would lie far apart, and softmax would give almost everything to the highest one. For random queries and 128 random keys, the highest score gets 99.6% of the weight without the division, and 6% with it (simulated). When one token has everything, small changes no longer make a difference, and training gets no slopes to work with (<a href="https://arxiv.org/html/1706.03762v7#S3.SS2.SSS1">§3.2.1</a>).</p>
+<p>Why the division? A dot product adds up as many products as a key has numbers. In V4.1 that's 512, so the scores would lie far apart, and softmax would give almost everything to the highest one. For random queries and 128 random keys, the highest score typically gets 99.6% of the weight without the division, and 6% with it (medians of a simulation). When one token has everything, small changes no longer make a difference, and training gets no slopes to work with (<a href="https://arxiv.org/html/1706.03762v7#S3.SS2.SSS1">§3.2.1</a>).</p>
 <h3 id="no-looking-ahead">No looking ahead</h3>
 <p>A token may look at itself and at the tokens before it, but not at those after it. The reason is training. There, all tokens of a text go through the network at once, and each one has to guess the next. If it could see the next one, it would only learn to copy. So the scores of all later tokens are set to minus infinity, and softmax gives them a weight of 0. This is the <strong>causal mask</strong>.</p>
 <p>The first Transformer had both kinds of attention. Its <strong>encoder</strong> read the sentence that was to be translated, and every token saw every other. Its <strong>decoder</strong> wrote the translation, and looked back only (<a href="https://arxiv.org/html/1706.03762v7#S3.SS2.SSS3">§3.2.3</a>). A language model needs only the second kind. V4.1's report also calls the two halves of its network encoder and decoder, but in V4.1 both look back only (<a href="ch09.html">chapter 9</a>).</p>
@@ -149,13 +149,13 @@ result = sum of weight × value
 SiLU(z) = z / (1 + e^(−z))
 
 x        the token's vector
-A, B     two matrices that widen it
-C        a matrix that brings it back
+A, B     two matrices that change its length
+C        a matrix that changes it back
 ⊙        multiplies two vectors number by number
 </code></pre>
 <p>So every unit has a gate. Matrix A decides how far it opens, and matrix B what goes through. The gate itself is almost the ReLU of chapter 2. For a sum of 5, SiLU gives 4.97, and for −5 it gives −0.03. But in between it follows a curve without a corner. With ReLU, a unit whose sum is below zero gets no slope at all, and stops learning from that example. With SiLU, a little gets through.</p>
 <p>Why does a gate help? Noam Shazeer, who tried several kinds in 2020, kept the number of weights the same and found better predictions (<a href="https://arxiv.org/html/2002.05202v1#S2">§2</a>, <a href="https://arxiv.org/html/2002.05202v1#S4">§4</a>). The paper gives no reason: "we attribute their success, as all else, to divine benevolence".</p>
-<p>Most of a Transformer's weights sit in these networks. In DeepSeek-V1 67B, a model from 2023, they hold 78% of each layer's weights (calculated). That makes them the first place to look for savings. <a href="ch12.html">Chapter 12</a> shows how V4.1 replaces each one with hundreds of smaller networks, and runs only a few of them for each token.</p>
+<p>Most of a Transformer's weights sit in these networks. In DeepSeek-V1 67B, a model from 2023, they hold 78% of each layer's weights (calculated). That makes them the first place to look for savings. <a href="ch12.html">Chapter 12</a> shows how V4.1 replaces each one with hundreds of smaller networks, and runs only a few of them for each token. In most models, A and B make the vector longer. In V4.1's small networks they make it shorter, 2,304 numbers instead of 5,120.</p>
 <h3 id="adding-not-replacing">Adding, not replacing</h3>
 <p>How can 80 sublayers work one after the other without spoiling each other's results? No sublayer replaces the token's vector. Each one reads it, first scaled by a step called <strong>RMSNorm</strong>, and works out a change. The change is added:</p>
 <pre><code class="language-text">x = x + attention(RMSNorm(x))
@@ -325,7 +325,7 @@ x = x + feed-forward(RMSNorm(x))
   <a class="pager-next" href="ch05.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 5 · The machine</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

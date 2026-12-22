@@ -42,7 +42,7 @@
 <header class="chapter-head">
 <p class="kicker"><span class="kicker-chap">Chapter 27</span><span class="kicker-sep" aria-hidden="true"> · </span><a class="kicker-part" href="index.html#part-serving">Part VI · Serving</a></p>
 <h1>Keeping the cache for days</h1>
-<p class="chapter-facts">3 figures · 12 min read</p>
+<p class="chapter-facts">3 figures · 13 min read</p>
 </header>
 <p class="chapter-meta"><em>Part VI, Serving. First draft, 21 December 2026. <a href="outline.html">The outline</a> has a longer summary of every chapter.</em></p>
 <p class="lede">An agent sends the same long prompt again and again, each time with a little more at the end. If the service has kept the KV cache of what it read before, it only has to read what's new. This chapter shows where DeepSeek keeps those caches, for how long, and what V4.1 does when one part of them is gone.</p>
@@ -82,7 +82,7 @@
 <p>The windows are also hardly ever used. The long-range entries of a popular beginning are read again for days. The windows of one place help only the turn that follows. After that, or when the user leaves, they're dead weight. V4's service kept them for 72 hours all the same.</p>
 <h3 id="two-caches-two-lifetimes">Two caches, two lifetimes</h3>
 <p>V4.1 gives each kind the place that suits it (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1">V4.1 report, §3.2.1</a>). Figure 27.2 shows the three places where caches are kept.</p>
-<figure class="fig" id="fig-27-2"><div class="fig-plate"><img src="figures/27-2-three-places.svg" alt="Figure 27.2. A diagram with three grey rows, for GPU memory, ordinary memory and SSDs, and two columns, for the long-range entries in blue and the windows in orange. The example is a session of 100,000 tokens. In GPU memory are 89 MB of long-range entries and the windows of all 40 layers, 2.8 MB, but only while the answer is written. In ordinary memory, where every machine gives 10%, are the windows of the first 20 layers, 1.4 MB for each place, for minutes. On SSDs, about 100 PiB in 3FS, are the 89 MB of long-range entries in pages of 128 tokens, 3 days for agents and 7 days for chats. Arrows marked save and load join the GPU memory with the SSDs for the entries, and with ordinary memory for the windows." width="760" height="362" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 27.2.</span> What is kept where, and for how long.</figcaption></figure>
+<figure class="fig" id="fig-27-2"><div class="fig-plate"><img src="figures/27-2-three-places.svg" alt="Figure 27.2. A diagram with three grey rows, for GPU memory, ordinary memory and SSDs, and two columns, for the long-range entries in blue and the windows in orange. The example is a session of 100,000 tokens. In GPU memory are 89 MB of long-range entries and the windows of all 40 layers, 2.8 MB, but only while the answer is written. In ordinary memory, where every machine gives 10%, are the windows of the first 20 layers, 1.4 MB for each place, for minutes. On SSDs, about 100 PiB in 3FS, are the 89 MB of long-range entries in pages of 128 tokens, 3 days for agents and 7 days for chats. Arrows marked save and load join the GPU memory with the SSDs for the entries, and with ordinary memory for the windows." width="760" height="362" loading="lazy" decoding="async"></div><figcaption><span class="fig-no">Figure 27.2.</span> What is kept where, and for how long. The windows are counted at 134 tokens each, which leaves room for drafts. At 128 tokens, all 40 take 2.7 MB.</figcaption></figure>
 <p><strong>The long-range entries stay on SSDs</strong>, for at least 72 hours. They're now a quarter of V4's size, 890 bytes per token.</p>
 <p><strong>The windows move to ordinary memory</strong>, and stay for minutes. Every machine gives 10% of its memory for this. That's little space, but when a place is freed after minutes, the next session can use it. DeepSeek finds this enough for nearly all sessions in progress. Only the first 20 layers' windows are kept, 1.4 MB for each place, because the others are made anew for every prompt (<a href="ch09.html#where-the-replay-fits">chapter 9</a>).</p>
 <p>Together, the two changes cut the space on SSDs to an eighth: half as much without the windows, and a quarter of that with the smaller entries.</p>
@@ -95,7 +95,7 @@
 <p>So a missing window is no longer a disaster, only a small delay. That's what allows DeepSeek to throw the windows away so soon.</p>
 <h3 id="what-the-shortcut-changes">What the shortcut changes</h3>
 <p>The rebuilt windows are not quite the original ones. The first tokens of the stretch miss neighbours that they had before. The new tokens are then read with these windows, and their own entries come out slightly different too. Those entries are stored, and used for days.</p>
-<p>So the same conversation can lead to slightly different numbers, depending on where a pause fell. The report says so openly (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>). It adds that the replay "barely compromises response quality". It gives no measurements, but others have made some. In LMSYS's test on a maths contest, V4.1-Flash got 453 of 480 answers right with the replay and without it (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>). vLLM's team found no meaningful difference on two other tests (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>).</p>
+<p>So the same conversation can lead to slightly different numbers, depending on where a pause fell. The report says so openly (<a href="https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2">V4.1 report, §3.2.2</a>). It adds that the replay "barely compromises response quality". It gives no measurements, but others have made some. vLLM uses this replay and the one for the upper half, and found no meaningful difference on tests such as GSM8K and GPQA (<a href="https://vllm.ai/blog/2026-10-07-deepseek-v41-flash">vLLM</a>). In LMSYS's test on a maths contest, V4.1-Flash got 453 of 480 answers right with a replay and without it (<a href="https://www.lmsys.org/blog/2026-09-10-deepseek-v41">LMSYS</a>). LMSYS doesn't say which of the two it was.</p>
 <h3 id="the-store-on-ssds">The store on SSDs</h3>
 <p>Behind the long-range store is <strong>3FS</strong>, a file system that DeepSeek wrote and published (<a href="https://github.com/deepseek-ai/3FS">3FS</a>). It joins the SSDs of many machines into one large store, which every GPU machine can reach over the network. For the caches, it provides about 100 PiB (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L187">deployment Q&amp;A</a>). In V4.1's layout, that's room for 127 trillion tokens (calculated).</p>
 <p><strong>Any machine can serve any conversation.</strong> Many services keep a session's cache on one machine, and must send its next request there. In DeepSeek's service, the cache is in the common store, so each request goes wherever there's room (<a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md?plain=1#L175">deployment Q&amp;A</a>).</p>
@@ -203,6 +203,11 @@
 <tr>
 <td data-label="What">Space for each GPU</td>
 <td data-label="Value">About 14.4 TB</td>
+<td data-label="Where">Q&amp;A, Cluster &amp; storage</td>
+</tr>
+<tr>
+<td data-label="What">Recommended space in all</td>
+<td data-label="Value">Enough for 24 hours of data, less than DeepSeek itself keeps</td>
 <td data-label="Where">Q&amp;A, Cluster &amp; storage</td>
 </tr>
 </tbody>
@@ -346,7 +351,7 @@ one place of windows   = 20 × 134 × 528                        bytes
 <td data-label="Key"><code>deepseek2026v41flash1214</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md">DeepSeek V4.1 Flash Inference Deployment Q&amp;A</a></td>
 <td data-label="Used for">The store, its sizes and lifetimes, and the rules for a hit</td>
 <td data-label="Key"><code>deepseek2026deployqa</code></td>
 </tr>
@@ -356,7 +361,7 @@ one place of windows   = 20 × 134 × 528                        bytes
 <td data-label="Key"><code>deepseek2025threefs</code></td>
 </tr>
 <tr>
-<td data-label="Source"><a href="https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview</a></td>
+<td data-label="Source"><a href="https://github.com/deepseek-ai/open-infra-index/blob/3122a25220273cb0806f591e52c4171bd869d8ad/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md">Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview</a></td>
 <td data-label="Used for">The share of tokens found for V3 and R1</td>
 <td data-label="Key"><code>deepseek2025infra</code></td>
 </tr>
@@ -390,7 +395,7 @@ one place of windows   = 20 × 134 × 528                        bytes
   <a class="pager-next" href="ch28.html" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">Chapter 28 · DSpark: drafting ahead</span></a>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

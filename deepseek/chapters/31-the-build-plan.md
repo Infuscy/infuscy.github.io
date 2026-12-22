@@ -86,7 +86,7 @@ That is the job of the smaller version in this plan ([A thousandth of the size](
 
 ### Memory decides the split
 
-Training holds far more than the weights. Each parameter also needs its gradient and the optimiser's running averages. Muon updates 72.1% of the parameters, Sinkhorn balancing 25.9%, and AdamW the few that remain ([chapter 18](18-optimisers.md#who-updates-what)). NVIDIA's fine-tuning recipe keeps 10 bytes for each trained parameter. At that rate, the training state comes to 7.48 TB. That fills at least 94 GPUs of 80 GB before a single activation is stored ([chapter 20](20-splitting-the-model-across-gpus.md#the-readers-check)).
+Training holds far more than the weights. Each parameter also needs its gradient and the optimiser's running averages. Muon updates 72.1% of the parameters and Sinkhorn balancing 25.9%, which leaves AdamW only 602,224 of them. The other 1.9% are the drafter and the vision encoder, whose optimisers DeepSeek doesn't name ([chapter 18](18-optimisers.md#who-updates-what)). NVIDIA's fine-tuning recipe keeps 10 bytes for each trained parameter. At that rate, the training state comes to 7.48 TB. That fills at least 94 GPUs of 80 GB before a single activation is stored ([chapter 20](20-splitting-the-model-across-gpus.md#the-readers-check)).
 
 How the state is spread follows from the parts. Muon needs each matrix whole on one GPU, the experts are dealt out among GPUs, and Engram's tables are divided by rows ([chapter 20](20-splitting-the-model-across-gpus.md)). NVIDIA's benchmark recipe is one tested answer. It runs on 128 GB300 GPUs with no pipeline, at 871.3 TFLOP/s per GPU and 16.186 seconds a step. But it uses made-up data, with the experts forced into balance ([chapter 20](20-splitting-the-model-across-gpus.md#the-nearest-open-version)).
 
@@ -112,7 +112,7 @@ The fourth hold point, H4, comes during the long run. The base model is tested a
 
 ### After pre-training
 
-The drafter comes first. Its three layers, with 14.2 billion parameters, train after pre-training while the main network stays frozen. During post-training, it goes on training beside the main network, without changing it ([§2.4.3](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3), [chapter 28](28-dspark-drafting-ahead.md#training-the-drafter)).
+The drafter comes first. Its three layers, with 14.2 billion parameters, train after pre-training while the main network stays frozen. During post-training, it goes on training beside the main network, without changing it ([§2.4.3](https://arxiv.org/html/2609.19969v1#S2.SS4.SSS3), [chapter 28](28-dspark-drafting-ahead.md#training-the-drafter)). NVIDIA has a recipe for the first of these two steps, though its stability at full size is still untested ([chapter 28](28-dspark-drafting-ahead.md#what-isnt-public)).
 
 Post-training has three stages: SFT, then RL, then on-policy distillation. DeepSeek says it introduced no new algorithm for them, and spent its effort on the data and the tasks instead ([§5.1](https://arxiv.org/html/2609.19969v1#S5.SS1)). Each task is a problem, an environment and a check of the answer ([chapter 25](25-training-agents-at-scale.md)). More than 40 teachers pass what they learned to one student ([chapter 24](24-post-training-v41.md#many-teachers-one-student)).
 

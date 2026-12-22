@@ -117,7 +117,7 @@ V4.1 extends QAT to the stores, again in post-training ([§2.4.4](https://arxiv.
 
 Outside teams do the same when they train V4.1 further. In Miles, a framework for reinforcement learning, training rounds stored entries and index queries and keys to FP4 and window entries to FP8, exactly as the serving engine does, and passes gradients straight through ([LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41)).
 
-NVIDIA has gone further. The two larger Nemotron 3 models are pre-trained in NVFP4, with weights, activations and gradients in 4 bits, for up to 25 trillion tokens. The last 15% of the network and a few other layers stay in wider formats, and in NVIDIA's comparisons the loss stayed within 1% of BF16 training. On NVIDIA's GB300, FP4 arithmetic peaks at 3 times the speed of FP8 ([§2.4](https://arxiv.org/html/2512.20856v1#S2.SS4)). V4's report notes that on current hardware, multiplying FP4 by FP8 is no faster than FP8 by FP8, though future hardware could make it a third more efficient ([§1](https://arxiv.org/html/2606.19348v1#S1)).
+NVIDIA has gone further. The two larger Nemotron 3 models are pre-trained in NVFP4, with weights, activations and gradients in 4 bits, for up to 25 trillion tokens. The last 15% of the network and a few other layers stay in wider formats. In NVIDIA's comparisons, made with two smaller models, the loss stayed within 1% of BF16 training. On NVIDIA's GB300, FP4 arithmetic peaks at 3 times the speed of FP8 ([§2.4](https://arxiv.org/html/2512.20856v1#S2.SS4)). V4's report notes that on current hardware, multiplying FP4 by FP8 is no faster than FP8 by FP8, though future hardware could make it a third more efficient ([§1](https://arxiv.org/html/2606.19348v1#S1)).
 
 ### Which parts use which format
 

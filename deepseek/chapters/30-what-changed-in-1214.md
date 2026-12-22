@@ -66,7 +66,7 @@ The measure is the **relative change**: the size of the difference, divided by t
 
 Figure 30.2 shows it for nine parts of the model. The grey marks give a scale. They show how far V4-Flash moved in its whole post-training, from its public [base model](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base) to its [final version](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash). V4.1's base model isn't public.
 
-![Figure 30.2. On the left, a dot plot of the relative change of nine parts of the model, on a scale from 0 to 14%. A blue dot marks the step from September to October, an orange dot the step from October to December, and a grey bar V4's whole post-training. The orange dot is always furthest to the right. Shared experts: 8.5 and 12.9, V4 7.7. Attention: 6.5 and 10.5, V4 5.4. Vision encoder: 4.4 and 6.6, not measured in V4. Word table: 1.8 and 2.4, V4 1.4. Engram tables: 1.3 and 1.7, not measured in V4. On the right, the word table's path is a triangle drawn to scale. September to October measures 1.76%, October to December 2.36%, and September to December 2.94%. The right angle lies at October, where the second step began.](figures/30-2-how-far.svg)
+![Figure 30.2. On the left, a dot plot of the relative change of nine parts of the model, on a scale from 0 to 14%. A blue dot marks the step from September to October, an orange dot the step from October to December, and a grey bar V4's whole post-training. The orange dot is always furthest to the right. Shared experts: 8.5 and 12.8, V4 7.7. Attention: 6.5 and 10.5, V4 5.4. Vision encoder: 4.4 and 6.6, not measured in V4. Word table: 1.8 and 2.4, V4 1.4. Engram tables: 1.3 and 1.7, not measured in V4. On the right, the word table's path is a triangle drawn to scale. September to October measures 1.76%, October to December 2.36%, and September to December 2.94%. The right angle lies at October, where the second step began.](figures/30-2-how-far.svg)
 
 *Figure 30.2. How far each part moved, and the path of the word table drawn to scale. Calculated from slices of the released files.*
 
@@ -75,9 +75,9 @@ Two things stand out:
 - **Every part that learns moved,** from the word table to the vision encoder. Even the Engram tables did, with their 768 million rows. All 3,072 rows sampled are different.
 - **December's step was the longest.** It was 1.2 to 1.7 times as long as October's, and about 1.5 to 2.5 times as long as V4's whole post-training. Attention, for example, moved by 5.4% in V4, by 6.5% in October and by 10.5% in December.
 
-The drafter moved furthest: its first layer by 70%, and then by 24%. It has to learn to follow each new version of the main network ([chapter 28](28-dspark-drafting-ahead.md#training-the-drafter)).
+Three parts moved too far for this scale. The drafter's first layer changed by 70%, and then by 24%. It has to learn to follow each new version of the main network ([chapter 28](28-dspark-drafting-ahead.md#training-the-drafter)). The other two made their longer step in December. The indexer of layer 20, which picks the earlier tokens to read ([chapter 8](08-fewer-entries.md)), changed by 25%, and then by 39%. The projections that turn Engram's rows into keys and values ([chapter 14](14-engram.md#from-rows-to-the-copies)) changed by 24%, and then by 32%. DeepSeek doesn't say why.
 
-One part didn't move at all. The balancing biases spread the tokens evenly over the experts ([chapter 12](12-experts.md#spreading-the-load)). All 80 lists of them are the same in October and December, bit for bit. V4's post-training left its biases alone too, apart from one almost equal shift in each layer, which changes no choice. So the balancing works in pre-training only. DeepSeek's reports don't say so, but a builder has to know.
+One part didn't move at all. The balancing biases spread the tokens evenly over the experts ([chapter 12](12-experts.md#spreading-the-load)). All 80 lists of them are the same in October and December, bit for bit. V4's post-training left its biases alone too, apart from one almost equal shift in each layer. An equal shift changes no choice. So the balancing works in pre-training only. DeepSeek's reports don't say so, but a builder has to know.
 
 **Did December's training start from October's weights, or from September's again?** The distances can tell. Two unrelated changes to millions of numbers are almost exactly at right angles to each other. So the three versions form a triangle, and its right angle lies where the second step began. For the word table, October's step was 1.76%, and the two possible paths give:
 
@@ -98,7 +98,7 @@ The [announcement](https://api-docs.deepseek.com/news/news261214/) names one mor
 
 It's also faster, the card says. 1214 writes about as much as 1017, but asks for several tools at once. So it waits less often for their results. Figure 30.3 redraws DeepSeek's chart of the effect.
 
-![Figure 30.3. Two line charts of the score against the minutes one task takes. Each version has a line with three points, for low, high and maximum effort. On DeepSWE v1.1, 1017 scores 74% in 28, 76% in 34, 80% in 48 minutes, and 1214 scores 81% in 14, 83% in 19, 83% in 21 minutes. On Terminal-Bench 4.1, 1017 scores 33% in 67, 33% in 82, 39% in 88 minutes, and 1214 scores 48% in 39, 51% in 50, 61% in 58 minutes. In both charts, the orange line of 1214 lies above the blue line of 1017 and to its left, so it scores more in less time. The values are read from the chart in the model card.](figures/30-3-score-and-time.svg)
+![Figure 30.3. Two line charts of the score against the minutes one task takes. Each version has a line with three points, for low, high and maximum effort. On DeepSWE v1.1, 1017 scores 74% in 28, 76% in 34 and 80.5% in 48 minutes, and 1214 scores 80.5% in 14, 83% in 19 and 83% in 21 minutes. On Terminal-Bench 4.1, 1017 scores 33% in 67, 33% in 82, 39% in 88 minutes, and 1214 scores 48% in 39, 51% in 50, 61% in 58 minutes. In both charts, the orange line of 1214 lies above the blue line of 1017 and to its left, so it scores more in less time. The values are read from the chart in the model card.](figures/30-3-score-and-time.svg)
 
 *Figure 30.3. Score against time for one task, at three levels of effort. Values read from the chart in the model card.*
 
@@ -166,8 +166,11 @@ The old `generate.py` cut the end mark off every reply. Its own reader of replie
 
 | Part | V4's post-training | September to October | October to December |
 |---|---|---|---|
-| Shared experts | 7.7% | 8.5% | 12.9% |
-| Experts | 7.2% | 7.7% | 10.9% |
+| Indexer of layer 20 | Not measured | 25% | 39% |
+| Engram's projections | Not in V4 | 24% | 32% |
+| Drafter, first layer | Not measured | 70% | 24% |
+| Shared experts | 7.7% | 8.5% | 12.8% |
+| Experts | 7.3% | 7.7% | 10.9% |
 | Attention | 5.4% | 6.5% | 10.5% |
 | Mixing of the four copies | 4.1% | 5.3% | 8.9% |
 | Gate | 3.5% | 4.4% | 7.3% |
@@ -175,9 +178,9 @@ The old `generate.py` cut the end mark off every reply. Its own reader of replie
 | Word table | 1.4% | 1.8% | 2.4% |
 | Output head | 0.9% | 1.4% | 2.2% |
 | Engram tables | Not in V4 | 1.3% | 1.7% |
-| Balancing biases | One equal shift per layer | Rounding only | 0% |
+| Balancing biases | One almost equal shift per layer | Rounding only | 0% |
 
-*Calculated from slices. Weights stored in 8 or 4 bits are rounded, which makes small changes look larger. For attention, the experts and Engram, the table corrects for this with a simulation.*
+*Calculated from slices. Weights stored in 8 or 4 bits are rounded, which makes small changes look larger. For attention, the experts and Engram's tables, the table corrects for this with a simulation. That leaves an uncertainty of up to half a point. The first three rows are as measured, because rounding adds only about one point to them.*
 
 ### Order of steps
 

@@ -14,7 +14,7 @@ A single large GPU can run DeepSeek-V1 67B ([chapter 5](05-the-machine.md)). Tra
 
 V1 67B read 2 trillion tokens in training ([DeepSeek LLM, Table 2](https://arxiv.org/html/2401.02954v1#S2.T2)). Each token takes two operations for every weight on the way forwards, and four on the way back ([chapter 2](02-networks-that-learn.md)). With 67.0 billion weights, that makes 8 × 10²³ operations. A B200 at its full promised speed would need 11 years for them (calculated).
 
-Memory is the second problem. The weights fit on a B200, but training also needs a gradient for each of them, and more numbers that the next section counts. In all they take 1,072 GB. Five B200s together hold 960.
+Memory is the second problem. The weights fit on a B200, but training also needs a gradient for each of them, and more numbers that the next section counts. In all they take 1,072 GB. Five B200s together hold 900.
 
 So a training run uses many GPUs, and two questions decide how well that works. Which numbers does each GPU hold, and which have to travel between them? Every link between GPUs is slower than a GPU's own memory, by 9 times inside a machine and by 160 times between machines ([chapter 5](05-the-machine.md#when-one-gpu-isnt-enough)). A GPU that waits for numbers from elsewhere does nothing.
 
@@ -172,7 +172,7 @@ Try it before reading on.
 
 Which of the two models would be better, the rule can't say. It doesn't cover models with experts. But the one with 190 billion weights would need 12 times as much work for every token, for as long as it's in use.
 
-**A second check.** Can eight B200s hold V1 67B for training, with data parallelism and ZeRO alone? Together they have 1,536 GB, and the weights with everything kept for them take 1,072. But if only averages and fine copies are shared out, each GPU still holds all weights and gradients, 268 GB. With the gradients shared out too, it's 251 GB. It only fits when the weights are shared out as well: 1,072 ÷ 8 = 134 GB, which leaves 58 GB of each GPU for activations.
+**A second check.** Can eight B200s hold V1 67B for training, with data parallelism and ZeRO alone? Together they have 1,440 GB, and the weights with everything kept for them take 1,072. But if only averages and fine copies are shared out, each GPU still holds all weights and gradients, 268 GB. With the gradients shared out too, it's 251 GB. It only fits when the weights are shared out as well: 1,072 ÷ 8 = 134 GB, which leaves 46 GB of each GPU for activations.
 
 ## Next
 

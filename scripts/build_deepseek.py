@@ -2,7 +2,7 @@
 """Build the web edition of HOW DEEPSEEK WORKS for infuscy.github.io.
 
 Source: the book's repository (C:/GIT/DeepSeekBook, private on GitHub), copied into
-deepseek/ at commit 3bb0859, the edition of 22 December 2026:
+deepseek/ on 22 December 2026, as c8b430d plus corrections that weren't committed yet:
 
     chapters/[0-9][0-9]-*.md, appendices/[A-F]-*.md, outline.md, sources/catalogue.md
     sources/references.bib           served as it is
@@ -142,21 +142,23 @@ EV_CLASS = {
 
 # Voluntary AI transparency note (EU AI Act art. 50; see CLAUDE.md, Compliance): on every
 # page's footer and on the cover with the article reference. Who wrote what follows the
-# book's README and the co-author lines of its commits (b0428cd, 0ee3d12, 3bb0859); the
-# checks are the ones its outline describes. It does not claim a human checked the facts.
+# book's README and the co-author lines of its commits (b0428cd, 0ee3d12, 3bb0859); who
+# reviewed and corrected it follows the log of the session of 22 December 2026 that did so.
+# The checks are the ones its outline describes. It does not claim a human checked the facts.
 TRANSPARENCY = (
     "<strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote "
-    "chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. "
-    "Scripts compared the numbers, the quoted words and the links with DeepSeek’s released "
-    "files and with saved copies of the sources. The author directed the work and holds "
-    "editorial responsibility: Buse Florin-Emilian (<a href=\"/#contact\">contact</a>)."
+    "chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, "
+    "then reviewed the whole book and corrected errors in it. Scripts compared the numbers, "
+    "the quoted words and the links with DeepSeek’s released files and with saved copies of "
+    "the sources. The author directed the work and holds editorial responsibility: "
+    "Buse Florin-Emilian (<a href=\"/#contact\">contact</a>)."
 )
 TRANSPARENCY_COVER = (TRANSPARENCY + " A transparency statement under Article 50 of "
                       "Regulation (EU) 2024/1689 (the AI Act).")
 EDITION_NOTE = (
-    "Independent and unaffiliated with DeepSeek. A complete first draft, not a "
-    "peer-reviewed publication. The outside pages it cites were read between 14 and "
-    "22 December 2026."
+    "Independent and unaffiliated with DeepSeek. A complete first draft, corrected on "
+    "22 December 2026, and not a peer-reviewed publication. The outside pages it cites were "
+    "read between 14 and 22 December 2026."
 )
 
 COVER_DESCRIPTION = (

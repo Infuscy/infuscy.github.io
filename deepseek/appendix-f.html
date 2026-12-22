@@ -98,7 +98,7 @@
 <td data-label="Tester"><a href="https://github.com/phuryn/bug-hunt-bench">Bug Hunt Bench</a></td>
 <td data-label="What it tests">105 bugs, planted in two programs</td>
 <td data-label="Attempts at each task">3 to 7</td>
-<td data-label="Program around the model">DeepSeek Harness, a newer build for 1214</td>
+<td data-label="Program around the model">DeepSeek Harness, for 1017 on a Windows laptop, for 1214 in a newer build on Linux (<a href="https://github.com/phuryn/bug-hunt-bench/blob/24a4f04a6e08d4220d90500e23fb2738ad7870dd/results/run-notes.md">notes</a>)</td>
 <td data-label="What ± stands for">Not given, but every run is listed</td>
 </tr>
 </tbody>
@@ -342,7 +342,7 @@
 </section>
 <section class="chapter-sec sec-other" aria-labelledby="what-the-list-shows">
 <h2 id="what-the-list-shows">What the list shows</h2>
-<p>1214 is ahead in 24 of the 31 tests, and 1017 in 7. If the two were equally good, each test would be like a toss of a coin. So uneven a result would then come up about once in 600 times (calculated). The real chance is somewhat larger, because some of the tests resemble each other, and Terminal-Bench 4.1 is there twice.</p>
+<p>1214 is ahead in 24 of the 31 tests, and 1017 in 7. If the two were equally good, each test would be like a toss of a coin. A result as uneven as this, in either direction, would then come up about once in 300 times (calculated). The real chance is somewhat larger, because some of the tests resemble each other, and Terminal-Bench 4.1 is there twice.</p>
 <p>A single gap says less. Six of them are larger than two standard errors, as far as these are given or can be worked out:</p>
 <div class="table-wrap"><table>
 <thead>
@@ -515,6 +515,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>Two of these times need care. Artificial Analysis doesn't time its tests. It divides the length of the answers by the speed of the service, which it measures anew every six hours. The table has its values of 21 December 2026. Bug Hunt Bench ran 1017 on a laptop that some of the runs had to share, and 1214 on cloud machines of its own (<a href="https://github.com/phuryn/bug-hunt-bench/blob/24a4f04a6e08d4220d90500e23fb2738ad7870dd/results/run-notes.md">notes</a>).</p>
 <p>So 1214 isn't simply faster or cheaper. It depends on the work. ARC Prize gives costs as well, but it counted 1214 at a lower price per token than 1017, so the two can't be compared directly.</p>
 </section>
 <section class="chapter-sec sec-other" aria-labelledby="what-these-tests-cant-tell">
@@ -583,7 +584,7 @@
   <span class="pager-next pager-empty"></span>
 </nav>
 <footer class="book-foot">
-  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
+  <p class="foot-note"><strong>Transparency:</strong> this book was written with AI. Claude Opus 5.5 wrote chapters 7–20 and 31; Claude Opus 5.6 wrote chapters 1–6 and 21–30 and the appendices, then reviewed the whole book and corrected errors in it. Scripts compared the numbers, the quoted words and the links with DeepSeek’s released files and with saved copies of the sources. The author directed the work and holds editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>).</p>
   <p class="foot-links"><a href="/deepseek/">Contents</a> · <a href="/">Febuse</a> · <a href="/privacy/">Privacy</a></p>
 </footer>
 <script src="/js/reader-font.js"></script>

@@ -49,7 +49,7 @@ Bug Hunt Bench shows luck directly, because its author publishes every run. Dece
 
 *Figure 29.1. The same settings give another score each time. Each dot is one run.*
 
-At low effort, the case is clear. Every run of 1214 beats every run of October's version, 1017. At maximum effort, the averages are 49.0 and 42.7. But two of 1214's three runs lie among those of 1017, so three runs can't settle it. 1214 also ran in a newer build of the program, so even a clear gap may not come from the model alone.
+At low effort, the case is clear. Every run of 1214 beats every run of October's version, 1017. At maximum effort, the averages are 49.0 and 42.7. But two of 1214's three runs lie among those of 1017, so three runs can't settle it. 1214 also ran in a newer build of the program, and on Linux machines in the cloud, where 1017 had run on a Windows laptop ([run notes](https://github.com/phuryn/bug-hunt-bench/blob/24a4f04a6e08d4220d90500e23fb2738ad7870dd/results/run-notes.md)). So even a clear gap may not come from the model alone.
 
 When a test has many separate tasks, its luck can be worked out without running it twice. The typical error is called the **standard error**. It depends on the score and on the number of attempts:
 
@@ -105,7 +105,7 @@ The first curve is an average of eight tests, and averages hide things. More tha
 
 A test can become too easy. On Terminal-Bench 2.1, the five best models in the report all score between 88% and 91%. Such a test is **saturated**: it can't tell them apart any more. A harder one can. On Terminal-Bench 4.0, V4.1-Flash gets 31.2% and Claude Opus 5 gets 51.8% ([Table 3](https://arxiv.org/html/2609.19969v1#S5.T3)).
 
-A test can also be cheated. An agent may find the answer instead of working it out: in a project's history, in leftover files or on the internet. DeepSeek cuts off the internet, removes the history and empties the caches. It still caught the model looking for ways around a test. In one on security, the model took Ubuntu's own packages apart ([§5.3.1](https://arxiv.org/html/2609.19969v1#S5.SS3.SSS1)). Bug Hunt Bench had to throw out one run of 1017, which had read the answers outside its folder. So reading what the agent did is part of measuring.
+A test can also be cheated. An agent may find the answer instead of working it out: in a project's history, in leftover files or on the internet. DeepSeek cuts off the internet, removes the history and empties the caches. It still caught the model looking for ways around a test. In one on security, the model took Ubuntu's own packages apart ([§5.3.1](https://arxiv.org/html/2609.19969v1#S5.SS3.SSS1)). Bug Hunt Bench had to throw out one run of 1017, which had read the answers outside its folder ([run notes](https://github.com/phuryn/bug-hunt-bench/blob/24a4f04a6e08d4220d90500e23fb2738ad7870dd/results/run-notes.md)). So reading what the agent did is part of measuring.
 
 And a test can fail for dull reasons. DeepSeek's guide to running DeepSWE names one ([guide](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/evaluation/README.md?plain=1#L39)). Some of the checks need a kind of network address that Docker switches off. They're skipped, and count as failures.
 
@@ -126,7 +126,7 @@ By 21 December 2026, six publishers outside DeepSeek had tested both of the last
 
 Even the ± needs care. Vals AI's is one standard error, taken from three runs. MathArena's covers about two (calculated from its number of problems). The others give none. MathArena also changed the scaffold, from DeepSeek Harness for 1017 to Claude Code for 1214 ([1017's page](https://matharena.ai/models/deepseek_deepseek_v41_flash_1017_dsh)). So its gap doesn't belong to the model alone.
 
-The table shows one test from each tester, and that's a choice. [Appendix F](../appendices/F-outside-evaluations.md) lists all 31 tests that both versions took. 1214 is ahead in 24 of them and behind in 7. If the two were equally good, so uneven a result would come up only about once in 600 times.
+The table shows one test from each tester, and that's a choice. [Appendix F](../appendices/F-outside-evaluations.md) lists all 31 tests that both versions took. 1214 is ahead in 24 of them and behind in 7. If the two were equally good, a result as uneven as this, in either direction, would come up only about once in 300 times.
 
 How large the gain is depends on the work. It's almost 15 points in Vals AI's hard tasks on a command line, and less than 3 in LiveBench's mix. In Vals AI's test of legal research, 1214 is behind. [Chapter 30](30-what-changed-in-1214.md) looks at what changed between the versions.
 
@@ -199,7 +199,7 @@ C(n, k)             = n! / (k! × (n − k)!)                   ways to pick k t
 
 ## The reader's check
 
-LMSYS gave V4.1-Flash a maths contest, with 480 attempts in all. The model got 453 right with the replay from [chapter 27](27-keeping-the-cache-for-days.md), and 453 without it ([LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41)). What does that prove?
+LMSYS gave V4.1-Flash a maths contest, with 480 attempts in all. The model got 453 right with a replay of the last 128 tokens ([chapter 27](27-keeping-the-cache-for-days.md#what-the-shortcut-changes)), and 453 without it ([LMSYS](https://www.lmsys.org/blog/2026-09-10-deepseek-v41)). What does that prove?
 
 You need:
 

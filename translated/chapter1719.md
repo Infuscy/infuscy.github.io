@@ -10,7 +10,7 @@ Grede wasn't a professional spellcaster, but communicating with the elements was
 
 Grede had grown up learning from the Wildhammer sages, spent every day dealing with the sky, and made a career of calling down lightning on his enemies as a veteran gryphon rider. He was far more suited for this than Jace, a shadow manipulator and arsonist. So Grede took charge of the main ritual.
 
-The rest of them, following Thunderaan's instructions, arranged several stones into a shape Jace didn't recognize — some elemental rune or other — and placed the Brass Prison on the tallest stone in the center.
+The rest of them, following Thunderaan's instructions, arranged several stones into a shape Jace didn't recognize — some elemental rune or other — and placed the Bindings on the tallest stone in the center.
 
 Whether it was the wild winds swirling around Freewind Post adding to the cage's chill, or the elemental soul inside the cage fueling the frenzy of the gale, by the time Jace and Vereesa had set the stones and cage in place, with the Vessel of Rebirth positioned at the center, every step backward felt like the wind was rocking their bodies, making them increasingly unsteady.
 
@@ -44,7 +44,7 @@ Suddenly, the hide roof of a tauren hut to his right was torn clean off. The win
 
 Lightning flashed across the sky, illuminating the dark clouds like scales flickering across the belly of a massive black fish swimming beneath the surface of the water. The air grew colder. Raindrops landing on hands and necks were shockingly icy. Jace looked back at the Vessel of Rebirth in Grede's raised hand — the power within it was gone. It had become a dull, pale, ordinary-looking stone.
 
-The Brass Prison in front of him had already crumbled to ash, only a few specks of dust remaining, growing fewer by the moment.
+The Bindings in front of him had already crumbled to ash, only a few specks of dust remaining, growing fewer by the moment.
 
 Another roll of thunder rumbled across the sky. The lightning didn't vanish immediately — it rolled back and forth, flickering continuously, gradually forming a ring of silver chains.
 

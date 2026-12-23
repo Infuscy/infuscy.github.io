@@ -78,7 +78,9 @@ The imp excitedly raised his hand. "Ha, exactly! The esteemed Lady Windrunner al
 
 "Aaaaagh! Damn sayaad!" A burst of flame shot from the top of the imp's head. He shrieked, pointing at the succubus. "This is exactly it — you mix the real and the fake together, which makes it even easier to fool people!"
 
-"Then how can you be sure my other feelings are fake?" Morophil asked. "Me? I don't care!" the imp roared.
+"Then how can you be sure my other feelings are fake?" Morophil asked.
+
+"Me? I don't care!" the imp roared.
 
 "All right, all right." Jace patted the imp on the head. "Stop howling. Go back inside — what if the fel fire on you attracts the ice giants around here?"
 
@@ -96,7 +98,7 @@ Actually, the possibility that the Frostmaul giants attacked them because of the
 
 He hoped these giants could slow them down a bit. The green dragon had taken more than a day and night to fly here — even pushing through wind and snow, the riders would need at least a week to arrive.
 
-Before reaching Frostwhisper Gorge, Grede had gotten some sleep on Somaelir's back, so he looked fairly fresh right now. Vereesa didn't even feel sleepy in such a short time, and around Mount Hyjal her mana addiction didn't seem to flare up much either — she was now walking at the front of the group, full of energy.
+Before reaching Darkwhisper Gorge, Grede had gotten some sleep on Somaelir's back, so he looked fairly fresh right now. Vereesa didn't even feel sleepy in such a short time, and around Mount Hyjal her mana addiction didn't seem to flare up much either — she was now walking at the front of the group, full of energy.
 
 As for the group's newest member, a green dragon — she could even fly while asleep, even without entering the Dream. So the most awkward one was Jace. He was already a bit sleepy now, but couldn't sleep. He was starting to regret not asking the green dragon to put him to sleep right when they first took off.
 

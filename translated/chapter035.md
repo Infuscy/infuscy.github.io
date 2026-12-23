@@ -14,7 +14,7 @@ Outside the western city gate, the Wizard's Sanctum's stable leaned against the 
 
 A few young people who looked like mages were gathered at the foot of the wizard tower on the cliff top, talking and laughing — their voices faintly audible even from far away.
 
-The horses in the stable looked remarkably healthy and beautiful, mostly chestnut and black, with a few pintos. Each one was kept with a glossy coat, broad chests, and leg muscles tensed and bulging outward.
+The horses in the stable looked remarkably healthy and beautiful, mostly chestnut and black, with a few pintos. Each one was kept with a glossy coat, a broad chest, and leg muscles tensed and bulging outward.
 
 What can you say — the Mage Quarter had money. Even the horses they kept reeked of wealth.
 
@@ -52,7 +52,7 @@ After all, the recipe's instructions said the Evil Claw powder needed to be grou
 
 Before long, he glanced at the water's surface — it had started rolling, and the water had turned a light purple. He had no idea why green Grave Moss turned purple after a few minutes of boiling, but the recipe said so, so it must be right.
 
-A strange, fishy smell rose up — quite different from the smell in the crypt. This smell… he seemed to smell it somewhere before.
+A strange, fishy smell rose up — quite different from the smell in the crypt. This smell… he seemed to have smelled it somewhere before.
 
 Right — in the basement of the Slaughtered Lamb. This was the smell of Shadow energy, no doubt about it. And this purple — was this the purple of Shadow energy too?
 

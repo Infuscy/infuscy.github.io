@@ -30,13 +30,13 @@ The Warden didn't reply. But Jace felt that ever since he'd spoken that first wo
 
 "How many are there?" Illidan asked.
 
-"Five. But not all of them are hiding in that city." Jace said. "On the other continent, we found one inside a red dragon's dream. I think that's the second type — it was trying to manipulate the dragon's dreams and take over its consciousness."
+"Five. But not all of them are hiding in that city," Jace said. "On the other continent, we found one inside a red dragon's dream. I think that's the second type — it was trying to manipulate the dragon's dreams and take over its consciousness."
 
 "How did you find that demon through a dream?" Illidan asked.
 
 "A green dragon helped us enter the red dragon's dream," Jace said. "We caught him inside and drained his soul before he could return to the Twisting Nether. So now there should be four left."
 
-"Drained his soul." Illidan said. "I hope you understand what that word means in Eredun. It means you now possess a Nathrezim soul shard."
+"Drained his soul," Illidan said. "I hope you understand what that word means in Eredun. It means you now possess a Nathrezim soul shard."
 
 "That's right," Jace said. "If our intelligence is correct, that demon was named Pithaseron."
 
@@ -50,7 +50,7 @@ The Warden didn't reply. But Jace felt that ever since he'd spoken that first wo
 
 "You mean giving the soul to an observer to absorb, letting it gain the ability to identify Nathrezim?" Jace asked.
 
-"You forgot what you just told me, Jace Sesso — that magic city that doesn't allow demons in, yet let a Nathrezim slip through." Illidan said. "Besides, you'd need a soul contract, a true name, to be sure a demon servant won't defect when fear of the Nathrezim lord spreads. That's far too troublesome."
+"You forgot what you just told me, Jace Sesso — that magic city that doesn't allow demons in, yet let a Nathrezim slip through," Illidan said. "Besides, you'd need a soul contract, a true name, to be sure a demon servant won't defect when fear of the Nathrezim lord spreads. That's far too troublesome."
 
 "Cut out its eye. You only need the most important part." Illidan clenched his fist. "Infuse an observer's magic eye with the Nathrezim's soul. Then crystallize the demon's eyeball with arcane energy, ensuring the soul shard's power doesn't burn through that fragile thing. You'll have a magical artifact that can drive a possessed person into a frenzy when brought near them."
 

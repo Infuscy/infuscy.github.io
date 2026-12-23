@@ -16,7 +16,7 @@ And "brute" wasn't even sarcasm. The guy — black beard, face like a slab of ra
 
 "So, Grede, what's going on?" Jace asked, impatient.
 
-"Don't you want to see Alleria Windrunner?" the dwarf said excitedly. "She's the Ranger-General of Quel'Thalas, General Turalyon's girl… if you don't see her now, when else are you going to get a chance to lay your eyes on an elven beauty like that?"
+"Don't you want to see Alleria Windrunner?" the dwarf said excitedly. "She's the Ranger-Captain of Quel'Thalas, General Turalyon's girl… if you don't see her now, when else are you going to get a chance to lay your eyes on an elven beauty like that?"
 
 Hearing Alleria Windrunner's name, Jace felt his heart hammer twice, hard.
 
@@ -116,7 +116,7 @@ The female elf riding the white horse at the front was probably Alleria Windrunn
 
 She wore a deep green cloak, and pale golden hair fell to her chest. Her arcane-infused eyes glowed with a blue light bright enough to be unmistakable even in sunlight, staring ahead with resolve.
 
-Alleria's cheeks were gaunt to an extreme, to say nothing of the thin, pointed nose, the long ears that swept up high — by human standards, slightly alien.
+Alleria's cheeks were gaunt to an extreme, not to mention her thin, pointed nose, the long ears that swept up high — by human standards, slightly alien.
 
 Jace still remembered the first time he'd seen an elf from Quel'Thalas back in Lordaeron — he'd felt like he was looking at an extraterrestrial.
 
@@ -132,7 +132,7 @@ That's right — to this day, no old man in a ring, no suddenly awakened ancient
 
 He was just a laborer from the north. Aside from a Brill accent in his Common, he was no different from the locals.
 
-Other people's transmigration, and mine.
+So much for other people's transmigrations; this was his.
 
 If Jace had started with some kind of stat-allocation system like the protagonists in those other transmigration novels, maybe by now he'd have the power to stop all this, to take their place and save the world.
 

@@ -6,19 +6,19 @@ He went in and saw Needleflame.
 
 She turned at the sound of Jace's footsteps. "Morophil says you're all about to fight Murmur together!"
 
-"Yes." Jace said. "If everything goes smoothly, Vorpil will have the trap ready and waiting for me to walk into it soon enough."
+"Yes," Jace said. "If everything goes smoothly, Vorpil will have the trap ready and waiting for me to walk into it soon enough."
 
 Morophil smiled. Needleflame glanced at her, then looked eager. "I want to jump in too."
 
-"I knew you'd say that. But neither I nor your father would agree." Jace said.
+"I knew you'd say that. But neither I nor your father would agree," Jace said.
 
-"Why not?" The little black dragon asked. "Tell me. How have I done since entering Auchindoun?"
+"Why not?" the little black dragon asked. "Tell me. How have I done since entering Auchindoun?"
 
 "Good, very good. Especially bringing back the potions in time."
 
 Jace said, taking the potion pouch the succubus handed him. It was already full of various potions the mages of Kirin'Var Village had prepared for him from Allerian Stronghold.
 
-Not just mana potions — there was even Nature Protection Potion, which could block thunderstorm elemental attacks.
+Not just mana potions — there was even a Nature Protection Potion, which could block thunderstorm elemental attacks.
 
 Though Murmur was an alien sound elemental, part of its power did originate from Draenor's primordial air. Kirin'Var Village had apparently already analyzed this powerful creature's abilities.
 
@@ -32,13 +32,13 @@ The Nature Protection Potion wouldn't make Jace immune to Murmur's sound waves, 
 
 Needleflame clutched Jace's sleeve tightly for a long moment, then ground her teeth. "Father won't have any problems. Everything will go smoothly. You won't need me for anything..."
 
-"But a mature team always needs someone to cover their backs." Jace said. "Right now, that's you. In a way, you're the most important link among us."
+"But a mature team always needs someone to cover their backs," Jace said. "Right now, that's you. In a way, you're the most important link among us."
 
 "I... understand." The little black dragon loosened her grip.
 
 "So where's the Destruction Potion?" Jace asked.
 
-"Those mages said making a Destruction Potion isn't simple. They can't finish it in a few days." Needleflame said quietly. "And they said that kind of potion can't be brewed properly in Terokkar Forest. They're waiting for Wildhammer Stronghold's reply."
+"Those mages said making a Destruction Potion isn't simple. They can't finish it in a few days," Needleflame said quietly. "And they said that kind of potion can't be brewed properly in Terokkar Forest. They're waiting for Wildhammer Stronghold's reply."
 
 Jace nodded, silently hoping it would be in hand before the portal opened. Dealing with Murmur without a Destruction Potion would be harder, but not impossible. He trusted Morophil could control that old warlock now.
 
@@ -58,17 +58,17 @@ But he also trusted Khadgar wasn't so easy to shake off.
 
 "Khadgar didn't tell anyone where he was going, did he?" Jace asked.
 
-"No." The demon said. "None of the mages here know where he went, master. Not even Amy Malin."
+"No," the demon said. "None of the mages here know where he went, master. Not even Amy Malin."
 
 Jace nodded, feeling for the potion pouch at his waist. "Then tell Amy to get ready to keep recording. I'm going to transmit the rest of the ethereal spells. Oh, and ask her how my parents are doing."
 
 After a moment, the demon said, "Amy says she visits your parents whenever she has the chance, but in the last few days with Khadgar gone, she has to take over his work, so she hasn't had the opportunity to go back. Also... can you get to the point, Amy Malin?"
 
-"Don't interrupt her." Jace snapped. "Whatever she says, you relay it!"
+"Don't interrupt her," Jace snapped. "Whatever she says, you relay it!"
 
-"I am a high-ranking Ered'ruin, Jace Sesso." The demon growled back with a burst of anger. "Don't shove your fragile mortal sentimentality into my ears!"
+"I am a high-ranking Ered'ruin, Jace Sesso," the demon growled back with a burst of anger. "Don't shove your fragile mortal sentimentality into my ears!"
 
-"Funny." Jace said. "If it weren't for my parents, for all this fragile mortal sentimentality, I'd have sent you straight back to Kil'jaeden by now. Now do your job and relay what she says!"
+"Funny," Jace said. "If it weren't for my parents, for all this fragile mortal sentimentality, I'd have sent you straight back to Kil'jaeden by now. Now do your job and relay what she says!"
 
 Kallrez was silent for a moment before finally speaking. "Everything is fine. Your father and mother. But they don't want Amy to tell you about them... Worried it would distract you from your fight in Draenor."
 
@@ -82,23 +82,23 @@ As he read the final scroll's last words and confirmed Kallrez's repetition had 
 
 All the draenei soul shards were spent. The ground was covered in scattered ash-gray soul dust. But at least the whole scroll had been delivered.
 
-"Amy Malin says Antonidas has designed a portal construction plan that can adapt to the conditions on the Telogrus Rift side, as judged by the ethereals." Kallrez said. "In the meantime, Dalaran and Quel'Thalas's most skilled portal-building arcanists have been arriving in Stormwind. They're just waiting for the ethereal spells to open a path between Azeroth and that void rift."
+"Amy Malin says Antonidas has designed a portal construction plan that can adapt to the conditions on the Telogrus Rift side, as judged by the ethereals," Kallrez said. "In the meantime, Dalaran and Quel'Thalas's most skilled portal-building arcanists have been arriving in Stormwind. They're just waiting for the ethereal spells to open a path between Azeroth and that void rift."
 
-"Our portal here is about halfway done too." Jace said. "Once Khadgar brings back good news, and after we deal with Murmur, both sides will need to find the right moment to link the portals."
+"Our portal here is about halfway done too," Jace said. "Once Khadgar brings back good news, and after we deal with Murmur, both sides will need to find the right moment to link the portals."
 
-"Amy says she's nervous." Kallrez said quietly.
+"Amy says she's nervous," Kallrez said quietly.
 
 Even though having a communication channel through a demon pact was already incredibly rare, at this moment Jace still wished he could hear Amy's real voice, not a demon's relay. He couldn't help feeling a pang of regret.
 
 Not just Amy. The wind blowing past the Tower of Ilgalar, the rustle of leaves outside, the birdsong in the woods, the distant flow of Nethergarde's river...
 
-Staring into the dark haze of the Twisting Nether, he almost felt like the two sides were like two spacecraft spinning toward each other, about to dock.
+Staring into the dark haze of the Twisting Nether, he almost felt that the two sides were like two spacecraft spinning toward each other, about to dock.
 
 Even though both ships had their own problems, the docking had to be seamless — distance, rotation speed, all perfectly precise. A single deviation on either side would mean total destruction, lost to the stars.
 
-"We'll succeed." Jace said. "Tell Amy we'll succeed. That's it for now, Lord Kallrez. I apologize for what I said earlier."
+"We'll succeed," Jace said. "Tell Amy we'll succeed. That's it for now, Lord Kallrez. I apologize for what I said earlier."
 
-"At your service whenever you need me, master." The demon said quietly.
+"At your service whenever you need me, master," the demon said quietly.
 
 The array burned out. The searing heat of shadow energy, mixed with soul dust, filled most of the room. Jace sat in the middle of it, head lowered, feeling drained.
 

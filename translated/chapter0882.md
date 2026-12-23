@@ -82,7 +82,7 @@ The smile on Sola's face froze. Slowly, quietly, she shifted her reflection's ga
 
 His eyes shifted, and he added, "Though there's not much difference at this point anyway."
 
-Jace had been thinking — if this thing could reflect a dragon's soul, then if they brought it back to Stormwind, wouldn't they not have to worry about Onyxia or some other black dragon suddenly showing up and seizing control of Stormwind Keep?
+Jace had been thinking — if this thing could reflect a dragon's soul, then if they brought it back to Stormwind, wouldn't they no longer have to worry about Onyxia or some other black dragon suddenly showing up and seizing control of Stormwind Keep?
 
 But then Azuregos's appearance had just extinguished the hope he'd kindled. This thing really wasn't as powerful as he'd hoped. Its magic had its limits after all.
 

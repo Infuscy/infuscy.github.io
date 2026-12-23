@@ -74,7 +74,7 @@ Jace wasn't surprised that the man had figured out exactly who he was. A wealthy
 
 "…to search for other allies, to help her summon her Burning Legion comrades to Azeroth to continue the invasion… just like the Dark Portal!" Pokodiaz said excitedly, finishing the thought.
 
-Jace had to admit this collector knew quite a bit. Strictly speaking, there was no essential difference between Medivh opening the Dark Portal and what Dasmora had planned — it was just that on Medivh's end, Sargeras himself was pulling the hands and Kil'jaeden was playing along, so naturally it didn't take a few thousand years to make progress.
+Jace had to admit this collector knew quite a bit. Strictly speaking, there was no essential difference between Medivh opening the Dark Portal and what Dasmora had planned — it was just that on Medivh's end, Sargeras himself was pulling the strings and Kil'jaeden was playing along, so naturally it didn't take a few thousand years to make progress.
 
 Jace gave Pokodiaz a rough account of the situation inside Eldre'Thalas and the satyrs in Maraudon. The goblin collector grew more and more excited as he listened, finally muttering to himself, "It seems that hidden things in that elven ancient city are far more numerous than I imagined. I should spend more money hiring people to go in and investigate. I heard the ogres are planning to attack that city — is that true?"
 

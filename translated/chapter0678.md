@@ -46,7 +46,7 @@ Andromath beckoned. "Over here, Jace. We have something we'd like to ask you."
 
 Jace walked over and heard the people beside him talking about the orcs of Grim Batol, the red dragons, and the black dragons, their words tinged with shock, disbelief…
 
-Reaching the table, the black-haired Archmage stared at him and said in a low voice, "Jace Sesso, you helped free the Dragonqueen from the orcs' captivity, and after returning to Stormwind you've just been wandering around? At the meeting a few days ago, Malin said you still wanted to learn a few fire spells… You're not planning to report to the Wizard's Sanctum at all? To me, or your teacher? You resolved Grim Batol — the fortress of the Dragonmaw orcs. Without taking that fortress, all of Khaz Modan could never know peace, and the lines of communication between Stromgarde, Stormwind, and Ironforge would never flow smoothly. Do you have any idea how great a contribution you've made to the Alliance? And then you… just say nothing?! I've had to go looking for you everywhere."
+When he reached the table, the black-haired Archmage stared at him and said in a low voice, "Jace Sesso, you helped free the Dragonqueen from the orcs' captivity, and after returning to Stormwind you've just been wandering around? At the meeting a few days ago, Malin said you still wanted to learn a few fire spells… You're not planning to report to the Wizard's Sanctum at all? To me, or your teacher? You resolved Grim Batol — the fortress of the Dragonmaw orcs. Without taking that fortress, all of Khaz Modan could never know peace, and the lines of communication between Stromgarde, Stormwind, and Ironforge would never flow smoothly. Do you have any idea how great a contribution you've made to the Alliance? And then you… just say nothing?! I've had to go looking for you everywhere."
 
 "Calm down, High Sorcerer Andromath," Jennea Cannon beside him reminded.
 
@@ -60,7 +60,7 @@ Andromath said, "The Kirin Tor got that part right, at least. There are more hid
 
 Maginor Dumas said, "Still, since Ironforge has notified us the crisis at Grim Batol has been resolved, we can at least breathe easier for a while."
 
-"Well said, Master." Andromath looked at Jace. "The King wishes to invite you and Mr. Grede Thunderfist to Stormwind Keep. Within a week, you may pick a time, or discuss it with Mr. Thunderfist. At that time, you may request entry into the Royal Mages, Jace. Isn't that what you've always wanted?"
+"Well said, Master." Andromath looked at Jace. "The King wishes to invite you and Mr. Grede Thunderfist to Stormwind Keep. Within a week, you may pick a time, or discuss it with Mr. Thunderfist. At that time, you may request entry into the Court Mages, Jace. Isn't that what you've always wanted?"
 
 "Really?" Jace asked.
 

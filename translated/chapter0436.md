@@ -92,7 +92,7 @@ Vereesa shot him a look. "That's a treasure of the Order of Tirisfal, and you wa
 
 "But the artifacts are still around." Vereesa looked at Jace. "May I hold it?"
 
-"Of course. I brought it here to show you." Jace said.
+"Of course. I brought it here to show you," Jace said.
 
 Vereesa nodded and carefully cupped the gem in her palm.
 
@@ -118,4 +118,4 @@ Jace nodded, and Vereesa continued, "Besides, trying to activate the power store
 
 Vereesa looked at him. "How would I know…"
 
-Jace sighed. "Blame myself…"
+Jace sighed. "My own fault…"

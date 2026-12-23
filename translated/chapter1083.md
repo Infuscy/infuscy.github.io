@@ -44,7 +44,7 @@ Jalane said, "Mainly I need to make another trip to Tarren Mill soon — evening
 
 "You wanted to talk about purifying the felcloth, didn't you?" Jace asked.
 
-"Right." Jalane said. "How about the Gilded Rose? My treat, Jace."
+"Right," Jalane said. "How about the Gilded Rose? My treat, Jace."
 
 "All right." Jace nodded.
 
@@ -84,6 +84,6 @@ Jalane glanced around at the nearby patrons, confirmed no one was eavesdropping,
 
 "I more or less understand," Jace said.
 
-Demon Armor, in the game, was a warlock self-buff that strengthened their own power — but evidently here, no one had yet figured out how to make it act safely on the warlock himself. Probably, over the next decade or so, it would be those warlocks who'd tortured their own skin with Demon Armor who'd finally found a way to coexist with the Demon Armor incantation and forge the version from the game.
+Demon Armor, in the game, was a warlock self-buff that strengthened their own power — but evidently here, no one had yet figured out how to make it act safely on the warlock himself. Probably, over the next decade or so, it would be those warlocks who'd tortured their own skin with Demon Armor who'd finally find a way to coexist with the Demon Armor incantation and forge the version from the game.
 
 A garment harder than a felguard's armor... Jace felt his anticipation was no less than Jalane's sitting right in front of him.

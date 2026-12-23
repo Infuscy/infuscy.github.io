@@ -40,7 +40,7 @@ Jace wiped it with the back of his hand — blood.
 
 "Your eyes too?"
 
-"...Also," Jace said, wiping the blood that had already gone tacky at the corner of his eye.
+"...Those too," Jace said, wiping the blood that had already gone tacky at the corner of his eye.
 
 Jace thought back to facing that drake earlier. Beyond the anxiety, the adrenaline, the desperate resistance, and the feeling of being completely out of his depth — how many other emotions had there been?
 

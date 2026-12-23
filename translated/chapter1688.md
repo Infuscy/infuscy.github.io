@@ -20,7 +20,7 @@ But whether it was because the Molten Core had collapsed, or because even the el
 
 This was the first time Jace had seen Anduin Lothar this close. Long before the Orc Wars, Lothar had already been a hero renowned across the Seven Kingdoms during the Gurubashi Troll Wars.
 
-He had grown up in Lordaeron, but had heard tales of this great warrior countless times since childhood. Over time, the memories of Lothar he'd brought from his previous life had gradually merged with the information from this world, and his view of the man was no longer limited to that of a story character or fictional figure.
+Jace had grown up in Lordaeron, but had heard tales of this great warrior countless times since childhood. Over time, the memories of Lothar he'd brought from his previous life had gradually merged with the information from this world, and his view of the man was no longer limited to that of a story character or fictional figure.
 
 So even if he felt things a bit differently, he could still understand what every Alliance member in this great hall felt in their hearts.
 
@@ -42,7 +42,7 @@ The paladin looked around at the Sons of Lothar leaders -- Danath and Kurdran --
 
 Whether it was an illusion or not, Jace felt that after hearing Turalyon's words, Anduin Lothar's body seemed to relax a little, even if it wasn't outwardly obvious.
 
-The pale grey sunlight seemed to shift, drawing closer to the Sons of Lothar and the Alliance Marshal they surrounded. If a wizard like him wasn't particularly sensitive to omens or the "revelations" of the Holy Light, many priests in the hall couldn't help but look up, gazing at the light streaming through the cracks above. They must have felt it too.
+The pale grey sunlight seemed to shift, drawing closer to the Sons of Lothar and the Alliance Marshal they surrounded. A wizard like him might not be particularly sensitive to omens or the "revelations" of the Holy Light, but many priests in the hall couldn't help but look up, gazing at the light streaming through the cracks above. They must have felt it too.
 
 For a moment, Jace felt as though he wasn't at the peak of Blackrock Spire at all, but back in that little church in the corner of Lordaeron's capital city -- small, dim, but warm.
 
@@ -50,7 +50,7 @@ For a moment, Jace felt as though he wasn't at the peak of Blackrock Spire at al
 
 Grede stared at the Sons of Lothar ahead as he spoke, then couldn't help but let out a long sigh. "Recite all my heroic deeds, the powerful enemies I've defeated, all those... profoundly philosophical and inspiring things I've said -- the ones I'm always telling you -- like you're reciting poetry."
 
-"The deep blue skies of Kirthaven, the magnificent scenery of Thundermar Peak, set against this solemn scene, ah." Saying this, the dwarf even couldn't help but squint his eyes.
+"The deep blue skies of Kirthaven, the magnificent scenery of Thundermar Peak, set against this solemn scene, ah." Saying this, the dwarf couldn't even help squinting.
 
 "No," Jace said.
 
@@ -74,6 +74,6 @@ Hearing this, Jace couldn't help but glance at the little black dragon perched u
 
 "Wait, what? Crazy elven murderer?"
 
-"Jace Sesso gets thrown in Dalaran's prison -- just imagine what happens to those mages... So the three of us will be a perfect match with that evil daughter of Deathwing, plus a green dragon who has no idea what's going on." The dwarf muttered quietly. "Anyway, the Order of Tirisfal's already been wiped out by Medivh. Nothing to be afraid of. Maybe we'll end up as neighbors with Lady Aegwynn at this rate."
+"Jace Sesso gets thrown in Dalaran's prison -- just imagine what happens to those mages... So the three of us will be a perfect match with that evil daughter of Deathwing, plus a green dragon who has no idea what's going on," the dwarf muttered quietly. "Anyway, the Order of Tirisfal's already been wiped out by Medivh. Nothing to be afraid of. Maybe we'll end up as neighbors with Lady Aegwynn at this rate."
 
 Hearing the idea of being neighbors with Aegwynn, Jace choked and coughed several times, then noticed that over by the Farstriders, Vereesa was glancing in his direction. When she caught his eye, she smiled. She probably had no idea what the tall human and short dwarf beside her were whispering about.

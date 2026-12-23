@@ -26,7 +26,7 @@ He fumbled through the void, searching for the bloody scent of the demonic contr
 
 "How is it? Have you reached the Telogrus Rift?" Jace asked.
 
-"I'm already inside this pathetic fragment." Kallrez muttered discontentedly. "When I crossed through that portal, I was under the monitoring of countless mages with all sorts of countermagic. Honestly, the greatest humiliation I've suffered since my birth."
+"I'm already inside this pathetic fragment," Kallrez muttered discontentedly. "When I crossed through that portal, I was under the monitoring of countless mages with all sorts of countermagic. Honestly, the greatest humiliation I've suffered since my birth."
 
 "But the ethereals' positioning was accurate enough. And it really is a pitiful, weak, shattered world. Turning it into fel-scorched wasteland would be no problem at all. What me and these mages are more worried about is... whether it can support a portal large enough for thousands of people to pass through."
 
@@ -36,7 +36,7 @@ That was indeed one of Jace's concerns too. Telogrus itself was already a fragme
 
 "What does Master Khadgar say?" Jace asked.
 
-"He believes the Eye of Dalaran's power is enough to sustain this world for several days, until all the soldiers have passed through." Kallrez said. "I've seen this so-called Eye of Dalaran. It's a rather enticing object. This human mage's judgment is sound."
+"He believes the Eye of Dalaran's power is enough to sustain this world for several days, until all the soldiers have passed through," Kallrez said. "I've seen this so-called Eye of Dalaran. It's a rather enticing object. This human mage's judgment is sound."
 
 "Several days? How many days exactly?" Jace frowned. "Can Khadgar and the mages find a way to hold it open a few more days?"
 
@@ -50,7 +50,7 @@ That was indeed one of Jace's concerns too. Telogrus itself was already a fragme
 
 He continued, "Once you've seen the kind of passages that connect to this world through the power of the Scepter of Sargeras... the passage in Nagrand was visible from hundreds of miles away. And north of Terokkar Forest, you could even see the void passage near the Throne of Kil'jaeden. Of course, I don't need to tell Khadgar this — he knows better than I do. If a new passage suddenly appears, even if all those eredar mages lose their ability to sense mana anomalies, they'd notice something wrong with their naked eyes."
 
-"Then you'll have to set out as early as possible." Kallrez said. "Khadgar wants to know — can the others help activate the portal on your end?"
+"Then you'll have to set out as early as possible," Kallrez said. "Khadgar wants to know — can the others help activate the portal on your end?"
 
 "No," Jace said. "Auchindoun still has hundreds of soldiers, laborers, and some powerful warlocks waiting for the demon lord they expect to descend. And the souls are waiting for my call to manifest and activate the portal. If I leave early, the situation could spiral completely out of control."
 

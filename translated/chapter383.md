@@ -66,7 +66,7 @@ Still no response.
 
 Jace watched the felhound, watching the tentacles raised high and swaying on its back. Suddenly, he reached out and, with his Gorefiend's Grasp, tore several of them clean off. The felhound, caught completely off guard, let out a shriek and was yanked half a meter toward Jace.
 
-Its four thick legs scrambled to right itself, and it charged straight at Jace, maw gaping wide to tear at him. Jace sidestepped easily. The hound fired one last tentacle at him, which he caught by hand.
+It scrambled on its four thick legs to right itself, and it charged straight at Jace, maw gaping wide to tear at him. Jace sidestepped easily. The hound fired one last tentacle at him, which he caught by hand.
 
 The spines at the tentacle's tip suddenly unfurled, like a fleshy flower opening to reveal the sucker within. Jace felt his very spirit tugged, as though hooked by something.
 

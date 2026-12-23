@@ -16,7 +16,7 @@ A lava river below was cut in two by a falling boulder, splitting into several b
 
 "You're sure the lava lord is guarding those caves?" Grede asked.
 
-"I'm not sure. But when we came in, I saw a lot of lava elementals guarding that area." Jace said. "Time's tight, Grede. We don't have other options. We have to go that way."
+"I'm not sure. But when we came in, I saw a lot of lava elementals guarding that area," Jace said. "Time's tight, Grede. We don't have other options. We have to go that way."
 
 Vereesa nodded, pointing at a distant patch of rolling, fire-breathing ash and smoke. "You need to go through that, Sola."
 
@@ -32,25 +32,25 @@ Fortunately, with the two dragons' flight speed, they didn't have to struggle th
 
 "Did Thaurissan's men take them out?" Grede asked.
 
-"I doubt his guards reacted that fast." Jace said. "If the ones willing to follow Thaurissan unconditionally can hold Executus's corpse and keep the elementals busy for us, I'll already be grateful."
+"I doubt his guards reacted that fast," Jace said. "If the ones willing to follow Thaurissan unconditionally can hold Executus's corpse and keep the elementals busy for us, I'll already be grateful."
 
-"I'm not sure how these Flamewakers died, but these lava elementals were shattered by extremely powerful Arcane blasts." Vereesa said. "Even though most of the energy has dissipated, I can still clearly smell the lingering traces."
+"I'm not sure how these Flamewakers died, but these lava elementals were shattered by extremely powerful Arcane blasts," Vereesa said. "Even though most of the energy has dissipated, I can still clearly smell the lingering traces."
 
 "Arcane?" Sola twisted her neck to look at Vereesa on her back. "Are you saying Shazzrah called the Flamewakers away to find Lord Garr -- not to join forces with him, but to kill him?"
 
-"I don't know... Could be a dwarven mage instead." Vereesa said hesitantly.
+"I don't know... Could be a dwarven mage instead," Vereesa said hesitantly.
 
 There was almost no doubt now. Shazzrah was planning to intercept and kill Garr and Geddon in the chaos, seizing the Prince of Air's binding for himself.
 
 He wanted to take advantage of this once-in-a-lifetime opportunity to merge the two halves of the binding and devour the Prince of Air's final soul fragment. If he succeeded, he'd become the most powerful being in the Firelands after Ragnaros himself -- and the next "Majordomo" would be his for the taking.
 
-"If Lord Roccor was right, Shazzrah clearly has his eye on the Prince of Air's binding too." Jace said. "We need to be ready to face both that Arcanist and the lava lord Garr at the same time."
+"If Lord Roccor was right, Shazzrah clearly has his eye on the Prince of Air's binding too," Jace said. "We need to be ready to face both that Arcanist and the lava lord Garr at the same time."
 
 Hearing that, everyone's expression turned serious.
 
 Grede raised an eyebrow. "If they're fighting each other, that's a good thing, isn't it?"
 
-"That's true." Vereesa said.
+"That's true," Vereesa said.
 
 The cave was spacious enough deep inside, but the tunnel wasn't straight. Sharp rock spikes jutted everywhere. Thick smoke from crevices blocked the view. It was no longer good for flying.
 
@@ -62,7 +62,7 @@ Jace chanted a Mage Armor spell to prepare. Sola cast Gift of the Wild.
 
 The hall was filled with faint smoke. Compared to the lava lakeshore, it even felt somewhat chilly. This cold wasn't natural. Jace felt it was familiar... it was the --
 
-"The Prince of Air's binding is here, Jace." Grede said quietly, staring into the depths of the mist, watching for any movement.
+"The Prince of Air's binding is here, Jace," Grede said quietly, staring into the depths of the mist, watching for any movement.
 
 "What about Garr?" Needleflame asked.
 
@@ -76,13 +76,13 @@ If he'd already taken the Prince of Air's binding, that meant Garr was either de
 
 "How many?" Sola whispered.
 
-"Only two." Vereesa said quietly.
+"Only two," Vereesa said quietly.
 
-"Five against two. We've got the advantage." Grede muttered, tightening his grip on the Sulfuron Hammer.
+"Five against two. We've got the advantage," Grede muttered, tightening his grip on the Sulfuron Hammer.
 
 "You think I'd believe the Dark Iron clan's prophecy like Executus did? Let myself be intimidated by some ridiculous fake? The Firelord's might cannot be imitated by mortals. And the Sulfuron's flames are not something this cold and fragile mortal world can bear..." The voice from the depths switched to Elemental. "You want to prove your loyalty, Gehennas? Then help me kill these mortals who think they can challenge the gods. Prove you're worthy of being Majordomo."
 
-"Yes, Lord Shazzrah." Another Flamewaker responded from the smoke in Elemental.
+"Yes, Lord Shazzrah," another Flamewaker responded from the smoke in Elemental.
 
 "Good..."
 

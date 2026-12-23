@@ -62,7 +62,7 @@ Azeroth's histories put a price on every school, and the oldest price is a catas
 
 - Rome's oldest law code, the Twelve Tables (c. 450 BCE), already punished whoever "chanted an evil spell" (*qui malum carmen incantassit*), as Pliny quotes it (*Natural History* 28.17–18).
 - European courts executed some 40,000 to 60,000 people for witchcraft between about 1450 and 1750. Johann Weyer, whose demon catalogue is the root of Spell 6, wrote *De praestigiis daemonum* (1563) to argue that most of the accused were deluded or ill, not guilty.
-- Belief did harm without courts too. Around 815 a crowd near Lyon was ready to stone four strangers said to have fallen from the storm-ships (Spell 36); in 1732 the villagers of Medveđa dug up and staked their dead as vampires (Spell 19).
+- Belief did harm without courts too. Around 815 a crowd near Lyon was ready to stone four strangers said to have fallen from the storm-ships (Spell 36); in 1732, in the Serbian village of Medveđa, graves were opened and the dead judged to be vampires were beheaded and burned (Spell 19).
 
 **Plain rules for the roots**
 
@@ -113,7 +113,7 @@ The Arcane is the magic of Order, studied in the libraries of Dalaran and fed by
 **Casting**
 
 1. Choose a beast or a humanoid within thirty yards; the spell takes no undead, demons, elementals or machines.
-2. Shape the change for a second and a half.
+2. Shape the change for a second and a half (a shade longer today).
 3. Keep every weapon off it: any damage breaks the spell, and you can hold only one creature in that shape at a time.
 
 **Promised effect:** the target becomes a harmless sheep that wanders, unable to fight or cast, and heals quickly, for up to a minute. Later glyphs and tomes add a pig, a turtle, a black cat, a rabbit and more. In *Warcraft II* the change was permanent.
@@ -202,7 +202,7 @@ Fel is the magic of Disorder: the green fire of the Twisting Nether and the Burn
 
 ### 7. Rain of Fire
 
-**Source:** *Warcraft: Orcs & Humans* (1994), human conjurer; *Warcraft III* (2002), the pit lord and the doom guard; *World of Warcraft* (2004), warlock · **Seal:** Gold
+**Source:** *Warcraft: Orcs & Humans* (1994), human conjurer; *Warcraft III: The Frozen Throne* (2003), the pit lord and the doom guard; *World of Warcraft* (2004), warlock · **Seal:** Gold
 
 **You need:** nothing in Classic; since *Legion* (2016), soul shards.
 
@@ -228,7 +228,7 @@ Fel is the magic of Disorder: the green fire of the Twisting Nether and the Burn
 
 1. Draw on a captured soul (in Classic, a shard from Drain Soul) and shape it into a green stone.
 2. Give the stone away if you like; anyone in your party can carry one.
-3. For a whole raid, open a Soulwell (*The Burning Crusade*): for two minutes anyone can take a stone from it.
+3. For a whole raid, open a Soulwell (from *The Burning Crusade*): today anyone can take a stone from it for two minutes.
 
 **Promised effect:** crushing the stone restores health in an instant: a quarter of the user's health today, a fixed amount by rank in Classic.
 
@@ -281,7 +281,7 @@ The Light is the force of creation and hope. Priests of the Church of the Holy L
 **Casting**
 
 1. Choose a wounded ally within forty yards.
-2. Channel the Light through yourself for two and a half seconds.
+2. Channel the Light through yourself for two and a half seconds (in Classic).
 3. In *Warcraft III*, turn the same spell on an undead enemy, and it burns instead of heals.
 
 **Promised effect:** a slow, strong heal, the heaviest of the paladin's everyday spells. In *Warcraft III* it healed the living and seared the undead.
@@ -448,8 +448,8 @@ Shadow is the Light's opposite, and the Void is shadow at its deepest: the realm
 
 **Casting**
 
-1. Gather Insanity with your shadow spells.
-2. When it is full, erupt into Voidform.
+1. In *Legion*, gather Insanity with your shadow spells.
+2. When it is full, erupt into Voidform (since *Shadowlands*, Voidform is a cooldown instead).
 3. Ride it while it lasts; in *Legion* it consumed your Insanity ever faster, until it ran out.
 
 **Promised effect:** the priest becomes a thing of shadow, and every shadow spell grows stronger while the form lasts.
@@ -562,7 +562,7 @@ Life wells up through the Emerald Dream and the Wild Gods: Cenarius of the fores
 
 **Root:** the Second Merseburg Charm, written in Old High German in the 10th century on a spare page of a Latin service book, now at Merseburg Cathedral, and found there in 1841. Phol and Wodan ride into the woods; the foal of Balder sprains its foot; goddesses sing charms over it in vain, until Wodan charms it as he well knows how: *ben zi bena, bluot zi bluoda, lid zi geliden, sose gelimida sin*, "bone to bone, blood to blood, limb to limbs, as if they were glued". Healing charms built on the same words were still sung over sprains in Europe centuries later.
 
-**Kinship:** Echo. A god healing his horse.
+**Kinship:** Echo. A god healing a horse.
 
 ## Chapter VI — Death
 
@@ -596,7 +596,7 @@ Death is the force of the Shadowlands, and on Azeroth it means necromancy: the n
 2. Channel for four seconds as ghouls tear up out of the earth around you, one after another.
 3. Let them swarm the enemy until they fall apart.
 
-**Promised effect:** a horde of ghouls that fights for you for about forty seconds. In *Wrath of the Lich King* you could raise it every twenty minutes at first, every ten from patch 3.3.0.
+**Promised effect:** a horde of ghouls that fights for you: for about forty seconds in *Wrath of the Lich King*, when you could raise it every twenty minutes at first, every ten from patch 3.3.0.
 
 **Root:** the army of the dead that a priest saw in Normandy. Orderic Vitalis, a monk of Saint-Évroul, records in his *Ecclesiastical History* (Book VIII, written c. 1133–35) that on the night of 1 January 1091 the priest Walchelin, coming home from a sick parishioner, met a vast host passing along the road: peasants carrying burdens, women riding saddles studded with burning nails, clergy, and knights in black. He knew some of them as men who had died. Walchelin called it *familia Herlechini*, Herlechin's household, the troop later known as the Wild Hunt. He tried to take one of its riderless horses as proof and was burned by its stirrup.
 
@@ -646,7 +646,7 @@ Death is the force of the Shadowlands, and on Azeroth it means necromancy: the n
 
 **Promised effect:** a few seconds of the lich's nature, without becoming one.
 
-**Root:** Bata's heart. In the Egyptian *Tale of Two Brothers*, on the Papyrus D'Orbiney (British Museum, c. 1200 BCE, under Seti II), the younger brother Bata goes to the Valley of the Cedar and places his heart on the top of a cedar's blossom, so that no one can kill him. When the tree is cut down he dies, and his brother Anpu searches seven years for the heart; he finds it, puts it in a bowl of cold water, and Bata lives again. Warcraft's liches keep their life outside the body the same way, in a phylactery that must be destroyed before they truly die.
+**Root:** Bata's heart. In the Egyptian *Tale of Two Brothers*, on the Papyrus D'Orbiney (British Museum, c. 1200 BCE, under Seti II), the younger brother Bata goes to the Valley of the Cedar and places his heart on the top of a cedar's blossom, so that no one can kill him. When the tree is cut down he dies, and his brother Anpu searches for the heart for more than three years; he finds it, puts it in a bowl of cold water, and Bata lives again. Warcraft's liches keep their life outside the body the same way, in a phylactery that must be destroyed before they truly die.
 
 **Kinship:** Echo. The word "lich" itself is Old English *līc*, a corpse; the lich with a phylactery is a creation of 1970s tabletop role-playing games, but the hidden heart is three thousand years older.
 
@@ -666,7 +666,7 @@ Fire, water, earth and air are the stuff of the physical world, and each has its
 
 **Promised effect:** a bolt that strikes one enemy and jumps to those around it.
 
-**Root:** Jupiter Elicius, "Jupiter who is drawn out". Livy writes that King Numa taught the pontiffs a rite for drawing lightning down from the sky (1.20.7), and that his successor Tullus Hostilius, trying it from Numa's notes and getting it wrong, was struck by lightning and burned with his house (1.31.8; Livy's first book dates from c. 27–25 BCE). Pliny adds that the annals told of lightning both called down and compelled by such rites (*Natural History* 2.140). The Romans also had the grounding charm: lightning was believed never to strike the laurel, and the emperor Tiberius put on a laurel wreath whenever the sky threatened thunder (Suetonius, *Tiberius* 69).
+**Root:** Jupiter Elicius, "Jupiter who is drawn out". Livy writes that King Numa raised an altar to him on the Aventine, to draw out the gods' will (1.20.7), and that his successor Tullus Hostilius, performing the secret rite from Numa's notes and getting it wrong, was struck by lightning and burned with his house (1.31.8; Livy's first book dates from c. 27–25 BCE). Pliny adds that the annals told of lightning both called down and compelled by such rites (*Natural History* 2.140). The Romans also had the grounding charm: lightning was believed never to strike the laurel, and the emperor Tiberius put on a laurel wreath whenever the sky threatened thunder (Suetonius, *Tiberius* 69).
 
 **Kinship:** Echo.
 
@@ -732,7 +732,7 @@ Fire, water, earth and air are the stuff of the physical world, and each has its
 2. Bind frost and fire into one bolt: three seconds of casting in *Wrath of the Lich King*, under two today.
 3. Let it strike; it burns and chills at once, slowing the target.
 
-**Promised effect:** a bolt of both elements that counts as whichever the target resists less.
+**Promised effect:** a bolt of both elements; in *Wrath of the Lich King* it counted as whichever the target resisted less.
 
 **Root:** Ginnungagap, the Yawning Gap. In Snorri Sturluson's *Gylfaginning* (5, c. 1220), before the world was made there was the gap between cold Niflheim in the north and burning Muspell in the south. Its northern part filled with ice and rime, its southern part with sparks and glowing embers. Where the rime met the warm air it thawed and dripped, and from the drops life quickened in the shape of the giant Ymir, from whose body the world was made.
 
@@ -776,12 +776,12 @@ Spirit is the fifth element that binds the other four, and the realm of ancestor
 
 ### 40. Hex
 
-**Source:** *Warcraft III* (2002), the troll shadow hunter hero; *World of Warcraft: Wrath of the Lich King* (2008), shaman · **Seal:** Gold
+**Source:** *Warcraft III: The Frozen Throne* (2003), the troll shadow hunter hero; *World of Warcraft: Wrath of the Lich King* (2008), shaman · **Seal:** Gold
 
 **Casting**
 
 1. Choose a humanoid or a beast: within twenty yards in *Wrath*, thirty today.
-2. Shape the hex for a second and a half.
+2. Shape the hex for a second and a half (a shade longer today).
 3. Keep the frog unharmed; damage may break the hex, and you can hold only one at a time.
 
 **Promised effect:** the enemy becomes a frog that cannot attack or cast, for thirty seconds in *Wrath* and a minute today. In *Warcraft III* the shadow hunter's hex made any harmless critter.
@@ -790,7 +790,7 @@ Spirit is the fifth element that binds the other four, and the realm of ancestor
 
 **Kinship:** Echo.
 
-**Note:** the shadow hunter's world is borrowed. Warcraft's trolls call their spirits loa, the old French spelling of the *lwa* of Haitian Vodou, and two of their loa carry real lwa names: Bwonsamdi, modelled on Baron Samedi, the lwa of the dead, and Dambala. Vodou is a living religion; the trolls' voodoo is a fantasy built from its names.
+**Note:** the shadow hunter's world is borrowed. Warcraft's trolls call their spirits loa, the older French spelling of the *lwa* of Haitian Vodou, and two of their loa carry real lwa names: Bwonsamdi, modelled on Baron Samedi, the lwa of the dead, and Dambala. Vodou is a living religion; the trolls' voodoo is a fantasy built from its names.
 
 ### 41. Bloodlust
 

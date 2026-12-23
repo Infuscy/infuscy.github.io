@@ -106,7 +106,7 @@ That's what he said, but Jace's heart was still pounding. After all, there weren
 
 Maybe it was the training he'd been doing with Grede this past month that had helped him grow quite a bit.
 
-Now he understood even more deeply why Grede had him practicing the sword. Before the spells he'd mastered could make a qualitative difference in helping him, all these casters lacked the ability to protect themselves.
+Now he understood even more deeply why Grede had him practicing the sword. Until a caster's spells grew strong enough to make a real difference, casters like these lacked the ability to protect themselves.
 
 At this stage, close-combat technique and physical fitness were incredibly important in actual fights. Magic could only play a supporting role.
 
@@ -128,7 +128,7 @@ Back then Jace still hadn't figured out what was going on, and he'd been afraid 
 
 But no matter how strong he was… he was still just a mortal. Since Jace had already set foot on this path, he shouldn't be afraid of this man. Gakin's knowledge, on the other hand, was far more important to him.
 
-Jace asked. "So you don't hold a grudge about the night I hit you with Fear?"
+Jace asked, "So you don't hold a grudge about the night I hit you with Fear?"
 
 "On the path of pursuing the dark arts, there are sacrifices and setbacks far greater than that," Gakin said. "But a sacrifice can never be without value. I think the reward this time around is meeting you."
 
@@ -138,8 +138,8 @@ Jace thought it over. "I have conditions too."
 
 "Money is a must, but it's secondary," Jace said. "After I join, the first thing you do is teach me a spell that's actually worth something."
 
-"Now that's the spirit. That meat-headed fool Erlan would never make a demand like that in his life. And this — this is exactly why we founded this organization, Jace." Gakin said excitedly. "Rest assured, on your very first day I'll teach you a spell that's absolutely worth your while. You'll be satisfied."
+"Now that's the spirit. That meat-headed fool Erlan would never make a demand like that in his life. And this — this is exactly why we founded this organization, Jace," Gakin said excitedly. "Rest assured, on your very first day I'll teach you a spell that's absolutely worth your while. You'll be satisfied."
 
 "Also, I'm not your student," Jace added.
 
-"Of course. We're partners. Colleagues. Friends." Gakin said with a smile.
+"Of course. We're partners. Colleagues. Friends," Gakin said with a smile.

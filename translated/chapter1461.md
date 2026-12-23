@@ -42,7 +42,7 @@ Considering that before Medivh's birth, Sargeras' soul had been attached to Aegw
 
 Whatever the case, Jace looked at the brief notation and couldn't avoid thinking about worst-case scenarios.
 
-"Damn. I don't even know what to say." Khadgar muttered beside him. "So many of these books and records — any one of them would cause an uproar if it found its way to the Kirin Tor. And here they're as freely available as apples on a Dalaran roadside. I'm almost starting to wonder if the Dark Titan left these here deliberately — fake documents meant to mislead our research, designed to send scavengers like the Violet Eye down the wrong path."
+"Damn. I don't even know what to say," Khadgar muttered beside him. "So many of these books and records — any one of them would cause an uproar if it found its way to the Kirin Tor. And here they're as freely available as apples on a Dalaran roadside. I'm almost starting to wonder if the Dark Titan left these here deliberately — fake documents meant to mislead our research, designed to send scavengers like the Violet Eye down the wrong path."
 
 Even as he said it, he was happily flipping through each scroll and manual under the pretense of looking for Aegwynn's clues, completely absorbed. Every now and then he'd glance at the arcane constructs passing in the distance, like a student reading contraband under the teacher's nose during study hall.
 
@@ -66,7 +66,7 @@ If she'd confirmed Ulthalesh's existence and wanted to take it by force, Jace wo
 
 So why, after that day, did she immediately return to Karazhan and wake her husband's spirit-shade, having him help search through centuries-old records about the Scepter of Sargeras in this library?
 
-The Scepter of Sargeras had already been destroyed. Aegwynn knew that perfectly well — she'd even thanked Jace for completing what she couldn't do. So if this wasn't about searching for evidence, confirming that Jace had used Ulthalesh to destroy the staff, it was a waste of effort.
+The Scepter of Sargeras had already been destroyed. Aegwynn knew that perfectly well — she'd even thanked Jace for completing what she couldn't do. So if this wasn't about searching for evidence, confirming that Jace had used Ulthalesh to destroy the scepter, it was a waste of effort.
 
 But on the other hand, besides Ulthalesh, there were countless other methods laid out here for destroying the Scepter of Sargeras and the Dark Titan's avatar. If Jace weren't holding it right now, the name Ulthalesh wouldn't stand out among this mountain of books.
 

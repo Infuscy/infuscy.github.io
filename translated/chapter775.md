@@ -2,7 +2,7 @@
 
 He hadn't even left the passage yet when the noise hit him from every direction — the buzz of conversation, laughter… the clang of hammers on anvils, even the churning of lava echoing from somewhere deep and rolling closer.
 
-Stepping out of the tunnel, across the dark street stood a towering stone wall carved with all manner of doorways and windows. Many of the doorways hung signs, most of them bearing the mark of an anvil or a hammer and chisel. Dwarves argued and chatted outside no end of them.
+Stepping out of the tunnel, across the dark street stood a towering stone wall carved with all manner of doorways and windows. Many of the doorways had signs hanging, most of them bearing the mark of an anvil or a hammer and chisel. Dwarves argued and chatted outside no end of them.
 
 He looked up. Ancient stone arches, a dozen meters high, supported the cavern ceiling, carved with dense, enormous Dwarven runes — plain yet solemn.
 
@@ -20,7 +20,7 @@ But he wandered the streets for a good while, his ears nearly ringing from the c
 
 He'd figured that in a bustling city like this, with shops and markets everywhere, finding a place to stay would be easy. He hadn't expected to wander himself dizzy without any luck. Ironforge seemed to be a ring-shaped colossal city, much like Grim Batol — after walking a while, he felt as though he'd looped back to where he started. But his instincts told him Ironforge's scale couldn't possibly be small enough to circle in that little time… so he'd better find a guard and ask for directions.
 
-In the game, Stormwind's soldiers were decked out in silver armor from head to toe, but here on Stormwind's streets, Jace had rarely seen guards dressed so intimidatingly — only the royal guards inside Stormwind Keep came close.
+In the game, Stormwind's soldiers were decked out in silver armor from head to toe, but on the streets of this world's Stormwind, Jace had rarely seen guards dressed so intimidatingly — only the royal guards inside Stormwind Keep came close.
 
 But Ironforge was a different story.
 
@@ -30,7 +30,7 @@ Layer upon layer of gray-white pauldrons, trimmed in gold and red, sat on their 
 
 And beneath those enormous helmets and pauldrons, the chest guards and leg guards were no less extravagant — thick steel plates, iron rings, and chains, clanking and clattering with every step, like walking mechanical golems.
 
-Jace had glimpsed Ironforge guards like this from a distance before the Dark Portal, but they'd been far away on the front line, crashing headfirst into a sea of pitch-black felguard. Jace's battle mages had been on the flanks, and those savage dwarven axemen hadn't been armored nearly so heavily, so he'd never had the chance to see them up close.
+Jace had glimpsed Ironforge guards like this from a distance before the Dark Portal, but they'd been far away on the front line, crashing headfirst into a sea of pitch-black felguard. Jace and the battle mages had been on the flanks, and those savage dwarven axemen hadn't been armored nearly so heavily, so he'd never had the chance to see them up close.
 
 It was genuinely hard to imagine the scale of smithing and mining required to arm every guard in the city like this. Probably the hammering and forge-fire that filled the entire city, the rumble of magma rolling deep below — that was the confidence behind it all.
 

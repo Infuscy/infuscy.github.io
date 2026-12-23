@@ -76,7 +76,7 @@ For someone who'd eaten Redridge stew, the flavor was on the bland side — but 
 
 Furlbrow said, "I don't know much about herbs. Can you describe what it looks like?"
 
-"Purple." Jace pulled out the picture and description he'd copied from the library and said, "Big bright pink flowers, long stems…"
+"Purple-pink." Jace pulled out the picture and description he'd copied from the library and said, "Big bright pink flowers, long stems…"
 
 Furlbrow took the picture from his hand and studied it carefully. "Four-petaled flowers, bright pink four-petaled flowers, with long stamens in the middle. I remember those."
 

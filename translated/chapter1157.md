@@ -8,7 +8,7 @@ At first Jace thought there must be some magical device on this ship that could 
 
 Aside from an arcanist serving as navigator, there were no other mages on this vessel of the Farstriders — and this arcanist wasn't even a member of the Magisters. The reason for this difference could probably only be attributed to the superior seamanship and shipbuilding technique of the high elves.
 
-Not only was the sailing smoother and faster, not to mention there were several Farstriders on board, plus a mage, plus a Ranger Lord who — having failed to take part in Jace's battles several times now — spent the whole voyage staring at the sea, hoping some brainless sea beast would jump up of its own accord looking for death.
+The sailing was not only smoother and faster; there were also several Farstriders on board, plus a mage, plus a Ranger Lord who — having failed to take part in Jace's battles several times now — spent the whole voyage staring at the sea, hoping some brainless sea beast would jump up of its own accord looking for death.
 
 In short, this voyage shouldn't have anything to worry about.
 
@@ -44,7 +44,7 @@ While the dockworkers helped unload the cargo, a lieutenant commander in blue pl
 
 "Pendant? It sounds like you know exactly what King Magni Bronzebeard is going to give you," Vereesa said.
 
-"A treasure forged from Onyxia's dragon blood, Vere." Jace said in a low voice. "At first I thought that blood would be roughly like a gemstone — just cut it and put a metal chain on it or something."
+"A treasure forged from Onyxia's dragon blood, Vere," Jace said in a low voice. "At first I thought that blood would be roughly like a gemstone — just cut it and put a metal chain on it or something."
 
 Vereesa nodded in understanding. "Even a young dragon's blood isn't easy to work with, Jace. Black dragon blood especially — once it's been properly preserved and solidified, it's as hard as volcanic rock. Let alone a giant like Onyxia. Think of the wounds that blood had to repair and heal — it absolutely can't be treated as an ordinary hard gemstone… I imagine a magic pendant forged from Onyxia's dragon blood should also grant powerful resistance."
 
@@ -104,7 +104,7 @@ His father's and mother's eyes kept wandering around curiously. Although Jace re
 
 "I can't wait."
 
-Henny looked around the house excitedly, from the living room to the corridor beside it, the staircase, the side rooms. She went all the way to the second floor, then lay across the window of one of the bedrooms and refused to leave, wanting to take in more of the view stretching from the Park all the way to the harbor.
+Henny looked around the house excitedly, from the living room to the corridor beside it, the staircase, the side rooms. She went all the way to the second floor, then leaned on the windowsill in one of the bedrooms and refused to leave, wanting to take in more of the view stretching from the Park all the way to the harbor.
 
 "You see this? You can see the harbor from here! When I was little I always dreamed of owning a house with a view of the sea, Jace. I'm almost a little regretful I didn't run down here to find you with your father earlier. For a long time as a child, I associated the sea with serious books, holy hymns, and choir singing."
 
@@ -124,7 +124,7 @@ Stormwind's Park was somewhat similar to Stratholme's river valley district in c
 
 But it had the same problem: although both Stormwind and Stratholme were port cities, these places were all blocked from the view by walls, tall buildings, or woods, making it very hard to see the sea.
 
-Stormwind's Park being able to see the sea was only after Deathwing had blown it up. So the houses near the cathedral and harbor along the canal did have a unique advantage.
+Stormwind's Park only got a sea view after Deathwing blew it up. So the houses near the cathedral and harbor along the canal did have a unique advantage.
 
 After seeing the whole house — upper and lower floors and basement — Jace brought his parents around back to look at the stable. Jace knew this was the part his old man was most looking forward to.
 

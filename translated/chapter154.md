@@ -16,7 +16,7 @@ Kael'fal said, "Since the days of the Kaldorei Empire, our ancestors fought the 
 
 "Why are you the one in such a hurry?" Kael'fal asked.
 
-His gaze lingered on Grede a moment longer when he looked at him.
+His gaze lingered on Grede a moment longer.
 
 He glanced at the eye patch, then at Grede's hand. "Jace Sesso wouldn't happen to be talking about you, would he? Is your missing eye the result of bat venom?"
 

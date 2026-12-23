@@ -1,4 +1,4 @@
-## Chapter 19: The Dead Awakens
+## Chapter 19: The Dead Awaken
 
 "Hand me that." Jace passed Grede a small copper spoon.
 

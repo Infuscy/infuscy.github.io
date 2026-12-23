@@ -4,7 +4,7 @@ It wasn't just Vereesa looking forward to having a chance to eat at Thelsamar ag
 
 By then, once he'd recovered, maybe he could even compete with those two idiots to see who could really hold their liquor…
 
-I wonder if there's a status-boosting spell in Shadow magic that increases alcohol tolerance.
+He wondered if Shadow magic had a status-boosting spell that raised alcohol tolerance.
 
 Everyone had their own wishes. Grede wanted to grow stronger, advancing toward his goal of becoming a "true Mountain King." Vereesa hoped to become a respected Farstrider ranger like her sister — maybe even Silvermoon's Ranger-General one day… or at least a Ranger Lord like Lor'themar Theron.
 
@@ -24,9 +24,9 @@ But since it was for his parents, he could just register it under Mom and Dad's 
 
 The next morning, after saying goodbye to Amy, Master Malin, and Grede, Jace set out on his journey back to Stormwind.
 
-Riding with the supply wagons heading to Nethergarde Keep, cutting through the Black Morass into southern Elwynn and reaching the town of Darkshire took upwards of a week.
+Riding with the supply wagons returning from Nethergarde Keep, cutting through the Black Morass into southern Elwynn and reaching the town of Darkshire took upwards of a week.
 
-While they were in the swamp, Jace had hoped that with the Dark Portal closed, the shadow hanging over all of Duskwood might disperse a little — just like the Blasted Lands, suppressed by the darkness.
+While they were in the swamp, Jace had hoped that with the Dark Portal closed, the shadow hanging over all of Duskwood might disperse a little, as the darkness weighing on the Blasted Lands had.
 
 But when it came to Deadwind Pass, he realized that Duskwood's shadow really had nothing to do with the Dark Portal at all.
 

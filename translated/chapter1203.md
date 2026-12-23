@@ -30,7 +30,7 @@ Jace walked down the stairs to the library, where the young mage was still hard 
 
 "I'm planning to head back to Stormwind to deliver a letter to Vereesa, and then go see the king. Should be back in a few days," Jace said. "I know it sounds a bit strange, but you can trust that succubus. As long as I'm still alive, she shouldn't do anything to hurt us."
 
-Amy gave a slightly helpless smile and said, "I may well be thrown into the Violet Hold by now, but at the very least I'm still a member of the Kirin Tor, Jace, so I know exactly what kind of relationship exists between a succubus and a warlock. If a succubus can't be trusted by a warlock, Dalaran would never have nearly been destroyed by countless demons and warlocks back then."
+Amy gave a slightly helpless smile and said, "I may well end up in the Violet Hold before long, but at the very least I'm still a member of the Kirin Tor, Jace, so I know exactly what kind of relationship exists between a succubus and a warlock. If a warlock couldn't trust a succubus, Dalaran would never have nearly been destroyed by countless demons and warlocks back then."
 
 At this her expression suddenly changed. She asked, "You said you wanted to see King Varian?"
 
@@ -62,7 +62,7 @@ Thinking of those scratches and cracks, Jace couldn't help but press a hand to h
 
 "Miss Morophil and Mr. Sazeno and I are quite familiar with each other by now," Sola said.
 
-Leaving Stonewatch, he looked back at the Taralfsin Crystal, now hidden among the forest with few traces visible, and Jace couldn't help but feel a warmth in his heart.
+Leaving Stonewatch, Jace looked back at the Taralfsin Crystal, now hidden among the forest with few traces visible, and couldn't help but feel a warmth in his heart.
 
 Friends so willing to help him, and a mage tower of his own — even though it was home to a bunch of demons… but at least those demons didn't mean any harm for the moment, and they were an important part of the tower too.
 

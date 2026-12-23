@@ -58,7 +58,7 @@ In the morning, arriving at the Altar of Storms, the moment Kallrez saw Jace he 
 
 Kallrez immediately said, "Of course you're patient, you slick-skinned little pink meat! You can still hop about here, while I'm locked in this open-air prison without being able to move a muscle!"
 
-"Best get used to it sooner rather than later," Jace said, glanced at the words on the paper, and asked, "Vurosk. What does that mean?"
+"Best get used to it sooner rather than later," Jace said, then glanced at the words on the paper, and asked, "Vurosk. What does that mean?"
 
 "You might as well just show me the characters directly — your ridiculous mouthparts are insulting our ancient language," Kallrez said with displeasure.
 

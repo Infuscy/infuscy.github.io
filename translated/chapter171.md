@@ -12,7 +12,7 @@
 
 "I know just as little about the contents of this order as you do, Lady Mavis," Dushan replied wearily.
 
-The moment Jace said that, a murmur rippled through the entire conference hall. Even Aethas Sunreaver, who had kept silent ever since entering the room, unconsciously turned to speak with the Stromgarde scholar beside him.
+The moment Jace had named Gorefiend, a murmur rippled through the entire conference hall. Even Aethas Sunreaver, who had kept silent ever since entering the room, unconsciously turned to speak with the Stromgarde scholar beside him.
 
 Because Teron Gorefiend and his forces were, aside from the Blackrock orcs occupying Blackrock Spire, the only confirmed Horde army still remaining on Azeroth.
 
@@ -34,7 +34,7 @@ He wasn't suppressing his anger — he genuinely didn't care.
 
 Because he was getting closer and closer to the advancing edge of Deathwing's plan, and compared to that destructive force, one that could bring about a true apocalypse, these people's attitudes — whether praise or disdain — didn't matter one bit.
 
-Jace placed his materials on the table. Kel'Thuzad took the letter he had copied out in his own hand and passed it to his student — the one who had been handling the reading of materials all along, Bromiam. Bromiam was quite young, probably only twenty-five or twenty-six, but the ring he wore was already the sigil of a Dalaran mage.
+Jace placed his materials on the table. Kel'Thuzad took the letter Jace had copied out by hand and passed it to his student — the one who had been handling the reading of materials all along, Bromiam. Bromiam was quite young, probably only twenty-five or twenty-six, but the ring he wore was already the sigil of a Dalaran mage.
 
 In other words, he was already a full-fledged mage. Given his age and talent, admission into the Kirin Tor was probably only a few years away. No wonder Kel'Thuzad trusted him so much.
 

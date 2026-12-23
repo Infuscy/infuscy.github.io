@@ -68,7 +68,7 @@ With that thought, he could only sigh, raise his arm, brace the spear, and searc
 
 The sky gradually darkened. Seeing he still hadn't had any luck, a shadow slipped through the water toward him. Jace held his breath, locked on, and readied to stab again...
 
-Suddenly, a whoosh — an arrow flew in from the distance and pierced the fish clean through. The current washed it to his feet. Jace picked up the arrow — it was a deep-green, sturdy barbed pike.
+Suddenly, a whoosh — an arrow flew in from the distance and pierced the fish clean through. The current washed it to his feet. Jace picked up the fish by the arrow — it was a deep-green, sturdy barbed pike.
 
 Even pierced by a Kaldorei silver arrow, it still thrashed wildly, trying to rear up and bite his face. "We're starving here, Jace," Vereesa shouted from the riverbank.
 

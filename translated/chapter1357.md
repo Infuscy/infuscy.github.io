@@ -22,13 +22,13 @@ An orc warlock was hit by a soul-skull flying out of the gate. His soul was ripp
 
 Sabellian watched the warlock's corpse tumble down the nearby steps. "Today really doesn't seem like a good day to attack the Auchenai priests."
 
-"No day is a good day." Jace said. "Our goal is to make Vorpil think today is."
+"No day is a good day," Jace said. "Our goal is to make Vorpil think today is."
 
-"True enough." Sabellian said. "But I don't like spending mana helping these inferior demon worshippers..."
+"True enough," Sabellian said. "But I don't like spending mana helping these inferior demon worshippers..."
 
-"I can't help either." Jace said.
+"I can't help either," Jace said.
 
-"Then try to make yourself useful." Sabellian said. "Pick up your sword, or whatever weapon you can find on the ground. Tap into that red dragon blood Alexstrasza gave you..."
+"Then try to make yourself useful," Sabellian said. "Pick up your sword, or whatever weapon you can find on the ground. Tap into that red dragon blood Alexstrasza gave you..."
 
 Jace pulled a rusted longsword from a nearby bone pile. Lordaeron make, no question — left behind from the first time the Alliance and the Auchenai priests had attacked the Shadow Council's orcs in Auchindoun together.
 
@@ -100,9 +100,9 @@ That single word disrupted the old warlock's magical focus like a counterspell. 
 
 "What are you talking about?"
 
-"Wait." Sabellian murmured. "Shit."
+"Wait," Sabellian murmured. "Shit."
 
-"The spirits of the martyrs guarding Auchindoun told my necromancers." Maladaar said. "Black dragons have infiltrated Auchindoun, using illusion magic to deceive your eyes. Those fel orcs are disguised by black dragon magic..."
+"The spirits of the martyrs guarding Auchindoun told my necromancers," Maladaar said. "Black dragons have infiltrated Auchindoun, using illusion magic to deceive your eyes. Those fel orcs are disguised by black dragon magic..."
 
 Jace's scalp went numb. These Auchenai priests could forcibly enslave souls. If they commanded the souls to tell them about the Shadow Council's situation, the souls had no choice but to talk.
 

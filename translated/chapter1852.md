@@ -12,19 +12,19 @@ For a Farstrider like her, picking out her companions among these hooded figures
 
 Grede Thunderfist watched the ranger sit down beside him and grinned. "How many demons did you bag today, eh? Felhounds don't count."
 
-"Didn't keep count." Vereesa answered flatly, quickly glancing across the table at the two silent dragons and the big yellow cat perched on a chair staring up at her.
+"Didn't keep count," Vereesa answered flatly, quickly glancing across the table at the two silent dragons and the big yellow cat perched on a chair staring up at her.
 
 The dwarf shrugged. "That demon called Mannoroth's trying to attack the Gilneans' Silverlaine Keep, use it as a base to hold off the Alliance counterattack. But his buddies have pretty much all been driven back to the Twisting Nether by now. He's not long for this world either. So, little elf -- we won't have many demons left to kill soon. Gotta make the most of every chance we get."
 
-"A lot of demons escaped into Alterac Valley. A lot escaped into the village of Deathknell to the north, and the valleys beyond." Vereesa said. "Some of the Burning Legion commanders are still out there. They might try to summon more demons here. Anyway, after this mess, the clean-up work's going to be even more troublesome than hunting down the orcs after the war."
+"A lot of demons escaped into Alterac Valley. A lot escaped into the village of Deathknell to the north, and the valleys beyond," Vereesa said. "Some of the Burning Legion commanders are still out there. They might try to summon more demons here. Anyway, after this mess, the clean-up work's going to be even more troublesome than hunting down the orcs after the war."
 
 "So bottom line -- we'll never run out of enemies. You can count on that, dwarf."
 
-"Too bad the biggest one got taken off the board early." Grede muttered, taking a gulp of his ale.
+"Too bad the biggest one got taken off the board early," Grede muttered, taking a gulp of his ale.
 
 Silence settled over the table. Nobody seemed willing to pick up that thread. Finally, the dwarf broke it. "Uh... any new leads?"
 
-"Vaelastrasz found the Chain of Will." Vereesa said quietly.
+"Vaelastrasz found the Chain of Will," Vereesa said quietly.
 
 "That's great. That's... good news, right?" Grede pulled his chair closer to the elf. "Don't you guys have that thing -- sympathy, or whatever?"
 
@@ -44,11 +44,11 @@ He looked at the people around the table. "Why're you all moping? Didn't you hea
 
 "Speaking of demons..." He turned to Vereesa and Needleflame. "I heard from Turalyon that those two demons were with you when you went into the Undercity. They -- especially the imp -- could definitely find him. Where'd they go? Why haven't I heard either of you mention them?"
 
-"They were with us at first." Needleflame said softly. "Then all the braziers turned red. All the demons trying to surround us were running away. The paladins' light was getting dimmer and dimmer. One of the paladins collapsed from exhaustion. Turalyon decided to get us out of there as fast as possible instead of waiting to die. Vereesa's sister was watchful ahead, in case demons or other shadow monsters ambushed us, so I had to keep moving with Sister Vereesa Windrunner. You were in a bad state then, Vereesa."
+"They were with us at first," Needleflame said softly. "Then all the braziers turned red. All the demons trying to surround us were running away. The paladins' light was getting dimmer and dimmer. One of the paladins collapsed from exhaustion. Turalyon decided to get us out of there as fast as possible instead of waiting to die. Vereesa's sister was watchful ahead, in case demons or other shadow monsters ambushed us, so I had to keep moving with Sister Vereesa Windrunner. You were in a bad state then, Vereesa."
 
-"I know. I'm sorry, Needleflame." Vereesa said.
+"I know. I'm sorry, Needleflame," Vereesa said.
 
-"I'm not blaming you." The little black dragon said. "I'm saying -- after that, the whole Undercity fell into chaos. I never saw Mistress Morophil again."
+"I'm not blaming you," the little black dragon said. "I'm saying -- after that, the whole Undercity fell into chaos. I never saw Mistress Morophil again."
 
 "Looks like those ugly snaggle-toothed orcs were right after all." Grede slammed the table. "Once a demon lord like the Defiler shows up, every demon summoned by every warlock betrays their 'master' and swears allegiance to the demon king instead. Is that surprising? Not at all. Demons worship power, magic, status. They'd never truly see mortals as worthy of their loyalty!"
 
@@ -86,7 +86,7 @@ Vereesa was about to draw her sword when the mage quickly pulled back his hood, 
 
 "What are you doing here?" Grede scurried back, whispering urgently. "Aren't you supposed to be dead?"
 
-"Not yet, High King." Khadgar said, setting the strange short staff -- wrapped tight in magically enchanted cloth -- on the table.
+"Not yet, High King," Khadgar said, setting the strange short staff -- wrapped tight in magically enchanted cloth -- on the table.
 
 He opened a corner just enough to reveal a hint of crimson magical light within.
 
@@ -100,7 +100,7 @@ Sola didn't dare look, but the moonlight in her eyes had begun to cloud over, gr
 
 Needleflame reached out to touch it, but Khadgar slapped her hand away and covered it up again.
 
-"Not yet, little one." The mage said. "It seems everyone here happens to be free. I've got an important task that needs your help. And I think you'll all be very interested. However, you need to know this mission is extremely dangerous. If anything goes wrong, everyone could..."
+"Not yet, little one," the mage said. "It seems everyone here happens to be free. I've got an important task that needs your help. And I think you'll all be very interested. However, you need to know this mission is extremely dangerous. If anything goes wrong, everyone could..."
 
 "I'm in." Several voices spoke at once.
 

@@ -72,7 +72,7 @@ Mathias lowered his voice. "And Dumas... the Mage Quarter has no motive to smear
 
 Jace shook his head. "What if there are black dragons or succubi disguised as Wizard's Sanctum members? That situation is hard to judge by motive alone."
 
-"Then they'd need a more plausible identity to hide behind." Mathias said. "The Kirin Tor is obviously a better fit than the Wizard's Sanctum—especially given that your relationship with the Kirin Tor is already tense enough."
+"Then they'd need a more plausible identity to hide behind," Mathias said. "The Kirin Tor is obviously a better fit than the Wizard's Sanctum—especially given that your relationship with the Kirin Tor is already tense enough."
 
 "True." Jace asked, "Any recent news on Kel'Thuzad? Is he still alive?"
 
@@ -92,8 +92,8 @@ But at the same time, he couldn't just dismiss the suspicion. As the saying went
 
 "What about Archmage Vargoth?" Jace asked.
 
-"He secured a seat on the Council of Six. Ansirem Runeweaver chose to drop out of the competition." Mathias replied. "Though even if he hadn't, Runeweaver's odds weren't great. Master Vargoth won a lot of support thanks to his legendary experiences in Draenor. Do you suspect Vargoth? He was indeed staying in the Mage Quarter during that period with many of those who returned from Kirin'Var Village."
+"He secured a seat on the Council of Six. Ansirem Runeweaver chose to drop out of the competition," Mathias replied. "Though even if he hadn't, Runeweaver's odds weren't great. Master Vargoth won a lot of support thanks to his legendary experiences in Draenor. Do you suspect Vargoth? He was indeed staying in the Mage Quarter during that period with many of those who returned from Kirin'Var Village."
 
-"A little, especially his students." Jace said. "The Blackrock Spire offensive is imminent. I can't go to Lordaeron. I'll discuss this with Master Khadgar—he'll help you."
+"A little, especially his students," Jace said. "The Blackrock Spire offensive is imminent. I can't go to Lordaeron. I'll discuss this with Master Khadgar—he'll help you."
 
 "I'll keep an eye on him," Mathias said.

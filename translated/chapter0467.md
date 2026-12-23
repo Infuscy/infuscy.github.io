@@ -64,7 +64,7 @@ Though that thought had been extinguished in an instant by Azgoth's wild laughte
 
 He had, indeed, felt that fully released smugness.
 
-By now Zardeth was still trying his hand at it with relish — after all, none of them had tried it many times, and the afternoon was still long. After he'd practiced to the point of exhaustion, Jace stood up. "I want to give it another try too."
+By now Zardeth was still trying his hand at it with relish — after all, none of them had tried it many times, and the afternoon was still long. Once Zardeth had practiced to the point of exhaustion, Jace stood up. "I want to give it another try too."
 
 Zardeth nodded. Jace walked to the front of the group and slowly closed his eyes, savoring that feeling from back then...
 

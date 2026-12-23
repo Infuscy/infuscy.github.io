@@ -40,7 +40,7 @@ Could this thing have belonged to Medivh's dark servants — those fallen, undea
 
 That would more or less explain why the book hadn't been ruined by necrotic energy. After all, it had been carried by undead themselves!
 
-So this Kirin Tor mage had found this record — and then died misfortunately…
+So this Kirin Tor mage had found this record — and then met an unfortunate end…
 
 Or had he died first, and then found this booklet? After all, this mage had still been chasing all manner of treasures even after death. Otherwise he wouldn't have tracked Jace and Grede all this way, following the Flowing Ice Crystal's power.
 

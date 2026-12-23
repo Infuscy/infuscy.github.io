@@ -22,7 +22,7 @@ Because not a single dragonkin -- not even a single orc -- had appeared along th
 
 "Are there still orcs in the Blackwing halls?" Alleria asked. "I thought the black dragon had completely abandoned them."
 
-"Dragonmaw orcs, Alleria." Khadgar answered. "Many Dragonmaw orcs came to Blackrock Spire after Grim Batol fell. They once served Deathwing, tending his eggs. I imagine Nefarian recruited some of his father's old subordinates to return to the same work in the Blackwing hatchery."
+"Dragonmaw orcs, Alleria," Khadgar answered. "Many Dragonmaw orcs came to Blackrock Spire after Grim Batol fell. They once served Deathwing, tending his eggs. I imagine Nefarian recruited some of his father's old subordinates to return to the same work in the Blackwing hatchery."
 
 "You were on Draenor during that time. How do you know so much about what happened after Grim Batol fell?" Kurdran asked. "I don't even know that, and Grim Batol is my homeland."
 
@@ -40,7 +40,7 @@ He spent the entire journey familiarizing himself with the long activation incan
 
 "Guard this tablet with your life, Sazeno. That's your most important task this whole Blackrock Spire trip." He stared at the imp in his bag.
 
-"As long as you don't tell Morophil my true name, that damned female demon, anything goes, master." The imp said miserably.
+"As long as you don't tell Morophil my true name, that damned female demon, anything goes, master," the imp said miserably.
 
 And so they climbed higher, until they reached another heavy stone door.
 
@@ -64,7 +64,7 @@ Needleflame froze. She looked up toward the top of the door. The scale-patterned
 
 "You know who I am." She spoke in Draconic.
 
-"I have never seen your face, nor heard your voice before, nor seen you fly. But I have felt your blood -- pure and strong, reminding us of a magnificence long past. When dragons ruled the seas and the skies, when our father dominated the world, and all living things loved him, worshipped him... When I felt your blood, I knew. Father and brother succeeded." The voice answered.
+"I have never seen your face, nor heard your voice before, nor seen you fly. But I have felt your blood -- pure and strong, reminding us of a magnificence long past. When dragons ruled the seas and the skies, when our father dominated the world, and all living things loved him, worshipped him... When I felt your blood, I knew. Father and brother succeeded," the voice answered.
 
 "What's he saying?" Dagran Thaurissan looked back and forth. "What are you hesitating for, little black dragon? Open the door! We're attacking!"
 
@@ -90,6 +90,6 @@ Jace quickly stepped forward and grabbed Needleflame's hand. She clutched his ha
 
 "I believe in you, Jace Sesso..." She said in Draconic.
 
-"I'll prove your choice was right, Needleflame." Jace replied.
+"I'll prove your choice was right, Needleflame," Jace replied.
 
 Needleflame was a drake. Nefarian was a true dragon, an ancient prince. Jace knew very well how much willpower a drake needed to defy such a dragon's command. Even Sola, who wasn't a black dragon, had already gone pale.

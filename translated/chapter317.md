@@ -64,7 +64,7 @@ Jace had seen the ring of light flicker clearly, but right now he couldn't think
 
 After spending an hour or two wrestling with this one incantation and a mess of different casting gestures, Jace felt his energy flagging.
 
-Even if a spell wasn't successfully cast, just the process of guiding magical energy in between consumed mana.
+Even if a spell wasn't successfully cast, the mere process of guiding the magical energy still consumed mana.
 
 Jace sat down and caught his breath. After quieting down and thinking for a moment, a spell from the game suddenly came to mind with an effect much like this one — the Shadow Shield a warlock got after sacrificing its voidwalker minion.
 

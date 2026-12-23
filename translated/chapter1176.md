@@ -46,7 +46,7 @@ Yet accompanying the piercing shrieks of shadow were the distinct screams and pl
 
 The green dragon's body shuddered at the look, rapidly beating her wings a few times before steadying herself.
 
-At the same time, the mist drifting above the forest was suddenly swept aside by a pair of raised brown demon wings. Kallrez emerged from within, revealing his head fixed intently on them, casually tossing the corpse of a dead ogre he'd been carrying to his feet.
+At the same time, the mist drifting above the forest was suddenly swept aside by a pair of raised brown demon wings. Kallrez emerged from within, revealing his head, his gaze fixed intently on them, casually tossing the corpse of a dead ogre he'd been carrying to his feet.
 
 Jace looked at the dead ogre corpses and said, "You violated my orders?"
 

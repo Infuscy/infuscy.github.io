@@ -10,7 +10,7 @@ Jace clutched his hood and red cap, both flapping wildly in the wind, as he stud
 
 "I'm a warlock, not some kind of thief." Jace looked toward the far bank. "Are you sure we should cut straight through the forest over there?"
 
-"Of course. Following the main road to Raven Hill would take at least two or three days." Vereesa said. "I came through here once for a look around — nothing dangerous. Don't tell me you're afraid of a few beasts prowling around in the middle of the night?"
+"Of course. Following the main road to Raven Hill would take at least two or three days," Vereesa said. "I came through here once for a look around — nothing dangerous. Don't tell me you're afraid of a few beasts prowling around in the middle of the night?"
 
 Vereesa had a point. The last time he and Grede had traveled to Duskwood, the two of them had been in a state where even handling a few gnolls nearly cost them their lives. Three or four months later, things were completely different.
 

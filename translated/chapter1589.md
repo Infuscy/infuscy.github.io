@@ -20,7 +20,7 @@ With Garr's cave collapsed, Jace had no idea how to navigate through the middle 
 
 "I don't want to lose such a powerful source of shadow energy!" the imp shrieked.
 
-"We don't have to fight Ragnaros to the death, imp." Grede said. "Didn't Lokhtos say it before? Once we destroy all the fire runes, Molten Core will collapse completely, cutting this world off from the Firelands! That means the Firelord will be locked out, right? Just two more fire runes left! We've already killed the most powerful flamewakers and the mightiest elemental rulers! That Golemagg couldn't stand up to more than a few blows from my hammer and Muradin Bronzebeard's!"
+"We don't have to fight Ragnaros to the death, imp," Grede said. "Didn't Lokhtos say it before? Once we destroy all the fire runes, Molten Core will collapse completely, cutting this world off from the Firelands! That means the Firelord will be locked out, right? Just two more fire runes left! We've already killed the most powerful flamewakers and the mightiest elemental rulers! That Golemagg couldn't stand up to more than a few blows from my hammer and Muradin Bronzebeard's!"
 
 Grede trailed off, realizing no one was responding. He looked at Vereesa and Jace. "That's right, isn't it? As long as we destroy the runes..."
 
@@ -86,7 +86,7 @@ Then a roar, so deep it seemed to come from the abyss itself, drowned out every 
 
 "Mohn... Mohn?"
 
-Jace turned to look at everyone. They'd all heard it. "What does 'Mor' mean?!" Needleflame shouted.
+Jace turned to look at everyone. They'd all heard it. "What does 'Mohn' mean?!" Needleflame shouted.
 
 "Mohn." Grede stared blankly, raising his arm to point at the rune beside Jace. "Mohn."
 

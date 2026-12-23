@@ -8,7 +8,7 @@ The past two days had been overcast, but the rain held off all the way to the Ma
 
 Standing before the study, Jace pushed back his hood and saw Malin at the door in conversation with a man dressed as a priest.
 
-The priest was an unfamiliar face, but he immediately reminded Jace: his illness was cured, but he hadn't given a report back to the Cathedral of Light.
+The priest was an unfamiliar face, but the sight of him immediately reminded Jace: his illness was cured, but he hadn't given a report back to the Cathedral of Light.
 
 He'd told the cathedral's priests that he'd taken a Restorative Potion and left town, but nearly a month had passed. He ought to go to the cathedral and explain in person.
 

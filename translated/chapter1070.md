@@ -100,7 +100,7 @@ After the rumble of fire and earth subsided, the area finally quieted for a mome
 
 "How can there still be a troll army?" Vereesa frowned. "Hakkar's avatar has been smashed — and this many Atal'ai are still willing to defend him to the death?!"
 
-"No." Sola said in a low voice. "I can feel it. These are the undead…"
+"No," Sola said in a low voice. "I can feel it. These are the undead…"
 
 Before she'd finished, Jace saw, in the shadows ahead, a pale, shifting mass — a swarm of walking skeletons of every shape and size. Troll-built, but also elven, human, even dwarven in frame.
 

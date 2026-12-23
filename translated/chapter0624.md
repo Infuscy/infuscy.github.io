@@ -58,7 +58,9 @@ He'd almost forgotten what being suddenly charmed felt like. Only after this cha
 
 But by the time he snapped back to his senses, the succubus seemed to have already finished asking her question. What had she asked?
 
-"Who matters most to you, master?" Jace glanced at her. "Naturally… you."
+"Who matters most to you, master?"
+
+Jace glanced at her. "Naturally… you."
 
 He smiled as he said it. Morophil's expression immediately went cold.
 
@@ -74,7 +76,9 @@ Jace smiled. "I've always wanted to ask — is it really that easy to tell when 
 
 "Fine, we'll talk about that another time. Next I'm going to try the Death Coil incantation," Jace said, untying the straps of his pack. "Starting with your soul."
 
-"Wait, why?" Morophil said. "Just to test it? I mean, what if you succeed on the first try…" Jace looked at her slightly panicked, flickering gaze and cut her off. "How was that? Any improvement?"
+"Wait, why?" Morophil said. "Just to test it? I mean, what if you succeed on the first try…"
+
+Jace looked at her slightly panicked, flickering gaze and cut her off. "How was that? Any improvement?"
 
 The succubus blinked, and the fel fire in her eyes steadied bit by bit.
 

@@ -90,7 +90,7 @@ Grede couldn't help but laugh. Vereesa glared at him until his smile vanished, t
 
 Everyone at the table was stunned. Jace asked, "You're willing to room with demons?"
 
-"I've realized that although demons have already begun to encroach upon the Nightmare, I know nothing about demons whatsoever — that really shouldn't be," Sola said. "They're both experts on demons. I'd like to learn more about demons from them."
+"I've realized that although demons have already begun to encroach upon the Dream, I know nothing about demons whatsoever — that really shouldn't be," Sola said. "They're both experts on demons. I'd like to learn more about demons from them."
 
 "Ah, kind Miss Sola." Morophil raised her head. "Truly moving. I'll hold nothing back..."
 

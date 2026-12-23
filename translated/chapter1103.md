@@ -6,7 +6,7 @@ Morophil was a demon devoted entirely to combat and slaughter. Even when injured
 
 Vereesa had lost the fight, so her injuries were naturally more serious than Morophil's. Once the rush of battle had faded, pain and exhaustion had crawled over her in a hurry.
 
-Jace gave her a Restorative Potion first to stabilize her condition. After getting back to Darkshire and taking Morophil to the inn, he brought her to see the priests.
+Jace gave her a Restorative Potion first to stabilize her condition. After getting back to Darkshire and taking Morophil to the inn, he brought Vereesa to see the priests.
 
 She'd been wounded by shadow, and he was still being tormented by shadow himself, not yet fully recovered. They might as well go together.
 
@@ -14,7 +14,7 @@ By now there were still a few people waiting outside the town's temporary church
 
 Because if you actually ran into a diseased creature carrying corruption, and left it untreated all night, by the next day it could turn into a fatal wound beyond saving — and might even spread.
 
-Vereesa leaned against the wall beside her, covering her mouth as she coughed a few times. "If I'd known I'd be fighting Morophil, I should've brought a vial of Sunwell water."
+Vereesa leaned against the wall beside him, covering her mouth as she coughed a few times. "If I'd known I'd be fighting Morophil, I should've brought a vial of Sunwell water."
 
 Jace glanced at her. "You say that like she ambushed you."
 
@@ -94,7 +94,7 @@ Jace was a little surprised Vereesa still remembered his parents' names — he'd
 
 "Gryphon?" Vereesa asked.
 
-"No." Jace said immediately. "They can't ride gryphons, and they should have a lot of luggage and goods to move. Ship it all over on gryphons? And if we used that many gryphons to help with the move in Lordaeron, we'd have to report it to King Terenas. I don't want to set foot in that palace even one more time."
+"No," Jace said immediately. "They can't ride gryphons, and they should have a lot of luggage and goods to move. Ship it all over on gryphons? And if we used that many gryphons to help with the move in Lordaeron, we'd have to report it to King Terenas. I don't want to set foot in that palace even one more time."
 
 "Neither do I," Vereesa said.
 

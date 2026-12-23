@@ -80,7 +80,9 @@ Listening to Grede, Jace recalled how the Grim Batol dungeon map in the game was
 
 He'd originally been planning to rely on his vague memory of the game's map, passed off as something he'd read in the library, to brief Grede and Vereesa on what the inside might look like. But since Grede had said all that, and given the gap between the game and reality he'd already realized, he figured there was no point in lecturing them. A game scene couldn't possibly beat a Wildhammer dwarf's own depiction.
 
-"Sounds solid, Grede," he said. "Then I'm counting on you," Vereesa said.
+"Sounds solid, Grede," he said.
+
+"Then I'm counting on you," Vereesa said.
 
 "Of course." Grede puffed out his chest. "Still… three of us attacking Grim Batol. If anyone else had told me that, I never would have believed them. This is one of the most terrifying fortresses in the world."
 

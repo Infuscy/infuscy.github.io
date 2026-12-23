@@ -38,7 +38,7 @@ Walking out of that crypt, seeing Dar'Khan and his accomplices standing not far 
 
 But he hadn't expected this one battle to send out such enormous ripples — and that was with both Varian and Belo'vir deliberately downplaying the incident.
 
-If word that an elven magister had assassinated the Kingdom of Stormwind's magical advisor spread to Ironforge, Kul Tiras, or even Lordaeron and Arathi?
+If word that an elven magister had tried to assassinate the Kingdom of Stormwind's magical advisor spread to Ironforge, Kul Tiras, or even Lordaeron and Arathi?
 
 Plenty of northerners might even be sorry that this dark mage hadn't died at the hands of an elven mage.
 
@@ -46,7 +46,7 @@ That elven mage back in the Town Hall had mentioned how all Shadow researchers u
 
 After all, Belo'vir had caught it too — and given him a look telling him not to run his mouth.
 
-Right now, Jace recalled the words Archmage Malin had spoken to him beyond the Dark Portal.
+Right now, Jace recalled the words Archmage Malin had spoken to him at the Dark Portal.
 
 There were as many opinions as there were people. Aside from close friends, across the Seven Kingdoms — including the dwarves and elves — there probably weren't many ordinary people who genuinely wished him a long life. Especially after Medivh had opened the Dark Portal.
 

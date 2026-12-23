@@ -78,7 +78,7 @@ Much of the software for serving is public. How the service runs day by day is k
 |---|---|---|---|
 | How 1214 was trained | That training went on from October's weights, and how far they moved, as the files show | The [V4.1 report](https://arxiv.org/abs/2609.19969), which describes September's model | [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
 | What self-feedback means | One sentence in [October's announcement](https://api-docs.deepseek.com/news/news261017/) | Nothing | [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
-| What runs behind the name in the API | That it's 1214 | Nothing | [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
+| Whether the API builds its prompts with the released code | That it serves 1214 | Nothing | [30](../chapters/30-what-changed-in-1214.md#what-isnt-public) |
 
 ## Values without a reason
 
@@ -111,7 +111,7 @@ An empty cell means that the choice is built into the code or the prompts, and h
 ## What looks like a gap, but isn't
 
 - **The settings.** All 87 are public. [Appendix A](A-config-field-guide.md) lists them.
-- **The design of 1214.** It's the same as September's. The files of all three versions can be compared, and only those that write prompts differ ([chapter 30](../chapters/30-what-changed-in-1214.md#compare-the-files-first)).
+- **The design of 1214.** It's the same as September's. The files of all three versions can be compared, and among those with code and settings, only the ones that write prompts differ ([chapter 30](../chapters/30-what-changed-in-1214.md#compare-the-files-first)).
 - **What older reports hold.** V4.1's report builds on V4's, and V4's on V3's and V3.2's. A step that one of them leaves out is often explained in an earlier one.
 - **Tests by others.** Several outside testers have published results for 1214 ([appendix F](F-outside-evaluations.md)).
 

@@ -20,11 +20,11 @@ Dazarm IV had said its goodbyes to Jace, but its massive headless body left on A
 
 This was enough to show that Dar'Khan had some experience dealing with felhounds. His decision to cut off its head felt more like venting or making a statement.
 
-Right now, Jace glanced toward the tree line where Morophil was hiding, wanting to see if the succubus had taken any serious injuries. But Morophil seemed unwilling to respond to his command and show herself.
+Just then, Jace glanced toward the tree line where Morophil was hiding, wanting to see if the succubus had taken any serious injuries. But Morophil seemed unwilling to respond to his command and show herself.
 
 He knew that in front of a paladin — or an aspiring paladin — who'd just called upon the Holy Light, Morophil naturally had no desire to appear. Through the Soul Link Jace could tell her injuries weren't serious, so he didn't press it.
 
-Still, given that they'd just fought side by side in a very real sense, and Morgan had witnessed the whole thing from a jackalope's-eye view, there was nothing left he hadn't seen — and whatever he shouldn't have seen, he'd seen it all.
+Still, given that they'd just fought side by side in a very real sense, and Morgan had witnessed the whole thing from a front-row seat, there was nothing left he hadn't seen — and whatever he shouldn't have seen, he'd seen it all.
 
 Even if he hadn't noticed during the fight, he'd at least seen the felhound's corpse by now.
 

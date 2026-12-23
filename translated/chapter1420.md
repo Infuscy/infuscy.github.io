@@ -10,25 +10,25 @@ Khadgar didn't seem surprised to see Jace showing up in the middle of the night.
 
 "But that strange rain tonight was your doing, wasn't it? Master Runeweaver sensed the source of the magic was the Pig and Whistle."
 
-"That's what I came to tell you." Jace said. "It was Aegwynn. She was waiting for me there."
+"That's what I came to tell you," Jace said. "It was Aegwynn. She was waiting for me there."
 
 "Aegwynn... I can't say I'm surprised." Khadgar sighed faintly, rubbing his forehead. "When I heard the archbishop's speech at the Cathedral of Light today, I had a feeling she might come find you. Destroying the Scepter of Sargeras means a lot to her."
 
 "You knew she was hiding in Stormwind?" Jace asked.
 
-"A feeling, Jace." Khadgar said. "Sometimes arcane insight is more mysterious than the Holy Light. It's impossible to explain clearly, especially when dealing with mages like Aegwynn. What did you tell her? You didn't actually say you summoned the Holy Light to destroy the scepter, did you? She'd never believe that. Don't forget — she tried it herself centuries ago."
+"A feeling, Jace," Khadgar said. "Sometimes arcane insight is more mysterious than the Holy Light. It's impossible to explain clearly, especially when dealing with mages like Aegwynn. What did you tell her? You didn't actually say you summoned the Holy Light to destroy the scepter, did you? She'd never believe that. Don't forget — she tried it herself centuries ago."
 
-"I didn't say that." Jace said. "I told her it was the Book of Fel Names. The grimoire's already been torn up, and it's in the Kirin Tor's hands now. I don't think she'll be so wary of me anymore."
+"I didn't say that," Jace said. "I told her it was the Book of Fel Names. The grimoire's already been torn up, and it's in the Kirin Tor's hands now. I don't think she'll be so wary of me anymore."
 
 Khadgar nodded. "In any case, Lady Aegwynn is stubborn and headstrong, does things her own way... but she doesn't hurt people without reason. As long as you don't go looking for her with any ulterior motives, you'll be fine."
 
 "What about Karazhan, then?" Jace asked. "Would entering Karazhan count as 'reason to hurt us'? She did build that tower."
 
-"No need to worry about that." Khadgar said. "I wouldn't have brought it up if I wasn't sure. She stopped considering that tower her personal property long ago. But now that you mention it — does this mean you're willing to come to Karazhan with me?"
+"No need to worry about that," Khadgar said. "I wouldn't have brought it up if I wasn't sure. She stopped considering that tower her personal property long ago. But now that you mention it — does this mean you're willing to come to Karazhan with me?"
 
-"Yes." Jace said. "Honestly, I'm pretty interested in some of Medivh's research."
+"Yes," Jace said. "Honestly, I'm pretty interested in some of Medivh's research."
 
-"People have a lot of misconceptions about Medivh, Jace." Khadgar said. "When I first arrived at Karazhan, my teacher seemed strange. Moody, difficult, liked testing people. The Kirin Tor's demon scholars thought he might have been tainted by demonic power. But I didn't see many signs."
+"People have a lot of misconceptions about Medivh, Jace," Khadgar said. "When I first arrived at Karazhan, my teacher seemed strange. Moody, difficult, liked testing people. The Kirin Tor's demon scholars thought he might have been tainted by demonic power. But I didn't see many signs."
 
 "It was only afterward that I learned he'd been fighting the Dark Titan's soul inside him the whole time. The person I met was probably him during one of his 'normal' periods. At the same time, he did a lot of research on controlling demonic and shadow power. He ultimately lost that long struggle, but I think that research could help you."
 
@@ -38,11 +38,11 @@ Khadgar nodded. "In any case, Lady Aegwynn is stubborn and headstrong, does thin
 
 "By the way, we're heading to Lordaeron in a few days. I remember you're from Brill. Are you and Lady Vereesa Windrunner coming back with us?"
 
-"No." Jace said. "I'm planning to go to Grim Batol with them."
+"No," Jace said. "I'm planning to go to Grim Batol with them."
 
 "Ah." Khadgar nodded. "So Lord Kurdran wasn't joking. I wish you a smooth journey. Once I'm back in Dalaran and finish dealing with everything from Draenor, I'll come find you in Stormwind."
 
-"Good." Jace replied.
+"Good," Jace replied.
 
 ---
 
@@ -50,13 +50,13 @@ That morning, the sky was perfectly clear, not a cloud in sight. The weather was
 
 "The Midsummer Fire Festival is still over a month away. I wouldn't have dared to schedule a trip to Grim Batol in the middle of that before." Vereesa walked beside Jace. "Not even on a dragonhawk. We'd have to cross the entire Blackrock Mountain. Way too dangerous."
 
-"Don't remind me." Grede said. "Remember how we first went to Grim Batol? On foot. How long did that take? Almost a month round trip."
+"Don't remind me," Grede said. "Remember how we first went to Grim Batol? On foot. How long did that take? Almost a month round trip."
 
-"And that doesn't include the gryphon ride to Menethil Harbor." Vereesa said.
+"And that doesn't include the gryphon ride to Menethil Harbor," Vereesa said.
 
-"True." Grede said.
+"True," Grede said.
 
-"We should be thanking Lady Sola for that." Jace said.
+"We should be thanking Lady Sola for that," Jace said.
 
 Sola lowered her head modestly, brushing back her windblown golden hair with a smile. She'd been keeping this elven form ever since returning from Draenor. After they'd defeated Onyxia, her identity was no longer a secret among Stormwind's high-ranking officials.
 
@@ -102,7 +102,7 @@ Henny hurried over from beside Turalyon's statue. Vereesa quickly wiped the tear
 
 "My honor, my lady!" Grede replied happily in Dwarvish.
 
-"You didn't have to come, Mom." Jace said. "But good morning."
+"You didn't have to come, Mom," Jace said. "But good morning."
 
 Henny nodded. "Vic said you'd only be gone a few days, no need to make a big deal out of it, like his son hasn't grown up. But I still wanted to see you off."
 
@@ -112,7 +112,7 @@ Henny nodded. "Vic said you'd only be gone a few days, no need to make a big dea
 
 The shout startled the young kids who'd been watching the gryphons with her. Even the gryphons below fell silent.
 
-"We need to go." Jace said. "If we wait any longer, she'll tear down the whole city."
+"We need to go," Jace said. "If we wait any longer, she'll tear down the whole city."
 
 "Of course, of course." Henny nodded.
 
@@ -124,7 +124,7 @@ They said their goodbyes to Henny and started calling Needleflame toward the gat
 
 "Alright, alright." Henny waved. "Safe travels!"
 
-They hadn't taken two steps when Needleflame was still tugging Jace's cloak, muttering in Draconic, "Gryphon... gryphon..."
+They hadn't taken two steps, and Needleflame was still tugging Jace's cloak, muttering in Draconic, "Gryphon... gryphon..."
 
 Noticing that the passersby and guards nearby were starting to pay attention to the strange child's muttering, Sola frowned and grabbed her ear. "Can you behave? That's... enough! Let go!"
 

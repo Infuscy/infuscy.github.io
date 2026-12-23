@@ -100,7 +100,7 @@ Morganth was also looking for that gnoll, trying to learn the dark magic they'd 
 
 He finally breathed a sigh of relief. The other party hadn't noticed that he was actually a warlock himself.
 
-The imp-summoning skills of those people at the Slaughtered Lamb had made Jace overestimate the level of dark magic researchers in the Wizard's Sanctum. But if even a Shadow practitioner of Morganth's caliber had been expelled from the Wizard's Sanctum, then if he were discovered, his fate wouldn't be much better.
+The imp-summoning skills of those people at the Slaughtered Lamb had made Jace overestimate the level of dark magic researchers in the Wizard's Sanctum. But if even a Shadow practitioner of Morganth's caliber would end up expelled from the Wizard's Sanctum, then if he were discovered, his fate wouldn't be much better.
 
 After all, he wasn't just a simple dark magic practitioner anymore. If he summoned an imp now, he could probably be classified as a "demon worshipper." Gakin had really and truly tied him to those Slaughtered Lamb people, lock, stock, and barrel.
 

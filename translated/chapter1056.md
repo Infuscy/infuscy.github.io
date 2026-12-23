@@ -14,7 +14,7 @@ But as they advanced in the direction of the voice, it was as if they never mana
 
 Not only that, but even the sound of the troll chanting what sounded like incantations seemed to drift at him from every direction. Vereesa ran forward resolutely, passing through one dark corridor after another, and several times Jace felt the voice seemed to be drifting from behind them.
 
-But he didn't intend to question it either. Just as Vereesa, Grede, and Sola wouldn't question his earlier directional choices, having entered a troll temple and heard a troll's voice, he'd already lost his judgment. So he had to trust the professional troll-hunter's opinion.
+But he didn't intend to question it either. Just as Vereesa, Grede, and Sola hadn't questioned his earlier directional choices, having entered a troll temple and heard a troll's voice, he'd already lost his judgment. So he had to trust the professional troll-hunter's opinion.
 
 At that moment, Vereesa suddenly rounded a corner. Grede followed Jace, bracing against the wall as he took the turn sharply after her. Once around the corner, a broad, elongated stairway spiraled upward, and suddenly Jace's mind clicked with certain scenes from the game.
 
@@ -66,7 +66,7 @@ The specter let out an angry roar, which interrupted Morophil's channeling of Dr
 
 Jace glanced diagonally behind him. More and more specters materialized from cracks in the walls and from the corridor. They seemed to have been called by the trolls who'd just died, determined to give everything they had to defend this temple and protect the summoning ritual.
 
-Sylia hadn't been bluffing about them. The hatred and pain these spirits, tortured for hundreds of years, carried was enough to transform into tangible shadow winds that could wound. Specter after specter appearing turned this corridor into a black, corrosive prison.
+Sylia hadn't been bluffing about them. The hatred and pain these spirits, tortured for hundreds of years, carried were enough to transform into tangible shadow winds that could wound. Specter after specter appearing turned this corridor into a black, corrosive prison.
 
 The specters closed in from every direction. Grede raised his war hammer and called upon a bolt of lightning, trying to tear a bright rift through the pitch-black chaos. But it was futile — he was only swallowed again by the dark tide released by more spirits.
 

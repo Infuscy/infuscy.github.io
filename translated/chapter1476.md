@@ -34,23 +34,23 @@ Having seen so many mirror images in Karazhan, it would be a lie to say he didn'
 
 "What did you try to simulate?" Khadgar asked.
 
-"Medivh mentioned that observing and understanding the enemy's spell was crucial, so I picked shadow magic." Jace said. "I tried to simulate Morophil's Shadowstep. It failed. It was my first attempt, but I had trouble grasping the feeling Medivh described in the book."
+"Medivh mentioned that observing and understanding the enemy's spell was crucial, so I picked shadow magic," Jace said. "I tried to simulate Morophil's Shadowstep. It failed. It was my first attempt, but I had trouble grasping the feeling Medivh described in the book."
 
-"Hmm." Khadgar said slowly. "Shadowstep is one of the abilities sayaad demons excel at most. Those creatures are masters at using shadow energy to accomplish all kinds of unimaginable things — cloaking themselves with shadow, cloaking incoming spells with shadow. Remember the Observatory? How Morophil used shadow energy to block all that 'priest's' attacks?"
+"Hmm," Khadgar said slowly. "Shadowstep is one of the abilities sayaad demons excel at most. Those creatures are masters at using shadow energy to accomplish all kinds of unimaginable things — cloaking themselves with shadow, cloaking incoming spells with shadow. Remember the Observatory? How Morophil used shadow energy to block all that 'priest's' attacks?"
 
-"You mean my understanding of Shadowstep is different from a sayaad demon's." Jace said. "That caused the deviation."
+"You mean my understanding of Shadowstep is different from a sayaad demon's," Jace said. "That caused the deviation."
 
-"Yes." Khadgar said. "Although I don't have any particular talent for manipulating shadow, or emotions for that matter, based on my understanding of this kind of magic, that might be the problem. And Medivh... you know the other soul inside him was manipulating part of his consciousness. At that time, he was a fusion of demon and human, taking the strengths of both sides in understanding demon magic and shadow magic. Naturally, he found it as easy as eating and drinking."
+"Yes," Khadgar said. "Although I don't have any particular talent for manipulating shadow, or emotions for that matter, based on my understanding of this kind of magic, that might be the problem. And Medivh... you know the other soul inside him was manipulating part of his consciousness. At that time, he was a fusion of demon and human, taking the strengths of both sides in understanding demon magic and shadow magic. Naturally, he found it as easy as eating and drinking."
 
-"So I need to find a warlock." Jace said. "Have them cast a shadow spell we're both familiar with, then try to simulate it. That would make the first step easier."
+"So I need to find a warlock," Jace said. "Have them cast a shadow spell we're both familiar with, then try to simulate it. That would make the first step easier."
 
-"Worth a try." Khadgar said.
+"Worth a try," Khadgar said.
 
 "Does that mean if I want to use this spell to simulate arcane magic in the future, it'll be incredibly difficult?" Jace asked.
 
-"But you have arcane spells you've mastered well." Khadgar said. "Arcane Intellect. Mage Armor. See, Arcane Intellect is basic, but it's still a highly malleable enchantment spell. And Mage Armor is a relatively high-level protection spell, since it involves multiple elements. So I'm guessing you're mostly bad at summoning and transmutation spells. That's not uncommon among novice mages or apprentices in Dalaran."
+"But you have arcane spells you've mastered well," Khadgar said. "Arcane Intellect. Mage Armor. See, Arcane Intellect is basic, but it's still a highly malleable enchantment spell. And Mage Armor is a relatively high-level protection spell, since it involves multiple elements. So I'm guessing you're mostly bad at summoning and transmutation spells. That's not uncommon among novice mages or apprentices in Dalaran."
 
-"Actually, I'm not particularly good at Arcane Intellect either." Jace said. "Even now, I'm easily disoriented by the difference between myself with Arcane Intellect and myself without it."
+"Actually, I'm not particularly good at Arcane Intellect either," Jace said. "Even now, I'm easily disoriented by the difference between myself with Arcane Intellect and myself without it."
 
 "That's perfectly normal. Even old mages like Antonidas have similar issues." Khadgar stood up. "In fact, many mages have ultimately died from the madness caused by Arcane Intellect — though mostly from privately modifying the spell. Wisdom, knowledge — these are dangerous words, no less so than shadow or fel... Let's try Mage Armor."
 
@@ -60,11 +60,11 @@ Having seen so many mirror images in Karazhan, it would be a lie to say he didn'
 
 "But don't aim Ulthalesh at me," the mage warned.
 
-"I know." Jace said.
+"I know," Jace said.
 
 The two left the library hall and entered a pitch-black corridor nearby. Khadgar raised his hand, lighting the chandelier with arcane magic. "Which version of Mage Armor did Master Malin teach you? Sylva's Spinning Armor? Morae's Spiritual Armor? Or Tenebrous's Warding Against Evil?"
 
-"I learned Master Tenebrous's Warding Against Evil, but mostly the basic Mage Armor." Jace answered.
+"I learned Master Tenebrous's Warding Against Evil, but mostly the basic Mage Armor," Jace answered.
 
 "Basic Mage Armor then." Khadgar positioned himself about ten meters away and raised one hand. "Ready?"
 
@@ -88,7 +88,7 @@ Jace shouted the words to the Shadow Cleansing spell, forcibly tearing the layer
 
 "Damn it... what was that?" Khadgar looked up. "How was the Mage Armor I summoned twisted into bone-eating shadow?"
 
-"Maybe I put too much focus on you this time." Jace said. "Sorry."
+"Maybe I put too much focus on you this time," Jace said. "Sorry."
 
 "It's nothing. This kind of little accident doesn't even rank in my mage career." Khadgar straightened his robe. "But I'd call it progress. Your shadow energy *did* simulate a spell — even if the simulation method was a bit off... it means the direction isn't wrong."
 

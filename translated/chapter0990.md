@@ -10,7 +10,9 @@ Grede bellowed from a distance, then said: "I didn't expect you to get in and ou
 
 "That's because there's been no work." Grede patted his round belly. "Before, I promised to keep an eye on that princess in the city for you, and I didn't dare leave town casually. Besides, if you'd been in Stormwind the whole time, the two of us going out for a few more meals, I'd have gotten even fatter, right?"
 
-"Right." He leaned in and asked: "That dragon said you had something for me. I asked her what it was and she refused to say a word. What is it?"
+"Right."
+
+Grede leaned in and asked: "That dragon said you had something for me. I asked her what it was and she refused to say a word. What is it?"
 
 "Patience," Jace said.
 
@@ -24,7 +26,7 @@ Jace turned around and saw a tall, slender elven woman walking toward them.
 
 She was wearing a blue robe with gold trim — she looked exactly like one of those Quel'Thalas nobles living in the Park who loved looking down their noses at people, and the kind whose family name could be connected to the sun at that.
 
-Considering Vereesa usually wore simple casual clothes at best, maybe a pretty cloak clearly gifted by her older sister, the contrast made it impossible for Jace to adjust all at once.
+Considering Vereesa usually wore simple casual clothes, or at most a pretty cloak clearly gifted by her older sister, the contrast made it impossible for Jace to adjust all at once.
 
 "She…"
 
@@ -60,7 +62,7 @@ When he lifted the lid, Grede was puzzled at first, then slowly widened his eyes
 
 Grede looked at Sola, then at Jace, reached out and touched the flat surface of the war hammer, then immediately pulled his hand back.
 
-"Dwalgathis." He murmured, his lips trembling.
+"Dwalgathis," he murmured, his lips trembling.
 
 "What does that mean?" Jace asked. He'd never heard this Dwarvish term before.
 
@@ -168,7 +170,7 @@ Grede immediately slapped his thigh in displeasure. "Oh my gods, a red dragon st
 
 Vereesa rolled her eyes, then asked: "Has Archmage Krasus recovered from Deathwing's curse?"
 
-Jace shook his head. "His eye seems to be permanent damage, but he agreed very readily to my request. I think his magic has mostly recovered at the very least. But even with a red dragon's help like him, we can't let our guard down. We need to prepare well during this period."
+Jace shook his head. "His eye seems to be permanent damage, but he agreed very readily to my request. I think his magic has mostly recovered at the very least. But even with the help of a red dragon like him, we can't let our guard down. We need to prepare well during this period."
 
 "No problem." The dwarf slammed the table.
 

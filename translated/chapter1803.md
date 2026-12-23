@@ -12,7 +12,7 @@ Drenden bowed his head slightly and continued. "Before the encounter in Wintersp
 
 "No." Jace shook his head, but then corrected himself. "Well, strictly speaking, we had crossed paths once before in Dalaran. But we only knew each other's names."
 
-"Thank you for your candor, Lord Sesso." Drenden continued. "That would mean before that encounter, you and he had never discussed any clues about Ulthalesh, nor any information about the demon Dasmora and the remains she had left behind."
+"Thank you for your candor, Lord Sesso," Drenden continued. "That would mean before that encounter, you and he had never discussed any clues about Ulthalesh, nor any information about the demon Dasmora and the remains she had left behind."
 
 "So then, was your meeting in Winterspring pure coincidence?"
 
@@ -48,7 +48,7 @@ Drenden nodded. "According to the records left by Dar'Khan Drathir and the testi
 
 "Those necromancers did clash with us and died by our hands," Jace admitted.
 
-"At the same time, three groups, following the same clues, heading to the same place. One group left empty-handed. One group died violent deaths." Drenden said. "And in that forgotten underground palace believed to be the Guardian's vault, there was nothing left."
+"At the same time, three groups, following the same clues, heading to the same place. One group left empty-handed. One group died violent deaths," Drenden said. "And in that forgotten underground palace believed to be the Guardian's vault, there was nothing left."
 
 "Because that underground vault never contained Ulthalesh, Master Drenden." Jace lifted his head and declared. "Guardian Scavell's vault was just a decoy. There was nothing there. And the undead and necromancers naturally assumed that we had taken Ulthalesh, which they believed had been hidden inside — there was no way they were going to let us walk out of Winterspring."
 

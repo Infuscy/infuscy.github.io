@@ -24,7 +24,7 @@ Once inside the passage, Jace splashed a moderate ball of Shadowflame onto his f
 
 "Has it really been that long? Two weeks?" Jace asked.
 
-"Probably not, but it's enough to remind me of those hard days when you went to the Wetlands and left your poor little maid at home." Morophil said softly. "Loneliness... mingled with the happiness of anticipation."
+"Probably not, but it's enough to remind me of those hard days when you went to the Wetlands and left your poor little maid at home," Morophil said softly. "Loneliness... mingled with the happiness of anticipation."
 
 Jace frowned. "Did I say something that made you think I'm a nostalgic person? I thought our relationship was good enough that you didn't need to play these games."
 
@@ -38,11 +38,11 @@ Jace caught it. Aside from the succubus's cloying scent, the bundle still carrie
 
 "She came by?"
 
-"Right when the Shadow Council attacked the Auchenai." Morophil said. "She slipped in during the chaos and left this. It's the Abyssal language potion Archmage Vargoth specially brewed for you."
+"Right when the Shadow Council attacked the Auchenai," Morophil said. "She slipped in during the chaos and left this. It's the Abyssal language potion Archmage Vargoth specially brewed for you."
 
-"Looks like the mages from Kirin'Var Village have reached Allerian Stronghold." Jace said as he untied the bundle. "That's good news. Did she say anything else?"
+"Looks like the mages from Kirin'Var Village have reached Allerian Stronghold," Jace said as he untied the bundle. "That's good news. Did she say anything else?"
 
-"She told me to tell you." Morophil said. "The first group of soldiers retreating from Honor Hold has reached Terokkar Forest safely. They didn't run into any danger on the way, especially not from demons or orcs."
+"She told me to tell you," Morophil said. "The first group of soldiers retreating from Honor Hold has reached Terokkar Forest safely. They didn't run into any danger on the way, especially not from demons or orcs."
 
 "And Wildhammer Stronghold? How's Grede?" Jace asked.
 
@@ -66,11 +66,11 @@ Jace glanced at her swishing tail and said quietly, while opening the bundle to 
 
 "But I feel like our souls are separated by the whole Twisting Nether..." The succubus sighed mournfully.
 
-"Then your soul should be pretty close to Kil'jaeden himself." Jace muttered as he pulled a scroll from the bundle.
+"Then your soul should be pretty close to Kil'jaeden himself," Jace muttered as he pulled a scroll from the bundle.
 
 "Uh, what's this?"
 
-"The spell for Arcane Intellect." Morophil said with a hint of sarcasm. "Vereesa told me to pass along that Archmage Vargoth says you have to cast Arcane Intellect on yourself before drinking the potion, and this scroll has the Arcane Intellect spell and the casting instructions."
+"The spell for Arcane Intellect," Morophil said with a hint of sarcasm. "Vereesa told me to pass along that Archmage Vargoth says you have to cast Arcane Intellect on yourself before drinking the potion, and this scroll has the Arcane Intellect spell and the casting instructions."
 
 "Vargoth looks down on me?" Jace tossed the scroll aside. "He knows I studied at the Wizard's Sanctum for two or three years."
 
@@ -92,7 +92,7 @@ Jace grunted, raised his finger in front of himself, glanced at the scroll on th
 
 The corner of Morophil's mouth twitched slightly before she pressed it back down. Jace glanced at her sideways, then carefully chanted the spell until his vision flashed bright and a bunch of messy details from his memories came flooding in.
 
-After learning Arcane Intellect, he felt like he'd never been this nervous about a simple spell before.
+After casting Arcane Intellect, he felt like he'd never been this nervous about a simple spell before.
 
 After all, the entire Expedition in Draenor, the black dragons, and the draenei were all mobilizing right now. The orcs down below were busy with their own plans. And the prerequisite for all of this to work was successfully transmitting the contents of the scroll in his hand to the other side. It was hard not to feel the pressure.
 

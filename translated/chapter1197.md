@@ -22,7 +22,7 @@ Jace glanced at his pocket watch. "He's probably drinking with his friends right
 
 The two made their way to the blacksmith shop in the Dwarven District. It was nearly lunchtime, and a crowd of dwarves was gathered at the shop entrance, chatting and laughing — quite the lively scene.
 
-Jace spotted Grede from within. The fellow actually stood out as tall among a crowd of Bronzebeards. And he'd gone and put on a set of traditional Wildhammer leather garb — compared to the stiffly dressed Bronzebeards, he looked like a savage who'd run straight down from the mountains.
+Jace spotted Grede among them. The fellow actually stood out as tall among a crowd of Bronzebeards. And he'd gone and put on a set of traditional Wildhammer leather garb — compared to the stiffly dressed Bronzebeards, he looked like a savage who'd run straight down from the mountains.
 
 "Grede!" Jace called out, raising a hand. "Lord Thunderfist!"
 
@@ -42,7 +42,7 @@ He pointed at a Bronzebeard dwarf behind him. "I just promised that fellow I'd r
 
 "Uh." Jace scratched his head. "So when will you be back?"
 
-"Fastest is a week round-trip. I don't want to linger in Booty Bay." Grede said, hands on his hips. "Who knew you'd want to borrow him again so soon after the last time."
+"Fastest is a week round-trip. I don't want to linger in Booty Bay," Grede said, hands on his hips. "Who knew you'd want to borrow him again so soon after the last time."
 
 Jace nodded. Amy said, "A week is actually fine too. I can use the time to prepare carefully."
 

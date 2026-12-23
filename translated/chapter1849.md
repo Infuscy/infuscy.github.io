@@ -108,7 +108,7 @@ Ulthalesh's surface flesh was torn apart by the all-consuming blood-red fel-ligh
 
 The Defiler stumbled back several paces in disbelief. His chest had been scorched blood-red. Dark discordant veins spread from there across his entire upper body, even to his neck and waist... The fel fire in his eyes began to flicker. His lips started to tremble.
 
-"...You cannot possibly. Master my magic."
+"...You cannot possibly... have mastered my magic."
 
 *You're right. I don't know your magic at all. I don't need to master it, Archimonde.* Jace wanted to shout it triumphantly, but he couldn't speak anymore.
 

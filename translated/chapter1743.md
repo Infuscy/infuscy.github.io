@@ -22,7 +22,7 @@ But in the end, she could only say quietly: "I don't know."
 
 "The Grimtotem fight the centaur too, Mosa. The glory of claiming dominance for the tauren... can't be monopolized by Bloodhoof, and it can't be stolen by you and your druid apprentices." Nathra emphasized: "I must stay in Blackhoof Village. I must... do everything possible to keep my aunt and her children clear-headed. The black dragon hasn't deceived her yet, but that doesn't mean she won't in the future. I won't abandon my tribe, just like you never gave up avenging your family, Mosa Woodmane."
 
-"Then good luck, Nathra." Mosa said. "I hope that one day Magatha Grimtotem and her dead husband's brothers will return to Mulgore, to the high tents we built on the bluffs, to stand trial for the ugly crimes they committed."
+"Then good luck, Nathra," Mosa said. "I hope that one day Magatha Grimtotem and her dead husband's brothers will return to Mulgore, to the high tents we built on the bluffs, to stand trial for the ugly crimes they committed."
 
 "And when that day comes, I will not defend them," Nathra said.
 
@@ -74,7 +74,7 @@ Jace looked at Mosa, who stood silently nearby. He'd expected Mosa to object to 
 
 "Alright," Jace nodded.
 
-"Excellent, Teacher." The Grimtotem said. "Many excellent witches come from the other continent. To find a guide here, you'd either have to seek out the legendary ancient demons, or find those called the 'Twilight's Hammer.'"
+"Excellent, Teacher," the Grimtotem said. "Many excellent witches come from the other continent. To find a guide here, you'd either have to seek out the legendary ancient demons, or find those called the 'Twilight's Hammer.'"
 
 "You know about the Twilight's Hammer," Jace said.
 
@@ -86,4 +86,4 @@ Jace looked at Mosa, who stood silently nearby. He'd expected Mosa to object to 
 
 "If you're worried your aunt might be controlled by the black dragon," Jace said, "then you should be even more careful about the Twilight cultists' mind magic."
 
-"I understand." Nathra answered. "I can promise you that, Master Sesso."
+"I understand," Nathra answered. "I can promise you that, Master Sesso."

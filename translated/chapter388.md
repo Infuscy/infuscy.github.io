@@ -68,7 +68,7 @@ Jace nodded. "Has Zardeth been around lately?"
 
 "Felhound. Have you come across this kind of demon?"
 
-"I've seen a live one," Erlan said. "When the ogres occupied Stormwind, plenty of ogre warlocks brought felhounds with them to hunt down mages lurking around, trying to sabotage their operations. You got your hands on an incantation to summon one of those things?"
+"I've seen a live one," Erlan said. "When the orcs occupied Stormwind, plenty of orc warlocks brought felhounds with them to hunt down mages lurking around, trying to sabotage their operations. You got your hands on an incantation to summon one of those things?"
 
 Jace nodded.
 

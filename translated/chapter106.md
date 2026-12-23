@@ -54,7 +54,7 @@ Once he bought this thing, he'd be wearing it for God knows how long. Might as w
 
 "Any preferences on appearance? Color, pattern, that sort of thing."
 
-"Something low-key. Brown, maybe. Plain and simple, nothing fancy." Jace said.
+"Something low-key. Brown, maybe. Plain and simple, nothing fancy," Jace said.
 
 "Noted." Jace watched the shopkeeper scribble away, then ventured carefully, "Is there such a thing as buying on credit?"
 

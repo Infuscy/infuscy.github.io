@@ -18,13 +18,13 @@ Even if these people weren't fighting for the Burning Legion anymore, no longer 
 
 In the dark corridor, Sabellian watched the groups of frenzied orcs filing past and murmured to Jace beside him. "The more I understand this race, the more I understand why the Legion chose them as their vanguard to invade Azeroth. They will become my help in ruling Draenor someday."
 
-"Orcs don't like being enslaved." Jace said. "Be careful."
+"Orcs don't like being enslaved," Jace said. "Be careful."
 
-"Yes." Sabellian said. "Orcs don't like being enslaved — they especially hate that period of history when they were slaves to ogres and gronn. So in the future, they will rise up and fight back, launching a full assault on the ogre clans of Blade's Edge and Farahlon. After driving out the demon slavemasters, they will reclaim the shattered Draenor..."
+"Yes," Sabellian said. "Orcs don't like being enslaved — they especially hate that period of history when they were slaves to ogres and gronn. So in the future, they will rise up and fight back, launching a full assault on the ogre clans of Blade's Edge and Farahlon. After driving out the demon slavemasters, they will reclaim the shattered Draenor..."
 
 "Let's see how much strength they have left to resist 'enslavement' after their epic battle bringing down Gruul and storming his lair." The black dragon prince smiled. "Or after being epically crushed by Gruul..."
 
-"I hope your plan works." Jace said.
+"I hope your plan works," Jace said.
 
 "You sound like you have reservations." Sabellian crossed his arms. "I know you have good relations with the orcs of Nagrand. I promised before — as long as they're willing to stay quietly under the elements' protection and live their lives, I guarantee I won't drag them into this."
 

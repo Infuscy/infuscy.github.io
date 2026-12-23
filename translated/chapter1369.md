@@ -40,13 +40,13 @@ The Arcane Intellect had worn off. As Master Malin had once told him, the notice
 
 Sabellian was waiting at a corner of the corridor ahead. Seeing Jace's expression, he asked, "Every time you go chat with Khadgar, you come back with a different mood. Let's hope this one's good."
 
-"Absolutely good news for you." Jace said. "At least you don't have to deal with Aegwynn."
+"Absolutely good news for you," Jace said. "At least you don't have to deal with Aegwynn."
 
 "Ah." Sabellian smiled. "So you finally dragged that lady into this. But you don't look like you're worried about Aegwynn."
 
-"Did your father ever tell you about me consuming Teron Gorefiend's soul?" Jace asked.
+"Did you ever tell your father about me consuming Teron Gorefiend's soul?" Jace asked.
 
-"I told him." Sabellian said. "Back when we first got to Draenor, he didn't care about what was happening in Azeroth. I was the one lurking in Honor Hold, so I had a better handle on the other side's movements."
+"I told him," Sabellian said. "Back when we first got to Draenor, he didn't care about what was happening in Azeroth. I was the one lurking in Honor Hold, so I had a better handle on the other side's movements."
 
 Jace said, "When I first swallowed Teron Gorefiend's soul, some blurry images from his memories flashed through my mind. They rarely appeared after that, and when they did, they were faint. But just now... right after I used Arcane Intellect, I suddenly saw a very clear memory image."
 
@@ -56,13 +56,13 @@ Jace said, "When I first swallowed Teron Gorefiend's soul, some blurry images fr
 
 "Then again, can't blame you. Who'd expect him to crawl so completely into your shell? It probably takes a death knight created by Gul'dan himself to pull off such a clean 'fusion.'"
 
-"When you put it that way, I almost hope the side effect gets stronger." Jace said. "Because that was a memory about Murmur. I thought I could find a way to control Murmur through that memory. But the image disappeared instantly and had no sound."
+"When you put it that way, I almost hope the side effect gets stronger," Jace said. "Because that was a memory about Murmur. I thought I could find a way to control Murmur through that memory. But the image disappeared instantly and had no sound."
 
 Sabellian's expression grew serious. He thought for a moment. "Why not ask that little one kicked out by Ysera for help? She's more professional than I am."
 
 "The little one under Queen Ysera's special protection." Jace corrected. "But... thanks for the suggestion."
 
-"Don't mention it. I need to go find Vorpil. See you." Sabellian said, summoning a cloud of dark, searing dust that engulfed Jace.
+"Don't mention it. I need to go find Vorpil. See you," Sabellian said, summoning a cloud of dark, searing dust that engulfed Jace.
 
 Back at their resting spot in the Arcane Sanctum, Sola was curled up in the room sleeping.
 
@@ -76,13 +76,13 @@ Jace patted her shoulder and gently woke her. Sola's eyes shot open at the sight
 
 "Of course..." Sola said. "But what do you want to do?"
 
-"I want to find Teron Gorefiend's memories." Jace said.
+"I want to find Teron Gorefiend's memories," Jace said.
 
 "You mean his soul's memories? But didn't they disappear years ago?" Sola asked.
 
-"It seems seeing Murmur triggered something. Some echoes flashed up again." Jace said.
+"It seems seeing Murmur triggered something. Some echoes flashed up again," Jace said.
 
-"Lie down, then." Sola said. "Let me look."
+"Lie down, then," Sola said. "Let me look."
 
 Jace obediently lay on the ground. Sola gently breathed out a puff of pink mist that settled over him. He couldn't help asking, "Do you think I could resist your sleep mist with a powerful warlock's willpower?"
 
@@ -114,13 +114,13 @@ He checked his pocket watch. It was already morning. Some vague sounds of orc so
 
 "Strange, though. If seeing Murmur could stir up Gorefiend's memories, why didn't the same thing happen when I saw Deathwing in Grim Batol? Deathwing's pressure and terror should be much stronger than Murmur's, right?"
 
-"But don't forget." Sola said quietly. "When he attacked Auchindoun, he was still a living orc. When he saw Deathwing, he was already a walking corpse. His memories and emotions as a living being would be far more vivid than after death."
+"But don't forget," Sola said quietly. "When he attacked Auchindoun, he was still a living orc. When he saw Deathwing, he was already a walking corpse. His memories and emotions as a living being would be far more vivid than after death."
 
-"Makes sense." Jace said.
+"Makes sense," Jace said.
 
-"Next time you enter the Screaming Hall, you might remember more." Sola said. "I'm not just saying that to comfort you. It's very possible, especially now that you're aware of it."
+"Next time you enter the Screaming Hall, you might remember more," Sola said. "I'm not just saying that to comfort you. It's very possible, especially now that you're aware of it."
 
-"But the next time I go in will be the showdown." Jace said. "Hopefully it appears 'in time.'"
+"But the next time I go in will be the showdown," Jace said. "Hopefully it appears 'in time.'"
 
 Sola smiled. "Let me help you get some real sleep. You didn't rest at all tonight."
 

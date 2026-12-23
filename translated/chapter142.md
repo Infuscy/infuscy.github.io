@@ -20,7 +20,7 @@ Jace looked in the direction the dragon had disappeared, now blocked by the pine
 
 "But there are guards there. And mages. Think about it — what if there are other dragons, or Horde soldiers right behind it, maybe even almost here already? Wouldn't the two of us just be waiting to die? During the war, those dragons traveled in packs, didn't they?"
 
-Yes, that's right, in packs... Grede took a few breaths. "You're right. We should hurry. If that dragon is a vanguard for orc cavalry, we're screwed."
+"Yes, that's right, in packs..." Grede took a few breaths. "You're right. We should hurry. If that dragon is a vanguard for orc cavalry, we're screwed."
 
 The two of them got up and headed east, keeping to the treeline.
 
@@ -98,7 +98,7 @@ He grabbed Jace's collar and roared, "Jump! Better to break a leg than suffocate
 
 Jace threw himself off the second floor. He couldn't steady his landing, and to protect the kid in his arms he sat hard on the ground.
 
-It hurt like hell, but at least he could still stand. If this had been anywhere near the docks with decent infrastructure instead of dirt roads and weeds, he'd probably have been half-done already.
+It hurt like hell, but at least he could still stand. If this had been anywhere near the docks with decent infrastructure instead of dirt roads and weeds, he'd probably have been half dead already.
 
 He turned back to see the inn's second floor already ablaze.
 

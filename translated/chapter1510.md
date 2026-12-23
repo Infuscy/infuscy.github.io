@@ -10,7 +10,7 @@ Sola was watching too. Not for the spectacle — she was nervous. Jace knew that
 
 The little black dragon crouched in front of him, tilting her head to eye the warlock with one eye. Her lip twitched. "Are you ready yet?"
 
-"Ready, ready." Jace said quickly. "I'm good whenever."
+"Ready, ready," Jace said quickly. "I'm good whenever."
 
 "Then hurry up." The black dragon's yellow eye flared.
 
@@ -68,7 +68,7 @@ Needleflame still didn't answer. But when the green dragon flew southeast, she o
 
 "One last warning, warlock. *You're* the one who suggested I carry someone. If you can't hold on and fall off, don't blame my flying!" she warned in a low voice.
 
-"Got it, got it." Jace said.
+"Got it, got it," Jace said.
 
 Though Jace had never watched Needleflame's flying technique from her back, he could tell those "stronger" flaps she'd just made were only strong relative to her takeoff.
 
@@ -102,7 +102,7 @@ Sola landed on a relatively dry patch of ground. Needleflame came down beside a 
 
 "You'd better be grateful." She turned around, dead serious. "Because you got lucky, Jace Sesso. Thanks to my incredible flying skills, you didn't end up in the ocean, becoming part of a spore whale's dinner."
 
-"Azeroth doesn't have spore whales, Needleflame." Jace said. "We usually say 'shark bait.' Same idea."
+"Azeroth doesn't have spore whales, Needleflame," Jace said. "We usually say 'shark bait.' Same idea."
 
 "What's a shark?" Needleflame asked.
 

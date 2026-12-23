@@ -62,7 +62,7 @@ Not only was his silhouette clear â€” the runes on his dark red robe, the flame 
 
 Jace turned to look at Thaurissan and the assembled living Dark Iron dwarves watching him, then replied, "I have no choice."
 
-"Very well." The spirit answered calmly.
+"Very well," the spirit answered calmly.
 
 As the red-robed Dark Iron spirit's voice faded, Jace noticed that, without him realizing, a dwarven spirit had appeared before each of the other six black coffins.
 
@@ -110,7 +110,7 @@ Jace could sense that his soul was bound to the coffin by some powerful magic â€
 
 "Rage makes you strong, Lord Gloom'rel, but it also makes you too pure for my tastes."
 
-"Your words ring true, warlock." The fighter's spirit said. "You do possess strength to match your courage."
+"Your words ring true, warlock," the fighter's spirit said. "You do possess strength to match your courage."
 
 "I win." Jace looked toward the spirit with the dark stone staff at the highest point. "Now what?"
 

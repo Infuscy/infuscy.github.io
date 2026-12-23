@@ -74,7 +74,7 @@ Most importantly, many of them had not yet fully accepted the reality that they 
 
 After the crowd had calmed down a little, Alleria said, "But just as Archmage Khadgar said, although we have achieved a breakthrough, traveling between Azeroth and Draenor remains an extraordinarily difficult and dangerous undertaking. At the very least, however, we can already see the dawn of victory."
 
-"And what makes all of this possible is the bravery and resolve of our comrades fighting in every corner of Draenor. Without the tenacious fight we've waged all along, we wouldn't live to see the day they arrived here. And if we don't keep fighting tenaciously, we won't be able to let ourselves, our loved ones, and our friends see the day we can go home…"
+"And what makes all of this possible is the bravery and resolve of our comrades fighting in every corner of Draenor. Without the tenacious fight we've waged all along, we wouldn't have lived to see the day they arrived here. And if we don't keep fighting tenaciously, we won't be able to let ourselves, our loved ones, and our friends see the day we can go home…"
 
 "Well said, Captain Alleria! For the Alliance! For the Sons of Lothar!"
 

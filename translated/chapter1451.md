@@ -40,7 +40,7 @@ Little Red Riding Hood nodded, pulled the rope by the door. The wooden door crea
 
 He crept to the window and pressed himself against it. He heard Little Red Riding Hood call out, "Good evening, Grandmother," followed by a sob.
 
-"What's wrong, my child?" The hoarse voice from the bed said.
+"What's wrong, my child?" the hoarse voice from the bed said.
 
 "I did something wrong, dear Grandmother... I did something wrong. I told a wolf-woman where your house is. I thought she'd come here to hurt you. Seeing you safe and sound is such a relief. My heart was about to jump out of my chest!"
 
@@ -106,7 +106,7 @@ The next second, the candle re-lit on its own, illuminating everything. Little R
 
 Little Red Riding Hood came up to Jace. "I shouldn't have listened to the wolf. I almost didn't make it!"
 
-"Thank you, kind Hunter!" An old woman's voice said.
+"Thank you, kind Hunter!" an old woman's voice said.
 
 It was an old woman who looked exactly like Khadgar — beard and all. Jace was startled.
 
@@ -122,11 +122,11 @@ Morophil and Khadgar had already returned to their original appearances. From bo
 
 Backstage, Khadgar immediately waved. "Quick. Follow me."
 
-"So you were the grandmother." Jace said.
+"So you were the grandmother," Jace said.
 
 "Yes." Khadgar pushed open a door into a dark corridor. "Thank me later. Before the wolf-woman 'ate' me, I managed to tweak the lines a bit to hint at what comes next."
 
-"Being able to understand your hints is proof enough of my exceptional grasp of human stories." Morophil emphasized.
+"Being able to understand your hints is proof enough of my exceptional grasp of human stories," Morophil emphasized.
 
 "Undoubtedly." Khadgar nodded.
 
@@ -134,7 +134,7 @@ Jace followed the two into the dark passage. After walking a while, he said, "I 
 
 "What demons?" Khadgar turned back.
 
-"I mean the script." Jace said. "You're familiar with this theater. Have you seen Little Red Riding Hood before? Earlier, our Little Red Riding Hood said in the forest that she thought Morophil was a demon."
+"I mean the script," Jace said. "You're familiar with this theater. Have you seen Little Red Riding Hood before? Earlier, our Little Red Riding Hood said in the forest that she thought Morophil was a demon."
 
 Khadgar stopped, looking at the succubus. Morophil nodded too.
 
@@ -142,7 +142,7 @@ Khadgar stopped, looking at the succubus. Morophil nodded too.
 
 "Who was playing Little Red Riding Hood?" Jace asked.
 
-"Probably some ghost actor." Khadgar said.
+"Probably some ghost actor," Khadgar said.
 
 "Are you sure?" Jace asked.
 

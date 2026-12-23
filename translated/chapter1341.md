@@ -38,7 +38,7 @@ But this lack of conviction wasn't a desire to deceive — it was a restlessness
 
 "It's not over, is it?" Jace said. "What I have to do isn't just getting the draenei souls' promise."
 
-"It's not over, Jace Sesso." Velen said. "But where it ends, only you can know. I can no longer see that far."
+"It's not over, Jace Sesso," Velen said. "But where it ends, only you can know. I can no longer see that far."
 
 Jace nodded. "Thank you, Prophet. For telling me what you did, and for the help you and your people are willing to give."
 
@@ -54,7 +54,7 @@ In a side room of the stronghold hall, Jace could hear conversation as soon as h
 
 When he entered, a group of people were gathered around a pale purple three-dimensional image projected by an ethereal communicator. The image was of a middle-aged human mage.
 
-"Jace, you're a bit late." Vereesa said. "What's wrong? Things not go smoothly with the Black Dragon Prince?"
+"Jace, you're a bit late," Vereesa said. "What's wrong? Things not go smoothly with the Black Dragon Prince?"
 
 "No, he's willing to cooperate. I ran into the Prophet," Jace said.
 
@@ -70,7 +70,7 @@ Vereesa took a meaningful breath but said nothing. The three-dimensional image f
 
 "Incredible, Jace, look at this." Grede pointed at the disc below.
 
-"Indeed incredible, honored Lord Grede." Vargoth's image said. "I've been studying the ethereals' form of existence and their arcane techniques, trying to improve the Kirin Tor's illusion magic. They definitely have things worth learning from."
+"Indeed incredible, honored Lord Grede," Vargoth's image said. "I've been studying the ethereals' form of existence and their arcane techniques, trying to improve the Kirin Tor's illusion magic. They definitely have things worth learning from."
 
 In the Burning Crusade version of the game, Vargoth always appeared as an image speaking to players, projected by a Dimensional Wand he possessed.
 
@@ -114,11 +114,11 @@ He looked at the ethereal. "Teach me two words of your language first. Let's see
 
 "You know how to use mana crystals to store arcane energy, so you must know methods for calculating mana consumption too, right?" Vereesa asked.
 
-"Of course." The ethereal said. "We've rarely measured demonic magic consumption, Ranger Lord. But we can try."
+"Of course," the ethereal said. "We've rarely measured demonic magic consumption, Ranger Lord. But we can try."
 
 "I wonder if Gribby has any potions to ease the drain that we can use," a Quel'Thalas arcanist said from the doorway.
 
-"Speaking of Gribby." Vargoth's image said. "We've found some more Netherbloom recently. Go find Gribby in the alchemy lab, Mr. Sesso. Ask him what this special herb — only found in Farahlon and warped by void energy — can do..."
+"Speaking of Gribby," Vargoth's image said. "We've found some more Netherbloom recently. Go find Gribby in the alchemy lab, Mr. Sesso. Ask him what this special herb — only found in Farahlon and warped by void energy — can do..."
 
 "You mean the Destruction Potion?" Jace asked.
 

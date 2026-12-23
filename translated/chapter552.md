@@ -1,4 +1,4 @@
-## Chapter 552: Dangerous life force
+## Chapter 552: Dangerous Life Force
 
 Leaving the corridor for the passage outside, the burning Shadowflame braziers bathed the whole cavern in a ghostly blue.
 

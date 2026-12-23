@@ -20,7 +20,7 @@ They got off the horse at the Lakeshire stables, and Jace couldn't tear his eyes
 
 Further along the shore, a few children splashed and played in the lake while their older sisters or mothers stood on the bank shouting anxiously. An old man carrying a rod and fishing tackle walked off into the distance, probably looking for a quieter spot away from the crowd.
 
-"I need to head into town center and ask the boys at the Fighters Guild what exactly we're here to do," Grede said, hitching up his trousers as he came over. "The air here's real nice, though. Staying too long in a place like Stormwind's no good for your health."
+"I need to head into the town center and ask the boys at the Fighters Guild what exactly we're here to do," Grede said, hitching up his trousers as he came over. "The air here's real nice, though. Staying too long in a place like Stormwind's no good for your health."
 
 "Never mind health right now," Jace said, looking at him. "Don't tell me you came to Lakeshire without even knowing what the job was?"
 
@@ -28,13 +28,13 @@ Further along the shore, a few children splashed and played in the lake while th
 
 "Remember that time we nearly died for two silver?" Jace reminded him.
 
-"That was an accident. An accident," Grede said with a grin. "Who'd have thought a simple hauling job would run into the biggest headache in post-war Kingdom of Stormwind? That giant gnoll's a prime target for Westbrook Garrison now. You could say we were downright heroic."
+"That was an accident. An accident," Grede said with a grin. "Who'd have thought a simple hauling job would run into the biggest headache in the post-war Kingdom of Stormwind? That giant gnoll's a prime target for Westbrook Garrison now. You could say we were downright heroic."
 
 Put like that, Grede wasn't exactly wrong. Assigning jobs based on guild members' performance and combat ability, making sure everyone had a role, got some training, and wasn't constantly risking their necks — even if the guild skimmed a bit off the top, it wasn't such a bad deal.
 
 "I'll trust you one more time. Where's the inn around here?" Jace asked.
 
-"Over there." Grede said. "On the other side of that little grove. See that three-story building, the one half-hidden behind the bell tower?"
+"Over there," Grede said. "On the other side of that little grove. See that three-story building, the one half-hidden behind the bell tower?"
 
 Jace looked where he was pointing. "I'll wait for you over there."
 
@@ -54,7 +54,7 @@ Jace snapped out of it. Right — there were raptors in Stranglethorn Vale.
 
 "One silver thirty copper, sir. Raptor meat's our specialty here."
 
-"One and a half silver for a single serving of roasted meat?!" Jace glanced at the menu again.
+"One silver thirty for a single serving of roasted meat?!" Jace glanced at the menu again.
 
 That was raptor meat!
 

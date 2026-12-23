@@ -16,17 +16,17 @@ Khadgar waved his hand casually, and the door swung open. He looked at the corri
 
 Jace nodded, following Khadgar. "The lady you mentioned... she lives here?"
 
-"Yes." Khadgar said. "Twenty years ago, she survived Medivh's purge. After that, she returned to the Hall and never left."
+"Yes," Khadgar said. "Twenty years ago, she survived Medivh's purge. After that, she returned to the Hall and never left."
 
 "What's her name?" Jace asked.
 
-"Ari." Khadgar said. "Actually, that wasn't her original name. But that name... carries too many unbearable memories for her. We just call her 'Ari.'"
+"Ari," Khadgar said. "Actually, that wasn't her original name. But that name... carries too many unbearable memories for her. We just call her 'Ari.'"
 
 The way Khadgar said it, Jace felt like he vaguely remembered a mage from the game who fit this description. But she didn't seem that important — he only had a faint impression.
 
 "Is she... suffering from some kind of mental trauma?"
 
-"Severe trauma." Khadgar said. "That's why I had to bring you, Jace."
+"Severe trauma," Khadgar said. "That's why I had to bring you, Jace."
 
 Jace followed the mage around a corner. "I think Sola might... be more useful here than me."
 
@@ -38,7 +38,7 @@ That would mean this mage was probably Kael'thas Sunstrider's contemporary. Back
 
 Khadgar led Jace into a side passage. This seemed to be part of the Hall's residential quarter. Compared to the aged grandeur of the main corridors, this area was noticeably fresher and cleaner — someone had been maintaining it.
 
-"Don't try to touch or probe her with any form of magic, Jace. Otherwise, the consequences would be unimaginable." Khadgar warned quietly. "I suspect this is also why Master Antonidas doesn't even bother trying to get information from her. As for Masters Drenden, Modera, and Vargoth — the younger members of the Six — they might not even know her true identity."
+"Don't try to touch or probe her with any form of magic, Jace. Otherwise, the consequences would be unimaginable," Khadgar warned quietly. "I suspect this is also why Master Antonidas doesn't even bother trying to get information from her. As for Masters Drenden, Modera, and Vargoth — the younger members of the Six — they might not even know her true identity."
 
 "But that's a good thing. At least for her. Maybe for Dalaran too. Anyway... just talk to her. See if we can learn about any Order of Tirisfal sanctuaries that we don't know about but Aegwynn might. Warlocks are good at talking, aren't they? At least you're much better at it than I am. But be careful — don't mention Aegwynn. Or her son. Preferably don't bring up any names related to the Guardians or the Order of Tirisfal..."
 
@@ -62,7 +62,7 @@ Ari touched the wrinkles on Khadgar's forehead, not hiding the loss in her heart
 
 Jace immediately shot Khadgar a look. The mage seemed to snap back to reality. The smile on his face vanished, as if he'd just remembered that this aging was Medivh's handiwork. And Medivh... was a name that must not be mentioned.
 
-"Uh... thank you for your concern, Ari. But I'm not here today to talk about making me young again." Khadgar said.
+"Uh... thank you for your concern, Ari. But I'm not here today to talk about making me young again," Khadgar said.
 
 "Well, alright then. Come to my room, Khadgar. And you too..."
 
@@ -106,7 +106,7 @@ Before Khadgar could answer, she suddenly shrank back onto the bed, retreating i
 
 Khadgar gave Jace a bewildered look. Ari asked cautiously, "What do you mean?"
 
-"Actually, we have an extraordinary Arcane creation here, Ari." Jace said quietly. "It's exquisitely made. Truly unprecedented. Whether there will ever be another like it, I'm not sure. But the problem is — if the Kirin Tor finds out about it, they'll definitely take it away and claim it for themselves."
+"Actually, we have an extraordinary Arcane creation here, Ari," Jace said quietly. "It's exquisitely made. Truly unprecedented. Whether there will ever be another like it, I'm not sure. But the problem is — if the Kirin Tor finds out about it, they'll definitely take it away and claim it for themselves."
 
 Ari seemed to relax slightly. Upon hearing this, she muttered in Thalassian, "Damn the Kirin Tor..."
 
@@ -132,7 +132,7 @@ Khadgar blinked too. He also realized he'd gone a bit overboard with the praise.
 
 Khadgar shot Jace a look that clearly said, *Are you serious?*
 
-"I've heard her name, yes." Ari whispered. "People outside talk about her a lot these days..."
+"I've heard her name, yes," Ari whispered. "People outside talk about her a lot these days..."
 
 "So it's true. She really is a very talented—"
 

@@ -2,7 +2,7 @@
 
 The Spirit's Song.
 
-Until the moment he took it from Vaelastrasz and held it in his hands, Jace had never imagined he'd actually possess it one day.
+Until the moment he took it from Velen and held it in his hands, Jace had never imagined he'd actually possess it one day.
 
 The Ata'mal Crystal... Even on Argus, only the highest-ranking eredar rulers had ever seen such a thing with their own eyes. And today, Velen was willing to entrust it to him?
 
@@ -42,11 +42,11 @@ At this, the archmage's expression grew dim. "I was a bit envious just now. But 
 
 "We've discussed this before. Why bring it up again? I've already told you I'll do everything I can to help you avoid that miserable ending." Khadgar raised one hand, crossed his fingers in a simple gesture. "If you're still not convinced, I swear by the Holy Light. If I fail, lock me up in there with you."
 
-"You don't need to put that in the oath. If I end up in there, you're definitely coming with me." Jace said. "Even if you don't make it in on your own, I'll help you get in from the inside."
+"You don't need to put that in the oath. If I end up in there, you're definitely coming with me," Jace said. "Even if you don't make it in on your own, I'll help you get in from the inside."
 
-"Listen to this guy." Khadgar muttered. "We should make this conversation public. Let everyone see what ingratitude looks like."
+"Listen to this guy," Khadgar muttered. "We should make this conversation public. Let everyone see what ingratitude looks like."
 
-"Just cooperating with an investigation, Archmage." Jace said casually. "As an important member and de facto leader of the Kirin Tor, you wouldn't want the worst criminals in the Violet Hold to be keeping secrets from you, would you?"
+"Just cooperating with an investigation, Archmage," Jace said casually. "As an important member and de facto leader of the Kirin Tor, you wouldn't want the worst criminals in the Violet Hold to be keeping secrets from you, would you?"
 
 "Damned warlock." Khadgar chuckled. "When do you plan to leave for Kalimdor?"
 
@@ -58,9 +58,9 @@ At this, the archmage's expression grew dim. "I was a bit envious just now. But 
 
 "I'm not worried about you. I'm worried about that one. The black dragon." Khadgar looked toward Needleflame ahead and lowered his voice. "Princess Onyxia is her aunt. With dragons, blood ties are hard to predict."
 
-"I actually think she might be a key factor in getting Onyxia to agree to a truce." Jace said. "Before Nefarian died... you didn't get to see it. That mad black dragon prince, when he saw Needleflame at the end, he just seemed to deflate. He completely stopped resisting."
+"I actually think she might be a key factor in getting Onyxia to agree to a truce," Jace said. "Before Nefarian died... you didn't get to see it. That mad black dragon prince, when he saw Needleflame at the end, he just seemed to deflate. He completely stopped resisting."
 
-"Well, if I were Nefarian, I'd go mad too." Khadgar said. "Spend your whole life trying to achieve something, and someone else is just born with it. Ah, but when you think about it, it's not that hopeless. My existence didn't drive the Kirin Tor Council insane. Lady Jaina Proudmoore's teleportation magic didn't make me have a mental breakdown on the spot when I first saw it. Speaking of which, that damned little girl really is... damned."
+"Well, if I were Nefarian, I'd go mad too," Khadgar said. "Spend your whole life trying to achieve something, and someone else is just born with it. Ah, but when you think about it, it's not that hopeless. My existence didn't drive the Kirin Tor Council insane. Lady Jaina Proudmoore's teleportation magic didn't make me have a mental breakdown on the spot when I first saw it. Speaking of which, that damned little girl really is... damned."
 
 Hearing Khadgar admit Jaina was more gifted than him was a unique experience. Though Jace wasn't sure if this was genuine feeling or self-deprecating modesty.
 
@@ -118,4 +118,4 @@ Jace glanced at Khadgar beside him. The archmage just tilted his head slightly a
 
 The children cheered excitedly, pushing each other as they shouted "Long live the King, long live the Alliance," and "Great Jace Sesso." Up ahead, Varian and the Sons of Lothar heard Jace and the children's shouts and burst into laughter.
 
-"You're better at playing the dragon-slaying hero than I expected, Jace." Khadgar muttered.
+"You're better at playing the dragon-slaying hero than I expected, Jace," Khadgar muttered.

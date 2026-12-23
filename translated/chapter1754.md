@@ -14,7 +14,7 @@ Another Warden in an owl-faced heavy helm stood silently at the cave entrance. M
 
 "Ten thousand years is enough to make many things forgotten," Tyrande said.
 
-"But some things remain fresh even after ten thousand years, High Priestess." The Warden replied in the elven tongue, then turned to look back at the High Priestess behind her. "The world may change beyond recognition. The Wardens have never forgotten their duty."
+"But some things remain fresh even after ten thousand years, High Priestess," the Warden replied in the elven tongue, then turned to look back at the High Priestess behind her. "The world may change beyond recognition. The Wardens have never forgotten their duty."
 
 "Every Kaldorei remembers your sacrifice, Warden," Tyrande said.
 
@@ -26,7 +26,7 @@ From the shadows too dim for torches to illuminate and too dark for the naked ey
 
 "One person?" Grede asked. "You mean whoever goes in has to face that monster alone?"
 
-"This has been the rule for thousands of years, dwarf. No matter who comes." The Warden said. "Allowing the High Priestess to enter as well is already a compromise given the current crisis."
+"This has been the rule for thousands of years, dwarf. No matter who comes," the Warden said. "Allowing the High Priestess to enter as well is already a compromise given the current crisis."
 
 "Jace going in is enough, Grede." Sola reminded him quietly. "Or do you think any of us could learn anything valuable from that demon?"
 
@@ -36,7 +36,7 @@ From the shadows too dim for torches to illuminate and too dark for the naked ey
 
 "Are you certain, Warden?" Vereesa asked in the elven tongue. "I hope this place isn't as..."
 
-"I will ensure safety, Ranger Lord." The Warden said. "As long as Jace Sesso cooperates and attempts no dangerous deviations."
+"I will ensure safety, Ranger Lord," the Warden said. "As long as Jace Sesso cooperates and attempts no dangerous deviations."
 
 "Don't worry, Vereesa." Jace looked at the Warden. "I promise to cooperate."
 

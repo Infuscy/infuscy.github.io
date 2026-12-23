@@ -6,9 +6,9 @@ Once they were deep within this forest, Mount Hyjal and Nordrassil were no longe
 
 Though the night elves had banned all arcane magic, the entire forest was suffused with a gentle, luminous arcane energy, soft as moonlight.
 
-The source of this energy was the Well of Eternity atop Mount Hyjal, which nurtured the World Tree. Steeped in this energy, it seemed as though specks of light drifted between the trunks and beneath the canopy — though if you didn't look closely, you couldn't quite make them out.
+The source of this energy was the Well of Eternity atop Mount Hyjal, which nurtured the World Tree. With the forest steeped in this energy, it seemed as though specks of light drifted between the trunks and beneath the canopy — though if you didn't look closely, you couldn't quite make them out.
 
-This way, even with the sky completely blotted out, lifting your head in Ashenvale at night felt like gazing up at a true starry sky. The nightsabers the night elves bred had bones that inevitably swayed left and right with each stride. Riding on their backs felt like being tossed back and forth between two sturdy, muscular frames.
+This way, even with the sky completely blotted out, lifting your head in Ashenvale at night felt like gazing up at a true starry sky. The nightsabers the night elves bred had frames that inevitably swayed left and right with each stride. Riding on their backs felt like being tossed back and forth between two sturdy, muscular frames.
 
 Jace held Vereesa on the back of a blue-spotted nightsaber. The elf's long ears trembled slightly in front of his eyes with the rhythm of the cat's gait, occasionally brushing against Jace's slightly overgrown stubble, which made her shake her head in discomfort.
 
@@ -20,7 +20,7 @@ The dwarf appeared to be sitting alone on the other side with the luggage, but i
 
 That black nightsaber had long since been dominated by Morophil's charm magic. Now it was docile as a pet, completely ignoring the weight of the invisible succubus on its back.
 
-The only problem was that occasionally, when the night elves called the nightsaber to do something, its reactions were much slower than usual. Once it even aroused the sentinels' suspicion, though in the end they chalked it up to the dwarf and his luggage and armor being simply too wearisome for the beast.
+The only problem was that occasionally, when the night elves called the nightsaber to do something, its reactions were much slower than usual. Once it even aroused the sentinels' suspicion, though in the end they chalked it up to the dwarf and his luggage and armor being simply too burdensome for the beast.
 
 Following the main road and the star-lit lanterns toward Felwood, along the way they could see the Kaldorei watchtowers that had stood for thousands of years, and wooden pavilions and gazebos that had nearly merged with the forest.
 
@@ -54,7 +54,7 @@ Even if she didn't say it, Jace could guess why.
 
 As a high elf, she must have keenly felt the power of the Well of Eternity and the World Tree.
 
-Though the Well of Eternity here was two vials of water left over from the Well of Eternity destroyed in the War of the Ancients, it contained power even more profound than the Sunwell.
+Though the Well of Eternity here had grown from two vials of water left over from the Well of Eternity destroyed in the War of the Ancients, it contained power even more profound than the Sunwell.
 
 And though the Well of Eternity, like the Sunwell, nourished all of northern Kalimdor, it lacked the Sunwell's brilliance — or rather, its aggressiveness.
 

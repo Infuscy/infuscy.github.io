@@ -20,7 +20,7 @@ So, by unspoken agreement, no one asked where the horse came from.
 
 "I haven't heard anything about him since the Lighthouse," Jace said. "I only know he refused the drakonid's invitation to join the Lighthouse. Seemed to see through the black dragon's scheme."
 
-"He probably went to Kalimdor like the other warlocks, to follow Cho'gall." Erlan said. "Most of the warlocks who went silent around here are either dead or have been spotted in Kalimdor. I've heard of quite a few."
+"He probably went to Kalimdor like the other warlocks, to follow Cho'gall," Erlan said. "Most of the warlocks who went silent around here are either dead or have been spotted in Kalimdor. I've heard of quite a few."
 
 Mor'zul Bloodbringer — in another timeline, he would later occupy the Altar of Storms abandoned by the Blackrock orcs and attempt to contact the demon realm of Xoroth, ruled by the Nathrezim Hel'nurath, to summon Xorothian warhorses as his mounts.
 
@@ -58,9 +58,9 @@ He pushed aside the thorny brush and pointed toward a gully of unknown destinati
 
 "Hired from Moonbrook," Jace added. "Here to make sure our trade with the ogres goes safely."
 
-"Great." Mathias said. "So once the fighting starts, those club-hammers bigger than tree trunks are all going to land on our heads first."
+"Great," Mathias said. "So once the fighting starts, those club-hammers bigger than tree trunks are all going to land on our heads first."
 
-"Don't worry, redhead." Surena said. "Our succubus servants will do their best to make sure those clubs redirect back onto their own heads mid-swing..."
+"Don't worry, redhead," Surena said. "Our succubus servants will do their best to make sure those clubs redirect back onto their own heads mid-swing..."
 
 "Let's hope your demon friends can chant fast enough, lady." Mathias smiled politely.
 
@@ -82,14 +82,14 @@ The two younger agents reflexively drew their weapons. Jace immediately raised a
 
 "The great Splinter Fist clan!" Jace responded immediately. "We're a group of warlocks from the north. We heard your warlord, the mighty Zak'ur, learned some incredibly profound magic from Cho'gall, so we came all this way to see it for ourselves. In exchange, we've also brought some magic and treasures."
 
-"Warlocks? What do you know! Zak'ur is incomparably mighty! He wouldn't stoop to learning tricks!" The ogre shouted. "The clever Orguril is truly Cho'gall's student. He knows plenty of powerful tricks! Even the skinny-arms down south think he's something! They wanted him to go to Zul'gur..."
+"Warlocks? What do you know! Zak'ur is incomparably mighty! He wouldn't stoop to learning tricks!" the ogre shouted. "The clever Orguril is truly Cho'gall's student. He knows plenty of powerful tricks! Even the skinny-arms down south think he's something! They wanted him to go to Zul'gur..."
 
 The ogre's tongue seemed to tangle with his teeth. Another ogre roared, "Did you hear that? He said they've got treasures to trade! Treasures! Tell King Zak'ur! Tell Orguril! A group of well-behaved humans is here! No smashing, no fighting, they're bringing good stuff right to us!"
 
 The warlocks and agents watched as Jace talked to the two ogres as if coaxing children, and somehow it seemed to be working.
 
-"So the warlock is named Orguril. We follow them." Jace said to the group behind him.
+"So the warlock is named Orguril. We follow them," Jace said to the group behind him.
 
-"Now I understand how you survived Draenor, a place full of ogres." Mathias muttered.
+"Now I understand how you survived Draenor, a place full of ogres," Mathias muttered.
 
-"The hard part hasn't started yet." Jace said. "Two-headed ones aren't so easy to fool."
+"The hard part hasn't started yet," Jace said. "Two-headed ones aren't so easy to fool."

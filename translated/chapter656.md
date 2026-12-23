@@ -40,13 +40,13 @@ Jace knew his Orcish could never be as fluent as a true Blackrock's, so he'd com
 
 There were no Shadowmoon orcs left on Azeroth. And if there were, they were hiding in some hole somewhere, unwilling to show themselves. No one was going to step forward and expose him.
 
-Before he'd fallen under Gul'dan's tutelage in the dark arts, the Shadowmoon clan had followed the ancient shamanic traditions. The Dragonmaw's chieftain, Zuluhed, was an elder and a seasoned shaman. If he were here, he might have seen through Jace's act, but Jace sincerely doubted that this old warrior-turned-warlord-makeshift-warlock had any deep understanding of the enigmatic Shadowmoon.
+Before he'd fallen under Gul'dan's tutelage in the dark arts, the Shadowmoon clan had followed the ancient shamanic traditions. The Dragonmaw's chieftain, Zuluhed, was an elder and a seasoned shaman. If he were here, he might have seen through Jace's act, but Jace sincerely doubted that this old warrior-turned-warlord and makeshift warlock had any deep understanding of the enigmatic Shadowmoon.
 
 Still, Nekros was a suspicious sort, so Jace had prepared other explanations to fend off his questioning. It looked like he wouldn't need them after all.
 
 The warlord asked nothing further, and the aggression drained from his expression.
 
-He could probably read emotions the way a succubus did, gauging whether someone was lying. And Jace was an expert at that—even Deathwing hadn't been able to see through his lies.
+He could probably read emotions the way a succubus did, gauging whether someone was lying. And Jace was an expert at beating that—even Deathwing hadn't been able to see through his lies.
 
 "Now you know that the total defeat of the Horde is absolutely unacceptable to me," Jace said in a warning tone. "I won't let your pride, or some inexplicable hatred of black dragons, sabotage my grand plan to help the Warchief reopen the Dark Portal, Warlord. Your Dragonmaw clan wants to stay here forever—but I can't. I need to return to Draenor, to Shadowmoon Valley, my homeland, even if it's been utterly destroyed by demonic power."
 

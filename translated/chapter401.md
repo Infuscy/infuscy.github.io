@@ -24,7 +24,7 @@ Although Jace wanted to head straight to the Nethergarde front line, he clearly 
 
 He'd passed on learning Fireball earlier because it suited battlefield combat more than skirmishes, and now he was paying for it. Knowing only a single Scorch incantation was absolutely not suited for the front line.
 
-I wonder if it's too late to start learning now…
+He wondered if it was too late to start learning now…
 
 Arcane Missiles was out of the question, given his grasp of arcane magic, but maybe Fireball could still be salvaged — after all, the usual next step after learning Scorch was to move on to Fireball.
 

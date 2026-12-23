@@ -24,13 +24,13 @@ One of his blade-fists was missing somewhere. The other arm, fitted with a dagge
 
 Her body was covered in terrible wounds. Her chest had been torn open, ribs exposed. Several of the horns on her head had been broken off. One arm was nearly severed, hanging by a thread of bone.
 
-But she still looked at him from a confident tilt of her head. "Oh, don't give me that pitying look, master. You're not exactly in better shape than me. I'm actually fine. Especially when you see this..."
+But she still looked at him with a confident tilt of her head. "Oh, don't give me that pitying look, master. You're not exactly in better shape than me. I'm actually fine. Especially when you see this..."
 
 The succubus laughed coldly. Suddenly she lowered her head. Two broken bones thrust up from her back, spreading into a pair of bloody skeletal wings. Like a dead bird half-eaten by scavengers.
 
 But these were real demon wings. True demon wings!
 
-"Look." Morophil shouted triumphantly. "Look at this, Jace Sesso! Now call out that imp and see what it has to say. Sazeno! What have you got to say now?! Huh?!"
+"Look," Morophil shouted triumphantly. "Look at this, Jace Sesso! Now call out that imp and see what it has to say. Sazeno! What have you got to say now?! Huh?!"
 
 "You're still worried about picking a fight at a time like this?!" The imp poked its head out of the demon bag, its voice trembling. "We're done for... done for... Kil'jaeden is up there! He's right up there!"
 
@@ -38,7 +38,7 @@ But these were real demon wings. True demon wings!
 
 Jace walked over and hugged the demoness tightly. Until Morophil started coughing repeatedly. After a moment, she said quietly, "Sorry, master. If I had a little more strength, maybe I could fly you out. But for now... I can't."
 
-"You won, Morophil." Jace whispered in her ear. "You defeated Brutallus. Nothing else matters that much."
+"You won, Morophil," Jace whispered in her ear. "You defeated Brutallus. Nothing else matters that much."
 
 "Yes. That's what I've been waiting to hear." Morophil moved her head, covered in horrifying wounds. "It sounds different coming from you."
 
@@ -88,7 +88,9 @@ Cold. Stench. Pain. They surrounded him. His mind started wandering uncontrollab
 
 "Jace, remember to go to High Sorcerer Andromath for your ring."
 
-"The ring. Damn it... Dad, I'm sorry. I... I think it's still with High Sorcerer Andromath." "Dad..."
+"The ring. Damn it... Dad, I'm sorry. I... I think it's still with High Sorcerer Andromath."
+
+"Dad..."
 
 "No." Morophil grabbed his shaking hand. "Your ring is with Ms. Ursula Deline. Remember?"
 

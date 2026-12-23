@@ -50,7 +50,7 @@ The girl had quietly changed into a light blue robe that looked just like what a
 
 There was no way those guys were going to let him follow some random arcane construct alone.
 
-No question about it — this arcane anomaly was left by Khadgar himself. "Stupid apprentice" in Thalassian was the exact opening password to the Karazhan library. Nobody else could possibly know that except him — Khadgar, Medivh, Medivh's mother, and Morophil, who'd gone with them. So Khadgar must have used this magic servant to send him a message.
+No question about it — this arcane anomaly was left by Khadgar himself. "Stupid apprentice" in Thalassian was the exact opening password to the Karazhan library. Nobody else could possibly know that except him, Khadgar, Medivh, Medivh's mother, and Morophil, who'd gone with them. So Khadgar must have used this magic servant to send him a message.
 
 How the hell did he figure Jace would sneak back into Dalaran to find him? And that Jace would run into this particular arcane construct?
 

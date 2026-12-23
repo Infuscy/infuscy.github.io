@@ -6,7 +6,7 @@ The floating island near the Darkshire rift had already undergone some prelimina
 
 A few succubi and incubi sat by the blazing shadow-violet flames, chatting and laughing, occasionally flirting with each other and touching each other's bodies, their laughter growing more unrestrained.
 
-It made sense that Ursula preferred to stay in the Slaughtered Lamb brewing potions rather than just because the Telogrus Rift's facilities weren't ready yet. Unlike the rest of the Dagger Society, she'd never liked getting mixed up with these demons.
+It made sense that Ursula preferred to stay in the Slaughtered Lamb brewing potions and not just because the Telogrus Rift's facilities weren't ready yet. Unlike the rest of the Dagger Society, she'd never liked getting mixed up with these demons.
 
 Zardeth, on the other hand, seemed to be enjoying himself. He was deep in conversation with a female succubus Jace didn't recognize.
 
@@ -18,9 +18,9 @@ Zardeth nodded. "Once we've fully mapped out the void rift, we might even try es
 
 "So, what did Mathias Shaw say? Is he supporting the Soul Well experiment at Vul'Gol?"
 
-"SI:7 will back us. They'll provide the ogres' hideout locations." Jace said. "But Shaw has one condition — SI:7 comes along."
+"SI:7 will back us. They'll provide the ogres' hideout locations," Jace said. "But Shaw has one condition — SI:7 comes along."
 
-"That's fine." Zardeth said. "I just hope the ogres don't recognize any SI:7 agents and cause us trouble."
+"That's fine," Zardeth said. "I just hope the ogres don't recognize any SI:7 agents and cause us trouble."
 
 He handed over two notebooks. "Here's the record from our mine experiment, plus my annotations and collation of Gul'dan's notes. This time, you'll be the one casting the spell, Jace."
 
@@ -34,7 +34,7 @@ He handed over two notebooks. "Here's the record from our mine experiment, plus 
 
 "How's your injury healing? Will it affect the Vul'Gol trip?"
 
-"It won't. I've mostly recovered." Zardeth said.
+"It won't. I've mostly recovered," Zardeth said.
 
 "Being resilient enough to recover quickly is a necessary quality for researchers of void and fel magic, dear Jace Sesso." The succubus beside Zardeth smiled smoothly. Jace could sense a hint of displeasure in her — as if his concern somehow diminished her master.
 
@@ -44,11 +44,11 @@ But the succubus only blurted out that one line before seeming to come to her se
 
 Zardeth turned to Jace. "While a bunch of ogres who only dare to ambush caravans and travelers aren't worth fearing, I hear some of them are warlocks who once followed Cho'gall. Do you know about this?"
 
-"And that's exactly our ticket into their camp." Jace said. "I've already told Shaw — I plan to make a deal with those ogres. Use dark magic exchanges and demonic treasures as an excuse to meet their advisor, and maybe even the warlord himself."
+"And that's exactly our ticket into their camp," Jace said. "I've already told Shaw — I plan to make a deal with those ogres. Use dark magic exchanges and demonic treasures as an excuse to meet their advisor, and maybe even the warlord himself."
 
 Zardeth bowed his head and chuckled, shoulders shaking. "Whatever you say, Jace. Surena and Erlan should reach Darkshire within three days. Let's meet at the Darkshire sanctuary in four days. I'll have SI:7's agent in Darkshire inform Mathias Shaw, and we'll go over the specifics then."
 
-"Good." Jace replied.
+"Good," Jace replied.
 
 "Were you testing some shadow magic at the Slaughtered Lamb earlier?" Zardeth asked curiously. "I could feel the shadow wards trembling almost to their breaking point all the way in Darkshire. Was it related to the Soul Well? Or was Ursula testing a new potion again? The last time she made that fire elemental elixir, it caused quite a mess."
 
@@ -64,15 +64,15 @@ Zardeth laughed a few times at his own story. He probably hadn't caught what Jac
 
 "What spell?" Zardeth asked.
 
-"No official name. I'm calling it Devour Shadow for now." Jace said. "It can negate shadow magic — not just dispel it, but actually seize the dark power and turn it to your own use."
+"No official name. I'm calling it Devour Shadow for now," Jace said. "It can negate shadow magic — not just dispel it, but actually seize the dark power and turn it to your own use."
 
 "A bit like a felhound's magic consumption," Zardeth said.
 
-"That's what I thought, hence the name. But this only seizes shadow energy. The upside is you can do it at a distance — no need to actually bite someone like a felhound would." Jace said. "From the initial incantation formulation to repeated attempts along the way, I think I've gotten pretty good at it now."
+"That's what I thought, hence the name. But this only seizes shadow energy. The upside is you can do it at a distance — no need to actually bite someone like a felhound would," Jace said. "From the initial incantation formulation to repeated attempts along the way, I think I've gotten pretty good at it now."
 
 "I heard from some Expedition mages that you used a shadow spell to devour a void-corrupted dragon. Was that this spell?!" Zardeth's eyes widened.
 
-"Yes." Jace said. "But I wasn't as proficient with it then. And I had the help of a Destruction Potion."
+"Yes," Jace said. "But I wasn't as proficient with it then. And I had the help of a Destruction Potion."
 
 "A Demonic Destruction Potion." Zardeth looked down, lost in thought. "Ursula is trying to grow our own Netherbloom here. Maybe she'll be able to make those potions the Kirin'Var mages brewed. If we also have this Devour Shadow..."
 

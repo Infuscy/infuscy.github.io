@@ -84,7 +84,7 @@ Ursula explained, "The patrols at Westbrook Garrison found murlocs on the northe
 
 After hearing Malin's explanation of casting techniques, Jace realized just how dangerous these inaccurate incantations and casting methods were — and the appeal of these muddled, secondhand collections had faded considerably.
 
-Ursula said, "Whatever you find, you must come show it to me first when you get back. Westbrook Garrison doesn't want the local inhabitants knowing that murlocs have learned this kind of magic — after all, the news that murlocs have learned orc magic is pretty alarming. I only managed to learn of it through heavy secrecy."
+Ursula said, "Whatever you find, you must come show it to me first when you get back. Westbrook Garrison doesn't want the local inhabitants knowing that murlocs have learned this kind of magic — after all, the news that murlocs have learned orc magic is pretty alarming. I only managed to learn of it despite heavy secrecy."
 
 Jace asked, "You're that confident the murlocs must have some kind of spellbook or the like? Can murlocs even read Orcish?"
 

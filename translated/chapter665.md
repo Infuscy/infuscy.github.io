@@ -62,7 +62,9 @@ Vereesa carefully drew the damaged Azuresong from Jace's belt. "Can this still b
 
 Vereesa placed Azuresong in the queen's hands. Alexstrasza gazed at the sword and let out a soft sigh. "Next, I will stay by Tyran's side. I will remain here and mend the dark wounds inflicted on these mountains. But I do not have the power to restore the marvel forged by the Wildhammer clan."
 
-"No need to trouble yourself, my queen. My kin and I will return to rebuild here with our own hands," Grede said. "Someday!" The red dragon smiled. "When darkness no longer haunts Grim Batol… I will come to Aerie Peak and bring you the good news."
+"No need to trouble yourself, my queen. My kin and I will return to rebuild here with our own hands," Grede said. "Someday!"
+
+The red dragon smiled. "When darkness no longer haunts Grim Batol… I will come to Aerie Peak and bring you the good news."
 
 Grede nodded, then couldn't help but cough a couple of times. The Dragonqueen said: "These lands have become a scorched dark zone unfit for ordinary people to enter. I imagine none of you want to linger any longer, do you?"
 
@@ -70,7 +72,9 @@ Grede nodded, then couldn't help but cough a couple of times. The Dragonqueen sa
 
 "Your staff fell deep within Grim Batol, Jace," the Dragonqueen said. "Searching for it now would be no different from walking into your own death. But don't worry — I will find a way to retrieve it for you."
 
-Even though the red dragon said that, without the staff that had been with him all this time, Jace couldn't help but feel a hollow ache in his chest. "Then let's go," Grede said, rubbing his eyes. "I really can't stay in this place any longer…"
+Even though the red dragon said that, without the staff that had been with him all this time, Jace couldn't help but feel a hollow ache in his chest.
+
+"Then let's go," Grede said, rubbing his eyes. "I really can't stay in this place any longer…"
 
 Jace nodded. Alexstrasza said: "Deathwing destroyed a vast stretch of land. There are still far too many dangers on the road out of the Batol Mountains. I can have my child carry you out of here."
 
@@ -104,7 +108,9 @@ Grede was the first to clamber eagerly onto the drake's neck and settle in. Then
 
 The drake's body was naturally far steadier than a gryphon's. Sitting on it, aside from the hard scales under his backside being a bit uncomfortable, there was nothing else to speak of.
 
-"If you run into trouble you can't handle, remember to come find me in Grim Batol, my friends," the Dragonqueen said with a smile. "I remember, my queen!" Grede roared excitedly.
+"If you run into trouble you can't handle, remember to come find me in Grim Batol, my friends," the Dragonqueen said with a smile.
+
+"I remember, my queen!" Grede roared excitedly.
 
 Just as Jace was still feeling the drake slowly sway its enormous body sideways, a pair of arms reached around from behind and locked around his waist.
 

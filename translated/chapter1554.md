@@ -88,7 +88,7 @@ He approached the so-called cage, studying the face inside carefully.
 
 It looked like a cloud, or layers of waves. The left half was slightly clearer, the right half relatively more blurred. Jace guessed this was what players called the "left face."
 
-When the two halves came together, they would form a complete, clear Prince's Cranial Prison.
+When the two halves came together, they would form the complete, clear Bindings of the Windseeker.
 
 "Prince Thunderaan the Windseeker," Jace said in Elemental. "We are not the Twilight's Hammer, nor the Dark Iron dwarves, nor servants of Ragnaros the Firelord."
 

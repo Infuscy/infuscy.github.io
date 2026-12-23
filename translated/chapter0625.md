@@ -30,7 +30,7 @@ But just as Jace was about to follow the satyr scroll's instructions and cast th
 
 Wait — was this a channeled spell?
 
-Morophil had already gripped her black blade, ready to strike. Jace used the Shadow Claw again to check the demon's movement. The felhound was yanked back through the air a short distance, then lifted again by Jace's shadow energy. These two bouts of struggle had already cost Jace roughly a third of his energy to watch drain away — add in the mana spent summoning the felhound, and he was already past two-thirds spent. The felhound he'd summoned this time really was vastly stronger than the little runt he'd casually summoned in the Eldre'Thalas catacombs…
+Morophil had already gripped her black blade, ready to strike. Jace used the Shadow Claw again to check the demon's movement. The felhound was yanked back through the air a short distance, then lifted again by Jace's shadow energy. These two bouts of struggle had already cost Jace roughly a third of his energy — add in the mana spent summoning the felhound, and he was already past two-thirds spent. The felhound he'd summoned this time really was vastly stronger than the little runt he'd casually summoned in the Eldre'Thalas catacombs…
 
 And this was just the beginning. If he kept this up, two mana potions definitely wouldn't be enough for today's experiment.
 

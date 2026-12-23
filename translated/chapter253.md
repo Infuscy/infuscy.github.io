@@ -18,7 +18,7 @@ According to the lawman, walking at a decent pace, it'd take about half a day.
 
 After reuniting with the two demons, Jace looked up at the path leading into the mountains and remembered the last time he'd come here with Grede — fighting that orc shaman in the rain.
 
-He wondered what the outcome would be when he ran into that shaman again this time?
+He wondered what the outcome would be when he ran into that shaman again this time.
 
 Morophil looked at Jace, turning the black blade over in her hand, and said, "I smell a whiff of battle-lust on you, master. Am I right?"
 
@@ -76,7 +76,7 @@ Still, when Jace looked over he could see nothing at all — the Dark Portal was
 
 "You don't like eating that?" Morophil said.
 
-"What difference would it make if I didn't?" Jace sighed. "It's winter — there aren't any edible fruit on the mountain either."
+"What difference would it make if I didn't?" Jace sighed. "It's winter — there isn't any edible fruit on the mountain either."
 
 "Do you want meat?" The succubus glanced toward a distant hillside. "Want me to get you some meat?"
 
@@ -112,7 +112,7 @@ Jace quickly stomped out the scattered sparks, terrified he'd actually start a m
 
 "Hurry and help… why are you yelling!"
 
-The man and the imp fussed for a good while before finally getting the roasting frame propped back up. They used the remaining embers to light the fire. On such a cold day, it worked up a sweat in Jace.
+The man and the imp fussed for a good while before finally getting the roasting frame propped back up. They used the remaining embers to light the fire. On such a cold day, Jace worked up a sweat.
 
 Jace noticed that this time there was no shadow mixed into the flames at all — just pure fire element burning.
 

@@ -64,7 +64,7 @@ Jace let out a snort, crossing his arms. "I wasn't planning to hide anything fro
 
 "Jace." Sola swallowed nervously. "We've all been to the Temple of Atal'Hakkar. We know what my father decided there, and what it led to. If the Emerald Nightmare and everything in that temple taught me anything, it's this: be careful of the things you think you can control, Jace. I don't want you to think I'm doubting you, but..."
 
-"Think about what you told Grede, Jace." Vereesa said. "That warhammer the Dark Iron dwarves forged. You know how much trouble Grede Thunderfist would be taking on if he picked it up. Those dwarves might genuinely want him to be that hero, want him to free them from the Firelord. But in the end, whoever holds that hammer has to face more and more problems. The dwarves can't control that."
+"Think about what you told Grede, Jace," Vereesa said. "That warhammer the Dark Iron dwarves forged. You know how much trouble Grede Thunderfist would be taking on if he picked it up. Those dwarves might genuinely want him to be that hero, want him to free them from the Firelord. But in the end, whoever holds that hammer has to face more and more problems. The dwarves can't control that."
 
 "I don't like that analogy, little elf." Grede pointed at Vereesa. "Not one bit! We're talking about that demonic artifact. How is that the same thing?!"
 
@@ -84,11 +84,11 @@ All three of them looked at him. Vereesa asked cautiously, "A deliberate... trap
 
 "You're saying... Kil'jaeden is baiting us. No, baiting you..." Vereesa whispered.
 
-"Alright. I've heard this one before." The dwarf said. "But you're not chasing power like that elven queen, Jace. Why would he think you'd fall for it?"
+"Alright. I've heard this one before," the dwarf said. "But you're not chasing power like that elven queen, Jace. Why would he think you'd fall for it?"
 
 He hesitated, then asked in a lower voice, "You haven't, have you?"
 
-"The point isn't power, Grede." Jace said. "The orcs didn't cross the Dark Portal for power. Ner'zhul didn't steal the scepter and the other artifacts for power. We and the Sons of Lothar want to go home... That's enough."
+"The point isn't power, Grede," Jace said. "The orcs didn't cross the Dark Portal for power. Ner'zhul didn't steal the scepter and the other artifacts for power. We and the Sons of Lothar want to go home... That's enough."
 
 He dipped his finger in his beer and drew several lines on the table, then crossed them out one by one. "Kil'jaeden probably doesn't even care if we realize it or not. He just has to block every path... and watch us walk toward the one he's set for us."
 
@@ -132,7 +132,7 @@ Sola nodded.
 
 "They're about where I am," Jace said.
 
-"I don't believe it." Grede said. "At least that imp definitely wants you to get that demonic artifact. He was screaming the whole way to Auchindoun about how you should hit me with a black meteor and bury me in the ground."
+"I don't believe it," Grede said. "At least that imp definitely wants you to get that demonic artifact. He was screaming the whole way to Auchindoun about how you should hit me with a black meteor and bury me in the ground."
 
 Jace chuckled, taking a sip of beer. "I don't need that thing to do it."
 

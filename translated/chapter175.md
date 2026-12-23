@@ -4,7 +4,7 @@ This was a true Curse of Agony — incomparably more terrifying than anything Su
 
 He had to endure wave after wave of shadow torment through sheer willpower and shadow resistance. The moment he lost consciousness and his will collapsed, the shadow would quickly become far more lethal than it already was.
 
-He couldn't hear anything anymore. All he could smell in his nose was a fishy, rusty stench of blood. He fought his way into a small courtyard, collapsed by a puddle at the roadside, and began scooping up rainwater with both hands and gulping it down, trying to wash the taste away.
+He couldn't hear anything anymore. All he could smell was a fishy, rusty stench of blood. He fought his way into a small courtyard, collapsed by a puddle at the roadside, and began scooping up rainwater with both hands and gulping it down, trying to wash the taste away.
 
 Only when the pain finally stopped getting worse did he sit down against the wall, breathing deeply over and over, savoring the fact that he still wasn't dead.
 
@@ -58,7 +58,7 @@ Jace cleared the last gap between buildings, and he'd already begun chanting an 
 
 At the same time he released the energy, the general seized the moment and hurled the heavy hammer in his hand. This time Kael'fal couldn't dodge — the sharp flanges of the hammer grazed his side…
 
-Kael'fal roared and fell to the ground. He tried to run out and fell again. Jace frowned, but he, who was in the middle of casting, couldn't let this sudden accident distract him.
+Kael'fal roared and fell to the ground. He tried to get up and fell again. Jace frowned, but he, who was in the middle of casting, couldn't let this sudden accident distract him.
 
 The general picked up the warhammer and walked toward Kael'fal step by step, when he suddenly felt his own body being pulled and drained by magic from behind. He looked back in surprise.
 
@@ -68,7 +68,7 @@ The general spoke an incantation and made a grasping, twisting motion with his h
 
 The staff struggled to break free of Jace's control. Jace had no strength left to hold onto it and was nearly dragged off the rooftop instead!
 
-The general reached out and caught his staff in midair, then raised it and pointed the pointed end this way.
+The general reached out and caught his staff in midair, then raised it and aimed the sharp end this way.
 
 This was bad.
 

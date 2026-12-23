@@ -2,7 +2,7 @@
 
 By the time they returned to Blackrock Mountain, everything was completely different from the first time they'd come here.
 
-The orcs sleeping beneath Blackrock Mountain had been more or less wiped out. There were no more pots and pans scattered everywhere, no more ubiquitous hide tents and trash. Orc patrol soldiers marched in formation across the bridge, each squad accompanied by a few orc warlocks and felhounds. Beyond that, virtually every orc entering or leaving the main gate on their own was subject to inspection.
+The orcs sleeping beneath Blackrock Mountain had been more or less cleared out. There were no more pots and pans scattered everywhere, no more ubiquitous hide tents and trash. Orc patrol soldiers marched in formation across the bridge, each squad accompanied by a few orc warlocks and felhounds. Beyond that, virtually every orc entering or leaving the main gate on their own was subject to inspection.
 
 Passing near those felhounds, Jace couldn't help but feel his heart tighten. Was this because of Onyxia's failure in Stormwind?
 
@@ -108,7 +108,7 @@ The brown-robed orc walked the whole way without a word. Of course, this was har
 
 Just as Jace thought he was about to offer some kind of explanation, the orc suddenly drew an enchanted dagger from his belt — not at Jace, but straight at Sola.
 
-Jace lunged and grabbed hard, relying on his orc form's tremendous strength and speed to catch the dagger bare-handed. His other hand clamped down on the brown-robed orc's wrist. He hadn't expected that, despite looking like a caster, this guy was so strong that Jace felt somewhat out of his depth. Right now his hands and feet were bound tight by clumps of black withered vines and thorns bursting from the cracks in the stone, but Sola's summoned plants nearly broke apart the moment he exerted force.
+Jace lunged and grabbed hard, relying on his orc form's tremendous strength and speed to catch the dagger bare-handed. His other hand clamped down on the brown-robed orc's wrist. He hadn't expected that, despite looking like a caster, this guy was so strong that Jace felt somewhat out of his depth. Right now the orc's hands and feet were bound tight by clumps of black withered vines and thorns bursting from the cracks in the stone, but Sola's summoned plants nearly broke apart the moment he exerted force.
 
 However, seeing Jace block him, and the nature magic summoned by the female orc before him, he seemed to freeze as well and stopped struggling.
 

@@ -6,7 +6,7 @@ Plus there was the enormous staff Murmur had left behind. Dealing with that was 
 
 The staff was called the Shockwave Truncheon. In the game, it was a main-hand healing mace — not even a two-handed weapon.
 
-Anyway, Jace couldn't imagine how an ordinary humanoid could lift a hammer-staff roughly the size of a stone pillar — one that could send Deathwing's son bleeding from two hits — with a single hand.
+Anyway, Jace couldn't imagine how an ordinary humanoid could lift a hammer-staff roughly the size of a stone pillar — one that could leave Deathwing's son bleeding after two hits — with a single hand.
 
 Although Murmur's physical form had been destroyed, the staff had been infused with enough of its soul to take on a physical form. The remnant magic left behind in the material plane still held some power.
 
@@ -70,7 +70,7 @@ The moment Jace invoked the Deceiver's name, the warlocks all lowered their head
 
 He looked around at everyone present. "If there are no other questions, then begin work immediately. Prepare everything for the portal's power source!"
 
-"Yes!" The warlocks answered in unison.
+"Yes!" the warlocks answered in unison.
 
 As he left the Screaming Hall, an orc warlock fell into step beside him. The guy seemed to have been waiting at the entrance for a while.
 
@@ -100,7 +100,7 @@ After the warlock left, Needleflame walked over slowly. "You personally eliminat
 
 After stating this coolly, she couldn't help shedding her fel orc guard's composure, grinding her teeth and muttering, "I hate that I wasn't there to witness it!"
 
-"Shh." Jace said. "Yesterday and today — have you heard any rumors from the Screaming Hall about a human-looking person appearing?"
+"Shh," Jace said. "Yesterday and today — have you heard any rumors from the Screaming Hall about a human-looking person appearing?"
 
 "Watch your words, Master Naigag." Needleflame leaned in close. "You wouldn't want to be mistaken for a secret worshipper of that 'Dark Lord,' would you?"
 

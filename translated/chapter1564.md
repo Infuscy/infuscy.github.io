@@ -4,7 +4,7 @@ Watching the three sages slowly walk toward the center, Jace touched his arm. Th
 
 And he suspected that female sage had actually landed a hit with her axe — it was just that, being a spectral weapon, the damage wasn't as obvious as a real one.
 
-Anyway, right now his body felt pretty damn weak, but he had to face three people at once. When he said "body felt weak," it was because Jace was in the best mental state he'd been in all day.
+Anyway, right now his body felt pretty damn weak, but he had to face three people at once. It was only his body that felt weak, because Jace was in the best mental state he'd been in all day.
 
 Or rather... the most extreme state.
 
@@ -82,7 +82,7 @@ Shit.
 
 Jace's heart sank. It felt like he'd been hit by a steam locomotive. His mind went blank as he tumbled over the lid of a black coffin and crashed into the iron railing.
 
-Anger'rel had clearly shaken off that Fear scream. And Jace, fooled by the thrill of having suppressed the mage with Counterspell, had let his guard down — forgetting a warrior's strong resistance to Fear spells.
+Anger'rel had clearly shaken off that Fear scream. And Jace, fooled by the thrill of having outlasted the mage's Counterspells, had let his guard down — forgetting a warrior's strong resistance to Fear spells.
 
 Hot lava roasted him from beyond the railing. That shield bash from Anger'rel had been so powerful it even scattered the shadow control he'd bought with Life Tap.
 

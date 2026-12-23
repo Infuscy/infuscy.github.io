@@ -94,4 +94,4 @@ When they regrouped at the central fire pit, which had very little leftover fire
 
 "I agree!" Vereesa and Sola said in unison.
 
-Jace set down his pack containing the Brass Prison. "Then let's get to it."
+Jace set down his pack containing the Bindings. "Then let's get to it."

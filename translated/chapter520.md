@@ -1,6 +1,6 @@
 ## Chapter 520: Wasteland and Beasts
 
-Early the next morning, before dawn, the three of them came to the outskirts of Steamwheedle Port. Several caravans were already preparing to set out. Grede charged to the front — he'd already drunk his fill of water from Jace's magic, slept a full, replenished sleep, and was primed for a new-continent adventure. He couldn't have been more fired up.
+Early the next morning, before dawn, the three of them came to the outskirts of Steamwheedle Port. Several caravans were already preparing to set out. Grede charged to the front — he'd already drunk his fill of water from Jace's magic, had a full, restoring sleep, and was primed for a new-continent adventure. He couldn't have been more fired up.
 
 Vereesa, on the other hand, hadn't slept the entire night. When Jace had gotten up in the middle of the night, he'd found her over there, eyes fixed on this side, leaning motionless against the wall. Those normally gentle arcane-infused eyes had looked just like a wolf's in the dead of night.
 
@@ -10,7 +10,7 @@ Up ahead, Grede suddenly yelped as if startled. Jace turned back and saw what lo
 
 Grede backed up several paces. Vereesa and Jace both stopped where they were, watching as two enormous monsters lifted themselves up before them, slowly opening their mouths to take a long, leisurely, deep breath, a thunderous low drumbeat rumbling from their throats.
 
-These beasts, with their dark skin and hair-covered backs, had skin covered in cracks and scabs like stone. They were lashed with coarse and fine hemp ropes binding who knew how many packages and crates, yet when they stood up they didn't seem to find it especially taxing.
+These beasts, with their hair-covered backs, had dark skin covered in cracks and scabs like stone. They were lashed with coarse and fine hemp ropes binding who knew how many packages and crates, yet when they stood up they didn't seem to find it especially taxing.
 
 Combined with legs as thick as an elephant's and a forked horn that curved upward from the tip of the snout, they looked a bit like rhinoceroses — but with a long dinosaur tail dragging behind them.
 
@@ -22,7 +22,7 @@ Combined with legs as thick as an elephant's and a forked horn that curved upwar
 
 "Not a chance," Jace said. "There's no way goblins could tame a man-eating monster as a pack beast, right? But I thought only tauren raised these things."
 
-The dwarf set his mind at ease. He looked at Jace, then at the two hulking beasts. "Clearly, even the stuff in libraries has its limits."
+The dwarf was reassured. He looked at Jace, then at the two hulking beasts. "Clearly, even the stuff in libraries has its limits."
 
 The goblins whooped and hollered at the powerful kodos, urging them forward. Jace, Grede, and Vereesa followed along, hoping to tag behind a transport caravan and get a free escort-and-guide squad.
 
@@ -70,6 +70,6 @@ As she said it, she glanced at Jace again. Jace could only nod in agreement. He 
 
 "Then let's go!" Grede swaggered toward the iron gate of Gadgetzan.
 
-Jace and Vereesa followed him. As they drew near the walls, a hoarse blend of goblin tongue and Common — the sound of machines — began to filter through.
+Jace and Vereesa followed him. As they drew near the walls, a hoarse blend of goblin tongue, Common, and the noise of machines began to filter through.
 
 "Sincere greetings from Gadgetzan and the Steamwheedle Cartel! Welcome to the heart of the scorching desert! Sincere greetings from Gadgetzan and the Steamwheedle Cartel! Welcome to…"

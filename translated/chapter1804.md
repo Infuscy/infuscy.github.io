@@ -1,6 +1,6 @@
 ## Chapter 1804: The Final Question
 
-No matter how many times Antonidas had called for order, the entire Council had never been this quiet as after this question was posed.
+However many times Antonidas had called for order, the Council had never once been as quiet as it was after this question.
 
 For a moment, the entire Alliance waited for the Lord of Ilgalar to explain himself. It was hard to tell how many among them expected to see this most controversial hero the kingdoms had produced since the Alliance's founding... reveal his true nature.
 
@@ -10,7 +10,7 @@ The cold wind at this height cut through the steps, between the flagstones and s
 
 Murmurs of doubt rose from the platforms near and far, but they didn't swell into a full-scale discussion. Archmage Drenden leaned forward slightly. "Are you saying you cannot explain these connections and coincidences for us, Lord Jace Sesso?"
 
-"Since leaving the southern valley of Winterspring — the territory of the Frostmaul furbolgs — I have never returned there, and I do not know how the furbolgs have fared in the six years since." Jace said. "Nor have I obtained the bodies of those Gurubashi jungle trolls who died violently in southern Elwynn a thousand years ago. There is no way for me to directly compare the causes of death."
+"Since leaving the southern valley of Winterspring — the territory of the Frostmaul furbolgs — I have never returned there, and I do not know how the furbolgs have fared in the six years since," Jace said. "Nor have I obtained the bodies of those Gurubashi jungle trolls who died violently in southern Elwynn a thousand years ago. There is no way for me to directly compare the causes of death."
 
 "At first, I too believed that the undead plague ravaging the land was likely caused by Ulthalesh. When I first stepped into the Frostmaul valley and saw the condition of the afflicted, I even felt a certain relief at having 'found the answer.' Because at that time, I was confident I could find Ulthalesh, even destroy it, and put an end to the suffering of all the natives enduring this disease in Kalimdor. But when I actually approached that vault, I realized things might not be as I had imagined."
 
@@ -26,13 +26,13 @@ Murmurs of doubt rose from the platforms near and far, but they didn't swell int
 
 "I can testify to that," Krasus said. "Because after Grim Batol, it wasn't difficult for Lord Jace Sesso — who had helped those red dragons — to gain an audience with them."
 
-"Thank you, Master Krasus." Jace said. "I have sufficient reason to suspect that the plague suffered by the Frostmaul furbolgs likely originated from the satyrs' and the Burning Legion's joint attempt to breach the vault. This includes their corruption of the Emerald Dream and Mount Hyjal. Because that valley lies at the foot of the sacred mountain. The corruption had already begun over a hundred years before we — Medivh's dark mercenaries, and Dar'Khan Drathir's party — ever reached the place. Even after Dasmora was captured by the Kaldorei of Eldre'Thalas, the satyrs never gave up."
+"Thank you, Master Krasus," Jace said. "I have sufficient reason to suspect that the plague suffered by the Frostmaul furbolgs likely originated from the satyrs' and the Burning Legion's joint attempt to breach the vault. This includes their corruption of the Emerald Dream and Mount Hyjal. Because that valley lies at the foot of the sacred mountain. The corruption had already begun over a hundred years before we — Medivh's dark mercenaries, and Dar'Khan Drathir's party — ever reached the place. Even after Dasmora was captured by the Kaldorei of Eldre'Thalas, the satyrs never gave up."
 
 "When the Dream crisis was resolved, the satyr leader slain, and the corruption process interrupted, the inhabitants around Mount Hyjal naturally returned to peace."
 
 The murmurs of debate grew louder. Krasus exchanged quiet words with Kael'thas. Antonidas, Modera, and Vargoth discussed among themselves. Drenden nodded frequently as he listened to their exchange, then said, "But this cannot explain the similarities among the southern Elwynn disaster of a thousand years ago, the Blackrock Spire plague, and the Winterspring plague, Lord Jace Sesso."
 
-"As far as I know, the Deadwind Harvester is not a magical artifact specialized in spreading plague," Jace said. "The reason it can spread plague is that the corruptive power released when the fallen demon soul within it reaps souls — that soul being Ulthalesh, one of the progenitors of the Nathrezim, a demon lord who ruled the Nathrezim in ancient times."
+"As far as I know, the Deadwind Harvester is not a magical artifact specialized in spreading plague," Jace said. "The reason it can spread plague is the corruptive power released when the fallen demon soul within it reaps souls — that soul being Ulthalesh, one of the progenitors of the Nathrezim, a demon lord who ruled the Nathrezim in ancient times."
 
 "That is correct," Vargoth confirmed. "The Guardians' records contain similar descriptions."
 

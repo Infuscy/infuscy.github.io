@@ -14,7 +14,7 @@ After the surroundings quieted down, Jace grabbed Noboru beside him and shook hi
 
 Noboru had just barely snapped out of his daze. He squeezed his eyes shut and let out a sound like a painful wail before gasping a few breaths.
 
-He looked at Jace, then at the Lost Ones who'd already fled, at the corpse on the ground that had been torn apart by the powerful Shadow force, then at the other Broken.
+He looked at Jace, then at the Lost Ones who'd already fled, at the charred remains on the ground, then at the other Broken.
 
 Magtoor sat slumped on the stretcher, clearly too shocked by the Shadow magic just now to say a word.
 

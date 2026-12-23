@@ -12,7 +12,7 @@ Jace was reluctant to admit it, but this hell completely remade by demonic power
 
 He could hear the trapped souls of dead draenei groaning helplessly here, the souls of dead orcs still letting out savage roars. Mixed into these roars were even hollow, ringing sounds like fel flames grinding against metal, and all the other ghosts who had lost their lives here but were bound by fallen magic and unable to pass on… all of them could be used by him, could become part of his power.
 
-Here and now, he even felt capable of turning everything around. Although Jace knew very well that this was nothing more than the extremely abundant shadow power rushing toward his body against the gryphon's flight, mingling with his inner desires and worries and spreading outward—arrogance, conceit… self-righteousness.
+Here and now, he even felt capable of turning everything around. Yet Jace knew very well that this was nothing more than the extremely abundant shadow power rushing toward his body against the gryphon's flight, mingling with his inner desires and worries and spreading outward—arrogance, conceit… self-righteousness.
 
 Although Shadowmoon Valley was dark enough to blot out all sunlight, it wasn't shrouded in the thick, unbroken gloom like Terokkar Forest. Here, relying on the light released by fel explosions, one could see very, very far. Before they'd even been in Shadowmoon Valley for half a day, Jace caught sight of that towering, abrupt volcano in the distance—or more accurately, saw the bright fel flames continuously erupting from that volcano. It was like a faceless fel beast raising its head and belching out scalding acid like ceremonial salvos from time to time.
 

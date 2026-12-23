@@ -18,7 +18,7 @@ And right now the other two rangers were both out on missions; she was the only 
 
 After all, in the Eastweald, the Silver Hand paladins and the Farstriders had cooperated for years and still hadn't caught the leaders of more than a handful of rogue orc clans. Whether she, a single ranger, plus Jace, a warlock, could find the base of an orc clan was anyone's guess.
 
-Let alone this wasn't the forests and great plains of Eastweald — it was the most mysterious and treacherous great snowy mountain on the whole continent of Lordaeron. Still, Jace had been turning something over in his mind.
+What's more, this wasn't the forests and great plains of Eastweald — it was the most mysterious and treacherous great snowy mountain on the whole continent of Lordaeron. Still, Jace had been turning something over in his mind.
 
 In the game, the battleground "Alterac Valley" pitted the Alliance's Stormpike dwarves, based out of the town of Dun Baldar, against the Frostwolf clan to the south, fighting for control of the entire valley.
 
@@ -60,7 +60,7 @@ She pointed at the towering snow peaks behind the town. "Because there have been
 
 "Very well, Lady Vereesa. A safe journey to you," Kreya said.
 
-Rubbing shoulders with orcs was obviously something they couldn't let the Farstriders tag along for, otherwise, long before Tirion Fordring was ever arrested, Jace himself might be dragged to Stratholme for a public trial — and running into Lord Dathrohan again so soon would be awkward.
+Rubbing shoulders with orcs was obviously something they couldn't let the Farstriders tag along for; otherwise, long before Tirion Fordring was ever arrested, Jace himself might be dragged to Stratholme for a public trial — and running into Lord Dathrohan again so soon would be awkward.
 
 The streets of Strahnbrad were packed. Refugees, travelers, and soldiers from all across the continent of Lordaeron had gathered here, shouting and cursing in waves.
 

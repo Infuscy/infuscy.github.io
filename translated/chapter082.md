@@ -30,7 +30,7 @@ Malin chuckled and sat on the desk. "Strictly speaking, you're not an apprentice
 
 Jace nodded. The old mage went on: "That said, if you're still willing to help out, you're welcome to — and I won't short you on this month's pay. Nor the pay after that. I can well afford to hire a dedicated assistant, Mr. Sesso. Even if you weren't an apprentice, my expectations of you go far beyond an assistant's duties."
 
-"By the way — you know Master Morganth is back, don't you? He swapped postings with another mage to fill the vacancy at Stonewatch. Master Andromath wants him back in Stormwind to discuss a special plan — an expedition to the northern Wetlands of Khaz Modan."
+"By the way — you know Master Morganth is back, don't you? He swapped postings with another mage, who'll fill the vacancy at Stonewatch. Master Andromath wants him back in Stormwind to discuss a special plan — an expedition to the northern Wetlands of Khaz Modan."
 
 "Grim Batol?" Jace asked.
 

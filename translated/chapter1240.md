@@ -40,11 +40,11 @@ Khadgar was taken aback for a moment, then let out a laugh. "Well, that sounds l
 
 He looked at Khadgar and continued, "If Archmage Khadgar could return to Dalaran, he could persuade the archmages of the Kirin Tor to work together and find a sufficiently safe method to establish a stable passage for the expedition to return. I think with the Order of Tirisfal's research on demons and the Void, combined with the power of the Kirin Tor council, this isn't an insurmountable problem."
 
-"Persuade." Khadgar let out a long breath. "I'm starting to regret shaving off my beard. If there's anything more irritating than endless demons, it's those old fossils sitting pretty in the Chamber of Air."
+"Persuade." Khadgar let out a long breath. "I'm starting to regret shaving off my beard. If there's anything more irritating than endless demons, it's those old fossils sitting pretty in the Chamber of the Air."
 
 "Even someone as stubborn as Antonidas wouldn't stand by and ignore thousands of Alliance soldiers trapped in another world," Vereesa said. "Right now they're only able to do whatever they please in their castles and palaces because they've completely written you off as dead here!"
 
-"I was just joking, Ranger Lord." Khadgar said quickly. "Never mind that they wouldn't ignore the fact that the expedition is still holding on—even if they still intended to resist with every excuse in the book, I wouldn't be deterred."
+"I was just joking, Ranger Lord," Khadgar said quickly. "Never mind that they wouldn't ignore the fact that the expedition is still holding on—even if they still intended to resist with every excuse in the book, I wouldn't be deterred."
 
 "Where is that portal?" he asked.
 
@@ -96,4 +96,4 @@ Hearing Jace's words, Vereesa and Sola both looked at Jace at the same time. Jac
 
 Alleria raised a finger as if remembering something. "Could it be that eredar lord who's drawing on the power of the ley lines inside Highmaul? He's the guardian of the Legion portal on the highlands of Nagrand."
 
-"Worth considering, Alleria." Khadgar said in a low voice. "I suspect that cunning ogre warlock learned of this Burning Legion intelligence before we did for a reason—after all, that place is the old capital of the Ogre Empire."
+"Worth considering, Alleria," Khadgar said in a low voice. "I suspect that cunning ogre warlock learned of this Burning Legion intelligence before we did for a reason—after all, that place is the old capital of the Ogre Empire."

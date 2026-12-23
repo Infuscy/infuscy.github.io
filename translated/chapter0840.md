@@ -80,7 +80,7 @@ She was a green dragon even larger than the black dragon leader Teremus the Devo
 
 In the game, dragons only had a few stages: whelps, drakes, adults, and a few special-titled great dragons.
 
-But here, Jace had already seen beings like Teremus and the Somaelir before him — creatures that looked neither like adult dragons nor juveniles.
+But here, Jace had already seen beings like Teremus and Somaelir before him — creatures that looked neither like adult dragons nor juveniles.
 
 This was probably what the "young dragons" he'd read about in the Stormwind library were.
 
@@ -132,7 +132,7 @@ Sola gazed upward. "In a sense, they are closer to Elune than I am. So I truly d
 
 "Yes," Vereesa nodded.
 
-Sola said, "This is a marvelous treasure, ranger. But it will be hard to work on the owlbeasts — they're extremely sensitive to things hidden in unusual dreams. This earring might even backfire."
+Sola said, "This is a marvelous treasure, ranger. But it will be hard to make it work on the owlbeasts — they're extremely sensitive to things hidden in unusual dreams. This earring might even backfire."
 
 Vereesa clutched the earring and thought for a moment. "Can't you try putting those owlbeasts to sleep? Mosa can do that. Or try using magic to soothe their frenzied emotions?"
 

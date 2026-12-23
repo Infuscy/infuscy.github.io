@@ -14,11 +14,11 @@ Jace jumped down from the wagon and approached the shore. The pale, bloated thin
 
 The priest pulled off his outer robe, waded out, and swam to the corpse. He heaved the body over — it was a woman.
 
-Build quite distinctive, coupled with the short, spiky, almost invisible blond hair on her head, and her identity was more than guessable at this point.
+Her distinctive build, coupled with the short, spiky, almost invisible blond hair on her head, made her identity more than guessable at this point.
 
 With everyone's help, the woman's body was dragged ashore. They found that she was missing half a leg, the cross-section already bleached white from the water. Her whole body was covered in all manner of gruesome wounds, especially below the waist.
 
-Grede frowned. "What happened here — this definitely wasn't drowning herself."
+Grede frowned. "What happened here — she definitely didn't drown herself."
 
 "Gnolls," one of the travelers said. "There's hardly any other possibility. Don't forget, gnolls are humanoid creatures too. They don't have many of our virtues, but they're not missing a single vice."
 
@@ -54,7 +54,7 @@ The body finally disappeared from sight. Only then did everyone wash their hands
 
 For the rest of the journey, everyone was much quieter. No one asked what might have happened to the others in that bounty hunter party.
 
-Once they entered southern Elwynn and pressed deeper, the darker it got. A glance at the priest's pocket watch said it was only two or three in the afternoon, and yet the sky was already as dark as night.
+Once they entered southern Elwynn, the deeper they pressed, the darker it got. A glance at the priest's pocket watch said it was only two or three in the afternoon, and yet the sky was already as dark as night.
 
 The dark energy released by the Karazhan Cataclysm had haunted this place for years, and it would go on — until the people here died in despair, or moved away. The darkness would not end.
 

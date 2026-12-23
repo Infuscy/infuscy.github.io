@@ -2,7 +2,7 @@
 
 A treant came staggering up to the doorway and looked in at the group staring back at it. Its golden eyes, which ought to have been blazing bright, were now all but invisible — nothing but two faintly glimmering hollows.
 
-Mosa tried speaking to it a few sentences. A rumbling sounded from deep within the treant's trunk, and for reasons unknown, an intensely uneasy feeling crept into Jace's gut.
+Mosa tried speaking a few sentences to it. A rumbling sounded from deep within the treant's trunk, and for reasons unknown, an intensely uneasy feeling crept into Jace's gut.
 
 If Vyletongue was dead, then after these treants corrupted by demons were freed, whose orders would they follow?
 

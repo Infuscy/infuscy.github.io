@@ -6,7 +6,7 @@ A male student only a little older than Jace finished reading from his notes and
 
 Dushan nodded. "Indeed. The rapid development of the Orcish we know of really only began in the decades before the war, during the process of the many orcish clans integrating and founding the Horde."
 
-"Orcish is still an extremely lively language, very easy to adapt foreign words into using their runes. The scholars of Stromgarde have discovered that some of the orcs living in the internment camps already transliterate Common words — the word 'arcane,' for example. Now then — can anyone give me an example of an Orcish word that has different meanings across different orcish clans?"
+"Orcish is still an extremely lively language, one that easily adapts foreign words into its runes. The scholars of Stromgarde have discovered that some of the orcs living in the internment camps already transliterate Common words — the word 'arcane,' for example. Now then — can anyone give me an example of an Orcish word that has different meanings across different orcish clans?"
 
 "Naghor," an older student said. "In the Dragonmaw clan, the word means 'loyal beast,' while in other orcish clans, it simply means 'dragon.'"
 
@@ -20,7 +20,7 @@ Dushan said, "Yes. Here I'd suggest you all seek out more words like this to dee
 
 "Does no one know?"
 
-The students looked at one another. If everyone knew a few Common words the orcs had absorbed, as for absorbed Dwarvish or Elvish words… that was completely uncharted territory.
+The students looked at one another. While everyone knew a few Common words the orcs had absorbed, as for absorbed Dwarvish or Elvish words… that was completely uncharted territory.
 
 "Saizhidula," Jace said quietly. "Derived from Demonic. Succubus — the term for a female sayaad."
 
@@ -70,7 +70,7 @@ And he, a Lordaeronian, had just crawled out of a sewer trench still reeking, hi
 
 Last night had felt both like a dream and like a journey through hell. But he had succeeded — Shadowflame, such a powerful offensive magic.
 
-Afterward, he'd even casually loosed a blob of blackened, blood-colored flame at the boar's corpse, blowing the already withered and broken remains to splinters without a trace. It had no difficulty at all — as simple as spitting. He couldn't even remember reciting an incantation.
+Afterward, he'd even casually loosed a blob of blackened, blood-colored flame at the boar's corpse, blowing the already withered and broken remains to splinters without a trace. It was no trouble at all — as simple as spitting. He couldn't even remember reciting an incantation.
 
 In that moment, he'd even felt that dealing with that lamb should have gone this way too — instead of carrying it out on his back and selling it to some fisherman he didn't even know. Why was life so complicated? Why couldn't he just use his power to solve everything cleanly?
 

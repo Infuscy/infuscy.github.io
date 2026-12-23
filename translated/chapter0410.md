@@ -18,7 +18,7 @@ Another soldier said, "That gate sits very low. This wretched land can barely en
 
 "But that's a good thing too," the soldier said. "It lets us always maintain the high ground advantage over the demons crawling out of the gate…"
 
-Even as he said it, even he sounded a little short on conviction.
+Even as he said it, he himself sounded a little short on conviction.
 
 After the wagons arrived at the square inside Nethergarde Keep, plenty of soldiers came over to help unload.
 

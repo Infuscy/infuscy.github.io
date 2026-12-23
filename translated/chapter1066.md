@@ -12,7 +12,7 @@ Jace held his belly and brought up the rear. Even after downing one of Grede's G
 
 Vereesa picked up his thought: "Prince Eranikus."
 
-"Right, Eranikus." Grede said. "Will he regain his senses? Judging by what he was screaming at us earlier…"
+"Right, Eranikus," Grede said. "Will he regain his senses? Judging by what he was screaming at us earlier…"
 
 "You're only thinking about that now?" Jace said. "I thought you didn't care much a minute ago."
 

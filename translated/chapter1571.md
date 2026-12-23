@@ -6,25 +6,25 @@ Before facing Executus — before showing his cards to the elementals — Jace s
 
 "Master Slovakia, Lady Morophil..." The Dark Iron warlock's fiery red mustache twitched from behind the crack in the door. "I thought you'd already left Shadowforge City. It's been so long since you last visited."
 
-"There's been a lot going on." Jace said.
+"There's been a lot going on," Jace said.
 
 "Please, come in." Molus rubbed his hands together, turning back into the house. "Master Slovakia is here, dear! What was that snack you made last time? The one — anyway."
 
 The dwarf sat facing Jace with a full smile. "So, Master Slovakia, what brings you here this time? I'm sure it's not because you're missing that barrel of orc ale from last time, right?"
 
-"I came to thank you." Jace said. "About the Twilight's Hammer secret you told me before — I've verified it."
+"I came to thank you," Jace said. "About the Twilight's Hammer secret you told me before — I've verified it."
 
-Hearing this, the smile on Molus's face froze for a moment. Then he asked, "You mean the mysterious magical stone scepter that Lord Gerstahn keeps in the embassy."
+Hearing this, the smile on Molus's face froze for a moment. Then he asked, "You mean the mysterious magical stone scepter that Lord Gerstahn keeps in the embassy?"
 
 Jace nodded. "That scepter does exist. And it's in the embassy."
 
 The dwarf glanced at Morophil, who was sitting to the side with a pleasant smile, and asked tentatively, "So you got your hands on it?"
 
-"We obtained some new spells from another continent, Blacksear." Jace said. "After a while, once I've recorded and organized them, I'll share them with you, as repayment for the scepter intelligence."
+"We obtained some new spells from another continent, Blacksear," Jace said. "After a while, once I've recorded and organized them, I'll share them with you, as repayment for the scepter intelligence."
 
 "As expected of Master Slovakia!" Molus's blood-red eyes went wide. "What kind of spells? Summoning? Curses? Or powerful destruction magic? The Twilight's Hammer claims demons are all uncontrollable mad things, which is foolish and insane enough in itself. Do they really have no demon summoning spells at all?"
 
-"Don't get too excited." Jace said. "I told you, I still need to record and organize."
+"Don't get too excited," Jace said. "I told you, I still need to record and organize."
 
 "I'll wait patiently." The Dark Iron dwarf straightened his red robes. He took a plate of meat pies from his domesticated succubus and carefully placed it on the table. "Please, try these. They're dust spider meat. We haven't been able to hunt real dust spiders since we lost Blackrock Spire, Master Slovakia. The dust spiders living deep in Blackrock Mountain — their meat has this sweet, fresh flavor. Paired with a bit of Shadowforge City's unique spicy seasoning, it's truly an unbeatable combination."
 
@@ -38,7 +38,7 @@ Good thing it wasn't pure spicy candy — just a bit of seasoning. Any spicier a
 
 "Delicious." Jace nodded at the succubus, who smiled and bowed her head in return.
 
-"It's my honor, Master." Blacksear said, glancing at Morophil beside him. His eyes narrowed. "You still have something to say, don't you, Master Slovakia?"
+"It's my honor, Master," Blacksear said, glancing at Morophil beside him. His eyes narrowed. "You still have something to say, don't you, Master Slovakia?"
 
 "I won't press you for details about how you got the chance to learn spells from Lord Gerstahn. It couldn't have been easy on the surface. But there's no way you'd just hand me these magic secrets for nothing. What are your other conditions?"
 
@@ -46,11 +46,11 @@ That unexpected spiciness had made him lose control of his emotions for a moment
 
 Not that Jace minded. He hadn't planned to hide it anyway — he just hadn't found the right opening.
 
-"I've been thinking, Blacksear." He said. "If the warlocks of Shadowforge City had to choose between the Twilight's Hammer and His Majesty Dagran Thaurissan, which side would you pick?"
+"I've been thinking, Blacksear," he said. "If the warlocks of Shadowforge City had to choose between the Twilight's Hammer and His Majesty Dagran Thaurissan, which side would you pick?"
 
 The Dark Iron dwarf's red pupils shifted back and forth. "I don't understand. As far as I know, His Majesty has great trust in the Twilight's Hammer. He's even been seriously considering expelling the warlocks. He's never shown us demon-summoners any favor..."
 
-"Hypothetically." Jace said.
+"Hypothetically," Jace said.
 
 "Hypothetically." The warlock nodded. "Then I would stand with His Majesty."
 
@@ -58,21 +58,21 @@ The Dark Iron dwarf's red pupils shifted back and forth. "I don't understand. As
 
 "One time, a female warlock had a personal grudge against the leader of the mining field's flame guards — Overmaster Pyron, one of Incendius's servants. She tried to banish Pyron on the eve of the fire rune's weakest moment — about this time of year. She succeeded and was happy for less than a week before Pyron crawled back out of Molten Core and killed her. That's the power of the seven fire runes. They've basically woven a real fire elemental plane under Shadowforge City... though we don't know how the Firelord managed it."
 
-"Remember your choice, Mr. Blacksear." Jace said. "I hope the other warlocks of Shadowforge City feel the same way."
+"Remember your choice, Mr. Blacksear," Jace said. "I hope the other warlocks of Shadowforge City feel the same way."
 
 "Is something going to happen?" Molus asked quietly. "Is His Majesty in conflict with the Twilight's Hammer? What about the fire elementals?"
 
-"Probably not the way you're imagining." Jace said. "I just wanted to see where you stand, and maybe find a way out for Shadowforge City's warlocks. It looks like the Dark Iron clan is about to lose Blackrock Mountain entirely, squeezed between the flames and the black dragons."
+"Probably not the way you're imagining," Jace said. "I just wanted to see where you stand, and maybe find a way out for Shadowforge City's warlocks. It looks like the Dark Iron clan is about to lose Blackrock Mountain entirely, squeezed between the flames and the black dragons."
 
-"That's the truth." Blacksear said. "The Twilight's Hammer came to Shadowforge City not just to drive out warlocks. They'll eventually get together with the pyromancers, and their goal is to eliminate every Dark Iron. Those pyromancers... they're not even Dark Iron dwarves anymore. They're madmen whose minds have been broken by the elementals. If Dagran Thaurissan had any sense, he wouldn't keep giving ground."
+"That's the truth," Blacksear said. "The Twilight's Hammer came to Shadowforge City not just to drive out warlocks. They'll eventually get together with the pyromancers, and their goal is to eliminate every Dark Iron. Those pyromancers... they're not even Dark Iron dwarves anymore. They're madmen whose minds have been broken by the elementals. If Dagran Thaurissan had any sense, he wouldn't keep giving ground."
 
-"Either way, don't leak anything about our conversation today." Jace said. "If any word gets out, any rumor starts spreading in Shadowforge City, the Twilight's Hammer can use the warlocks as an excuse for 'sowing discord' and push His Majesty Thaurissan to act against us without hesitation."
+"Either way, don't leak anything about our conversation today," Jace said. "If any word gets out, any rumor starts spreading in Shadowforge City, the Twilight's Hammer can use the warlocks as an excuse for 'sowing discord' and push His Majesty Thaurissan to act against us without hesitation."
 
 "Of course I'd never leak a word of this!" Blacksear pointed wildly at the ceiling. "Why else would I have picked a house with walls this thick as my refuge?"
 
 "Good." Jace stood up. "The pastries were delicious. The ale was good too. I have nothing else to say, Mr. Molus Blacksear. Just remember — when the opportunity comes, seize it firmly."
 
-"I don't know if I fully understand what you're trying to say, Master Slovakia." Blacksear said. "But I'll remember your words. Whether it's for the stronger spells and power you can give me, or simply to survive, or... for this city."
+"I don't know if I fully understand what you're trying to say, Master Slovakia," Blacksear said. "But I'll remember your words. Whether it's for the stronger spells and power you can give me, or simply to survive, or... for this city."
 
 Leaving the warlock's dwelling and walking outside, Morophil asked quietly in the passage, "Aren't you planning to destroy all those Old God spells, master? Then why promise to teach them to these dwarves?"
 

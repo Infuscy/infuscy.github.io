@@ -26,7 +26,7 @@ As soon as he finished, Grede forced down the half-eaten bread in his mouth and 
 
 "She might have kept you hanging with that nine hundred fifty gold offer just to string you along, holding back because of your connection to the Dark Iron emperor's court wizard. There are probably Twilight's Hammer spies outside the Grim Guzzler right now, waiting for a chance to stab you in the back and take the robe."
 
-"I don't doubt she has similar thoughts. But right now, she's probably trying to find out who my backer is. That gives us time to investigate her." Jace said.
+"I don't doubt she has similar thoughts. But right now, she's probably trying to find out who my backer is. That gives us time to investigate her," Jace said.
 
 "Who is your backer?" Sola asked.
 
@@ -44,7 +44,7 @@ Jace chewed on some dried black mushrooms, recalling the shadowy energy in Gerst
 
 "I remember," Jace said.
 
-"But for the Dark Irons to join the Alliance's attack on Blackrock Spire, we have to get rid of these cultists." Vereesa said. "Since you know what kind of effect the elementals they worship, and those deeper things, can have on ordinary people, you should know that even if we defeat the Firelord and lift the flames' enslavement of the whole city, it'll be wasted effort if we don't wipe out the Twilight's Hammer's influence."
+"But for the Dark Irons to join the Alliance's attack on Blackrock Spire, we have to get rid of these cultists," Vereesa said. "Since you know what kind of effect the elementals they worship, and those deeper things, can have on ordinary people, you should know that even if we defeat the Firelord and lift the flames' enslavement of the whole city, it'll be wasted effort if we don't wipe out the Twilight's Hammer's influence."
 
 "You're right, little elf. That's true." Grede nodded.
 
@@ -58,7 +58,7 @@ Jace chewed on some dried black mushrooms, recalling the shadowy energy in Gerst
 
 "Don't make fun of my arrogance back then, Jace. I feel terrible thinking about it." Sola shook her head. "But you do have a point. I'll try."
 
-"On one hand, we'll have Morophil meet her directly and try again. But on the other hand, I need to find out what other secret methods she has." Jace said. "Every meeting could raise more suspicion."
+"On one hand, we'll have Morophil meet her directly and try again. But on the other hand, I need to find out what other secret methods she has," Jace said. "Every meeting could raise more suspicion."
 
 "These Twilight's Hammer people are so wary of demons they won't even allow a meeting?" Vereesa said. "Living in this dark kingdom full of succubi and imps must be torture for them."
 
@@ -66,11 +66,11 @@ Grede grinned sarcastically. "These people should move into the Cathedral of Lig
 
 Twilight's Hammer living in the Cathedral of Light? Jace glanced sideways at Grede. Sometimes that guy's wild comments were pretty alarming, especially for a transmigrator like him.
 
-"Because fel fire easily burns through these void creatures' magic, Lady Vereesa Windrunner. We are the Twisting Nether's creations least susceptible to their mental disturbance and corruption." Morophil said. "Though I have no love for the Burning Legion, I have to admit they did some things right. Shadow must submit to demonic enslavement and control."
+"Because fel fire easily burns through these void creatures' magic, Lady Vereesa Windrunner. We are the Twisting Nether's creations least susceptible to their mental disturbance and corruption," Morophil said. "Though I have no love for the Burning Legion, I have to admit they did some things right. Shadow must submit to demonic enslavement and control."
 
 "If you hate each other that much, why doesn't Twilight's Hammer purge the demon summoners in Shadowforge City?" Vereesa asked. "If, as you say, Morophil, demons are also the thing Twilight's Hammer hates most, then warlocks must be a thorn in their side."
 
-"Probably because the rulers of Shadowforge City don't want them eliminating rivals so easily." Jace said. "That wizard Kremhoud told me earlier that while Thaurissan craves the power the Firelord gave the Dark Iron dwarves, he also doesn't want to wear a leash. So he's been quietly sabotaging the elementals' efforts to control the city. I think letting demon summoners run rampant through the city is one of those 'sabotages.'"
+"Probably because the rulers of Shadowforge City don't want them eliminating rivals so easily," Jace said. "That wizard Kremhoud told me earlier that while Thaurissan craves the power the Firelord gave the Dark Iron dwarves, he also doesn't want to wear a leash. So he's been quietly sabotaging the elementals' efforts to control the city. I think letting demon summoners run rampant through the city is one of those 'sabotages.'"
 
 As he said this, Jace suddenly thought — maybe he should go ask that Dark Iron dwarf warlock he'd met during his last visit.
 

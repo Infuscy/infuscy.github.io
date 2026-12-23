@@ -58,7 +58,7 @@ Grede turned back. "Then what about Jammal'an? The souls in the whole temple are
 
 Jace said, "The other Atal'ai might be able to change their names and disappear back into Stranglethorn, but he never could — even the trolls in Booty Bay know him. The Atal'ai are mortal enemies of the Gurubashi Empire. Other than staying here, he has nowhere to go. What I'm more worried about is him playing hide-and-seek with us — say, pretending to be dead, waiting for us to leave, then gathering people to plot anew."
 
-"Rest easy, Jace." Vereesa said softly. "I know his voice. I know his breath. Playing dead and slipping past us isn't that simple."
+"Rest easy, Jace," Vereesa said softly. "I know his voice. I know his breath. Playing dead and slipping past us isn't that simple."
 
 Ever since they'd descended into the depths of the Temple of Atal'Hakkar, this elf ranger's perception of the entire structure and the trolls had far exceeded what Jace, as a human, considered normal. It was completely unlike how she'd been in Ashenvale and Feralas dealing with the night elves.
 

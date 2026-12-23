@@ -1,6 +1,6 @@
 ## Chapter 1171: Dangerous Coordinates
 
-Kallrez's appearance finally made the altar the ogres had built hold up no longer — it was cracking severely everywhere.
+Kallrez's appearance finally proved too much for the altar the ogres had built — it was cracking severely everywhere.
 
 The demon set his black hoof directly onto the ground and crushed the bricks and stones to powder, pressing out a hoof print. Now Jace had no choice but to step down from this crude stone platform along with the others.
 
@@ -54,7 +54,7 @@ Kallrez reached out a hand, and the crystal was immediately pulled by a mass of 
 
 "You don't know either?" Jace asked.
 
-"The supreme commander in charge of attacking Draenor was Magtheridon." The great demon said. "Besides him, and Lord Kazzak, the King of the eredar, and Lord Kil'jaeden, no one holds Draenor's teleportation coordinates. Kazzak doesn't trust me — he wouldn't divulge these things to me. Are you planning to go to Draenor?"
+"The supreme commander in charge of attacking Draenor was Magtheridon," the great demon said. "Besides him, and Lord Kazzak, the King of the eredar, and Lord Kil'jaeden, no one holds Draenor's teleportation coordinates. Kazzak doesn't trust me — he wouldn't divulge these things to me. Are you planning to go to Draenor?"
 
 "Yes," Vereesa said. "Can you help?"
 
@@ -74,7 +74,7 @@ The demon took a step forward, thrust out his chest, and felt the shadow power o
 
 "So relying on this coordinate alone, you can't help us determine what's on the other side either," Jace said.
 
-"Obviously." Kallrez said in a low rumble.
+"Obviously," Kallrez said in a low rumble.
 
 Vereesa couldn't help but sigh. Just as Jace had been worried about all along, a teleportation coordinate held by an orc warlock was truly hard to trust. Relying on just this one coordinate, they couldn't rashly set out on the journey into Draenor either.
 
@@ -82,7 +82,7 @@ Still, at least Kallrez claimed he could send them as far as Draenor relying on 
 
 "Let us discuss this for a moment," Jace said.
 
-Kallrez said no more. He slowly raised his head. As his entire body's center of gravity shifted slightly, the already cracked altar beneath his hooves was ground to even finer pieces by his hooves. The entire forest clearing echoed with the noise of gravel churning.
+Kallrez said no more. He slowly raised his head. As his entire body's center of gravity shifted slightly, the already cracked altar beneath him was ground to even finer pieces by his hooves. The entire forest clearing echoed with the noise of gravel churning.
 
 Jace had nearly forgotten about the ogre chief Kigu and his surrounding kin — after all, they'd already been so frightened they were prostrate on the ground, not daring to breathe. Now that the doom lord had moved his body slightly, the ogres grew even more terrified all at once, several of them even throwing themselves flat on the ground, trembling.
 
@@ -90,7 +90,7 @@ But not all the ogres had been scared into a stupor. Seeing that things had quie
 
 He shouted in halting Common toward Kallrez: "The great High King has come here once again! This human warlock did not deceive us… High King, there is a group of self-righteous traitors who left your throne and stronghold, fleeing into the forest to the southeast to set up their own stronghold. Please, lead us to destroy that 'Headwind' clan!"
 
-"But our king now is a sayaad — she just defeated the former king, the Cursed One Mashvol, with your own eyes!"
+"But our king now is a sayaad — she just defeated the former king, the Cursed One Mashvol, before your own eyes!"
 
 "Long live the new Queen Sayaad! I must worship Queen Sayaad!"
 

@@ -44,7 +44,7 @@ Fairbanks didn't respond to the priest. Didn't even look at him. Because he'd al
 
 The priest looked confused. But Fairbanks' expression was calm as he said, "The Holy Light already told me you would soon be here, Master Khadgar. And the others, I believe, are Jace Sesso, Lady Vereesa Windrunner, High King Grede Thunderfist, and the green dragon lady said to be living in Stormwind?"
 
-"The Holy Light was a bit late with its warning this time. Probably because it doesn't have much fondness for demons." Khadgar said. "You think you've disguised yourself well, but your mistake was being too eager to pin the blame on Sesso. When did a dreadlord get so impatient, hmm?"
+"The Holy Light was a bit late with its warning this time. Probably because it doesn't have much fondness for demons," Khadgar said. "You think you've disguised yourself well, but your mistake was being too eager to pin the blame on Sesso. When did a dreadlord get so impatient, hmm?"
 
 "What... what's going on, a demon?" The messenger priest panicked instantly.
 
@@ -122,7 +122,7 @@ Like a starving wolf suddenly spotting a rabbit dart past, his gaze snapped to s
 
 "What's your name?"
 
-"Isillien, Master Sesso." The high priest replied. "It's an honor to meet you, but — "
+"Isillien, Master Sesso," the high priest replied. "It's an honor to meet you, but — "
 
 "Good. Isillien. Very good." Jace cut him off bluntly, then said coldly, "I was just going to tell you — you shouldn't have sworn by the Light."
 

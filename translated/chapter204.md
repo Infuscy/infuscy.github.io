@@ -4,7 +4,7 @@
 
 "I noticed. Damn it." Grede scratched his brow, thought for a moment, then said, "Then this elf is going to cost at least fifty silver. We'll drag him to Quel'Danil and let those folks pay the ransom."
 
-"Isn't fifty silver too little? Those elves are loaded." Jace said. "We should squeeze them for at least two gold or something."
+"Isn't fifty silver too little? Those elves are loaded," Jace said. "We should squeeze them for at least two gold or something."
 
 "Squeeze? That's a nasty way to put it — this is a commission." The dwarf felt along the wall, found an uneven handhold, and gripped it. "But first we need to unwrap him and see if he's good-looking. Elf or not, elves won't spend big money to ransom a companion who's grown ugly."
 
@@ -78,7 +78,7 @@ He made a jabbing motion with his hand and grinned. "One stab and she'd punch st
 
 But Jace was feeling more and more that something was off. That dead spider behind the dwarf — hadn't it been twitching for a bit too long? Beyond the reach of the Light, there seemed to be a dark, pressing mass creeping closer. Jace said, "Forget the troll, we should go…"
 
-Grede turned his head and just in time to see several palm-sized baby spiders crawling over the top of their mother's head, their chelicerae quivering frantically at Grede.
+Grede turned his head just in time to see several palm-sized baby spiders crawling over the top of their mother's head, their chelicerae quivering frantically at Grede.
 
 "Run!" Jace smacked Grede on the shoulder with his staff. "Move! You don't hear the spiders swarming over?!"
 

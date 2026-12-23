@@ -2,7 +2,7 @@
 
 "The magical trail — is it the demon we've been looking for all along?" Grede asked.
 
-Vereesa didn't answer right away. She stared at the tightly shut door, which looked like it hadn't been opened in decades, maybe centuries. It was covered in withered, thriving layers of vegetation — plants that had grown and died back who knows how many times over. Clearly, she wasn't a hundred percent certain either.
+Vereesa didn't answer right away. She stared at the tightly shut door, which looked like it hadn't been opened in decades, maybe centuries. It was covered in layers of vegetation, some withered, some thriving — plants that had grown and died back who knows how many times over. Clearly, she wasn't a hundred percent certain either.
 
 In the game, Dire Maul East was home to a pack of satyr demons, and a blood elf named Lethtendris who'd come to Eldre'Thalas to explore arcane ruins with her imp.
 

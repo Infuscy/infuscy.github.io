@@ -94,7 +94,7 @@ The one-eyed head's mouth fell open in surprise, then it bellowed, "I'm going to
 
 The horned head roared back. Then the two-headed ogre started spinning in place, flailing its arms wildly, both huge hands slapping itself across the face. After a few steps it slipped right off the pier walkway and plunged into the sea with a splash, its endless cursing turning into screams for help.
 
-The pier instantly descended into chaos. The goblin who'd just been laughing at the two-headed ogre changed his face in an instant and shouted, "Ah! Hurry, you big idiots over there, get in the water and pull this fool up — otherwise we won't even get the price of one ticket!"
+The pier instantly descended into chaos. The goblin who'd just been laughing at the two-headed ogre changed his expression in an instant and shouted, "Ah! Hurry, you big idiots over there, get in the water and pull this fool up — otherwise we won't even get the price of one ticket!"
 
 Jace watched the scene, finding it a little hard to imagine what it looked like when an ogre mage cast a spell — if the two heads disagreed on an incantation, what would happen…
 

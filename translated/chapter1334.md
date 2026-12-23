@@ -18,7 +18,7 @@ When Sabellian looked toward Hellfire Peninsula, Jace knew this black dragon had
 
 "Why?" Jace said. "Not worried those smugglers and profiteers will sell us out to Kargath Bladefist?"
 
-"You've already performed the role of a loyal demon dog in front of Kargath. He must have quite an opinion of you by now." Sabellian said. "Once the ethereals expose your disguise, I'll go to Hellfire Citadel and pledge my loyalty to Warchief Kargath — expressing how I was almost fooled by you, but still reaffirmed my true devotion to the Horde and the warchief. Wouldn't that make it even easier to win his trust? Think about it. A disguised fel orc desperately trying to make the Burning Legion and the Horde see eye to eye. What motive could that serve? Even a brute like Kargath would start suspecting the demons..."
+"You've already performed the role of a loyal demon dog in front of Kargath. He must have quite an opinion of you by now," Sabellian said. "Once the ethereals expose your disguise, I'll go to Hellfire Citadel and pledge my loyalty to Warchief Kargath — expressing how I was almost fooled by you, but still reaffirmed my true devotion to the Horde and the warchief. Wouldn't that make it even easier to win his trust? Think about it. A disguised fel orc desperately trying to make the Burning Legion and the Horde see eye to eye. What motive could that serve? Even a brute like Kargath would start suspecting the demons..."
 
 Jace said, "If that fel orc was a demon in disguise, it would indeed drive a wedge between Kargath and the Legion. But if he found out I was disguised by the Expedition, the effect probably wouldn't be as good. And now, Naigag has disappeared. Naihogar can spin it however he wants. He could even say Naigag went to Karabor to join Magtheridon, completely abandoning Kargath and his Hellfire Citadel, while you chose to stand firmly with the Horde."
 
@@ -30,7 +30,7 @@ Jace and Sabellian walked over to the ethereals. Jabal handed Jace several scrol
 
 "I understand," Jace said.
 
-Dalaran had countless arcane treasures, including the Book of Medivh and the Eye of Dalaran. Worrying about Khadgar's end was less pressing than worrying about whether he himself had enough soul energy to transmit this pile of runes accurately.
+Dalaran had countless arcane treasures, including the Book of Medivh and the Eye of Dalaran. Worrying about Khadgar's side of things was less pressing than worrying about whether he himself had enough soul energy to transmit this pile of runes accurately.
 
 Relying purely on language was too difficult. Even if he couldn't transmit physical objects, being able to see would be something... but even the ethereals' communicators couldn't transmit across the void in Draenor anymore.
 
@@ -40,7 +40,7 @@ Relying purely on language was too difficult. Even if he couldn't transmit physi
 
 "You're not coming?" Jace asked.
 
-"No." The ethereal replied. "I'm still responsible for the Farahlon teleportation device construction and void and life-form research."
+"No," the ethereal replied. "I'm still responsible for the Farahlon teleportation device construction and void and life-form research."
 
 "You're continuing to build the teleportation device?" Sabellian asked. "The twenty-year plan?"
 

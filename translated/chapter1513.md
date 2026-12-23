@@ -22,7 +22,9 @@
 
 Vereesa walked through the passage, glanced at the still-arguing dwarves, and said, "I don't remember either."
 
-"What about you, Jace Sesso? Don't you remember?" Needleflame turned around. "If even you don't remember, how could I?" Jace said.
+"What about you, Jace Sesso? Don't you remember?" Needleflame turned around.
+
+"If even you don't remember, how could I?" Jace said.
 
 "I..." Needleflame tilted her head. "What can I say? High Thane Kurdran's recommended 'Wildhammer Hall Reserve' really was fragrant and sweet! I was having a great time drinking with him!"
 

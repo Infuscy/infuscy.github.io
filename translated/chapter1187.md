@@ -2,7 +2,7 @@
 
 The Batol Mountains were already covered in unbroken dense forest. Compared to the last time they'd come here, the scars of destruction Deathwing had left behind had faded even further — one could say they were now almost completely imperceptible.
 
-The destroyed fortress of Grim Batol now resembled a ruin reclaimed by nature, a post-apocalyptic garden. The arrival of spring had added even more breath of renewal to this reborn hillside.
+The destroyed fortress of Grim Batol now resembled a ruin reclaimed by nature, a post-apocalyptic garden. The arrival of spring had breathed even more renewal into this reborn hillside.
 
 The young dragons flew ahead as guides, and Grede couldn't help crawling forward to gaze upon this ancient home of the Wildhammer. At this moment, he couldn't utter a word — only swallowing unnaturally from time to time.
 
@@ -10,7 +10,7 @@ Just then, a slightly older young red dragon flew over and said in Common with a
 
 "Much appreciated," Jace called out.
 
-The red dragon nodded slightly, lowered his height, and flew toward a collapsed wall. Somaelir immediately followed on his tail.
+The red dragon nodded slightly, lowered his altitude, and flew toward a collapsed wall. Somaelir immediately followed on his tail.
 
 The crumbling ancient stone wall, built by the Wildhammer clan, was thickly covered with climbing vines. The Dark Iron smiths climbing out of the "basket" were extremely curious about the scene, sniffing here and commenting there, occasionally critiquing in the thick Shadowforge City dialect. Even with Jace's Dwarvish, at this distance on the dragon's back he still couldn't quite make it out.
 
@@ -26,7 +26,7 @@ Jace laughed. "My name gets to stand alongside Modgud and Deathwing now?"
 
 "Why wouldn't it?" Grede patted Jace on the waist. "Don't sell yourself short, lad."
 
-"I think so too." Sola said, walking up beside Jace and nodding seriously.
+"I think so too," Sola said, walking up beside Jace and nodding seriously.
 
 Grede's offhand boasting Jace could brush off, but once Sola said something like that, he couldn't take it lightly. He didn't say anything, but at that moment he felt his whole body grow uncomfortable, his curved staff clutched in his arms.
 

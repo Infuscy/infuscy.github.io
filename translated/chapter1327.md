@@ -32,7 +32,7 @@ But Sabellian looked perfectly calm. He glanced at Jace, then back at Kargath. "
 
 "Dragonmaw intelligence suggests the Scepter of Sargeras is not in Karabor. So Chieftain Zuluhed believes the Warchief might know its whereabouts..." Sabellian said tentatively.
 
-"The Scepter of Sargeras is indeed not in Karabor." Kargath said. "The demon registry was stolen. Kil'jaeden can hardly trust Magtheridon to guard that scepter."
+"The Scepter of Sargeras is indeed not in Karabor," Kargath said. "The demon registry was stolen. Kil'jaeden can hardly trust Magtheridon to guard that scepter."
 
 "That doesn't surprise me," Sabellian said.
 
@@ -44,7 +44,7 @@ But Sabellian looked perfectly calm. He glanced at Jace, then back at Kargath. "
 
 "Well said, Naihogar." Kargath adjusted his bracers. "But so what? Zuluhed has never been part of the Shadow Council either. As far as I know, even when he ruled the red dragons in Grim Batol, he never fully cut ties with the souls and elements that had already abandoned us. He never followed Gul'dan's wishes into the path of shadow and demons. He's more conservative than Ner'zhul, even more stubborn. So how can you convince me he can control the Scepter of Sargeras?"
 
-"His work in the breeding pits is the most direct evidence." Sabellian said. "Zuluhed's dark talent is simply unmatched. I witnessed firsthand how he used the Scepter of Sargeras, channeling void energy into black dragon eggs, slowly forcing that fragile whelp to grow into an unstoppable nether drake... Such exquisite magic, such precise control. It was art."
+"His work in the breeding pits is the most direct evidence," Sabellian said. "Zuluhed's dark talent is simply unmatched. I witnessed firsthand how he used the Scepter of Sargeras, channeling void energy into black dragon eggs, slowly forcing that fragile whelp to grow into an unstoppable nether drake... Such exquisite magic, such precise control. It was art."
 
 Seeing that Kargath was listening thoughtfully, the black dragon pressed on. "More importantly, my Warchief -- who else can Chieftain Zuluhed trust? Can he trust Vorpil and Blackheart of Auchindoun, and their Shadow Cabal? Or the Deathshadow Coven, scattered after the great explosion at Highmaul? The Shadow Council is not only shattered -- even with Gul'dan dead, those demon dogs' loyalty to the Horde can no longer withstand scrutiny."
 
@@ -66,7 +66,7 @@ Sabellian and Jace exchanged a look. It seemed the Warchief's loyalty to the Bur
 
 "And Gul'dan?" Jace said. "Gul'dan betrayed the Deceiver. Now his corpse is just a head being passed around. Ner'zhul tried to betray the Deceiver. The Scepter of Sargeras came back. You can imagine what happened to him."
 
-"Gul'dan was a loner who betrayed everyone." Sabellian said. "And Ner'zhul was a coward who tried to abandon everyone loyal to him! But understand the situation, my dear Master Naigag. It's not us serving the Legion Lord Kil'jaeden now -- he needs the Horde!"
+"Gul'dan was a loner who betrayed everyone," Sabellian said. "And Ner'zhul was a coward who tried to abandon everyone loyal to him! But understand the situation, my dear Master Naigag. It's not us serving the Legion Lord Kil'jaeden now -- he needs the Horde!"
 
 "Whether it's Karabor or Hellfire Citadel, those demon lords have to rely on Horde soldiers -- who aren't bound by the Book of Fel Names -- for defense. Once the Scepter of Sargeras is back in Horde hands, the situation will completely reverse! The Warchief of the Horde will become the Lord of Draenor, and even the demons... even the holder of the Book of Fel Names, will bow to us!"
 
@@ -80,9 +80,9 @@ Sabellian and Jace exchanged a look. It seemed the Warchief's loyalty to the Bur
 
 "Thrilling news, Warchief!" Sabellian clenched his fist.
 
-"Leave now, warlocks." Kargath said. "I have more fights to fight. You're welcome to stay and watch if you're interested."
+"Leave now, warlocks," Kargath said. "I have more fights to fight. You're welcome to stay and watch if you're interested."
 
-"Our honor, Warchief." Sabellian and Jace said together.
+"Our honor, Warchief," Sabellian and Jace said together.
 
 Once they were out in the dark corridor and sure no orcs or Eyes of Kilrogg were nearby, Sabellian said quietly, "I hope you didn't mean what you just said, Naigag. You almost convinced me."
 
@@ -94,7 +94,7 @@ Sabellian chuckled, stepping around filth in the corridor as they headed back to
 
 "No," Jace said.
 
-"No, he can't." Sabellian said. "But he at least confirmed the most likely location."
+"No, he can't," Sabellian said. "But he at least confirmed the most likely location."
 
 "The Throne of Kil'jaeden," Jace said.
 
@@ -104,13 +104,13 @@ Sabellian chuckled, stepping around filth in the corridor as they headed back to
 
 Jace looked at him for a moment. "I don't know. But I know we need to find it first, no matter what."
 
-"Yes." Sabellian said. "Find it."
+"Yes," Sabellian said. "Find it."
 
 "What now? Find some entertainment in this fortress? Interested in female orcs?"
 
 "No," Jace said.
 
-"Ha." The black dragon said. "I thought you might enjoy a strong, horned, spike-covered red-skinned female warrior reeking of demons."
+"Ha," the black dragon said. "I thought you might enjoy a strong, horned, spike-covered red-skinned female warrior reeking of demons."
 
 Jace glanced at him sideways. "I need to find someone."
 

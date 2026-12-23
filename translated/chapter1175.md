@@ -72,7 +72,7 @@ He suddenly grabbed Jace's shoulder, his face twisted savagely, and said, "Becau
 
 Dragon's Call's blade, patterned with tree grain, was already pressed against his neck. Noboru was stunned for a moment, then recoiled as if electrocuted, making two muffled sounds and coughing in pain.
 
-The movements of the several Broken beside them were no slower than Vereesa's right next to them. They seemed to have trained for this — they rushed forward in unison to pin their leader to the ground while forcing a bottle of some indeterminate potion down his throat.
+The movements of the several Broken beside them were no slower than Vereesa's. They seemed to have trained for this — they rushed forward in unison to pin their leader to the ground while forcing a bottle of some indeterminate potion down his throat.
 
 After drinking the potion, Noboru was clearly much calmer. He coughed several more times and said, "I am no longer who I once was, just like those kin hiding in the muck and sewage. No matter how noble the soul and will we once possessed, in the end we cannot exist independently of these bodies twisted by demonic power."
 

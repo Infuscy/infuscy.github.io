@@ -10,7 +10,7 @@ Grede barely dared to speak the whole way, nervously watching every Dark Iron ci
 
 Jace was rather glad he'd given that warning in the tunnel. Otherwise, with Grede's personality, dressed in dark skin and inside Shadowforge City, he'd have wanted to clash with every single Anvilrage soldier.
 
-"After seeing so many Thorium Brotherhood members in Grim Batol, I thought I was used to being surrounded by Dark Irons." At an unnoticed corner on the stairway landing, Grede finally seized a chance to speak, crowding close to Jace and Vereesa. "But now that I'm here, I realize I was way too young!"
+"After seeing so many Thorium Brotherhood members in Grim Batol, I thought I was used to being surrounded by Dark Irons." At an unnoticed corner on the stairway landing, Grede finally seized a chance to speak, crowding close to Jace and Vereesa. "But now that I'm here, I realize how naive I was!"
 
 "Remember, before the Dark Portal orcs came to the Hinterlands, every Wildhammer knew the Dark Irons were the most evil in the world... and Shadowforge City was a demon's nest. Which it basically is — though I'll admit it's a pretty impressive and majestic demon's nest."
 
@@ -34,7 +34,7 @@ Vereesa shot her a glare, then her eyes snapped back. Heavy footsteps sounded fr
 
 "Something like an infernal," Jace said. "But driven by arcane or elemental power... Dark Iron dwarves are pretty good at making constructs. I don't think those golems can see through Vaelastrasz's disguise, though. No need to worry."
 
-"No." Vereesa murmured. "That's definitely not a golem's footsteps."
+"No," Vereesa murmured. "That's definitely not a golem's footsteps."
 
 "Have you seen Dark Iron golems outside?" Grede asked.
 

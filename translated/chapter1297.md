@@ -28,7 +28,7 @@ Even that casual remark made Sola's heart clench, and Jace could sense it from t
 
 "So names like 'Needleflame' or 'Scorching Wing' — the kind an outsider like me can understand at a glance — are basically the namer being uneducated?" Jace said.
 
-"I didn't say that." Sola said quickly.
+"I didn't say that," Sola said quickly.
 
 Jace remembered how proud that little black dragon had looked yesterday when she announced her name. He couldn't help laughing.
 
@@ -86,7 +86,7 @@ It reminded him of what Onyxia had said back in Stormwind's throne room. "I neve
 
 The black dragons really didn't seem to "love" their Dragonfather. The older they were, the more obvious it was. It was only the whelps who were recklessly angry about it.
 
-"But now that I've met you." Gorlorio's eyes fixed on the purple gem hanging from a chain on Jace's chest. "I can somewhat understand why Teron Gorefiend risked being surrounded by Dalaran's mages just to hunt you down for a new body."
+"But now that I've met you..." Gorlorio's eyes fixed on the purple gem hanging from a chain on Jace's chest. "I can somewhat understand why Teron Gorefiend risked being surrounded by Dalaran's mages just to hunt you down for a new body."
 
 "And this one?" He looked at Sola beside him. "Is she the one the whelp mentioned — a child of Ysera?"
 

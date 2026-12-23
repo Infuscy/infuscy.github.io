@@ -78,7 +78,7 @@ Jace said, "From here to Moonbrook, it's farms and watchtowers the whole way. Fl
 
 Sola glanced at the staff wrapped in cloth on Jace's back and slowly nodded. He'd said he was worried Sola would be spotted by too many people — in reality, Jace was worried about her disguise.
 
-It had to be said that Sola's disguise was far less reliable than a full-grown dragon's. Though as long as there were no flaws showing, no mortal had detected anything amiss so far, it seemed every dragon they'd encountered so far could tell her shapeshifting skills weren't quite there yet.
+It had to be said that Sola's disguise was far less reliable than a full-grown dragon's. Though no mortal had detected anything amiss so far, it seemed every dragon they'd encountered so far could tell her shapeshifting skills weren't quite there yet.
 
 If Moonbrook really had dragonkin lying in wait, Sola might draw even more attention than he would, not to mention how out of place a girl with Sola's shy, withdrawn demeanor would be in a place like Moonbrook, full of miners, farmhands, criminals, and warlocks.
 
@@ -92,7 +92,7 @@ Sola smiled. "The longer I know you, the harder it becomes for me to connect you
 
 "I didn't know whether I should bring this up in front of Vereesa and Grede before," Sola said. "But in the secret vault of Guardian Scavell, when I entered the Dream, I could feel the Dream fragments infected by Ulthalesh's dark power for decades, even centuries, tormenting my spirit and my will like the corpse of a soul. Every tree, every blade of grass and flower — things that should have been harmonious and joyful in the Emerald Dream — had become clawing, gnashing fiends radiating the stench of undeath and the hatred, resentment, confusion, and despair of shadow, all trying to drag me into the same dark abyss."
 
-"And the Chain of Will, this searing thing, burned against my skin while also helping me resist the full, terrifying power this staff could unleash. If not for it, I think I would have become a spirit thrall of Ulthalesh, like those spirit dragons — enslaved in soul, guarding that vault with my own flesh for eternity, until killed by another batch of explorers who came looking for the staff."
+"And the Chain of Will, this searing thing, burned against my skin while also helping me resist the full, terrifying power this staff could unleash. If not for it, I think I would have become a spirit thrall of Ulthalesh, like those faerie dragons — enslaved in soul, guarding that vault with my own flesh for eternity, until killed by another batch of explorers who came looking for the staff."
 
 Her tone was very calm, completely at odds with the content of her words, as if she were recounting someone else's story.
 

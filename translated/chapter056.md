@@ -44,7 +44,7 @@ Jace said, "Stay disappeared this time. Don't come back out."
 
 A crisp shimmer of arcane energy, and the sack caved in again.
 
-Jace opened it and looked inside. Aside from a few silver coins and the paper scrolls he'd stored in there, it was empty. The imp was like it had completely vanished.
+Jace opened it and looked inside. Aside from a few silver coins and the paper scrolls he'd stored in there, it was empty. It was as if the imp had completely vanished.
 
 He was starting to feel uneasy. Maybe he should find a way to keep track of the imp even when it was gone.
 
@@ -68,7 +68,7 @@ The whole way there he watched the people around him, making sure that none of t
 
 The few people who did glance his way were only looking at the sword on his hip — probably finding it odd that someone who wasn't a battle mage was wandering around the Wizard's Sanctum armed.
 
-At the stables, Jace handed the note to the stablemaster, an impressively overweight middle-aged man. He glanced at the note from his chair, then at the badge on Jace's finger. "Jace Sesso, that right? You're headed to Redridge — Lakeshire or Stonewatch?"
+At the stables, Jace handed the note to the stablemaster, an impressively overweight middle-aged man. He glanced at the note from his chair, then at the ring on Jace's finger. "Jace Sesso, that right? You're headed to Redridge — Lakeshire or Stonewatch?"
 
 "Stonewatch."
 

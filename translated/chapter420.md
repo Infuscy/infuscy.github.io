@@ -2,7 +2,7 @@
 
 Grede looked at Vereesa and cleared his throat. "I, Grede Thunderfist, have long known the Windrunner family by reputation. To receive your help in healing my injury — to give a dwarf who'd already lost all hope of a future the chance to take to the skies again… it is an honor beyond measure."
 
-Jace watched Grede recite the whole thing like he was reading from a textbook, and thought: wasn't this the same guy who'd been full of prejudice against Vereesa? And now he turns out this polite the moment they meet?
+Jace watched Grede recite the whole thing like he was reading from a textbook, and thought: wasn't this the same guy who'd been full of prejudice against Vereesa? And now he turns out to be this polite the moment they meet?
 
 Vereesa said, "Aerie Peak has been Quel'Thalas's most important ally for a hundred years, Master Grede. Even if you weren't Jace Sesso's friend, if you came to me for help, I would have done everything in my power."
 

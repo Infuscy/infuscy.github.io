@@ -98,7 +98,7 @@ Passing by this group of apprentices and arriving in front of Malin's study, Jac
 
 "Come in."
 
-After pushing open the door, Malin squinted over, then immediately widened his eyes. "Was that you?"
+When Jace pushed open the door, Malin squinted over, then immediately widened his eyes. "Was that you?"
 
 "It wasn't just me, Master," Jace said, closing the door. "Master Krasus restrained that black dragon at the critical moment. If it weren't for him, we might not have even gotten the chance to fight her head-on."
 

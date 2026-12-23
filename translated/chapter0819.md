@@ -2,13 +2,13 @@
 
 Even without any magical perception or detection, Jace could feel the treetops deep in the marsh stirring, and the occasional furious dragonkin roars echoing from a distance.
 
-Bremmugo had been a small but young and volatile drake, and his death had clearly enraged the black dragons even more—to say nothing of the confirmed death of Teremus the Devourer. Judging by what the dragonkin had been saying, it seemed to be the leader of the black dragons in this region ever since Onyxia's departure.
+Bremmugo had been a small but young and volatile drake, and his death had clearly enraged the black dragons even more—to say nothing of the confirmed death of Teremus the Devourer. Judging by what the dragonkin had been saying, Teremus seemed to have been the leader of the black dragons in this region ever since Onyxia's departure.
 
 So what was hunting them and closing in was practically a dragonkin army. Once surrounded, the outcome would be grim. There truly wasn't a moment to rest now.
 
 What was worse, Vereesa's quiver had fewer than ten arrows left, and most of them were black arrows she'd scavenged from dragonkin hunters when she had the chance.
 
-If more than two more drakes took to the air, they'd be completely stuck in a passive, beat-up position. At that altitude, Jace's attack spells could barely reach, and Grede would have a hard time throwing his hammer both fast and accurate.
+If more than two more drakes took to the air, they'd be completely stuck in a passive, beat-up position. At that altitude, Jace's attack spells could barely reach, and Grede would have a hard time throwing his hammer both fast and accurately.
 
 For a moment Jace even found himself wondering what Vereesa would do once they actually reached Darkwhisper Gorge, given her lack of arrows—whether they should head to Ashenvale to borrow some from those night elves...
 
@@ -22,7 +22,7 @@ Jace thought of the dragonkin mage in that black mountain hollow—even running 
 
 Of course, the dragonkin mage had only worn a few scraps of dark red rags, but this nest guardian was decked out in heavy full-body armor and still ran this fast—it was practically a charging heavy tank.
 
-Grede clearly realized the problem too, cursing "damn it, damn it" as he ran. Vereesa adjusted her stride, preparing to draw an arrow and fire back, but seeing how little gaps there were in that dragonkin's armor, she hesitated. The creature's protection had to be far sturdier than a drake's scales.
+Grede clearly realized the problem too, cursing "damn it, damn it" as he ran. Vereesa adjusted her stride, preparing to draw an arrow and fire back, but seeing how few gaps there were in that dragonkin's armor, she hesitated. The creature's protection had to be far sturdier than a drake's scales.
 
 Jace held out a hand to stop her. "I'll handle it."
 
@@ -94,7 +94,7 @@ She paused, looked around, and said, "This thing can drag everyone nearby into a
 
 Grede let go of Jace's cloak and walked off to the side, looking around. "That's right. It's exactly like being in a dream."
 
-"Maybe not exactly." Vereesa said, "the Green Dragon Queen is also the Queen of Dreams. This might actually be a dream..." She was right, but was this the Emerald Dream?
+"Maybe not exactly," Vereesa said. "The Green Dragon Queen is also the Queen of Dreams. This might actually be a dream..." She was right, but was this the Emerald Dream?
 
 Could Ysera's gift actually pull people into the Emerald Dream?
 

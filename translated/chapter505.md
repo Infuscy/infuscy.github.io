@@ -72,7 +72,7 @@ He even had the impression that the entire building's aura of decay… seemed to
 
 Was this a warlock?
 
-Ursula was a half-elf warlock, and she seemed to have run into some kind of trouble recently. Coming here, Jace had been nursing a bad feeling all along… He really couldn't help but suspect whether this half-elf in front of him had some connection to Ursula.
+Ursula was a half-elf warlock, and she seemed to have run into some kind of trouble recently. Coming here, Jace had been nursing a bad feeling all along… He really couldn't help but wonder whether this half-elf in front of him had some connection to Ursula.
 
 He focused his mind and cast Sense Demons toward the half-elf's shoulder, wanting to see if any imp was following him. But what Jace saw made his heart skip a beat.
 

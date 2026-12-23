@@ -42,7 +42,7 @@ But charging into a military camp to pick a fight with a soldier? That was somet
 
 Right now, the only bottle of Shadow Protection Potion he'd brought was already gone. Jace didn't plan on going looking for trouble with the murlocs anymore. If he actually ran into a murloc warlock who knew Shadow magic, wouldn't that be asking for it?
 
-What's more, murlocs had all kinds of mages too — elemental shaman, shadow mages, water mages, and so on. None of them were particularly powerful, but they had endless tricks.
+What's more, murlocs had all kinds of mages too — elemental shamans, shadow mages, water mages, and so on. None of them were particularly powerful, but they had endless tricks.
 
 Honestly, after getting zapped by that orc shaman last time, Jace had become more than a little gun-shy. Without preparation, he wasn't going to take risks. Just surviving this naga had already been hard enough.
 
@@ -120,7 +120,7 @@ Some people said: don't name an animal you're raising. Once you give it a name, 
 
 Jace quite agreed with that. He didn't want to build any complicated attachment to this little imp. What if this little demon got squashed to death by some sudden attack someday — was he supposed to hold a funeral for him?
 
-Just like that naga from earlier in the night — if he hadn't had him shift phases before the Banish, he might have been gone on the spot.
+Just like that naga from earlier in the night — if Jace hadn't had the imp shift phases before the Banish, he might have been gone on the spot.
 
 Judging from Sazeno's reaction to the naga's Banish, Banish in the real world definitely wasn't just a hard CC for several dozen seconds. It probably meant a true "banishment" — sending a summoned creature back to where it came from.
 

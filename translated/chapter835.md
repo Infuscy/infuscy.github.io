@@ -32,7 +32,7 @@ But its resistance to cold and frost was far weaker than its resistance to shado
 
 The dwarf struck the ice climbing up his boots with his hammer and muttered, "Damn it — trying to turn the two of us into ice sculptures, is it?"
 
-His body suddenly swelled, shattering the ice that had accumulated on him — but was followed by several sounds of fabric being torn, indicating he'd also ruined the thick clothes he was wearing.
+His body suddenly swelled, shattering the ice that had accumulated on him — followed by several sounds of tearing fabric, indicating he'd also ruined the thick clothes he was wearing.
 
 Yet even though he'd awakened his earthen form and no longer feared the cold's damage, the dwarf couldn't do much more either. After all, against an enemy that refused to show itself, he had nowhere to put his strength even if he had it.
 

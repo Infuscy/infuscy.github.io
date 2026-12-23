@@ -78,7 +78,7 @@ Once he had the assistant badge and could enter the library, he'd head straight 
 
 The reason he needed to prepare these shadow-related potions was for his next trip to the Slaughtered Lamb.
 
-Going in naked like last time was out of the question. For one, it was too painful. For another, he had no idea what strange, unpredictable magical consequences those half-baked warlocks might inflict on him. He had to protect himself as much as possible and safeguard his health.
+Going in unprotected like last time was out of the question. For one, it was too painful. For another, he had no idea what strange, unpredictable magical consequences those half-baked warlocks might inflict on him. He had to protect himself as much as possible and safeguard his health.
 
 After all, without your health you had nothing. If his body broke down, everything was lost.
 
@@ -94,7 +94,7 @@ So he had to bring Grede along. And on the road, they couldn't just pick the tar
 
 And they had to go during the day. He didn't want to go out at night anymore. Once night fell, every monster and demon became several times more rampant.
 
-It would eat into some of his money-earning time, but… could the odd jobs in Stormwind help him buy a house? He didn't have that in him, you know what I mean.
+It would eat into some of his money-earning time, but… could the odd jobs in Stormwind help him buy a house? He was under no illusions about that.
 
 Though the recent adventures had been thrilling to the point of nearly costing him his life, and he was wary of risking it like that again, Jace had already realized those experiences had shifted his perspective a bit.
 
@@ -104,7 +104,7 @@ When the afternoon came, Jace returned to Malin's study. Amy was waiting for him
 
 Jace examined it closely, felt it, even gave it a sniff. It was probably copper — probably not worth much.
 
-And his first name and surname initials had been engraved on it with arcane magic, along with a mark indicating "assistant." If he sold it, he'd probably be in trouble pretty fast.
+And the initials of his name had been engraved on it with arcane magic, along with a mark indicating "assistant." If he sold it, he'd probably be in trouble pretty fast.
 
 Still, this ring was his stepping stone into the magical world. He wasn't so short-sighted.
 

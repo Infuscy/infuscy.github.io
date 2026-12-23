@@ -66,6 +66,6 @@ Mage Armor was unquestionably the best choice among defensive magic.
 
 Malin's words had confirmed that, too — a persistent resistance boost was more universally applicable, protecting you from fatal harm in all kinds of complicated situations, whereas the various elemental barrier spells demanded far more in terms of casting skill and energy.
 
-"All right, two conditions," Malin said at last. "First, learn the Arcane Intellect incantation first. You must practice this spell under the effect of Arcane Intellect — it greatly improves the accuracy of your incantation recitation and raises your mana ceiling, which reduces the danger. Second, you are not to practice it on your own when I'm not present. I have to watch you, so that if something goes wrong you can't control it — or worse, hurt someone else."
+"All right, two conditions," Malin said at last. "First, learn the Arcane Intellect incantation. You must practice this spell under the effect of Arcane Intellect — it greatly improves the accuracy of your incantation recitation and raises your mana ceiling, which reduces the danger. Second, you are not to practice it on your own when I'm not present. I have to watch you, so that nothing goes wrong that you can't control — or worse, that hurts someone else."
 
 "I accept both," Jace said without hesitation.

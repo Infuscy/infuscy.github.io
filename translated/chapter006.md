@@ -27,13 +27,13 @@ Before Blackrock Spire.
 The Doomhammer,
 Once made men tremble.
 Lothar, you may rest,
-No one remembers his name, while your blade lives on forever.
+None forgets your name, and your blade lives on forever.
 Thunder and lightning,
 Before Blackrock Spire.
 The beast's roar,
 Once shook the heavens.
 Lothar, you may rest,
-No one remembers his name, your children have now stood tall.
+None forgets your name; your children now stand tall.
 The darkest night is nearly past,
 The dawn is close at hand."
 
@@ -89,7 +89,7 @@ Not to mention another clan several times more terrifying: the Warsong clan, led
 
 These fanatics who had drunk demon blood — any one of them could probably beat Hogger's crooked jaw to pulp with their bare hands.
 
-Jace remembered they had wandered among the mountains, forests, and hills of Lordaeron for over a decade; there was no way to pin down their exact hiding place at this point.
+Jace remembered they would wander among the mountains, forests, and hills of Lordaeron for over a decade to come; there was no way to pin down their exact hiding place at this point.
 
 Which meant that for now, sailing from Stormwind's port to Southshore was still relatively safe. After all, the orcish warships were no match for the navies of Gilneas and Lordaeron, and they had vanished without a trace once the Dark Portal came under attack and their supply lines were severed.
 
@@ -103,7 +103,7 @@ Jace shook his head. "Silver's not that easy to come by. I learned that lesson t
 
 "What'd you do?" Grede asked, curious.
 
-"Don't ask." Jace said. "Someone told me about a job that paid two silver. I went thinking it'd be something reasonable — turned out they paid me to get beaten up."
+"Don't ask," Jace said. "Someone told me about a job that paid two silver. I went thinking it'd be something reasonable — turned out they paid me to get beaten up."
 
 The dwarf stared blankly for a moment, then burst out laughing, foam all over his beard.
 

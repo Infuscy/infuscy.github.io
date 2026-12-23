@@ -66,13 +66,13 @@ The surroundings suddenly felt deathly quiet. So quiet that Jace could hear ever
 
 "Maybe we can wait until the Kirin Tor comes through the portal." Sola ventured. "They might have a way to deal with Murmur."
 
-"Assuming we kill Vorpil first, and the Shadow Council's remaining elite warlocks are willing to keep controlling Murmur for us." Sabellian said.
+"Assuming we kill Vorpil first, and the Shadow Council's remaining elite warlocks are willing to keep controlling Murmur for us," Sabellian said.
 
 "And assuming the portal doesn't screw up at the last moment, and when the Burning Legion chases us here, even besieges Auchindoun, they can still keep this alien monster stable." Jace propped his cheek on his hand and sighed. "Maybe Magtheridon shouts from outside the gate and those warlocks will dutifully release Murmur to destroy the portal from inside and wipe us all out."
 
-"Yes, it's a bizarre elemental." Sabellian said. "I've never seen anything like it in Azeroth. I can't even understand how it exists in that place, let alone kill it."
+"Yes, it's a bizarre elemental," Sabellian said. "I've never seen anything like it in Azeroth. I can't even understand how it exists in that place, let alone kill it."
 
-"At least we know soul energy can control it. The key is those two elemental stones behind it." Jace said.
+"At least we know soul energy can control it. The key is those two elemental stones behind it," Jace said.
 
 "I could see that too." Sabellian looked at Jace. "So have you figured out how to use them?"
 
@@ -80,13 +80,13 @@ Jace shook his head. "Vorpil wasn't lying. He's the only one in the world who kn
 
 "Maybe even he doesn't know. Just bluffing." Sabellian raised his hand, then dropped it on his knee like giving up.
 
-"That'd be even worse." Jace said.
+"That'd be even worse," Jace said.
 
 "Indeed." The black dragon prince grunted. "Looks like we need to find a way to make him talk. That's probably our last breakthrough."
 
 "Want to try hypnotizing him?" Sola said quietly. "I've barely used hypnosis to make anyone confess, but... if there's no other choice, I can try. I know many of my kind can do it easily."
 
-"Your hypnotic magic? I'm not optimistic." Sabellian said. "Gul'dan is dead. Teron Gorefiend is dead. Kargath Bladefist is in Hellfire Citadel and doesn't acknowledge his past service to the Shadow Council anymore... So Vorpil is the Shadow Council's de facto leader now."
+"Your hypnotic magic? I'm not optimistic," Sabellian said. "Gul'dan is dead. Teron Gorefiend is dead. Kargath Bladefist is in Hellfire Citadel and doesn't acknowledge his past service to the Shadow Council anymore... So Vorpil is the Shadow Council's de facto leader now."
 
 "So you think the most powerful warlock in the Shadow Council can be controlled by your hypnosis? If it were that easy, Blackheart would have used whatever 'Dark Lord' granted him to make a move long ago."
 
@@ -94,14 +94,14 @@ Sola lowered her head, deflated. Jace's eyes flicked between the black dragon an
 
 "Who..." Sabellian's eyes slid over, then widened as realization dawned. "Uh, wait, you mean... well, I'll admit Lady Morophil might be the most powerful sayaad I've ever seen, but..."
 
-"I once made Morophil enslave Nekros, Zuluhed's second-in-command, in Grim Batol." Jace said. "And back then, Morophil's power was leagues below what it is now. She hadn't even absorbed the Book of Fel Names. Now, could she use charm magic to forcibly control Vorpil?"
+"I once made Morophil enslave Nekros, Zuluhed's second-in-command, in Grim Batol," Jace said. "And back then, Morophil's power was leagues below what it is now. She hadn't even absorbed the Book of Fel Names. Now, could she use charm magic to forcibly control Vorpil?"
 
 "Nekros?" Sabellian frowned. "You're telling me that Dragonmaw chieftain who swore to defy my father was controlled by your succubus? Are you joking?"
 
-"Only for a short time. Then your old man flew over and flattened Wildhammer's homeland in one go." Jace said seriously. "But I'm telling the truth. Do you think it's feasible?"
+"Only for a short time. Then your old man flew over and flattened Wildhammer's homeland in one go," Jace said seriously. "But I'm telling the truth. Do you think it's feasible?"
 
 Sabellian stared coldly at Jace for a moment, but finally just sighed. "We don't have any better ideas."
 
-"Then we proceed as planned." Jace said. "You set a time with Vorpil. Don't rush it. We need a process where he builds trust and leaves me and Lady Sosala out. During that time, try to get him to reveal his method for destroying Murmur. Let's minimize unnecessary risks. Use... your worry that Murmur might break loose during my assassination as the excuse."
+"Then we proceed as planned," Jace said. "You set a time with Vorpil. Don't rush it. We need a process where he builds trust and leaves me and Lady Sosala out. During that time, try to get him to reveal his method for destroying Murmur. Let's minimize unnecessary risks. Use... your worry that Murmur might break loose during my assassination as the excuse."
 
-"You don't need to tell me the details." The black dragon prince said impatiently.
+"You don't need to tell me the details," the black dragon prince said impatiently.

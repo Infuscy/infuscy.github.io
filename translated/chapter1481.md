@@ -16,11 +16,11 @@ Even if the statue was a decent likeness, recognizing someone who walked up to y
 
 "I wouldn't be where I am today without the prophet's help, sir." Jace smiled and glanced into the alchemy lab. "Are you... Herbalist Morae? I heard the prophet say she was a woman."
 
-"Lady Morae is in the test forest to the east." The draenei said. "I'm her assistant."
+"Lady Morae is in the test forest to the east," the draenei said. "I'm her assistant."
 
 "Test forest?" Jace asked. "What's that?"
 
-"We're trying to use nature's power to repair this land corrupted by fel and shadow — trees and plants that can resist demonic magic... starting with the land around Nethergarde Keep." The draenei said. "Her camp is on the east road toward the mine, on the north slope. I can take you there, master."
+"We're trying to use nature's power to repair this land corrupted by fel and shadow — trees and plants that can resist demonic magic... starting with the land around Nethergarde Keep," the draenei said. "Her camp is on the east road toward the mine, on the north slope. I can take you there, master."
 
 "I know the place. I'll go myself. Thank you very much."
 
@@ -42,7 +42,7 @@ The purple crystal flashed. The draenei beside her reminded the caster in the ce
 
 "Lady Morae?" Jace asked.
 
-"That's me." The female caster draped on an enchanted cloak and walked over. She was quite a tall female draenei. Compared to the males, she was closer in build to a human or elf, but with her two-meter-plus height and a pair of silver goat hooves, it was still hard for Azeroth's natives to feel "familiar."
+"That's me." The female caster threw on an enchanted cloak and walked over. She was quite a tall female draenei. Compared to the males, she was closer in build to a human or elf, but with her two-meter-plus height and a pair of silver goat hooves, it was still hard for Azeroth's natives to feel "familiar."
 
 "Wait — you're Jace Sesso... I recognize your face. The prophet mentioned you to me."
 
@@ -54,7 +54,7 @@ The draenei woman said all this with a calm, slightly smiling expression. If she
 
 "Thank you very much for your kindness, Lady Morae." He smiled. "What are these plants?"
 
-"The trees over there are Tanaan Talontar." Morae explained. "A kind of tree that grew in the Tanaan Jungle before Draenor's destruction. The orcs vividly called them Bloodclaw Trees. When they mature, the tips of their branches turn red, and the top unfurls red sword-shaped leaves — like a blood-stained claw."
+"The trees over there are Tanaan Talontar," Morae explained. "A kind of tree that grew in the Tanaan Jungle before Draenor's destruction. The orcs vividly called them Bloodclaw Trees. When they mature, the tips of their branches turn red, and the top unfurls red sword-shaped leaves — like a blood-stained claw."
 
 "Though they look like demonic plants, after the Dark Portal opened, even when Tanaan's jungles and swamps were corrupted, they still managed to grow and resist the corruption under those harsh conditions. That resilience is very different from our inherent understanding of rainforest flora."
 
@@ -68,7 +68,7 @@ Duskwood greeting the dawn. Nethergarde — the Keep That Needs No Keeping — s
 
 "Hard to imagine," he murmured.
 
-"It takes time." The herbalist said. "And it might not go smoothly at first."
+"It takes time," the herbalist said. "And it might not go smoothly at first."
 
 "The first step is always the hardest," Jace replied.
 
@@ -76,13 +76,13 @@ He reached down and touched a purple-leafed plant at his feet — something like
 
 "Netherbloom?" Morae's blue crystal eyes narrowed. "We don't have any Netherbloom samples, unfortunately. Once you leave Draenor, that plant is very hard to preserve. Its composition... the void energy part is greater than the 'plant' part."
 
-"My alchemist friends and some Dalaran herbalists are trying to grow new Netherbloom outside of Draenor, but they haven't made any progress." Jace said. "Even in the Telogrus Rift, which has a Farahlon-like environment, they couldn't succeed at all."
+"My alchemist friends and some Dalaran herbalists are trying to grow new Netherbloom outside of Draenor, but they haven't made any progress," Jace said. "Even in the Telogrus Rift, which has a Farahlon-like environment, they couldn't succeed at all."
 
 "Ah... the Telogrus Rift." Morae looked up thoughtfully, staring at the gray clouds in the sky for a moment.
 
 "My friend thinks Netherbloom might be a native Draenor plant transformed by the void. Maybe a plant unique to Farahlon?" Jace asked. "They were wondering if transplanting that plant to the Telogrus Rift might eventually yield Netherbloom."
 
-"Netherbloom isn't transformed from any native Draenor plant." Morae said. "But I understand why that guess emerged."
+"Netherbloom isn't transformed from any native Draenor plant," Morae said. "But I understand why that guess emerged."
 
 "It's true that after the world shattered, the power of the Twisting Nether poured into Farahlon's sky, creating new shadow air and environment. That was the precondition for Netherbloom's birth. Trying it on fragments within the Twisting Nether is a good idea." The draenei herbalist tried to explain. "But Telogrus isn't Farahlon. It isn't... Draenor."
 
@@ -90,7 +90,7 @@ He reached down and touched a purple-leafed plant at his feet — something like
 
 The draenei lowered her head in thought for a moment, then suddenly seemed to realize something. "Right. You're a shadow mage, Jace Sesso. You know how to manipulate shadow energy. So you should know that shadow exists within each of us — our emotions."
 
-"Yes." Jace said.
+"Yes," Jace said.
 
 "And Draenor had her emotions too." Morae looked toward the Dark Portal. "That world was destroyed by Ner'zhul's ruthlessness and Sargeras' scepter's arrogance. The mysterious, serene Farahlon was part of it. Tens of thousands of departed souls fell into the void's abyss. That despair and pain collided with the pouring Twisting Nether power, merged into one... Netherbloom was born from that chaos in that complex land. That's why it's such an important ingredient for many dangerous magical potions. The Telogrus Rift exists within the Twisting Nether, but it lacks Draenor as a participant."
 
@@ -98,9 +98,9 @@ Jace pondered this for a moment before saying, "So how do we..."
 
 "Replicate it?" Morae said. "Wait a moment, Jace Sesso. I'll organize my notes and give them to you shortly. My research on Netherbloom includes several records of Draenor's shadow energy after its rupture, as well as soil samples from Farahlon before and after its destruction. You can try referring to these materials... to create the corresponding shadow oil, providing 'nourishment' for Netherbloom's birth. Then combine it with the pure Twisting Nether power of the Telogrus Rift, and maybe you really can cultivate genuine Netherbloom."
 
-"This is incredibly valuable." Jace said. "My friend will be very grateful, Lady Morae."
+"This is incredibly valuable," Jace said. "My friend will be very grateful, Lady Morae."
 
 "If it really succeeds, I hope you'll share the results with me..." Morae said.
 
-"Of course." Jace said.
+"Of course," Jace said.
 

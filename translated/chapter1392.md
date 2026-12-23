@@ -28,7 +28,7 @@ These cultist soldiers had been pent up in this place for over a decade. Blackhe
 
 One notable warlock after another had died. Some had fled, even defected.
 
-Jace could feel it — many of the orcs were fervent, but just as many were teetering on the edge of breaking point, including some of the warlocks. Every now and then, faint sobbing could be heard across the plaza.
+Jace could feel it — many of the orcs were fervent, but just as many were teetering at breaking point, including some of the warlocks. Every now and then, faint sobbing could be heard across the plaza.
 
 Truth be told, he was the same.
 
@@ -44,7 +44,7 @@ Jace's plan was the only one with feasibility, the only one with initiative. Eve
 
 Another clap of thunder rolled. Sabellian clapped him on the shoulder and pointed at the sky. Jace looked up and noticed that the pale gray sky was actually darkening.
 
-Between the outlines of some nameless white planet, a pale pink passage was spinning, spinning, slowly forming into a spiral.
+Against the outline of some nameless white planet, a pale pink passage was spinning, spinning, slowly forming into a spiral.
 
 Sola and Needleflame both looked over at the same time. Jace said quietly, "It's time."
 

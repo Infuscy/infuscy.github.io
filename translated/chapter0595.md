@@ -70,7 +70,7 @@ The moment she shook her head, Grede and Jace both involuntarily looked away —
 
 Vereesa hesitated. "Don't rush it. She's only a low-level caster who was sent here. She doesn't know the details of the demons inside clearly either, Grede — I just told you that. And she's in an unstable state. She doesn't fully trust us yet."
 
-"The most important question, and the last one," Jace said, pointing at the magical seal. "Can she open that door."
+"The most important question, and the last one," Jace said, pointing at the magical seal. "Can she open that door?"
 
 After Vereesa asked, the Kaldorei said a word firmly, then explained a few sentences. Grede said, "Doesn't take a genius to see she won't do it."
 

@@ -76,7 +76,7 @@ Jace had known that any female troll who could escape the Amani's grip and flee 
 
 "Elaborate, Lady Sylia," Sola said.
 
-"How detailed do you want to know?" Sylia's gaze jumped between the two of them. "You two are touching upon the most forbidden knowledge across all of Zul'Aman to Zul'Gurub. Show me what you can offer, and then I'll consider how much to tell you."
+"How detailed do you want to know?" Sylia's gaze jumped between the two of them. "You two are touching upon the most forbidden knowledge from Zul'Aman to Zul'Gurub. Show me what you can offer, and then I'll consider how much to tell you."
 
 "How much money do you want?" Jace asked.
 

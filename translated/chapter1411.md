@@ -14,7 +14,7 @@ After the mage left, Khadgar narrowed his eyes, like someone who really didn't w
 
 "Where's Amy?" Jace asked.
 
-"She's in Dalaran, under investigation — trying to clear her star student of suspicion. I mentioned it before." Khadgar said. "But she should be on her way here now. She might almost be at Stormwind by this point."
+"She's in Dalaran, under investigation — trying to clear her star student of suspicion. I mentioned it before," Khadgar said. "But she should be on her way here now. She might almost be at Stormwind by this point."
 
 "I can't wait to see her," Jace said.
 
@@ -26,17 +26,17 @@ Khadgar silently mouthed the word "damn," then said, "The Kirin Tor Council want
 
 "Did you tell them the book's power is linked to my servant?" Jace asked.
 
-"I didn't have to tell them myself." Khadgar said. "The strong connection between this book's power and someone else doesn't take exceptionally talented magic to detect. It's obvious to the Kirin Tor Council of Six. Burning it would mean destroying that portion of power. And the fact that I've been guarding it so carefully — anyone could guess that the other portion of power is with you. Or rather, with your demon servant. The specifics don't matter that much."
+"I didn't have to tell them myself," Khadgar said. "The strong connection between this book's power and someone else doesn't take exceptionally talented magic to detect. It's obvious to the Kirin Tor Council of Six. Burning it would mean destroying that portion of power. And the fact that I've been guarding it so carefully — anyone could guess that the other portion of power is with you. Or rather, with your demon servant. The specifics don't matter that much."
 
 "By Kirin Tor standards, merely possessing a grimoire belonging to a Burning Legion leader is a serious enough crime. The only reason I've been able to keep it with a clear conscience is that I argued it might be needed to summon you."
 
 "But I don't want to lie to you. I know you can tell when someone's lying, Jace. Even putting that aside, deceiving those old men in the Kirin Tor who can't even talk straight is enough to weigh on my conscience. Let alone trying to fool you."
 
-"I know you're in a tough spot, Khadgar." Jace said. "But Morophil is still on Draenor. My mana alone isn't nearly enough to drag her out of Kil'jaeden's barrier. I want to try using this grimoire as a casting reagent, the way you tried to use it to summon me through the portal."
+"I know you're in a tough spot, Khadgar," Jace said. "But Morophil is still on Draenor. My mana alone isn't nearly enough to drag her out of Kil'jaeden's barrier. I want to try using this grimoire as a casting reagent, the way you tried to use it to summon me through the portal."
 
-"So that means I'd be handing a Kirin Tor-watched item to a warlock so he can summon a demon killer that even Pit Lord Magtheridon was afraid of, right into Azeroth." Khadgar said.
+"So that means I'd be handing a Kirin Tor-watched item to a warlock so he can summon a demon killer that even Pit Lord Magtheridon was afraid of, right into Azeroth," Khadgar said.
 
-"A demon that kept Magtheridon from attacking Wildhammer Stronghold for months." Jace said. "A demon that single-handedly held off the guardian of Sargeras's scepter, letting me focus on destroying it, and saving the entire Sons of Lothar."
+"A demon that kept Magtheridon from attacking Wildhammer Stronghold for months," Jace said. "A demon that single-handedly held off the guardian of Sargeras's scepter, letting me focus on destroying it, and saving the entire Sons of Lothar."
 
 "Fair point." Khadgar wrestled with it for a moment. "Can you return it after the summoning?"
 
@@ -44,7 +44,7 @@ Khadgar silently mouthed the word "damn," then said, "The Kirin Tor Council want
 
 "You're worried Dalaran will tear open the book and use it against you while that demon lady is severely weakened." Khadgar shook his head. "As long as I'm in the Kirin Tor, I can guarantee they won't use that book to threaten you, Jace."
 
-"I'm not worried about Dalaran." Jace said. "Your supposedly impenetrable vault couldn't even keep the Eye of Dalaran safe! And now I've made an enemy of Kil'jaeden. Who's to say this book won't be stolen by some other demon, or a traitor like Kel'Thuzad?"
+"I'm not worried about Dalaran," Jace said. "Your supposedly impenetrable vault couldn't even keep the Eye of Dalaran safe! And now I've made an enemy of Kil'jaeden. Who's to say this book won't be stolen by some other demon, or a traitor like Kel'Thuzad?"
 
 The archmage looked a little offended at first, but in the end, he had nothing to say. He just bowed his head.
 
@@ -80,7 +80,7 @@ But despite both sides trying, the obstruction in between was too strong. The so
 
 In the end, Jace burned through more than half of his reserves in an instant. He nearly collapsed where he stood, but still couldn't summon Morophil before him.
 
-"It's still not enough, Jace." Khadgar said. "You're way short on mana."
+"It's still not enough, Jace," Khadgar said. "You're way short on mana."
 
 "But I summoned Sazeno easily enough." Jace looked at the imp. "Not exactly easily, but I didn't need casting materials or that many soul shards—"
 
@@ -100,7 +100,7 @@ This was also why Jace had told Khadgar to bring the registry back to Azeroth �
 
 Seeing Jace staring at the book in his hands, Khadgar asked, "What are you planning?"
 
-"Tear it." Jace said. "Weaken Morophil's power. That'll make summoning her much easier. You take the remnants back to Dalaran. In exchange, the Kirin Tor stops meddling with the Telogrus Rift. Leave it to me."
+"Tear it," Jace said. "Weaken Morophil's power. That'll make summoning her much easier. You take the remnants back to Dalaran. In exchange, the Kirin Tor stops meddling with the Telogrus Rift. Leave it to me."
 
 "Deal," Khadgar said.
 
@@ -124,6 +124,6 @@ She looked smaller. Or rather, more "normal." The horns on her head seemed more 
 
 "Your wings are back, Lady Morophil?" Ursula asked in surprise.
 
-"Lost and found, Ursula." Morophil said. "But I also lost something else in the process."
+"Lost and found, Ursula," Morophil said. "But I also lost something else in the process."
 
 She looked at Jace with a wounded expression. "Darling, shouldn't you give me back double what I lost?"

@@ -66,9 +66,9 @@ It was Jennea Cannon beside her who caught on first. She lowered her voice. "I t
 
 "Uh..." Mage Purdue hesitated. "Is that acceptable, Master Sesso?"
 
-"If you're willing." Jace said. "I was already planning to use the Altar of Storms to summon him fully from the Telogrus Rift to the Blackrock Spire area so he can help the Alliance attack the Blackwing Legion. That way he can help you open the portal at the same time."
+"If you're willing," Jace said. "I was already planning to use the Altar of Storms to summon him fully from the Telogrus Rift to the Blackrock Spire area so he can help the Alliance attack the Blackwing Legion. That way he can help you open the portal at the same time."
 
-"Then it's settled." Andromath said.
+"Then it's settled," Andromath said.
 
 "Any spellcaster capable of opening a portal to Draenor," Purdue said excitedly, "we have no reason to doubt his ability."
 

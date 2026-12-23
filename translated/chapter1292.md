@@ -94,7 +94,7 @@ They only knew that the black dragons didn't seem to have any particular hostili
 
 The black dragons hadn't yet endured the bloody, decade-plus war against the gronn lords, and their numbers were still quite large. In the level-70 era, decades from now, the black dragons of Terokkar and Shadowmoon Valley would be nearly extinct, and the adult black dragons left in the Blade's Edge would be few and far between.
 
-The Dragonmaw clan under Illidan's command had stockpiled vast numbers of void-tainted black dragon eggs on Netherwing Ledge and in Dragonmaw Fortress, using them to raise a nether drake force as mounts for the Dragonmaw air corps. The Black Dragonqueen herself had even gone to them seeking cooperation.
+The Dragonmaw clan under Illidan's command would later stockpile vast numbers of void-tainted black dragon eggs on Netherwing Ledge and in Dragonmaw Fortress, using them to raise a nether drake force as mounts for the Dragonmaw air corps. The Black Dragonqueen herself would even go to them seeking cooperation.
 
 Compared to that, the fact that the black dragons could still organize a force to assault Dragonmaw Fortress head-on, trying to steal back the eggs inside, was proof that the black dragons were a far more numerous fighting force than the orcs.
 

@@ -40,13 +40,13 @@ Noticing his look, she sighed. "You can still tell, can't you."
 
 "I drank the Destruction Potion." Jace shrugged. "Master Khadgar used one of those to create a floating island. I barely survived. It's really not a big deal."
 
-"Mm. That does make me feel a little better." Vereesa said.
+"Mm. That does make me feel a little better," Vereesa said.
 
 They walked along the wall. The ranger lowered her voice. "Come to think of it, Morophil is getting scarily impressive."
 
 Jace swallowed. "What do you mean?"
 
-"I mean in that fight. She blocked the shadow dragon first, then easily took down that dragonkin." Vereesa said.
+"I mean in that fight. She blocked the shadow dragon first, then easily took down that dragonkin," Vereesa said.
 
 Jace cleared his throat. "She just drew power from the demon tome. That was Kil'jaeden's own work, left behind in Draenor."
 
@@ -66,7 +66,7 @@ Jace cleared his throat. "She just drew power from the demon tome. That was Kil'
 
 "Master Khadgar left a lot of magical texts in the tower. Most survived." Jace pointed at the mage tower with its missing section. "You've got way more talent for the arcane than I do. Ever thought about going that route?"
 
-"I have." Vereesa said. "But I stopped thinking about it after I turned twelve. Every child in Silvermoon wants to be a Farstrider. Books and spells are just too boring, even for the Quel'dorei. The teachers at Falthrien Academy had to stay on top of their students just to keep them from falling behind."
+"I have," Vereesa said. "But I stopped thinking about it after I turned twelve. Every child in Silvermoon wants to be a Farstrider. Books and spells are just too boring, even for the Quel'dorei. The teachers at Falthrien Academy had to stay on top of their students just to keep them from falling behind."
 
 "But for me, Vereesa Windrunner — 'You're different from them. Your studies are meant to prepare you for the Farstriders, just like your two excellent sisters.'" Vereesa mimicked an older elf's voice in Thalassian, her tone mocking. "'In other words, you're a complete idiot when it comes to the arcane. Face reality, little one.'"
 
@@ -92,11 +92,11 @@ Jace cleared his throat. "She just drew power from the demon tome. That was Kil'
 
 "Quel'dorei!" Vereesa gritted her teeth. "But age determines whether I'm really stronger than my peers!"
 
-"I'll assume you're under a hundred, then. Quel'dorei." Jace said.
+"I'll assume you're under a hundred, then. Quel'dorei," Jace said.
 
-"That's way too many." Vereesa muttered.
+"That's way too many," Vereesa muttered.
 
-"For calculation purposes." Jace said. "So, how many Farstriders are at your level? I mean with talking to beasts, talking to plants..."
+"For calculation purposes," Jace said. "So, how many Farstriders are at your level? I mean with talking to beasts, talking to plants..."
 
 Vereesa shot him a look, thinking. "Counting the two of them... Captain Halduron Brightwing, Lord Lor'themar Theron, Captain Vyn'ras, Instructor Kael'fal..."
 

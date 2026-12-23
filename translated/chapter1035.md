@@ -34,7 +34,7 @@ There were two pyromancers in the vault. When they saw Sorgaden, they saluted an
 
 A response came from the corner of the vault. Jace noticed two more pyromancers over there. One of them walked inside, and before long came out carrying the Mirrorstone Staff.
 
-Later on, he could hand this Mirror Stone over to Vereesa and have her bring it back to the Reliquary to fulfill the contract — no telling how much of the final payment he'd get.
+Later on, he could hand this Mirrorstone over to Vereesa and have her bring it back to the Reliquary to fulfill the contract — no telling how much of the final payment he'd get.
 
 The dwarven pyromancer carried the staff up to Sorgaden's side. Just as Jace reached out to take it, Sorgaden raised a hand to block him. "Help me confirm how to use this stone tablet first."
 

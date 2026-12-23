@@ -56,7 +56,7 @@ Jace nodded. "Should be. I know kodos are widely distributed across southern Kal
 
 Mosa said a great deal more. Vereesa said, "Back when the tauren tribes were still strong, they considered slaying an adult kodo alone the mark of a full-fledged hunter. But that tradition's been abandoned for many years now. These days the tauren hunt kodos only to survive. Few go out into the deep grasslands on a dare just to prove something."
 
-"Mosa." Grede asked directly, "Kodo — have you killed one?"
+"Mosa," Grede asked directly, "Kodo — have you killed one?"
 
 As he asked, he made a stabbing motion. Mosa seemed to understand what he meant, especially with the word "kodo" thrown in.
 

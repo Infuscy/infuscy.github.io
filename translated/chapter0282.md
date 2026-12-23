@@ -60,7 +60,7 @@ Jace nimbly stepped back and dodged the swipe. He had a feeling one rake from th
 
 The incubus was fast. Seeing Jace dodge, he whipped out a metal whip with one hand. Jace blocked it with his staff. The whip coiled around the staff with a clanging crash, the tip whipping around toward his face and nearly smacking him on the nose.
 
-Jace grabbed the staff and yanked backward, trying to hold him in place. The succubus also pulled hard on the whip. This guy's strength was clearly far beyond that of the previous succubus. Jace used all his strength just barely to keep the other from tearing free.
+Jace grabbed the staff and yanked backward, trying to hold him in place. The incubus also pulled hard on the whip. This guy's strength was clearly far beyond that of the previous succubus. Jace used all his strength just barely to keep the other from tearing free.
 
 Seeing he couldn't win a contest of strength, the incubus grabbed his own whip, spread his black wings, and took to the air, kicking at Jace's arm and staff with black hooves. The kick was vicious and fast, catching Jace before he could react and knocking the staff right out of his hands.
 

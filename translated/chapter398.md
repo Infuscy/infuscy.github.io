@@ -54,7 +54,7 @@ Jace said, "So Amy…"
 
 "This is the time, Master," Jace said immediately. "I'm willing to go."
 
-"Very good, very good, Mr. Sesso." Malin grabbed Jace's shoulder and gave it a pat. "Meet me at the Wizard's Sanctum this time tomorrow. The Wizard's Sanctum can't send off this many mages in a few days — there may be mages from Quel'Thalas or the Kirin Tor to help then."
+"Very good, very good, Mr. Sesso." Malin grabbed Jace's shoulder and gave it a pat. "Meet me at the Wizard's Sanctum this time tomorrow. The Wizard's Sanctum won't be able to send this many mages again for a few days — there may be mages from Quel'Thalas or the Kirin Tor to help then."
 
 "Teleportation?" Jace asked.
 

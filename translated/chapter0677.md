@@ -26,7 +26,7 @@ And then there was the doomguard. If he wanted to get to the bottom of the Ultha
 
 From the whispers drifting around Stormwind to the latest news passed around the basement of the Slaughtered Lamb, Jace had the feeling Mor'zul still hadn't achieved his goal. It had been dragging on for over a year now. Mor'zul should have been even more anxious than before, and Jace himself had far stronger chips to bargain with than back then — it'd be easier to take control of the situation.
 
-Compared to summoning a felguard, a brute of a soldier, summoning an Ered'ruin — a terrifying Shadow manipulator — was several times more dangerous. Lost in thought, Morophil had already crawled onto the bed and was gently draping herself across Jace's chest.
+Compared to summoning a felguard, a brute of a soldier, summoning an Ered'ruin — a terrifying Shadow manipulator — was several times more dangerous. While he was lost in thought, Morophil had already crawled onto the bed and was gently draping herself across Jace's chest.
 
 Yes, at least he still had Morophil's help…
 

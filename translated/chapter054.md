@@ -1,4 +1,4 @@
-## Chapter 54: A Stormwind imp at Work
+## Chapter 54: A Stormwind Imp at Work
 
 The next morning, Jace woke up and sat on the bed. The room was empty — nothing there at all.
 
@@ -88,7 +88,7 @@ Early in the morning, the Academy of Magic and Scientific Research was already p
 
 "I'd like to buy some ink," Jace said, running up to the librarian's counter. "And some paper too."
 
-The librarian pulled out a bottle of ink, then hauled out a large bag of paper and began counting them out one by one for Jace.
+The librarian pulled out a bottle of ink, then hauled out a large bag of paper and began counting out sheets one by one for Jace.
 
 "Ordinary-quality paper, one silver eighteen copper for a dozen sheets. Ink, five silver a bottle."
 
@@ -102,7 +102,7 @@ If it were just a small amount of paper and ink, he could probably ask his boss 
 
 He wasn't even an apprentice. Even if he were taking an Orcish language course, there'd be no reason to consume this much paper and ink.
 
-"I'll... take one bottle of ink for now. And three dozen paper."
+"I'll... take one bottle of ink for now. And three dozen sheets."
 
 After buying the paper and ink, Jace sprinted all the way back home. By now the imp had already written quite a bit.
 

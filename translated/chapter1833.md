@@ -5,6 +5,7 @@
 A chestnut mare galloped through the rain-soaked streets of Dalaran. Not a single Kirin Tor guard dared block her path — because riding her was the long-missing Archmage Khadgar.
 
 "Archmage Khadgar?"
+
 "Archmage Khadgar is back... There's hope!"
 
 "I sure hope so." Khadgar stared at the arcane light atop the Violet Citadel's spire, muttering, "Hope so. Damn it."
@@ -15,7 +16,7 @@ Khadgar heard a familiar voice among the calls. He reined in sharply — his hor
 
 "Perfect timing, Master Vadras. I need to talk to you!" Khadgar dismounted and strode over. "I hope the agreement I made with Dalaran's alchemist still holds, even with the end of the world at our doorstep!"
 
-"Destruction Potion." The green-robed wizard said. "I know what you're referring to, Archmage Khadgar. So what exactly happened? That portal..."
+"Destruction Potion," the green-robed wizard said. "I know what you're referring to, Archmage Khadgar. So what exactly happened? That portal..."
 
 "I'll find time to explain everything after I destroy it." Khadgar wiped the rain from his face. "I need more than the Destruction Potion. I also need a powerful enough Arcane Protection potion — the improved recipe we brought back from Draenor. I'm counting on you, dear Detris. Don't cut corners this time."
 
@@ -27,15 +28,15 @@ But this time, the red dragons were on his side. He knew the reds, their queen i
 
 But in this crisis, Azeroth... everyone, no matter their circumstances, needed to come to Lordamere Lake and do their part. The reds understood that better than he did.
 
-Following the alchemist inside, the man turned and said, "Flask of Chromatic Wonder — the recipe your Sons of Lothar brought back from Draenor. I still have a few bottles, Archmage Khadgar."
+Khadgar followed the alchemist inside, where the man turned and said, "Flask of Chromatic Wonder — the recipe your Sons of Lothar brought back from Draenor. I still have a few bottles, Archmage Khadgar."
 
 He handed Khadgar a square bottle filled with a strange, bright purple liquid, then said, "As for the Destruction Potion — you know that since Blackrock Spire, Dalaran has been living under the shadow of plague and demonic infiltration. Considering the dangers from the Twisting Nether, we never successfully cultivated the Netherbloom needed for Destruction Potion. We've made some progress recently, but this portal..."
 
-"So you don't have it." Khadgar said.
+"So you don't have it," Khadgar said.
 
 The alchemist started to speak, but Khadgar cut him off. "I know Destruction Potion is extremely dangerous. You don't need to remind me, Detris..."
 
-"No." The alchemist said. "I was going to say that Lady Ursula Deline of Stormwind is in Southshore. She was supposed to come to Dalaran for a conference on Destruction Potion, but the Fenris Isle incident stranded her there. Maybe she has samples..."
+"No," the alchemist said. "I was going to say that Lady Ursula Deline of Stormwind is in Southshore. She was supposed to come to Dalaran for a conference on Destruction Potion, but the Fenris Isle incident stranded her there. Maybe she has samples..."
 
 "Ursula Deline?" Khadgar shoved his Archmage's Ring into the alchemist's hand. "Find the fastest gryph— no, find a dragonhawk rider. Bring her to Dalaran, Detris. Show them my ring. Tell the elves it's a personal favor."
 
@@ -55,15 +56,15 @@ From this height, looking toward the center of Lordamere Lake, even through the 
 
 The Archmage turned, and along with the other mages, looked surprised to see Khadgar gasping for breath.
 
-"The Kirin Tor has been searching everywhere for you and Master Jace Sesso, Archmage Khadgar." Drenden said. "Only you two can tell us what happened at Fenris Keep."
+"The Kirin Tor has been searching everywhere for you and Master Jace Sesso, Archmage Khadgar," Drenden said. "Only you two can tell us what happened at Fenris Keep."
 
-"Whatever happened, it's right in front of all of you now, gentlemen." Khadgar said. "Jace and I barely managed to interfere with Lady Aegwynn's plans. Now..."
+"Whatever happened, it's right in front of all of you now, gentlemen," Khadgar said. "Jace and I barely managed to interfere with Lady Aegwynn's plans. Now..."
 
 He glanced at Antonidas and sighed. "I know you might have been a little disappointed to hear we were still alive, Master. But please hear me out."
 
 Antonidas nodded. Khadgar continued, "I'm guessing you've already noticed — that portal used the Order of Tirisfal's dimensional barrier to bind the ley lines of the entire region, including Dalaran's. That means all our spellcasting is affected. But it also means... we can use those same ley lines against it."
 
-"Correct. But Lady Aegwynn's and the portal's magical strength is nearly unassailable. We already tried to attack it earlier." Antonidas said.
+"Correct. But Lady Aegwynn's and the portal's magical strength is nearly unassailable. We already tried to attack it earlier," Antonidas said.
 
 "But you haven't tried Atiesh." Khadgar swallowed, then added with a hint of uncertainty, "Find a trustworthy, powerful enough mage..."
 
@@ -79,7 +80,7 @@ Seeing the mages lost in thought, he pressed urgently, "We can't delay any longe
 
 "By the time everyone's ready for a final assault, it'll be too late. This portal is almost complete. Don't let the time Jace Sesso and I fought so hard to buy slip through our fingers, Master. He paid a terrible price for it. I was the lucky one. So I suggest we recall Modera and Vargoth now. Call an emergency meeting..."
 
-"There's no condition for an emergency meeting anymore. Come with me." Antonidas looked at Drenden beside him. "Master Drenden and I, along with the staff's guardian, Archmage Angela Dosantos, can open the vault for you."
+"There's no room for an emergency meeting anymore. Come with me." Antonidas looked at Drenden beside him. "Master Drenden and I, along with the staff's guardian, Archmage Angela Dosantos, can open the vault for you."
 
 "Because I know that even if everyone disagreed, you'd find a way to take it yourself — and you've got plenty of tricks to pull that off, especially now, with Dalaran at its most vulnerable. I only hope that when this is over, Khadgar, you'll take responsibility for the unforeseen consequences of your decision. Don't make me regret this."
 

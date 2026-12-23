@@ -20,7 +20,7 @@ Down in the basement, Zardeth and Erlan were eating in the main hall. When they 
 
 "Of course not." Jace sat down on the other side and rubbed his brow. "I've been going crazy the past couple days reading all that praise for Kil'jaeden the Deceiver and the lectures on instructing orcs. I think I'd have an easier time distinguishing the spells from the nonsense if I used your transcribed copy."
 
-"That is a problem." Zardeth said. "But who's to say those so-called praises and instructions don't affect the spellcasting?"
+"That is a problem," Zardeth said. "But who's to say those so-called praises and instructions don't affect the spellcasting?"
 
 "Shadow doesn't follow rules like arcane does, as you know well, Jace. Anything can affect the final result... So the best approach is for all of us to slowly study the magic in there together. I mean, using a combination of the original and the copy."
 
@@ -70,6 +70,6 @@ But you treat me like an obstacle. A burden. How disappointing.
 
 "Jace?" Jalane asked cautiously. "Do you think my theory is wrong?"
 
-"No, I think your theory is very likely correct." Jace said. "I need to go out for a few days. I won't be long. After that, we'll study Gul'dan's manuscript together and see what progress we can make."
+"No, I think your theory is very likely correct," Jace said. "I need to go out for a few days. I won't be long. After that, we'll study Gul'dan's manuscript together and see what progress we can make."
 
 "It's settled, then, Jace." Zardeth downed his glass of eggnog in one gulp. "We'll step up our reading in the meantime, getting ready for the real attempt."

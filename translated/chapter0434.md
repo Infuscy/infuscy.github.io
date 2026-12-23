@@ -78,7 +78,7 @@ Jace's expression slowly shifted from curiosity to speechlessness.
 
 "Khadgar," Grede answered readily.
 
-"Ah… damn it, so that's a Bronzebeard accent," he said, suddenly catching on. "The point is, there are already too many dwarves and humans in this world named Khadgar, Kaeldgael, Kadgar, and Khardhag. What's the harm in sharing a name…"
+"Ah… damn it, so that's a Bronzebeard accent," Grede said, suddenly catching on. "The point is, there are already too many dwarves and humans in this world named Khadgar, Kaeldgael, Kadgar, and Khardhag. What's the harm in sharing a name…"
 
 "No!" Jace said. "Think of another one!"
 

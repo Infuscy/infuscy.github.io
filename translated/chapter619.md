@@ -12,7 +12,7 @@ He twisted his mouth awkwardly and sucked in a breath. He rummaged through his p
 
 The succubus arched an eyebrow. Jace was already out the door.
 
-No suddenly appearing giant bears, half-orcs, no gnolls, giant insects, thunder lizards, harpies, wind serpents, kodos, hyenas, lions, or ogres charging out of nowhere. No night elf sentinels watching him from who-knows-where. Just a few Stormwind guards chatting as they strolled along the opposite bank of the canal, and a flock of little blue birds chirping on the high eaves too cowardly to swoop down and attack him.
+No suddenly appearing giant bears or half-orcs, no gnolls, giant insects, thunder lizards, harpies, wind serpents, kodos, hyenas, lions, or ogres charging out of nowhere. No night elf sentinels watching him from who-knows-where. Just a few Stormwind guards chatting as they strolled along the opposite bank of the canal, and a flock of little blue birds chirping on the high eaves, too cowardly to swoop down and attack him.
 
 Then again, they had no need to attack him either.
 
@@ -34,7 +34,9 @@ The dwarf said, "What's there to shave? Grow it out like me — start looking li
 
 Jace said, "It catches food. I can't be bothered."
 
-"Fair enough." Grede braced himself on his knees and stood up. "Done? Let's get a drink?" Jace rubbed his rough chin, still stubbled with prickly whiskers. "Done. Let's go."
+"Fair enough." Grede braced himself on his knees and stood up. "Done? Let's get a drink?"
+
+Jace rubbed his rough chin, still stubbled with prickly whiskers. "Done. Let's go."
 
 The two of them strolled along the canal all the way to the Gilded Rose and found a quiet corner to sit in. Jace glanced at the busy serving girl. He'd never much cared for that girl — the first time he'd come here to eat with Vereesa, she'd found a way to fleece them both.
 
@@ -42,9 +44,11 @@ But after dealing with all sorts of goblins in Booty Bay and Steamwheedle Port, 
 
 He turned his gaze back to Grede across the table. Stripped of his armor, helmet, cloak, and heavy outer garments, Jace thought the dwarf looked like he'd lost quite a bit of weight.
 
-Tearing around Kalimdor on such a long trek, with no guarantee of food or drink along the way — any normal person would've slimmed down a fair bit. But judging by the feedback from people who knew him, he himself seemed to have actually filled out a bit compared to before he'd left Stormwind.
+Tearing around Kalimdor on such a long trek, with no guarantee of food or drink along the way — any normal person would've slimmed down a fair bit. But judging by the feedback from people who knew him, Jace himself seemed to have actually filled out a bit compared to before he'd left Stormwind.
 
-If there was any variable in that, it was the vitality he'd siphoned from Dasmora at the very end. "There's something I'd like your help with, Grede."
+If there was any variable in that, it was the vitality he'd siphoned from Dasmora at the very end.
+
+"There's something I'd like your help with, Grede."
 
 Grede's eyes widened. "So soon? Taking on another job?"
 
@@ -52,7 +56,9 @@ Grede's eyes widened. "So soon? Taking on another job?"
 
 "I've never bought a house either," Grede said.
 
-Jace said, "Two heads are better than one. We'll notice more problems than going alone, don't you think?" The dwarf nodded. "Fine. When?"
+Jace said, "Two heads are better than one. We'll notice more problems than going alone, don't you think?"
+
+The dwarf nodded. "Fine. When?"
 
 Jace said, "In the next day or two."
 

@@ -26,9 +26,9 @@ The dwarf held up seven fingers. "Grave Moss and Kingsblood don't count — leav
 
 "How are you doing that so fast?" the dwarf said. "You sure you're right?"
 
-"Close enough anyway — it's just a ballpark figure." Jace said. "Don't they teach arithmetic up at Aerie Peak?"
+"Close enough anyway — it's just a ballpark figure," Jace said. "Don't they teach arithmetic up at Aerie Peak?"
 
-"Of course we do." The dwarf said quickly. "Well then, let's get moving — we can't let these herbs sit here baking in the sun. The Harvest Festival sun is brutal, I'm telling you."
+"Of course we do," the dwarf said quickly. "Well then, let's get moving — we can't let these herbs sit here baking in the sun. The Harvest Festival sun is brutal, I'm telling you."
 
 The two of them shouldered their bags and headed toward the canal. Jace asked, "Did you ask about the weapons? Will the smiths in the Dwarven District buy elven weapons?"
 
@@ -36,7 +36,7 @@ Grede said, "Six silver for the long one, twelve for the short one. You planning
 
 "I can barely use a sword — what would I do with a short blade? What about you, want to keep one?"
 
-"I'm not great with them either — elven stuff." Grede said. "So let's just sell them."
+"I'm not great with them either — elven stuff," Grede said. "So let's just sell them."
 
 The two of them walked out onto the makeshift wooden bridge. Jace asked, "Hold on — why is the short one more expensive than the long one?"
 
@@ -46,7 +46,7 @@ Jace asked, a little skeptically, "Twelve silver for a collection piece?"
 
 Grede explained, "What did you expect to get for it? You didn't think this dagger was mithril, did you? Honestly, the craftsmanship isn't anything extraordinary — it only costs a bit more because elven weapons are rare. The long one isn't even elven-made — the Bronzebeard over there said it was made by a Dalaran craftsman. I'd believe it. Dalaran things love copying elven styles. I told you it'd sell for ten silver at most, didn't I? My eye doesn't lie."
 
-"Fine, I'll take your word for it." Jace said. "Did you ask about that black rod?"
+"Fine, I'll take your word for it," Jace said. "Did you ask about that black rod?"
 
 Grede shook his head. "They couldn't identify the material. They offered three silver. I turned them down — it's not some pine stick! I have a feeling it might be some otherworldly material from Draenor, something that came through the Dark Portal. I'm not selling it for half a month's rent. Are we hard up for that kind of money right now?"
 
@@ -68,7 +68,7 @@ It was the dwarf's first time in the Mage Quarter, and the whole way he kept sta
 
 "Did you sell that bow?" Jace said. "The elven bow."
 
-"No." Grede said. "I'm going to keep it. I've taken a real liking to it."
+"No," Grede said. "I'm going to keep it. I've taken a real liking to it."
 
 Jace asked, "Did you get a price for it?"
 

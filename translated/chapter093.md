@@ -88,7 +88,7 @@ Those gnolls' stubby little legs naturally couldn't compare to a corporate drone
 
 Although those gnolls couldn't run, they were quite persistent. They chased him for a good ten minutes, and only finally disappeared from sight after Jace had run until he was about to pull a muscle. Jace didn't even know where he'd run to. He found a random rock to lie down on, put his pack to the side, and only then did the imp pop its head out.
 
-"What… did you grab?" he asked.
+"What… did you grab?" Jace asked.
 
 "Look yourself!" the imp excitedly jumped out of the bag. "Master will definitely be satisfied!"
 

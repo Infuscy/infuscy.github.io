@@ -26,7 +26,7 @@ Following the road south through a gorge, Jace started feeling that something wa
 
 He'd smelled this faint, scorched stench before when heading north through Redridge from Lakeshire.
 
-Many dwarf geologists believed the Badlands hadn't ended up the way it had naturally either — it had been affected by the eruption of Blackrock Mountain.
+Many dwarf geologists believed the Badlands hadn't ended up that way naturally either — it had been affected by the eruption of Blackrock Mountain.
 
 The tall mountains of the Redridge range protected the humans around Lake Everstill, but the lower hills to the north hadn't been able to block the scorching waves from Blackrock Mountain that had been eroding northward year after year, until they finally slammed into the mountains of Dun Morogh and were stopped entirely. The already-arid grasslands in between had been turned into a lifeless wasteland.
 

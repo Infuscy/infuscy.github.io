@@ -120,10 +120,10 @@ When searching for that herb, Jace hadn't felt the reality of that familiar name
 
 Even without the Scourge plague, even without the destruction of the Kingdom of Lordaeron, Grom Hellscream alone was reason enough to leave Lordamere Lake. After all, his parents couldn't stay behind the royal city's thick walls forever.
 
-Counting on the Kingdom of Lordaeron and the Farstriders to hunt down Grom was impossible. Orgrim survived ten years later by keeping a low profile, while Grom survived all the way to later times purely through combat prowess and powerful wilderness survival skills.
+Counting on the Kingdom of Lordaeron and the Farstriders to hunt down Grom was impossible. Orgrim survived another ten years by keeping a low profile, while Grom survived all the way to later times purely through combat prowess and powerful wilderness survival skills.
 
 Even after experiencing so many dangers, even wielding Ulthalesh, Jace dared not say he could handle this orc warrior.
 
 No matter how skilled he was at demon magic, no matter how skilled he was at shadow and fel power, no matter how powerful Ulthalesh was, could it raise him to the level of the pit lord Mannoroth? Could it raise him to the level of the Forest Lord Cenarius?
 
-Even if they encountered Grom, it would be just one axe swing.
+If they ran into Grom, one swing of his axe would end it.

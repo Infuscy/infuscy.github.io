@@ -44,7 +44,7 @@ Turalyon couldn't help but laugh, then thought for a moment. "Let me guess — y
 
 Jace laughed along. "Khadgar told me you were a boring, stuffy paladin."
 
-"In his eyes, the whole world is boring and stuffy." Turalyon leaned back against the edge of a nearby table, downed his glass of wine in one gulp, and gently set the glass aside. "Medivh was his mentor. He lived in Karazhan for a few years. After coming out of a place like that, what fun could you possibly expect to find out here?"
+"In his eyes, the whole world is boring and stuffy." Turalyon leaned back against the edge of a nearby table, downed his glass of beer in one gulp, and gently set the glass aside. "Medivh was his mentor. He lived in Karazhan for a few years. After coming out of a place like that, what fun could you possibly expect to find out here?"
 
 Jace also downed his beer in one gulp and nodded in deep agreement. But he didn't quite know how to explain his concerns to this leader of the Order of the Silver Hand.
 
@@ -68,11 +68,11 @@ Hearing the paladin out, Jace's eyes widened slightly too. Right — how had the
 
 Of course, the ethereals' astral travel abilities were something the natives of Azeroth couldn't match, but this did at least show that the Burning Legion's "blockade" was hardly without gaps. If the naaru's ships couldn't get in, that didn't mean others couldn't. Turalyon's words really did open Jace's heart up quite a bit.
 
-If things didn't go smoothly on Khadgar's end, maybe they could go learn from the ethereals. The Expedition knew next to nothing about the ethereals, but he certainly didn't.
+If things didn't go smoothly on Khadgar's end, maybe they could go learn from the ethereals. The Expedition knew next to nothing about the ethereals, but he certainly knew more than that.
 
 Jace was thinking this when he tossed a green-shelled nut into his mouth. Turalyon immediately said, "Uh, you have to shell this first…"
 
-"Oh-uck." Jace quickly spat it out, cracked one open the way Turalyon did following his example, and tossed the white bean-like thing inside into his mouth. A faint sweetness — not bad.
+"Oh-uck." Jace quickly spat it out, cracked one open following Turalyon's example, and tossed the white bean-like thing inside into his mouth. A faint sweetness — not bad.
 
 "Oh, right — did the teleportation coordinates Khadgar sent back to Dalaran include Wildhammer Stronghold's?"
 

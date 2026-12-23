@@ -82,9 +82,9 @@ Jace said, "We're not sure there actually is a worgen — this area is too vast,
 
 "Truth be told, there aren't many people left in this town," Morgan said.
 
-Just then the proprietor set down the bread, cheese, and spider legs in turn. After he left, Morgan continued, "To imagine that anyone among the remaining folk here helped a traitor of the Horde…"
+Just then the proprietor set down the bread, cheese, and spider legs in turn. After he left, Morgan continued, "To imagine that anyone among the remaining folk here turned traitor and helped the Horde…"
 
-He glanced at the patrons inside the shop and lowered his voice. "Well, I can't rule out that possibility either."
+He glanced at the patrons inside the tavern and lowered his voice. "Well, I can't rule out that possibility either."
 
 "Then, are there any people who used to live in Raven Hill but have since moved to Darkshire?" Jace asked.
 

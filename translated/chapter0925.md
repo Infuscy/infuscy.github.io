@@ -16,7 +16,7 @@ The Shadow Bolt incantation had become as effortless and practiced for him as br
 
 By the time the chant completed, the Shadow Bolt had already formed into a sinister, skull-like dark sphere. A fierce desire to destroy welled up from his heart. He didn't reject this emotion — instead he used it to further infect the power of the shadow sphere in his hand. Before the effect of the Fear spell weakened, he strode forward and hurled the Shadow Bolt at one of the dragonkin mages.
 
-The Shadow Bolt whistled through the air, dragging an inconspicuous dark trajectory as it flew. When it struck the foremost dragonkin, the man was immediately swallowed in a cloud of black mist, sinking into the dragonkin's skin. Before the dragonkin's body could even react to the stiffness brought by the Fear spell, the flesh on his skin suddenly peeled back and burst apart under the distortion of purple corrosive energy. The man turned entirely into a ball of Shadowflame and blew up with a blast, sending the dragonkin standing close beside him flying with a miserable howl, nearly crashing to the ground.
+The Shadow Bolt whistled through the air, dragging an inconspicuous dark trajectory as it flew. When it struck the foremost dragonkin, the man was immediately swallowed in a cloud of black mist that sank into his skin. Before the dragonkin's body could even react to the stiffness brought by the Fear spell, his skin and flesh suddenly peeled back and burst apart under the distortion of purple corrosive energy. The man turned entirely into a ball of Shadowflame and blew up with a blast, sending the dragonkin standing close beside him flying with a miserable howl, nearly crashing to the ground.
 
 Dazarm — probably in his umpteenth life — had already pounced out and latched onto the second dragonkin. Although a dragonkin mage's body was far stronger than a mortal's, dealing with this agile, bizarre-shaped demon he couldn't use magic on was also extremely difficult.
 
@@ -24,7 +24,7 @@ Jace used this opportunity to cast Mage Armor on himself, but Lashlayer seemed a
 
 "Jace Sesso… you actually came."
 
-The tall drakonid shook his head, murmuring the name as he stared at the exploded dragonkin corpse. He went "hmm hmm ah ah," flames spurting from his eyes as he shifted his gaze this way.
+The tall drakonid shook his head, murmuring the name as he stared at the exploded dragonkin corpse. He grunted and groaned, flames spurting from his eyes as he shifted his gaze this way.
 
 ROAR!
 

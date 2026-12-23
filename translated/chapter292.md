@@ -30,7 +30,7 @@ The thought that this elf in front of him would easily live another two thousand
 
 The reason humans in Stormwind discriminated against and ostracized half-elves wasn't just that they often stole and caused trouble from a lack of discipline — it was also that while half-elves were few in number, most could easily live to nearly two hundred years, far beyond the average human lifespan. Some said the longest-lived half-elves could reach three hundred.
 
-In short, it was hard for people to accept these annoying creatures who weren't all so different from themselves but were impossibly long-lived, hanging around all the time.
+In short, it was hard for people to accept these annoying creatures who weren't all that different from themselves but were impossibly long-lived, hanging around all the time.
 
 And because the elves of Quel'Thalas lived so far away and had so little contact, there was nothing to be jealous of — which meant considerably less hostility.
 

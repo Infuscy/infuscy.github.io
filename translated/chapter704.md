@@ -38,7 +38,7 @@ Beside the garden was a small stream — the very stream he'd seen in Deathwing'
 
 He pulled off his boots and slowly stepped into the water. The icy shock made him feel as though that terrifying man had seized his soul once more, his whole body tensing violently.
 
-Almost in a trance, he drew Azuresong — blazing in the sunlight like brilliant crystal — and raised it toward his right arm. But the scar on it had already faded to no more ordinary than a typical burn scar.
+Almost in a trance, he drew Azuresong — blazing in the sunlight like brilliant crystal — and raised it toward his right arm. But the scar on it had already faded until it was no more remarkable than a typical burn scar.
 
 Jace looked around, making sure that man wasn't closing in like a phantom — no Shadow power, no dreadful visions. His reflection in the water was still the familiar one: a head of messy but thick, dark hair, a young face, a body not especially strong but certainly not frail.
 

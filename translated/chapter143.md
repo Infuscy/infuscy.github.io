@@ -24,7 +24,7 @@ Going purely off his vague game impressions, the silhouette he'd seen looked lik
 
 But how could a drake cause this much destruction? If it was a drake... shouldn't it be one of a pack of mobs?
 
-He realized he wasn't making the mistake of applying game logic to the real world for the first time. He had to correct that thinking fast and not jump to comparisons.
+He realized this wasn't the first time he'd made the mistake of applying game logic to the real world. He had to correct that thinking fast and not jump to comparisons.
 
 The direction the dragon had gone was blocked by buildings. He looked around. A man, his whole body on fire, screamed and leaped into the sea. Another man collapsed at the dockside before he could jump. A few figures rushed to help put out the flames, but they couldn't extinguish them no matter what.
 

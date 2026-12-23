@@ -2,7 +2,7 @@
 
 Khadgar listened to the demon's words. He seemed to want to say something but held back, instead turning his head to look at the warlock beside him.
 
-"I don't know what you're trying to say, Kallrez." Jace said. "I thought we were discussing the matter of controlling wild demons."
+"I don't know what you're trying to say, Kallrez," Jace said. "I thought we were discussing the matter of controlling wild demons."
 
 "Unleash your heart, Jace Sesso." Kallrez's voice was almost a growl. "Then those demons will fear you as they fear me! When that happens, even Legion members may bow to the terrifying power of you and Ulthalesh, let alone wanderers. Kil'jaeden's brand will have difficulty suppressing their fear and worship of you! The Legion already knows you wield Ulthalesh, and that you and this staff are both in Azeroth. What excuse do you have left to hide?"
 
@@ -58,7 +58,7 @@ He did have reservations about demon tattoos. This kind of marking was a form of
 
 "Somewhere else, like... the ground? That would mean the aura is limited to a fixed area and only lasts a fixed duration," Jace said.
 
-"That is the compromise." Kallrez said. "However, I will permit you to use my demon blood to inscribe these runes. That way, you can project my dominance aura—or, as the Kirin Tor arcanists like to call it, 'Kallrez's Dark Aura.' When the time comes, the demons you summon will not only submit to my power but will fight all the more fanatically for my master—that is, for you."
+"That is the compromise," Kallrez said. "However, I will permit you to use my demon blood to inscribe these runes. That way, you can project my dominance aura—or, as the Kirin Tor arcanists like to call it, 'Kallrez's Dark Aura.' When the time comes, the demons you summon will not only submit to my power but will fight all the more fanatically for my master—that is, for you."
 
 Blackrock Spire was not a mountain range, nor a city. For attacking that location, a fixed-range, fixed-duration demon-enslavement spell seemed perfectly adequate to Jace. Most importantly, he wouldn't have to pay the price of demonic corruption.
 

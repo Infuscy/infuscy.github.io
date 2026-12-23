@@ -24,7 +24,7 @@ Thinking about those debauched elven women Grede had mentioned, he couldn't help
 
 What he was more curious about right now was Kael'fal Brightwing himself. He seemed like a serious player — so why had this NPC never shown up in the game?
 
-One of the future three leaders of Silvermoon, the future Ranger-General Halduron Brightwing, was his cousin. And here he was, tasked with training Vereesa. In ten-odd years' time, he'd very likely grow into a major figure in Silvermoon — or at least within the Farstriders.
+One of the future three leaders of Silvermoon, the future Ranger-General Halduron Brightwing, was his relative. And here he was, tasked with training Vereesa. In ten-odd years' time, he'd very likely grow into a major figure in Silvermoon — or at least within the Farstriders.
 
 So why was there absolutely no trace of him in the game?
 

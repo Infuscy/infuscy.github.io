@@ -24,7 +24,7 @@ A longsword. Was she a warrior?!
 
 "Who first?" Khadgar asked.
 
-"The one with the sword." Jace said, then melted into shadow form.
+"The one with the sword," Jace said, then melted into shadow form.
 
 The sword-wielding battle-mage figure grew increasingly crimson as she descended the central platform step by step. The two robed figures behind her spread out to either side, matching her pace perfectly.
 

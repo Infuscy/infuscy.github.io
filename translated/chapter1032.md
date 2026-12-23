@@ -18,7 +18,7 @@ Arriving at the alchemy lab, Ursula was weighing ingredients. When she heard Jac
 
 "Oh, for—" Ursula set down what she was holding and looked at Jace. "You're not actually going along with Zardeth, are you? If you agree, and Surena and Erlan don't object, doesn't that mean the matter's as good as settled?"
 
-She poured a cup of tea from the table and handed it to Jace, saying, "Jalane is definitely looking forward to the day she can enter the Twisting Nether. She's said more than once that some of the orcs' robes have to be crafted near void rifts. If the world's most powerful dark-magic robe needed to become a demon to make, I believe she'd demonize herself without a moment's hesitation!"
+She poured a cup of tea from the table and handed it to Jace, saying, "Jalane is definitely looking forward to the day she can enter the Twisting Nether. She's said more than once that some of the orcs' robes have to be crafted near void rifts. If making the world's most powerful dark-magic robe required becoming a demon, I believe she'd demonize herself without a moment's hesitation!"
 
 "There's something I didn't tell Zardeth just now," Jace said, holding the hot tea and taking a sip. "Entering the Twisting Nether to study shadow magic isn't entirely a bad thing."
 
@@ -68,7 +68,7 @@ The alchemist's expression froze on her face. After a long moment she said, "The
 
 "If it's still there, then probably," Jace said. "So I need the best anti-venom you can make."
 
-"Fine." Ursula hissed through clenched teeth. "I'm not sure either — I can only do my best…"
+"Fine," Ursula hissed through clenched teeth. "I'm not sure either — I can only do my best…"
 
 Then, as if suddenly remembering something, she said, "Oh, right — if you're going after a green dragon, could you get me some green dragon blood?"
 
@@ -88,7 +88,7 @@ Of course, what surprised Jace wasn't whether sea giants existed, but that those
 
 In fact, sea giants had been prowling the coast they'd passed when leaving Maraudon — it was just that, whether by luck or by misfortune, they hadn't run into any.
 
-If this sea giant tumor had also been "casually" acquired by that chest-piercing deer-hunter guild along the way during their hunt for the Crocolisk God, then their nerve to hole up in their room and try to stiff him on ten gold pieces of information fees might actually be somewhat justified.
+If this sea giant tumor had also been "casually" acquired by that arrow-through-the-deer hunters' guild along the way during their hunt for the Crocolisk God, then their nerve to hole up in their room and try to stiff him on ten gold pieces of information fees might actually be somewhat justified.
 
 "What does Mathias want this for?" Jace asked.
 

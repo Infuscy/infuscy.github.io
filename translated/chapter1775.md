@@ -2,7 +2,7 @@
 
 The weather was overcast. The Violet Citadel, with its white walls and purple tiles, stood against the gray sky — tall and ornate, carrying an almost dark fairy-tale quality.
 
-"Your room is on the sixth floor of this tower," Vereesa said, looking up from beside a pine tree.
+"Your room is on the fifth floor of this tower," Vereesa said, looking up from beside a pine tree.
 
 "Yes," Khadgar replied.
 
@@ -56,7 +56,7 @@ Jace looked toward the dome of the hall in the distance — the place where he'd
 
 "I've already reminded Needleflame not to hurt anyone," Jace said. "She looks fierce, but she's really just a kid — not like the black dragons you know, Khadgar. I'm more worried about her getting tangled up with those gryphon riders than I am about her actually hurting someone."
 
-"Don't worry, Jace," Vereesa said. "Before we left, Grede taught her a few commands in Dwarvish. If she runs into gryphons, she can shout them out. It might not make all the riders betray their mounts, but at least it'll confuse them long enough for her to break off and escape."
+"Don't worry, Jace," Vereesa said. "Before we left, Grede taught her a few commands in Dwarvish. If she runs into gryphons, she can shout them out. It might not make all the mounts betray their riders, but at least it'll confuse them long enough for her to break off and escape."
 
 "And Lady Sola?" Khadgar asked.
 

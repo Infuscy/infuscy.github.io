@@ -12,7 +12,7 @@ Jace poked his head in from the doorway. Ursula didn't even have the energy to n
 
 She held out her hand. "Plus some protective potions and mana potions I threw in as a bonus. That'll be thirteen gold coins. You're in luck — finding someone to pick Black Lotus hasn't been as hard lately."
 
-"Fewer orcs around, especially the Dragonmaw clan blocking the way in Khaz Modan. Adventuring's gotten simpler. I guess I have myself to thank for that." Jace muttered as he counted out the gold.
+"Fewer orcs around, especially the Dragonmaw clan blocking the way in Khaz Modan. Adventuring's gotten simpler. I guess I have myself to thank for that," Jace muttered as he counted out the gold.
 
 Ursula looked surprised. "No haggling? No asking for a discount? I guess being a noble's court mage in Stormwind Keep really changes a person."
 
@@ -28,7 +28,7 @@ He paused, feeling something off about how comfortable the chair was. He reached
 
 Jace shifted in the chair, a bit embarrassed. "That's not lucky. You saved my life, Ursula. No matter how expensive this chair is, it doesn't come close to repaying that."
 
-"Hafgan said this lounger is probably made from Quel'Thalas starmetal, and it's clearly enchanted. It's worth at least a hundred gold coins." Ursula said.
+"Hafgan said this lounger is probably made from Quel'Thalas starmetal, and it's clearly enchanted. It's worth at least a hundred gold coins," Ursula said.
 
 "What?!" Jace nearly jumped out of the chair. He looked at the lounger, then at Ursula. "Give me back the potion money."
 
@@ -46,13 +46,13 @@ Jace nodded. So elixirs overwrote each other in this world too. Annoying.
 
 "More than 'decay,' I'd say it got 'purified' by Azeroth's environment," Jace said.
 
-"That is a more accurate way to put it." Ursula said.
+"That is a more accurate way to put it," Ursula said.
 
 "So the Destruction Potion is dead in the water?" Jace asked.
 
 "Not necessarily." Ursula flipped a few more pages. "One of the Expedition's alchemists told me that Netherbloom might be a native Draenor plant that got transformed by the Void. But the Kirin Tor mage who was researching the project died in a place called Farahlon, and his records were lost."
 
-She looked up, squinting. "I remember you're on pretty good terms with those eredar leaders. I saw him... talking to you that day. Could you ask those eredar if any of them have studied Netherbloom? See if they can help us simulate Draenor's environment using Telogrus's void storms and transform some real Netherbloom."
+She looked up, squinting. "I remember you're on pretty good terms with those eredar leaders. I saw them... talking to you that day. Could you ask those eredar if any of them have studied Netherbloom? See if they can help us simulate Draenor's environment using Telogrus's void storms and transform some real Netherbloom."
 
 "Give me back the money, and I'll ask." Jace held out his hand.
 
@@ -84,9 +84,9 @@ She waved, careful not to wake the black dragon on her lap, glancing down at her
 
 Jace walked over. "Lady Emeriss came to see you the other day. How was it?"
 
-"She was very concerned about me, and she brought the Queen's blessing." Sola said softly. "Lady Emeriss has always been the Dream Guardian I admired most. When I was young, I wanted to be just like her. But she's also the Dream Guardian who leaves the Dream the least. So I was surprised Queen Ysera sent her here."
+"She was very concerned about me, and she brought the Queen's blessing," Sola said softly. "Lady Emeriss has always been the Dream Guardian I admired most. When I was young, I wanted to be just like her. But she's also the Dream Guardian who leaves the Dream the least. So I was surprised Queen Ysera sent her here."
 
-"We're back from Draenor now." Jace said. "Even if Lordaeron and the other kingdoms don't offer support, I don't believe Blackrock Spire can stand against the Sons of Lothar, the mages of Dalaran, and the armies of Stromgarde and Stormwind combined. After all this is over, will you go back to the Emerald Dream and become a Dream Guardian? Like Lady Emeriss?"
+"We're back from Draenor now," Jace said. "Even if Lordaeron and the other kingdoms don't offer support, I don't believe Blackrock Spire can stand against the Sons of Lothar, the mages of Dalaran, and the armies of Stromgarde and Stormwind combined. After all this is over, will you go back to the Emerald Dream and become a Dream Guardian? Like Lady Emeriss?"
 
 Sola looked at Jace with a complicated expression. She thought for a moment, then looked down. "I can't say. Maybe as a member of the Green Dragonflight, I shouldn't be attached to a city built of stone and arcane. But somehow..."
 
@@ -98,7 +98,7 @@ Sola smiled and nodded. "You're right. I have another mission now — to watch h
 
 She noticed the satchel of potions Jace was carrying. "Are those potions from Lady Ursula Deline? Are you going somewhere, Jace?"
 
-"Yeah, Archmage Khadgar and I are heading south." Jace said quietly. "He wants me to keep it as quiet as possible."
+"Yeah, Archmage Khadgar and I are heading south," Jace said quietly. "He wants me to keep it as quiet as possible."
 
 "Mm." Sola acknowledged. Then Needleflame's head shot up. "Where? Jace Sesso, is there going to be a fight?"
 
@@ -112,7 +112,7 @@ The little black dragon seemed to have yelled out everything she'd learned about
 
 "I understand," Needleflame said in a low voice.
 
-"Don't cause trouble for your sister Sola, or I'll be coming back to teach you a lesson." Jace said.
+"Don't cause trouble for your sister Sola, or I'll be coming back to teach you a lesson," Jace said.
 
 "But I still want to go out with you," Needleflame said.
 

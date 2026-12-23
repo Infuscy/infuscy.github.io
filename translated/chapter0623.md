@@ -60,9 +60,13 @@ After listening to the clerk's whole spiel, Jace was starting to regret not comi
 
 "I'm looking to buy a house in the Trade District, sir," he said, recalling the layout of his parents' house back in Lordaeron. "Preferably with two floors, by the canal, and close to the market."
 
-"You mean the kind with a stable on the lower level, right?" the clerk asked. "Yes — one that can keep a horse would be ideal," Jace added.
+"You mean the kind with a stable on the lower level, right?" the clerk asked.
 
-Thinking that, he wondered if Arna still remembered him. If he got the chance, he'd have to find the king and ask to get that horse back. "Houses like that start at around sixty gold, young man," the clerk said.
+"Yes — one that can keep a horse would be ideal," Jace added.
+
+Thinking that, he wondered if Arna still remembered him. If he got the chance, he'd have to find the king and ask to get that horse back.
+
+"Houses like that start at around sixty gold, young man," the clerk said.
 
 "See, Jace?" Grede leaned in and whispered. "The prices I asked about were about the same."
 

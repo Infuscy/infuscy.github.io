@@ -20,7 +20,7 @@ Spinning... darkness... annihilation... summoning...
 
 Feeling the deep meaning contained within these incantation words, Jace even felt himself getting a little nervous.
 
-They walked deep into the night. Even in summer, Duskwood was deathly quiet — they didn't even hear the faint, elusive beast calls in the forest that he'd felt the last time he'd come here with Vereesa.
+They walked deep into the night. Even in summer, Duskwood was deathly quiet — they didn't even hear the faint, elusive beast calls in the forest that he'd heard the last time he'd come here with Vereesa.
 
 Because the two demons were here, especially Morophil, even the shadow-corrupted beasts knew they shouldn't provoke this crimson otherworldly killer.
 
@@ -36,7 +36,7 @@ The succubus nodded. "I will protect you with my soul, master."
 
 "No problem, master!" the imp shouted. "I can't wait to see my master put this magic into practice. How exciting!"
 
-Jace popped two cherries into his mouth, savoring the sweetness of the fruit, giving his spirits a slight boost that had been tainted by this dark forest.
+Jace popped two cherries into his mouth, savoring the sweetness of the fruit, giving a slight boost to spirits that this dark forest had tainted.
 
 "Morophil, one more thing to watch for. I mean, just in case — if my will gets eroded by shadow power to the point of losing control of my emotions, try to stop me with mental magic."
 

@@ -76,7 +76,7 @@ Jace had briefly learned about orcish military ranks at Grim Batol. When the Dra
 
 Jace turned his head and quietly explained a few common Orcish phrases to Sola beside him. Sola nodded, and the cavalry drew up before them.
 
-"Sir." Sola thumped her chest in Orcish.
+"Sir." Sola said in Orcish, thumping her chest.
 
 The officer glanced at her and said nothing, then looked over this way.
 
@@ -104,4 +104,4 @@ Morophil said, "That means the Master's skin is very convincing."
 
 "Zug-zug." Sola mimicked Jace's cadence in response.
 
-"Good, scout. Maintain." Jace said in Orcish, straightened up, and patted the thick neck fur of the worg, signaling it to move on.
+"Good, scout. Maintain," Jace said in Orcish, straightened up, and patted the thick neck fur of the worg, signaling it to move on.

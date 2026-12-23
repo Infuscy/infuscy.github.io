@@ -14,7 +14,7 @@ The shopkeeper was already looking his way. "You're that assistant who wanted to
 
 The shopkeeper picked up his spectacles and examined it closely. "Naga scale, lad. You pick this up off the ground?"
 
-Jace didn't answer right away. He found it odd that Ursula hadn't immediately said he'd found the scales, yet this tailor could tell at a glance. Was a tailor more knowledgeable about these materials than an alchemist?
+Jace didn't answer right away. He found it odd that Ursula hadn't guessed at once that he'd picked the scales up off the ground, yet this tailor could tell at a glance. Was a tailor more knowledgeable about these materials than an alchemist?
 
 "Mm."
 
@@ -54,7 +54,7 @@ The old mage frowned. "What evidence?"
 
 "Among the herbs they've been collecting, there's deathweed. Could they be planning to poison Moonbrook or Sentinel Hill, something like that?"
 
-"It's not impossible," Malin said. "I'll write to the Royal Mages this afternoon. Though I imagine the king will still need to send men to verify. If there's any follow-up, I'll let you know promptly."
+"It's not impossible," Malin said. "I'll write to the Court Mages this afternoon. Though I imagine the king will still need to send men to verify. If there's any follow-up, I'll let you know promptly."
 
 Jace asked, "Master, is it possible there's some other force driving the gnolls to push step by step toward Stormwind?"
 

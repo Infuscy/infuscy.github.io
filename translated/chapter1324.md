@@ -28,7 +28,7 @@ Jace looked up toward the front. "I don't get it. You want your own daughter to 
 
 "You've been watching me," Jace said.
 
-"I don't need to watch you." The black dragon said. "Needleflame tells me everything. Wouldn't this have been a chance to get closer to her? You could show off your magic and power, or save her life in a critical moment, earn her admiration, turn her into your follower and worshipper, and naturally have her follow you back to Azeroth into the arms of a queen she's never met."
+"I don't need to watch you," the black dragon said. "Needleflame tells me everything. Wouldn't this have been a chance to get closer to her? You could show off your magic and power, or save her life in a critical moment, earn her admiration, turn her into your follower and worshipper, and naturally have her follow you back to Azeroth into the arms of a queen she's never met."
 
 "You're saying it all yourself," Jace said.
 
@@ -84,15 +84,15 @@ But the Shadowflame didn't continue burning. Instead, it rapidly transformed him
 
 "These teeth are going to mess up my speech." Jace had barely started speaking when he felt one tusk scrape against his lip. His thick skin prevented any real damage, but the constant sensation of "might cut and bleed at any moment" was bad enough.
 
-"Don't worry about it." Sabellian said. "Most fel orcs haven't had Magtheridon's blood for very long either. They're all cut up in the mouth, talking funny. Same as you now."
+"Don't worry about it," Sabellian said. "Most fel orcs haven't had Magtheridon's blood for very long either. They're all cut up in the mouth, talking funny. Same as you now."
 
-"Fine." Jace answered carefully.
+"Fine," Jace answered carefully.
 
 "Give yourself a name," Sabellian said. "I'll go by Naihogar."
 
 "Naihogar, Death of Dragons?" Jace asked.
 
-"Yes." Sabellian said. "Dragonmaw orcs love giving themselves stupid, provocative names like that. What about you?"
+"Yes," Sabellian said. "Dragonmaw orcs love giving themselves stupid, provocative names like that. What about you?"
 
 "Then I'll be Naigag," Jace said.
 

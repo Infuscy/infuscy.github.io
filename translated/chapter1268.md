@@ -2,7 +2,7 @@
 
 "You're sure the Book of Fel Names is right beside that demon?" Jace asked.
 
-Just now he'd tried using demon detection to observe the number of demons inside, but combined with the intensity of the magical light brought by Khadgar's potion, it had instead made him overlook everything inside besides the arcane and the demons.
+Just now he'd tried using Sense Demons to observe the number of demons inside, but combined with the intensity of the magical light brought by Khadgar's potion, it had instead made him overlook everything inside besides the arcane and the demons.
 
 "I saw it too, master," Morophil said.
 

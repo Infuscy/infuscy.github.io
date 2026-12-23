@@ -42,9 +42,9 @@ Antonidas turned around. The old mage's face had grown even more deeply lined; h
 
 Jace wasn't surprised that the Kirin Tor had been monitoring his movements in Stormwind. But he was surprised Antonidas would just admit it.
 
-"I came to see you today, Archmage Antonidas, about the Violet Hold matter too." Jace said. "I met with Kel'Thuzad. I imagine you already know about that."
+"I came to see you today, Archmage Antonidas, about the Violet Hold matter too," Jace said. "I met with Kel'Thuzad. I imagine you already know about that."
 
-"Yes." Antonidas said. "Kassan had someone inform me immediately."
+"Yes," Antonidas said. "Kassan had someone inform me immediately."
 
 "I don't think he's acting alone," Jace said.
 
@@ -52,7 +52,7 @@ Jace wasn't surprised that the Kirin Tor had been monitoring his movements in St
 
 "Is the investigation still ongoing?" Jace asked.
 
-"Yes." Antonidas said. "I know you're worried that Kel'Thuzad's remaining followers might retaliate against you, Mr. Sesso. But I hope you can trust the Kirin Tor's firm stance on necromancy. I think you, as an independent researcher of void and demonic knowledge, have felt that stance sharply enough already."
+"Yes," Antonidas said. "I know you're worried that Kel'Thuzad's remaining followers might retaliate against you, Mr. Sesso. But I hope you can trust the Kirin Tor's firm stance on necromancy. I think you, as an independent researcher of void and demonic knowledge, have felt that stance sharply enough already."
 
 "I certainly trust the Kirin Tor's stance and capabilities," Jace said. "But don't forget, Master — Kel'Thuzad was once a member of the Council of Six, and a specialist in investigating dark magic and evil. I think he knows better than you how the Kirin Tor would investigate him."
 
@@ -66,7 +66,7 @@ The old mage thought for a moment. "You think that's some kind of threat? That h
 
 Jace could clearly feel that Antonidas was hiding something. Even though the old mage seemed to have some special method that made it very hard to read his emotions, Jace was far from an ordinary warlock. Even the faintest trace was enough for him to catch.
 
-"This concerns me directly, Archmage Antonidas." Jace said bluntly. "Not just me — I have family and friends too. So I don't want there to be any possibility of Kel'Thuzad leaving the Violet Hold. By any means. And I don't want anything about this being kept from me."
+"This concerns me directly, Archmage Antonidas," Jace said bluntly. "Not just me — I have family and friends too. So I don't want there to be any possibility of Kel'Thuzad leaving the Violet Hold. By any means. And I don't want anything about this being kept from me."
 
 Antonidas looked as if he'd been expecting Jace to say exactly that. He let out a weary breath, gripped the railing, and lifted his chin. "Fine. On the night those hidden scrolls of his were found, I spoke with him in the Violet Hold. That was my last conversation with him."
 
@@ -76,20 +76,20 @@ Antonidas looked as if he'd been expecting Jace to say exactly that. He let out 
 
 "Yes," Antonidas said. "For a magical kingdom that's existed over two thousand years, this isn't the first time a necromancer has tried to escape prison this way, Mr. Sesso."
 
-"I heard that a mage from the Order of Tirisfal once escaped, breaking through all the prison's magical restraints by controlling the arcane energy of the lift." Jace said. "So even the tightest measures can have loopholes, can't they?"
+"I heard that a mage from the Order of Tirisfal once escaped, breaking through all the prison's magical restraints by controlling the arcane energy of the lift," Jace said. "So even the tightest measures can have loopholes, can't they?"
 
 "That did happen." The master of Dalaran said. "That mage's name was Aegwynn."
 
 Jace was briefly stunned. Antonidas continued, "How about this: if he truly dies in prison — by any means, whether he bypasses the magical bindings to kill himself, or dies by accident, or from illness — the Kirin Tor will notify you as soon as possible, so you can attend the funeral and be present for the entire process."
 
-"Thank you, Master." Jace said. "That would put my mind at ease."
+"Thank you, Master," Jace said. "That would put my mind at ease."
 
 Antonidas smiled slightly. "Due to my health and other reasons, I've never had the chance to formally thank you on behalf of the Kirin Tor and Dalaran for bringing back Archmage Vargoth and the many Kirin Tor members who followed the Sons of Lothar through the Dark Portal. I must apologize for that, Mr. Sesso."
 
-"No need to apologize at all, Master." Jace said. "About Archmage Vargoth... there's actually something else I'd like to ask his help with. Some demon soul shards I brought back from Auchindoun."
+"No need to apologize at all, Master," Jace said. "About Archmage Vargoth... there's actually something else I'd like to ask his help with. Some demon soul shards I brought back from Auchindoun."
 
 Antonidas's smile faded. "Trading soul shards within the kingdoms of Lordaeron and Dalaran is a serious violation of Kirin Tor regulations. Even demon soul shards."
 
-"For research, Master." Jace said, entirely serious. "Not commercial."
+"For research, Master," Jace said, entirely serious. "Not commercial."
 
 The old mage studied Jace for a long moment before saying, "Then I'll write a letter to Master Vargoth."

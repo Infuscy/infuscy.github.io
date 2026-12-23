@@ -20,7 +20,7 @@ Back home, Morophil was clutching her tail, inspecting the spikes and bristles o
 
 "Not particularly enthusiastic," Morophil said. "After all, it's merely a mortal creation. I've seen countless powerful robes and magical armor during my travels through the Twisting Nether."
 
-"Don't those mages in heavy armor interfere with their casting rituals? Their movements become clumsy, and their gestures are hard to make precise," Jace asked.
+"Doesn't heavy armor interfere with those mages' casting rituals? Their movements become clumsy, and their gestures are hard to make precise," Jace asked.
 
 "They're demons," Morophil said with a smile, hopping off the bed. "You can't measure their abilities by your standards."
 

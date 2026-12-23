@@ -52,7 +52,7 @@ A silence settled over the basement. To Surena and Erlan, the way Morophil so ca
 
 "So, what are we still missing?" Jace asked Jalane.
 
-"Necrotic essence," Jalane said. "I have no way of getting that."
+"Essence of Undeath," Jalane said. "I have no way of getting that."
 
 "What about Essence of Fire?"
 

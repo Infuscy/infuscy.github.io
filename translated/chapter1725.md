@@ -38,7 +38,7 @@ Back then, they'd had a mission. No need to risk their lives exploring a cave wi
 
 Sola didn't seem to have any particular reaction to the scattered oases and ponds on the grassland either. Normally, even the druids of Thunder Bluff could sense the anomaly here. A green dragon should definitely be able to feel it. Could it be that in another timeline, the danger of Wailing Caverns had already been neutralized early — thanks to Alexstrasza helping Ysera purify the Nightmare's corruption?
 
-If so, that was good. If Mosa, Grede, and the other tauren settled here in the future, a pack of Druids of the Fang corrupted by the Nightmare hiding nearby would be a destabilizing factor. After dealing with Onyxia, if they went to Ashenvale to meet with the night elf leader, Priestess Tyrande, maybe they could stop by Wailing Caverns on the way and see what the situation was.
+If so, that was good. If Mosa, Grede, and the tauren settled here in the future, a pack of Druids of the Fang corrupted by the Nightmare hiding nearby would be a destabilizing factor. After dealing with Onyxia, if they went to Ashenvale to meet with the night elf leader, Priestess Tyrande, maybe they could stop by Wailing Caverns on the way and see what the situation was.
 
 With a green dragon by their side, Mosa as a local, several adventurers who'd already taken a trip through the Emerald Dream, and even a black dragon... why worry about the dangers in that cave?
 
@@ -56,7 +56,7 @@ Even if they didn't go in, they should at least ask Priestess Tyrande about wher
 
 "'Didn't seem that tough'? You mean the fight where we barely held it together and nearly capsized?" Jace said. "And that was with Morophil."
 
-"Can't underestimate these beasts. And the crystal-blue Owatanka is the champion among them." Mosa said. "A hunter spotted it near an oasis to the east last time. We should reach it soon. It's said Owatanka was blessed by the Prince of Air himself, with strength and speed no mortal can match. The thunder it unleashes can destroy half an oasis."
+"Can't underestimate these beasts. And the crystal-blue Owatanka is the champion among them," Mosa said. "A hunter spotted it near an oasis to the east last time. We should reach it soon. It's said Owatanka was blessed by the Prince of Air himself, with strength and speed no mortal can match. The thunder it unleashes can destroy half an oasis."
 
 "Wait, Prince of Air?" Grede raised a finger. "You mean Thunderaan?"
 
@@ -72,7 +72,7 @@ Grede, Vereesa, and Jace exchanged glances. Grede waved a hand. "Well, you don't
 
 "What? No, no." Even in her lion form, Mosa's face showed clear horror. "Don't joke like that, Jace. The stories about Thunderaan ravaging the land and showing no regard for life aren't as rare as those about the Windlord hiding behind the scenes."
 
-"He's got no choice but to hide behind the scenes now. He's completely broken with his father." Vereesa said. "No matter how little he cares for mortals, at least with us involved, he won't help the centaur against you. You can rest easy about that."
+"He's got no choice but to hide behind the scenes now. He's completely broken with his father," Vereesa said. "No matter how little he cares for mortals, at least with us involved, he won't help the centaur against you. You can rest easy about that."
 
 "How can you be so sure?" Mosa asked.
 

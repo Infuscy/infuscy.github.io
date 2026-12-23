@@ -48,7 +48,7 @@ Grede grabbed his cup and stared at Jace for a good while, his lips parting a fe
 
 In the end he never answered the question. Maybe his brain had already turned to mush.
 
-The dwarf took another huge gulp of ale and said, "Goddamn it, I'm gonna find a way to get to Quel'Thalas."
+The dwarf took another huge gulp of wine and said, "Goddamn it, I'm gonna find a way to get to Quel'Thalas."
 
 Hearing that topic, Jace perked up a little.
 

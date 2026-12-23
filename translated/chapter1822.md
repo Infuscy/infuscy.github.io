@@ -32,7 +32,7 @@ Was Tichondrius's goal just to control Fenris Keep?
 
 Jace couldn't help glancing at the old floor tiles beneath his feet, then pushed open the hall door ahead. Inside, Khadgar and Garithos were chatting amiably over wine — though Khadgar was clearly forcing the enthusiasm.
 
-"Lord Garithos." Jace said as he entered. "If Archmage Thule won't be back until later, then Khadgar and I will head to Brill to investigate first. We can stop by again when we return to Dalaran. Better use of time."
+"Lord Garithos," Jace said as he entered. "If Archmage Thule won't be back until later, then Khadgar and I will head to Brill to investigate first. We can stop by again when we return to Dalaran. Better use of time."
 
 "Ah, of course." Khadgar picked up the cue. "No need to trouble you with entertaining us..."
 
@@ -50,7 +50,7 @@ The two followed the commander back up the spiraling stairs. As they climbed, Ja
 
 "That's a history question. You'd do better asking Archmage Khadgar." Garithos snorted. "I'm from the Eastweald, Master Sesso. I haven't lived here many years."
 
-"There is a connection." Khadgar said. "The Fenris family is very old. Their ancestors landed on this island long ago and founded a village here, naming it Fenris. Over two thousand years of constant struggle, inheritance, and division, the Fenris family lost the island and later moved to the Gilnean Peninsula. So yes, there is a connection."
+"There is a connection," Khadgar said. "The Fenris family is very old. Their ancestors landed on this island long ago and founded a village here, naming it Fenris. Over two thousand years of constant struggle, inheritance, and division, the Fenris family lost the island and later moved to the Gilnean Peninsula. So yes, there is a connection."
 
 As he finished speaking, the three came to the gryphon roost. Khadgar's expression shifted slightly.
 
@@ -60,9 +60,9 @@ Because that meant the Fenris family had built their fortress on this island at 
 
 "What about the other gryphons?" Khadgar looked at the soldiers there. "This castle doesn't have a single one besides ours?"
 
-"Apologies, Archmage Khadgar." The keeper said sheepishly. "The gryphons have been busy lately. Every one that arrives gets taken out by a courier..."
+"Apologies, Archmage Khadgar," the keeper said sheepishly. "The gryphons have been busy lately. Every one that arrives gets taken out by a courier..."
 
-"Then there's nothing for it, Masters." Garithos said. "At least you can rest a night in the castle."
+"Then there's nothing for it, Masters," Garithos said. "At least you can rest a night in the castle."
 
 Khadgar glanced at Jace. Jace could only nod.
 
@@ -70,11 +70,11 @@ Back in the hall, once Garithos had left, Jace checked the corridor outside, shu
 
 "That this is where the secret sanctuary is." Khadgar finished grimly.
 
-"Maybe the summoning hasn't started yet. There's still time." Jace said.
+"Maybe the summoning hasn't started yet. There's still time," Jace said.
 
 Khadgar grunted. "Stand closer. You have no idea how much power it takes to send you and that damned staff across Lordamere Lake."
 
-"Sorry, Khadgar." Jace said helplessly.
+"Sorry, Khadgar," Jace said helplessly.
 
 "What are you apologizing for? For being too powerful?" Khadgar snorted, then began chanting. Arcane light flooded the hall, white as bone. Jace had no idea if it was leaking through the door cracks. He just hoped the dreadlord's servants here would be slow to notice they'd slipped away by magic, buying the Kirin Tor time to muster forces...
 

@@ -16,7 +16,7 @@ But the two of them weren't sure yet: if the observer's body died during the cra
 
 Khadgar wasn't entirely certain either. After all, this strange artifact wasn't recorded in any of the books in the Kirin Tor or in Karazhan.
 
-Considering that if they devoured the demon's soul and the eye shriveled and died prematurely, all their effort would be wasted — and they didn't have an endless supply of maddened beast blood and soul shards to burn — they decided to play it safe and keep the observer alive for now.
+Considering that if they used up the demon's soul and the eye shriveled and died prematurely, all their effort would be wasted — and they didn't have an endless supply of maddened beast blood and soul shards to burn — they decided to play it safe and keep the observer alive for now.
 
 "I'll oblige you." Khadgar turned and pointed a finger at the observer. A brief flash of arcane light illuminated the corner, and the observer started shrieking like mad.
 
@@ -74,7 +74,7 @@ The Kirin Tor archmage snapped out of his daze, immediately raised both hands, a
 
 The observer's mouth hung open, unable to make a sound. The hum of arcane energy echoed through the basement, hammering against their eardrums. The light grew too bright to look at...
 
-When the light faded, Khadgar lowered his hands, panting. After steadying himself, the floating, burning, trembling eye was completely gone. All that remained was a round, pale purple crystal eye sitting on the floor, its mottled surface like cracked glass, faintly glowing with shadow energy beneath.
+When the light faded, Khadgar lowered his hands, panting. By the time he had steadied himself, the floating, burning, trembling eye was completely gone. All that remained was a round, pale purple crystal eye sitting on the floor, its mottled surface like cracked glass, faintly glowing with shadow energy beneath.
 
 "Don't... devour... my soul."
 

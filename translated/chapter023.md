@@ -4,7 +4,7 @@ Following the elf's directions, the two headed south. Crossing the main road, no
 
 Jace remembered that among the many abandoned farms south of the Duskwood road, one was occupied by worgen. So before approaching, he'd been keeping a sharp watch on their surroundings.
 
-Although they'd been going for a full day and night without catching a single glimpse of a worgen, both of them had started to have their doubts about what Morgan had said. But better safe than sorry — if they didn't care at all and actually ran into one, they'd be the ones holding the short end of the stick.
+Since they'd been going for a full day and night without catching a single glimpse of a worgen, both of them had started to have their doubts about what Morgan had said. But better safe than sorry — if they didn't care at all and actually ran into one, they'd be the ones holding the short end of the stick.
 
 After all, Grede didn't even know what a worgen was. Once a fight started, he'd definitely be at a disadvantage.
 
@@ -24,11 +24,11 @@ The dwarf clearly understood what Jace meant. He stared at Jace's eyes for a mom
 
 Feeling their way along the edge of the farm fence toward the windmill, the sky was darker than before. It looked like night was about to fall.
 
-"After we're done with this farm, we're heading back no matter what, Grede." Jace said. "The people in Raven Hill have been living here all these years. Worgen or not, whatever they said at least proves the danger at night is real."
+"After we're done with this farm, we're heading back no matter what, Grede," Jace said. "The people in Raven Hill have been living here all these years. Worgen or not, whatever they said at least proves the danger at night is real."
 
-"Maybe, but we've come this far — going back empty-handed would be pathetic," the dwarf said, displeased. "If we can't find anything, we'll at least find one more. We're so close to the main road, it's way safer than when we were hunting for kingsblood."
+"Maybe, but we've come this far — going back empty-handed would be pathetic," the dwarf said, displeased. "If we haven't found anything, let's at least try one more place. We're so close to the main road, it's way safer than when we were hunting for kingsblood."
 
-"You think it's possible that elf tricked us into coming here to screw us over? Given how badly we roughed him up." Jace asked quietly.
+"You think it's possible that elf tricked us into coming here to screw us over? Given how badly we roughed him up," Jace asked quietly.
 
 Grede, who was feeling his way forward, turned his head. "I've thought about it too. But what danger could there be here? The elf's buddies lying in ambush? No need for that. Or the farm's surrounded by a bunch of ghouls? Doesn't look like it. But I can't say for sure either. We'll just have to be careful."
 
@@ -80,7 +80,7 @@ The moment they stepped in, the pitch-black windmill was impossible to see in. A
 
 He glanced at Grede. The dwarf's eyes were even wider than his.
 
-The dwarf raised his bow and aimed at the beast, drawing it to full draw. The bowstring creaked — and the beast suddenly stopped moving.
+The dwarf raised his bow and aimed at the beast, drawing it to the full. The bowstring creaked — and the beast suddenly stopped moving.
 
 The moment it turned its head, Grede — whether from decisiveness or from fright — loosed. The arrow whistled through the cobwebs and the cracks in the partition, and buried itself in the beast's neck. A mad roar exploded in the confined space of the windmill, pounding Jace's ears.
 

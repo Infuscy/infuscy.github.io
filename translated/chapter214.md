@@ -58,7 +58,7 @@ Then again, considering the combat prowess Vereesa had shown going head-to-head 
 
 Jace nodded. Just then the serving girl set two drinks on the table.
 
-He picked his up and drank half in one go, catching the corner of his eye as the elf gently sniffed the drink, then glanced at the serving girl walking away — and didn't touch a drop.
+He picked his up and drank half in one go, catching out of the corner of his eye how the elf gently sniffed the drink, then glanced at the serving girl walking away — and didn't touch a drop.
 
 The look Vereesa fixed on that serving girl was cold and wary, reminding Jace of the first time he'd met her in that Dalaran tavern.
 
@@ -96,7 +96,7 @@ Jace found the phrase "seat of government" a bit jarringly exotic, but he nodded
 
 "Alone," Vereesa said. "I don't want anyone else involved in this matter."
 
-Looking at the person before him, she quickly added, "Ah — I mean anyone else from Quel'Thalas."
+Looking at the person before her, she quickly added, "Ah — I mean anyone else from Quel'Thalas."
 
 Jace took a drink of his ale. "Is there a particular reason?"
 

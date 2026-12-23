@@ -26,9 +26,9 @@ Jace flipped back to the first page, ready to read Medivh's notes from beginning
 
 Sazeno came to Jace's feet. Jace nodded, pulled a soul shard from his pocket, and handed it to him. "Use it well."
 
-"Thank you, great master!" The imp yelled with a sob in his voice. "This is actually a powerful demon soul shard!"
+"Thank you, great master!" the imp yelled with a sob in his voice. "This is actually a powerful demon soul shard!"
 
-"Use it to replenish your energy and help me organize the Nathrezim language in the *Chronicle of Dark Secrets*." Jace said. "Like I just said."
+"Use it to replenish your energy and help me organize the Nathrezim language in the *Chronicle of Dark Secrets*," Jace said. "Like I just said."
 
 "Ha ya — I thought master had forgotten!" The imp's brow drooped. Nearby, Morophil leaned against a stack of books, propping her cheek on her hand with a cold smile.
 

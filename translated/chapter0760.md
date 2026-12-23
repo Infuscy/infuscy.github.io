@@ -4,7 +4,7 @@
 
 "A wall?" Malin said, surprised. "This spell is far simpler than Mage Armor, Mr. Sesso. And I recall you have quite a talent for fire magic — how could you possibly fail to learn Fire Ward?"
 
-Jace gave an awkward laugh. "Which is why I've come to ask the teacher."
+Jace gave an awkward laugh. "Which is why I've come to ask my teacher."
 
 Malin pushed the chair aside, sat on the desk, and beckoned to the center of the room. "Cast for me. Let me see exactly what stage you've reached."
 
@@ -22,13 +22,13 @@ As it turned out, only his Fireball had gotten significantly stronger than befor
 
 The incantation wasn't especially long, and it wasn't one of those strange tongues like Nathrezim or Ered'ruin — Jace had been memorizing it for days now, and he spoke it quite fluently.
 
-But the arcane responded to Jace's call, yet couldn't smoothly drive the arcane to hunt down the fire elementals drifting through the air the way the Mage Armor incantation did…
+But although the arcane responded to Jace's call, he couldn't smoothly drive it to hunt down the fire elementals drifting through the air the way the Mage Armor incantation did…
 
 It wasn't that the fire elementals were scattering in every direction. It was that Jace felt as though he'd summoned both the arcane and the fire elementals to his side at once — the fire elementals danced wildly, and the arcane power was nowhere near enough to bind them together into a protective ward.
 
 When the incantation ended, Jace let out a breath, the arcane dispersed into the air, and the fire elementals turned into a cloud of gray smoke around him and vanished. Malin waved away the singed smell in front of him and said, "The arcane and fire elementals have never gotten along, Mr. Sesso. That's why apprentices who walk the path of the fire mage face more danger — Fire Ward has to be learned ahead of Frost Ward."
 
-"I can feel it. The elementals favor you for some inexplicable reason. Most apprentices learning this spell run into trouble summoning arcane power but being unable to catch the fire elementals in the air — but your problem is the exact opposite. You summon arcane power just fine, but the fire elementals arrive faster than the arcane…"
+"I can feel it. The elementals favor you for some inexplicable reason. Most apprentices learning this spell run into trouble because they summon arcane power but can't catch the fire elementals in the air — but your problem is the exact opposite. You summon arcane power just fine, but the fire elementals arrive faster than the arcane…"
 
 Malin narrowed his eyes. "So… have you considered… skipping the arcane altogether and calling on the fire elementals directly for help?"
 

@@ -156,7 +156,9 @@ She shook the snow off her head. Jace looked over — Sola was crouching in the 
 
 Vereesa grinned and nodded, immediately crouching to scoop snow too.
 
-Soon the three of them were locked in battle, chasing each other and diving into the snow. Even Sola, who rarely smiled, was laughing happily. "Jace, lad, are you cheating? Are you using that sword to summon ice magic?"
+Soon the three of them were locked in battle, chasing each other and diving into the snow. Even Sola, who rarely smiled, was laughing happily.
+
+"Jace, lad, are you cheating? Are you using that sword to summon ice magic?"
 
 "Don't slander me. Can you even see clearly at your height?"
 
@@ -178,7 +180,7 @@ Figures swayed back and forth in the snow. The tauren and an ogre mercenary's si
 
 But Mosa was clearly already hitting her physical limit. Every so often she'd have to stop and catch her breath, and the rest would tacitly stop chasing her and give her some time to rest.
 
-Anyone could see she was in really bad shape. Never mind that she'd already spent several months training at the Cenarius's son's place — even back when they'd first met her in the Shimmering Flats, there's no way she would've been worn out from playing for just this long.
+Anyone could see she was in really bad shape. Never mind that she'd already spent several months training at Cenarius's son's place — even back when they'd first met her in the Shimmering Flats, there's no way she would've been worn out from playing for just this long.
 
 Now Mosa seemed to have caught her breath again. She raised her head toward where Grede was in the distance, scooped up another huge chunk of snow from the ground, and prepared to go find some poor sucker for a sneak attack.
 

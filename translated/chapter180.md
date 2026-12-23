@@ -8,9 +8,7 @@ Jace of course knew exactly how powerful Sunwell water was, and he knew what som
 
 "Of course," Vereesa explained. "It can heal grievous magical injuries and ease physical damage as well. Even carrying it close by brings considerable benefits to those near you. It's just that the Sunwell's sanctum doesn't normally permit ordinary people inside, so obtaining a vial is very difficult."
 
-"Then I'm… truly sorry."
-
-Jace said, awkwardly. He figured he'd probably managed to offend her.
+"Then I'm… truly sorry," Jace said awkwardly. He figured he'd probably managed to offend her.
 
 Thinking back to grabbing the bottle and knocking it back last night — that really hadn't been the proper way to treat something as precious as Sunwell water. Kael'fal, as a high elf, had — even with a mage's intense hunger for magic — only taken the smallest sip.
 

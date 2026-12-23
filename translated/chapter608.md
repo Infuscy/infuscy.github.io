@@ -38,7 +38,7 @@ Of course, staying in the room with the pool had helped too. Each of them could 
 
 By the next morning, when it was truly time to leave, Grede was even a little reluctant to walk out of the hall.
 
-Watching the tauren ahead, her gaze fixed on the depths of the forest, her form was now extremely stable — nothing like someone who, just three days ago, had nearly died fighting a powerful demon.
+The tauren walked ahead, her gaze fixed on the depths of the forest, her stride now extremely steady — nothing like someone who, just three days ago, had nearly died fighting a powerful demon.
 
 Ironically, it was Grede, who'd been injured in the battle and was still sore and achy, and Jace, who'd swallowed a large mouthful of fel energy and felt uncomfortable all over, who looked more like they'd just survived a brutal fight and hadn't recovered yet.
 
@@ -48,7 +48,9 @@ Jace walked up to the dwarf on his right and tugged at his collar. Grede shook h
 
 "Forget what?" Vereesa asked.
 
-"Uh." Jace looked at the elf on his left. "I mean — bring all our luggage. Did you bring the demon heart?" Vereesa raised one long eyebrow. "Impossible. I could forget you, but never that thing."
+"Uh." Jace looked at the elf on his left. "I mean — bring all our luggage. Did you bring the demon heart?"
+
+Vereesa raised one long eyebrow. "Impossible. I could forget you, but never that thing."
 
 Mosa waved from the front, and Vereesa stepped lightly to catch up. Grede gave a cold laugh and said, "Serves you right, lad — asking a ranger whether she brought her own trophy. In the Hinterlands, the elves would nail you to a tree for that insult…"
 

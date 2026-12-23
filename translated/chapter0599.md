@@ -4,7 +4,7 @@
 
 Reyhidian howled in a frenzy. She was taller than the average doomguard, but leaner — yet her body was already covered in all manner of demonic tattoos that released a purple glow like Shadowflame when she flew into a rage.
 
-Vereesa reacted fastest. The moment she saw Reyhidian burst free of the Kaldorei shell and swell in size, she nocked an arrow and loosed a shot wreathed in arcane light. But the demon, who had shaken off her bindings in seconds, caught the bolt with her single wing — an arrow that could easily pierce the hide of a black drake was deflected effortlessly in a flash of arcane radiance the moment it touched what looked like a frail membrane.
+Vereesa reacted fastest. The moment she saw Reyhidian burst free of the Kaldorei shell and swell in size, she nocked an arrow and loosed a shot wreathed in arcane light. But the demon, who had shaken off her bindings in seconds, caught the bolt with one wing — an arrow that could easily pierce the hide of a black drake was deflected effortlessly in a flash of arcane radiance the moment it touched what looked like a frail membrane.
 
 A mana shield. This demon actually had an arcane shield protecting her!
 
@@ -48,7 +48,7 @@ Thinking that, he actually felt a lot more at ease.
 
 He coughed a few times and crawled out from behind the pillar. Grede was already leaping into the air, both hands on his axe, bellowing as he smashed it straight at the demon's face.
 
-The demon flapped her single wing, helping her body dodge to the side. She turned and chanted an incantation. Grede was immediately wrapped in arcs of arcane light, his movements slowing dramatically. Even his angry curses sounded like he was straining his throat to squeeze out one word at a time.
+The demon flapped one wing, helping her body dodge to the side. She turned and chanted an incantation. Grede was immediately wrapped in arcs of arcane light, his movements slowing dramatically. Even his angry curses sounded like he was straining his throat to squeeze out one word at a time.
 
 Reyhidian glanced at the dwarf triumphantly, as if confirming that her magic had taken hold.
 

@@ -4,7 +4,7 @@ After eating a solid breakfast — by Auchindoun's standards, at least — Jace 
 
 This meal had been about more than just filling his stomach. More than anything, he wanted Vorpil and Blackheart to see him sitting there in broad daylight, perfectly at ease even after creating such a bloody scene, and in no hurry to leave — thereby cementing his identity as a "Legion envoy."
 
-Otherwise, throwing a mess like that and immediately bolting would've looked suspicious as hell.
+Otherwise, making a mess like that and immediately bolting would've looked suspicious as hell.
 
 Two cultists were assigned to escort Jace out of the Arcane Sanctum. Once they reached the corridor outside and left the cult's patrol range, Morophil gave her master a hint through the Soul Link.
 
@@ -52,7 +52,7 @@ Jace immediately grabbed his cloak and pulled off the disguise, then embraced Ve
 
 "Rescuing captives from an evil nest is something both the Farstriders and we gryphon riders have absolute, extensive experience with," Grede said with a grin as he walked up. "And those orcs' eyesight is nothing compared to the forest trolls'!"
 
-"Of course." Vereesa said proudly in Thalassian.
+"Of course," Vereesa said proudly in Thalassian.
 
 Sola had come over too. She glanced at Jace's face and said, "Is that... blood, Jace?"
 
@@ -84,7 +84,7 @@ Grede pointed behind him. "Noboru is tending to the three we just rescued. They'
 
 Whatever the truth of it, at least those two humans didn't look like they'd die anytime soon, and Jace could relax a little.
 
-Then Vereesa said, "I can't wait to tell you... The rescued sergeant major said that Alleria was still in the camp before he came into the Bone Wastes to search for survivors!"
+Then Vereesa said, "I can't wait to tell you... The rescued first sergeant said that Alleria was still in the camp before he came into the Bone Wastes to search for survivors!"
 
 "How long ago?" Jace asked immediately.
 
@@ -94,7 +94,7 @@ Jace looked at Morophil. "How long were those two kept in the Arcane Sanctum?"
 
 "Not long." Grede cut in to answer. "At least they felt it was only a week or two. The soldiers who came in with Levixus and his father have already been taken away. I imagine... there's not much chance they're alive. They were only brought in recently."
 
-"So." Jace said. "Alleria is still here..."
+"So," Jace said. "Alleria is still here..."
 
 "Of course she is," Vereesa said happily. "What I'm trying to say is we might not have to wait much longer to find her. As soon as we can get out of this big black tomb!"
 

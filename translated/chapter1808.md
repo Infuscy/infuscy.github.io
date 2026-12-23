@@ -42,7 +42,7 @@ Khadgar glanced at the passersby hurrying around them and lowered his voice. "Wh
 
 "The Kirin Tor is already tracking Ansirem Runeweaver. There are also outposts monitoring key ley line nexuses across the continent, including Northrend. If the Book of Medivh really has been missing for months, and the demons still haven't made any major moves in all that time — just trying to create chaos and smear your name — doesn't that suggest they might not have found the right way to summon yet?"
 
-"But I still want to see the results of your investigation into those ley line fluctuations." Jace said. "Even if it's just preliminary findings."
+"But I still want to see the results of your investigation into those ley line fluctuations," Jace said. "Even if it's just preliminary findings."
 
 "Fine." Khadgar planted his hands on his hips. "But first tell me why the first person you thought of was Kel'Thuzad. What does he have to do with the Book of Medivh, or Runeweaver?"
 
@@ -50,13 +50,13 @@ Jace was silent for a moment, then said, "The Book of Medivh was stolen from Alt
 
 "You think Kel'Thuzad could be involved in these things from inside prison?" Khadgar asked.
 
-"The last time I met him, he said some... things to me." Jace said. "That gave me the impression he might have a way out of prison."
+"The last time I met him, he said some... things to me," Jace said. "That gave me the impression he might have a way out of prison."
 
-"Kill himself inside, then have a necromancer resurrect him outside." Khadgar said.
+"Kill himself inside, then have a necromancer resurrect him outside," Khadgar said.
 
 "You've thought of that possibility too?" Jace asked.
 
-"It wasn't me who thought of it." Khadgar said. "Master Antonidas once mentioned it to me. He said you had brought up wanting to attend Kel'Thuzad's funeral."
+"It wasn't me who thought of it," Khadgar said. "Master Antonidas once mentioned it to me. He said you had brought up wanting to attend Kel'Thuzad's funeral."
 
 "Wait." Jace frowned. "He suspects I'm that 'necromancer'?"
 
@@ -74,7 +74,7 @@ The two ate a simple meal at an inn, then went to a standalone cottage near the 
 
 The archmage knocked. A fairly young mage opened the door. Seeing Khadgar, he blinked in surprise. "The Council allowed you to leave Dalaran, Master Khadgar?"
 
-"They've caught Jace Sesso, so of course they're willing to let me out." Khadgar said, jerking a thumb over his shoulder.
+"They've caught Jace Sesso, so of course they're willing to let me out," Khadgar said, jerking a thumb over his shoulder.
 
 "This is Kinsburg. An investigator working with me on this ley line fluctuation project. Quite an excellent illusionist. And this is Jace Sesso — uh, you know who he is."
 
@@ -84,9 +84,9 @@ The archmage knocked. A fairly young mage opened the door. Seeing Khadgar, he bl
 
 "I'm no master at all, Master Sesso. Please, come in, both of you." The illusionist quickly gestured. "What brings you here today? Is it about the hearing?"
 
-"The hearing is over. Now we have bigger problems." Khadgar said. "I'm here to check on progress. Don't think that just because I was locked up in the Violet Citadel, this case is on hold and you can slack off."
+"The hearing is over. Now we have bigger problems," Khadgar said. "I'm here to check on progress. Don't think that just because I was locked up in the Violet Citadel, this case is on hold and you can slack off."
 
-"Of course not, Master." Kinsburg said quickly. "But we've been making slow progress these past few weeks. The Kirin Tor hasn't been providing resources, and two of our investigators were reassigned to search for leads on the Nathrezim..."
+"Of course not, Master," Kinsburg said quickly. "But we've been making slow progress these past few weeks. The Kirin Tor hasn't been providing resources, and two of our investigators were reassigned to search for leads on the Nathrezim..."
 
 "Understandable." Khadgar lowered his head.
 
@@ -94,15 +94,15 @@ Kinsburg spread a map of Azeroth on the table. Kalimdor, the Eastern Kingdoms, N
 
 Furthermore, there were some evidently new markings around the island of Kul Tiras and further west on the Great Sea.
 
-"These are the possible sources of the ley line fluctuations we identified earlier, Jace." Khadgar said.
+"These are the possible sources of the ley line fluctuations we identified earlier, Jace," Khadgar said.
 
 Jace placed his hand on one of the points. "Do you know what this place is?"
 
-"It's where Sabellian and those black dragons took Teron Gorefiend's death knights to search for the Scepter of Sargeras." Khadgar said.
+"It's where Sabellian and those black dragons took Teron Gorefiend's death knights to search for the Scepter of Sargeras," Khadgar said.
 
 "The Tomb of Sargeras," Jace said.
 
-"Indeed, many mages call it that." Khadgar said. "But the truth is, we all know Sargeras is not buried there. And ley line fluctuations from that direction have been coming intermittently for over a decade now, ever since the Dark Portal was opened, Jace."
+"Indeed, many mages call it that," Khadgar said. "But the truth is, we all know Sargeras is not buried there. And ley line fluctuations from that direction have been coming intermittently for over a decade now, ever since the Dark Portal was opened, Jace."
 
 "Because the demons' servant Gul'dan used massive magic to open that demonic tomb, and later died inside it," Kinsburg added. "The remnants of the Horde also found the Skull of Gul'dan there and took it to Draenor."
 
@@ -124,4 +124,4 @@ Kinsburg walked over and opened it. An unfamiliar Farstrider ranger stood at the
 
 "See?" Khadgar said excitedly. "I told you. Well... it wasn't the Kirin Tor who found them, we have to admit that Lady Vereesa Windrunner's abilities might indeed match hundreds or thousands of mages! Even a cunning Nathrezim demon can't escape the Farstriders!"
 
-"It's not Ansirem Runeweaver, Master Khadgar." The ranger said. "It's his daughter. Catelyn Runeweaver. Her current state... you'll want to see her."
+"It's not Ansirem Runeweaver, Master Khadgar," the ranger said. "It's his daughter. Catelyn Runeweaver. Her current state... you'll want to see her."

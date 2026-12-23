@@ -78,7 +78,7 @@ The soul didn't rage for long. Under Jace's power, it was quickly compressed int
 
 Though Jace didn't feel entirely confident with the spell yet, he'd succeeded at the very least. He just needed to try casting it on the Book of Fel Names to see if this could actually work.
 
-Arriving at the gate of Wildhammer Stronghold, Jace shouted out the location of the dead warp stalker to the dwarven guards at the gatehouse, same as he'd had the past few days, telling them to go retrieve the corpse for meat and hide.
+Arriving at the gate of Wildhammer Stronghold, Jace shouted out the location of the dead warp stalker to the dwarven guards at the gatehouse, same as he had for the past few days, telling them to go retrieve the corpse for meat and hide.
 
 Khadgar, who'd been discussing something with a few gryphon riders near the gate, heard the shouting. Seeing Jace running across the yard toward him, beaming, he immediately asked, "You did it?"
 

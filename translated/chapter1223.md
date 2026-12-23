@@ -2,7 +2,7 @@
 
 Jace was certainly no born orc, nor was he one of those cruel, ruthless Shadow Council high-ups like Teron'gor or Keli'dan the Breaker who'd learned dark magic from Gul'dan.
 
-Even with the boost of a Flask of Distilled Wisdom, the spell he'd used to enslave Shirrak held far weaker and shorter than he'd expected. To cover up his enslavement magic, he'd been forced to blast Shirrak into paste with everything he had before the demon could regain its free will — otherwise one slip of the tongue would've exposed him and brought the entire cult down on him.
+Even with the boost of a Flask of Distilled Wisdom, the spell he'd used to enslave Shirrak had been far weaker and shorter-lived than he'd expected. To cover up his enslavement magic, he'd been forced to blast Shirrak into paste with everything he had before the demon could regain its free will — otherwise one slip of the tongue would've exposed him and brought the entire cult down on him.
 
 But that impulsive decision had, of course, been followed by a chain of uncontrolled chaos. Fortunately, Jace had barely managed to steady the situation, though he couldn't deny there'd been a fair bit of luck and no small amount of guilt involved.
 

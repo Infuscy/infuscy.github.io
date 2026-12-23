@@ -2,7 +2,7 @@
 
 Once they'd set aside the materials Jalane needed for the robe and handed them over to Jarel for safekeeping, Erlan packed up the remainder and took them away, planning to make trips to Moonbrook and Booty Bay over the next few days to see how best to offload them.
 
-According to Erlan, it would probably be another month or two before they saw all their cut of the proceeds — he'd have to wait until he got back from Booty Bay. But Obrik had already advanced Jace his commission of six gold, naturally minus the four gold that had gone to the hunter and the dwarven warlock woman.
+According to Erlan, it would probably be another month or two before they saw all their cut of the proceeds — he'd have to wait until he got back from Booty Bay. But Obrik had already advanced Jace six gold of his commission, naturally minus the four gold that had gone to the hunter and the dwarven warlock woman.
 
 Back home, sitting on his bed counting those six gold coins, Jace felt that his generous promise to split the money with the others had perhaps been a bit of a loss.
 

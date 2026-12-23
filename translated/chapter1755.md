@@ -34,7 +34,7 @@ At first Jace thought Illidan would be angered by an outsider interrupting. But 
 
 He suddenly spat out a string of Demonic language, his tone full of warning and threat.
 
-"He is using the Demonic tongue, Jace Sesso." Maiev Shadowsong warned from the side. "But his malevolent magic cannot break through this rune-cage's restraints."
+"He is using the Demonic tongue, Jace Sesso," Maiev Shadowsong warned from the side. "But his malevolent magic cannot break through this rune-cage's restraints."
 
 "I know. Thank you for the reminder, Warden." Jace nodded at Maiev, then switched to the Demonic tongue, speaking toward the cage. "It was me. My apologies, Illidan Stormrage. I instinctively used demonic sight. I had heard many things about you before coming."
 
@@ -68,7 +68,7 @@ The prisoner turned his ear toward them, as if waiting for someone to curse him 
 
 "Let me out of here. Let me come with you to the human kingdoms. Let me see what tricks the Nathrezim are playing. These cowardly deceivers cannot hide from me."
 
-"Don't delude yourself." Maiev said calmly. "To leave here, you would have to step over my corpse."
+"Don't delude yourself," Maiev said calmly. "To leave here, you would have to step over my corpse."
 
 Jace could tell that remark wasn't aimed only at Illidan, but at Tyrande, and at him too.
 
@@ -78,7 +78,7 @@ Jace could tell that remark wasn't aimed only at Illidan, but at Tyrande, and at
 
 He laughed, raising his arms high, switching back to the elven tongue as he declared, "Let the demons come! Let them climb Mount Hyjal! Then my self-righteous kin will realize what a fatal mistake they made locking me in here."
 
-"He saved Malfurion, Illidan. He has done a kindness to Ashenvale." Tyrande said. "When Malfurion and the druids fell into that deathly slumber, he rescued a trapped emerald dragon from the Dream while fighting the satyr demons, and learned how severe the Nightmare's corruption had become. He sought out Queen Alexstrasza for help. That was how the Nightmare crisis was resolved. Do you know who has been trying to corrupt this forest for ten thousand years, seeking revenge against Malfurion, venting his hatred?"
+"He saved Malfurion, Illidan. He has done a kindness to Ashenvale," Tyrande said. "When Malfurion and the druids fell into that deathly slumber, he rescued a trapped emerald dragon from the Dream while fighting the satyr demons, and learned how severe the Nightmare's corruption had become. He sought out Queen Alexstrasza for help. That was how the Nightmare crisis was resolved. Do you know who has been trying to corrupt this forest for ten thousand years, seeking revenge against Malfurion, venting his hatred?"
 
 "Xavius."
 
@@ -86,11 +86,11 @@ He laughed, raising his arms high, switching back to the elven tongue as he decl
 
 "A pity," Illidan said quietly.
 
-"He is beyond saving, High Priestess." Maiev said. "I know you and the Archdruid have always believed he simply lost reason like those nobles, craving greater magical power. You thought he might still turn back. But in truth, this is his nature. Mad and self-righteous. I have seen it clearly for ten thousand years."
+"He is beyond saving, High Priestess," Maiev said. "I know you and the Archdruid have always believed he simply lost reason like those nobles, craving greater magical power. You thought he might still turn back. But in truth, this is his nature. Mad and self-righteous. I have seen it clearly for ten thousand years."
 
-"Mad and self-righteous." Illidan repeated the words in the Warden's flat tone. Then he said, "You want me to help these mortals, but you won't let me out. Who is mad and self-righteous? Or do you think I can twist all disaster from thousands of miles away with a flick of my finger, like that living god with a pair of ridiculous antlers? Then you think far too highly of me. Throw him in this cage he made himself and see how he does."
+"Mad and self-righteous." Illidan repeated the words in the Warden's flat tone. Then he said, "You want me to help these mortals, but you won't let me out. Who is mad and self-righteous? Or do you think I can avert all disaster from thousands of miles away with a flick of my finger, like that living god with a pair of ridiculous antlers? Then you think far too highly of me. Throw him in this cage he made himself and see how he does."
 
-"You were once the finest mage of the Kaldorei Empire, Illidan. Your arcane talent stood supreme even among the most exceptional Quel'dorei." Tyrande said. "More importantly, you are the one among us who understands demons best. I know you must have a way to counter the Nathrezim's magic."
+"You were once the finest mage of the Kaldorei Empire, Illidan. Your arcane talent stood supreme even among the most exceptional Quel'dorei," Tyrande said. "More importantly, you are the one among us who understands demons best. I know you must have a way to counter the Nathrezim's magic."
 
 The defiant smile on Illidan's face quickly faded. He faced the nearby brazier, unsure if he was feeling its magical warmth or simply unwilling to face those outside the cage.
 
@@ -100,6 +100,6 @@ The defiant smile on Illidan's face quickly faded. He faced the nearby brazier, 
 
 The thundering echoes faded. The dark prison fell silent again.
 
-"But you are right." Illidan said. "I do have a way to see through the Nathrezim's disguises."
+"But you are right," Illidan said. "I do have a way to see through the Nathrezim's disguises."
 
 "I can give this Jace Sesso some advice. But not for his sake. Because you are here, Tyrande."

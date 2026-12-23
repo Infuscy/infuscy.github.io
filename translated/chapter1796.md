@@ -58,7 +58,7 @@ Priest Voss thought for a moment. "He's rarely left the monastery in the past ye
 
 "He spoke more with High Priest Fairbanks. Perhaps you should ask the high priest once he wakes up," the priest said.
 
-These Nathrezim hid so deep, played their roles so perfectly, even the Council of Six couldn't see through each other. A high priest like this was hopeless — he shouldn't have expected anything substantial from them anyway.
+These Nathrezim hid so deep, played their roles so perfectly, even the Council of Six couldn't see through each other. With a high priest like this, it was hopeless — he shouldn't have expected anything substantial from them anyway.
 
 From what Fairbanks had said before, Jace could tell the high priest had taken all those criminal rumors about him as revelations from the Holy Light. In High Priest Fairbanks's eyes, Priest Isillien might not even be connected to Jace Sesso or the whole demon affair at all.
 

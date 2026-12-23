@@ -36,7 +36,7 @@ The warlocks nodded. The six maintaining the binding circle simultaneously began
 
 Ely raised his hands high, closed his eyes, and recited the incantation. Soon Mor'zul also raised his hands and began reciting. Then Jace followed their lead, going through the practiced motions.
 
-Close his eyes and recite the incantation as written on the scroll.
+He closed his eyes and recited the incantation as written on the scroll.
 
 Ulit, Totolit, Kaskayajad...
 

@@ -66,7 +66,7 @@ Jace smiled. "There's no peace even between humans, Vereesa. With all of Aegwynn
 
 Vereesa opened her mouth to speak but didn't say anything. Jace looked at her and continued.
 
-"Yes, compared to Prince Kael'thas Sunstrider, maybe I count as an 'orc sympathizer.' In any case, I don't agree with blasting that Alliance internment camp to pieces with a single Pyroblast. But I also don't intend to meddle in these orcs' problems — especially the Frostwolves. If they can really survive in the snowy mountains, that's fine too. After all, the vast Alterac Mountains isn't short of one more bunch of strange folk. Harpies, kobolds, troggs, worgs, yeti… all of them have more influence than the Frostwolves."
+"Yes, compared to Prince Kael'thas Sunstrider, maybe I count as an 'orc sympathizer.' In any case, I don't agree with blasting that Alliance internment camp to pieces with a single Pyroblast. But I also don't intend to meddle in these orcs' problems — especially the Frostwolves. If they can really survive in the snowy mountains, that's fine too. After all, the vast Alterac Mountains can easily take one more bunch of strange folk. Harpies, kobolds, troggs, worgs, yeti… all of them have more influence than the Frostwolves."
 
 The ranger didn't say anything more, just followed behind Jace, watching the road while observing his expression, an elusive smile surfacing on her face.
 

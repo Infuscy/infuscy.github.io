@@ -44,7 +44,7 @@ Mathias bowed to the King and to Jace, then quickly left the room.
 
 "Thank you so much, Your Majesty. This really helps me out of a huge bind," Jace said.
 
-After walking out of the room, he'd half been convinced Varian could read minds.
+As he walked out of the room, he was half convinced Varian could read minds.
 
 While sitting in the room waiting for Mathias, there'd been a moment when he'd been worrying about how he was going to come up with the money for that portion of the Tower of Ilgalar's repairs.
 
@@ -88,7 +88,7 @@ To be honest, before he'd realized he might be able to get in with the fire elem
 
 He was someone who carried Alexstrasza's blessing, and Vereesa was merely a high elf — she might possess some innate magic resistance, and her physical constitution might be many times stronger than an ordinary person's, but in the face of that elemental planar rift, she was still a mortal body of flesh and blood.
 
-"Jace, I'm sorry… I couldn't help you and Grede. I'm useless." Vereesa said with her head lowered.
+"Jace, I'm sorry… I couldn't help you and Grede. I'm useless," Vereesa said with her head lowered.
 
 "Don't say that, Vere." Jace placed his hand on her ash-dusted cheek. "At least we all survived, and we defeated the enemy, didn't we? There's no need to keep score over who contributed how much. Of course, unless you came to Stormwind purely to compete with Grede rather than to help — then there's really nothing to be done."
 

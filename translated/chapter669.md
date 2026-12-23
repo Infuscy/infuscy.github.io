@@ -74,7 +74,9 @@ Jace teased, "I thought you and Kael'fal came chasing Teron Gorefiend to save an
 
 "It's just that Gorefiend was way more powerful than I imagined," Vereesa shrugged. "Without you, Instructor Kael'fal and I would have been done for. I'll admit that."
 
-Jace said, "You charged straight in without any idea of what your opponent was capable of." Vereesa smiled. "I just knew I had to kill him. It was that simple."
+Jace said, "You charged straight in without any idea of what your opponent was capable of."
+
+Vereesa smiled. "I just knew I had to kill him. It was that simple."
 
 What a twist of fate, Jace thought to himself.
 

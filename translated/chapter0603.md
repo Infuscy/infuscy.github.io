@@ -8,7 +8,7 @@ At that moment, Jace remembered what Shandris Feathermoon had said. Dasmora defi
 
 So could there be other leads in this prison?
 
-Vereesa was bent over, cutting open the badly damaged armor of the doomguard, planning to cut out his demon heart. She'd just split open the demon's chest when she pulled out a strange little pouch.
+Vereesa was bent over, cutting open the badly damaged armor of the doomguard, planning to cut out her demon heart. She'd just split open the demon's chest when she pulled out a strange little pouch.
 
 The pouch was wrapped in the demon's chest blood and some unidentifiable pus, giving off a wicked, fishy stench. But the pouch itself hadn't been damaged at all by the filth and grime.
 

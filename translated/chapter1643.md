@@ -14,7 +14,7 @@ Teron Gorefiend had been certain Anduin Lothar's body was still in the Burning S
 
 And from the look of that burial pit they'd just found, Rend Blackhand had apparently stopped caring about black magic or the ancestors. Either the black dragons had forced them to use every means necessary to hold off the Alliance and Dark Iron coalition, or they had completely abandoned their old principles under the black dragon's rule.
 
-The elite knights' bodies that had been picked out also suggested, from the side, that the remnants of the Shadow Council really intended to carry on Gul'dan's legacy. So Anduin Lothar's remains would be even less likely to still be outside waiting for the Alliance to recover this late in the game.
+The elite knights' bodies that had been picked out also suggested, indirectly, that the remnants of the Shadow Council really intended to carry on Gul'dan's legacy. So Anduin Lothar's remains would be even less likely to still be outside waiting for the Alliance to recover this late in the game.
 
 In the distance, Danath Trollbane -- the leader of Stromgarde's red-cloaked knights, clad in silver armor with a longsword in hand -- stared solemnly at the black tower flickering with distant sparks of fire.
 
@@ -32,13 +32,13 @@ He was more concerned about how Blackrock Spire connected to the Scourge, or the
 
 But she seemed completely unconcerned as she brought her face close to Jace's. "Whether this is the Nathrezim's handiwork or Kil'jaeden's scheme, you still have to deal with that black dragon. Keep your goal in mind... just like on Draenor."
 
-"You sound like a paladin." Jace said.
+"You sound like a paladin," Jace said.
 
 "The way you insult people is just awful..." The demon put on a hurt expression.
 
-"Find a chance to get inside Blackrock Spire. Help me locate Vaelastrasz. He'll be waiting for us and Vereesa somewhere not too deep inside." Jace said.
+"Find a chance to get inside Blackrock Spire. Help me locate Vaelastrasz. He'll be waiting for us and Vereesa somewhere not too deep inside," Jace said.
 
-"Use your soul and wait for my good news."
+"Set your soul at ease and wait for my good news."
 
 Morophil took off abruptly. Jace's gaze followed her as she rose. Dark clouds rolled in the sky, lightning flashing within them and casting twisted shadows. It had been a long time since the clouds had been this thick, not since the Molten Core was destroyed.
 
@@ -60,29 +60,29 @@ As they rode side by side, Varian's horse still showed some wariness of Midnight
 
 He looked up at the highest point of Blackrock Spire -- the area shrouded in smoke and dust. "If I were that black dragon, I'd have my brood swoop down from above when the Alliance army is attacking the walls, at the hardest moment of the siege, and deliver a crushing blow from the heights. We might have gryphons and powerful mages to help, so those black dragons might not gain much of an advantage. But once we break inside the Spire, their aerial advantage disappears."
 
-"But the black dragons don't see the orcs as troops worth preserving." Jace said. "To them, the orcs are just a bunch of expendable slaves gathered around their lair. They'll do everything they can to make the Blackhand's forces absorb the worst losses. Then, when both sides are exhausted, they'll either step in to finish things or just cut their losses and flee the tower."
+"But the black dragons don't see the orcs as troops worth preserving," Jace said. "To them, the orcs are just a bunch of expendable slaves gathered around their lair. They'll do everything they can to make the Blackhand's forces absorb the worst losses. Then, when both sides are exhausted, they'll either step in to finish things or just cut their losses and flee the tower."
 
 "And apparently the interior of Blackrock Spire is enormous -- even the dragons can fly inside it. At least, that's what the Dark Iron dwarves claim."
 
-"That's the kind of explanation a qualified court mage would give, Jace." Varian said. "Now, as a shadow magic advisor?"
+"That's the kind of explanation a qualified court mage would give, Jace," Varian said. "Now, as a shadow magic advisor?"
 
-"As a shadow magic advisor, I'd say maybe the black dragon prince doesn't think this is the best moment to strike us hardest." Jace said.
+"As a shadow magic advisor, I'd say maybe the black dragon prince doesn't think this is the best moment to strike us hardest," Jace said.
 
-"I feel the same way." Varian Wrynn said. "Are you prepared for whatever schemes come your way, Jace?"
+"I feel the same way," Varian Wrynn said. "Are you prepared for whatever schemes come your way, Jace?"
 
 "More or less." Jace looked at him. "Just like you're prepared to face the most powerful black dragon in the world."
 
 Varian let out a laugh. He nodded. "That's about as prepared as one can be." The King pulled a flask of Restorative Potion from his pocket. "Drink this too. They say it slows down most forms of terrible necrotic decay and shadow curses."
 
-"This was made from the Elemental Earth I brought back to Stormwind." Jace said. "I already have some -- already drank it."
+"This was made from the Elemental Earth I brought back to Stormwind," Jace said. "I already have some -- already drank it."
 
 "Ah, right. You know a very talented alchemist." Varian nodded and took a sip, swallowing with some difficulty.
 
-"Don't worry, Varian." Jace said. "I'm here. Turalyon and the others are here too."
+"Don't worry, Varian," Jace said. "I'm here. Turalyon and the others are here too."
 
 "You're practically mocking me." Varian snorted. "I don't fear strong enemies. And I don't fear death."
 
-"We'll bring Marshal Lothar's remains back to Stormwind City to rest." Jace said.
+"We'll bring Marshal Lothar's remains back to Stormwind City to rest," Jace said.
 
 Varian nodded, his gaze growing a few degrees more resolute.
 

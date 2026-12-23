@@ -16,9 +16,9 @@ But Jace wasn't surprised to find himself lying here. He turned his head and saw
 
 Jace sat up and looked at her — the horns on her head spreading like a sapling, her massive wings folded like a skirt draped around her — and said dazedly, "I think... you've grown bigger since I last saw you."
 
-"Queen Ysera wanted me to grow up quickly." Sola said softly. "She gave me favor I didn't deserve, hoping I'd become one of the guardians of the Dream one day. I... must have disappointed her. But she never took back her blessing."
+"Queen Ysera wanted me to grow up quickly," Sola said softly. "She gave me favor I didn't deserve, hoping I'd become one of the guardians of the Dream one day. I... must have disappointed her. But she never took back her blessing."
 
-"Then that means you haven't disappointed her." Jace said.
+"Then that means you haven't disappointed her," Jace said.
 
 "It's me healing you, not you healing me, Jace." The green dragon narrowed her eyes, her voice as light as a whisper.
 
@@ -26,13 +26,13 @@ She seemed to be smiling, but the enormous reptile's face didn't have that much 
 
 And from his experience dealing with dragons — especially black ones — being this close to a dragon's mouth usually meant smelling blood, sulfur, or charcoal. But next to Sola, he smelled none of that. Just a faint floral scent, indistinct, reminding him of the little room Sola kept in the Mage Quarter.
 
-"A few years ago, before I received Queen Ysera's blessing, I had already slept in the Emerald Dream for a thousand years, but I was still just a whelp." Sola said. "I remember the way you looked at me back then, Jace. Like I was a monster. Like I was a snake with wings grafted on — not much different from one of those Sons of Hakkar..."
+"A few years ago, before I received Queen Ysera's blessing, I had already slept in the Emerald Dream for a thousand years, but I was still just a whelp," Sola said. "I remember the way you looked at me back then, Jace. Like I was a monster. Like I was a snake with wings grafted on — not much different from one of those Sons of Hakkar..."
 
 "Did I really say that?" Jace asked.
 
 "Then you forgot." There was a note of complaint in her tone.
 
-"We didn't know each other back then. I was still wary of you. You're a dragon, Sola — completely different from us." Jace said. "But I swear, both the you from back then and the you from now are beautiful. Just... different kinds of beautiful."
+"We didn't know each other back then. I was still wary of you. You're a dragon, Sola — completely different from us," Jace said. "But I swear, both the you from back then and the you from now are beautiful. Just... different kinds of beautiful."
 
 "Mmm." Sola raised an eyebrow. "I thought you could only appreciate someone like Vereesa, or Morophil — someone closer to human form..."
 
@@ -52,7 +52,8 @@ He stood up at once. The green dragon started to speak, then swallowed her words
 
 Jace dropped to his knees at the water's edge and stared at his reflection. A clean, sharp, tall, sturdy man — no trace of demon, corruption, or decay. For a moment, he felt almost... unfamiliar.
 
-"Is this me?" 
+"Is this me?"
+
 "Of course it's you, Jace."
 
 "So I've recovered. And I look better than when I was healthy." Jace got up. "Let me wake up, Sola. I need to leave this cave."
@@ -61,7 +62,7 @@ Jace dropped to his knees at the water's edge and stared at his reflection. A cl
 
 "Grede. Vereesa. They're all fighting the Burning Legion." The warlock looked up, meeting the green dragon's eyes. "Knowing that, I can't heal in peace."
 
-"You're holding the power of the Eye of Sargeras, Jace. You are the key factor keeping the Burning Legion's lord from descending on Azeroth." The green dragon said. "They have their fight. We have ours. Imagine if Vereesa and the others knew your condition — would they want you to leave, to risk yourself against the demons?"
+"You're holding the power of the Eye of Sargeras, Jace. You are the key factor keeping the Burning Legion's lord from descending on Azeroth," the green dragon said. "They have their fight. We have ours. Imagine if Vereesa and the others knew your condition — would they want you to leave, to risk yourself against the demons?"
 
 "If they knew I let you go, they'd blame me for being weak, for not insisting you stay. Jace, don't make me make such a terrible mistake. It's the fel corruption making you restless, unable to calmly assess your situation. Listen to me. Listen to Khadgar. You'll recover faster, regain your strength, and then you can turn that raging demonic power back against itself."
 
@@ -79,13 +80,14 @@ The dull itching and throbbing pain reclaimed his exhausted consciousness. Only 
 
 "What's happening outside?" Jace asked.
 
-"The gryphon riders are attacking the portal." Sola said. "The shockwaves from the arcane energy reached the mine. The magical backwash is everywhere. I think the Alliance has retaken the initiative and pushed the line back to the island, giving the dwarves an opening."
+"The gryphon riders are attacking the portal," Sola said. "The shockwaves from the arcane energy reached the mine. The magical backwash is everywhere. I think the Alliance has retaken the initiative and pushed the line back to the island, giving the dwarves an opening."
 
 "But the portal's still standing. I can feel it!" Sazeno hopped in from the cave entrance, shouting. "Those arcane bombs are powerful, but they didn't destroy the portal. I knew it wouldn't be that easy. Those eredar, the Ered'ruin demons, and the Guardian..."
 
 "Khadgar's stopped maintaining that projection." Sola looked at the arcane fire. "That means he's fully committed to his goal — whether it's retrieving the legendary staff Atiesh or finding the Guardian to destroy the portal."
 
 "Nothing's decided yet, Mr. Sazeno. Don't be so quick to judge."
+
 "Heh, convincing me doesn't matter, Lady Green Dragon. You need to convince my master..."
 
 Jace closed his eyes. He couldn't settle down. Maybe it was because he could only watch his friends fight from the sidelines, the frustration gnawing at him.

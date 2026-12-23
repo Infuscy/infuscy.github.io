@@ -36,7 +36,7 @@ Sola's reaction was hard to call joy either. She looked nervously around the mag
 
 "How do you know so much about it? I was at the foot of the Alterac Mountains and couldn't figure out what happened up there. Where were you at the time?" Grede asked.
 
-"I was up there, on the Alterac peaks. While trying to destroy the portal, Archimonde's magic flung me into the ley lines. The collapse of the castle's top floor was caused by that — I'm guessing you've heard something about it." Khadgar said. "But I was lucky — perhaps because the staff protected me, I wasn't thrown too far. The problem is, the staff..."
+"I was up there, on the Alterac peaks. While trying to destroy the portal, Archimonde's magic flung me into the ley lines. The collapse of the castle's top floor was caused by that — I'm guessing you've heard something about it," Khadgar said. "But I was lucky — perhaps because the staff protected me, I wasn't thrown too far. The problem is, the staff..."
 
 "Anyway, when the Burning Legion attacked Lordaeron, I was forced to watch the whole thing from that mountain. But I was... badly injured. I couldn't intervene. I could only watch helplessly as everything unfolded. I couldn't act until Archimonde fell, the Legion's portal collapsed, and the ley line order was restored."
 
@@ -46,7 +46,7 @@ Sola's reaction was hard to call joy either. She looked nervously around the mag
 
 Mosa swallowed, and asked quietly: "So the deathlands that swallowed that city, and the forests and hills outside it — that wasn't Archimonde the Defiler's magic? It was..."
 
-"You guessed right." Khadgar said. "But Jace didn't do it intentionally. That's Ulthalesh's true nature. This staff was created to help the Dark Titan Sargeras's servants harvest souls from countless worlds. But its last trusted wielder betrayed that trust and turned around to challenge him and the Burning Legion."
+"You guessed right," Khadgar said. "But Jace didn't do it intentionally. That's Ulthalesh's true nature. This staff was created to help the Dark Titan Sargeras's servants harvest souls from countless worlds. But its last trusted wielder betrayed that trust and turned around to challenge him and the Burning Legion."
 
 "Jace's original intention in taking this weapon was to keep it from falling into the hands of other power-hungry wizards..." The mage glanced at Vereesa. "Like your magister, Dar'Khan Drathir, who would have brought untold disaster to this world."
 

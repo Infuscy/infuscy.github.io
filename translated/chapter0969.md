@@ -76,7 +76,7 @@ Jace had originally intended to call on fire elements to cauterize the wound, bu
 
 He wrapped his wrist with clean linen bandages the dwarf handed him, drank a small vial of healing potion, caught his breath, and stepped up to the circle.
 
-After writing Gahun's Annihilan name in his own blood, Molus confirmed the script was compatible with the circle, then nodded and stepped aside.
+After Jace wrote Gahun's Annihilan name in his own blood, Molus confirmed the script was compatible with the circle, then nodded and stepped aside.
 
 Jace chanted the Immolate incantation, calling on fel fire to ignite his blood — but clearly the power of this fel fire fell a good deal short of the dwarf warlock's magic.
 
@@ -98,7 +98,7 @@ Jace didn't answer. Sazeno had already begun chanting the Curse of Tongues incan
 
 Molus and his succubus's expressions grew more and more shocked. He seemed to guess what Jace was planning, but was unwilling to believe it. Morophil was already sitting to the side smiling, thoroughly enjoying the looks on this master-and-servant pair's faces.
 
-Jace rasped the word out in Demonic. Molus flinched as if he'd been struck. "How can you control what you want to say under the torment of a Curse of Tongues?"
+Jace rasped something out in Demonic. Molus flinched as if he'd been struck. "How can you control what you want to say under the torment of a Curse of Tongues?"
 
 Jace looked at him and laughed — a laugh that really did sound like Kallrez's waves of mocking, sinister laughter, dull enough to make one's scalp prickle.
 

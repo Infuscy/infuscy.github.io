@@ -64,7 +64,9 @@ Vereesa glanced with clear displeasure at the elves on the cliff, brushed off he
 
 Vereesa gave his boot a light kick and said quietly, "I could do it even without that gem, you clueless fool."
 
-"Hey, where's your demon?" Grede leaned in close, his voice so low Jace could barely hear it. "Shh." Jace's lips barely moved. "As long as you keep your mouth shut, she'll be fine."
+"Hey, where's your demon?" Grede leaned in close, his voice so low Jace could barely hear it.
+
+"Shh." Jace's lips barely moved. "As long as you keep your mouth shut, she'll be fine."
 
 "Ah, right." Grede nodded.
 
@@ -92,7 +94,7 @@ Grede asked, "They're not going to put us on trial, are they?"
 
 The night elf language, though very close to Thalassian, wasn't to the point where Jace could just understand it off the cuff, so he could only look to the ranger beside him.
 
-"To a place called Silverwing," Vereesa pointed at a banner one of the sentinels up above was holding. "I'm guessing it has something to do with that banner."
+"To a place called Silverwing." Vereesa pointed at a banner one of the sentinels up above was holding. "I'm guessing it has something to do with that banner."
 
 It was a purple war banner, painted with a silver crow or goshawk emblem, surrounded by silver starlight symbols as decoration. And not just the banner — as the sentinels came up to Jace and the others, he noticed the soldiers' cloaks, pauldrons and more all bore similar insignia.
 

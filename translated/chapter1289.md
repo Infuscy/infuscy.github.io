@@ -82,7 +82,7 @@ The dream energy explosion sent up a shower of rubble. The orc shouted a few tim
 
 The incessant rifts and the terrifying booms in the canyons had masked the Hand of Gul'dan Jace had already been channeling. A dark meteor dragged Shadowflame and the howls of souls under Ulthalesh's guidance, smashing fiercely into the palisade behind the wall. The explosion sent up a burst of purple fel flames and brilliant light, and the shockwave overturned a large swath of wooden palisades and posts.
 
-The wall behind the stable, already on the verge of collapse, had half its wall blown off and caved in on the spot. The fel orc soldiers were blasted into rubble and black blood that scattered in every direction — even their souls had been shattered into fragments of soul debris that scattered into the Void. Ulthalesh couldn't even be bothered to grab them.
+The wall behind the stable, already on the verge of collapse, had half of itself blown off and caved in on the spot. The fel orc soldiers were blasted into rubble and black blood that scattered in every direction — even their souls had been shattered into fragments of soul debris that scattered into the Void. Ulthalesh couldn't even be bothered to grab them.
 
 Terrifying Shadowflame quickly spread across half the village. But the surviving fel orcs showed no fear at all — in the blink of an eye, four or five soldiers still capable of fighting were howling and charging at Jace outside the wall, raising black war axes and spears.
 

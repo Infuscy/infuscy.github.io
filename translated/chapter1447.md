@@ -14,13 +14,13 @@ Morophil, being a demon, had no concept of fatigue as long as her mana held out.
 
 "My magic wasn't that important. The key thing was that Arcanagos wasn't aiming that explosion at us." Khadgar undid his top button and pulled at his collar. "We just literally survived the Dark Titan's wrath. Do you realize that?"
 
-"I'm still processing it." Jace said.
+"I'm still processing it," Jace said.
 
-"I'm processing something else too." Khadgar said. "How did you know he was a blue dragon? He called himself Arcanagos, which is indeed the name of an ancient and powerful blue dragon."
+"I'm processing something else too," Khadgar said. "How did you know he was a blue dragon? He called himself Arcanagos, which is indeed the name of an ancient and powerful blue dragon."
 
 "But as I recall, even the people of Karazhan who tell this legend don't mention what kind of dragon he was before he died. And all the characteristics of a blue dragon — skin and scale color, magic crystals on the body — they're gone in the flames of the demon lord. At least, I couldn't tell. I want to know how you knew."
 
-"I didn't know he was actually a blue dragon." Jace said.
+"I didn't know he was actually a blue dragon," Jace said.
 
 Khadgar pointed at the scabbard at Jace's waist. "Then why did you choose to show Azuresong?"
 
@@ -42,13 +42,13 @@ Morophil's gaze shifted from Khadgar to her master.
 
 The succubus's gaze shifted back.
 
-"We all have our secrets, Jace. This isn't a judgment." Khadgar said. "Over the years, countless outsiders — Kirin Tor mages, rogue mages from elsewhere, bold adventurers, treasure hunters, even orc warlocks and Gurubashi explorers — have tried to enter Karazhan. You're not at all out of place among them. And I wouldn't be surprised if someone with your skills managed to walk out alive."
+"We all have our secrets, Jace. This isn't a judgment," Khadgar said. "Over the years, countless outsiders — Kirin Tor mages, rogue mages from elsewhere, bold adventurers, treasure hunters, even orc warlocks and Gurubashi explorers — have tried to enter Karazhan. You're not at all out of place among them. And I wouldn't be surprised if someone with your skills managed to walk out alive."
 
-"Believe it or not, my understanding of this place is very limited too." Jace continued. "I was gambling too — gambling that I was right, that my approach would work. Just like you betting you could piece that shattered staircase back together for us to walk on."
+"Believe it or not, my understanding of this place is very limited too," Jace continued. "I was gambling too — gambling that I was right, that my approach would work. Just like you betting you could piece that shattered staircase back together for us to walk on."
 
-"That wasn't a gamble. No one could have predicted running into such a terrifying undead monster here." Khadgar said. "I'd already completed the staircase. And you'd dealt with those void creatures. Everything was going according to plan... If we'd just climbed up, the library would have been close."
+"That wasn't a gamble. No one could have predicted running into such a terrifying undead monster here," Khadgar said. "I'd already completed the staircase. And you'd dealt with those void creatures. Everything was going according to plan... If we'd just climbed up, the library would have been close."
 
-"I know." Jace said.
+"I know," Jace said.
 
 The archmage sighed. "I don't want to go to the other side — the banquet hall. I don't want to deal with the dead. Everything becomes unpredictable there. But if I'd known there was a dragon burning with Medivh's mana waiting for us, I'd have rather gone straight in and performed a dance for all the ghosts in the tower."
 
@@ -70,11 +70,11 @@ The only thing confirming his instinct was the Ulthalesh in his hand. Its hunger
 
 "Can you see them?" Jace asked quietly.
 
-"Of course." Khadgar warned under his breath. "But don't think about making soul shards here, Jace."
+"Of course," Khadgar warned under his breath. "But don't think about making soul shards here, Jace."
 
-"I know that." Jace said. "But I didn't drink any soul-detection potion. I don't have any spell to see spirits. So why can I?"
+"I know that," Jace said. "But I didn't drink any soul-detection potion. I don't have any spell to see spirits. So why can I?"
 
-"In Karazhan, we're the ghosts." Khadgar said. "We're the ones walking in an unreal plane. They're the people here."
+"In Karazhan, we're the ghosts," Khadgar said. "We're the ones walking in an unreal plane. They're the people here."
 
 Jace thought about that for a moment. The archmage was already moving along the wall with his staff, heading toward the hall entrance at the end.
 

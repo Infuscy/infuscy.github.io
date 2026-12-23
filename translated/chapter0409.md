@@ -82,7 +82,7 @@ Which meant the Blasted Lands had gradually become that monstrous sight over the
 
 The sentinels on the tower spotted the approaching party from afar and blew a few bright horn blasts. The red-cloaked cavalry at the front urged their horses faster, and Jace's mood grew more and more exhilarated.
 
-Hanging on those walls were the violet banners of the Alliance and the Lordaeron banners representing the Alliance, fluttering slightly in the fel wind blowing from the Dark Portal.
+Hanging on those walls were the violet banners of Dalaran and the Lordaeron banners representing the Alliance, fluttering slightly in the fel wind blowing from the Dark Portal.
 
 Jace could tell these walls were more in the Stormwind style. They were quite different from the walls of the Lordaeron capital, or the Arathi style, or even Durnholde Keep. Perhaps the Stonemasons had taken part in designing and building this castle.
 

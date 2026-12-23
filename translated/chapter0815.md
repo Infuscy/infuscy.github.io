@@ -64,7 +64,7 @@ Sazeno peered out from the bag, mumbling reluctantly as if he was especially rel
 
 Jace shook the stone in his hand. "Take it. I just want you to pull yourself together faster. Looks like we're going to have to cross this marsh on foot. There's no telling what we'll have to deal with next. And I've got three more of these. Don't sweat it, Morophil. You're important to us, and I don't want to see you like this either."
 
-"Fine." Morophil took the stone that cast an unholy green glow in the firelight and glanced sideways at Vereesa beside her. Vereesa uncomfortably drew a deep breath, frowned, and turned to look toward the goblins in the distance. Then she said, "Those goblins have been running this route for so many times... how come they got attacked by a black dragon this time? I can't figure it out. Where did these black dragons come from?"
+"Fine." Morophil took the stone that cast an unholy green glow in the firelight and glanced sideways at Vereesa beside her. Vereesa uncomfortably drew a deep breath, frowned, and turned to look toward the goblins in the distance. Then she said, "Those goblins have run this route so many times... how come they got attacked by a black dragon this time? I can't figure it out. Where did these black dragons come from?"
 
 Grede asked in a low voice, "Because of us?"
 
@@ -96,9 +96,9 @@ Grede looked back at the goblins who were searching for the dead and wounded and
 
 With the help of the four of them, the rescue work progressed quickly. But by the time they'd pulled out all the wounded and salvaged supplies from the fire, it was already midnight.
 
-There was one human passenger who didn't know if he'd died at the hands of the black dragon or during the airship crash. By the time they dragged him out, he was already burned beyond recognition.
+There was one human passenger; no one knew whether he'd died at the hands of the black dragon or during the airship crash. By the time they dragged him out, he was already burned beyond recognition.
 
-Another goblin couldn't be found no matter what. Didn't know if he'd fallen into the forest halfway.
+Another goblin couldn't be found no matter what. No one knew if he'd fallen into the forest halfway.
 
 Most of the remaining people had been injured to varying degrees. Three people were seriously hurt. They'd now drunk Healing Potions and were resting on a spot cleared for the wounded, out of reach of the fire and smoke.
 

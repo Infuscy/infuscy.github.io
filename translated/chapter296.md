@@ -94,7 +94,7 @@ The Greater Healing Potion was still intact. Jace immediately pulled it out, pop
 
 Vereesa frowned. "If I drink it now, the death knight—"
 
-"Are you out of your mind? Drink it right now." He popped the stopper and poured it into the elf's mouth, then shoved a Healing Potion into her hand as well.
+"Are you out of your mind? Drink it right now." He poured it into the elf's mouth, then shoved a Healing Potion into her hand as well.
 
 Out of the corner of his eye, Jace caught a glimpse of her flank — several vicious gashes opening and closing with each swallow.
 

@@ -78,4 +78,4 @@ The innkeeper laughed. "I've heard it happen now and then, but I imagine they'd 
 
 "Nothing for now."
 
-Jace wanted to keep chatting, but in the end, to avoid being recognized and causing trouble for the inn, he cooled down, cut the conversation short, and hurried upstairs.
+Jace wanted to keep chatting, but in the end, to avoid being recognized and causing trouble for the inn, he turned reserved, cut the conversation short, and hurried upstairs.

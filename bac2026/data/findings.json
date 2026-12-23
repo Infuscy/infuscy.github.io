@@ -4,7 +4,7 @@
     "generated_by": "analyze/stats.py",
     "schema_version": 4,
     "total_rows": 130709,
-    "digest_sha256": "91b01ed626ccdeb2aafee1daf21f7444c175f43ef43649eb7e771bac14e9d5a0"
+    "digest_sha256": "031dcb9608b7303945e754f35b0e33cbaace8816bdce315eedae88c2fbe9cd51"
   },
   "overview": {
     "total_candidates": 130709,
@@ -600,19 +600,13 @@
           "presented": 6,
           "passed": 1,
           "reusit_share": 16.67
-        },
-        {
-          "level": "LIMBA ITALIANA",
-          "presented": 1,
-          "passed": 0,
-          "reusit_share": 0.0
         }
       ],
       "chi_square_vs_success": {
-        "chi2": 252.27,
+        "chi2": 248.58,
         "p_value": 0.0,
-        "dof": 8,
-        "levels_compared": 9,
+        "dof": 7,
+        "levels_compared": 8,
         "note": "computed over all displayed levels; small expected counts (<5) in the smallest groups make the chi2 approximation indicative only"
       }
     }
@@ -634,10 +628,10 @@
     "media_welch_t": -185.19,
     "media_welch_p": 0.0,
     "per_subject_media_gap_rep_minus_first": {
-      "romana_final": -2.07,
-      "materna_final": -1.39,
-      "profil_final": -2.65,
-      "alegere_final": -2.27
+      "romana_final": -1.86,
+      "materna_final": -1.36,
+      "profil_final": -2.23,
+      "alegere_final": -1.79
     }
   },
   "forma_invatamant": {
@@ -932,28 +926,25 @@
     "LIMBA CHINEZA": {
       "n": 1,
       "presented": 1,
-      "passed": 1,
-      "rejected": 0,
-      "notpresented": 0,
-      "eliminated": 0,
-      "pass_rate": 100.0,
-      "pass_rate_ci95": [
-        20.65,
-        100.0
-      ],
-      "avg_media": 8.61,
-      "median_media": 8.61,
-      "std_media": 0.0,
-      "tens": 0,
-      "tens_rate": 0.0,
+      "passed": null,
+      "rejected": null,
+      "notpresented": null,
+      "eliminated": null,
+      "pass_rate": null,
+      "pass_rate_ci95": null,
+      "avg_media": null,
+      "median_media": null,
+      "std_media": null,
+      "tens": null,
+      "tens_rate": null,
       "avg_media_ci95": null,
-      "avg_romana_final": 6.9,
+      "avg_romana_final": null,
       "std_romana_final": null,
       "avg_materna_final": null,
       "std_materna_final": null,
-      "avg_profil_final": 9.75,
+      "avg_profil_final": null,
       "std_profil_final": null,
-      "avg_alegere_final": 9.2,
+      "avg_alegere_final": null,
       "std_alegere_final": null,
       "low_confidence": "n<5"
     }
@@ -2059,36 +2050,6 @@
         "low_confidence": "n<30"
       },
       {
-        "school": "LICEUL TEHNOLOGIC SPECIAL BAIA MARE",
-        "n": 2,
-        "presented": 1,
-        "passed": 1,
-        "rejected": 0,
-        "notpresented": 0,
-        "eliminated": 1,
-        "pass_rate": 100.0,
-        "pass_rate_ci95": [
-          20.65,
-          100.0
-        ],
-        "judet": "MM",
-        "avg_media": 9.16,
-        "median_media": 9.16,
-        "std_media": 0.0,
-        "tens": 0,
-        "tens_rate": 0.0,
-        "avg_media_ci95": null,
-        "avg_romana_final": 9.2,
-        "std_romana_final": null,
-        "avg_materna_final": null,
-        "std_materna_final": null,
-        "avg_profil_final": 9.65,
-        "std_profil_final": null,
-        "avg_alegere_final": 8.65,
-        "std_alegere_final": null,
-        "low_confidence": "n<5"
-      },
-      {
         "school": "LICEUL TEORETIC \"SFINTII TREI IERARHI\"",
         "n": 6,
         "presented": 5,
@@ -2925,221 +2886,159 @@
     "all_fail": [],
     "most_average_counties": [
       {
-        "judet": "MS",
-        "n": 3197,
-        "presented": 3127,
-        "passed": 2382,
-        "rejected": 745,
-        "notpresented": 68,
+        "judet": "DJ",
+        "n": 3959,
+        "presented": 3739,
+        "passed": 2855,
+        "rejected": 884,
+        "notpresented": 218,
         "eliminated": 2,
-        "pass_rate": 76.18,
+        "pass_rate": 76.36,
         "pass_rate_ci95": [
-          74.65,
-          77.64
+          74.97,
+          77.69
         ],
-        "avg_media": 7.26,
-        "median_media": 7.48,
-        "std_media": 1.67,
+        "avg_media": 7.35,
+        "median_media": 7.76,
+        "std_media": 1.88,
         "tens": 2,
-        "tens_rate": 0.06,
+        "tens_rate": 0.05,
         "avg_media_ci95": [
-          7.2,
-          7.32
+          7.29,
+          7.41
         ],
-        "avg_romana_final": 7.01,
-        "std_romana_final": 1.73,
-        "avg_materna_final": 7.6,
-        "std_materna_final": 1.42,
-        "avg_profil_final": 7.07,
-        "std_profil_final": 2.04,
-        "avg_alegere_final": 7.64,
-        "std_alegere_final": 1.87
-      },
-      {
-        "judet": "MM",
-        "n": 3109,
-        "presented": 3007,
-        "passed": 2263,
-        "rejected": 744,
-        "notpresented": 96,
-        "eliminated": 6,
-        "pass_rate": 75.26,
-        "pass_rate_ci95": [
-          73.68,
-          76.77
-        ],
-        "avg_media": 7.19,
-        "median_media": 7.41,
-        "std_media": 1.73,
-        "tens": 0,
-        "tens_rate": 0.0,
-        "avg_media_ci95": [
-          7.12,
-          7.25
-        ],
-        "avg_romana_final": 7.0,
-        "std_romana_final": 1.69,
-        "avg_materna_final": 7.18,
-        "std_materna_final": 1.41,
-        "avg_profil_final": 7.01,
-        "std_profil_final": 2.12,
-        "avg_alegere_final": 7.55,
-        "std_alegere_final": 1.97
-      },
-      {
-        "judet": "CT",
-        "n": 5020,
-        "presented": 4838,
-        "passed": 3688,
-        "rejected": 1150,
-        "notpresented": 181,
-        "eliminated": 1,
-        "pass_rate": 76.23,
-        "pass_rate_ci95": [
-          75.01,
-          77.41
-        ],
-        "avg_media": 7.28,
-        "median_media": 7.56,
-        "std_media": 1.78,
-        "tens": 2,
-        "tens_rate": 0.04,
-        "avg_media_ci95": [
-          7.23,
-          7.33
-        ],
-        "avg_romana_final": 7.19,
-        "std_romana_final": 1.72,
-        "avg_materna_final": 7.85,
-        "std_materna_final": 1.88,
-        "avg_profil_final": 7.24,
-        "std_profil_final": 2.08,
-        "avg_alegere_final": 7.43,
-        "std_alegere_final": 2.08
-      },
-      {
-        "judet": "VN",
-        "n": 2176,
-        "presented": 2084,
-        "passed": 1560,
-        "rejected": 524,
-        "notpresented": 92,
-        "eliminated": 0,
-        "pass_rate": 74.86,
-        "pass_rate_ci95": [
-          72.95,
-          76.67
-        ],
-        "avg_media": 7.28,
-        "median_media": 7.56,
-        "std_media": 1.85,
-        "tens": 2,
-        "tens_rate": 0.1,
-        "avg_media_ci95": [
-          7.2,
-          7.36
-        ],
-        "avg_romana_final": 7.2,
+        "avg_romana_final": 7.15,
         "std_romana_final": 1.78,
         "avg_materna_final": null,
         "std_materna_final": null,
         "avg_profil_final": 7.17,
-        "std_profil_final": 2.19,
-        "avg_alegere_final": 7.47,
-        "std_alegere_final": 2.07
+        "std_profil_final": 2.28,
+        "avg_alegere_final": 7.74,
+        "std_alegere_final": 2.06
       },
       {
-        "judet": "VL",
-        "n": 2340,
-        "presented": 2257,
-        "passed": 1644,
-        "rejected": 613,
-        "notpresented": 83,
-        "eliminated": 0,
-        "pass_rate": 72.84,
+        "judet": "BN",
+        "n": 2022,
+        "presented": 1962,
+        "passed": 1512,
+        "rejected": 450,
+        "notpresented": 57,
+        "eliminated": 3,
+        "pass_rate": 77.06,
         "pass_rate_ci95": [
-          70.97,
-          74.64
+          75.15,
+          78.87
         ],
-        "avg_media": 7.18,
-        "median_media": 7.4,
-        "std_media": 1.85,
-        "tens": 1,
-        "tens_rate": 0.04,
-        "avg_media_ci95": [
-          7.09,
-          7.25
-        ],
-        "avg_romana_final": 7.06,
-        "std_romana_final": 1.8,
-        "avg_materna_final": null,
-        "std_materna_final": null,
-        "avg_profil_final": 6.97,
-        "std_profil_final": 2.27,
-        "avg_alegere_final": 7.5,
-        "std_alegere_final": 2.03
-      },
-      {
-        "judet": "HD",
-        "n": 2341,
-        "presented": 2235,
-        "passed": 1659,
-        "rejected": 576,
-        "notpresented": 105,
-        "eliminated": 1,
-        "pass_rate": 74.23,
-        "pass_rate_ci95": [
-          72.37,
-          76.0
-        ],
-        "avg_media": 7.17,
-        "median_media": 7.31,
-        "std_media": 1.69,
-        "tens": 3,
-        "tens_rate": 0.13,
-        "avg_media_ci95": [
-          7.1,
-          7.24
-        ],
-        "avg_romana_final": 7.03,
-        "std_romana_final": 1.7,
-        "avg_materna_final": 7.42,
-        "std_materna_final": 1.76,
-        "avg_profil_final": 6.98,
-        "std_profil_final": 2.03,
-        "avg_alegere_final": 7.53,
-        "std_alegere_final": 1.9
-      },
-      {
-        "judet": "VS",
-        "n": 2562,
-        "presented": 2435,
-        "passed": 1774,
-        "rejected": 661,
-        "notpresented": 125,
-        "eliminated": 2,
-        "pass_rate": 72.85,
-        "pass_rate_ci95": [
-          71.05,
-          74.58
-        ],
-        "avg_media": 7.17,
-        "median_media": 7.38,
-        "std_media": 1.84,
+        "avg_media": 7.35,
+        "median_media": 7.61,
+        "std_media": 1.71,
         "tens": 0,
         "tens_rate": 0.0,
         "avg_media_ci95": [
-          7.09,
-          7.25
+          7.27,
+          7.42
         ],
-        "avg_romana_final": 6.93,
-        "std_romana_final": 1.79,
+        "avg_romana_final": 7.23,
+        "std_romana_final": 1.74,
+        "avg_materna_final": 6.75,
+        "std_materna_final": 1.46,
+        "avg_profil_final": 7.14,
+        "std_profil_final": 2.1,
+        "avg_alegere_final": 7.71,
+        "std_alegere_final": 1.79
+      },
+      {
+        "judet": "BZ",
+        "n": 2633,
+        "presented": 2551,
+        "passed": 1970,
+        "rejected": 581,
+        "notpresented": 82,
+        "eliminated": 0,
+        "pass_rate": 77.22,
+        "pass_rate_ci95": [
+          75.56,
+          78.81
+        ],
+        "avg_media": 7.37,
+        "median_media": 7.61,
+        "std_media": 1.71,
+        "tens": 2,
+        "tens_rate": 0.08,
+        "avg_media_ci95": [
+          7.29,
+          7.44
+        ],
+        "avg_romana_final": 7.19,
+        "std_romana_final": 1.64,
         "avg_materna_final": null,
         "std_materna_final": null,
-        "avg_profil_final": 7.05,
-        "std_profil_final": 2.17,
-        "avg_alegere_final": 7.55,
-        "std_alegere_final": 2.07
+        "avg_profil_final": 7.21,
+        "std_profil_final": 2.06,
+        "avg_alegere_final": 7.71,
+        "std_alegere_final": 1.99
+      },
+      {
+        "judet": "BT",
+        "n": 2520,
+        "presented": 2438,
+        "passed": 1875,
+        "rejected": 563,
+        "notpresented": 79,
+        "eliminated": 3,
+        "pass_rate": 76.91,
+        "pass_rate_ci95": [
+          75.19,
+          78.54
+        ],
+        "avg_media": 7.38,
+        "median_media": 7.74,
+        "std_media": 1.75,
+        "tens": 0,
+        "tens_rate": 0.0,
+        "avg_media_ci95": [
+          7.3,
+          7.44
+        ],
+        "avg_romana_final": 7.24,
+        "std_romana_final": 1.7,
+        "avg_materna_final": null,
+        "std_materna_final": null,
+        "avg_profil_final": 7.17,
+        "std_profil_final": 2.13,
+        "avg_alegere_final": 7.72,
+        "std_alegere_final": 1.93
+      },
+      {
+        "judet": "NT",
+        "n": 3087,
+        "presented": 3003,
+        "passed": 2305,
+        "rejected": 698,
+        "notpresented": 84,
+        "eliminated": 0,
+        "pass_rate": 76.76,
+        "pass_rate_ci95": [
+          75.21,
+          78.23
+        ],
+        "avg_media": 7.39,
+        "median_media": 7.63,
+        "std_media": 1.7,
+        "tens": 1,
+        "tens_rate": 0.03,
+        "avg_media_ci95": [
+          7.32,
+          7.45
+        ],
+        "avg_romana_final": 7.18,
+        "std_romana_final": 1.73,
+        "avg_materna_final": null,
+        "std_materna_final": null,
+        "avg_profil_final": 7.36,
+        "std_profil_final": 1.96,
+        "avg_alegere_final": 7.63,
+        "std_alegere_final": 1.92
       },
       {
         "judet": "CV",
@@ -3173,66 +3072,128 @@
         "std_alegere_final": 1.79
       },
       {
-        "judet": "TM",
-        "n": 4560,
-        "presented": 4344,
-        "passed": 3182,
-        "rejected": 1162,
-        "notpresented": 214,
-        "eliminated": 2,
-        "pass_rate": 73.25,
+        "judet": "SV",
+        "n": 4904,
+        "presented": 4722,
+        "passed": 3676,
+        "rejected": 1046,
+        "notpresented": 181,
+        "eliminated": 1,
+        "pass_rate": 77.85,
         "pass_rate_ci95": [
-          71.91,
-          74.55
+          76.64,
+          79.01
         ],
-        "avg_media": 7.13,
-        "median_media": 7.35,
-        "std_media": 1.79,
+        "avg_media": 7.4,
+        "median_media": 7.7,
+        "std_media": 1.76,
+        "tens": 4,
+        "tens_rate": 0.08,
+        "avg_media_ci95": [
+          7.34,
+          7.44
+        ],
+        "avg_romana_final": 7.3,
+        "std_romana_final": 1.75,
+        "avg_materna_final": 7.32,
+        "std_materna_final": 1.28,
+        "avg_profil_final": 7.22,
+        "std_profil_final": 2.08,
+        "avg_alegere_final": 7.67,
+        "std_alegere_final": 1.99
+      },
+      {
+        "judet": "SM",
+        "n": 1871,
+        "presented": 1831,
+        "passed": 1474,
+        "rejected": 357,
+        "notpresented": 38,
+        "eliminated": 2,
+        "pass_rate": 80.5,
+        "pass_rate_ci95": [
+          78.62,
+          82.25
+        ],
+        "avg_media": 7.41,
+        "median_media": 7.61,
+        "std_media": 1.52,
+        "tens": 1,
+        "tens_rate": 0.05,
+        "avg_media_ci95": [
+          7.33,
+          7.47
+        ],
+        "avg_romana_final": 7.2,
+        "std_romana_final": 1.58,
+        "avg_materna_final": 7.87,
+        "std_materna_final": 1.39,
+        "avg_profil_final": 7.13,
+        "std_profil_final": 1.86,
+        "avg_alegere_final": 7.83,
+        "std_alegere_final": 1.73
+      },
+      {
+        "judet": "AG",
+        "n": 4194,
+        "presented": 4071,
+        "passed": 3216,
+        "rejected": 855,
+        "notpresented": 122,
+        "eliminated": 1,
+        "pass_rate": 79.0,
+        "pass_rate_ci95": [
+          77.72,
+          80.22
+        ],
+        "avg_media": 7.42,
+        "median_media": 7.71,
+        "std_media": 1.73,
         "tens": 1,
         "tens_rate": 0.02,
         "avg_media_ci95": [
-          7.08,
-          7.18
+          7.36,
+          7.47
         ],
-        "avg_romana_final": 6.96,
-        "std_romana_final": 1.73,
-        "avg_materna_final": 7.32,
-        "std_materna_final": 1.38,
-        "avg_profil_final": 7.03,
-        "std_profil_final": 2.12,
-        "avg_alegere_final": 7.43,
-        "std_alegere_final": 2.06
-      },
-      {
-        "judet": "DJ",
-        "n": 3959,
-        "presented": 3739,
-        "passed": 2855,
-        "rejected": 884,
-        "notpresented": 218,
-        "eliminated": 2,
-        "pass_rate": 76.36,
-        "pass_rate_ci95": [
-          74.97,
-          77.69
-        ],
-        "avg_media": 7.35,
-        "median_media": 7.76,
-        "std_media": 1.88,
-        "tens": 2,
-        "tens_rate": 0.05,
-        "avg_media_ci95": [
-          7.29,
-          7.41
-        ],
-        "avg_romana_final": 7.15,
-        "std_romana_final": 1.78,
+        "avg_romana_final": 7.19,
+        "std_romana_final": 1.71,
         "avg_materna_final": null,
         "std_materna_final": null,
-        "avg_profil_final": 7.17,
-        "std_profil_final": 2.28,
-        "avg_alegere_final": 7.74,
-        "std_alegere_final": 2.06
+        "avg_profil_final": 7.36,
+        "std_profil_final": 1.99,
+        "avg_alegere_final": 7.7,
+        "std_alegere_final": 2.02
+      },
+      {
+        "judet": "PH",
+        "n": 5397,
+        "presented": 5250,
+        "passed": 4094,
+        "rejected": 1156,
+        "notpresented": 146,
+        "eliminated": 1,
+        "pass_rate": 77.98,
+        "pass_rate_ci95": [
+          76.84,
+          79.08
+        ],
+        "avg_media": 7.42,
+        "median_media": 7.7,
+        "std_media": 1.7,
+        "tens": 5,
+        "tens_rate": 0.1,
+        "avg_media_ci95": [
+          7.37,
+          7.46
+        ],
+        "avg_romana_final": 7.32,
+        "std_romana_final": 1.65,
+        "avg_materna_final": null,
+        "std_materna_final": null,
+        "avg_profil_final": 7.38,
+        "std_profil_final": 1.94,
+        "avg_alegere_final": 7.58,
+        "std_alegere_final": 2.03
       }
     ],
     "county_gap": [
@@ -3507,15 +3468,15 @@
     "Județul cu cea mai mare medie: CJ (7.91, n=4402).",
     "Județul cu cea mai mică medie: IF (6.46, n=1368).",
     "Specializarea cu cea mai mare medie: INVATATOR - EDUCATOARE (8.57, n=1803).",
-    "Note perfecte 10 (media==10): 69 din 125,977 notați.",
+    "Note perfecte 10 (media exact 10): 69 din 125,977 notați.",
     "Decalajul repetenților: 46.53 pp în rata de promovare (prima promoție 81.68% vs repetenți 35.15%).",
     "Cel mai mare decalaj între școli din același județ: AG (4.85 puncte, COLEGIUL NATIONAL \"ION C. BRATIANU\" PITESTI vs LICEUL TEHNOLOGIC NR. 1 MARACINENI).",
     "Cea mai bună limbă modernă după medie, dintre cele cu cel puțin 30 de candidați: LIMBA SPANIOLA (8.34, n=242).",
-    "Contestații romana: 21,222 note schimbate, 66.07% în sus / 33.93% în jos, swing maxim 3.45.",
+    "Contestații română: 21,222 note schimbate, 66.07% în sus / 33.93% în jos, swing maxim 3.45.",
     "Contestații profil: 16,090 note schimbate, 63.27% în sus / 36.73% în jos, swing maxim 2.9.",
     "Contestații alegere: 15,131 note schimbate, 63.39% în sus / 36.61% în jos, swing maxim 3.2.",
-    "Contestații materna: 472 note schimbate, 66.74% în sus / 33.26% în jos, swing maxim 2.15.",
-    "Cel mai puternic corelat cu media: profil_final (r=0.92)."
+    "Contestații maternă: 472 note schimbate, 66.74% în sus / 33.26% în jos, swing maxim 2.15.",
+    "Cel mai puternic corelat cu media: proba de profil (r=0.92)."
   ],
   "rankings": {
     "county_by_avg_media": {

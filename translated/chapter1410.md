@@ -62,7 +62,7 @@ After the Expedition closed the portal, nobody wanted to stay here anymore — e
 
 But the easily tapped void and demonic energy also made this place an ideal location for summoning magic.
 
-This was Jace's first time experiencing just how powerful Kil'jaeden's blockade was from the outside. He wasn't confident whether he could succeed.
+This was Jace's first time experiencing just how powerful Kil'jaeden's blockade was from the outside. He wasn't confident he could succeed.
 
 In front of the summoning circle were piles of soul shards the Kirin Tor had scavenged from Auchindoun. Among them were plenty of powerful draenei soul shards.
 
@@ -96,7 +96,7 @@ Jace didn't push further. He ended the ritual in time before the backlash could 
 
 "My current mana isn't nearly enough. Not even these soul shards and the void energy of the Telogrus Rift are sufficient." Jace turned to Ursula beside him. "How did you do it? Summoning me."
 
-"I had Archmage Khadgar and Zardeth helping me, Jace. And most importantly, that ring." Ursula said. "But summoning one's own demon servant is different from summoning a warlock. I admit there are some similarities — like the succubus's casting materials, for example. But an outsider can't strengthen the bond between you and your demon servant."
+"I had Archmage Khadgar and Zardeth helping me, Jace. And most importantly, that ring," Ursula said. "But summoning one's own demon servant is different from summoning a warlock. I admit there are some similarities — like the succubus's casting materials, for example. But an outsider can't strengthen the bond between you and your demon servant."
 
 "Just give up, master..." The imp said. "You're working too hard. I'm sure Lady Morophil wouldn't want to see you suffer like this!"
 

@@ -1,6 +1,6 @@
 ## Chapter 1076: Back to the Real World
 
-When they arrived at Stonard, Jace's group wasn't even recognized as the same party that had left over a week ago. The green dragon had barely touched down and walked any distance before they were surrounded by a group of cavalry out on patrol near a watchpost close to Stonard, suspected of being a coven of evil warlocks who'd ventured deep into the Black Morass looking for demonic artifacts.
+When they arrived at Stonard, Jace's group wasn't even recognized as the same party that had left over a week ago. The green dragon had barely touched down and walked any distance before they were surrounded by a group of cavalry out on patrol near a watchpost close to Stonard, who suspected them of being a coven of evil warlocks who'd ventured deep into the Black Morass looking for demonic artifacts.
 
 If Jace hadn't produced his Court Mage's Signet in time, the whole lot of them probably would have come to blows.
 
@@ -42,11 +42,11 @@ Even though she said nothing, pressed this close, Jace could even smell, in ever
 
 "What do you think the other side of the Dark Portal looks like right now?" she asked, switching to Common.
 
-"Maybe your sister's asking Turalyon the exact same question right about now." Jace said.
+"Maybe your sister's asking Turalyon the exact same question right about now," Jace said.
 
 Vereesa smiled. "You're that sure they'd be so leisurely?"
 
-"Turalyon knocked out the Horde's warchief in a few rounds." Jace said casually. "That orc was the former ruler of Draenor, and every other leader of the Sons of Lothar was no worse than him. Think about it — how could the disaster of Draenor destroy them?"
+"Turalyon knocked out the Horde's warchief in a few rounds," Jace said casually. "That orc was the former ruler of Draenor, and every other leader of the Sons of Lothar was no worse than him. Think about it — how could the disaster of Draenor destroy them?"
 
 "Even I think that reasoning's a stretch." Despite the fact that her mouth seemed to be dismissing Jace's nonsense, she couldn't help but smile.
 
@@ -60,7 +60,7 @@ Vereesa's eyes widened. "Doesn't that… lord know them?"
 
 "Understood." Vereesa nodded. "But I can't guarantee the magisters really kept this. Anything related to the Dark Portal is an absolute taboo everywhere."
 
-"I don't believe those elves would have zero interest in the Dark Portal." Jace said.
+"I don't believe those elves would have zero interest in the Dark Portal," Jace said.
 
 Vereesa gave Jace a sidelong look and muttered, "Those elves."
 

@@ -46,7 +46,7 @@ Entering the last chamber, Jace looked at a collection of oddly-shaped artifacts
 
 "Ruined." Jace frowned. "If they're ruined, why move them here?"
 
-"Teron'gor thought they'd all been destroyed in the great explosion. But from what happened later, it wasn't that simple." The warlock explained. "When Vorpil and Blackheart retook this place, they discovered that many Skettis arakkoa had already entered, searching for the remaining treasures... Initially, Vorpil thought the arakkoa didn't know their treasures had been destroyed in the explosion. But after a series of conflicts, Vorpil realized that the arakkoa could still manipulate some of the stolen items — things we saw as completely useless — to unleash unpredictable spells."
+"Teron'gor thought they'd all been destroyed in the great explosion. But from what happened later, it wasn't that simple," the warlock explained. "When Vorpil and Blackheart retook this place, they discovered that many Skettis arakkoa had already entered, searching for the remaining treasures... Initially, Vorpil thought the arakkoa didn't know their treasures had been destroyed in the explosion. But after a series of conflicts, Vorpil realized that the arakkoa could still manipulate some of the stolen items — things we saw as completely useless — to unleash unpredictable spells."
 
 "So it's not that the treasures were destroyed. It's that Teron'gor never figured out how to actually use them. And afterward, the arakkoa kept trying to infiltrate Auchindoun to steal back their 'holy relics,' until the black dragons occupied the Bone Wastes and put a stop to it."
 

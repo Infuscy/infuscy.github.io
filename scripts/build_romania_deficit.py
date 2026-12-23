@@ -259,6 +259,9 @@ def build(src):
     if not title or not m:
         sys.exit("ERROR: report header must have a '# title' and '**Data raportului:**'")
     report_date = m.group(1).strip()
+    # a "**Corecturi din <date>:**" paragraph dates later corrections to the same edition
+    m = re.search(r"\*\*Corecturi din ([^:*]+):\*\*", "\n".join(front))
+    corrected = m.group(1).strip() if m else ""
 
     blocks = mdc.blocuri(body)
 
@@ -457,7 +460,7 @@ def build(src):
 <h1>{html.escape(title)}</h1>
 <p class="subtitlu">{html.escape(subtitle)}</p>
 <p class="lede">{r.inline(one_liner)}</p>
-<p class="art-meta"><strong>Data raportului:</strong> {html.escape(report_date)} &middot; <strong>Autor:</strong> {AUTHOR} &middot; <strong>Categorie:</strong> analiză de sustenabilitate a datoriei (DSA) &middot; ~{minutes} de minute de citit</p>
+<p class="art-meta"><strong>Data raportului:</strong> {html.escape(report_date)}{", corectat la " + html.escape(corrected) if corrected else ""} &middot; <strong>Autor:</strong> {AUTHOR} &middot; <strong>Categorie:</strong> analiză de sustenabilitate a datoriei (DSA) &middot; ~{minutes} de minute de citit</p>
 <p class="descarcari"><a href="{pdf_url}" download>Descarcă raportul (PDF, {pdf_size})</a> <a href="{xlsx_url}" download>Modelul și rezultatele (Excel, {xlsx_size})</a> <a href="{repo_url}">Codul și datele (GitHub)</a></p>
 <p class="small-note nota-ai"><strong>Transparență:</strong> această analiză a fost redactată cu asistența unui sistem de inteligență artificială; cifrele au fost verificate pe surse primare, iar textul a fost revizuit și corectat de autor (revizuire umană). Responsabilitate editorială: {AUTHOR} &mdash; <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <p class="small-note">Analiză independentă, cu scop informativ: nu este o prognoză oficială și nici consiliere de investiții. Rezultatele marcate „model propriu” provin dintr-un model DSA rulat de autor, calibrat pe date oficiale; trimiterile [S1], [S2]… duc la lista de surse de la final.</p>
@@ -490,6 +493,8 @@ def build(src):
         f"img: {SLUG}.png\n"
         "og_type: article\n"
         f"date_published: {iso_date(report_date)}\n"
+        + (f"date_modified: {iso_date(corrected)}\n" if corrected else "")
+        +
         "feed_category: Analiză economică\n"
         f"permalink: {URL}\n"
         f"css: {CIVIC_CSS}\n"

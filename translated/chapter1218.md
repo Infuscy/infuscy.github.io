@@ -30,7 +30,7 @@ Jace bent down, picked up a soul shard at random, examined the soul energy withi
 
 "He's definitely talking about you, idiot," the one-eyed head said.
 
-"Let's hear what he has to say," the single-horned head said sidelong.
+"Let's hear what he has to say," the single-horned head said with a sidelong glance.
 
 This ogre was even cleverer than Jace had expected. He'd been trying to pry information out of the fellow, but it seemed the other side had been probing him on purpose the whole time.
 
@@ -114,7 +114,7 @@ The ogre shook his single-horned head. "That is a truly marvelous story — no, 
 
 "Very well," Jace said, looking rather pleased with himself. "Your turn, then, Blackheart. Don't tell me the treasure you want to discuss is the Skull of Gul'dan. As a warlock who's been to the other side of the Dark Portal, I'm fairly confident I know better than you where it might be hidden."
 
-"You're a clever orc, Grandmaster Yurk. I'll be as honest with you as I can." The single-horned head glanced outside the tent, then lowered his voice. "Have you ever heard of the 'Tome of Demon Names'?"
+"You're a clever orc, Grandmaster Yurk. I'll be as honest with you as I can." The single-horned head glanced outside the den, then lowered his voice. "Have you ever heard of the 'Tome of Demon Names'?"
 
 Jace frowned slightly. Blackheart had pronounced the name in halting, unfamiliar Demonic, which made Jace's mind do an extra turn.
 

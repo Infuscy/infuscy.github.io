@@ -30,7 +30,9 @@ By afternoon, the tauren and the elf were walking far ahead. Grede seemed like h
 
 "I know," Jace said.
 
-"Ah... hmm." Grede swallowed his words again. "How does it feel?" Jace asked.
+"Ah... hmm." Grede swallowed his words again.
+
+"How does it feel?" Jace asked.
 
 Grede nodded deeply. "She loves me, Jace."
 
@@ -84,7 +86,7 @@ Mosa immediately chanted an incantation. Two giant bugs that had just pounced ou
 
 "Then we pull back. As long as we remember this location, that's enough," Jace said immediately.
 
-Shandris Feathermoon had gotten at least one thing right — when it came to running into silithid, their group had absolutely no initiative to engage in combat.
+Shandris Feathermoon had gotten at least one thing right — when it came to running into silithid, their group had absolutely no say in whether there would be a fight.
 
 "Don't forget this."
 

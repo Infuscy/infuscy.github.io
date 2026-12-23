@@ -66,7 +66,7 @@ Jace thought about all the ridiculous things he'd heard at Westbrook Garrison ye
 
 Malin picked up a letter tucked between the books and read aloud: "Mr. Jace Sesso, mage of the Wizard's Sanctum… Ha — the Westbrook Garrison sheriff's thank-you letter spells it all out quite clearly. I didn't take you for the vindictive type — you get hit, you hit right back, eh? How much bounty did you collect?"
 
-Jace said, "Sixty silver, split two ways."
+Jace said, "Sixty-five silver, split two ways."
 
 Malin nodded. "Not a small sum. But considering the trouble it's brought you, it's a little on the low side."
 
@@ -78,7 +78,7 @@ Malin nodded. "Not a small sum. But considering the trouble it's brought you, it
 
 Malin sighed. "So the gnoll zombie business is true? I'd thought it was just a rumor until now. Right now we've got mages in Menethil Harbor, some in Redridge helping the kingdom deal with gnolls, some in Duskwood investigating Karazhan's influence, and some in the Black Morass searching for orc warlocks… There's simply no spare manpower to investigate the undead on the northern shore. Fortunately this matter is settled for now — so not only did you help the people of Westbrook Garrison, you saved those mages a trip too, Jace. I should get Andromath to buy you a new robe."
 
-He pointed at the arrow hole in Jace's chest.
+He pointed at the arrow hole in Jace's robe.
 
 "Really?"
 
@@ -102,7 +102,7 @@ Malin said, "I heard about your black dragon encounter in Southshore, Jace. I im
 
 "Dragon scale…" Jace nodded. "Understood."
 
-"I didn't memorize all the details at once. Tomorrow I'll copy out the letter and leave it at your apartment — alright?"
+"I don't remember all the details offhand. Tomorrow I'll copy out the letter and leave it at your apartment — alright?"
 
 "No… I'll come by the day after tomorrow to get it, Master."
 

@@ -50,7 +50,7 @@ Malin raised his eyebrows in pleasant surprise. "That's wonderful."
 
 Even Jace — a transmigrator who knew the history of the Earth-Warder's fall ten thousand years ago — would have found it hard to imagine a black dragon willing to improve her species' reputation before he'd met Needleflame.
 
-"It's getting late, Lady Needleflame. Let Jace Sesso take you to rest." Malin said. "He's found an empty room for you, on the same corridor as Lady Sola's. You'll be quite close. We'll see each other often from now on."
+"It's getting late, Lady Needleflame. Let Jace Sesso take you to rest," Malin said. "He's found an empty room for you, on the same corridor as Lady Sola's. You'll be quite close. We'll see each other often from now on."
 
 "Very well, Master."
 
@@ -92,7 +92,7 @@ The hero who saved the Sons of Lothar, the court mage granted the title "Protect
 
 Jace yanked his sleeve free from Needleflame's grip and handed Vereesa the address slip Malin had given him. "Here. Where's Sola?"
 
-"Sola went to the Trade District. She said Needleflame's injuries haven't fully healed and she needs some herbs for treatment." Vereesa said. "Let's take her to see the room first. It's in the same building as Sola's, right?"
+"Sola went to the Trade District. She said Needleflame's injuries haven't fully healed and she needs some herbs for treatment," Vereesa said. "Let's take her to see the room first. It's in the same building as Sola's, right?"
 
 "Yeah," Jace said. "I asked for it specifically."
 

@@ -86,13 +86,13 @@ The young mage said nothing. Jace continued, "It was that day at Nethergarde Kee
 
 "I've already written to Vereesa, hoping she'll reply soon, but I don't think it'll be more than two weeks at most."
 
-"Then I might still be in Stormwind when you leave. Make sure to say goodbye." Amy said.
+"Then I might still be in Stormwind when you leave. Make sure to say goodbye," Amy said.
 
 "I will," Jace said.
 
 After lunch that afternoon, Jace glanced at his pocket watch and saw it was already past three. Without realizing it, he'd spent all this time talking with Amy. He watched that faint violet figure at the far end of the Park among the coming-and-going crowds, and Amy glanced back this way too.
 
-At the moment it reminded him of when he'd first met Malin, those days in the Mage Quarter.
+At that moment it reminded him of when he'd first met Malin, those days in the Mage Quarter.
 
 Back then he hadn't known a single soul here, and every time he saw Amy it felt like the first day of school, spotting his older sister come to pick him up at dismissal.
 

@@ -28,9 +28,9 @@ The moment Jace connected dragons, Northrend, and undead, he immediately thought
 
 "Don't let the dragons fly too deep, Master Krasus," he said.
 
-"I understand, Jace." Korialstrasz said. "To be honest, even without your warning, I wouldn't send them to fight the harsh climate of the snowy mountains at Northrend's northern end."
+"I understand, Jace," Korialstrasz said. "To be honest, even without your warning, I wouldn't send them to fight the harsh climate of the snowy mountains at Northrend's northern end."
 
-"Queen Alexstrasza just helped Queen Ysera drive back the Nightmare's corruption in the Emerald Dream. And don't forget — she did that on the heels of barely recovering from the devastating wound she suffered in the Battle of Grim Batol. The Dragon Soul's aspectral power shattered Deathwing's body, but the Dragon Aspects' own power was also severely weakened. The dragonflights are truly at their weakest right now."
+"Queen Alexstrasza just helped Queen Ysera drive back the Nightmare's corruption in the Emerald Dream. And don't forget — she did that on the heels of barely recovering from the devastating wound she suffered in the Battle of Grim Batol. The Dragon Soul's Aspect power shattered Deathwing's body, but the Dragon Aspects' own power was also severely weakened. The dragonflights are truly at their weakest right now."
 
 "Vaelastrasz and Rheastrasza are monitoring Nefarian's movements around Blackrock Spire and the Badlands. Other red dragons are helping the green dragons watch the remaining Atal'ai priests near the Temple of Atal'Hakkar, making sure they don't sneak back in to perform dark rituals before Queen Ysera can take control of the temple. So for now, I can't send too many mature dragons into unknown conditions in Northrend."
 
@@ -44,7 +44,7 @@ In the game, Archmage Rhonin would later replace Antonidas as the leader of Dala
 
 "I did hear about these followers of the Holy Light from another world." Korialstrasz thought for a moment. "Eredar... I might need to quickly shake off the impressions Dalaran's library has built of them over the centuries. In any case, I didn't know they planned to settle near the Black Morass. That's good news, Jace. I'll send one of my offspring to observe them."
 
-"As for the situation in Northrend, don't worry too much." He continued. "Now that the queen is awake, I don't need to stay and guard her at Grim Batol. I'll head to Northrend myself soon to help the Kirin Tor investigate."
+"As for the situation in Northrend, don't worry too much," he continued. "Now that the queen is awake, I don't need to stay and guard her at Grim Batol. I'll head to Northrend myself soon to help the Kirin Tor investigate."
 
 "I know you're a Lordaeron man, Jace. You have many acquaintances, even family, in the north. You're worried that Stratholme — which borders the North Sea — and the entire Lordamere Lake region might be affected by the anomalies in Northrend. But it's not just us and the Kirin Tor... Now that the orc war is over and the expedition has returned from the other side of the Dark Portal, the mortal forces in the entire north will be stronger than ever. Neither the Silver Hand nor Dalaran will allow that region to be threatened by the so-called 'king of the dead' those nerubians mentioned."
 

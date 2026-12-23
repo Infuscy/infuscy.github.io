@@ -34,7 +34,7 @@ Morophil put on an enlightened expression. "Ah, just like the Burning Legion tre
 
 He glanced over at Morophil's rod. "How's your end doing?"
 
-"I'm guessing the Stonewatch River's fish don't care for demons either," Morophil said with a grievance.
+"I'm guessing the Stonewatch River's fish don't care for demons either," Morophil said, aggrieved.
 
 "So you're no better off. Looks like spicy sunfish soup is off the table for tonight." Jace sighed as he finished. "I went to the trouble of getting the recipe straight from the Stonewatch cook. If Vereesa were here, a couple of spells and all these fish would come running on their own."
 

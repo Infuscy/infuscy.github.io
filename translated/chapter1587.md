@@ -28,7 +28,7 @@ Jace looked ahead to his left and spotted a group of Dark Iron dwarves gathered 
 
 "For some reason, I'm not surprised at all," Jace said.
 
-"But I'm the one carrying the Sulfuron Hammer." Grede said. "That bastard's taking credit for my work, isn't he?"
+"But I'm the one carrying the Sulfuron Hammer," Grede said. "That bastard's taking credit for my work, isn't he?"
 
 "Then you be the True Firelord," Jace said.
 
@@ -54,9 +54,9 @@ Dagran Thaurissan looked at the people jumping down from the dragon. He seemed t
 
 Jace nodded. The horn-helmeted dwarf walked over. "You're Jace Sesso. I'm Muradin Bronzebeard. I believe this is our first meeting. You're as tall as the stories say."
 
-"Lord Muradin Bronzebeard." Jace responded respectfully. He wanted to say it wasn't technically their first meeting.
+"Lord Muradin Bronzebeard," Jace responded respectfully. He wanted to say it wasn't technically their first meeting.
 
-"Lady Vereesa." Muradin said. "An honor to meet you."
+"Lady Vereesa," Muradin said. "An honor to meet you."
 
 "The honor is mine, Lord Muradin." Vereesa gave a slight nod.
 
@@ -76,11 +76,11 @@ Jace nodded. The horn-helmeted dwarf walked over. "You're Jace Sesso. I'm Muradi
 
 "What about the other two runes?" Grede asked.
 
-"Both on the other side of Molten Core." Muradin answered. "Kurdran Wildhammer and your kinsmen are trying to attack there, dealing with the flamewakers and their caves. We have the advantage in numbers here, and only one molten giant guards the rune on our side. Over there, they have a flamewaker lord and countless core hounds, plus a core hound king. So we can't wait for them to gain the upper hand."
+"Both on the other side of Molten Core," Muradin answered. "Kurdran Wildhammer and your kinsmen are trying to attack there, dealing with the flamewakers and their caves. We have the advantage in numbers here, and only one molten giant guards the rune on our side. Over there, they have a flamewaker lord and countless core hounds, plus a core hound king. So we can't wait for them to gain the upper hand."
 
 "Maybe we should join forces, focus on one point, instead of splitting up like this," Vereesa said. "We could fly over and inform the other side."
 
-"No time, Lady Windrunner." Thaurissan said. "There's no time."
+"No time, Lady Windrunner," Thaurissan said. "There's no time."
 
 "He's right." Muradin Bronzebeard shook his head. "By the time the Wildhammers get over here, even if we take the Incinerator and his legion more easily... don't forget, gryphons can't fly in here. And the Fire Protection Potions won't last for the trip back. The heat in here is too much."
 

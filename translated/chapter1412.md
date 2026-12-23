@@ -98,13 +98,13 @@ Khadgar sighed softly. "Killing Medivh was necessary to stop Sargeras's madness 
 
 "I understand." Jace nodded.
 
-"There will be something in it for you." Khadgar said. "Once you help me get back into the library, you can read any book there you like. I don't think you'd question the quality of Medivh and Sargeras's research into shadow and void, would you?"
+"There will be something in it for you," Khadgar said. "Once you help me get back into the library, you can read any book there you like. I don't think you'd question the quality of Medivh and Sargeras's research into shadow and void, would you?"
 
 Jace had to admit, that was tempting. The Great Library of Karazhan itself...
 
 "Unfortunately, the Book of Fel Names has been torn apart," Jace said. "My mana pool has dropped considerably, and my ability to manipulate shadow may have declined with it."
 
-"The last person who went into Karazhan with me was Anduin Lothar." Khadgar said quietly. "Trust me, he didn't have even the slightest connection to shadow, but we went in alive, defeated Medivh himself, and came back alive."
+"The last person who went into Karazhan with me was Anduin Lothar," Khadgar said quietly. "Trust me, he didn't have even the slightest connection to shadow, but we went in alive, defeated Medivh himself, and came back alive."
 
 "But Lord Lothar was a warrior blessed by the Holy Light," Jace said.
 
@@ -112,4 +112,4 @@ Jace had to admit, that was tempting. The Great Library of Karazhan itself...
 
 "But you don't have to decide right now. I know you still have a lot to deal with, and I'm not ready yet either. It's just that ever since I came out of Karazhan, this idea has been nagging at me, and I wanted to tell you about it while we're both still at Lake Everstill and can meet easily."
 
-"Alright. I'll think about it." Jace said.
+"Alright. I'll think about it," Jace said.

@@ -2,7 +2,7 @@
 
 One moon had already hidden itself behind the Redridge peaks, and the second moon was about to set. In another two or three hours, dawn would break.
 
-He remembered last night, when he'd lain on the wall and looked down — the sun hadn't even set yet.
+He remembered arriving the evening before — the sun hadn't even set yet.
 
 How long had he been sitting here? Had the whole night really passed that quickly?
 
@@ -94,7 +94,7 @@ Everyone turned their heads. Colonel Tordman asked, puzzled, "Why? You'll be com
 
 Right about now, the prospect of a few gold coins didn't hold much appeal for Jace at all.
 
-"Honestly, the scroll — I took it without permission. I'd heard the road was dangerous, that's why." Jace said. "If the king finds out about the signal flare and tells my boss, and he learns I can't do any magic and I'm just a delivery assistant, I'll definitely be punished."
+"Honestly, the scroll — I took it without permission. I'd heard the road was dangerous, that's why," Jace said. "If the king finds out about the signal flare and tells my boss, and he learns I can't do any magic and I'm just a delivery assistant, I'll definitely be punished."
 
 "I see." Colonel Tordman scratched his bristly hair. "That is a bit of a problem."
 

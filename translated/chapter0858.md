@@ -42,7 +42,7 @@ If these Dark Riders had really been drawn here by Dar'Khan, he would never let 
 
 If Ulthalesh fell into Dar'Khan's hands, everything would be thrown into chaos.
 
-Jace looked at Vereesa's furrowed brow. He knew that letting this traitor take Ulthalesh back was absolutely unacceptable. "You're right, Grede. Then we leave right now. They're riding horses heading south — certainly not as fast as we can fly." He said. Everyone nodded and began packing, when Jace caught sight of Mosa. There was still a trace of weakness in her eyes.
+Jace looked at Vereesa's furrowed brow. He knew that letting this traitor take Ulthalesh back was absolutely unacceptable. "You're right, Grede. Then we leave right now. They're riding horses heading south — certainly not as fast as we can fly," he said. Everyone nodded and began packing, when Jace caught sight of Mosa. There was still a trace of weakness in her eyes.
 
 "Mosa, you stay here."
 
@@ -52,7 +52,7 @@ Jace looked at Vereesa's furrowed brow. He knew that letting this traitor take U
 
 Grede looked at the tauren, then at Jace, and sighed. "Jace is right, Mosa. Stay here. It's not that we don't want to bring you — but what you need most right now is rest."
 
-"You think I'll get hurt. You think I'll hold you back." Mosa said firmly. "I've learned many nature magics and the power of nature from the Cenarius's son. I'm much stronger than I was a year ago!"
+"You think I'll get hurt. You think I'll hold you back," Mosa said firmly. "I've learned many nature magics and the power of nature from Cenarius's son. I'm much stronger than I was a year ago!"
 
 She took a step forward. Although the step was heavy and powerful, making everyone and all the furniture and decorations in the room shake with the motion, she quickly steadied herself on the table by the window, breathing heavily.
 
@@ -76,7 +76,7 @@ Vereesa nimbly leaped onto her tail, stepped all the way up to her back along th
 
 "You're not the only one who likes it," Jace raised an eyebrow. "Who else?" the green dragon asked blankly.
 
-"Don't listen to his crap, Sola," Grede came over and clumsily climbed up the green dragon's hind leg. "If only Mosa weren't here... Honestly, the reason you wanted Mosa to stay behind wasn't for her sake at all — you just wanted to flirt with Vereesa and make the rest of us miserable."
+"Don't listen to his crap, Sola," Grede came over and clumsily climbed up the green dragon's hind leg. "If only Mosa were here... Honestly, the reason you wanted Mosa to stay behind wasn't for her sake at all — you just wanted to flirt with Vereesa and make the rest of us miserable."
 
 "What about me flirting with my master... why doesn't that make you miserable, dwarf?" Morophil appeared on the green dragon's back, asking.
 
@@ -128,7 +128,7 @@ Perhaps it was precisely because evil had always been thick here that no one was
 
 Just then, a sudden, violent roar erupted from a cliff face they had just passed. Even Somaelir's flight rhythm was thrown off. She flapped her wings a few times to steady herself. Jace looked back in that direction.
 
-A sheet of ice cliff actually shook. A massive chunk of ice detached from the rock face and raised into the empty air like an arm... "A giant..." Jace said in a daze.
+A sheet of ice cliff actually shook. A massive chunk of ice detached from the rock face and rose into the empty air like an arm... "A giant..." Jace said in a daze.
 
 "Frostmaul giant," Somaelir said. "I need to fly as high as possible... Everyone, hold on tight."
 

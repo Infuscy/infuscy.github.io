@@ -8,7 +8,7 @@ Jace checked his belt and noticed that Angelista's Sash also seemed to have burn
 
 Sola approached. Jace straightened his robe and smiled. "What is it?"
 
-"I'm sorry, Jace." Sola said. "I shouldn't have doubted you. I just... couldn't relax."
+"I'm sorry, Jace," Sola said. "I shouldn't have doubted you. I just... couldn't relax."
 
 "It's the Scepter of Sargeras," Jace said. "You can't be too worried about something like that. Nothing to apologize for, Sola."
 
@@ -56,7 +56,7 @@ Jace nodded. When they'd gone, the figure walked toward him.
 
 Sabellian raised an eyebrow. "You actually mean that. But Danath Trollbane is still at Honor Hold, and Vargoth could be anywhere. I sometimes find it hard to imagine how you manage to assemble all your companions across Draenor."
 
-"That's why we allied with you." Jace said.
+"That's why we allied with you," Jace said.
 
 "You think we're goblin zeppelins?" the black dragon said coldly.
 
@@ -70,7 +70,7 @@ Sabellian narrowed his eyes, pausing for a moment. "I came to express goodwill, 
 
 "You're willing?" Jace asked, surprised.
 
-"Yes." Sabellian said. "You destroyed Dragonmaw Fortress, executed Zuluhed and Mor'ghor — two faithful hounds of the demons — and saved countless dragon eggs from the orcs' and demons' abuse and torture. I'm grateful from the bottom of my heart. Compared to that, helping transport your soldiers is nothing. Besides, the young dragons can use the exercise. Better than sending them straight into battle with demons."
+"Yes," Sabellian said. "You destroyed Dragonmaw Fortress, executed Zuluhed and Mor'ghor — two faithful hounds of the demons — and saved countless dragon eggs from the orcs' and demons' abuse and torture. I'm grateful from the bottom of my heart. Compared to that, helping transport your soldiers is nothing. Besides, the young dragons can use the exercise. Better than sending them straight into battle with demons."
 
 "Did you bring back the eggs?" Jace asked.
 

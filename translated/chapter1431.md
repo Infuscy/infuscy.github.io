@@ -16,7 +16,7 @@ Sweat had dampened her long eyebrows, occasionally sticking to her forehead and 
 
 "I guess we've both grown up," he said.
 
-"I think it's more about this stupid dress." Vereesa complained. "If I had a light shirt and something practical for shoving through these bloated, clumsy people, instead of this ridiculous blue gown, everything would be much more fun."
+"I think it's more about this stupid dress," Vereesa complained. "If I had a light shirt and something practical for shoving through these bloated, clumsy people, instead of this ridiculous blue gown, everything would be much more fun."
 
 The nobles nearby glanced over at "bloated and clumsy." Vereesa stared them down without hesitation.
 
@@ -36,21 +36,21 @@ Jace couldn't help but laugh. He looked at the steps ahead. "Whatever. We're alm
 
 "Is that possible?" Vereesa raised an eyebrow. "I did have a dream yesterday... but I've forgotten most of it now. Did I miss a message from the green dragon queen?"
 
-"Unlikely." Jace said. "She's the Queen of Dreams. She wouldn't let you miss it that easily. Just wait."
+"Unlikely," Jace said. "She's the Queen of Dreams. She wouldn't let you miss it that easily. Just wait."
 
-"I hope Queen Ysera teaches me a few powerful spells soon." Vereesa said quietly. "I've learned how to summon roots to entangle enemies now. But it's not very useful far away from forests and wilderness. In a place like Auchindoun, it barely worked at all. When we faced Magtheridon's Legion at the end, most of my nature spells were useless. It's frustrating."
+"I hope Queen Ysera teaches me a few powerful spells soon," Vereesa said quietly. "I've learned how to summon roots to entangle enemies now. But it's not very useful far away from forests and wilderness. In a place like Auchindoun, it barely worked at all. When we faced Magtheridon's Legion at the end, most of my nature spells were useless. It's frustrating."
 
 "The green earring doesn't help either?" Jace asked.
 
-"The Dream's power is somewhat different from nature magic, I think." The elf explained. "So imagine Blackrock Mountain. I doubt it's any better than Auchindoun's wasteland."
+"The Dream's power is somewhat different from nature magic, I think," the elf explained. "So imagine Blackrock Mountain. I doubt it's any better than Auchindoun's wasteland."
 
 "Does that mean you've decided to come to Shadowforge City with us?" Jace asked. "You'd turn into a Dark Iron dwarf and go find Lokhtos Darkbargainer?"
 
-"I have to go." Vereesa said seriously. "What if they don't believe in the warhammer? That would mean you, Grede, and Sola have to face the entire Dark Iron army alongside those smiths. Yes, you have Morophil... but she lost the power from that demon registry, didn't she?"
+"I have to go," Vereesa said seriously. "What if they don't believe in the warhammer? That would mean you, Grede, and Sola have to face the entire Dark Iron army alongside those smiths. Yes, you have Morophil... but she lost the power from that demon registry, didn't she?"
 
 "With you there, never mind fighting our way out." Jace lowered his voice. "I'd be confident enough to charge into the Dark Iron Throne and take Dagran Thaurissan alive."
 
-"There you go again." Vereesa murmured.
+"There you go again," Vereesa murmured.
 
 "Needleflame is planning to come too," Jace said. "That's not nonsense."
 
@@ -60,7 +60,7 @@ Jace couldn't help but laugh. He looked at the steps ahead. "Whatever. We're alm
 
 "She hates me so much that if I *didn't* go, she'd probably be even more eager to go adventuring with Grede and Sola. Yesterday she even made a condition — she wants Morophil to teach her how to fight."
 
-"She cares very much about what you think of her, Jace... I can't tell if you're being modest or if you genuinely don't understand children's psychology." Vereesa said. "She may be a black dragon, but from what I've observed, she's not much more mature than a human or elven child her age."
+"She cares very much about what you think of her, Jace... I can't tell if you're being modest or if you genuinely don't understand children's psychology," Vereesa said. "She may be a black dragon, but from what I've observed, she's not much more mature than a human or elven child her age."
 
 The elf shot him another sidelong glance. "Ah, I forgot. You're the Sessos' only son. It's perfectly normal for you not to understand children."
 
@@ -100,7 +100,7 @@ In comparison, King Terenas, standing in the middle, looked more like the host. 
 
 Sylvanas Windrunner, as Silvermoon's representative, stood among the kings. But she kept her gaze fixed on Vereesa and Jace, as if completely uninterested in the other humans coming and going around the Cathedral.
 
-"I heard King Terenas originally wanted Prince Kael'thas to attend this event." Vereesa said quietly. "But something went wrong on Kael'thas's end, so he couldn't make it."
+"I heard King Terenas originally wanted Prince Kael'thas to attend this event," Vereesa said quietly. "But something went wrong on Kael'thas's end, so he couldn't make it."
 
 She sighed and added, "There are rumors going around Dalaran about him, Jaina Proudmoore, and the Lordaeron prince. Kael'thas was probably trying to avoid all that. But if you ask me, his absence only fuels the gossip more."
 

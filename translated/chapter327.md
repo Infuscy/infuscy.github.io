@@ -52,7 +52,7 @@ Hearing that, the troll let out a loud laugh. "Of *course* it tastes better. Luk
 
 "Why so expensive?"
 
-"You're welcome to go fetch it yourself from the Hinterlands, human." Sylia said. "I can even tell you exactly where the mushrooms are easiest to find. But I can tell you your fate in advance: your scalp will be stripped off and hung on a wooden wall in some Vilebranch hunter's dwelling as a trophy. Because if you're capable of finding that mushroom, three gold is hardly a price you'd refuse..."
+"You're welcome to go fetch it yourself from the Hinterlands, human," Sylia said. "I can even tell you exactly where the mushrooms are easiest to find. But I can tell you your fate in advance: your scalp will be stripped off and hung on a wooden wall in some Vilebranch hunter's dwelling as a trophy. Because if you're capable of finding that mushroom, three gold is hardly a price you'd refuse..."
 
 Considering that Mithershield would probably want to run experiments with this formula, Jace couldn't exactly buy just one. Two or three caps, and the price would be absurd.
 
@@ -82,7 +82,7 @@ Two gold. The troll was offering a fair deal, especially considering the time an
 
 "Tell me about it, then," Jace said.
 
-"I had something stolen from me by a jungle troll." Sylia said. "It might not be worth much money, but it means a great deal to me. A mask."
+"I had something stolen from me by a jungle troll," Sylia said. "It might not be worth much money, but it means a great deal to me. A mask."
 
 "We used to be friends, that troll and I. But not anymore. She's a hunter, living in a cave by the sea outside Booty Bay. She's counting on the fact that I can't go out there after her... and I'm not a warrior built for close combat."
 
@@ -102,8 +102,8 @@ She grew angrier as she spoke, until the last words came out as a gnashing, bitt
 
 "Tell me about the mask, then."
 
-"The mask is blue-green, eyes shut tight, with a long nose — like a male troll's face." Sylia said. "If you find it, you'll recognize it at once."
+"The mask is blue-green, eyes shut tight, with a long nose — like a male troll's face," Sylia said. "If you find it, you'll recognize it at once."
 
 "Blue-green, closed eyes, long nose. Got it." Jace nodded.
 
-"If she won't hand it over, or you can't find the mask anywhere — kill her." Sylia said. "Bring her head back. I'll make her confess everything."
+"If she won't hand it over, or you can't find the mask anywhere — kill her," Sylia said. "Bring her head back. I'll make her confess everything."

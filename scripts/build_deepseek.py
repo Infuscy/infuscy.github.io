@@ -2,8 +2,8 @@
 """Build the web edition of HOW DEEPSEEK WORKS for infuscy.github.io.
 
 Source: the book's repository (C:/GIT/DeepSeekBook, private on GitHub), copied into
-deepseek/ on 22 December 2026, as af0e8b8 plus the style rework of chapters 7–20, which
-wasn't committed yet:
+deepseek/ on 23 December 2026, as 1c3b859 plus the corrections of 23 December, which
+weren't committed yet:
 
     chapters/[0-9][0-9]-*.md, appendices/[A-F]-*.md, outline.md, sources/catalogue.md
     sources/references.bib           served as it is
@@ -88,7 +88,7 @@ SHORT = "How DeepSeek Works"
 SUBTITLE = "A blueprint of DeepSeek-V4.1-Flash-1214"
 AUTHOR = "Buse Florin-Emilian"
 PUBLISHED = datetime.date(2026, 12, 20)  # first on the site: feed.xml keeps this date
-EDITION = datetime.date(2026, 12, 22)    # of the book's text, shown on the cover
+EDITION = datetime.date(2026, 12, 23)    # of the book's text, shown on the cover
 WORDS_PER_MINUTE = 230
 
 # The parts are the book's own (its Figure 1.3). The glosses and the accents come from the
@@ -160,7 +160,7 @@ TRANSPARENCY_COVER = (TRANSPARENCY + " A transparency statement under Article 50
                       "Regulation (EU) 2024/1689 (the AI Act).")
 EDITION_NOTE = (
     "Independent and unaffiliated with DeepSeek. A complete first draft, corrected on "
-    "22 December 2026, and not a peer-reviewed publication. The outside pages it cites were "
+    "22 and 23 December 2026, and not a peer-reviewed publication. The outside pages it cites were "
     "read between 14 and 22 December 2026."
 )
 

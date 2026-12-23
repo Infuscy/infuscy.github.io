@@ -84,7 +84,7 @@ He was so focused that he didn't notice an orc warlock approaching until the war
 
 Jace cursed silently. They'd killed Murmur, and now the most capable ones had nothing better to do than cause trouble.
 
-The orc warlock continued, "Not just from Wildhammer Stronghold to here — there are even some coming from the direction of the Dark Portal. A very large number — maybe hundreds or even thousands! Even if it's some kind of illusion, it's worth being cautious about."
+The orc warlock continued, "And the omens don't only show troops between Wildhammer Stronghold and here — some are even coming from the direction of the Dark Portal. A very large number — maybe hundreds or even thousands! Even if it's some kind of illusion, it's worth being cautious about."
 
 "What does Naihogar say?" Jace asked. "Hasn't he been in charge of reconnaissance in the area?"
 

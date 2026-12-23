@@ -8,7 +8,7 @@ He hadn't been adding firewood for too long before Morophil finally emerged from
 
 She was carrying a wild rabbit about the size of a small fox, looking dejected as she came over to Jace. "Eat."
 
-"I thought you were gone this long you'd come back with a whole cow," Jace said.
+"I thought, gone this long, you'd come back with a whole cow," Jace said.
 
 "So you're not satisfied?" the succubus asked, sitting down beside Jace.
 
@@ -52,7 +52,7 @@ He looked in the direction the mountaineer was pointing. The pitch-black mountai
 
 "Who are you?" The man walked a few steps this way, axe in hand. "What are you looking for him for?"
 
-Jace raised the hand wearing his ring. "I'm a mage from the Wizard's Sanctum. I heard he found a dragon scale and came here looking for a Wizard's Sanctum mage to help take a look. I mean no harm."
+Jace raised the hand wearing his ring. "I'm a mage from the Wizard's Sanctum. I heard he found a dragon scale and wanted a Wizard's Sanctum mage to take a look. I mean no harm."
 
 "A mage?" The man kept walking closer. He rolled a thin blade of grass in his mouth, squinted at Jace's ring, and said, "Does look like a mage's ring. All right — he did pick up a pretty big scale. Bigger than the scales on a murloc's forehead, and reddish-brown, shaped like a blade. He said it was a dragon's scale — is that what the northerners call a red dragon? Would it sell for a lot of money?"
 

@@ -12,7 +12,7 @@ At this, Jace caught sight of a golden-haired elven ranger among the Farstrider 
 
 From this distance, pinpointing her position was no easy feat.
 
-"Thank you very much." Antonidas continued. "Therefore, this hearing will not touch upon the use of dark magic or demon summoning. The focus will be strictly on the legacy of the Guardians of Tirisfal — specifically, Ulthalesh, better known as the magical artifact, the Deadwind Harvester. I believe this is something Your Majesties and Lords were already informed of before coming to Dalaran."
+"Thank you very much," Antonidas continued. "Therefore, this hearing will not touch upon the use of dark magic or demon summoning. The focus will be strictly on the legacy of the Guardians of Tirisfal — specifically, Ulthalesh, better known as the magical artifact, the Deadwind Harvester. I believe this is something Your Majesties and Lords were already informed of before coming to Dalaran."
 
 "Ulthalesh, the Deadwind Harvester. Even for many seasoned demonologists, it is a magical artifact that exists only in ancient texts and the folklore of the southern lands. But no one can deny that its very existence once forced the founders and early settlers of the Kingdom of Stormwind to abandon any attempt to enter the forests and deep valleys of southern Elwynn. The ancient and powerful Gurubashi troll empire also suffered heavy losses from it."
 
@@ -62,7 +62,7 @@ Jace noticed that Varian was already starting to glance down at his chest. This 
 
 "Why didn't you report this to the Kirin Tor?" Drenden asked.
 
-"Because I was still a 'dead man' at the time." Jace said. "And because I didn't trust the Kirin Tor back then."
+"Because I was still a 'dead man' at the time," Jace said. "And because I didn't trust the Kirin Tor back then."
 
 "You sent me to Grim Batol, where I ultimately had to face Deathwing head-on. And what did I get in return?" He pulled a silver ring off his finger. "A pretty silver ring. The Ring of Kirin Tor Trust."
 

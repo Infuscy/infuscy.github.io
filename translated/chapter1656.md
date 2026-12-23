@@ -12,7 +12,7 @@ Occasional strange roars came from the upper Spire. Those were not orcs or ogres
 
 "How do I use this thing to open the door?" Grede asked Vaelastrasz beside him. "Is there a spell, a password, a ritual?"
 
-"No need, Lord Grede Thunderfist." Vaelastrasz said. "Just bring it to the door."
+"No need, Lord Grede Thunderfist," Vaelastrasz said. "Just bring it to the door."
 
 Grede climbed the steps, surrounded by many dwarven guards. Vereesa raised her bow, ready to loose an arrow the moment the door opened. Jace gripped his staff. He knew Grede was nowhere near the condition he had been in before entering Molten Core. If a group of elite dragonkin warriors burst out the moment the door opened, the dwarf could easily be hurt.
 
@@ -38,9 +38,9 @@ And Needleflame was already hiding beside Sola, taking deep breaths to steady he
 
 "You're also a female dragon, Sola," Jace whispered. "From your perspective, why do you think Onyxia would turn against her brother?"
 
-"There's basically only one reason that would make a broodmother of her standing turn against blood kin, Jace." Sola murmured. "Something involving offspring."
+"There's basically only one reason that would make a broodmother of her standing turn against blood kin, Jace," Sola murmured. "Something involving offspring."
 
-"But Onyxia sent her own eggs to Blackrock Spire for Nefarian to experiment on, to create new dragon breeds. Countless whelps died, countless eggs were broken in the process." Jace said quietly. "She didn't betray him over that. She kept cooperating. I don't think..."
+"But Onyxia sent her own eggs to Blackrock Spire for Nefarian to experiment on, to create new dragon breeds. Countless whelps died, countless eggs were broken in the process," Jace said quietly. "She didn't betray him over that. She kept cooperating. I don't think..."
 
 Sola was silent for a moment, then shook her head. "I don't know."
 
@@ -64,7 +64,7 @@ A faint "clacking" sound came from behind the door, like some monster or demon s
 
 "If it comes to it, we could use that tablet," Jace said quietly. "The chromatic dragon blood tablet Master Krasus replicated. It could break Onyxia's magic, so it should break this seal too."
 
-"Better save it for when we actually face Nefarian himself, Jace. Let's not expose and waste our secret weapon too early." Khadgar whispered. "And the Kirin Tor is no stranger to breaking black dragon seals. Master Krasus gained plenty of valuable experience during his two years dealing with Lord Daval Prestor."
+"Better save it for when we actually face Nefarian himself, Jace. Let's not expose and waste our secret weapon too early," Khadgar whispered. "And the Kirin Tor is no stranger to breaking black dragon seals. Master Krasus gained plenty of valuable experience during his two years dealing with Lord Daval Prestor."
 
 "I... I've seen my father use a similar seal with the Scepter of Sargeras. To protect us and the eggs from demons."
 
@@ -80,7 +80,7 @@ Needleflame continued. "After Father was tricked into imprisonment, Lord Gorlori
 
 "That's not the point, Vaelan." Khadgar stared at Needleflame. "How did he...?"
 
-"He told us how to break the seal." Needleflame said. "He said he couldn't do it himself. Only father and the clutch of whelps born at the same time as us could."
+"He told us how to break the seal," Needleflame said. "He said he couldn't do it himself. Only father and the clutch of whelps born at the same time as us could."
 
 Khadgar immediately raised his hand and shouted at the dwarves crowding the stairs. "Move! Move! Let the little one try!"
 

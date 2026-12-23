@@ -78,7 +78,7 @@ And of course, several shriveled skulls with their craniums and eyeballs removed
 
 At a glance, these things looked less like alchemical or voodoo materials and more like some kind of exhibition.
 
-Sylia carefully placed the mask into a box, then walked into an inner room. Jace, stifling, pulled off his cloak and leaned against the wall far from those things, sitting down in a rattan-woven lounge chair beside him with a deep sigh.
+Sylia carefully placed the mask into a box, then walked into an inner room. Jace, sweltering, pulled off his cloak and leaned against the wall far from those things, sitting down in a rattan-woven lounge chair beside him with a deep sigh.
 
 He rolled up his pant leg and glanced at where that bug had bitten him — the swelling had mostly gone down.
 
@@ -94,7 +94,7 @@ Jace took the mushroom and pulled a gold coin from his elven cloth pouch to hand
 
 Sylia stared at the box holding the mask. "It's been destroyed. Its magic is gone. So now it's a piece of junk — meaningless beyond a little sentiment, human."
 
-"Sorry. Just curious." Jace said. "I have some other things I wanted to ask about. About mojo."
+"Sorry. Just curious," Jace said. "I have some other things I wanted to ask about. About mojo."
 
 "Hmph. Mojo." The troll nodded. "Every knowledge-hungry guest who meets a troll they can actually have a conversation with — the first thing they all want to ask about is mojo."
 

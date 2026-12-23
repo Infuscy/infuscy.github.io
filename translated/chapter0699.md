@@ -24,7 +24,7 @@ Amy said, "I've heard his name. If I'm not mistaken, he's a high magister. Are y
 
 "A vial of Sunwell water?!" Amy said in surprise. "I thought you meant to have me rely on the energy inside your body…"
 
-Vereesa shook her head. "I may have grown up in Quel'Thalas, but as a Farstrider, the Sunwell's aura within me can't hold a candle to a magister's. If I walked into that library full of Quel'dorei with only my own aura to track by, it would be harder by I don't know how many times. Dar'Khan is no ordinary magister — he holds a high enough station to have had access to the Sunwell Plateau. The energy signature he carries is more distinctive as well. Right now I'll head back to the embassy district and ask around. You two wait for me at the entrance to the Great Library."
+Vereesa shook her head. "I may have grown up in Quel'Thalas, but as a Farstrider, the Sunwell's aura within me can't hold a candle to a magister's. If I walked into that library full of Quel'dorei with only my own aura to track by, it would be I don't know how many times harder. Dar'Khan is no ordinary magister — he holds a high enough station to have had access to the Sunwell Plateau. The energy signature he carries is more distinctive as well. Right now I'll head back to the embassy district and ask around. You two wait for me at the entrance to the Great Library."
 
 "You're sure you can borrow one that easily?" Jace asked.
 

@@ -44,7 +44,7 @@ There were even several collapses en route, forcing them to squeeze through narr
 
 "Shh!"
 
-Vereesa signaled for everyone quiet. She glanced at Mosa, then took the lead, moving up to the source of the light and peering out before pulling back.
+Vereesa signaled for everyone to be quiet. She glanced at Mosa, then took the lead, moving up to the source of the light and peering out before pulling back.
 
 "A natural cave," she whispered. "Or a canyon. That light… I think it's sunlight filtering in."
 

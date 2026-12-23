@@ -22,7 +22,7 @@ Now, after so much had happened and so much time had passed, he seemed to care l
 
 After all, when making important decisions, he had never had the luxury of that much time and mental space to consider so many angles.
 
-When crisis arrived, there were only two choices. Do it, or don't. Can't do it, and you can't. No time to fret over this or that.
+When crisis arrived, there were only two choices. Do it, or don't. If you can't, you can't. No time to fret over this or that.
 
 But had he reached the point where he could afford not to care?
 

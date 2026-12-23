@@ -38,7 +38,7 @@ Katrana looked at the few people beside her. "I was hoping we could have a place
 
 Katrana nodded and said to the soldiers behind her, "I appreciate you waiting here, gentlemen of Stonewatch. I assure you I won't take up too much time."
 
-"Glad to be of service, my lady." The soldiers hurriedly responded.
+"Glad to be of service, my lady," the soldiers hurriedly responded.
 
 Jace watched Prestor's back, then glanced at the maid and the two soldiers. Taking advantage of the moment when no one's attention was on him, he casually glanced at his Mirrorstone Staff.
 
@@ -100,7 +100,7 @@ In Varian's letter, he further hinted that if they could successfully help Katra
 
 Even if they couldn't find a living person, once Katrana inherited everything from her father, she would still be a force to be reckoned with in the north in the future.
 
-Jace, for his part, wasn't interested in whether Alterac could be restored, whether a traitor's descendant would become king, or whether Prestor would become king — and Varian clearly understood this too.
+Jace, for his part, wasn't interested in whether Alterac could be restored, whether a traitor's descendant or a Prestor would become king — and Varian clearly understood this too.
 
 So at the end, he'd added an extra line at the bottom of the letter, meaning that Jace himself would certainly benefit as well.
 

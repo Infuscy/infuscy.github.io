@@ -60,7 +60,7 @@ Jace had heard this word several times during the Sun King's address. Passing th
 
 Grede punched Jace's arm. "He's always like this — picks up a few bizarre Orcish phrases and shows off to me every day, as if he's terrified I won't notice. And then he goes and slays the most fearsome evil dragon in the world as though nothing happened…"
 
-Jace said, "That's only natural. The orcish I learned myself. The evil dragon had you two meddling — how's anyone supposed to show off with that?"
+Jace said, "That's only natural. The Orcish I learned myself. The evil dragon had you two meddling — how's anyone supposed to show off with that?"
 
 "Hmph, I knew it," Grede said, leaning toward Vereesa. "This bastard is going to ditch us again and take a job on the sly sooner or later…" Vereesa glanced over and nodded in full agreement.
 

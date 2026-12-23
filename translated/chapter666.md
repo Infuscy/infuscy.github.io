@@ -8,7 +8,7 @@ Sure enough, before long they heard the shouts of gryphon riders behind them. Gr
 
 Although he felt somewhat sick about it, it was hard to blame those gryphon riders — after all, the Orc Wars had only been over for a few years, and Khaz Modan had been one of the regions hit hardest by the Horde's frontal assault. It wasn't until the flight smoothed out that Grede remembered even he himself, not long ago, had been gnashing his teeth at the sight of red dragons.
 
-So when they were still about a mile or two from Thelsamar, the young dragon quietly descended into a stand of pine trees. He couldn't get any closer — any nearer and he'd easily be spotted by the mountaineers around Thelsamar, and then getting away wouldn't be so easy.
+So when they were still about a mile or two from Thelsamar, the young dragon quietly descended into a stand of pine trees. It couldn't get any closer — any nearer and it'd easily be spotted by the mountaineers around Thelsamar, and then getting away wouldn't be so easy.
 
 After seeing off the young dragon, the few of them stood in the pine grove, looking back at the cooking smoke near the distant lakeshore.
 
@@ -62,7 +62,7 @@ Jace said, "A lot of Dragonmaw orcs escaped from Grim Batol. There may be some s
 
 "Uh," Jace said. "I don't know, probably made it up on the spot."
 
-"Vereesa," Grede said softly. "You really dared to take a guy who opens his mouth and talks nonsense and shows absolutely no sign that he's talking nonsense?"
+"Vereesa," Grede said softly. "You really dare to take up with a guy who talks nonsense the moment he opens his mouth, without the slightest sign that it's nonsense?"
 
 Vereesa said, "As long as he doesn't lie to me, I don't care who else he lies to."
 

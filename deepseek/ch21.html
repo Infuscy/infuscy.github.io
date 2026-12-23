@@ -326,7 +326,7 @@ best batch size    = 0.2920 × C^0.3271                in tokens
 <li><strong>Judge</strong> the base model with tests written as text to continue, and by bits per byte on texts it can't have seen.</li>
 </ol>
 <h3 id="formulas">Formulas</h3>
-<pre><code class="language-text">step(T)  = T / 100.6 × 10⁶                      T is the number of tokens read
+<pre><code class="language-text">step(T)  = T / (100.6 × 10⁶)                    T is the number of tokens read
 x        = (T − 28 × 10¹²) / (12 × 10¹²)        how far the decay has come, 0 to 1
 rate(T)  = 2.6 × 10⁻⁵ + 2.34 × 10⁻⁴ × (1 + cos(π·x)) / 2
 sequences per step = 100.6 × 10⁶ / length       1,535 of 65,536, or 96 of 1,048,576
@@ -399,7 +399,7 @@ extra time = 0.2 × s                            if Anticipatory Routing is on f
 </ol>
 <p>Try it before reading on.</p>
 <ol>
-<li>45 × 10¹² ÷ 100.6 × 10⁶ ≈ 447,316 steps.</li>
+<li>45 × 10¹² ÷ (100.6 × 10⁶) ≈ 447,316 steps.</li>
 <li>6 × 16 × 10⁹ × 45 × 10¹² = 4.32 × 10²⁴ operations. Epoch AI gives 4.3 × 10²⁴. One step takes 9.7 × 10¹⁸.</li>
 <li>x = 0.25 and cos(π ÷ 4) = 0.707, so the rate is 2.6 × 10⁻⁵ + 2.34 × 10⁻⁴ × 1.707 ÷ 2 ≈ 2.26 × 10⁻⁴. After a quarter of the decay, 87% of the peak rate is left.</li>
 </ol>

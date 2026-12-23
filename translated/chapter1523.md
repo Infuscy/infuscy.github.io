@@ -56,7 +56,7 @@ Needleflame also choked out a mouthful of beer with a "pfft," muttering, "When y
 
 Grede's barely contained laughter disappeared completely. He blew out his beard. "Too short? Little thing, do you think I haven't drawn her magic bow before?!"
 
-"Short short short, it's short!" The black dragon shouted with her eyes squeezed shut.
+"Short short short, it's short!" the black dragon shouted with her eyes squeezed shut.
 
 "Black black black, blacker than a Dark Iron!"
 
@@ -76,9 +76,9 @@ The dwarf and the black dragon went back and forth, while Vereesa, who should ha
 
 "Jace." Sola leaned closer. "Do we still need to disguise ourselves as orcs and enter from the front of Blackrock Mountain?"
 
-"Not this time." Jace said quietly. "SI:7 will send someone to lead us through a passage into Shadowforge City, bypassing the orc blockade and entering Blackrock Mountain from within. According to their intelligence, it's a very hidden passage for smuggling important supplies. Can't fit too many people. Sneaking in through there will definitely be easier than charging straight through the front gate past hundreds or thousands of orc soldiers."
+"Not this time," Jace said quietly. "SI:7 will send someone to lead us through a passage into Shadowforge City, bypassing the orc blockade and entering Blackrock Mountain from within. According to their intelligence, it's a very hidden passage for smuggling important supplies. Can't fit too many people. Sneaking in through there will definitely be easier than charging straight through the front gate past hundreds or thousands of orc soldiers."
 
-"That's reassuring." Sola said. "Don't let Needleflame transform back and forth while carrying the warhammer. Severe mana drain plus the burden of that thing... will mess up the transformation."
+"That's reassuring," Sola said. "Don't let Needleflame transform back and forth while carrying the warhammer. Severe mana drain plus the burden of that thing... will mess up the transformation."
 
 "Like letting my tail slip out, Sister Sola?" Needleflame turned to ask.
 
@@ -88,7 +88,7 @@ The dwarf and the black dragon went back and forth, while Vereesa, who should ha
 
 "What excuse did you use to enter Shadowforge City last time?" Grede asked.
 
-"Exchanging warlock incantations." Sola said. "But that time there were only two of us, plus a demon. This time there are too many of us, and most of us aren't warlocks and don't have demon servants. That excuse seems a bit flimsy."
+"Exchanging warlock incantations," Sola said. "But that time there were only two of us, plus a demon. This time there are too many of us, and most of us aren't warlocks and don't have demon servants. That excuse seems a bit flimsy."
 
 "We do have important goods." Jace looked at Vereesa. "Recently, an extremely rare demon robe has appeared in the human kingdoms. And its mysterious creator is looking for a discerning buyer."
 

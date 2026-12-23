@@ -26,7 +26,7 @@ Grede immediately glared. "Look, look — look at that, Jace Sesso. Damn it. The
 
 Grede nodded as if a light had gone on. "That makes sense."
 
-"Besides," Jace said, "liking you is better than hating you, isn't it? I feel like this tauren wants to smash me to death any second — at least she's not thinking about doing that to you. And we're only in Kalimdor for this one trip. When we go back, nobody'll know anybody. By then she'll have forgotten about you. And aren't you some kind of romance expert? Why are you acting like a lovesick teenager, all anxious and insecure."
+"Besides," Jace said, "liking you is better than hating you, isn't it? I feel like this tauren wants to smash me to death any second — at least she's not thinking about doing that to you. And we're only in Kalimdor for this one trip. When we go back, nobody'll know anybody. By then she'll have forgotten about you. And aren't you some kind of romance expert? Why are you acting like a lovesick teenager, all anxious and insecure?"
 
 "If a jungle troll or an ogre liked you, let's see how calm you'd be!" Grede pressed close and said through gritted teeth.
 

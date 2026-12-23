@@ -22,7 +22,7 @@ Erlan murmured, "Stop wasting breath on these damned beasts…"
 
 "Mak'gora," Jace said. "I challenge them to Mak'gora!"
 
-"What's Mak'gora?" Obrik asked.
+"Mak'gora?" Obrik asked.
 
 "Mak'gora," Jace said.
 
@@ -30,7 +30,7 @@ Erlan murmured, "Stop wasting breath on these damned beasts…"
 
 While Obrik was still hesitating, Jace stepped up to the warlock and said in Orcish, "I call for Mak'gora!"
 
-Hearing a human invoke the orcs' sacred duel, the orcs were visibly astonished. One orc warrior even couldn't help but laugh out loud.
+Hearing a human invoke the orcs' sacred duel, the orcs were visibly astonished. One orc warrior couldn't even help laughing out loud.
 
 Jace looked at the two worg riders. "I'm the one who killed your comrade. I demand that your ancestors judge the right and wrong of this!"
 

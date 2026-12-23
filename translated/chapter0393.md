@@ -1,6 +1,6 @@
 ## Chapter 393: The Key Factor
 
-After resting for the night in Duskwood, the next day Jace crawled out of the gloomy forest. He looked at the deep woods, then at his pocket watch — it was already around eleven in the morning.
+After resting for the night in Duskwood, the next day Jace crawled out of his bedroll in the gloomy forest. He looked at the deep woods, then at his pocket watch — it was already around eleven in the morning.
 
 He opened his cloth pack, dug out the prepared biscuits, dipped them in the honey he'd brought in a little bottle, and popped them in his mouth. He took a few deep breaths, feeling out his mana. After a night's sleep and a little sugar, his spirits had recovered quite a bit.
 
@@ -10,7 +10,7 @@ Those dancing shadow serpents had been utterly mesmerizing. Jace had even though
 
 It wasn't a hallucination — both the imp and the succubus had seen it. That was shadow power truly summoned by the incantation.
 
-He hadn't completed it, but going down this path, there was no problem.
+He hadn't completed it, but he was clearly on the right path.
 
 It was just that before he could finish casting, his energy was exhausted...
 

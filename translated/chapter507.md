@@ -4,7 +4,7 @@ That evening, Jace and Ursula scrubbed the hallway with a purification potion th
 
 "What about the broken windows?" Jace asked.
 
-"I'll find someone to fix them. Any excuse will do." Ursula said, "Not many people care about these old buildings anymore, as long as the smell of shadow and demon blood doesn't leak out and get noticed by the Wizard's Sanctum."
+"I'll find someone to fix them. Any excuse will do," Ursula said. "Not many people care about these old buildings anymore, as long as the smell of shadow and demon blood doesn't leak out and get noticed by the Wizard's Sanctum."
 
 "And this demon corpse?" Jace said. "Get Erlan?"
 

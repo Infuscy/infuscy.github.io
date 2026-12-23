@@ -106,7 +106,7 @@ As those shadows grew clearer, Jace's eyes widened more and more... There were s
 
 Though surrounded by lightning, though large areas had been scorched black by void energy, many patches of land still retained surviving vegetation. But this scene was as illusory and blurry as a mirage, and it was fleeting. As thunder, lightning, and harsh thick clouds surged back, everything vanished.
 
-"Farahlon. A great land full of wonders." Jabal said. "Nexus-Prince Haramad is planning to use its abundant arcane energy to construct a teleportation device powerful enough to break through the magical lockdown."
+"Farahlon. A great land full of wonders," Jabal said. "Nexus-Prince Haramad is planning to use its abundant arcane energy to construct a teleportation device powerful enough to break through the magical lockdown."
 
 "This is also the condition of our cooperation. As you can foresee, there will be many enemies up there — gronn, ogres. We need an army of at least several hundred to protect the construction of the device."
 

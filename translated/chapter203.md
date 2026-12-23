@@ -36,7 +36,7 @@ By now it was almost certain: this was the sound of someone sobbing with their m
 
 "Tell me, Grede," Jace said. "Could this spider be like that panther on the boat — using calls to lure us over, then hunting the two of us?"
 
-"So what if it is." Grede said. "Congratulations, it worked. And here's wishing it a pleasant trip to the Shadowlands."
+"So what if it is," Grede said. "Congratulations, it worked. And here's wishing it a pleasant trip to the Shadowlands."
 
 With that, Grede stepped down the stairs. Jace raised an eyebrow and followed him in.
 
@@ -48,7 +48,7 @@ Entering the pitch-black tunnel, a faint stench drifted over. Jace conjured a Li
 
 Jace snorted. "If I hadn't used it, you wouldn't be alive to feel guilty about it."
 
-"Exactly." Grede said. "Which is why I haven't complained! As a friend, as long as you're not causing problems yourself and not hurting anyone, I've got nothing to say. But I've been alive for sixty or seventy years now, Jace — the process of changing my thinking is going to be a lot slower than you brainless young brats."
+"Exactly," Grede said. "Which is why I haven't complained! As a friend, as long as you're not causing problems yourself and not hurting anyone, I've got nothing to say. But I've been alive for sixty or seventy years now, Jace — the process of changing my thinking is going to be a lot slower than you brainless young brats."
 
 "Watch our backs…" Jace reminded him.
 

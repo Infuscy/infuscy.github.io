@@ -8,9 +8,9 @@ After a moment, everyone fell silent. Jace stared into the depths of the hall, s
 
 Vereesa looked at the elemental lord's painting, now lit blue, and said, "Looks like some kind of chapel. So should we be looking for a treasure vault now? Doesn't the Prince of Air know where the vault is? Have him guide us."
 
-"You're the master of this temple, Windseeker. It's your turn to help." Jace said, holding up the Brass Prison in its box.
+"You're the master of this temple, Windseeker. It's your turn to help," Jace said, holding up the Bindings in their box.
 
-"I am the object of worship in this temple, not its owner or architect, Jace Sesso." Thunderaan replied.
+"I am the object of worship in this temple, not its owner or architect, Jace Sesso," Thunderaan replied.
 
 Jace sighed. "This guy knows nothing except that there's some treasure here that can resurrect him. We're on our own."
 
@@ -22,17 +22,17 @@ Jace and Grede hurried over and followed Vereesa down a set of steps. Around the
 
 "How long have those been here?" Grede looked at them. "Or are they still here?"
 
-"Hard to say." Vereesa said. "There's no wind in here, and no one else has come in... Hard to judge how fresh they are from how clear the prints are."
+"Hard to say," Vereesa said. "There's no wind in here, and no one else has come in... Hard to judge how fresh they are from how clear the prints are."
 
 Grede pointed up at where they'd fallen in. "But how did they get in? We had to smash through a ceiling to get down here."
 
-"The temple's worshippers wouldn't come in through the ceiling. There has to be a main entrance or side doors somewhere." Vereesa said. "Maybe that wind elemental lord who stopped us stirred up the sand and buried the entrance, which is why we had so much trouble getting in."
+"The temple's worshippers wouldn't come in through the ceiling. There has to be a main entrance or side doors somewhere," Vereesa said. "Maybe that wind elemental lord who stopped us stirred up the sand and buried the entrance, which is why we had so much trouble getting in."
 
-"But he also blew away a lot of sand, letting us see that strange carving Jace thought was related to the wind element." Grede said. "Didn't that Noggenfogger money-bags say lots of people coming to Gadgetzan have been asking about this temple? Looks like we're too late."
+"But he also blew away a lot of sand, letting us see that strange carving Jace thought was related to the wind element," Grede said. "Didn't that Noggenfogger money-bags say lots of people coming to Gadgetzan have been asking about this temple? Looks like we're too late."
 
-"Let's take a look inside." Jace said.
+"Let's take a look inside," Jace said.
 
-"We'd better be careful." Vereesa said.
+"We'd better be careful," Vereesa said.
 
 "Sola, you and Needleflame stay here and rest. If someone comes in from outside, give us a shout." Jace called up the stairs.
 
@@ -78,7 +78,7 @@ The room wasn't very large. Bloodstained kodo leather lay tattered on the floor.
 
 "Dead end. So there's good news and bad news." Grede spat. "Good news is, Twilight's Hammer already disabled every lethal trap in this temple for us. Bad news is..."
 
-"They already took the thing." Jace said.
+"They already took the thing," Jace said.
 
 "We came all this way for nothing? So what now? Do we find Twilight's Hammer's hideout and take it from them?" Grede asked.
 
@@ -100,4 +100,4 @@ Grede took the bullet from Vereesa and examined it. "That's not an Ironforge gun
 
 "There are a lot of gun shops in Gadgetzan. Could it be goblin make?" Jace asked.
 
-"Ask Noggenfogger." All three of them said in unison.
+"Ask Noggenfogger," all three of them said in unison.

@@ -14,7 +14,7 @@ The Silver Hand, Stromgarde, and Stormwind soldiers split up, led by Dark Iron d
 
 Jace could not rely on his game knowledge to navigate. After the damage from Molten Core's collapse, even the Dark Iron veteran dwarves with maps kept taking wrong turns.
 
-Jace and Sola stayed close to Varian Wrynn. Partly because they were both from Stormwind, and partly because this group had fewer priests and paladins and needed him to dispel the shadow fog.
+Jace and Sola stayed close to Varian Wrynn. Partly because Jace and the king were both from Stormwind, and partly because this group had fewer priests and paladins and needed him to dispel the shadow fog.
 
 "I'm not trying to make excuses for being overwhelmed by the Emerald Dream's sleeping mist, Jace..." Sola said as she walked beside him. "When I saw those so-called 'chromatic dragonkin' just now, I was shocked at first. I mean, I had seen some things about the chromatic dragon experiments in the notes of that dragonkin alchemist Nefarian had twisted with his blood magic. But seeing a finished product with my own eyes... I still find it hard to believe."
 
@@ -24,7 +24,7 @@ Jace and Sola stayed close to Varian Wrynn. Partly because they were both from S
 
 Sola's worries were justified. And Nefarian had created far more than just weak dragonkin in Blackwing Lair.
 
-A very powerful chromatic dragon experiment was imprisoned deep inside Blackwing Lair — Chromaggus. It was not a true dragon, but a deformed, two-headed draconic blood-beast. It possessed the abilities of multiple dragon flights and was far stronger than those dragonkin. At least, in the game.
+A very powerful chromatic dragon experiment was imprisoned deep inside Blackwing Lair — Chromaggus. It was not a true dragon, but a deformed, two-headed draconic blood-beast. It possessed the abilities of multiple dragonflights and was far stronger than those dragonkin. At least, in the game.
 
 If those weak dragonkin could cause this much trouble, who knew what Chromaggus could do?
 
@@ -54,11 +54,11 @@ At the center of the pit, a gray-haired, one-eyed orc paced back and forth. He t
 
 "You're Llane Wrynn's runaway son. You don't look like a king at all." Rend Blackhand switched to Common. "Now you're about to get your revenge. Do you feel favored by fate? Ready to fulfill your destined mission?"
 
-"Your death is at hand, orc. The Horde ends here." Turalyon said. "Surrender, or be erased from this world along with your followers."
+"Your death is at hand, orc. The Horde ends here," Turalyon said. "Surrender, or be erased from this world along with your followers."
 
 Rend Blackhand laughed coldly. "I demand an honorable duel."
 
-"You're in no position to make demands, orc." Alleria said. "Your last chance was at the foot of Blackrock Spire. Now you're just a pitiful cornered beast. There's no honor left."
+"You're in no position to make demands, orc," Alleria said. "Your last chance was at the foot of Blackrock Spire. Now you're just a pitiful cornered beast. There's no honor left."
 
 "Then raise your bow and put an arrow through my skull, elf. It would be easy for you. Why don't you?" The orc chieftain raised his long-handled war blade and pointed it at Varian Wrynn. "Your parents died at my father's hand. Now I'm giving you the chance to take revenge on his son. If you believe fate favors you and the Holy Light blesses you, accept my duel!"
 
@@ -78,4 +78,4 @@ The King of Stormwind jumped straight into the pit, landing steadily even in his
 
 "Fair enough, Your Majesty." Rend Blackhand gripped his war blade with both hands. "But if I win... have your men give me and all my people here a clean death. Hang our heads in your palaces and on your walls. Don't let us live in shame as prisoners and slaves."
 
-"I can do that." Varian answered calmly.
+"I can do that," Varian answered calmly.

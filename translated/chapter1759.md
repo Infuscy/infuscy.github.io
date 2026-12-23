@@ -16,7 +16,7 @@ Flying northeast from Hyjal toward the coast, the temperature dropped sharply on
 
 They decided to stop at Everlook to restock supplies for crossing the strait and the frozen coast of Northrend. The last time they'd returned, they'd been forced to land and beg tuskarr for food, and that embarrassment was still fresh in everyone's mind.
 
-Since they weren't exactly short on gold this time... at least not short enough to buy supplies from goblins... they could prepare in advance.
+Since they weren't exactly short on gold this time... at least not too short to buy supplies from goblins... they could prepare in advance.
 
 Goblin cities had post offices, and mail traveled by zeppelin. If that was too slow, you could pay extra for a gyrocopter. Safety was questionable, but as the goblins always said — high risk, high reward.
 

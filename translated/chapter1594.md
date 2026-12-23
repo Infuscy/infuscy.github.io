@@ -116,7 +116,7 @@ Suddenly, an unusual surge of fury erupted from the side.
 
 "Jace Sesso!"
 
-Needleflame's screech and Grede's incomprehensible roar pulled close, overwhelming even the thunderous crash of Sulfuras's descent. The Sulfuron Hammer, empowered by a flash of silver light, slammed heavily into the last bracer on Ragnaros's descending arm!
+Needleflame's screech and Grede's incomprehensible roar drew close, overwhelming even the thunderous crash of Sulfuras's descent. The Sulfuron Hammer, empowered by a flash of silver light, slammed heavily into the last bracer on Ragnaros's descending arm!
 
 The shattering crack nearly slammed into Jace's chest. It was broken!
 

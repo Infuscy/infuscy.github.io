@@ -38,7 +38,7 @@ A deep voice came from the doorway. A figure several meters tall stepped through
 
 "Take back the Book of Fel Names."
 
-As the eredar gave the order, a doomguard moved toward Deadeye. Jace was just about to make his move, but the eredar's magic was even faster than him. Countless star-like arcane energy gathered from all corners of the Chamber of Nullification and bore down on him violently.
+As the eredar gave the order, a doomguard moved toward Deadeye. Jace was just about to make his move, but the eredar's magic was even faster than him. Countless star-like points of arcane energy gathered from all corners of the Chamber of Nullification and bore down on him violently.
 
 All the white light struck a single point and triggered a violent explosion. Even the fel crystal in midair was blasted high into the air by the shock wave, cracking with discordant shrieks.
 

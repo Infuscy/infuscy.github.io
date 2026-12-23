@@ -10,7 +10,7 @@ Jace noticed their luggage had been placed neatly, with no sign of having been o
 
 If those two had been caught by the elves, they certainly wouldn't have been treated this kindly.
 
-His staff and Azuresong were also hanging from the side of one of the mounts, though the sentinel captain kept glancing at that sword, looking quite interested, but she never actually reached out to draw it and take a look.
+His staff and Azuresong were also hanging from the side of one of the mounts, though the sentinel captain kept glancing at that sword, looking quite interested, she never actually reached out to draw it and take a look.
 
 Rexxar never said a word. He just silently followed beside Jace, step after step. Every time his foot hit the ground, Jace felt as though there was a tremor. Judging by the look of him, this probably wasn't the first time he'd been arrested by the night elves.
 
@@ -50,7 +50,7 @@ Of course Jace wasn't surprised in the slightest. The orcs hadn't had any close 
 
 "What?" Jace asked.
 
-"Gladiators. You haven't heard of them? Fighters who make money fighting others." Rexxar said. "The Gordunni clan has been holding arenas for a long time. They did it on Draenor, and they're doing the same thing here. A bunch of fools. Quite entertaining, actually."
+"Gladiators. You haven't heard of them? Fighters who make money fighting others," Rexxar said. "The Gordunni clan has been holding arenas for a long time. They did it on Draenor, and they're doing the same thing here. A bunch of fools. Quite entertaining, actually."
 
 "Have you competed in an arena?" Jace asked.
 
@@ -118,4 +118,4 @@ Vereesa looked at Grede coldly. "I admit my skills were lacking. I have nothing 
 
 "Right now, I just hope their general recognizes Celebras's antler and lets us go," the ranger sighed. "What a mess."
 
-Jace wasn't particularly worried about the outcome, because that general was Shandris Feathermoon. Ever since ten thousand years ago, she had followed the present leader of the night elves, High Priestess Tyrande Whisperwind. There was no way she wouldn't recognize a keeper of the grove's token.
+Jace wasn't particularly worried about the outcome, because that general was Shandris Feathermoon. For ten thousand years she had followed the present leader of the night elves, High Priestess Tyrande Whisperwind. There was no way she wouldn't recognize a keeper of the grove's token.

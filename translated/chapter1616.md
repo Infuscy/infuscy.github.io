@@ -74,7 +74,7 @@ As he said that, he paused thoughtfully and muttered quietly, "And who knows, ma
 
 "Maybe right after Blackrock Spire," Jace said. "Her second sister plans to..."
 
-"Wait." Vic said quietly. "Don't tell me it's really that Marris boy?"
+"Wait," Vic said quietly. "Don't tell me it's really that Marris boy?"
 
 "You mean Nathanos?" Henny looked at him.
 
@@ -114,7 +114,7 @@ He rounded a corner into an alley, and Morophil emerged from the shadows, carryi
 
 "If one day I stop hunting demons, will you two still follow me?" Jace asked.
 
-"At the very least, I'd drain every last drop of your mana first." Morophil said. "You don't think warlocks like you are easy to find in the Twisting Nether, do you, darling? You need to have some confidence in yourself."
+"At the very least, I'd drain every last drop of your mana first," Morophil said. "You don't think warlocks like you are easy to find in the Twisting Nether, do you, darling? You need to have some confidence in yourself."
 
 "She's right, master," Sazeno said. "Besides, staying here is better than running back to the Twisting Nether. When you finally get killed and the contract gets broken — maybe I'll still be alive by then."
 
@@ -122,6 +122,6 @@ He rounded a corner into an alley, and Morophil emerged from the shadows, carryi
 
 "Hey, don't, great master." The imp laughed awkwardly. "Besides, if you're about to get killed, when would you have the time to deal with me?"
 
-"Don't worry about such small things, lesser demon." Morophil said. "I'll remember to send you off first."
+"Don't worry about such small things, lesser demon," Morophil said. "I'll remember to send you off first."
 
 "You... Hey? I... Hah!"

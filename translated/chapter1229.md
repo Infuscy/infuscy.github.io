@@ -86,9 +86,7 @@ The dark blue forest was utterly silent, even the fog seeming to have frozen. Al
 
 Alleria looked at her younger sister in surprise, her eyes flickering. She lowered her head and thought for a moment. "Yes... I remember. Both Turalyon and I heard about it, right before the catastrophe happened. But I hadn't had time to remember that name before this whole world became completely different. It was Jace Sesso..."
 
-"And if not for him, maybe Sylvanas and I would have accepted your departure like the other Quel'dorei."
-
-"Accepted reality!"
+"And if not for him, maybe Sylvanas and I would have accepted your departure like the other Quel'dorei. Accepted reality!"
 
 At this, Vereesa took a hard breath, forced the sobbing out of her voice as much as she could, then continued seriously, "And none of this is the reason I love him, Alleria. None of this is the reason I love him... You'll understand. You'll understand very soon."
 

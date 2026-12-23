@@ -26,11 +26,11 @@ After finishing the incantation, Jace closed his eyes and recited it silently, t
 
 The target of this incantation was his own minion. He glanced at Morophil off to the side. She was already looking a little restless standing there, her long tail swishing back and forth nonstop, her tongue licking her lips, the flames in her eyes flickering.
 
-"Let's try the first time," Jace murmured. "Miyoni, Zaparoni, Molokerio…"
+"Let's give it a first try," Jace murmured. "Miyoni, Zaparoni, Molokerio…"
 
 Before he'd even finished, he felt his whole body grow hot. Morophil looked down at her own chest — her skin was slowly flushing red, even showing hints of purple.
 
-Jace felt his emotions shift slightly from the surging power within him. He felt restless, eager to learn this magic as quickly as possible, and at the same time he began to lose control over doubting how effective this magic actually was — of course, he clearly recognized that this was fire elementals and shadow energy rapidly burning through his mana at the same time. Was this the process Demisette had described as "igniting one's own blood"?
+Jace felt his emotions shift slightly from the surging power within him. He felt restless, eager to learn this magic as quickly as possible, and at the same time he couldn't help doubting how effective this magic actually was — of course, he clearly recognized that this was fire elementals and shadow energy rapidly burning through his mana at the same time. Was this the process Demisette had described as "igniting one's own blood"?
 
 A smell that made the back of Jace's neck prickle spread through the air… the scent of black dragons, or to be precise, something extremely close to black dragonfire.
 
@@ -86,9 +86,9 @@ But first, let him finish the matter at hand.
 
 Jace looked down at the scroll in his hands, tossed all these random thoughts to the back of his mind, and recited the incantation once more. "Miyoni, Zaparoni, Molokerio."
 
-He roused the shadow and fire powers within himself and waved a hand toward the succubus beside him. Morophil let out a low moan, the bright flames in her eyes were instantly replaced by dark red flames, and she gritted her sharp teeth in pain, the grinding of her fangs squealing. The bristles on her arms and hooves all caught fire, and her hair instantly ignited into crimson flames!
+He roused the shadow and fire powers within himself and waved a hand toward the succubus beside him. Morophil let out a low moan, the bright flames in her eyes were instantly replaced by dark red flames, and she gritted her sharp teeth in pain, her fangs squealing as they ground together. The bristles on her arms and hooves all caught fire, and her hair instantly ignited into crimson flames!
 
-In that instant, her body even swelled in size, like a true demoness who'd walked out of a burning hell that didn't even exist in this world — Mollesphilissaritor, a name so long and grand only her lengthy true name could match the visage of such a mighty demon lord.
+In that instant, her body even swelled in size, like a true demoness who'd walked out of a burning hell that didn't even exist in this world — Mollesphilissaritor — only that long, grand true name of hers could match the visage of such a mighty demon lord.
 
 Bright red blood trickled from the corner of her mouth. She barely managed to steady herself on her hooves, which were now glowing a purplish-red, observed the taut muscles on her arms, and stroked her chest and neck, slowly closing her eyes as though savoring this state immensely.
 

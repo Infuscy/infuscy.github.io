@@ -30,7 +30,7 @@ A deeply mysterious NPC — just standing there in a black robe, with no past an
 
 But Jace wasn't the least bit surprised that he had ties to the underground warlock circle beneath Stormwind. The Altar of Storms the orcs had built wasn't far from Stormwind, as the crow flew — you just had to cross some brutal mountain terrain to reach it.
 
-Right — the Altar of Storms itself was a ritual site that gathers mana. The orcs had built the Altar of Storms on Azeroth specifically to draw in the ley-line energy here, to help Gul'dan and the other powerful orc warlocks channel their power, summon demons, or cast the kind of devastating spells that could turn the tide of a war.
+Right — the Altar of Storms itself was a ritual site that gathered mana. The orcs had built the Altar of Storms on Azeroth specifically to draw in the ley-line energy here, to help Gul'dan and the other powerful orc warlocks channel their power, summon demons, or cast the kind of devastating spells that could turn the tide of a war.
 
 Jace could probably guess why Mor'zul had wanted to leave this place. In his eyes, this little outfit probably didn't have much of a future. Staying any longer would've been a pure waste of time — there was no way to make real progress in shadow magic with a bunch of clock-watchers.
 

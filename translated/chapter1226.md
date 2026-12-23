@@ -24,7 +24,7 @@ Jace looked at the whole party trudging along ahead of him, then finally couldn'
 
 Sola curled her lips slightly and carefully sized up the cloaked, luggage-laden figures huffing and puffing their way up the stairs ahead. "If it were just the people, I think I could give it a try. But with all these bags and food on top of that, I really don't know, Jace. Even if I could get airborne, it'd be a real struggle. Sorry."
 
-"Mm." Jace said. "Let's get outside first and see how things look. Maybe traveling on foot will actually be safer."
+"Mm," Jace said. "Let's get outside first and see how things look. Maybe traveling on foot will actually be safer."
 
 The smell of dust in the air grew heavier, the fishy reek of shadow faded bit by bit, and the signs of destruction on the corridors and walls became more severe — often they'd be walking along and have to find a gap to squeeze through a collapsed section of rubble.
 
@@ -36,7 +36,7 @@ And of course Grede, a descendant of the earthen, was even stronger than them. R
 
 Ever since they'd left the Shadow Council and Auchenai's territory, there hadn't been any torches or braziers around. This light was dim and faint — definitely not the glow of shadow or arcane magic. It was sunlight. Draenor's sunlight.
 
-"We've arrived." Nitrin shielded his hands lightly against the dust and murmured, "Lak, Kar, Rukhmar..."
+"We've arrived." Nitrin raised his hands lightly against the dust and murmured, "Lak, Kar, Rukhmar..."
 
 "What language is that?" Jace asked.
 
@@ -44,7 +44,7 @@ Ever since they'd left the Shadow Council and Auchenai's territory, there hadn't
 
 Jace nodded. With Nitrin's explanation, the name Rukhmar came back to him.
 
-Long before the draenei had come to this world, the arakkoa had already built a glorious civilization in Arak. And Rukhmar was the arakkoa's sun god — and their creator.
+Long before the draenei had come to this world, the arakkoa had already built a glorious civilization in Arak. And Rukhmar was the arakkoa's sun goddess — and their creator.
 
 But that was history from before the war between orcs and draenei. With the invasion of the Burning Legion and the destruction of Draenor, all of Arak was dragged into the Twisting Nether by the boundless, terrible power of the Scepter of Sargeras. The arakkoa civilization was devastated as well, leaving only scattered arakkoa roosts clinging to survival on the remnant of Outland, and the deity they'd believed in back then was quickly forgotten.
 

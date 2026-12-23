@@ -30,7 +30,9 @@ Vereesa hesitated. "Roughly — it seems these ghosts haven't seen any demons."
 
 "The demons stole their treasures, Grede." Vereesa shook her head. "These ancient Kaldorei valued their treasures above all. They probably hate the demons more than we do — even as ghosts."
 
-Grede whispered, "Then you read it wrong. That fragment might have nothing to do with any crystal, or else…" At that moment, Sola turned her head. "They seem to know nothing about demons, everyone. Should we show them the fragment?"
+Grede whispered, "Then you read it wrong. That fragment might have nothing to do with any crystal, or else…"
+
+At that moment, Sola turned her head. "They seem to know nothing about demons, everyone. Should we show them the fragment?"
 
 The group had originally not intended to show the Zin-Malor crystal fragment to these spirits — it might cause misunderstandings — but now it seemed they had no choice if they wanted to make themselves clear.
 

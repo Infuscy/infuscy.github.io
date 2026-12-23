@@ -38,15 +38,15 @@ Then she noticed Gakres, pinned to the wall, his hands and legs trembling.
 
 "He was aiming for me — you just got caught in the crossfire. On the whole, at least he didn't seduce you. So he's not completely beyond saving, Lady Surena Caledon." Morophil smiled. "I think he's just a bit too full of himself. He needs a lesson. Want me to cut that thing off so he can think more clearly?"
 
-"No… don't." Surena said immediately.
+"No… don't," Surena said immediately.
 
-"It'll grow back," Morophil said. "He's a succubus, not Erlan Drudgemoor."
+"It'll grow back," Morophil said. "He's an incubus, not Erlan Drudgemoor."
 
 Erlan winced and instinctively covered his crotch. "Don't use me as the example."
 
 "Don't do it, Lady Morophil," Surena said. "Give me a chance. I'll control him with his true name. I've really learned my lesson this time."
 
-Morophil looked to Jace. He nodded. Only then did she pull the black blade, slick with purple succubus blood, free.
+Morophil looked to Jace. He nodded. Only then did she pull the black blade, slick with purple incubus blood, free.
 
 Gakres collapsed to the ground, his wide blank eyes staring at nothing, clutching at the pierced wound in his neck as he convulsed.
 

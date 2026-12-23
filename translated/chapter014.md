@@ -2,7 +2,7 @@
 
 The next morning, the streets were empty — only a few merchants were getting ready to set out. The workers didn't seem to be up yet.
 
-Jace asked around after several caravans, then came back to Grede with a grimace. "Bad news. These merchants are either heading to Goldshire and Stormwind or to Moonbrook. If we want to get to Raven Hill next, we'll probably have to walk it ourselves."
+Jace asked around several caravans, then came back to Grede with a grimace. "Bad news. These merchants are either heading to Goldshire and Stormwind or to Moonbrook. If we want to get to Raven Hill next, we'll probably have to walk it ourselves."
 
 "Walk? Are you out of your mind?" Grede said, displeased. "You want to swim across the Nazferiti River with your own two legs?"
 
@@ -52,7 +52,7 @@ Jace glanced up at the crates lashed to the carriage roof. "So those are all med
 
 "Some of them," the priest answered. "The rest is food, medical books, that sort of thing. If you'd like, when we stop to rest at Raven Hill I can give you a little."
 
-"Ah — thank you, really." Jace said. "But I think the people of Grand Hamlet need it more than we do."
+"Ah — thank you, really," Jace said. "But I think the people of Grand Hamlet need it more than we do."
 
 The priest smiled. "You're young and look full of drive. Would you be interested in helping out at the Cathedral of Light in Stormwind?"
 

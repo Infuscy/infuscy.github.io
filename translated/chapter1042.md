@@ -74,7 +74,7 @@ He'd put this matter aside for now. Helping Sola check out the temple came first
 
 At noon the next day, the group had agreed to meet near the gate where the Trade District opened into the Valley of Heroes. Jace arrived early and found Sola already waiting there.
 
-She sat outside the little tavern where he and Grede used to frequent, the Staff of Dominance cradled in her arms, already wrapped up early to look like a long, straight pole for carrying luggage. After all, the gem at the top of the Staff of Dominance crackled with arcs of light — far too conspicuous. Jace had spotted it at a glance even in the pyromancer's vault, let alone on the streets of Stormwind.
+She sat outside the little tavern he and Grede used to frequent, the Staff of Dominance cradled in her arms, already wrapped up early to look like a long, straight pole for carrying luggage. After all, the gem at the top of the Staff of Dominance crackled with arcs of light — far too conspicuous. Jace had spotted it at a glance even in the pyromancer's vault, let alone on the streets of Stormwind.
 
 "Afternoon, Jace," Sola said with a wave.
 

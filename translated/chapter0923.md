@@ -34,7 +34,7 @@ Until a crowd appeared from another cave entrance, making the human warlock and 
 
 In their middle was an enormously tall human. Even wearing a cloak and a hood, you could tell he had a powerfully built frame, every step he took solid and firm.
 
-In other words, he didn't look at all like a warlock studying dark magic. More like a big born brute of an Arathi barbarian.
+In other words, he didn't look at all like a warlock studying dark magic. More like a big, born brute of an Arathi barbarian.
 
 Just as Jace was doubting whether this fellow could really be the so-called Guide, quite a few people around them had already started calling out in waves.
 
@@ -48,7 +48,7 @@ Celsus followed respectfully at the Guide's side, introducing him to the summone
 
 The Guide talked with him as they walked. As they passed by Jace's side, Jace casually glanced at his Mirrorstone Staff. Within the blurry human reflections, he saw that deformed head, plus those yellowish reptilian eyes.
 
-So the Guide was indeed a shapeshifter — no question there. But strangely, Jace felt he didn't seem like a warlock with much dark power — at least not enough to match the caliber of being so worshipfully revered by this many demon summoners.
+So the Guide was indeed a shapeshifter — no question there. But strangely, Jace felt he didn't seem like a warlock with much dark power — at least not enough to justify being so worshipfully revered by this many demon summoners.
 
 Jace even felt he couldn't compare to Celsus beside him. Celsus looked like a caster skilled in hurling dark curses. Jace had originally assumed that since Celsus spoke of the Guide with such reverence, the Guide must be a formidable shadow manipulator.
 
@@ -108,7 +108,7 @@ The fel spirit howled as it broke free of the flesh and departed for another pla
 
 After several days of watching, rather than appreciation, learning, and exchanging demon-summoning incantations, this kind of activity was more like a form of release — a way to vent the oppression of living on this lonely, isolated island.
 
-Not to mention that there might be Wizard's Sanctum people watching from the shore at all times, waiting to throw everyone here into prison. But after this moment of violent pleasure, the Guide still did what he was supposed to do.
+There might also be Wizard's Sanctum people watching from the shore at all times, waiting to throw everyone here into prison. But after this moment of violent pleasure, the Guide still did what he was supposed to do.
 
 He called out Klato Jisasdes's name, signaling the short human warlock to follow him out.
 

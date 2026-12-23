@@ -98,7 +98,7 @@ Grede said, "You think I'm looking down on those demons? The ones the Burning Le
 
 Everyone turned to Vereesa, who was holding the Demonic Figurine. She frowned and said, "I don't know. The connection between this statue and the magical trace on that dagger is extremely close. It's possible that warlock has touched it with her own hands…"
 
-"Either way, it's unquestionably another important clue to hand over to the Reliquary," Grede said. "Bring this lot back and they won't give us fifty or sixty gold?"
+"Either way, it's unquestionably another important clue to hand over to the Reliquary," Grede said. "Bring this lot back and won't they give us fifty or sixty gold?"
 
 Vereesa looked at Grede, then back to Jace. "Actually, I think the link between this statue and her may be much stronger than a simple touch. Jace — don't you think this might have been used by Dasmora? Say, she wanted to summon an Ered'ruin demon… but didn't succeed? Or something of that sort…"
 

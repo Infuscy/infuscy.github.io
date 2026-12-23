@@ -134,7 +134,7 @@ The goblin definition of "under control" was way too broad, Jace thought. If a g
 
 "We lost a man too, damn it!" another goblin sailor shouted. "Now stay calm!"
 
-"Shut up." The captain bellowed, then turned to the crowd. "I'm sorry, but to avoid causing further problems, for now we can only—"
+"Shut up!" the captain bellowed, then turned to the crowd. "I'm sorry, but to avoid causing further problems, for now we can only—"
 
 "Tell us what's in that cage!" Grede shouted loudly.
 
@@ -148,7 +148,7 @@ Commotion rippled through the crowd. Jace quietly asked Grede, "So what exactly 
 
 "I have no idea," Grede said.
 
-"It's a black panther." A noble standing nearby answered.
+"It's a black panther," a noble standing nearby answered.
 
 He was wearing a small brimmed hat that barely kept the rain off, and though his clothes were soaked through, the expensive fabric was still obvious.
 

@@ -102,7 +102,7 @@ Ruige gently set the sword down, his eyes never leaving it.
 
 "Can you lend it to me for a while? Let me run some tests, do some research? This opportunity is just too rare."
 
-"Heh." Jace said. "Don't even think about it."
+"Heh," Jace said. "Don't even think about it."
 
 "Alright, that was an excessive request." Ruige slapped the table. "I don't want the Thorium Brotherhood to get on the wrong side of Azuresong's master over some petty rule. Take the book. But you have to return it before the next Winter Veil, because the auditors will come to review the Brotherhood's assets then. If this thing goes missing and you're not here to explain it, I'll be in trouble."
 

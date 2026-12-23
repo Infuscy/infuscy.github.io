@@ -166,7 +166,7 @@ A sweet, fishy scent nearly suffocated Jace. He turned his face away. "The wingl
 
 "I don't kiss demons."
 
-"I know you hate demons, so you won't be at a disadvantage. I'll trade you something good."
+"I know you hate demons, so I won't let you come out the loser. I'll trade you something good."
 
 "What?" Jace asked curiously.
 

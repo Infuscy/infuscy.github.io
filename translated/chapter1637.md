@@ -32,7 +32,7 @@ He glanced at the Wizard's Sanctum mages nearby and lowered his voice. "Any chan
 
 "The Lordaeron royal alchemists invited her too. She turned them down," Jace said.
 
-"Dalaran is different." Khadgar said. "And I hear she has some issues with people from her homeland. Dalaran welcomes anyone with talent — especially magical talent — whether elf or human."
+"Dalaran is different," Khadgar said. "And I hear she has some issues with people from her homeland. Dalaran welcomes anyone with talent — especially magical talent — whether elf or human."
 
 "You've investigated her," Jace said.
 
@@ -46,11 +46,11 @@ He glanced at the Wizard's Sanctum mages nearby and lowered his voice. "Any chan
 
 "Even if you did, I couldn't tell you. It's not like I'm on the Council of Six." Khadgar flipped his notebook to an earlier page and pulled out a few sheets. "Here. My revisions to your spell."
 
-Jace took the notebook and looked over the incantation. It was not only longer than the version he and the two demons had settled on for the Hand of Gul'dan, it was even longer than the version with Kallrez's added passage added.
+Jace took the notebook and looked over the incantation. It was not only longer than the version he and the two demons had settled on for the Hand of Gul'dan, it was even longer than the version with Kallrez's passage added.
 
 "What did you put in?" Jace asked.
 
-"Added some... well." Khadgar said. "Remember the first demon you barely managed to summon? Forcing two incantations together like that should never have worked. But shadow energy favors you so much that even a disjointed spell like that got forced into shape by your power."
+"Added some... well," Khadgar said. "Remember the first demon you barely managed to summon? Forcing two incantations together like that should never have worked. But shadow energy favors you so much that even a disjointed spell like that got forced into shape by your power."
 
 "But it's still inefficient — more effort for less result. So I added some shadow-linking passages and made a few tweaks. You can trust my ability. I may not rank in the Order of Tirisfal's history books for original spellcraft, but the fundamentals of modifying and optimizing spells are solid. I have my good teacher to thank for that."
 

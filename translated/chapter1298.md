@@ -4,7 +4,7 @@ Wildhammer Stronghold was getting closer. Beneath the dark clouds of Shadowmoon 
 
 "I really didn't think he'd come alone," Jace said quietly from Sola's back.
 
-"Black dragons are always this arrogant," Sola beat her wings twice. "Or maybe he doesn't think it's worth the risk of bringing the young ones into your territory."
+"Black dragons are always this arrogant." Sola beat her wings twice. "Or maybe he doesn't think it's worth the risk of bringing the young ones into your territory."
 
 Seeing the stronghold walls approaching, Jace shouted, a little urgently, "Gorlorio! Shouldn't you shift into mortal form to enter the stronghold? This is going to make the Wildhammer soldiers think you're launching a frontal assault!"
 
@@ -36,9 +36,9 @@ But maybe this wasn't so bad. If the cooperation went smoothly, Alliance soldier
 
 The black dragon's form shrank rapidly in a whirlwind of fire and dust, eventually leaving only a human figure and a thunderous dragon growl.
 
-"That's a show of force." Kurdran said, dissatisfied. "Too arrogant. Even the Dark Iron dwarves wouldn't dare be this arrogant in front of me! And you heard what he said before, Turalyon. That was a direct threat!"
+"That's a show of force," Kurdran said, dissatisfied. "Too arrogant. Even the Dark Iron dwarves wouldn't dare be this arrogant in front of me! And you heard what he said before, Turalyon. That was a direct threat!"
 
-"You're not wrong, Kurdran." Turalyon said.
+"You're not wrong, Kurdran," Turalyon said.
 
 "Yes." The High Thane nodded firmly. After a moment, he looked up. "So? Don't you want to say something about it?"
 

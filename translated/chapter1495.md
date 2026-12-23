@@ -46,7 +46,7 @@ A shout came from behind. Needleflame had appeared on the path outside the court
 
 Needleflame strode over, poking Jace in the side with her finger while grumbling.
 
-"I went to Darkshire with the SI:7 agents to deal with the Ebonlocke family's nobility," Jace said. "Interested?"
+"I went to Darkshire with the SI:7 agents to deal with some business involving the noble Ebonlocke family," Jace said. "Interested?"
 
 "Nobility, Ebonlocke, SI:7 — what the hell are all those?" Needleflame put on a bored expression.
 
@@ -78,7 +78,7 @@ Were all winged creatures this excited about racing? Jace felt like he barely re
 
 "So arrogant! So arrogant! I can't take it! I want to race you RIGHT NOW!" Needleflame hugged Sola's neck and shook even harder.
 
-"Don't rush. Tomorrow you'll learn the gap between us." Sola muttered quietly, swaying back and forth with a completely expressionless face, not taking the little one seriously at all.
+"Don't rush. Tomorrow you'll learn the gap between us," Sola muttered quietly, swaying back and forth with a completely expressionless face, not taking the little one seriously at all.
 
 The next morning, the woods were in chaos. A green dragon stretched her wings, glaring at the much smaller black dragonling who kept snarling beside her. But despite her size, the black dragon wasn't backing down in spirit — every breath sent black smoke snorting out of her nostrils, filling the whole area with sooty haze. The two beasts looked like they might start fighting at any moment.
 

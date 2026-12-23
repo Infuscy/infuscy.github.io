@@ -54,7 +54,7 @@ Grede said, "Back in the day, Stromgarde wanted us to send guards to patrol Than
 
 Jace wasn't surprised by these stereotypes. "But why didn't Stromgarde send their own troops to patrol there?"
 
-"Because Thandol Span was built by us and the Bronzebeard," Grede explained. "A hundred years ago, before the bridge was finished, Stromgarde didn't have to worry about the Dark Iron at all… back then, nobody could cross the chasm separating Khaz Modan and Arathi except gryphons. So Thoras Trollbane figured we and the Bronzebeard should take responsibility for it."
+"Because Thandol Span was built by us and the Bronzebeards," Grede explained. "A hundred years ago, before the bridge was finished, Stromgarde didn't have to worry about the Dark Iron at all… back then, nobody could cross the chasm separating Khaz Modan and Arathi except gryphons. So Thoras Trollbane figured we and the Bronzebeards should take responsibility for it."
 
 "No wonder you know so well what weapons the Stromgarde guards use," Jace said, the realization clicking.
 

@@ -95,7 +95,7 @@ This works because of the dot product. For two arrows, it depends on their lengt
 
 ![Figure 4.3. Left: two dials with two arrows each, a key in orange and a query in blue. Every position turns an arrow by 25 degrees. In the first dial, the key stands at position 2 and the query at position 5. In the second, both stand seven places further on, at positions 9 and 12. The arrows point elsewhere, but the angle between them is 75 degrees in both. Right: four curves show what a pair of numbers adds to the score, for distances from 0 to 128 tokens. Pair 1 swings between plus and minus every 6.3 tokens, pair 9 every 62.8, pair 17 falls slowly, with a full circle in 628 tokens, and pair 25 stays almost flat, with a full circle in 6,283.](figures/04-3-rotary-positions.svg)
 
-*Figure 4.3. Rotary positions: the same distance, and fast and slow pairs. Calculated for the 32 pairs of V4.1's windows.*
+*Figure 4.3. Rotary positions: the same distance, and fast and slow pairs. Calculated for the 32 pairs of V4.1's first two layers, which have only a window.*
 
 One speed isn't enough. A fast arrow is back where it started after a few tokens, so it can't tell near from far. A slow arrow hardly moves from one token to the next. So each pair has a speed of its own, like the hands of a clock:
 
@@ -103,7 +103,7 @@ One speed isn't enough. A fast arrow is back where it started after a few tokens
 angle of pair i at position p = p / 10,000^((i − 1) / 32)        in radians, for i = 1 to 32
 ```
 
-The fastest pair makes a full circle in 6.3 tokens, the slowest in 47,000 (calculated). V4.1 turns only 64 of the 512 numbers this way. The others are compared without regard to position ([chapter 7](07-smaller-entries.md)).
+With this base of 10,000, the fastest pair makes a full circle in 6.3 tokens, the slowest in 47,000 (calculated). V4.1 uses it in its first two layers, and a larger base in the other 38 ([chapter 8](08-fewer-entries.md#positions-up-to-a-million-tokens)). It turns only 64 of the 512 numbers this way. The others are compared without regard to position ([chapter 7](07-smaller-entries.md)).
 
 ### Working on each token alone
 
@@ -171,7 +171,7 @@ V4.1 is still a Transformer, with the two sublayers of Figure 4.1 in each of its
 | Idea | In V4.1 | Chapter |
 |---|---|---|
 | Keys and values | One list of 512 numbers that serves as both, for all 64 heads | [7](07-smaller-entries.md) |
-| Looking back | At the last 128 tokens, and at up to 512 chosen places before them | [8](08-fewer-entries.md) |
+| Looking back | At the last 128 tokens, and at up to 512 chosen entries from anywhere in the store | [8](08-fewer-entries.md) |
 | Stores for the distant past | Built by 4 of the 40 layers, and read by 38 | [9](09-reading-with-half-the-network.md), [10](10-fewer-layers-that-store.md) |
 | Rotary positions | On 64 of the 512 numbers, with other speeds for distant places | [7](07-smaller-entries.md), [8](08-fewer-entries.md) |
 | Feed-forward network | 384 SwiGLU networks, of which each token uses 6, and one that all tokens share | [12](12-experts.md) |

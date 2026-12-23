@@ -58,39 +58,39 @@ Even Morophil's eyes widened in surprise. She looked at Ulthalesh set aside, the
 
 "Maybe it's the confidence from eliminating an otherworldly evil god." Jace spoke in Demonic to the other side of the array. "Has Master Khadgar returned, Lord Kallrez? Tell him the last trouble in Auchindoun — Murmur — has been dealt with. I'm hoping to hear some good news from the other side."
 
-"He's back." Kallrez said. "But he says he's not particularly in the mood to celebrate your great victory."
+"He's back," Kallrez said. "But he says he's not particularly in the mood to celebrate your great victory."
 
 "She refused?" Jace asked.
 
-"Quite the opposite. She agreed." The demon said.
+"Quite the opposite. She agreed," the demon said.
 
 Jace's heart thumped. So Aegwynn really had come to the Kingdom of Stormwind.
 
 "Is there anyone else in the tower?" Jace asked.
 
-"No." Kallrez said. "All the Kirin Tor record-keepers here — including Amy Malin — have gone to Stonewatch to organize the ethereal spells you sent over. They have to accurately transcribe everything into a new enchanted codex by tonight. Khadgar will take it to Karazhan and give it to Aegwynn."
+"No," Kallrez said. "All the Kirin Tor record-keepers here — including Amy Malin — have gone to Stonewatch to organize the ethereal spells you sent over. They have to accurately transcribe everything into a new enchanted codex by tonight. Khadgar will take it to Karazhan and give it to Aegwynn."
 
 Kallrez was silent on the other end for a long moment before continuing. "Khadgar told me she lives in what looks like a decent hilltop cottage. No cover around it. Almost no trace of magic detectable either. But Khadgar had to search for a while before he finally spotted the place..."
 
 "She wanted to know how Khadgar found this place. Though he didn't intend to reveal anything about you — he wanted to shift the blame to some dead Order of Tirisfal member — Aegwynn guessed quickly anyway."
 
-"I'm not surprised." Jace said. "She hasn't seen many outsiders recently. Our intrusion caught her off guard."
+"I'm not surprised," Jace said. "She hasn't seen many outsiders recently. Our intrusion caught her off guard."
 
 "Khadgar wants to ask you: when you saw her last time, was she performing any magical ritual?" The demon lord relayed.
 
-"No. She found us." Jace said.
+"No. She found us," Jace said.
 
-"He wants to know whether you sensed any shadow magic or necromantic activity." The demon lord said again.
+"He wants to know whether you sensed any shadow magic or necromantic activity," the demon lord said again.
 
-"No." Jace said.
+"No," Jace said.
 
-There was silence on the other end. Jace suddenly realized — was Khadgar walking in on Aegwynn trying to resurrect her son Medivh?
+There was silence on the other end. Jace suddenly realized — had Khadgar walked in on Aegwynn trying to resurrect her son Medivh?
 
 Resurrecting Medivh was no simple magic. Not a ritual you could complete by chanting some spell and expending some mana. Even Alexstrasza, the Life-Binder, couldn't fully resurrect someone thoroughly dead... It must be a long, painful process.
 
 "Did he detect her researching some dark magic?" Jace asked.
 
-"Khadgar doesn't know." The other side said. "He's just speculating. And Aegwynn still looks incredibly powerful — her appearance matches those portraits: imposing and strikingly beautiful. Not like someone exhausting great magic on forbidden research."
+"Khadgar doesn't know," the other side said. "He's just speculating. And Aegwynn still looks incredibly powerful — her appearance matches those portraits: imposing and strikingly beautiful. Not like someone exhausting great magic on forbidden research."
 
 "To get Aegwynn to agree to help, he didn't dare ask any questions. And he feels it's dangerous to discuss a mage like that behind her back."
 
@@ -100,7 +100,7 @@ Resurrecting Medivh was no simple magic. Not a ritual you could complete by chan
 
 Kallrez said, "No. The only condition she gave was that she'd move to another location, and if she met any mage in the future, she'd kill them on sight. Whoever died, it would be Khadgar's fault for not stopping her in time. Khadgar thought that was fair, so he agreed."
 
-"Alright." Jace said, wiping his sweat-damp forehead.
+"Alright," Jace said, wiping his sweat-damp forehead.
 
 Though Khadgar didn't know what secret plan Aegwynn was pursuing, from his description, it seemed Aegwynn still hadn't succeeded in resurrecting Medivh.
 

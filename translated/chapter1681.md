@@ -30,7 +30,7 @@ A hoarse dragon roar came from above. Sola descended, carrying Vereesa on her ba
 
 Sola landed, let Vereesa jump off, then shifted to human form and walked over. "Are you talking about... a demon?"
 
-"Inside Vaelastrasz's dream, Sola." Vereesa said. "He was the one possessing the red dragon and influencing his mind — not Nefarian's magic."
+"Inside Vaelastrasz's dream, Sola," Vereesa said. "He was the one possessing the red dragon and influencing his mind — not Nefarian's magic."
 
 Jace shook his head. "Nefarian definitely knew something. But he didn't want to tell me. It's clear Kil'jaeden wanted to use him to get rid of me, and he was happy to go along with it."
 
@@ -52,7 +52,7 @@ Vaelastrasz, now in human form, came over to Jace. Most dragons, when taking hum
 
 "She should still be in Blackrock Spire," Vaelastrasz said. "She said Jace gave her the most important task — hunting the Nathrezim."
 
-"But we killed that Nathrezim in your dream with our own hands, Vaelastrasz." Vereesa said. "I saw it myself. When it realized it couldn't escape Jace's magic, it destroyed its own body trying to flee back to the Twisting Nether. Then Jace caught its soul... Unless — there was more than one Nathrezim."
+"But we killed that Nathrezim in your dream with our own hands, Vaelastrasz," Vereesa said. "I saw it myself. When it realized it couldn't escape Jace's magic, it destroyed its own body trying to flee back to the Twisting Nether. Then Jace caught its soul... Unless — there was more than one Nathrezim."
 
 "What if one lured Morophil away, and another possessed the red dragon at the same time?" Needleflame asked.
 

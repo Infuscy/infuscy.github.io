@@ -20,7 +20,7 @@ After the two dwarves left, Daggett led the two of them along the stone wall, co
 
 "I've described it in as much detail as I can," Daggett said. "I remember it very clearly. Once we're through, find that stone pillar first. Beside the pillar there's a crumbling section of wall — very easy to spot. We'll regroup inside that crumbled wall. Once the Invisibility Potion wears off, we'll figure out the next move."
 
-"If we don't want to get caught, our only option is to fight our way out," Daggett said. "I'm confident the two of you could punch straight through a crowd of laborers. But if even one Dark Iron dwarf makes it back to the fortress, then this whole trip will be for nothing — we'll have to abandon it and leave."
+"If we do get caught, our only option is to fight our way out," Daggett said. "I'm confident the two of you could punch straight through a crowd of laborers. But if even one Dark Iron dwarf makes it back to the fortress, then this whole trip will be for nothing — we'll have to abandon it and leave."
 
 "So where's the thing you're looking for?" Jace asked.
 
@@ -58,7 +58,7 @@ Before long, Grede also squeezed in low.
 
 Daggett answered, "From what I can see, it doesn't look like it. Which means they haven't dealt with the trogg problem either. The Orc Wars didn't just hit us."
 
-Jace stole a glance outside, looking at the towering walls. "We're already inside this temple, Grede. Tell me — can you feel the difference between here and Ironband's Excavation Site... or any other ruins you've visited before."
+Jace stole a glance outside, looking at the towering walls. "We're already inside this temple, Grede. Tell me — can you feel the difference between here and Ironband's Excavation Site... or any other ruins you've visited before?"
 
 Grede leaned out and touched the stone pillar in front of him. "I... I think I can feel something different. I can't quite describe it."
 

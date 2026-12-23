@@ -2,7 +2,7 @@
 
 Sheltered by this primordial forest, the two of them caught a rare breather.
 
-Jace checked that both their luggage was intact. Vereesa, not far off, stood with her bow raised, watching carefully ahead.
+Jace checked that both their packs were intact. Vereesa, not far off, stood with her bow raised, watching carefully ahead.
 
 This snowy mountain reminded Jace of Shadowforge City — not in terms of how it felt temperature-wise, but from the angle of elemental power. This was also a place extremely close to the elemental plane — only it was the domain of frost.
 

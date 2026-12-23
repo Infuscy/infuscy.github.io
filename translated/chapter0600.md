@@ -100,7 +100,7 @@ Had they succeeded? Had Mosa and Sazeno destroyed the magic tower?
 
 "Bastard!" Reyhidian screamed at the top of her lungs. "My mana... my magic!"
 
-An arrow devoid of any mana energy pierced straight through her lips, then through her neck. Reyhidian furiously tore the two arrows away and used her demon wing to block the steady stream of arrows from Vereesa. Under cover of the wing, she once again chanted a Shadow Bolt volley.
+An arrow devoid of any mana energy pierced straight through her lips, then a second through her neck. Reyhidian furiously tore the two arrows away and used her demon wing to block the steady stream of arrows from Vereesa. Under cover of the wing, she once again chanted a Shadow Bolt volley.
 
 Vereesa saw it and pulled her bow back, leaping off the pillar to dodge. Her movements were already growing disjointed.
 

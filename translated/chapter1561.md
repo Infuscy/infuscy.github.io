@@ -76,7 +76,7 @@ The door opened. Thaurissan had changed back into his gray-silver robe. The two 
 
 "My apologies," Jace said.
 
-"Life and death — even an elf can't escape that fate." Dagran Thaurissan said. "Anyway, if you truly are Jace Sesso, then this ancient tradition of Shadowforge City should be nothing to you."
+"Life and death — even an elf can't escape that fate," Dagran Thaurissan said. "Anyway, if you truly are Jace Sesso, then this ancient tradition of Shadowforge City should be nothing to you."
 
 Jace frowned. "I don't understand. What are you planning to make me do?"
 

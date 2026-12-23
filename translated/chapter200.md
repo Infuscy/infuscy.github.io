@@ -2,9 +2,9 @@
 
 Returning to the Thunderfist great hall, the feast had already started at some point — many dwarves had already dug in.
 
-These fellows didn't bother with the niceties of appetizers at all. There was a whole group of dwarves who drank the moment the wine arrived, drinking until they forgot that wine could still be drunk — and only then, driven by the instinct of hunger, did they finally think to grab a bite to eat.
+These fellows didn't bother with the niceties of appetizers at all. There was a whole group of dwarves who drank the moment the wine arrived, drinking until they forgot there was anything to do but drink — and only then, driven by the instinct of hunger, did they finally think to grab a bite to eat.
 
-Though Jace had heard that the Wildhammer dwarves' fondness for drink was somewhat better than that of the Bronzebeard and Dark Iron clans, judging by the display these Thunderfists were putting on, he could only imagine what Winter Veil in Ironforge must be like.
+Though Jace had heard that the Wildhammer dwarves' fondness for drink was somewhat milder than that of the Bronzebeard and Dark Iron clans, judging by the display these Thunderfists were putting on, he could only imagine what Winter Veil in Ironforge must be like.
 
 After all, the Wildhammer dwarves' enthusiasm for Winter Veil had long since faded from the fervor and formality of the pre-War of the Three Hammers era. Rather than worship and commemorate their distant, intangible ancestors and bloodline, they preferred to take the opportunity to eat their fill and build up their strength to deal with the dangers of the year ahead.
 
@@ -56,7 +56,7 @@ While wrestling, they also couldn't sing too far off-key. The moment someone for
 
 It was a pity Jace couldn't understand what they were singing — otherwise he could have experienced a bit of Wildhammer dwarven culture firsthand. Grede could only give him a rough idea of the general meaning of the lyrics from the side, but his bilingual skills were certainly nowhere near the level of simultaneous interpretation, let alone conveying the unique flavor of the Dwarvish language itself.
 
-Grede bit into some kind of animal's eye from a soup basin not far away. Juice exploded in his mouth and splattered onto his eye patch. He irritably untied the cloth and tossed it aside, squinting over this way.
+Grede bit into some kind of animal's eye from a soup basin not far away. Juice exploded in his mouth and splattered onto his eye patch. He irritably untied the cloth and tossed it aside, squinting over at Jace.
 
 "When are you planning to learn some Dwarvish, Jace?"
 

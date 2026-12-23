@@ -64,7 +64,7 @@ After all, the man had been studying demons since before the orcs had come throu
 
 Mor'zul called out as he sat down in the opposite chair, looking at Jace, who had just sat down, and the succubus standing behind him. "What made you change your mind?"
 
-Jace asked, "Change what mind?"
+Jace asked, "Change my mind about what?"
 
 "I mean," Mor'zul said with a slight smile, "it's obvious you were unwilling to help me with the summoning ritual at first. After all this time, you've come here — you must have changed your mind. Why were you unwilling to help me then, and why are you willing now?"
 

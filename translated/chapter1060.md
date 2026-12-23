@@ -40,7 +40,7 @@ Sola didn't respond, only glaring at those dragonkin. Even Jace hadn't expected 
 
 The dragonkin didn't respond immediately. Though they didn't clear the way, they didn't make any further moves either.
 
-Sola gestured for everyone to quickly pass by from the side. But before they'd gone far, the dragonkin guardian suddenly said in Draconic, "I can't sense your connection to the Emerald Dream, you cunning little thing. You're nothing but a shapeshifter disguised as an green dragon."
+Sola gestured for everyone to quickly pass by from the side. But before they'd gone far, the dragonkin guardian suddenly said in Draconic, "I can't sense your connection to the Emerald Dream, you cunning little thing. You're nothing but a shapeshifter disguised as a green dragon."
 
 "What?!" These words gave Sola a shock. Anger, suspicion, and surprise all surged into her heart at once. But before she could retort, the leading dragonkin guardian suddenly raised its war blade, lifted its forelegs, and leaped fiercely toward them!
 

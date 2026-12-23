@@ -38,7 +38,7 @@ The succubus decisively discarded her whip and spread her wings, trying to leap 
 
 "Presumptuous mortal. You are in MY tower, in MY palace!"
 
-Nefarian's eyes had shifted from the dimness of death to blood red. His triumphant shout was sharp enough to crack. The lightning he released blazed brighter, dyeing everything in sight a dark red. Ulthalesh, disturbed by the sudden succubus, weakened its soul shielding by a hair — and the black dragon seized the moment, driving the lightning through like a spear...
+Nefarian's eyes had shifted from the dimness of death to blood red. His triumphant shout was so shrill that it nearly cracked. The lightning he released blazed brighter, dyeing everything in sight a dark red. Ulthalesh, disturbed by the sudden succubus, weakened its soul shielding by a hair — and the black dragon seized the moment, driving the lightning through like a spear...
 
 For an instant, the lightning seared Jace's eyes. Every inch of his skin felt like it was being savagely cut by a thousand scissors. Blood sprayed from somewhere, only to be burned into black mist midair by the lightning.
 

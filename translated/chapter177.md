@@ -168,7 +168,7 @@ Jace looked to his side. The blade was gone.
 
 "Yours?" Grede was already turning the blade over in his hands. "This is elven. Where'd you get it?"
 
-Jace wiped the rain from his face and sat up. "An elf gave it to me, obviously. Last night I was fighting alongside Kael'fal Brightwing and a female ranger against Teron Gorefiend. Afterward I said I needed to find you, and the elf saw I didn't have a weapon, so she lent it to me."
+Jace wiped the rain from his face and sat up. "An elf gave it to me, obviously. Earlier tonight I was fighting alongside Kael'fal Brightwing and a female ranger against Teron Gorefiend. Afterward I said I needed to find you, and the elf saw I didn't have a weapon, so she lent it to me."
 
 "This is…" Grede tilted the blade to catch the light. "This is a fine piece, and enchanted at that. Why would she lend you something like this? She wasn't afraid you'd run off with it? If this were sold…"
 
@@ -200,7 +200,7 @@ Grede came over with a handful of bottles and jars, glanced at Jace's shoulder, 
 
 "Right, right. So this is a Windrunner family blade?" Grede glanced at the blade lying on the table. "Didn't you test it on something?"
 
-"I did. Shame you didn't see it." Jace said. "If you turn into a ghoul, I can use it to stab you to death a second time. You can see what it feels like."
+"I did. Shame you didn't see it," Jace said. "If you turn into a ghoul, I can use it to stab you to death a second time. You can see what it feels like."
 
 "Dying by this blade would be an honor, lad," Grede sighed. Then he added, "Speaking of which, Jace, I can only do a basic patch-up on your shoulder. The black dragons seem to be pulling back already — no idea when the city will settle down. When it does, you need to go see one of Dalaran's healers."
 

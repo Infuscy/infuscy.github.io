@@ -124,7 +124,7 @@ After all, in another timeline, Kel'Thuzad was exposed for necromantic research 
 
 If he were exiled here too, then wouldn't it be as if they'd done nothing at all?
 
-"There's something very important, Master Krasus," Jace said. "We returned from Kalimdor by following Northrend's coastline. In Northrend, we heard news that the underground spider kingdom of Azjol-Nerub has been struck by a necrotic plague. Both they and the tuskarr believe there is a shadow hiding behind it — or rather, a king of the dead — behind all this. I think it's time to raise the alarm, because clearly Azjol-Nerub is already unable to fight this plague. More and more resurrected nerubians are joining this 'king of the dead.' I'm afraid that given time, the plague could affect the entire continent of Lordaeron."
+"There's something very important, Master Krasus," Jace said. "We returned from Kalimdor by following Northrend's coastline. In Northrend, we heard news that the underground spider kingdom of Azjol-Nerub has been struck by a necrotic plague. Both they and the tuskarr believe there is a shadow — or rather, a king of the dead — behind all this. I think it's time to raise the alarm, because clearly Azjol-Nerub is already unable to fight this plague. More and more resurrected nerubians are joining this 'king of the dead.' I'm afraid that given time, the plague could affect the entire continent of Lordaeron."
 
 Krasus said, "There are such rumors in Stratholme as well. Some who came to Lordaeron from Northrend have mentioned similar things. But the spider kingdom... has the situation really become that dire? Can't those insect-folk skilled in dark magic resist this force?"
 

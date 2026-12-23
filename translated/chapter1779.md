@@ -10,9 +10,9 @@ So now the room held one completely lifeless mirror image and one fully living K
 
 "Can we start now?" Sola asked.
 
-"No time left." Jace said. "Do it, Sola. Just like we planned."
+"No time left," Jace said. "Do it, Sola. Just like we planned."
 
-"I know." The young green dragon replied curtly, then focused her concentration on channeling nature's power. She wasn't putting her energy into raw spell strength — almost all of it went into precision. She'd even given Vereesa back Ysera's earring beforehand, to avoid the Queen's power boost making her mana run hotter than usual.
+"I know," the young green dragon replied curtly, then focused her concentration on channeling nature's power. She wasn't putting her energy into raw spell strength — almost all of it went into precision. She'd even given Vereesa back Ysera's earring beforehand, to avoid the Queen's power boost making her mana run hotter than usual.
 
 A pleasant, neither-hot-nor-cold breeze blew in from outside the corridor, carrying the faint floral scent that permeated all of Dalaran past the barrier and swirling around the mirror image.
 
@@ -24,7 +24,7 @@ But for Jace now, especially carrying Ulthalesh, this was nothing.
 
 Khadgar's brow suddenly furrowed tight. He coughed painfully and grabbed the coat rack, the color draining from his face. His lips moved but no words came out.
 
-"Increase the healing spell's strength a bit, Lady Sola." The archmage's mirror image said from the side. "The life energy balance has dropped below what we need to maintain."
+"Increase the healing spell's strength a bit, Lady Sola," the archmage's mirror image said from the side. "The life energy balance has dropped below what we need to maintain."
 
 Sola nodded and pushed harder. The airflow grew strong enough to flutter sleeves and robe hems. Vereesa clutched Jace's pocket watch, checking it again and again, her expression growing more anxious by the moment.
 
@@ -84,8 +84,8 @@ The three battle mages split up and headed away. Jace glanced sideways. Vereesa 
 
 "I used to oppose planting so much greenery in Dalaran." Khadgar breathed a sigh of relief. "Excess life energy puts extra pressure on the barrier. But the Archmage believed that guarding against evil shouldn't interfere with citizens' quality of life... right now, I have to thank him for that beautiful insistence."
 
-"Also thank the Farstrider's quick reflexes." The elf tossed the key over. "Here, Archmage Khadgar. Repair the key on the way down. We don't have time."
+"Also thank the Farstrider's quick reflexes." The elf tossed the key over. "Here, Archmage Khadgar. Clean up the key on the way down. We don't have time."
 
 "Understood." Khadgar pointed at the Kirin Tor guard still sleeping against the wall. "What about him?"
 
-"You just returned from patrol, Master Mustar. You happened to miss the other guards... you didn't see them because the elemental storm interfered with your sense of sound." Sola chanted softly in front of the guard. "Ten seconds from now, you'll wake up. And this ten-second nap has dispelled an entire morning's tension and fatigue."
+"You just returned from patrol, Master Mustar. You happened to miss the other guards... you didn't see them because the elemental storm interfered with your sense of hearing." Sola chanted softly in front of the guard. "Ten seconds from now, you'll wake up. And this ten-second nap has dispelled an entire morning's tension and fatigue."

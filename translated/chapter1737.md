@@ -10,19 +10,19 @@ There must be a large number of her brood hidden here, guarding their mother Ony
 
 "I kind of miss our archmage." Grede eyed the pairs of eyes watching them from the slope on both sides. "Remember that tower?"
 
-"You mean that teleportation spell." Vereesa said.
+"You mean that teleportation spell," Vereesa said.
 
 "Right." Grede looked around a few more times. "If our caster buddy here could pull off a trick like that, I wouldn't be so nervous right now."
 
 "You want to run?" Jace asked.
 
-"Nonsense." Grede said. "It's called having an exit strategy. If you don't plan a way out every time you take a risk, you're gonna lose your life sooner or later!"
+"Nonsense," Grede said. "It's called having an exit strategy. If you don't plan a way out every time you take a risk, you're gonna lose your life sooner or later!"
 
-"Even if you plan every exit perfectly, you'll lose your life one day." Vereesa said. "That's the destined end of every adventurer."
+"Even if you plan every exit perfectly, you'll lose your life one day," Vereesa said. "That's the destined end of every adventurer."
 
-"Then you didn't plan thoroughly enough." Grede said. "Anyway, I'm not counting on this warlock to learn some bizarre spell that teleports everyone out."
+"Then you didn't plan thoroughly enough," Grede said. "Anyway, I'm not counting on this warlock to learn some bizarre spell that teleports everyone out."
 
-"I don't think this lair's master wants us dead." Sola said quietly. "I think she already knows we're here."
+"I don't think this lair's master wants us dead," Sola said quietly. "I think she already knows we're here."
 
 Jace thought so too. It was obvious from the fact that the dragonkin hadn't even asked who they were. He just didn't know if she'd known from the moment they stepped into the swamp, or from when they'd entered Blackhoof Village.
 
@@ -82,7 +82,7 @@ The voice weakened considerably. But the tauren didn't argue further. She just l
 
 Then, torches blazed to life on both sides of the cliff, illuminating a descending stairway carved into the stone.
 
-"This way." Jace said.
+"This way," Jace said.
 
 "You sure?" Grede asked.
 
@@ -102,7 +102,7 @@ The spiral stairway wound down and down, surrounded by rough gray stone walls. N
 
 At the bottom, they passed through a doorway sized for mortal bodies and entered a relatively refined chamber.
 
-On the dais ahead, illuminated by torches, a throne of solidified volcanic rock — like a black flame — sat with a woman in a deep red robe. She tilted her head motionlessly against the backrest, shaped like a dragon's spine. With her golden dragon eyes, she looked at them, not hiding her features at all.
+On the dais ahead, illuminated by torches, a throne of solidified volcanic rock — like a black flame — held a woman in a deep red robe. She tilted her head motionlessly against the backrest, shaped like a dragon's spine. With her golden dragon eyes, she looked at them, not hiding her features at all.
 
 What surprised Jace was that both her hands were still there, resting on the armrests. Her posture was quite arrogant.
 

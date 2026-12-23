@@ -72,11 +72,11 @@ Flanking him stood several magisters — judging by their attire, none of them w
 
 "Greetings, benefactors of Quel'Thalas — Master Jace Sesso, and Lord Grede Thunderfist of Aerie Peak." Dar'Khan Drathir greeted them in Thalassian.
 
-"Hello." Jace said directly in Common. "We've met before. What are you waiting for here? Planning to hunt Frostmaul giants?"
+"Hello," Jace said directly in Common. "We've met before. What are you waiting for here? Planning to hunt Frostmaul giants?"
 
 Dar'Khan smiled and continued in Thalassian. "Of course not. We're tracking a group of evil undead creatures. They've fled into the deep valley and can't escape now. You haven't encountered those monsters, have you?"
 
-"No." Jace said in Common. "We're on a mission for the Reliquary, searching for ancient Kaldorei ruins."
+"No," Jace said in Common. "We're on a mission for the Reliquary, searching for ancient Kaldorei ruins."
 
 He looked at the nearby elven ruin pillars. "But there's nothing here we're looking for, so we're preparing to leave."
 
@@ -110,7 +110,7 @@ That staff seemed to be emanating a faint trace of hostility. But only for the b
 
 When they reached Dar'Khan, the Farstriders greeted both Jace and Grede, then bowed their heads and addressed Vereesa by her title of Ranger Lord. Vereesa simply looked straight ahead and didn't glance at them at all.
 
-"How did you come to know a green dragon?" Dar'Khan asked again, glancing toward the horizon in Common.
+"How did you come to know a green dragon?" Dar'Khan asked again in Common, glancing toward the horizon.
 
 "We ran into each other on the journey. She was also looking for ancient Kaldorei relics, ones related to the Dream," Jace said offhandedly. "But we both came up empty, so we had to part ways. The rest of us are planning to look elsewhere too."
 

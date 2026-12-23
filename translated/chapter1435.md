@@ -64,7 +64,7 @@ Though Jace's resistance to shadow energy was probably already comparable to an 
 
 Those two — one a demon, one a black dragon — really had endless stamina.
 
-They went back and forth, one refusing to lose, the other enjoying the game. They'd been fighting since after lunch until the sky was getting dark, with no thought of resting.
+They went back and forth, one refusing to lose, the other enjoying the game. They'd been fighting from after lunch until the sky was getting dark, with no thought of resting.
 
 Leaning back against the rock, Jace relaxed and let his mind drift back to that night at the banquet — the little friction between Jaina and Arthas.
 

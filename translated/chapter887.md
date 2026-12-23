@@ -120,7 +120,9 @@ Based on the nerubian's account, Jace knew this "King of the Dead" very likely r
 
 "Then we need to get back and report this as soon as possible," Vereesa said. "If a year or two is enough to devastate this land like this, if we let it go on for a few more years, Lordaeron and Quel'Thalas could both be affected."
 
-"We could grab a few of the insects here as evidence," Jace said. Vereesa looked around and nodded. "Let's do that."
+"We could grab a few of the insects here as evidence," Jace said.
+
+Vereesa looked around and nodded. "Let's do that."
 
 "Then, can you leave here on your own?" Jace asked the nerubian ahead.
 

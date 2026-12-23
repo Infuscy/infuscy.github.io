@@ -138,7 +138,7 @@ The brother nodded. "It should be so. The curse would become ineffective."
 
 This was actually a bit surprising to Jace. In the game, if you got hit by Shadow of Death, your corpse would immediately be transformed into a skeletal construct and start attacking nearby players.
 
-If it weren't for gameplay and raid difficulty needs, later on, after Teron Gorefiend in the Black Temple chose to swear allegiance to Illidan Stormrage, his power would have been far greater than when he was in Dalaran.
+Gameplay and raid difficulty aside, later on, after Teron Gorefiend in the Black Temple chose to swear allegiance to Illidan Stormrage, his power would have been far greater than when he was in Dalaran.
 
 "But there's no need to think about this right now, Mr. Sesso," Brother Fading said. "You can try to hold on as long as possible. After all, your condition doesn't look serious. And if nothing else, a very small number of people did recover for no apparent reason. No magic, curse, or witchcraft can be one hundred percent effective. Moreover, to combat terrifying opponents like death knights, the Church has been searching for ways to treat the damage they cause — this curse is one of them. You can go to the Mage Quarter first and find a master to try to dispel it. The Church can help you slow down its progression as much as possible."
 

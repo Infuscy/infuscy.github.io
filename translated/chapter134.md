@@ -2,7 +2,7 @@
 
 "The panther's outside!" Jace shouted.
 
-Hearing that, the shirtless man immediately climbed onto a porthole and looked out. Jace squeezed through a porthole too, looking up.
+Hearing that, the shirtless man immediately climbed onto a porthole and looked out. Jace squeezed his head through a porthole too, looking up.
 
 Through the dense curtain of rain, a figure leaned halfway out of a porthole above, locked in a physical struggle with a much larger dark shadow!
 
@@ -82,7 +82,7 @@ The panther really was under the Curse of Weakness's effect. Its feet slipped an
 
 The panther twisted its body, going for Grede. Jace shouted to the shirtless man, "The net! Use the net!"
 
-He pointed to the ponytail man, who lay unconscious by the porthole, covered in blood. The net was still beside him. The shirtless man yelled and ran over to grab it, then rushed back to where Grede was grappling with the panther and threw the net over it.
+He pointed to the ponytail man, who lay sprawled by the porthole, covered in blood. The net was still beside him. The shirtless man yelled and ran over to grab it, then rushed back to where Grede was grappling with the panther and threw the net over it.
 
 "Don't you damn well get me caught in there with—"
 
@@ -94,7 +94,7 @@ The panther let out a feeble growl—but that final cry trailed off into a whimp
 
 "This net won't hold him forever," Grede panted out in bursts. "Think about it—that cage, he broke the lock! He's got no strength now, but later... who knows. I'm going up to call for help! You two keep watch here! Jace, you alright?"
 
-Jace shook his head. Grede nodded and ran up. Only then did Jace remember he'd just taken a swipe himself.
+Jace waved him on. Grede nodded and ran up. Only then did Jace remember he'd just taken a swipe himself.
 
 He immediately felt around where he'd been hit—his side, his chest, his legs. No blood, no wounds. Just someone else's blood smeared on him. No injuries, no pain.
 

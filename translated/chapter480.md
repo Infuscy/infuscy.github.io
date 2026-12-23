@@ -138,10 +138,10 @@ Hearing this, the female dwarf warlock looked toward the demon carcass. "From wh
 
 "In that case." Dunn traced an arc in the air, pointing into the distance. "Let's circle around from here, see what's over there — whether there's an ambush…"
 
-"We don't need to go looking for a fight. We didn't come here to pick a fight with gnolls, everyone." The mage Obrik said. "This carcass has been burned to a crisp — it probably won't be worth much. We'd better leave this place and continue south. Let's get into the Black Morass first."
+"We don't need to go looking for a fight. We didn't come here to pick a fight with gnolls, everyone," the mage Obrik said. "This carcass has been burned to a crisp — it probably won't be worth much. We'd better leave this place and continue south. Let's get into the Black Morass first."
 
 "The key thing now is that gnolls are probably already waiting for us along the road," the hunter said.
 
 "Didn't you say gnolls wouldn't attack us with our demons?" Surena asked.
 
-"I did think that — before I saw this demon carcass." Hunter Dunn said. "But now… the situation here is changing by the minute. We can't always rely on old experience to deal with new circumstances, Lady Caledon."
+"I did think that — before I saw this demon carcass," Hunter Dunn said. "But now… the situation here is changing by the minute. We can't always rely on old experience to deal with new circumstances, Lady Caledon."

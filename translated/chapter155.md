@@ -4,7 +4,7 @@
 
 Jace said, "Just think of it as the rich man's brother traveling back through time to warn him — but without letting him find out he has an identical brother."
 
-"Impressive." Grede said. "If he's got time-travel magic that terrifying, he could just kill the thief any which way. Go back to when the kid was little and kick him to death. Why bother going to all the trouble of warning some rich man?"
+"Impressive," Grede said. "If he's got time-travel magic that terrifying, he could just kill the thief any which way. Go back to when the kid was little and kick him to death. Why bother going to all the trouble of warning some rich man?"
 
 "The thief has friends helping him. Powerful ones. The time traveler can't kill him." Jace patched the scenario again.
 
@@ -46,7 +46,7 @@ The more he thought about it, the more frightening it got. Helping take down a s
 
 "What a waste of free time," Grede said. "Anyway, after talking to that Brightwing, I'm not in the mood for any of that anymore."
 
-After the meal, Jace parted ways with Grede and returned to the rented room. Dushan still hadn't finished his lunch.
+After the meal, Jace parted ways with Grede and returned to Dushan's place. Dushan still hadn't finished his lunch.
 
 He looked up as Jace walked in. "I saw your message. With a friend going out with you, I've nothing to worry about. It's just that you haven't fully recovered yet — do take care of yourself when you're out. I left the medicine I bought for you in your room. You'll see it when you go up."
 

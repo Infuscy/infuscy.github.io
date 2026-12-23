@@ -16,7 +16,7 @@ Jace seemed to remember something, so he smacked his lips and said in a low voic
 
 "I said." Jace cleared his throat, covering his mouth with his fist. "At Nethergarde Keep you didn't outdrink Grede. You were the one who passed out first."
 
-"It must be you who's remembering wrong, you idiot who has to flip through a spellbook just to cast Light." Vereesa said in a low voice, giving him a sidelong glare.
+"It must be you who's remembering wrong, you idiot who has to flip through a spellbook just to cast Light," Vereesa said in a low voice, giving him a sidelong glare.
 
 Jace pinched the tip of her ear and tugged hard. Vereesa sucked in a breath. One of the magisters walking in front, hearing the rustling from behind, turned his head curiously.
 

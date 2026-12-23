@@ -38,7 +38,7 @@ Saying this, he paused. "You know those mermaid rumors, right? Those mermaids ca
 
 "I'm investigating the murloc migration situation, and their relationship with the gnolls," Jace said. "Earlier, your Mr. Egmont told me he had a wife living in that fishing village. I planned to consult them as coastal residents, but after going there I came up empty, so I planned to come back and ask."
 
-"So that's how it is." The soldier said. "Sorry, because some people at the post station like to mock Egmont and his wife's story, so I misunderstood you. As for Egmont… we think it's precisely because he was bewitched by those mermaids that he made a mistake on the battlefield. You think there's a possibility of that, sir? You mages definitely know way more than we do about this."
+"So that's how it is," the soldier said. "Sorry, because some people at the post station like to mock Egmont and his wife's story, so I misunderstood you. As for Egmont… we think it's precisely because he was bewitched by those mermaids that he made a mistake on the battlefield. You think there's a possibility of that, sir? You mages definitely know way more than we do about this."
 
 "Mermaids can indeed use their voices to bewitch people's minds," Jace said matter-of-factly. "As for whether a soldier would be bewitched into cowardice… I wouldn't dare say. But I guess a soldier who's been bewitched by a mermaid would definitely become a different person."
 
@@ -60,7 +60,7 @@ Especially considering the gnoll uprisings at Redridge, Three Corners, and Westb
 
 Was all this related to Hogger? Was Hogger the overall leader of all the gnoll groups now?
 
-Hogger was a powerful warrior, alright, but to say he had enough intelligence to unite all the gnoll tribes to fight humanity again after the Orc Wars?
+Hogger was a powerful warrior, alright, but did he really have enough intelligence to unite all the gnoll tribes to fight humanity again after the Orc Wars?
 
 After greeting Jarel, Jace walked into the back room, gazing at the deep, dark iron gate leading to the underground sanctuary that could be called a "catacomb," recalling how Stormwind dealt with these troubles in the game.
 
@@ -80,7 +80,7 @@ Of course, all of this was just Jace's speculation. Maybe the gnolls themselves 
 
 But right now, the threat was real.
 
-Entering the alchemy lab, Ursula was sitting in the corner reading a book. The crucible wasn't lit, and the air carried a faint medicinal smell — much clearer than when he'd come before.
+When he entered the alchemy lab, Ursula was sitting in the corner reading a book. The crucible wasn't lit, and the air carried a faint medicinal smell — much clearer than when he'd come before.
 
 Ursula looked up. "You're back so soon?"
 

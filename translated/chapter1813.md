@@ -120,4 +120,4 @@ The figure lifted her head. The moment those eyes, flickering with an unnatural 
 
 "Like the ones on the observatory platform," Khadgar said. "The shades."
 
-"Khadgar. Sesso. Morophil." The figure murmured, her faint voice seeming to echo from somewhere beyond the room. "You finally found this place... but you're still too late."
+"Khadgar. Sesso. Morophil," the figure murmured, her faint voice seeming to echo from somewhere beyond the room. "You finally found this place... but you're still too late."

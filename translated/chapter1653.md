@@ -74,7 +74,7 @@ Far off, the ogre tower was burning itself out. Paladins walked through the blac
 
 "And Princess Onyxia?" Needleflame asked quietly. "She and Prince Nefarian always got along well, didn't they? Why did they suddenly become enemies?"
 
-"Honestly, I'm surprised too." Vaelastrasz said. "Those two have always been partners in crime, serving Deathwing. It's true there hasn't been word of Onyxia in Blackrock Spire for a long time. But I never heard Nefarian order his dragonkin to attack Onyxia and her servants, or even her blood-related sisters. This might even mean their sister, Princess Nyxondra, has been shut out of Blackrock Spire as well."
+"Honestly, I'm surprised too," Vaelastrasz said. "Those two have always been partners in crime, serving Deathwing. It's true there hasn't been word of Onyxia in Blackrock Spire for a long time. But I never heard Nefarian order his dragonkin to attack Onyxia and her servants, or even her blood-related sisters. This might even mean their sister, Princess Nyxondra, has been shut out of Blackrock Spire as well."
 
 "Whatever the reason," Vereesa said, "it at least means our real enemy is down to just one. Victor Nefarius. His mother and his sisters have all abandoned him."
 

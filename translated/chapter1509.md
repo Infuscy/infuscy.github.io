@@ -14,7 +14,7 @@ Needleflame was practically drooling at the sight of dwarves in the street drink
 
 Amy watched the little black dragon kicking up a fuss in Sola's grip and edged closer to Jace. "Has she always been like this, or did she change after meeting you?"
 
-"Always been like this." Jace said. "Ever since we rescued her from a spider the size of a chapel."
+"Always been like this," Jace said. "Ever since we rescued her from a spider the size of a chapel."
 
 "A spider the size of a chapel?" Amy blinked, then smacked her lips. "Draenor really is a strange place."
 
@@ -44,7 +44,7 @@ Normally Jace might not have noticed the stares, since he was used to standing o
 
 "You... you're really Jace Sesso. You actually came to Southshore." The unfamiliar mage spoke quietly, studying Jace's rings intently. His nerves were stretched thin as a bowstring about to snap.
 
-"I... am." Jace asked. "Is there something you need from me?"
+"I... am," Jace asked. "Is there something you need from me?"
 
 "Excellent, excellent." The mage pulled a grimoire from his belt pouch, then produced a quill, dipped it in ink he carried with him, and held it out to Jace excitedly. "Could you sign this, master?"
 
@@ -54,7 +54,7 @@ Normally Jace might not have noticed the stares, since he was used to standing o
 
 The mage carefully put the book away. "Thank you so much, Master Sesso."
 
-"Actually, I have something I'd like to ask you, Master Mortem." Jace said.
+"Actually, I have something I'd like to ask you, Master Mortem," Jace said.
 
 "Anything. I'm at your disposal, master."
 
@@ -72,29 +72,29 @@ The mage carefully put the book away. "Thank you so much, Master Sesso."
 
 "This Mr. Shackle you mentioned — was he a Kirin Tor member? Did you investigate anyone connected to Kel'Thuzad outside of Dalaran?" Jace said. "I mean the 'wild mages.' Have you found any secret necromantic rituals nearby, or any forbidden casting materials related to necromancy that someone might be hiding?"
 
-"That's exactly why we're still monitoring Southshore, master." The mage said. "Kel'Thuzad was once a member of the Council of Six. He had many students and complicated relationships — some of them are already high up in the Kirin Tor. Archmage Antonidas also believes there are still undiscovered necromantic researchers who collaborated with him."
+"That's exactly why we're still monitoring Southshore, master," the mage said. "Kel'Thuzad was once a member of the Council of Six. He had many students and complicated relationships — some of them are already high up in the Kirin Tor. Archmage Antonidas also believes there are still undiscovered necromantic researchers who collaborated with him."
 
 "But after he was sent to the Violet Hold... it caused quite a stir and panic across all of Lordaeron. Forget necromantic rituals or forbidden casting materials — now there are even rumors that King Terenas's illness was caused by some student of Kel'Thuzad secretly casting a plague curse in revenge for the investigation and arrests. These wild rumors are leading our investigation astray more and more."
 
 "So what's the real story with the king's illness?" Jace asked. "Did the Kirin Tor examine him?"
 
-"Both the Kirin Tor and the Church sent people to look at him." Mortem said. "From what I know, he was bitten by mosquitoes while resting near Menethil Harbor on his way back from Stormwind and caught a marsh fever. It's not common in Lordaeron, but it's not hard to treat. His condition is under control now."
+"Both the Kirin Tor and the Church sent people to look at him," Mortem said. "From what I know, he was bitten by mosquitoes while resting near Menethil Harbor on his way back from Stormwind and caught a marsh fever. It's not common in Lordaeron, but it's not hard to treat. His condition is under control now."
 
 Jace asked, "What about the others traveling with the king? The archbishop, the prince. Anyone else in the palace come down with something similar?"
 
-"There was a knight-captain and a servant who attended the king. No reports of further infection." Mortem said. "You're worried this might be some necromantic plague related to Kel'Thuzad?"
+"There was a knight-captain and a servant who attended the king. No reports of further infection," Mortem said. "You're worried this might be some necromantic plague related to Kel'Thuzad?"
 
-"I guess Duskwood's problems have me habitually paranoid." Jace said.
+"I guess Duskwood's problems have me habitually paranoid," Jace said.
 
 "Maybe I shouldn't be so cynical about the intentions of the king across the lake." The mage rubbed his chin thoughtfully. "But I think his conveniently timed illness might be an excuse to decline King Varian Wrynn's call to attack Blackrock Mountain, using the mosquito bite as a pretext."
 
 "He's sick, not his whole army. And what about his son?" Jace asked.
 
-"But if the rumors about a necromantic plague are true?" The mage said quietly. "Wouldn't that be a good enough reason to skip the Blackrock Mountain campaign?"
+"But if the rumors about a necromantic plague are true?" the mage said quietly. "Wouldn't that be a good enough reason to skip the Blackrock Mountain campaign?"
 
 Jace neither agreed nor disagreed. "Thank you for the information, Mr. Mortem."
 
-"Thank you for the autograph, Master Sesso." The mage said quickly. "I really appreciate it."
+"Thank you for the autograph, Master Sesso," the mage said quickly. "I really appreciate it."
 
 Lordaeron. Kel'Thuzad. Thrall. Jaina. Arthas... Karazhan. Aegwynn. Medivh. Kil'jaeden... Northrend. Nerubians. The Lich King.
 
@@ -106,11 +106,11 @@ The green dragon beside him shook her head helplessly. Vereesa looked at her. "Y
 
 "It's nothing." Sola smiled.
 
-"I can feel the dream magic powering your flight is a bit strained." Vereesa said quietly. "Is it because you're carrying too many people?"
+"I can feel the dream magic powering your flight is a bit strained," Vereesa said quietly. "Is it because you're carrying too many people?"
 
 "Uh... is it because of me? I could take a gryphon to Grim Batol." Amy looked guiltily around the table.
 
-"You're much lighter than Grede Thunderfist, Lady Malin." Sola said.
+"You're much lighter than Grede Thunderfist, Lady Malin," Sola said.
 
 Jace could tell that carrying this group was even more draining for Sola than when she'd carried Grede. But it wasn't about weight — rather, both he and Vereesa, as well as the hidden Morophil, had grown significantly in magic, so the dream magic was being stretched thin.
 
@@ -120,7 +120,7 @@ Jace could tell that carrying this group was even more draining for Sola than wh
 
 Even Sola was startled and waved her hands. "Really, it's fine. Don't make her—"
 
-"Help share Sola's load." Jace said. "You said before you wouldn't carry mortals. You never said you wouldn't carry demons. Morophil's practically your teacher. What's wrong with carrying her?"
+"Help share Sola's load," Jace said. "You said before you wouldn't carry mortals. You never said you wouldn't carry demons. Morophil's practically your teacher. What's wrong with carrying her?"
 
 "Demons are even worse!" Needleflame turned away angrily.
 

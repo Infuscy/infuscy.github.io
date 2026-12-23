@@ -32,7 +32,7 @@ Hearing the voice, the shadow whipped its head around.
 
 "There you are! I thought you didn't work afternoons?"
 
-"There was a get-together this afternoon." Jace explained as he sat down beside Grede. "What brings you here?"
+"There was a get-together this afternoon," Jace explained as he sat down beside Grede. "What brings you here?"
 
 Grede asked, "Haven't we gone almost a week without seeing each other? Seems like we haven't gotten together once since we split up after coming back from Redridge. I've been cooped up at home these past couple of days, haven't gone to the Fighters Guild either — I feel like my arms and legs are going soft!"
 

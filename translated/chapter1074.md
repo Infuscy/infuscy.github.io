@@ -18,7 +18,7 @@ The group packed up their things on the steps outside the temple, abandoning the
 
 At this point, who knew what had become of the green dragonkin that had been wandering around outside the pool. Logically, with Hakkar's avatar dead, the troll spirits haunting the entire Pool of Tears gone, and even the Atal'ai high priest Jammal'an slain, those green dragonkin should have long since broken free of the curse, left the Pool of Tears, and gone to find their masters.
 
-But in a place like this, the last thing you should blindly trust was common sense. Fortunately, the rain and the mist over the lake formed layer after layer of cover — you couldn't see the shore from here, and the shore certainly couldn't see here.
+But in a place like this, the last thing you should blindly trust was common sense. Fortunately, the rain and the mist over the lake formed layer after layer of cover — you couldn't see the shore from here, and no one on the shore could possibly see you.
 
 The rain showed no sign of stopping, pouring down incessantly. Jace could tell that right now it wasn't just Grede — even Vereesa was starting to feel the fatigue. And most importantly, Sola was already exhausted and drained from multiple injuries and severe mana depletion. Forcing her to carry these people and a demon back to Stonard in flight was really too much to ask of anyone.
 
@@ -74,7 +74,7 @@ There was a hint of contempt in the succubus's tone. Jace said, displeased, "You
 
 Morophil's expression grew a little more serious. "There are many names for a warlock who wields Ulthalesh — the Arrogant Destroyer, Enemy of the Legion, Demon Reaper, Mad Shadow-wielder, Sargeras's most wanted… But no matter what, 'rookie' will never be one of them. That said, darling, a warlock who wields Ulthalesh worrying about getting lost in the Twisting Nether while crossing a shadow passage is, it has to be said, a rather endearing contrast. I've met Ered'ruin warlocks far more pathetic than you who didn't worry about this at all."
 
-"Because I'm not crossing alone." Jace said. "So it won't happen?"
+"Because I'm not crossing alone," Jace said. "So it won't happen?"
 
 "Zero chance? I wouldn't say that." Morophil twirled a finger. "Risk definitely always exists. But the one crafting the portal for you is an Ered'ruin lord — they're all manipulators of worlds that Kil'jaeden holds in high regard. You couldn't find many more powerful portal-weavers in this universe than a demon like Kallrez, master."
 
@@ -82,17 +82,17 @@ Seeing Jace still had his doubts, Morophil pursed her lips helplessly and said, 
 
 Jace glanced back at the entrance to the stone shelter. "It's too late — its voice is too shrill, it'll wake everyone up. It's not that I don't believe you, Morophil."
 
-"Hmm." The succubus narrowed her eyes. "I'm usually better at killing people than comforting them, but who says I love you so much, Jace Sesso. Here's the thing — there are many factors that go into establishing a teleportation passage. The most important ones are things like the caster's skill and talent, teleportation distance, how abundant and stable the prepared mana is, the accuracy of the coordinates, the number of people being teleported… and of course, their mass. Teleporting Sargeras himself would be harder than teleporting tens or hundreds of thousands of Mo'arg all at once, by an incalculable margin."
+"Hmm." The succubus narrowed her eyes. "I'm usually better at killing people than comforting them, but seeing as I love you so much, Jace Sesso. Here's the thing — there are many factors that go into establishing a teleportation passage. The most important ones are things like the caster's skill and talent, teleportation distance, how abundant and stable the prepared mana is, the accuracy of the coordinates, the number of people being teleported… and of course, their mass. Teleporting Sargeras himself would be harder than teleporting tens or hundreds of thousands of Mo'arg all at once, by an incalculable margin."
 
 "The arcane power of Azeroth is unimaginably strong, and the ley line nexus sitting upon it is even more extraordinary." She went on. "The Tower of Ilgalar was damaged by orcs and gnolls, but after repairs and supplementing it with a sufficiently powerful mana gem, it'll be enough to awaken it. That guarantees the prepared mana, and then there's the caster himself… Lord Kallrez — he goes without saying, I think. He's loyal enough to you, and more importantly, he doesn't have much choice besides you. As for the number of people being teleported — hmm, five or six, including a young dragon and Ulthalesh — that's nothing compared to the conditions we have."
 
 "What about the accuracy of the coordinates?" Jace asked.
 
-"For other demons, I wouldn't say." Morophil answered. "But Kallrez is a high-ranking officer of the Burning Legion and an Ered'ruin lord in his own right. I'd think he should have Draenor's teleportation coordinates. If Kil'jaeden planned to corrupt a planet, he'd make all kinds of preparations. On one hand, he'd use fear and suspicion to sow discord among the local inhabitants, the way he did with Brutallus and me. On the other hand, he'd prepare for a full-scale invasion, keeping coordinates and Legion portals close at hand, ready to deploy at any time."
+"For other demons, I wouldn't say," Morophil answered. "But Kallrez is a high-ranking officer of the Burning Legion and an Ered'ruin lord in his own right. I'd think he should have Draenor's teleportation coordinates. If Kil'jaeden planned to corrupt a planet, he'd make all kinds of preparations. On one hand, he'd use fear and suspicion to sow discord among the local inhabitants, the way he did with Brutallus and me. On the other hand, he'd prepare for a full-scale invasion, keeping coordinates and Legion portals close at hand, ready to deploy at any time."
 
 "Without summoning Kallrez back, none of this is clear." Jace gazed at the lake, hazy and indistinct in the rainy night. "When we get back to Stormwind, I'll start preparing the summoning ritual right away."
 
-"I'd say Draenor's coordinates are the least thing to worry about." Morophil said. "Ever since the Dark Portal was established, right up until it was destroyed by the Expedition, several years passed. Plenty of orc warlocks and Kirin Tor scholars studied it during that time, didn't they? Maybe Dalaran still keeps the coordinate runes."
+"I'd say Draenor's coordinates are the least thing to worry about," Morophil said. "Ever since the Dark Portal was established, right up until it was destroyed by the Expedition, several years passed. Plenty of orc warlocks and Kirin Tor scholars studied it during that time, didn't they? Maybe Dalaran still keeps the coordinate runes."
 
 "You want me to let Dalaran know I'm planning to build a little knock-off Dark Portal?" Jace asked.
 
@@ -102,4 +102,4 @@ Jace recalled what he'd seen in his dream and shook his head. "Thanks, Morophil.
 
 He glanced at his pocket watch and went on. "I've slept four or five hours already. That's about enough."
 
-"As you wish, master." Morophil said softly, her gaze suddenly shifting to the other side. A figure was standing over by the stone gate. Jace squinted — it was Sola.
+"As you wish, master," Morophil said softly, her gaze suddenly shifting to the other side. A figure was standing over by the stone gate. Jace squinted — it was Sola.

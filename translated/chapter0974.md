@@ -64,4 +64,4 @@ Crossing a black iron bridge, he caught a glimpse of the Dark Iron dwarf barrack
 
 In the Blackrock Mountain of today, the black dragons and fire elementals kept the orcs and Dark Iron dwarves locked in a stalemate—neither side could do anything to the other, which was why neither had the energy to expand outward. Even so, the orcs and Dark Iron dwarves still made constant small moves on all sides.
 
-If either side suffered a heavy blow while the other caught its breath, it would grow in strength—and then the ones who'd suffer would be Ironforge and Stormwind. Whatever Grede and the other Dark Iron dwarves thought, this wasn't a decision that could be made in a short time.
+If either side suffered a heavy blow while the other caught its breath, it would grow in strength—and then the ones who'd suffer would be Ironforge and Stormwind. Whatever Grede and the Dark Iron dwarves thought, this wasn't a decision that could be made in a short time.

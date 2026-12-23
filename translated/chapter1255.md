@@ -92,7 +92,7 @@ Jorin looked at the staff-like longbow leaning against Vereesa, then at Jace's c
 
 "Not far off from the leaders of the Sons of Lothar either!" Grede clapped Vereesa on the shoulder. "She's the younger sister of Alleria Windrunner herself!"
 
-Jace had expected Jorin to show displeasure at Vereesa's connection to the Sons of Lothar, but he hesitated little and instead seemed rather excited. "That Windrunner captain? That settles it, then. I can help."
+Jace had expected Jorin to show displeasure at Vereesa's connection to the Sons of Lothar, but he showed little hesitation and instead seemed rather excited. "That Windrunner captain? That settles it, then. I can help."
 
 "But in exchange," he added, "you'll have to do something for me too."
 

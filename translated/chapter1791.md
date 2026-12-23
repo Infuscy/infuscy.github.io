@@ -8,7 +8,7 @@ It was the same with the path the priest was taking now. He followed the corrido
 
 "The rest area is that way, sir and ladies." A young priest in a simple linen robe pointed in the direction they'd come from.
 
-"We're on our way to see a bishop. Thank you, brother." Jace said.
+"We're on our way to see a bishop. Thank you, brother," Jace said.
 
 The young priest nodded, but still seemed a bit doubtful. Jace and the others, however, hurried past a corner following the earlier priest, and the young man couldn't be bothered to intervene.
 
@@ -86,7 +86,7 @@ Sola and Vereesa already looked impatient. One was a green dragon who'd never ca
 
 Once they were away from the foyer, their pace quickened. In that delay, the priest had already disappeared somewhere. Luckily, the library was less chaotic than outside — the long corridor stretched far ahead. They hadn't chased long before they spotted the priest ambling unhurriedly up ahead.
 
-"Thank the Light. I mean it, gotta thank the Light for getting us through." Khadgar muttered. "And now I understand how you and Sabellian sneaked into Hellfire Citadel."
+"Thank the Light. I mean it, gotta thank the Light for getting us through," Khadgar muttered. "And now I understand how you and Sabellian sneaked into Hellfire Citadel."
 
 "You should ask those Shadow Council orcs at Auchindoun about that, mage..." Sola said quietly.
 

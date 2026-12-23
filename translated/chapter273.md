@@ -58,7 +58,7 @@ Waller was stunned for a moment. His lips moved but he didn't know what to say. 
 
 "He wanted me to help him find a powerful enough dead body. I took him to the Raven Hill Cemetery... He ultimately settled on a cavalry captain who'd fought the orcs in the Black Morass and died here in Darkshire."
 
-At that, he covered his face and sighed. "I was the one treating that cavalry captain at the time. I failed him — I couldn't heal his wounds, and I handed his body over to that dark-robed warlock. I must have been out of my mind. Because that man in black only had to chant a few incantations and my wife opened her eyes again after all that time. Even if he'd asked me to find a dead man who was myself, I'd have done it!"
+At that, he covered his face and sighed. "I was the one treating that cavalry captain at the time. I failed him — I couldn't heal his wounds, and I handed his body over to that dark-robed warlock. I must have been out of my mind. Because that man in black only had to chant a few incantations and my wife opened her eyes again after all that time. Even if the dead man he'd asked for had been me, I'd have done it!"
 
 By now, Waller's voice was nearly breaking into sobs. Jace asked, "You helped him perform the soul-transfer ritual, didn't you?"
 

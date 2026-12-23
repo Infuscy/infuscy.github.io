@@ -1,6 +1,6 @@
 ## Chapter 1050: Crossing the Deep Water
 
-The stretch from Stonard to the Swamp of Sorrows was far longer than Jace had expected.
+The stretch from Stonard to the Pool of Tears was far longer than Jace had expected.
 
 Perhaps it was because he'd gotten used to traveling with Sola as his ride, or because he'd traveled too many main roads and forgotten how hard it was to travel on foot through marshes and forests. A distance that should have taken roughly two days was now the third day, and he still couldn't see any change in the scenery around them.
 

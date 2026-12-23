@@ -24,7 +24,7 @@ The spire of the nearly finished Cathedral of Light caught the sun's glare. Jace
 
 "I know." The dwarf slung his bag over his shoulder and trudged toward the gate of the harbor, hauling his other parcels and box one step at a time.
 
-Back home, Jace opened the door to find everything already coated in a thick layer of dust. He gave it a quick cleaning, put his things away, and sat in the chair over here, leaning on the table to rest a while.
+Back home, Jace opened the door to find everything already coated in a thick layer of dust. He gave it a quick cleaning, put his things away, and sat in a chair, leaning on the table to rest a while.
 
 Morophil sat on the bed, one hand braced on the windowsill. "Master, are you really planning to try summoning an Ered'ruin?"
 
@@ -60,7 +60,7 @@ Morophil lifted the elven cloth bundle containing the Blade of Eternal Darkness 
 
 She grabbed Jace's wrist and drove the dagger into the pale-red skin of her own neck. Jace forced his arm back. "Sazeno could do this just as well."
 
-"What is that thing, anyway?" the succubus said coldly, moving aside.
+"As if that thing could," the succubus said coldly, moving aside.
 
 "I wouldn't do it even if you asked me, filthy sayaad!" Sazeno shrieked.
 

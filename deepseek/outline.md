@@ -1,6 +1,6 @@
 # Outline: How DeepSeek Works
 
-*A blueprint of DeepSeek-V4.1-Flash-1214. Working title, complete first draft, 22 December 2026.*
+*A blueprint of DeepSeek-V4.1-Flash-1214. Working title, complete first draft, 23 December 2026.*
 
 This book takes a reader who can program to a full understanding of how DeepSeek-V4.1-Flash-1214 is designed, trained and served. It has 31 chapters, about 370 pages: an opening chapter, then seven parts. At the end the reader has a complete build sheet: every shape, setting and training step that DeepSeek has made public, next to a clear list of what it hasn't. The book explains the whole process but contains no runnable training code.
 
@@ -399,7 +399,7 @@ Agents come back to the same long prompt many times, so a stored cache saves mos
 
 - **Main figure:** what is kept in GPU memory, host memory and SSD, and for how long.
 - **Reader's check:** a session of 64,000 tokens in 100 turns. Its entries take 57 MB, and its windows would take 280 MB. After a long pause, the replay reads 384 tokens instead of 2,816.
-- **Not public:** DeepSeek's own measurements of that error, which it calls negligible. Outside tests agree: vLLM saw no meaningful difference, and LMSYS counted 453 correct answers out of 480 with a replay on and with it off. It doesn't say which of its two replays it was.
+- **Not public:** DeepSeek's own measurements of that error, which it calls negligible. Outside tests agree: vLLM saw no meaningful difference, and LMSYS counted 453 correct answers out of 480 with a replay on and with it off. LMSYS doesn't say which of the two replays it used.
 - **Sources:** **V4.1** [§3.2.1](https://arxiv.org/html/2609.19969v1#S3.SS2.SSS1), [§3.2.2](https://arxiv.org/html/2609.19969v1#S3.SS2.SSS2); **V4** [§3.5.2](https://arxiv.org/html/2606.19348v1#S3.SS5.SSS2); **[1214 repository](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (`config.json`), **[deployment Q&A](https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md)**, [3FS](https://github.com/deepseek-ai/3FS), [V3/R1 inference overview](https://github.com/deepseek-ai/open-infra-index/blob/3122a25220273cb0806f591e52c4171bd869d8ad/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md), [DualPath](https://arxiv.org/abs/2602.21548), [Mooncake](https://arxiv.org/abs/2407.00079), [LMSYS's V4.1 post](https://www.lmsys.org/blog/2026-09-10-deepseek-v41), [vLLM's V4.1 post](https://vllm.ai/blog/2026-10-07-deepseek-v41-flash)
 - **Draft:** [chapters/27-keeping-the-cache-for-days.md](chapters/27-keeping-the-cache-for-days.md), 21 December 2026
 

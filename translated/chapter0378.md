@@ -2,7 +2,7 @@
 
 The next morning, Jace arrived at Malin's study. The door was open. When he pushed it, he found Malin inside talking with an apprentice.
 
-"Mr. Sesso, you've returned at just the right time," Malin said to the apprentice beside him, who looked no older than fifteen or sixteen. "You may go to class now, Mr. Magelt."
+"Mr. Sesso, you've returned at just the right time," Malin said, then turned to the apprentice beside him, who looked no older than fifteen or sixteen. "You may go to class now, Mr. Magelt."
 
 "Yes, Master." The apprentice bowed to Malin and left the room.
 
@@ -58,7 +58,7 @@ The imp should work well — that thing could cast Firebolt.
 
 Coming out of Malin's study, Jace retrieved the vial of spores from Ursula and headed to Alchemy Needs. He walked in and set the vial on the counter.
 
-Hearing a customer, the shopkeeper Ruth Lumere came out from the back, eyeing the vial with curiosity. "bog beast spores?"
+Hearing a customer, the shopkeeper Ruth Lumere came out from the back, eyeing the vial with curiosity. "Bog beast spores?"
 
 "Could you help me raise it, ma'am?" Jace asked, leaning on the counter.
 

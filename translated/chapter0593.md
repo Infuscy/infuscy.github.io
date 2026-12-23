@@ -70,7 +70,7 @@ Jace nodded, let out his breath, and stepped down onto a thick branch below. Ver
 
 "They'd probably have a glass of wine after dinner to celebrate," Jace said.
 
-Grede laughed. Jace helped each other along with him, and by the time they reached the base of the tree together, Mosa had more or less scouted out the area around the great tree.
+Grede laughed. Jace and Grede helped each other along, and by the time they reached the base of the tree together, Mosa had more or less scouted out the area around the great tree.
 
 Looking north from here, a grim, towering wall could be seen, along with a huge sealed archway.
 

@@ -100,7 +100,7 @@ The two young dragons flew deeper into the valley. Two giant silhouettes became 
 
 Nefarian was leaning against a slope, watching them. His body — barely held together by bone and sinew — was covered in burning flames. Whether they were the red dragon's flames or his own was unclear. The runes on his bones flickered like breathing, brightening and dimming with the passing flames.
 
-The Ata'mal Crystal on his chest, though tiny compared to his massive form, was barely visible. But Jace could still judge its weakness through his own perception and familiarity with its energy.
+The Ata'mal Crystal on his chest, tiny compared to his massive form, was barely visible. But Jace could still judge its weakness through his own perception and familiarity with its energy.
 
 Across from him, the somewhat smaller red dragon Vaelastrasz had his back to them, crouched low, staring the black dragon down.
 

@@ -26,7 +26,7 @@ Telogrus was the birthplace of the void elves as a race in the game — the name
 
 Jace didn't know whether this was the answer the face was looking for, but since it had asked in Thalassian rather than the Shath'Yar spoken by the Old Gods' servants, that was enough to confirm the face was addressing elves.
 
-"Telogrus... indeed." The face murmured, and the great gate rumbled open.
+"Telogrus... indeed," the face murmured, and the great gate rumbled open.
 
 So that was it. Jace's anxious heart settled slightly.
 

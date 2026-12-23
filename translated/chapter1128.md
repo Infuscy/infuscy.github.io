@@ -8,11 +8,11 @@ For him, coming in here felt a bit out of place, but for the two elves choosing 
 
 After putting down their luggage, the three of them had a simple lunch. When they returned to the corridor, Jace glanced at his pocket watch. "It's already afternoon now. Let's not waste too much time — let's head out and ask around now. Meet back at the inn in the evening?"
 
-"Good." The two elves said in unison.
+"Good," the two elves said in unison.
 
 "Are there any magic shops in the city, Magister Aeridania?" Jace asked.
 
-"Chilton's Magic Trick Shop," the magister thought for a moment. "And Matthew's Magic Shop. Both are quite professional casting-materials stores in this city. The mage Matthew's shop also sells some casting materials."
+"Chilton's Magic Trick Shop," the magister said after a moment's thought. "And Matthew's Magic Shop. Both are quite professional casting-materials stores in this city. The mage Matthew's shop also sells some casting materials."
 
 The two shops the magister mentioned were magic stores with some reputation not only in Stratholme but even in Stormwind's Mage Quarter. Jace was quite certain he'd heard both these names — Chilton and Matthew — before at the Wizard's Sanctum. He even knew Chilton was a Stormwind citizen who'd opened a shop in Stratholme.
 
@@ -42,9 +42,9 @@ Jace waved at him. The half-elf nodded politely, and after Jace walked over, ask
 
 "There are many, sir." The attendant smiled. "That elven mage lady who was just with you probably knows more clearly than I do."
 
-Jace frowned. "Mages coming from Quel'Thalas tend to pursue the quality of casting materials, don't care about price at all, and look down on casting methods like us hedge mages. You understand what I mean, right, sir?"
+Jace frowned. "Mages coming from Quel'Thalas tend to pursue the quality of casting materials, don't care about price at all, and look down on the casting methods of hedge mages like us. You understand what I mean, right, sir?"
 
-After hearing this, the half-elf let down a trace of the resistance in his heart and said, "I know there's a small shop on Festival Lane called 'the Grey Cloak,' sir. Some mages planning to go to Dalaran, or who got rejected by Dalaran, like to frequent there."
+After hearing this, the half-elf let go of some of his wariness and said, "I know there's a small shop on Festival Lane called 'the Grey Cloak,' sir. Some mages planning to go to Dalaran, or who got rejected by Dalaran, like to frequent there."
 
 "That sounds just right for me." Jace nodded.
 
@@ -88,7 +88,7 @@ The guard who'd mocked the poor soldier watched him go with an amused look, then
 
 Jace glanced over at the "zoo" again. It was quiet now.
 
-"See if there's anything I can help with — you don't look like you came here for the zoo," the guard took off his helmet.
+"See if there's anything I can help with — you don't look like you came here for the zoo." The guard took off his helmet.
 
 "I'm looking for 'the Grey Cloak,' sir." Jace nodded. "Do you know where that shop is?"
 
@@ -100,7 +100,7 @@ Jace gave a slight bow, then ducked into the alley beside him. The chaotic noise
 
 After walking for about half an hour, the sky was already getting a little dim. Jace glanced at his watch — it was only a little past five.
 
-Second intersection, turn right. Jace muttered under his breath as he approached the alley on the right, and at a glance saw the gray mage-hat sign deep in the alley. Stepping up the stairs and pushing open the shop door, a man who looked about fifty-something was sitting behind the counter carefully examining a wooden branch in his hands.
+Second intersection, turn right. Jace muttered under his breath as he approached the alley on the right, and at a glance saw the gray mage-hat sign deep in the alley. He stepped up the stairs and pushed open the shop door. A man who looked about fifty-something was sitting behind the counter carefully examining a wooden branch in his hands.
 
 He glanced at Jace, then returned his attention to the branch. "Something you need, young sir?"
 

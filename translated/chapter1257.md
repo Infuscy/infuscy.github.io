@@ -34,13 +34,13 @@ As he said it, he glanced at the succubus sitting sideways behind Jace. "Of cour
 
 Morophil inclined her head politely. Jorin pointed to a riverside hut that looked like a guard post and said, "You can rest there today. I'll bring some meat from the village to serve as provisions for tomorrow, when we head to the gorge to track down Durn. A few days ago in Garadar I saw many windrocs flying east — I think another aged clefthoof must have died over there. Today our hunters are likely to bring back a good haul."
 
-"No need, old friend — if you mean the day we arrived in Garadar," Grede said with some pride. "That clefthoof was killed by us, actually. We tracked your Garadar hunters' trail to find your village."
+"Not quite, old friend — if you mean the day we arrived in Garadar," Grede said with some pride. "That clefthoof was killed by us, actually. We tracked your Garadar hunters' trail to find your village."
 
 Vereesa rolled her eyes. Jorin looked at Grede in surprise. "You killed a clefthoof?"
 
 "You can drop the plural," Jace said, pointing to the ranger beside him. "Basically, she did it."
 
-"Impressive." Jorin exclaimed in Orcish, then switched back to Common. "Ever since Gul'dan launched the invasion of Azeroth, it's become very difficult for Nagrand to organize clefthoof hunts. Taking down a lone clefthoof is hard enough, let alone killing the leader of a whole herd. I think Durn's really going to shut that foul mouth of his for good this time."
+"Impressive," Jorin exclaimed in Orcish, then switched back to Common. "Ever since Gul'dan launched the invasion of Azeroth, it's become very difficult for Nagrand to organize clefthoof hunts. Taking down a lone clefthoof is hard enough, let alone killing the leader of a whole herd. I think Durn's really going to shut that foul mouth of his for good this time."
 
 "Then, first thing tomorrow morning when the sky lightens, I'll come back here. I'll bring a hunter we can trust to lead us to the gorge to track down that gronn."
 

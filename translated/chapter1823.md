@@ -28,13 +28,13 @@ A blue-robed mage hurried out, stepping over rubble. "Thank goodness for small m
 
 "Jace?" Khadgar looked up at him. "Stop staring. The priority is finding an exit and warning the outside. Or do you plan to stay trapped here forever?"
 
-"Let's cut the act, Tichondrius." Jace said.
+"Let's cut the act, Tichondrius," Jace said.
 
 The mage sighed in defeat and dissolved into a swarm of shadow bats.
 
 Just a shadow illusion — not even the dreadlord's real form. In a space this chaotic, it was hard to distinguish any magical energy. But for a warlock like Jace, this level of shadow energy disguise versus an actual living person... the difference was still obvious.
 
-"Kil'jaeden told me you weren't an opponent to take lightly. Especially with Ulthalesh's soul power — your strength might have surpassed Gul'dan." A low demonic voice came from beyond the walls. "But from what I've observed, you're nowhere near that orc."
+"Kil'jaeden told me you weren't an opponent to take lightly. Especially with Ulthalesh's soul power — your strength might have surpassed Gul'dan's." A low demonic voice came from beyond the walls. "But from what I've observed, you're nowhere near that orc."
 
 "Given everything I know about Ulthalesh's history, one could even call you... disappointing, Jace Sesso. Every master of Ulthalesh was a vanguard of the Burning Legion, capable of destroying a world alone. Even its previous owner — the eredar envoy Sataiel, sent to cleanse Azeroth a thousand years ago — though she failed the Great One's mission like her predecessors, her power was enough to betray the Legion and even threaten the Great One's dominion."
 
@@ -42,7 +42,7 @@ Just a shadow illusion — not even the dreadlord's real form. In a space this c
 
 "Then why haven't you left yet?" Jace cut him off. "Like every Nathrezim who's been exposed. Is this your last hiding place? Do you have to hold this ground, slow the other mage and me down, buy time for Kil'jaeden and Aegwynn to finish their summoning?"
 
-"Don't misunderstand my good intentions. Kil'jaeden still has hope for you." The demon's voice said. "Yes, he hates you. He nurses a burning desire for revenge. But he still must obey the Great One's will — to extend a final invitation to Ulthalesh's current master..."
+"Don't misunderstand my good intentions. Kil'jaeden still has hope for you," the demon's voice said. "Yes, he hates you. He nurses a burning desire for revenge. But he still must obey the Great One's will — to extend a final invitation to Ulthalesh's current master..."
 
 Jace didn't answer. He slit his palm, gathered the flowing blood, and quickly drew a summoning circle on the floor. He chanted as the circle neared completion. When the spell and the circle joined, fel light flared — just as the final line was drawn.
 

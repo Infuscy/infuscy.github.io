@@ -142,7 +142,7 @@ The library's arcane flow began to collide, explode, cancel itself out, like an 
 
 Jace didn't answer. He kept channeling the spell. Because he was afraid that if he let up for a moment, this terrifying shade would regather the full power of Karazhan around him and swallow him whole.
 
-"I understand your silence." The mage said. "The question is meaningless. But wherever it is, as long as my son is waiting for me there..."
+"I understand your silence," the mage said. "The question is meaningless. But wherever it is, as long as my son is waiting for me there..."
 
 Jace paused. The soul channel in his hand snapped.
 

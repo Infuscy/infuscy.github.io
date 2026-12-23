@@ -46,11 +46,11 @@ Of course. King Terenas had fallen too. Jace couldn't help thinking darkly — n
 
 "It matches Archmage Iceshard's speculation..." the prince murmured.
 
-"Listen to me, Prince Arthas." Jace said. "We need to evacuate every civilian from this city. I mean entirely. Northward — to Brill, Vandermar, Darrowshire, all the way to Stratholme. As far as possible."
+"Listen to me, Prince Arthas," Jace said. "We need to evacuate every civilian from this city. I mean entirely. Northward — to Brill, Vandermar, Darrowshire, all the way to Stratholme. As far as possible."
 
 "Why?" Arthas's brow furrowed. He looked back at the city's lights, steadying himself against a merlon. "Demons are everywhere out there. Doomguard legions keep trying to breach the walls. Once you leave these walls, there's no protection. I don't want to say this, Archmage Sesso, but it sounds like you're sending these people out to die. Staying here at least lets us hold out — our stores can last a month or two. Before the blizzard hit, the Kirin Tor sent word that the entire Alliance army, including Ironforge's forces, are marching here. Why would we abandon the city now?"
 
-"It's different now. Further resistance here is pointless." Jace said. "The Burning Legion has summoned its master to Fenris Isle. The Defiler Archimonde. When I flew here, I saw the army he's already summoned. The entire Lordamere Lake is covered in demons. Right now, as we speak, he may have finished his summoning ritual and started marching. Not a month or two — by this time tomorrow, this city could be leveled."
+"It's different now. Further resistance here is pointless," Jace said. "The Burning Legion has summoned its master to Fenris Isle. The Defiler Archimonde. When I flew here, I saw the army he's already summoned. The entire Lordamere Lake is covered in demons. Right now, as we speak, he may have finished his summoning ritual and started marching. Not a month or two — by this time tomorrow, this city could be leveled."
 
 "What? The Defiler? Leveled..." Arthas was stunned.
 
@@ -80,6 +80,6 @@ He steadied his breathing. "We'll stay too, Your Highness. With you, your father
 
 Arthas was about to turn up the steps when he paused and looked back. "Archmage Sesso, I... I want to apologize in person for what happened at the Chamber of Air that day. I believed the demons' lies. I doubted the entire Kirin Tor's decision because of it. I thought I was saving everyone, but I was just being led by the nose by those cunning demons."
 
-"None of that matters now." Jace said. "Go inform General Turalyon. This city could be attacked at any moment. We have to act now. May the Holy Light protect this city. And all of us."
+"None of that matters now," Jace said. "Go inform General Turalyon. This city could be attacked at any moment. We have to act now. May the Holy Light protect this city. And all of us."
 
 "May the Holy Light protect us all." Arthas nodded.

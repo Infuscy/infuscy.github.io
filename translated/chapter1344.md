@@ -44,7 +44,7 @@ Hearing this, the slightly mocking expression on Sabellian's face faded consider
 
 "That's impossible," the Dragon Prince said seriously.
 
-"I was corrupted. Jace and the others saved me, Prince Sabellian." Sola said. "And I believe that if Jace hadn't kept guiding me away from the shadow's influence, I wouldn't have made it this far. Queen Ysera knows too. She's very grateful for Jace's help."
+"I was corrupted. Jace and the others saved me, Prince Sabellian," Sola said. "And I believe that if Jace hadn't kept guiding me away from the shadow's influence, I wouldn't have made it this far. Queen Ysera knows too. She's very grateful for Jace's help."
 
 Needleflame, up ahead, kept turning her head to watch the three fel orcs conversing behind her. Only when Sabellian glanced at her did she obediently turn back.
 
@@ -74,7 +74,7 @@ As the forest grew sparser and the Bone Wastes drew nearer, Sola couldn't help a
 
 "We might run into Shadow Council orc patrols," Sola said. "Isn't that why we chose to walk instead of fly?"
 
-"Fair point." Sabellian said. "But I think even seeing them, there's still time to think of something. What do you think, Jace Sesso? We're a group of warlock emissaries from Hellfire Citadel..."
+"Fair point," Sabellian said. "But I think even seeing them, there's still time to think of something. What do you think, Jace Sesso? We're a group of warlock emissaries from Hellfire Citadel..."
 
 "I think Karabor is better," Jace said.
 

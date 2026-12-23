@@ -26,7 +26,7 @@ The worst of the storm seemed to have passed. Only the black clouds pressing low
 
 The murmuring among the passengers gradually died down. The captain and a group of goblins and a few human sailors were huddled together discussing something, their sharp, rapid voices carrying over the noise of the crowd on the lower deck.
 
-The goblins with hunting rifles were trained on the open hatches, most of which had been firmly locked shut.
+The goblins with hunting rifles had their guns trained on the open hatches, most of which had been firmly locked shut.
 
 Before long, a few goblins dragged out some ropes, forks, and a fishing net from the other side of the hold. A tall human sailor came out last, carrying a long pole.
 

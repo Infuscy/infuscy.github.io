@@ -18,7 +18,7 @@ Mosa frowned. Though Vereesa and Sola understood Darnassian, and Jace could foll
 
 The Grimtotem's gaze dropped to the dwarf. "You must be the one. Grede Thunderfist, the Thane?"
 
-"You know me." Grede said. "Yes, I'm Mosa Woodmane's fiance. Looks like my reputation travels faster than I do."
+"You know me," Grede said. "Yes, I'm Mosa Woodmane's fiance. Looks like my reputation travels faster than I do."
 
 "Auntie always tells us to keep our eyes on the whole world. The Grimtotem can't focus only on this prairie." Nathra turned her gaze to Vereesa. "We know more about the other continent than you might think, Lady Windrunner."
 
@@ -30,7 +30,7 @@ The Grimtotem's gaze dropped to the dwarf. "You must be the one. Grede Thunderfi
 
 "So the Grimtotem really are going to ally with the black dragons?" Mosa asked.
 
-"I don't think you have the right to criticize my aunt's decision, Mosa Woodmane." Nathra said. "I don't deny your efforts. You've studied the druidic way with the Kaldorei. You're now more skilled than any of our shapeshifters. But that doesn't change the overall situation of the centaur war. It'll take ten years or more for your students to reach your level. Where will we be by then?"
+"I don't think you have the right to criticize my aunt's decision, Mosa Woodmane," Nathra said. "I don't deny your efforts. You've studied the druidic way with the Kaldorei. You're now more skilled than any of our shapeshifters. But that doesn't change the overall situation of the centaur war. It'll take ten years or more for your students to reach your level. Where will we be by then?"
 
 "My efforts go beyond that. And there's already significant progress." Mosa sighed. "Regardless, I thought you understood how dangerous it is to ally with black dragons!"
 
@@ -46,7 +46,7 @@ Of course, Needleflame and Sabellian were one thing; Onyxia was another.
 
 Nathra Grimtotem glanced at Sola and Needleflame, who'd been silent. "Who are they?"
 
-"My name is Sola Shade." Sola said. "I'm also from Quel'Thalas."
+"My name is Sola Shade," Sola said. "I'm also from Quel'Thalas."
 
 "I can see that," Nathra said.
 
@@ -94,7 +94,7 @@ Nathra laughed. "So you've finally revealed your true purpose, Mosa Woodmane."
 
 "What do you mean?" Mosa asked.
 
-"You have a blood feud with my aunt's deceased husband — my uncle. Don't think I don't know you hate her too. You want revenge." Nathra said. "You're not confident in your own strength, so you brought this group. You made up a grandiose excuse..."
+"You have a blood feud with my aunt's deceased husband — my uncle. Don't think I don't know you hate her too. You want revenge," Nathra said. "You're not confident in your own strength, so you brought this group. You made up a grandiose excuse..."
 
 "You think I want to assassinate Magatha? At a time like this?" Mosa stepped forward into the muddy stream, looking up at the Grimtotem on the rise. "We've known each other for years, Nathra! You should know what kind of person I am."
 

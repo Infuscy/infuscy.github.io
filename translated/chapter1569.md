@@ -10,27 +10,27 @@ Lokhtos was sitting at the crossroads leading to his room, reading a worn scroll
 
 "Even if I weren't a shadow-wielder, I could feel the anticipation in your hearts." Lokhtos said once everyone was inside and the door was closed. "So I take it you've found a way into the rune-reinforcement ceremony."
 
-"Gerstahn, the leader of the Twilight's Hammer, is on our side now." Jace said. "She can get us in."
+"Gerstahn, the leader of the Twilight's Hammer, is on our side now," Jace said. "She can get us in."
 
 "You mean you've convinced that cult witch to help you assassinate Executus?!" Lokhtos asked in surprise.
 
-"She doesn't know about it yet." Jace said. "But she'll help us attend the ceremony, Master Lokhtos. Don't worry."
+"She doesn't know about it yet," Jace said. "But she'll help us attend the ceremony, Master Lokhtos. Don't worry."
 
-"No one can refuse a succubus, Master." Grede muttered, tilting his head toward Jace. Hearing the dwarf say this, Vereesa couldn't help but give Jace a slight sideways glance.
+"No one can refuse a succubus, Master," Grede muttered, tilting his head toward Jace. Hearing the dwarf say this, Vereesa couldn't help but give Jace a slight sideways glance.
 
 On the surface, the dwarf seemed to be implying the warlock had solved the problem by summoning a succubus. But what he was really insinuating was obvious to everyone present except the old smith.
 
 "I understand." Lokhtos nodded. "No need for honor with those element-worshiping fanatics, Mr. Jace Sesso. As long as we can be sure that demonic spells will still work inside Molten Core when the day comes."
 
-"We've already been into Molten Core once with that leader Gerstahn." Vereesa said. "We even faced the Flame Baron. That trip proved that even under that kind of fiery heat, the sayaad's charm doesn't fail."
+"We've already been into Molten Core once with that leader Gerstahn," Vereesa said. "We even faced the Flame Baron. That trip proved that even under that kind of fiery heat, the sayaad's charm doesn't fail."
 
 "You've already been to Molten Core?" Lokhtos asked. "What for?"
 
-"To find ways to destroy the other fire runes." Jace said. "To permanently stop Ragnaros and his offspring from crawling into this world from the Firelands, we need to destroy all seven fire runes as quickly as possible. That's what Lord Roccor told us."
+"To find ways to destroy the other fire runes," Jace said. "To permanently stop Ragnaros and his offspring from crawling into this world from the Firelands, we need to destroy all seven fire runes as quickly as possible. That's what Lord Roccor told us."
 
 "Lord Roccor certainly knows the fire runes' power better than I do." Lokhtos nodded. "So, did you find a way?"
 
-"Get Prince Thunderaan, whose soul is imprisoned by Ragnaros, to help us destroy the fire runes using elemental magic." Jace said.
+"Get Prince Thunderaan, whose soul is imprisoned by Ragnaros, to help us destroy the fire runes using elemental magic," Jace said.
 
 "The Windseeker?" Lokhtos said. "That maniac is no better than Ragnaros the Firelord, Jace Sesso. Why would he agree to help? He should know that even if he returned to this world intact, he wouldn't have the power to destroy the fire runes. He's the Prince of Air, but he can't compare to the power of winter."
 
@@ -40,11 +40,11 @@ The old smith took the vial from Jace and examined it for a moment. His coal-bla
 
 "Eternal Quintessence... you people have really done your homework this time. In the nearly two hundred years since I witnessed Ragnaros destroy half the Redridge Mountains, I've never felt as strongly as I do today... that the Firelord's plans are about to fail, and that Dark Iron dwarves might finally hold their fate in their own hands again."
 
-"You're not the only one who thinks so." Jace said. "Dagran Thaurissan also promised me that once Executus's rule is shattered, he'll help me deal with the pyromancers outside and send Shadowforge City's legions to assist us."
+"You're not the only one who thinks so," Jace said. "Dagran Thaurissan also promised me that once Executus's rule is shattered, he'll help me deal with the pyromancers outside and send Shadowforge City's legions to assist us."
 
 Hearing about the Dark Iron emperor, Lokhtos was silent for a moment. "He really said that? I'm surprised he'd choose to trust a human. From my experience, that young man won't even trust his own kin."
 
-"He doesn't trust enough." Jace said. "So he had the seven sages' souls take turns beating me up to make sure I wasn't a black dragon or red dragon infiltrating his palace before he'd speak his true mind."
+"He doesn't trust enough," Jace said. "So he had the seven sages' souls take turns beating me up to make sure I wasn't a black dragon or red dragon infiltrating his palace before he'd speak his true mind."
 
 "What?" Lokhtos asked. "He made you challenge the seven sages' souls?"
 
@@ -54,7 +54,7 @@ Jace looked at him, practically drooling. "What badge? There's no badge!"
 
 "That's not surprising. You're not a dwarf, so why would he give it to you?" Grede let out a slightly disappointed sigh.
 
-"Regardless, this means the situation is tilting further toward Ragnaros's opposition." Lokhtos said. "When Thaurissan decided to expel the Thorium Brotherhood back then, I felt he wasn't actually planning to destroy us. Even though he hadn't ruled this city for very long, I think he'd already realized whether Ragnaros was a curse or a blessing for this city."
+"Regardless, this means the situation is tilting further toward Ragnaros's opposition," Lokhtos said. "When Thaurissan decided to expel the Thorium Brotherhood back then, I felt he wasn't actually planning to destroy us. Even though he hadn't ruled this city for very long, I think he'd already realized whether Ragnaros was a curse or a blessing for this city."
 
 "But until you told me this, I couldn't be sure whether he was willing to give up the power the Firelord had given him."
 
@@ -64,37 +64,37 @@ Jace looked at him, practically drooling. "What badge? There's no badge!"
 
 "I'm sure that Flamewaker wasn't Executus himself." The ranger looked at the old smith. "Everyone knows the Majordomo usually hides in the deepest part of Molten Core, and only his subordinates live in the outer areas."
 
-"That could be Lucifron or Gehennas. Both flame lords like to patrol the outermost areas." Lokhtos said. "You're right, Quel'dorei. Both their powers combined couldn't compare to Executus's."
+"That could be Lucifron or Gehennas. Both flame lords like to patrol the outermost areas," Lokhtos said. "You're right, Quel'dorei. Both their powers combined couldn't compare to Executus's."
 
-"That's what I'm worried about." Vereesa said. "Grede will be launching a surprise attack, but what if Executus manages to dodge it and we end up in a stalemate? Dagran Thaurissan hasn't given up the option of continuing to follow Ragnaros even now... I'm worried that if the situation turns uncertain, or if Executus escapes, he'll betray us immediately."
+"That's what I'm worried about," Vereesa said. "Grede will be launching a surprise attack, but what if Executus manages to dodge it and we end up in a stalemate? Dagran Thaurissan hasn't given up the option of continuing to follow Ragnaros even now... I'm worried that if the situation turns uncertain, or if Executus escapes, he'll betray us immediately."
 
 "Don't doubt it. He definitely will." Jace nodded.
 
-"And the flame lord we saw always had two attendants — also Flamewakers like him." Vereesa said. "What about Executus?"
+"And the flame lord we saw always had two attendants — also Flamewakers like him," Vereesa said. "What about Executus?"
 
-"Roccor told me Executus usually has six to eight Flamewaker attendants protecting him." The old smith said. "He's even more suspicious of his own kind in Molten Core than he is of the Dark Iron dwarves in Shadowforge City."
+"Roccor told me Executus usually has six to eight Flamewaker attendants protecting him," the old smith said. "He's even more suspicious of his own kind in Molten Core than he is of the Dark Iron dwarves in Shadowforge City."
 
 Vereesa sighed and looked at Jace. Jace frowned too. Lokhtos was right — in the game, when you fought Executus, the hardest part wasn't him, but the large group of adds around him.
 
 Those couldn't even be called adds. A few of them were giant Flamewakers nearly his size, each with their own special tricks, posing every bit as much threat as Executus himself.
 
-"So when the time comes, you need to be patient. Don't strike the moment he approaches." Lokhtos said. "Wait until the ceremony is halfway through, when Executus and his two fire-priest attendants have all started casting and channeling the fire rune's reinforcement."
+"So when the time comes, you need to be patient. Don't strike the moment he approaches," Lokhtos said. "Wait until the ceremony is halfway through, when Executus and his two fire-priest attendants have all started casting and channeling the fire rune's reinforcement."
 
 "The fire rune's power is immense. Destroying it requires incredible divine force, and reinforcing it does too. At that point, Executus will need to draw power from the entire Molten Core, which will consume a terrible amount of mana. If you can interrupt the ceremony at that moment, it will wound him severely, leave him unable to react quickly, and make it hard for him to gather mana to counter the attack."
 
 "How long do we need to wait?" Vereesa asked.
 
-"It's hard to say exactly, but the ceremony will last a long time." Lokhtos said.
+"It's hard to say exactly, but the ceremony will last a long time," Lokhtos said.
 
-"I'll confirm with that Twilight's Hammer leader." Jace said. "She participated in the last reinforcement ceremony. She should know the whole process."
+"I'll confirm with that Twilight's Hammer leader," Jace said. "She participated in the last reinforcement ceremony. She should know the whole process."
 
-"Good." Lokhtos said.
+"Good," Lokhtos said.
 
 "Looks like we need to brush up on our acting skills in the next two weeks, little elf." Grede looked at Vereesa.
 
 "Indeed." Vereesa nodded. "But at least I don't have to pretend to be a dwarf anymore."
 
-"I'm more worried about Needleflame than your Twilight's Hammer disguises." Jace said. "If we have to attack in the latter part of the ceremony, that means Needleflame will have to carry the Sulfuron Hammer the whole way — and deep inside Molten Core."
+"I'm more worried about Needleflame than your Twilight's Hammer disguises," Jace said. "If we have to attack in the latter part of the ceremony, that means Needleflame will have to carry the Sulfuron Hammer the whole way — and deep inside Molten Core."
 
 "You think a black dragon would be worried about high temperatures, Jace Sesso?" Needleflame asked.
 

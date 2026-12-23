@@ -28,7 +28,7 @@ Once they had passed, the narrow corridor became quiet all of a sudden.
 
 Seizing the opportunity, Jace asked, "You said it's bad. How bad, exactly?"
 
-"There aren't many living prisoners in there," Morophil said. "The only living Expedition soldiers I saw were two of them, both human. And I'd guess they're not the ones that priest friend of ours mentioned going into Auchindoun together. They wouldn't last a month."
+"There aren't many living prisoners in there," Morophil said. "I only saw two living Expedition soldiers, both human. And I'd guess they're not the ones that priest friend of ours mentioned going into Auchindoun together. They wouldn't last a month."
 
 Jace thought of those soul shards and nodded. "I can imagine — especially considering why they took captives in the first place... What about that draenei? Dead too?"
 
@@ -64,7 +64,7 @@ After the imp vanished, Morophil slipped her hand sneakily inside Jace's cloak. 
 
 Jace grabbed her hand and pulled it out. "Are you out of your mind?"
 
-"It'd be drawing attention to our allies either way..." Morophil flicked her tail. "Isn't the more attention the better?"
+"It'd be drawing attention away from our allies either way..." Morophil flicked her tail. "Isn't the more attention the better?"
 
 "Cut it out," Jace said. "Let's head to the sanctum and see if we can help them slip over here."
 

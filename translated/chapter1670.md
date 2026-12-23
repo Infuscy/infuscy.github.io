@@ -8,7 +8,7 @@ Soldiers dealt with the remaining dragonkin while pulling the wounded from the e
 
 "I told you -- just buy me some time and I'd take care of the problem!" Jace shouted back.
 
-A black drake suddenly dove from above, Shadowflame in its mouth, aiming for Jace. Vereesa's rainbow-hued arrows streaked across the distance, punching through its shoulder and abdomen in rapid succession. The pain made the drake writhe, spilling flames everywhere as it crashed into the Mountain King's direction. Muradin Bronzebeard's laughter vanished instantly. He scrambled to dodge but was sent flying anyway.
+A black drake suddenly dove from above, Shadowflame in its mouth, aiming for Jace. Vereesa's rainbow-hued arrows streaked across the distance, punching through its shoulder and abdomen in rapid succession. The pain made the drake writhe, spilling flames everywhere as it crashed down in the Mountain King's direction. Muradin Bronzebeard's laughter vanished instantly. He scrambled to dodge but was sent flying anyway.
 
 "The battle isn't over! Regroup! Don't panic, warriors!" Varian Wrynn shouted, his voice rock-steady in the chaos.
 
@@ -64,9 +64,9 @@ Danath Trollbane was hurt worse than he let on. He kept insisting he was fine, b
 
 Kurdran walked over and patted his shoulder. "Get some rest. If those Kirin Tor mages' healing potions are as good as they say, you and your cousin might still make it back to carry Nefarian's big head into Stormwind!"
 
-"Stromgarde's soldiers have been at the front the whole time, and their commander took the worst wounds. When the Alliance wins, they deserve the title of 'dragon slayer' more than anyone else." Varian said quietly.
+"Stromgarde's soldiers have been at the front the whole time, and their commander took the worst wounds. When the Alliance wins, they deserve the title of 'dragon slayer' more than anyone else," Varian said quietly.
 
-"Thank you, King Varian. I'll relay your words to Galen." Danath said ruefully. Clearly, missing the chance to face Nefarian hurt this veteran more than his wounds.
+"Thank you, King Varian. I'll relay your words to Galen," Danath said ruefully. Clearly, missing the chance to face Nefarian hurt this veteran more than his wounds.
 
 Khadgar and the Kirin Tor mages used arcane magic to remove the fallen rubble, dragon bones, and dragonkin bodies -- each one the size of a small kodo or thunder lizard -- clearing a path wide enough for the allied army to advance.
 
@@ -84,10 +84,10 @@ Whether to find Lord Lothar's body, avenge family and friends lost in the Orc Wa
 
 He thought for a moment more, then lowered his voice. "Can Ulthalesh snatch those souls away?"
 
-"If we get closer, I can try." Jace said.
+"If we get closer, I can try," Jace said.
 
 "You know Ulthalesh's previous owner, right? The necromancer Sataiel, who was defeated by Guardian Scavell. She easily reaped all the troll souls in Deadwind Pass with Ulthalesh." Khadgar glanced at him.
 
 "I'm not Sataiel yet, Khadgar." Jace lowered his staff and took a breath. "But if you're okay with it, I can try."
 
-"Let's get closer first." Khadgar said.
+"Let's get closer first," Khadgar said.

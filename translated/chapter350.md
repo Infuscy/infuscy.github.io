@@ -1,4 +1,4 @@
-## Chapter 350: The succubus's First Day of Work
+## Chapter 350: The Succubus's First Day of Work
 
 By evening, the streets and gardens of the Mage Quarter were nearly empty.
 

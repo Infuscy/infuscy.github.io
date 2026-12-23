@@ -106,7 +106,7 @@ Vereesa said, "I brought four sheets. I sold two in the Trade District, but the 
 
 Jace held the paper between his fingers. "No. I've got to go back and ask the ink-and-paper shop owner first. You say sixty and it's sixty? I'm not a fool. You sold two for sixty silver — if you had that much money, would you be living this badly?"
 
-Though Jace pressed her question by question, Vereesa showed no sign of being unhappy at all. Instead, the tension that had been in her eyes this whole time, unable to dissipate, faded considerably.
+Though Jace pressed her with question after question, Vereesa showed no sign of being unhappy at all. Instead, the tension that had been in her eyes this whole time, unable to dissipate, faded considerably.
 
 She listened to Jace finish, then leaned against the wall beside her and took a deep breath.
 

@@ -78,7 +78,7 @@ Morophil was the first to push through the stench and step into the doorway, but
 
 Someone inside?
 
-Jace signaled the felhound to hide behind a distant pillar first, glanced inside, then covered his nose with his arm and stepped forward in.
+Jace signaled the felhound to hide behind a distant pillar first, glanced inside, then covered his nose with his arm and stepped inside.
 
 A few steps down the stairs, he found himself in a rather cramped dark chamber, the floor soaked with viscous liquid.
 

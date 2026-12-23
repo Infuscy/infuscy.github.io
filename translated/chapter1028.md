@@ -70,9 +70,9 @@ After saying goodbye to Sola and Grede waiting below the wall, Jace headed strai
 
 The figure over there heard his shout and looked over, immediately breaking into a surprised smile. "Jace!"
 
-It really was Amy. Jace had thought he'd misread things. Amy came over excitedly and hugged Jace. "Feels like it's only been a year or so since we last met, but it's like a whole lifetime, Jace."
+It really was Amy. Jace had thought he was seeing things. Amy came over excitedly and hugged Jace. "Feels like it's only been a year or so since we last met, but it's like a whole lifetime, Jace."
 
-"A year is a long time too," Jace said with a smile. "Ever since you left for Dalaran, Amy, I have to say, Stormwind hasn't smelled right to me."
+"A year is a long time too," Jace said with a smile. "Ever since you left for Dalaran, Amy, I have to say, Stormwind hasn't felt right to me."
 
 Amy laughed even happier. She pointed at the sign for the Gilded Rose across the square. "Come on, I'm buying you a meal."
 
@@ -150,7 +150,7 @@ If an ordinary mage saw this, they might think that for a member of the Kirin To
 
 But even though Jace knew next to nothing about the arcane, he sensed something deeply wrong in the effect that spell had produced. Because he heard faint elemental whispers—coming right from inside this wine glass.
 
-"Kranu, Mal," Jace repeated the sounds he'd just heard, looking up and lowering his voice. "You summoned a water elemental inside this wooden cup?!"
+"Kranu, Mal," Jace repeated the sounds he'd just heard, looking up and lowering his voice. "You summoned a water elemental inside this wine glass?!"
 
 This time Amy's expression completely changed. She was stunned for a moment. "You speak the elemental tongue?"
 

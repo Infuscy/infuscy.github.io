@@ -4,7 +4,7 @@ Lokhtos walked to the entrance of the deep passage, looked out at the Grim Guzzl
 
 "So what exactly are these flamewakers?" Grede asked, sitting down. "I only know that some Thorium Brotherhood folks back in Grim Batol called them fire lizards."
 
-"Yes, fire lizards, Grede." Lokhtos said. "As Dagran Thaurissan's de facto prisoner, the last time I saw their true form was nearly a hundred years ago. They're a group of horrifying crimson creatures — humanoid upper bodies and serpentine lower bodies."
+"Yes, fire lizards, Grede," Lokhtos said. "As Dagran Thaurissan's de facto prisoner, the last time I saw their true form was nearly a hundred years ago. They're a group of horrifying crimson creatures — humanoid upper bodies and serpentine lower bodies."
 
 "Sounds like a naga's cousins," Grede said.
 
@@ -22,7 +22,7 @@ But he did recall the wall paintings related to flamewakers in the Shadowforge C
 
 Back then, he'd thought it was just Dark Iron sculptors exaggerating their idol. But based on what Lokhtos was saying, it wasn't purely artistic license.
 
-"You have faced the legendary Deathwing himself." Lokhtos said. "I have no doubt that a flamewaker is no match for you, Lord Grede Thunderfist."
+"You have faced the legendary Deathwing himself," Lokhtos said. "I have no doubt that a flamewaker is no match for you, Lord Grede Thunderfist."
 
 Grede hemmed and hawed nervously. "Strictly speaking, I can't say I *faced* Deathwing that time, Master Lokhtos. But I did fight the Black Dragon Princess Onyxia. Gave her a few good whacks on the head. Though that time, the Skyshatter of Khardros Wildhammer that you gave me didn't exactly cooperate..."
 
@@ -36,7 +36,7 @@ But compared to when he'd first learned she was a black dragon, he was much more
 
 "This time I've got the Sulfuron Hammer," Grede said. "There's no way I'll let those so-called fire lizards survive like the black dragon did... Where do they live in Shadowforge City?"
 
-"As far as I know, one flamewaker lives in Shadowforge City's deepest reaches, near Thaurissan's palace." Lokhtos said. "It's the flamewaker closest to ordinary dwarven citizens, responsible for relaying messages between the depths of Molten Core and Shadowforge City. Dagran Thaurissan likes to call it the Ambassador."
+"As far as I know, one flamewaker lives in Shadowforge City's deepest reaches, near Thaurissan's palace," Lokhtos said. "It's the flamewaker closest to ordinary dwarven citizens, responsible for relaying messages between the depths of Molten Core and Shadowforge City. Dagran Thaurissan likes to call it the Ambassador."
 
 When Lokhtos mentioned the Ambassador, Jace immediately knew who he meant.
 
@@ -62,7 +62,7 @@ In Jace's subconscious, the step of facing the Majordomo was still far off... By
 
 "Where is he? Inside Shadowforge City?" Grede asked.
 
-"No." Lokhtos said. "Right now, he's in the deepest reaches of Molten Core, consulting with his advisors and lieutenants about how to drive the Dark Iron dwarves against the black dragons and orcs, spreading flames and heat around Blackrock Mountain... But he doesn't stay hidden in there forever."
+"No," Lokhtos said. "Right now, he's in the deepest reaches of Molten Core, consulting with his advisors and lieutenants about how to drive the Dark Iron dwarves against the black dragons and orcs, spreading flames and heat around Blackrock Mountain... But he doesn't stay hidden in there forever."
 
 "Molten Core... isn't the fire elementals' homeland. It's just the borderland between the plane of fire and our world. Ragnaros the Firelord, his children, his servant the Majordomo, and countless fire lizards — their ultimate goal is to merge the place they call Sulfuron with Khaz Modan and the entire continent, burning everything here to ash. Creating Molten Core and enslaving the Dark Iron clan is only the first step in that grand plan. If neither we nor the black dragons can stop his ambition, then one day, Stormwind and Ironforge, even Lordaeron, will become a burning hell."
 
@@ -114,6 +114,6 @@ Lokhtos said, "The mages of Shadowforge City have always had their loyalty to th
 
 "If that's not enough — the Thorium Brotherhood has many of his old correspondence records. If those fell into the pyromancers' hands, his fate would be more than ten times crueler than the Thorium Brotherhood members caught at the Black Anvil. The entire mage circle of Shadowforge City would be implicated."
 
-"That's reassuring to hear, Master Lokhtos." Jace said.
+"That's reassuring to hear, Master Lokhtos," Jace said.
 
 "Take my ring. It'll let him know you can be trusted." Lokhtos handed Jace the Dark Iron ring.

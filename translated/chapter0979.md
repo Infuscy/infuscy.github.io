@@ -16,13 +16,13 @@ Jace smiled. "Gold can't buy my loyalty. I work only for myself, orc. If you coo
 
 The orc had a point. As a Blackrock orc, walking the path of defying Blackrock Spire meant there wasn't a single place left in the entire Eastern Kingdoms where he could lay his head.
 
-He'd abandoned every viable path and chosen a road to certain death—such was his hatred of serving as slaves beneath the black dragons. Having already cast off the black dragons, he certainly wasn't about to let himself be manipulated by a human like Jace.
+He'd abandoned every viable path and chosen a road to certain death—such was his hatred of serving as a slave beneath the black dragons. Having already cast off the black dragons, he certainly wasn't about to let himself be manipulated by a human like Jace.
 
 Just as Sorgaden had said, this orc had a tenacious will. One could imagine his comrades were probably equally hardened characters—otherwise they wouldn't have died under a succubus's torment without revealing anything useful.
 
 But no matter what kind of person someone was, they had something they treasured. Jace was confident this orc hadn't joined the Blackrock Spire rebels purely to escape the black dragons. If that were all, he could have simply walked away like the warlock Kagel had. So long as you enlisted in Blackrock Spire, there were always patrols to the Burning Steppes—find an opportunity to slip away and no one would be the wiser.
 
-Short of orcs being hunted down across the entire continent, and with Blackrock Spire's orcs having nowhere else for the Horde to settle after Grim Batol's fall, more orcs would probably have tried to leave.
+Had orcs not been hunted across the entire continent, and had the Horde had anywhere else to settle after Grim Batol's fall, more orcs would probably have tried to leave.
 
 So he must have his own purpose—cracking the black dragons' magic, then overthrowing the rule of the so-called "Advisor," the black dragon prince Victor Nefarius in truth, and saving the entire Blackrock clan from the Blackhand brothers who'd brought the black dragons here?
 
@@ -88,7 +88,7 @@ Even the air of defiance that had let him look through the human before him had 
 
 The orc swallowed, then nodded.
 
-Jace continued. "I suspect Victor Nefarius has sent black dragons to Stormwind in person, transforming into a human. So I must master that incantation to find his true form."
+Jace continued. "I suspect Victor Nefarius has sent a black dragon to Stormwind in person, transformed into a human. So I must master that incantation to find his true form."
 
 "A woman," the orc said. "I've seen that human woman."
 

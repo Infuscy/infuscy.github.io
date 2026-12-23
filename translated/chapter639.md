@@ -84,7 +84,9 @@ Jace shook his head.
 
 "I tried to talk her out of it several times," Grede said, looking helpless. "I meant — best to follow you first and see what you were really up to. But she refused. She insisted on coming head-on to hit you. There aren't even rangers like that in Quel'Thalas…"
 
-Jace forced his mouth open against the searing pain across half his face, let out a breath, and managed to glance at Grede. "But I do think you had it coming too," the dwarf added, scratching his beard.
+Jace forced his mouth open against the searing pain across half his face, let out a breath, and managed to glance at Grede.
+
+"But I do think you had it coming too," the dwarf added, scratching his beard.
 
 Jace looked at the two of them in front of him, swallowed the saliva and blood in his mouth, and swallowed down the surge of emotion that had nearly broken free and spiraled completely out of control.
 

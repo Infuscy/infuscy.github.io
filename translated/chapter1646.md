@@ -10,7 +10,7 @@ Back when he had tested Khadgar's revised Hand of Gul'dan in the canyon outside 
 
 This time, with endless demon souls trying to flee into the Twisting Nether at his disposal and Ulthalesh's amplification, the resulting power was incomparable to that test cast. It was not even in the same league as the Hands of Gul'dan Jace had summoned before. Not to mention the wild demons that had leaped from the meteor's explosion.
 
-Those few Ered'ruin, and the imps, Mo'arg servants, and felhounds under their command — Jace did not care whether they were genuinely loyal to him or Kallrez's orders, whether driven by fear or greed for souls. Before them were countless mortals terrified by the shadow bombardment. Why not feast while the feasting was good? Fighting the high-ranking Ered'ruin outside held no advantage. If they were killed, their souls might be eaten as well.
+Those few Ered'ruin, and the imps, Mo'arg servants, and felhounds under their command — Jace did not care whether they were genuinely loyal to him or merely following Kallrez's orders, whether driven by fear or greed for souls. Before them were countless mortals terrified by the shadow bombardment. Why not feast while the feasting was good? Fighting the high-ranking Ered'ruin outside held no advantage. If they were killed, their souls might be eaten as well.
 
 Jace knew Khadgar was a rare magical genius, both in arcane arts and void magic. The fact that the Kirin Tor had sent a seventeen-year-old to Karazhan, where he had quickly earned Medivh's favor, was proof enough. No further demonstration needed.
 

@@ -24,7 +24,7 @@ More importantly, right now he did not know what to do anyway.
 
 The countless souls that had surrounded him moments ago had already departed for where they needed to go — the legendary Grey Realm, or the Shadowlands, or the Emerald Dream, or the Twisting Nether.
 
-Struck by Ulthalesh's Death Grip after losing the power to hold them, the demon lord's attempt to reap and absorb his final master had forced him to set those souls aside temporarily. Though they were trapped here, many had retained some or nearly all of their consciousness.
+Once Ulthalesh's Death Grip had struck him and he had lost the power to hold them, the demon lord, still trying to reap and absorb his final master, had been forced to set those souls aside for the moment. Though they were trapped here, many had retained some or nearly all of their consciousness.
 
 And those who stayed — especially the mindless ones who tried to devour other souls in the chaos — were gradually drowned in the flood of arcane power as the new master replaced the old. They were consumed entirely, without exception.
 
@@ -106,7 +106,7 @@ The dwarf ran up to Jace, staring hard into the eyes of this man who had suddenl
 
 "What is that, Grede?" Mosa asked, worried. "Are you sure he's in any condition to be drinking random things?"
 
-"Never mind what it is." Grede insisted. "Drink first. You have to drink it!"
+"Never mind what it is," Grede insisted. "Drink first. You have to drink it!"
 
 "Alright, alright, Grede."
 
@@ -146,7 +146,7 @@ He turned to the tauren beside him and mumbled thickly, "Tell me this is real, M
 
 But even as he said it, he had to lower his head and blink rapidly.
 
-"It really did work. Remarkable." Sabellian said. "I'm curious what this method was originally meant to resurrect, Khadgar. It looks like everything was nearly ready — just needed a suitable conductor."
+"It really did work. Remarkable," Sabellian said. "I'm curious what this method was originally meant to resurrect, Khadgar. It looks like everything was nearly ready — just needed a suitable conductor."
 
 Khadgar coughed a few times, as if pulled back to reality. "I know the Order of Tirisfal has been disbanded and the Kirin Tor has taken heavy losses, but some things still cannot be shared with outsiders. I'm sorry I can't satisfy your curiosity, Prince Sabellian."
 

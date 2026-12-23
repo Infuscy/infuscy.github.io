@@ -42,7 +42,7 @@ A ball of scorching fire instantly swallowed the small stone. The entire room he
 
 After the explosion, the obsidian fragment was blown to the back of the room. The larger piece had shattered into three more fragments, and the smaller one had a sharp corner chipped off from the impact. Yet the power contained within hadn't dissipated.
 
-The two of them took the fragments that had been blown scattered and collected them back together. "It's not afraid of fire elemental power?" Zardeth asked, staring at these fragments.
+The two of them gathered the scattered fragments back together. "It's not afraid of fire elemental power?" Zardeth asked, staring at these fragments.
 
 "Remember what I said before?" Jace said. "The Old Gods' servants use them to summon elemental power. In Silithus, these stones are called 'Wind Stones' precisely because they call upon the aid of wind elementals there. Many of Azeroth's elementals obey those Old Gods. Perhaps for this reason, its power is also highly resistant to fire. That's my best guess."
 

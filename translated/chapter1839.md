@@ -50,7 +50,7 @@ At his bedside sat a Kaldorei druid. Deep green hair and a beard covered half hi
 
 His Common had a heavy accent but was fluent enough to match a native speaker. Jace didn't need Sola's help to recognize who this was.
 
-A long time ago, his younger brother had eyes like those — but Jace hadn't treasured them. This man before him hadn't been gifted such a blessing at birth, but now it fell to him to give those extraordinary eyes an even greater meaning.
+A long time ago, his younger brother had eyes like those — but he hadn't treasured them. This man before him hadn't been gifted such a blessing at birth, but now it fell to him to give those extraordinary eyes an even greater meaning.
 
 "Master Malfurion Stormrage," Jace said quietly.
 

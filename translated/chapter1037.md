@@ -64,7 +64,7 @@ The moment Ragnaros's name came up, Jace felt the lava river beneath his feet se
 
 "Lava worms are dangerous, but I don't dislike them." The dwarf turned his head as he walked. "You know why?"
 
-Jace shook his head. Lokhtos continued explaining, "Because they represent a possibility that cannot be tamed. Even fire, even with lava flowing through their bodies, deep in the bowels of Shadowforge City, in the place closest to the Firelands, they still do not submit to the will of the Firelord Ragnaros."
+Jace shook his head. Lokhtos continued explaining, "Because they represent a possibility that cannot be tamed. Even with fire and lava flowing through their bodies, deep in the bowels of Shadowforge City, in the place closest to the Firelands, they still do not submit to the will of the Firelord Ragnaros."
 
 These lava worms actually weren't under the Firelord's control?
 

@@ -26,7 +26,7 @@ Still, Vereesa squinted and smiled.
 
 "What messy beard?" Vereesa deliberately looked him over. "All I see is the glorious battle scars from your death match with Ragnaros the Firelord."
 
-"Easy for you to say." Jace muttered. "I'd rather the Firelord had burned me cleaner. Finding a razor in Shadowforge City right now is harder than finding a Wildhammer."
+"Easy for you to say," Jace muttered. "I'd rather the Firelord had burned me cleaner. Finding a razor in Shadowforge City right now is harder than finding a Wildhammer."
 
 "What kind of brain comes up with such a stupid joke?" Grede frowned in their direction.
 

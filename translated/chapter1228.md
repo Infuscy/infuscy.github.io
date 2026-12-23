@@ -4,7 +4,7 @@ Just as the Shadow Council orcs had said, the sky over the Bone Wastes had been 
 
 Jace had no desire to fight a pack of black dragons head-on in a vast wasteland with almost no cover — especially considering their numbers might be alarmingly large. Once they called for help, who knew how many reinforcements would come rushing in. Once things got tangled up, it would be nearly impossible for the group to get out without casualties.
 
-Thinking about it, it was a good thing they hadn't impulsively decided to have Sola fly across the Bone Wastes — that truly would've been a narrow escape from death.
+Thinking about it, it was a good thing they hadn't impulsively decided to have Sola fly across the Bone Wastes — that truly would've been almost certain death.
 
 Between now and the day the Dark Portal was reopened by the Burning Legion twenty years from now, most of the adult black dragons here would die at the hands of the Legion's demons and the gronn of the Blade's Edge Mountains. By the time players arrived on this shattered wasteland, there wouldn't be many adult black dragons left.
 
@@ -112,6 +112,6 @@ Judging by the sound, the one sitting on it was a female ranger in a green cloak
 
 "We're not enemies." Jace raised a hand and looked back and forth between the two. "We came from Azeroth. I'm Jace Sesso, from Stormwind. This is Vereesa Windrunner, Ranger Lord of Quel'Thalas. If you're a member of the Farstriders, you should recognize her."
 
-The ranger frowned in disbelief, narrowed her eyes, and carefully studied the female elf before her, then hesitated and looked toward her companion on the nether ray across.
+The ranger frowned in disbelief, narrowed his eyes, and carefully studied the female elf before him, then hesitated and looked toward his companion on the nether ray across.
 
 At that moment, the ranger on the other nether ray pushed back her hood, revealing golden hair. She removed her goggles and asked in an almost trembling voice: "Ve... Vereesa?"

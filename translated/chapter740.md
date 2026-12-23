@@ -6,7 +6,7 @@ Then he informed the Stonewatch soldiers of his departure and set off at once fo
 
 After spending a night resting at Lakeshire and three days traveling north over the Redridge Mountains, he arrived at the valley once more. The orc camp had been tidied up by the warlocks to a far more presentable state than before — it looked as though the group was planning to settle here for a while.
 
-Coming to the cliff's edge and looking down at the altar surrounded by lava, Kallrez was still half-kneeling exactly as he'd been when Jace left.
+When he came to the cliff's edge and looked down at the altar surrounded by lava, Kallrez was still half-kneeling exactly as he'd been when Jace left.
 
 Morophil came over. "When you set out for here… I sensed your thoughts, master. I've been waiting for your arrival ever since. Being alone here is truly unbearable."
 
@@ -18,7 +18,7 @@ Morophil leaned closer. "Then should I switch to a different persona? For instan
 
 Morophil whispered close to his ear: "Did I needle you? Perhaps. But there's not a shred of hostility in it, master — nothing but my uncontrollable jealousy…"
 
-Reaching the platform of the Altar of Storms, Kallrez finally raised his head. His shield-like pauldrons and broad chest plate scraped against each other with a grating metallic sound that, under the magic of the binding circle, echoed as though reverberating from the depths of some impossibly distant valley.
+As Jace reached the platform of the Altar of Storms, Kallrez finally raised his head. His shield-like pauldrons and broad chest plate scraped against each other with a grating metallic sound that, under the magic of the binding circle, echoed as though reverberating from the depths of some impossibly distant valley.
 
 After fighting those gnolls and the voidwalker inside the mage tower, facing a doom lord this time, Jace immediately felt an overwhelming pressure — even though the creature was firmly bound and under his enslavement, the sensation was that of something from an entirely different plane of existence.
 
@@ -34,7 +34,7 @@ Demisette replied, "After Mor'zul left, none of us has dared ask him any questio
 
 "Where did Mor'zul go?" Jace asked.
 
-"He went back to Moonbrook to fetch things — since he's planning to settle here for a while too, he's probably going to bring over his unfinished research." Demisette answered.
+"He went back to Moonbrook to fetch things — since he's planning to settle here for a while too, he's probably going to bring over his unfinished research," Demisette answered.
 
 Jace nodded, hoping this fellow still remembered the teleportation circle incantation he wanted and would bring it along — that would save him a trip to Moonbrook.
 
@@ -54,11 +54,11 @@ The moment he heard the word, the demon lord laughed. "Did I mishear, or are you
 
 That doomguard had said this word meant "enslaved beast" — the name given by wandering Ered'ruin to their kin who'd joined the Burning Legion, deeply insulting to these soldiers of the Legion.
 
-Judging from Kallrez's reaction, that doomguard had been telling the truth. "So you do know what it means." Jace said.
+Judging from Kallrez's reaction, that doomguard had been telling the truth. "So you do know what it means," Jace said.
 
 "What exactly are you trying to say?" the demon lord asked in a low voice.
 
-"I want to learn your language." Jace said. "Next word."
+"I want to learn your language," Jace said. "Next word."
 
 He picked a short word from Dasmora's scroll and copied it onto the ground with a charred stick. The demon lord swept his eyes over it scornfully and said in Demonic: "Hide."
 
@@ -72,7 +72,7 @@ He didn't answer Kallrez's taunt head-on, but asked: "Then what's your ambition,
 
 "My ambition is to serve the Great Lord Sargeras with all I am," Kallrez said. "You know more about demons than I gave you credit for, Jace Sesso. Now you're not satisfied with controlling me by brute-force magic and intend to forge a master-servant pact with me instead? You arrogant scum — you're even more presumptuous than that slave Dasmora!"
 
-"Tell me the truth." Jace demanded. "That's an order!"
+"Tell me the truth," Jace demanded. "That's an order!"
 
 "I make no secret of my loyalty!" Kallrez roared. "Serving Lord Kil'jaeden, serving the Great Lord — that is my highest aspiration, whether you force it out of me with your magic or not…"
 
@@ -96,19 +96,19 @@ He wasn't the only one who felt this way. Even Morophil said: "It's not working,
 
 "Why?" Jace asked.
 
-"She's right." Kallrez said in a low voice. "Even if I were ordered to attempt to forge a pact, it would be a waste of time — because this isn't your heart's true desire, Jace Sesso. Not only do you not want me to go back — you're afraid I'll go back. I can sense it without any mind-probing magic, you laughable little clown. If you want to play at clever schemes… your fear and worry will prevent the pact from taking effect. If you want to reach a pact, first sincerely yearn for me to return to the Burning Legion…"
+"She's right," Kallrez said in a low voice. "Even if I were ordered to attempt to forge a pact, it would be a waste of time — because this isn't your heart's true desire, Jace Sesso. Not only do you not want me to go back — you're afraid I'll go back. I can sense it without any mind-probing magic, you laughable little clown. If you want to play at clever schemes… your fear and worry will prevent the pact from taking effect. If you want to reach a pact, first sincerely yearn for me to return to the Burning Legion…"
 
 The demon lord burst out laughing. Jace caught his breath — though he hadn't held out much hope to begin with.
 
-"Not everyone knows what they truly want, master." Morophil said with a smile. "Demon lords are no exception. You commanded him to speak his inner thoughts, and all he could produce was what he thought he wanted."
+"Not everyone knows what they truly want, master," Morophil said with a smile. "Demon lords are no exception. You commanded him to speak his inner thoughts, and all he could produce was what he thought he wanted."
 
 Kallrez shifted his gaze and fixed it on the sayaad. "You think you understand everything, sayaad — in reality you're just showing off your ignorance."
 
-"Go on, Morophil." Jace said.
+"Go on, Morophil," Jace said.
 
 "Yes, master." Morophil raised her head and gazed up at the colossal demon several times her size with an almost arrogant composure. "Just now, when he spoke the names of those demon lords, I sensed that one of the names affected him considerably. I could feel those complicated emotions within it — hatred, jealousy…"
 
-"Kazzak." Jace said. "I felt it too."
+"Kazzak," Jace said. "I felt it too."
 
 Though Kallrez had spoken all those names in roughly the same tone — after all, he'd spoken fast, rattling them off one after another — Jace had still sensed something off when he got to "Kazzak."
 
@@ -146,9 +146,9 @@ When the incantation was complete, his perception of the demon before him change
 
 Looking again at Demisette Cloyce, the female warlock watching all this from not far away, her expression was still deeply unnatural. "Remember your promise, Jace Sesso!" Kallrez warned.
 
-"I remember." Jace said softly. "I'll think of a way to kill him as soon as possible. Don't be hasty, Lord Kallrez."
+"I remember," Jace said softly. "I'll think of a way to kill him as soon as possible. Don't be hasty, Lord Kallrez."
 
-"But master, you still haven't finished writing the report your mentor Malin assigned you." Morophil said.
+"But master, you still haven't finished writing the report your mentor Malin assigned you," Morophil said.
 
 "Ah, that's right." Jace slapped his forehead.
 

@@ -2,7 +2,7 @@
 
 For this purchase of outerwear and cloak, Jace didn't go to Larson's or Duncan's — those two shops in the Mage Quarter. He bought a set of light-brown traveler's clothes, a dark-yellow mountain-lion-skin cloak, and a pair of black-gray runic leather boots in the Trade District, spending a total of seventy-one silver — most of it on that Alterac mountain-lion cloak, which was the pricey one.
 
-Dress too rich and you drew attention; dressed too poor and you invited trouble. If he was heading to Booty Bay to buy a potion worth ten gold, then a plain outfit totaling only a few silver all told would look a bit odd too.
+Dressed too rich, you drew attention; dressed too poor and you invited trouble. If he was heading to Booty Bay to buy a potion worth ten gold, then a plain outfit totaling only a few silver all told would look a bit odd too.
 
 Carrying the cloth bundle of new gear, he walked out of the shop and glanced up — still early.
 
@@ -46,7 +46,7 @@ The dockmaster was a sturdy old man. Without turning around, he said, "None toda
 
 The old man glanced at Jace. "Monday evening and Tuesday morning. The evening one's a goblin ship — fast, about ten days to get there. The Tuesday one's a Lordaeron merchant vessel, takes about half a month. Your choice."
 
-He was meeting the king on Monday, and rushing to prepare for the trip right after might be tight — but since there was a third of the journey's time between the two, Jace felt he didn't really have a choice.
+He was meeting the king on Monday, and rushing to prepare for the trip right after might be tight — but since the goblin ship cut the journey by a third, Jace felt he didn't really have a choice.
 
 "What's the price?"
 

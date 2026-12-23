@@ -64,7 +64,7 @@ Plugger was the same, of course. But the Dark Iron dwarves didn't seem to care m
 
 In any case, leper gnomes were a group that only appeared after the destruction of Gnomeregan. And right now, Gnomeregan was still perfectly fine — at least there was no obvious danger, since that unemployed gnome technician had been wanting to go home to find work. Naturally, there wouldn't be a leper gnome warlock coming to the Grim Guzzler to be the owner.
 
-So what had happened a few years from now?
+So what was going to happen a few years from now?
 
 How did a leper gnome warlock from Gnomeregan cross the mountains of Dun Morogh and the fierce winds of Searing Gorge to reach the base of Blackrock Mountain, enter Shadowforge City, and become the owner of the Grim Guzzler? And how did Mistress Nagmara here suddenly go from a wild demon who'd only recently gained freedom from the Blackrock Mountain war to forming a contract with another warlock and becoming his servant?
 

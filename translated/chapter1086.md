@@ -78,7 +78,7 @@ Jace could feel that it might not know what spell this was, but it had definitel
 
 Hearing these words, the imp shuddered all over.
 
-At the same time, Jace sensed an extremely faint trace on this little demon — but faint enough to be captured by his perception. It was a tiny flinch of vigor.
+At the same time, Jace sensed an extremely faint trace on this little demon — but just strong enough to be captured by his perception. It was a tiny flinch of vigor.
 
 This demon was instinctively trying to hide its vigor — or rather... its mana.
 

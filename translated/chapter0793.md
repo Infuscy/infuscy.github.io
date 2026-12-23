@@ -148,6 +148,6 @@ Jace pressed his lips together and lowered his hands. The stone hands on the gro
 
 Jace nodded. He understood perfectly well that the thing was anything but ordinary.
 
-Grede might not have realized it, but his Avatar form had also grown much taller than it had been during Grim Batol. For a moment Jace felt like he was fighting a Northrend vrykul who was absurdly fat and exaggeratedly muscular.
+Grede might not have realized it, but his Avatar form had also grown much taller than it had been at Grim Batol. For a moment Jace felt like he was fighting a Northrend vrykul who was absurdly fat and exaggeratedly muscular.
 
 Of course, he'd never seen a real vrykul in this world, but even a genuine vrykul giant surely couldn't be that terrifying.

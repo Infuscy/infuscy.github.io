@@ -2,7 +2,7 @@
 
 The succubus's command didn't send the room into immediate action — perhaps because she'd spread her influence over too many minds at once and come up short on power.
 
-"That man… is no outsider." Ursula murmured under her breath. "Jace, why—"
+"That man… is no outsider," Ursula murmured under her breath. "Jace, why—"
 
 "She's scrambling our brains. Damn demon, I'll kill… I'll…" Erlan, standing beside Zardeth, pressed a hand to his forehead and mumbled.
 
@@ -26,7 +26,7 @@ Watching Jace's eyes flick toward the others, the succubus said, "Ah, I was righ
 
 Jace spoke in Demonic. His command of the language was rough, but he got the meaning across clearly enough.
 
-"So you can do more than just recite incantations in Eredun, warlock." The succubus answered in the same tongue. "Who taught you?"
+"So you can do more than just recite incantations in Eredun, warlock," the succubus answered in the same tongue. "Who taught you?"
 
 "A sayaad huntress," Jace said. "She'll be paying you a visit."
 

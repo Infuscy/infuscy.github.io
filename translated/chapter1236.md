@@ -28,7 +28,7 @@ She raised her arm, and amidst a warm wind and dust that blew up without any war
 
 The soldiers' first reaction was, of course, a start. Considering that most of them were veterans who had survived the Orc Wars and had spent some time in Outland fighting black dragons, suddenly seeing another green dragon certainly wouldn't fill them with much reassurance.
 
-But when the natural wind that accompanied the green dragon's wingbeats blew past, when the warm breeze carrying a trace of healing and comfort wrapped around the scent of the homeland of Azeroth and swept across the river's surface, every soldier who felt this gust of wind—no matter how deep their hatred for black dragons or red dragons had once been—found it impossible to regard the beautiful Somaelir as an enemy.
+But when the natural wind that accompanied the green dragon's wingbeats blew past, when the warm breeze carrying a trace of healing and comfort wrapped up in the scent of the homeland of Azeroth and swept across the river's surface, every soldier who felt this gust of wind—no matter how deep their hatred for black dragons or red dragons had once been—found it impossible to regard the beautiful Somaelir as an enemy.
 
 Compared to the slightly turbulent emotions of the expedition soldiers, the gryphons were remarkably unflappable—at most they were buffeted by the wind the green dragon stirred up, tilting their heads to avoid the blades of grass and dust. They were elite war mounts who had tangled with black dragons, after all.
 

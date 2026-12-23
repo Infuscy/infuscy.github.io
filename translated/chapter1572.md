@@ -20,9 +20,9 @@ But the best part was that even he could barely tell whether this shadow power w
 
 Knowing Gerstahn carried the Old God's token, Executus probably hadn't paid much attention to the magic lingering around her mind. Either way, this hurdle was cleared.
 
-"The winter this year seems to have come earlier than usual because of the climate shift, Mr. Slovakia. So the fire rune reinforcement ceremony has been finalized for November 12th — two days earlier than we estimated." Gerstahn said. "But this suits me fine. I can't wait to prove my standing with the elementals to you, Madam Morophil. Master Slovakia will return to Shadowforge City then and tell you all about my perfect performance at the ceremony. You'll be proud of me."
+"The winter this year seems to have come earlier than usual because of the climate shift, Mr. Slovakia. So the fire rune reinforcement ceremony has been finalized for November 12th — two days earlier than we estimated," Gerstahn said. "But this suits me fine. I can't wait to prove my standing with the elementals to you, Madam Morophil. Master Slovakia will return to Shadowforge City then and tell you all about my perfect performance at the ceremony. You'll be proud of me."
 
-"I look forward to it, Gerstahn." Morophil said.
+"I look forward to it, Gerstahn," Morophil said.
 
 November 12th. So there was about a week left. That was enough time for Sola, disguised as a Dark Iron noble, to contact the SI:7 agent outside Blackrock Mountain and have them notify the dwarves.
 
@@ -46,17 +46,17 @@ So it was partly up to Grede, but also up to everyone else creating space for hi
 
 "What about the ceremony arrangements?" Jace asked. "For example, how many Flamewakers will attend the rune reinforcement ceremony, and the process."
 
-"The Majordomo didn't share the elementals' participation details with me, Master Slovakia." Gerstahn said. "If you want to know more, I can tell you about last year's ceremony. That'll give you some preparation."
+"The Majordomo didn't share the elementals' participation details with me, Master Slovakia," Gerstahn said. "If you want to know more, I can tell you about last year's ceremony. That'll give you some preparation."
 
 "I'd be very grateful." Jace nodded. "It's Molten Core, after all. This is my first time attending such a formal elemental ceremony."
 
-"Last year's ceremony, the Majordomo had ten powerful servants participate." Gerstahn explained. "Two priests assisted Executus in performing the ritual. Four Flamewaker guards with tridents were responsible for protecting the throne. Another four guards with spears were stationed below the throne dais alongside the Flamewakers, lava lords, and the massive core hounds, monitoring the Shadowforge citizens attending the ceremony."
+"Last year's ceremony, the Majordomo had ten powerful servants participate," Gerstahn explained. "Two priests assisted Executus in performing the ritual. Four Flamewaker guards with tridents were responsible for protecting the throne. Another four guards with spears were stationed below the throne dais alongside the Flamewakers, lava lords, and the massive core hounds, monitoring the Shadowforge citizens attending the ceremony."
 
 "There might be hundreds or even thousands of nobles, mages, and citizens attending. The ceremony will last a long time, and the Majordomo certainly doesn't want chaos. So as long as you remain humble, chant the prayers quietly alongside me and the most powerful elementals, don't do anything out of line, and let the ceremony proceed smoothly, that's enough."
 
 Jace listened, recalling Lokhtos's words. "After it starts, will the Majordomo guide the ritual together with the two priests?"
 
-"Yes." Gerstahn said. "The fire protection rune stabilizes all of Blackrock Mountain. It possesses supreme power, so the ritual's guides also need to prepare enough mana and maintain absolute focus."
+"Yes," Gerstahn said. "The fire protection rune stabilizes all of Blackrock Mountain. It possesses supreme power, so the ritual's guides also need to prepare enough mana and maintain absolute focus."
 
 "So there aren't other elementals helping at the top?" Jace asked.
 
@@ -64,7 +64,7 @@ Jace listened, recalling Lokhtos's words. "After it starts, will the Majordomo g
 
 Back at the Grim Guzzler, Jace immediately gathered everyone in his room and relayed what Gerstahn had told him.
 
-"I'll head out this afternoon to contact the SI:7 agent outside and inform them about the date change." Sola said.
+"I'll head out this afternoon to contact the SI:7 agent outside and inform them about the date change," Sola said.
 
 "Two priests, four guards." Vereesa wiped her lips with a finger, thinking for a moment. "We just don't know how strong the guards protecting Executus himself are. These flame monsters are enemies we've never fought before."
 
@@ -76,11 +76,11 @@ Grede pointed at himself with his thumb. "At least we know one Flamewaker guard 
 
 Vereesa raised an eyebrow slightly. "I have to admit, there's some truth to that, Grede."
 
-"Then we'll each take one." Needleflame said. "Me, Vereesa Windrunner, Sister Sola, Morophil..."
+"Then we'll each take one," Needleflame said. "Me, Vereesa Windrunner, Sister Sola, Morophil..."
 
-"We two can't attend the ceremony, little black dragon." Morophil said. "I can only follow once you've caused enough chaos inside. Otherwise, I might get pulled out of stealth by those powerful fire elemental watchers and cause trouble."
+"We two can't attend the ceremony, little black dragon," Morophil said. "I can only follow once you've caused enough chaos inside. Otherwise, I might get pulled out of stealth by those powerful fire elemental watchers and cause trouble."
 
-"And Morophil and Sazeno need to bring the Prince of Air's half-cage to us." Jace said. "The cage's radiating power can't be properly hidden in Molten Core. We can't take it in advance."
+"And Morophil and Sazeno need to bring the Prince of Air's half-cage to us," Jace said. "The cage's radiating power can't be properly hidden in Molten Core. We can't take it in advance."
 
 "I have to go too?" The imp looked up. "Can't I wait outside for your good news? Do you think my fire magic can deal even one point of damage to those fire elementals?"
 
@@ -90,13 +90,13 @@ Vereesa raised an eyebrow slightly. "I have to admit, there's some truth to that
 
 "Then you help your master watch the fourth one..." Needleflame started.
 
-"Don't forget about the two priests." Sola said. "We need to be prepared for the possibility that they might abandon the ritual and come stop us. Jace should probably deal with them, clearing the last obstacle for Grede."
+"Don't forget about the two priests," Sola said. "We need to be prepared for the possibility that they might abandon the ritual and come stop us. Jace should probably deal with them, clearing the last obstacle for Grede."
 
-"Sola's right." Jace said. "If those two priests can free themselves, they're no less threatening than the four guards."
+"Sola's right," Jace said. "If those two priests can free themselves, they're no less threatening than the four guards."
 
-"So the three of us need to keep four Flamewaker guards occupied." Vereesa said. "It's nearly impossible to summon natural forces for protection inside Molten Core. That sounds a bit difficult."
+"So the three of us need to keep four Flamewaker guards occupied," Vereesa said. "It's nearly impossible to summon natural forces for protection inside Molten Core. That sounds a bit difficult."
 
-"Don't be so pessimistic, little elf." Grede said. "I'll make sure it ends quickly. The Flamewaker guards might not even have time to lay a finger on you before their leader is dead. Then I'll join you quickly, and the numbers will even out."
+"Don't be so pessimistic, little elf," Grede said. "I'll make sure it ends quickly. The Flamewaker guards might not even have time to lay a finger on you before their leader is dead. Then I'll join you quickly, and the numbers will even out."
 
 "Maybe you'll be the one struggling against the Majordomo, and we'll have already killed all his guards and have to come help you!" Needleflame shot back.
 

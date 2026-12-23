@@ -24,7 +24,7 @@ The succubus answered, "They thought the commotion we were making was caused by 
 
 "You actually understood what those satyrs were saying?" Grede's eyes went wide. Then he caught himself and scratched his head. "Damn it, for a second there I'd almost forgotten this woman's a demon."
 
-Vereesa said, "You mean they've encountered a Quel'dorei mage before? And how do you know they were saying 'Darkeye' and not just talking about the corpses we ran into in the water cave?"
+Vereesa said, "You mean they've encountered a Quel'dorei mage before? And how do you know they meant Darkeye and weren't just talking about the corpses we ran into in the water cave?"
 
 "Too early to say for sure," Jace said. "Maybe if we search this temple top to bottom, we'll turn up some clues. By the way — are you hurt, Vereesa?"
 

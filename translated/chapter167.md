@@ -26,7 +26,7 @@ And he reminded himself: the moment any mage in that room sensed something off, 
 
 He cared about the Eye of Dalaran, sure — but he cared about his little life more. He absolutely could not expose himself as a transmigrator who could see the future.
 
-At half past three in the afternoon, Jace arrived early at the meeting spot. The building Dushan had told him about didn't have many people outside yet. They were close to the Violet Citadel now; the pedestrians on the street were almost all mages, every last one in purple or blue robes.
+At half past three in the afternoon, Jace arrived early at the meeting spot. The building Dushan had told him about didn't have many people outside yet. It was close to the Violet Citadel; the pedestrians on the street were almost all mages, every last one in purple or blue robes.
 
 Last night's rain had been on and off right up to now, and everyone was wearing broad mage hats and heavy cloaks. Look as he might, Jace was the only idiot out there going bareheaded.
 
@@ -44,7 +44,7 @@ The meeting started admitting people at four. When it would actually begin, Dush
 
 He didn't plan to go in early and wait for everyone to trickle in. Instead he holed up in the little park outside the domed building, pacing circles around a giant pine tree for shelter, reciting the key points of his prepared speech while keeping an eye out for Dushan.
 
-Just then Jace spotted a group of elves approaching quickly. The red-haired elf in the lead was walking fast, talking instructions to his companions as he headed through the door.
+Just then Jace spotted a group of elves approaching quickly. The red-haired elf in the lead was walking fast, giving instructions to his companions as he headed through the door.
 
 This must be the elven delegation coming to the Orcish symposium. Jace had considered that there might be elves at the meeting, but he genuinely hadn't expected this many.
 
@@ -76,7 +76,7 @@ Kael'fal said, "Aethas has a relative in the Reliquary. The Reliquary has never 
 
 Jace laughed. "Do the Farstriders handle guard duty too?"
 
-"Not normally." Kael'fal said. "But thanks to you and those brave dragon-slayers, Jace, black dragons have barely shown themselves the past couple of days. And General Sylvanas hasn't issued any new orders yet, and the Dalaran embassy's guards have all been assigned to protect the prince, so the Sunreavers' security falls to us rangers with nothing better to do."
+"Not normally," Kael'fal said. "But thanks to you and those brave dragon-slayers, Jace, black dragons have barely shown themselves the past couple of days. And General Sylvanas hasn't issued any new orders yet, and the Dalaran embassy's guards have all been assigned to protect the prince, so the Sunreavers' security falls to us rangers with nothing better to do."
 
 "Black dragons haven't been showing up the last couple days? Why?" Jace asked.
 

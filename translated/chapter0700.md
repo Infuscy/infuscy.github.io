@@ -28,7 +28,7 @@ The Order of Tirisfal's records on this demon language were scarce as it was. Th
 
 Could it be that Amy had tracked him instead?
 
-Could it be that because he had drunk the power of the Sunwell vial, tracing the Sunwell had led straight back to his own front door? "Are you certain, Amy?" Jace said. "Are you sure you tracked a Quel'dorei magister and not… me?"
+Could it be that because he had drunk that vial of Sunwell water, tracing the Sunwell had led straight back to his own front door? "Are you certain, Amy?" Jace said. "Are you sure you tracked a Quel'dorei magister and not… me?"
 
 "You? Why would you think that?" Amy said. "I'm familiar with your magical aura, Jace. Ah — you mean that you drank Sunwell water. No, absolutely not. I'm not so hopeless that I can't tell a human from an elf. This is most definitely not a magical trace you left behind."
 
@@ -58,7 +58,7 @@ Was he searching for Ulthalesh?
 
 Even if he had no such intention originally, after seeing Dasmora's scroll, he would certainly have ideas.
 
-After all, this was an ancient demonic artifact capable of reaping souls and brimming with unimaginably vast dark power. Once it was in his hands, let alone a senior magister… Dar'Khan probably wouldn't even care about the position of senior magister of Quel'Thalas by then.
+After all, this was an ancient demonic artifact capable of reaping souls and brimming with unimaginably vast dark power. Once it was in his hands… Dar'Khan probably wouldn't even care about the position of senior magister of Quel'Thalas by then.
 
 Still, Jace knew he couldn't jump to absolute conclusions about exactly how much Dar'Khan knew.
 
@@ -80,7 +80,7 @@ Relying on the fact that he and Vereesa had once done work for the Reliquary, pl
 
 Let's hope so.
 
-Even in the dead of night, the Great Library still held no small number of people. Leaving the library and coming outside, Vereesa was waiting for them. The moment she saw them emerge, she walked over, unable to contain herself.
+Even in the dead of night, the Great Library still held no small number of people. When they left the library and came outside, Vereesa was waiting for them. The moment she saw them emerge, she walked over, unable to contain herself.
 
 "Well? Did any of you find anything?"
 

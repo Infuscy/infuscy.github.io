@@ -64,7 +64,7 @@ About three days later, the terrain grew flatter and flatter. The green dragon s
 
 Somaelir kept staring straight ahead without turning her head, as if she'd been stunned into a trance.
 
-The closer they flew, the nearer they got. Any closer and they'd start drawing the attention of the sailing ships — even the harbor guards.
+They flew closer and closer. Any closer and they'd start drawing the attention of the sailing ships — even the harbor guards.
 
 "Let's not get too close to that area, Sola. Head for the woods on the cliffs to the southwest. Otherwise the gryphon riders might spot us," Jace warned. The green dragon seemed to snap out of her daze and acknowledged him.
 

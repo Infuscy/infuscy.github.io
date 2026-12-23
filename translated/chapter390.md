@@ -74,7 +74,7 @@ The felhound suddenly lunged toward Ursula, but before its tendrils could coil a
 
 Erlan tried to subdue the hound with a Fear incantation, but before he'd finished the first syllable, the demon let out an even more piercing shriek. Erlan's eyes rolled back on the spot, and he slumped against the wall, nearly unconscious.
 
-"How dare you attack my master!" Erlan's imp Gerkik shrieked in rage, raising its hands to conjure a ball of flame — only for the felhound to swallow it whole in one gulp!
+"How dare you attack my master!" Erlan's imp Gerkik shrieked in rage, raising its hands to conjure a ball of flame — only for the felhound to swallow the imp whole in one gulp!
 
 "Stop casting, you fools!" Morophil shouted. Zardeth, who also looked mid-incantation, hesitated at the yell.
 

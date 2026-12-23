@@ -1,6 +1,6 @@
 ## Chapter 620: The Master's Demon Runes
 
-Arriving at the Slaughtered Lamb that evening, the place was right in the thick of its bustle. Jarel was busy attending to customers and hadn't noticed Jace at the door at all.
+When he arrived at the Slaughtered Lamb that evening, the place was right in the thick of its bustle. Jarel was busy attending to customers and hadn't noticed Jace at the door at all.
 
 He made his way all the way to the basement. Jalane was packing up her things to leave. When she spotted Jace and Morophil, who had just materialized from the darkness, her eyes widened in surprise. "You're back, Jace. I had no idea…"
 
@@ -36,11 +36,13 @@ Morophil hopped up and lay down slowly, her legs dangling off the end. "This wil
 
 The imp dragged out Vyletongue's already-dried demon hides one by one and spread them out on the floor. The dark-blue runes on them still gave off a faint Shadow glow.
 
-"Where do we carve?" Jace asked. "Here, master."
+"Where do we carve?" Jace asked.
 
-Morophil unfastened her chest guard with a soft murmur, and a pair of full, pale-red breasts bounced free, laid bare before his eyes. "You're doing this on purpose, aren't you?"
+"Here, master."
 
-Jace asked it, instinctively averting his gaze. Though he spent every day with Morophil, he truly hadn't seen quite this much of her before.
+Morophil unfastened her chest guard with a soft murmur, and a pair of full, pale-red breasts bounced free, laid bare before his eyes. 
+
+"You're doing this on purpose, aren't you?" Jace asked, instinctively averting his gaze. Though he spent every day with Morophil, he truly hadn't seen quite this much of her before.
 
 "Why is master so shy?" Morophil sat up and leaned in close. "But I'm not doing this deliberately. The runes need to be carved near my heart, and the clothing over the outside would interfere with the completeness of the sigil's inscription…"
 
@@ -72,7 +74,7 @@ The imp said at once, "Don't, master. This isn't some troll or tauren ritual tat
 
 Then he snickered. "Though I've no idea what use this is to this brute… heh heh!"
 
-"I just want to know how he shot that black arrow through my shield — which rune that had to do with," Jace said, bringing the dagger to Morophil's skin.
+"I just want to know how he shot that black arrow through my shield — which rune was behind that," Jace said, bringing the dagger to Morophil's skin.
 
 He glanced at the rune's strokes once more, steadied his nerves with a deep breath, and slowly pressed the blade in. A bead of purple demon blood welled up along the point. Morophil let out a soft moan, and her tail coiled tightly around Jace's ankle. "That's it, master. Keep going…"
 

@@ -36,7 +36,7 @@ Where had these fellows been recruited from?
 
 Then Jace remembered what he'd heard from people chatting in the Lakeshire inn.
 
-The Wyrmcult in Lakeshire had disappeared. Even though after the Moonbrook demon disaster came to light, SI:7 could no longer cooperate with warlocks and felhounds to hunt dragonkin, the Wyrmcult in Moonbrook still hadn't regrouped. On the contrary, they'd grown fewer and fewer, until hardly anyone had heard of or seen traces of them.
+The Wyrmcult in Lakeshire had disappeared. Even though after the Moonbrook demon disaster came to light, SI:7 could no longer cooperate with warlocks and felhounds to hunt dragonkin, the Wyrmcult in Lakeshire still hadn't regrouped. On the contrary, they'd grown fewer and fewer, until hardly anyone had heard of or seen traces of them.
 
 Could it be that those Wyrmcult members had all hidden themselves here?
 

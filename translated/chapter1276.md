@@ -80,7 +80,7 @@ Their worry wasn't entirely unwarranted. Jace had, in fact, already steeled hims
 
 Back in the Bleeding Hollow village, Jorin found a pair of leather pants to put on, drank a bowl of meat broth, and only then started looking a bit more alive. Quite a few villagers who were worried about him gathered at the door and peered inside. It took several shooings before they all went home to sleep.
 
-Jace returned the clay jar containing his eye to the crypt and went in. Jorin laughed. "Having an ogre help summon me back using my own eye — if my father were still alive, he'd have dug out my other eye too."
+Jace returned the clay jar containing Jorin's eye to the crypt, then went inside. Jorin laughed. "Having an ogre help summon me back using my own eye — if my father were still alive, he'd have dug out my other eye too."
 
 "If we hadn't done this, he wouldn't even have had the chance to dig out the other one," Jace said.
 

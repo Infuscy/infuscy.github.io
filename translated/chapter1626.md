@@ -16,17 +16,17 @@ Khadgar kept glancing back at Morophil seated behind Jace. The demon was trying 
 
 "I don't blame them for being sensitive," Jace said. "Those death knight rumors that have been cropping up around Darkshire and Goldshire lately are probably connected to me. Besides, I was the one who reported the necromantic plague at Blackrock Spire to King Varian and the Cathedral of Light."
 
-"Don't tell me you've been riding this horse all over the place since I gave him to you." Khadgar said. "I recall telling you not to make a spectacle of it."
+"Don't tell me you've been riding this horse all over the place since I gave him to you," Khadgar said. "I recall telling you not to make a spectacle of it."
 
 "I've tried to keep a low profile." Jace shook his head. "I'm sure not many people have seen me riding Midnight. I avoid crowded areas as much as I can, and I put blinders on him to cover the fel energy. I didn't cut corners on those blinders, either. Before, even when I rode him into town, as long as he wasn't running like the wind, it was hard for anyone to tell him apart from an ordinary black horse."
 
 "You think there really are surviving death knights lurking around Elwynn?" Khadgar asked.
 
-"No solid evidence. Master Maginor Dumas has no news, and the Dagger Society hasn't spotted any traces either." Jace said. "Not like before, when people were actually wounded by death knights between Raven Hill and Darkshire, or when Medivh's treasure hunters stole something from someone—those stories all had real victims."
+"No solid evidence. Master Maginor Dumas has no news, and the Dagger Society hasn't spotted any traces either," Jace said. "Not like before, when people were actually wounded by death knights between Raven Hill and Darkshire, or when Medivh's treasure hunters stole something from someone—those stories all had real victims."
 
 "Or should we count the necromantic plague at Blackrock Spire in there? Vaelastrasz said those necromantic traces were more likely the Black Dragonflight's handiwork, but he couldn't rule out death knight involvement... Speaking of which, do you think it could be the Dark Riders of Karazhan? Could the legends stretching from Lordaeron to Duskwood be connected to your teacher's mercenaries?"
 
-"I won't say it's completely unrelated." Khadgar said. "But I've been working with the Curator to clean up the uncontrolled undead in Karazhan as thoroughly as possible—especially the ones tied to harmful curses Medivh left behind, like the ones trapping ghostly servants or the guests... we haven't found any traces of those Dark Riders."
+"I won't say it's completely unrelated," Khadgar said. "But I've been working with the Curator to clean up the uncontrolled undead in Karazhan as thoroughly as possible—especially the ones tied to harmful curses Medivh left behind, like the ones trapping ghostly servants or the guests... we haven't found any traces of those Dark Riders."
 
 "Does the Curator know where they all went?" Jace asked.
 
@@ -34,7 +34,7 @@ Khadgar kept glancing back at Morophil seated behind Jace. The demon was trying 
 
 "Ulthalesh," Morophil said softly. "They went to claim Ulthalesh."
 
-"Ah, the incident you mentioned before, Jace." The archmage said. "Looks like we don't have to worry about these fellows who can't even save themselves."
+"Ah, the incident you mentioned before, Jace," the archmage said. "Looks like we don't have to worry about these fellows who can't even save themselves."
 
 He looked at Jace and continued. "So, do you think the people spreading rumors in Lordaeron... are also spreading rumors in Stormwind?"
 
@@ -64,7 +64,7 @@ Jace looked up at him. "I think Ranger-General Sylvanas Windrunner might be plan
 
 "You really need that optimism right now, Jace. I'm not trying to turn you into a fool who ignores every possible danger. Don't think I'm nagging—what I'm saying is, no matter what, don't become the danger itself."
 
-"I understand, Khadgar." Jace said.
+"I understand, Khadgar," Jace said.
 
 He knew exactly what Khadgar was talking about. When Tirion Fordring and his son had descended from the sky, Jace had genuinely wondered if both paladins and the priests around them could be black dragons, or even dreadlords in disguise—even though the radiance in their hands had nearly outshone the blaze from Morophil's twin blades in her fury.
 
@@ -80,7 +80,7 @@ While hitching the horses, Khadgar glanced up at the spinning Taralfsin Crystal 
 
 "All the way from the bridge you've been scribbling in that notebook of yours, muttering incantations." The archmage pointed at the notebook on Jace's belt. "Don't think I can't guess what kind of 'preparations' you mean."
 
-"Fine. Since I brought you along, I wasn't planning to hide it." Jace said. "You'll know once we get to the Telogrus Rift."
+"Fine. Since I brought you along, I wasn't planning to hide it," Jace said. "You'll know once we get to the Telogrus Rift."
 
 "What, you plan to experiment with new magic in the Telogrus Rift?" The mage followed Jace up the steps. "The forest isn't big enough for your spells anymore?"
 

@@ -24,17 +24,17 @@ Some of them noticed the black dragon above, roaring and hurling rocks and fireb
 
 "Have you noticed, Jace?" Vereesa said, looking down. "Not a single Flamewaker."
 
-"Yeah." Jace said. "After Executus blew up the summit, those four that were climbing up disappeared too."
+"Yeah," Jace said. "After Executus blew up the summit, those four that were climbing up disappeared too."
 
-"Now that you mention it, I didn't see them either. I was ready to fight them when I chased after him." Grede said.
+"Now that you mention it, I didn't see them either. I was ready to fight them when I chased after him," Grede said.
 
-"Me neither." Needleflame said.
+"Me neither," Needleflame said.
 
-"The Arcanist Shazzrah is gone from the lava lake too." Vereesa said. "Since you asked me to note the distance from the mountain to the center of the lake on the way up, I checked that spot when Grede killed Executus. There were no Flamewakers there anymore -- just some fire elementals."
+"The Arcanist Shazzrah is gone from the lava lake too," Vereesa said. "Since you asked me to note the distance from the mountain to the center of the lake on the way up, I checked that spot when Grede killed Executus. There were no Flamewakers there anymore -- just some fire elementals."
 
 "He's not coming with the other elementals to surround us?" Grede asked.
 
-"No. No Flamewakers are coming this way, Grede." Vereesa said.
+"No. No Flamewakers are coming this way, Grede," Vereesa said.
 
 As they briefly talked, taking advantage of the lull in elemental attacks from below, a faint dragon roar echoed from somewhere ahead in the distance.
 
@@ -78,7 +78,7 @@ After Needleflame's tail spike took out the last lava elemental, everyone rushed
 
 "I'm fine." the green dragon said quietly. "I didn't think I could hold them off much longer. Executus teleported me into this ravine, and before I could get back, a bunch of elementals surrounded me."
 
-"I thought you'd been teleported out of Blackrock Mountain." Grede said. "Good thing Jace figured Executus wasn't that powerful."
+"I thought you'd been teleported out of Blackrock Mountain," Grede said. "Good thing Jace figured Executus wasn't that powerful."
 
 "Even if she had been teleported out of Blackrock Mountain, we'd still have to come look for her first, you stupid dwarf!" Needleflame shouted.
 
@@ -98,7 +98,7 @@ The group scrambled onto Sola's back. Grede asked: "Did any Flamewakers come to 
 
 The green dragon said: "A few guards followed the elementals and found this place. But once they sensed Executus was dead, they all left."
 
-"Maybe they all went to summon Ragnaros." Jace said.
+"Maybe they all went to summon Ragnaros," Jace said.
 
 In the game, Executus -- after being beaten off by players -- only performed a short ritual to summon Ragnaros. But since Dagran Thaurissan thought there was enough time to destroy the Flame Runes, it probably wouldn't be that fast.
 

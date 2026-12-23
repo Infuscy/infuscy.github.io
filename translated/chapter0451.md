@@ -12,13 +12,13 @@ Coming to a row of pews, Jace leaned close to his mother's ear. "Mom, I won't go
 
 "Why?" Henny tilted her head. "You've come all this way — just come pray to the Holy Light together with me..."
 
-"But a lot of people here know me," Jace said, pressing his lips together helplessly. "I'm taller than I used to be, and a lot thinner. With this messy hair as a bit of a disguise, they might probably not recognize me. But if I stand right next to you, I'll be easy to spot."
+"But a lot of people here know me," Jace said, pressing his lips together helplessly. "I'm taller than I used to be, and a lot thinner. With this messy hair as a bit of a disguise, they probably won't recognize me. But if I stand right next to you, I'll be easy to spot."
 
 Henny nodded. "Then sit in the back and pray with me? The Holy Light will understand, Jace."
 
 "The Holy Light's always understood me, Mom," Jace said.
 
-Henny moved on with the crowd. Jace sat in an empty seat to the side, watching his mother glance back three steps with loving concern, smiling at him from time to time. He smiled back.
+Henny moved on with the crowd. Jace sat in an empty seat to the side, watching his mother look back every few steps with loving concern, smiling at him from time to time. He smiled back.
 
 He looked up at the cathedral's pale, night-sky-like vaulted ceiling, the ornately decorated stone pillars, the sculptures of sword-bearing figures gazing down at the people in the center of the cathedral, the golden chandeliers, the stained glass that was almost blinding in the sunlight...
 
@@ -30,7 +30,7 @@ Hearing the greeting, Jace lowered his head and looked to his side. A middle-age
 
 "My name is Bethor Iceshard." The man extended a hand. "I am a member of the Kirin Tor, and also a magical advisor to the royal house of Lordaeron."
 
-"I've heard of your name, Archmage," Jace said, standing to shake his hand.
+"I've heard your name, Archmage," Jace said, standing to shake his hand.
 
 "You've heard of me?" Bethor Iceshard said with a smile. "That is a surprise."
 

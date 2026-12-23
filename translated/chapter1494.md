@@ -34,7 +34,7 @@ He didn't add that the mortals of Azeroth would never run out of threats. But fo
 
 "Besides," Jace said, "would you rather have another threat emerge that requires the world's greatest wizards to use the Destruction Potion to overcome, or would you rather a dangerous potion like that never need to be used at all?"
 
-"Don't ask an alchemist questions like that, Jace Sesso." Ursula said irritably, downing several gulps of wine. "Why don't you ask yourself: if Lady Vereesa Windrunner demands you send Lady Morophil out of the Windrunner estate or she won't marry you, what would you choose?"
+"Don't ask an alchemist questions like that, Jace Sesso," Ursula said irritably, downing several gulps of wine. "Why don't you ask yourself: if Lady Vereesa Windrunner demands you send Lady Morophil out of the Windrunner estate or she won't marry you, what would you choose?"
 
 Jace nearly choked on his wine. It took him a while to recover. "The Windrunner family doesn't have an 'estate.'"
 
@@ -70,7 +70,7 @@ Jace snatched the jug away. "What the hell? You're injured and you're drinking?"
 
 "What do you know." Vic's eyes widened as he craned his barely movable neck. "Red wine is good for you. That's what the priests and apothecaries say. It helps my wounds heal."
 
-"The priests and apothecaries in Lordaeron said that, huh?" Jace downed the wine in one gulp and set the empty jug on the table. "They wouldn't say that, would they, or else all those vineyards in Hillsbrad would go out of business."
+"The priests and apothecaries in Lordaeron said that, huh?" Jace downed the wine in one gulp and set the empty jug on the table. "They would say that, wouldn't they, or else all those vineyards in Hillsbrad would go out of business."
 
 "How does it taste?" Vic asked.
 
@@ -104,7 +104,7 @@ Then he realized the off feeling was a subtle floral scent in the house. He coul
 
 "Is there some kind of... smell in the house?" he asked.
 
-"You noticed." Henny said proudly, pointing upstairs. "Go take a look."
+"You noticed," Henny said proudly, pointing upstairs. "Go take a look."
 
 His mother led him up the stairs into a small room. A soft, warm floral fragrance washed over him, like being in a garden without the stench of decay or the strange smell of bugs.
 

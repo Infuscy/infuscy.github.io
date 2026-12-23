@@ -84,7 +84,9 @@ The warlocks all stepped back, but the thing inside didn't charge out immediatel
 
 Jace tried to glance inside, and saw two drifting flames of shadow in the pitch-black room, staring out from within like eyes.
 
-"Send... me... back..." the mass of shadow said in Demonic. "Obviously not," Jace said.
+"Send... me... back..." the mass of shadow said in Demonic.
+
+"Obviously not," Jace said.
 
 At his words, the ghostly flames suddenly flickered and fixed on his face.
 
@@ -104,7 +106,9 @@ Jace could easily suppress those emotions, but looking at the others, it was cle
 
 "You shouldn't have unleashed that incantation in such a confined space, Zardeth," Ursula coughed, speaking in something close to a warning tone. "That was the agreement we made with you beforehand."
 
-"It proved effective," Zardeth said. "We should have done this cleanly from the start." The voidwalker inside growled incessantly... but eventually quieted down.
+"It proved effective," Zardeth said. "We should have done this cleanly from the start."
+
+The voidwalker inside growled incessantly... but eventually quieted down.
 
 "Shadow bows to your will, my summoner and master..." the void demon said slowly.
 

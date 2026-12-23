@@ -46,7 +46,7 @@ Because Stormwind had been mostly destroyed in the war, the entire kingdom had a
 
 The various kingdoms opposing the bill all supported funding Stormwind's reconstruction, and Stormwind itself had received enormous help from Lordaeron and Dalaran. So King Wrynn didn't want to offend either side, and the politicians knew better than to lose their composure in discussions of this act. This instead made Stormwind a place where the topic could be discussed relatively objectively.
 
-Study magic and Orcish during the day, and don't let up on the sword training with Grede at night.
+He studied magic and Orcish during the day, and didn't let up on the sword training with Grede at night.
 
 For one thing, like Jace said, relaxation was part of it. But more importantly, he was feeling more and more how important power was in this world.
 

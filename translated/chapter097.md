@@ -92,7 +92,7 @@ In other words, a class-quest NPC that people killed over and over — the North
 
 Just as his mind started drifting into boundless fantasy, Malin's voice pulled him back.
 
-"Come with me, Jace. I'll keep my promise — after you mastered Light, I'd teach you a second spell. This time, you get to choose."
+"Come with me, Jace. I'll keep my promise that once you mastered Light, I'd teach you a second spell. This time, you get to choose."
 
 Malin turned and headed toward his study.
 

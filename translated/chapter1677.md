@@ -20,7 +20,7 @@ But he didn't have much room to think. Vaelastrasz blasted flame across the sky.
 
 Beyond the black smoke and spreading flames, though Sola's figure was nowhere to be seen, her voice remained steady.
 
-Vaelastrasz wasn't one of the Dragonqueen's children or consorts, but he was still a powerful old dragon. How could he submit so easily, especially when his enemy was at the end of his rope, nearly defeated?
+Vaelastrasz wasn't one of the Dragonqueen's consorts, but he was still a powerful old dragon. How could he submit so easily, especially when his enemy was at the end of his rope, nearly defeated?
 
 It shouldn't be a problem. Jace had just countered Nefarian's mind control. He had some understanding of how the black dragon's mind magic worked. He was confident he could sever their magical connection.
 
@@ -42,7 +42,7 @@ Wait. It wasn't the lightning that had affected his mind. It wasn't the black dr
 
 More and more gryphon and dragonhawk riders gathered, trying to circle around the red dragon to hunt down the dying black dragon behind him. But Vaelastrasz, even as he fought himself, scorched the sky with flame, and seemed to be sacrificing his own life force, converting it into corrupted death energy, "transfusing" it to Nefarian.
 
-In just this short time, several flying knights had been shot down into the valley, alive or dead unknown. To get rid of Nefarian, they'd have to deal with Vaelastrasz.
+In just this short time, several flying knights had been shot down into the valley, and no one knew whether they were alive or dead. To get rid of Nefarian, they'd have to deal with Vaelastrasz.
 
 But if Vaelastrasz hadn't tangled with Nefarian, that demon dragon would probably have already flown into Stormwind. The city's strongest fighters were all gathered near Blackrock Spire. No one left in the city could stop his rampage.
 

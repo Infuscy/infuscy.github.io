@@ -16,11 +16,11 @@ Jace's group sat in a circle around the Sulfuron warhammer, studying it. No one 
 
 "Let's focus on how to get this hammer into Shadowforge City, Grede." Jace tentatively touched one of the "spines" on the thick hammer head. It felt cold, like ordinary metal, completely different from the blazing heat it had radiated near the Khardros Anvil.
 
-"A few of my ideas were shot down by all of you." Grede said. "I don't have any good ideas now either."
+"A few of my ideas were shot down by all of you," Grede said. "I don't have any good ideas now either."
 
-"Just wrapping it up definitely won't work. The guards at the gate will inspect it." Jace said. "Don't forget, the Master Smith said this warhammer is something of a household name in Shadowforge City. Since it's modeled after the Firelord's own hammer, naturally it looks very similar to what the Firelord holds in the reliefs around Shadowforge City. If someone loyal to Thaurissan sees it, we're in trouble."
+"Just wrapping it up definitely won't work. The guards at the gate will inspect it," Jace said. "Don't forget, the Master Smith said this warhammer is something of a household name in Shadowforge City. Since it's modeled after the Firelord's own hammer, naturally it looks very similar to what the Firelord holds in the reliefs around Shadowforge City. If someone loyal to Thaurissan sees it, we're in trouble."
 
-"You mentioned magical concealment before, and that's also very risky, Grede." Amy said. "The elemental power in this hammer is too violent. Concealing its appearance would cost a huge amount of mana. And the Anvilrage soldiers patrol with bloodhounds that are quite sensitive to magic. There are also warlocks with felhounds in Shadowforge City..."
+"You mentioned magical concealment before, and that's also very risky, Grede," Amy said. "The elemental power in this hammer is too violent. Concealing its appearance would cost a huge amount of mana. And the Anvilrage soldiers patrol with bloodhounds that are quite sensitive to magic. There are also warlocks with felhounds in Shadowforge City..."
 
 "But felhounds can't detect your draconic shape-shifting." Jace looked at Sola. "Can you transform while carrying the Sulfuron warhammer and turn it into an ornament on your body? Like how you shrunk those huge ornaments from your horns into the pendants on your forehead and ears now."
 
@@ -42,7 +42,7 @@ More importantly, the source of the fire had left her body. The hammer's head ha
 
 "I... can't suppress its power." Sola watched the Sulfuron warhammer gradually return to its dark brown-black iron appearance. "I wonder if Lord Vaelastrasz has any better ideas?"
 
-"He might have a better method, but he can't leave Blackrock Mountain. We'd have to take the hammer to him." Jace said. "On one hand, there's the risk of exposure. On the other, if he can't do it either, we'd have wasted the trip."
+"He might have a better method, but he can't leave Blackrock Mountain. We'd have to take the hammer to him," Jace said. "On one hand, there's the risk of exposure. On the other, if he can't do it either, we'd have wasted the trip."
 
 Then he turned to look at Morophil, leaning against a tree trunk behind them.
 
@@ -58,7 +58,7 @@ It sounded like she was denouncing how absurd Jace's suggestion was, but the suc
 
 "Mmm." Morophil bit her lip. "I couldn't help myself. No disrespect intended, Lady Vereesa Windrunner."
 
-"I was planning to wait until after Brewfest to find a good opportunity to settle things between us, dear Lady Morophil." The ranger said. "But it seems you can't wait."
+"I was planning to wait until after Brewfest to find a good opportunity to settle things between us, dear Lady Morophil," the ranger said. "But it seems you can't wait."
 
 "That's correct. I've always accepted any martial challenge, darling." Morophil spread her wings and curled her lips. "Whether friendly or hostile..."
 
@@ -72,7 +72,7 @@ Amy had already wisely retreated several steps. Grede and Sola sat to the side, 
 
 "Could Archmage Vargoth help us?" Vereesa cleared her throat, trying to get her tone back to normal discussion-mode. "His expertise in illusion is something even Prince Kael'thas admires. Didn't you meet him at the Violet Citadel a few days ago?"
 
-"But that meeting was to ask for his help, and it's a rather sensitive matter." Jace sighed softly. "Master Vargoth is an upright mage. I believe he'd do everything he could to study this hammer for the fight against the Firelord. But he's also at a critical juncture right now... If worst comes to worst, after we get back to Stormwind, the mage who sent him the things I asked for should have arrived. I'll commission that mage to send a message. Hopefully it won't be too difficult for him, or take up too much of his time and energy."
+"But that meeting was to ask for his help, and it's a rather sensitive matter." Jace sighed softly. "Master Vargoth is an upright mage. I believe he'd do everything he could to study this hammer for the fight against the Firelord. But he's also at a critical juncture right now... If worst comes to worst, after we get back to Stormwind, the mage he sent with the things I asked for should have arrived. I'll commission that mage to send a message. Hopefully it won't be too difficult for him, or take up too much of his time and energy."
 
 Just then, Needleflame, who'd been silent, just staring at the Sulfuron warhammer, spoke up. "Why don't I give it a try?"
 
@@ -88,9 +88,9 @@ It was just that since Needleflame hadn't volunteered, nobody had wanted to burd
 
 Until now, Jace had always felt that bringing Needleflame along to Shadowforge City was just to satisfy her desire to go out and fight with them.
 
-"Give it a try, Needleflame." Vereesa said.
+"Give it a try, Needleflame," Vereesa said.
 
-"If anything feels wrong, let go in time. Don't push it." Jace said.
+"If anything feels wrong, let go in time. Don't push it," Jace said.
 
 "The idiot warlock who got himself burned to a crisp on the Throne of Kil'jaeden probably shouldn't be lecturing anyone about not pushing it."
 

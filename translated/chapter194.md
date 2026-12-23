@@ -40,7 +40,7 @@ Grede was right. Thrall at this point only thought of himself as a human who'd g
 
 As an eight-year-old, he knew a lot — but not quite enough. He still needed time to figure out who he really was, where he was going, and what he was meant to do.
 
-Jace just knew that no matter how easily identity, life goals, and values could shift under all kinds of influences… race…
+Jace just knew that no matter how easily identity, life goals, and values could shift under all kinds of influences… race never would.
 
 That was something Blackmoore perhaps understood, or perhaps hadn't yet realized — but at the very least, he must have felt he could keep Thrall under control.
 

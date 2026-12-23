@@ -22,7 +22,7 @@ Morophil, sitting on the bed, said, "Master, I feel like your mana is much stron
 
 "Then you might as well head straight back to the Twisting Nether, you worthless piece of shit."
 
-"Spite! You lazy slut who only knows how to seduce the master!!"
+"Bah! You lazy slut who only knows how to seduce the master!!"
 
 "You blob of yellowed snot!"
 

@@ -78,7 +78,7 @@ Jace pulled out the Gurubashi gold coin and rubbed the wind serpent sigil stampe
 
 Grede shot the coin a look. "What's the big deal? Gurubashi gold coins aren't rare. I've got Amani gold coins back home. I'll get you one to keep — it's a damn sight nicer than that one, at least it's round!"
 
-"No way," Jace gave him a sidelong look.
+"No way." Jace gave him a sidelong look.
 
 "Way," Grede said. "Enough about the coin. How about we ask the barkeep if there's any work to be had in Southshore right now."
 

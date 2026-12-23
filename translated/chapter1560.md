@@ -54,7 +54,7 @@ A dark light flickered in the corridor outside. The succubus emerged from the sh
 
 "When he heard a black dragon disguised in the Twilight's Hammer was arrested, he came straight to the Grim Guzzler to ask about it. As far as I can tell, he doesn't know anything either."
 
-"That's strange." Jace said quietly. "Could he really be some hidden master of shadow manipulation, and even my sensing of his emotions tipped him off? Tell the others not to act rashly, not to blow their cover, and definitely don't let the elementals suspect Gerstahn. Don't let my mistake ruin our plan."
+"That's strange," Jace said quietly. "Could he really be some hidden master of shadow manipulation, and even my sensing of his emotions tipped him off? Tell the others not to act rashly, not to blow their cover, and definitely don't let the elementals suspect Gerstahn. Don't let my mistake ruin our plan."
 
 "You've already hinted that to me, haven't you?" Morophil said. "Or do you no longer trust our Soul Link?"
 
@@ -116,10 +116,10 @@ Thaurissan said smugly, "But who'd have thought her deadly hobby would become my
 
 "Grim Batol?" Jace said. "Is it possible that your empress's rings weren't made to track black dragons — but red dragons?"
 
-"Not just red dragons, Slovakia. Black dragon blood can't escape their perception either." Thaurissan said, but he already seemed less confident than before.
+"Not just red dragons, Slovakia. Black dragon blood can't escape their perception either," Thaurissan said, but he already seemed less confident than before.
 
 "Are you a red dragon?"
 
-"I'm not a red dragon, Your Majesty. I'm a human with red dragon blood flowing through my veins." Jace said.
+"I'm not a red dragon, Your Majesty. I'm a human with red dragon blood flowing through my veins," Jace said.
 
 Dagran Thaurissan's expression changed slightly. He switched to Common and asked quietly, "Are you saying you're Jace Sesso?"

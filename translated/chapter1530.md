@@ -118,6 +118,6 @@ The old dwarf grabbed Jace's shoulders. "I don't know how to thank you. When the
 
 He stared at the hammer's surface, his voice low. "But just having the hammer isn't enough. Even if we brought it to the Dark Iron Highway, even to the Flame Temple to show the whole city, Dagran Thaurissan and those Firelord servants would find a way to smear it as a laughable, powerless imitation."
 
-"Master Blacksmith Burninate thought the same, Master." Grede said. "He thought I'd have to use it to prove its power to everyone — by smashing the head of one of the Firelord's faithful servants right in front of them. Burninate called those monsters... flamewakers."
+"Master Blacksmith Burninate thought the same, Master," Grede said. "He thought I'd have to use it to prove its power to everyone — by smashing the head of one of the Firelord's faithful servants right in front of them. Burninate called those monsters... flamewakers."
 
 "That's an excellent idea. Flamewakers... they represent the Firelord's authority." Lokhtos wiped his eyes with his arm, a hint of ferocity creeping into his voice. Now that he saw a chance for vengeance against the false god, the old man finally revealed a trace of Dark Iron nature.

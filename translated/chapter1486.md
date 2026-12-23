@@ -48,7 +48,7 @@ The shadow energy, neutralized by the shadow protection potion's effects, filled
 
 "How did you do that? It felt like I was being attacked by two warlocks. A Corruption and a Curse of Weakness, right? Or am I hallucinating from the shadow damage? Or maybe I'm just out of practice — one shadow hit and my legs give out?"
 
-"That's Dark Simulacrum, Ursula." Jace said. "A black dragon used it on me in Draenor. I was as surprised as you are. I've been trying to learn it ever since I got back. Didn't think I'd actually find the relevant records in Azeroth."
+"That's Dark Simulacrum, Ursula," Jace said. "A black dragon used it on me in Draenor. I was as surprised as you are. I've been trying to learn it ever since I got back. Didn't think I'd actually find the relevant records in Azeroth."
 
 Ursula stared at the book for a while longer. "So... can I learn it too?"
 

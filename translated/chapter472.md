@@ -38,7 +38,7 @@ After a while, the arcane crystal brightened again. Sirith opened his eyes and s
 
 "Familiar?" Jace asked. "What does that mean?"
 
-Sirith said, "This might be the belonging of a figure the Reliquary has been tracking for a long time. In other words, this dagger may not belong to that Darkeye at all, but to someone else."
+Sirith said, "This might belong to a figure the Reliquary has been tracking for a long time. In other words, this dagger may not belong to that Darkeye at all, but to someone else."
 
 Jace asked, "Then is it possible that Dasmora and the one you've been tracking are the same person?"
 

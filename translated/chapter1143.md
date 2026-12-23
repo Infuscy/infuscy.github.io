@@ -74,7 +74,7 @@ Kongge lowered his eyes, stared wide, and said, "Then I'm asking — where is my
 
 "We can't go back to Nagrand!" Unexpectedly, Kongge roared in anger. "A home you can't return to is no home at all. We don't know where home is!"
 
-"Don't rush." Jace said quickly, "You mentioned that Lord Or'Kalar earlier — where is he? Where's the Boulderfist clan? Isn't that your home?"
+"Don't rush," Jace said quickly. "You mentioned that Lord Or'Kalar earlier — where is he? Where's the Boulderfist clan? Isn't that your home?"
 
 "We hate Lord Or'Kalar! He left us here to die!" Kongge gritted his teeth. "We don't want to go to his home! That's wrong! That's wrong too!"
 
@@ -82,7 +82,7 @@ Kongge lowered his eyes, stared wide, and said, "Then I'm asking — where is my
 
 "There is, there's a cave!" Kongge covered his belly and laughed twice. "I can't tell you where, but that place is warm and safe!"
 
-"Warm and safe — sounds like you really like it. That's home." Jace explained, a little helplessly. "So that's home?"
+"Warm and safe — sounds like you really like it. That's home," Jace explained, a little helplessly. "So that's home?"
 
 "Is that home?" Kongge asked.
 

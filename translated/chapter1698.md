@@ -44,7 +44,7 @@ In the old days, a joke like that from Erlan would have had Jace laughing along.
 
 Laughter rippled around the hearth. The chaotic mood of this group of warlocks even tinged the flames with a hint of black.
 
-"Jace." Jalane Ayrole said. "I hope you remember to bring that Demonic Soul Robe we painstakingly crafted together. I didn't charge a single copper for labor or materials — all I asked for was a detailed customer review."
+"Jace," Jalane Ayrole said. "I hope you remember to bring that Demonic Soul Robe we painstakingly crafted together. I didn't charge a single copper for labor or materials — all I asked for was a detailed customer review."
 
 "Of course I brought it. You almost made me forget." Jace handed over a bundle. "All wrapped up for you."
 
@@ -90,9 +90,9 @@ The tailor held the robe up and immediately noticed the cut on the side. Her fac
 
 "You suspect a warlock is helping the Nathrezim contact the black dragons," Zardeth said.
 
-"Yes." Jace said. "Not all the warlocks fled to Kalimdor after the Lighthouse incident. Demons can't just teleport across the Twisting Nether out of nowhere."
+"Yes," Jace said. "Not all the warlocks fled to Kalimdor after the Lighthouse incident. Demons can't just teleport across the Twisting Nether out of nowhere."
 
-"We'll ask around for you, Jace." Erlan said. "I've heard recently that a group of warlocks in Booty Bay is trying to summon stronger demons. The goblins there have an observer helping them. Who knows what kind of nightmare they'll summon."
+"We'll ask around for you, Jace," Erlan said. "I've heard recently that a group of warlocks in Booty Bay is trying to summon stronger demons. The goblins there have an observer helping them. Who knows what kind of nightmare they'll summon."
 
 "Nothing out of Booty Bay would surprise me," Zardeth said. "But I don't think it's likely to be Nathrezim. Still... better to check thoroughly. You and Surena head south. Jalane and I will ask around in various places up north."
 

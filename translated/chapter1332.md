@@ -16,7 +16,7 @@ The image of Nexus-Prince Haramad on the disc in the ethereal camp looked disple
 
 *This guy really is in Farahlon*, Jace thought.
 
-"But if it's the Scepter of Sargeras, then everything makes sense." Haramad continued. "Several of our engineers had already determined that this lockdown was a form of demonic magic. After all, aside from fel energy, all other forms of communication channels have been shut down. We can't contact Consortium members outside, nor can we reach any other allies for any form of support..."
+"But if it's the Scepter of Sargeras, then everything makes sense," Haramad continued. "Several of our engineers had already determined that this lockdown was a form of demonic magic. After all, aside from fel energy, all other forms of communication channels have been shut down. We can't contact Consortium members outside, nor can we reach any other allies for any form of support..."
 
 "But why would the demons use the Scepter of Sargeras to lock down this shattered world?" the Nexus-Prince said.
 
@@ -28,7 +28,7 @@ His tone was noticeably more polite than when Jace had seen his image in Hellfir
 
 "You will certainly be thanked, Baron Sablemane." Haramad's image looked toward the black dragon. "But I must stress that our plan is not laughable. Farahlon's Netherstorm possesses enough arcane energy. Once we properly collect it, twenty years from now, it will definitely break through the lockdown — even the magic imposed by the Scepter of Sargeras. This has been rigorously calculated by our engineers."
 
-"Then that's none of our business. Good luck." Sabellian said. "Now let's discuss the technology transfer. Start by putting away that disc you're standing on."
+"Then that's none of our business. Good luck," Sabellian said. "Now let's discuss the technology transfer. Start by putting away that disc you're standing on."
 
 "Wait, I have another question," Jace said. "Is there no other possibility besides using the arcane energy of the Netherstorm to break through the lockdown?"
 
@@ -52,7 +52,7 @@ Sabellian glanced over, apparently confused about what Jace was trying to do.
 
 "Earlier I tried to use an enslaved demon to open a passage to the outside world, but it failed," Jace said. "So how does the Burning Legion get through the lockdown into Draenor?"
 
-"No, no, no." Haramad said. "Every demon stronghold is a pure fel world. You can only establish a connecting passage from a world like that... Have you heard of the Sargerite Keystone? A teleporter that can reach any Burning Legion world. Same principle. I know what you're thinking. Don't try to do the reverse. We're inside the lockdown, not outside."
+"No, no, no," Haramad said. "Every demon stronghold is a pure fel world. You can only establish a connecting passage from a world like that... Have you heard of the Sargerite Keystone? A teleporter that can reach any Burning Legion world. Same principle. I know what you're thinking. Don't try to do the reverse. We're inside the lockdown, not outside."
 
 "You're still looking for another way, Jace Sesso," Sabellian said.
 
@@ -100,7 +100,7 @@ Jace organized his words, sorting out the idea that had been forming in his mind
 
 "Alright. I have a way to communicate with the outside," Jace said. "It's not stable, it consumes enormous energy, and I can only communicate with one person. But at least it works. It's the demon I mentioned earlier — a high-ranking Ered'ruin bound to me by pact. I can..."
 
-"Wait a moment." Haramad said. "You said you've enslaved a high-ranking Ered'ruin demon?"
+"Wait a moment," Haramad said. "You said you've enslaved a high-ranking Ered'ruin demon?"
 
 The ethereals nearby all looked over. Jabal seemed to want to say something, but his voice came in fragments, ultimately failing to form a complete sentence.
 

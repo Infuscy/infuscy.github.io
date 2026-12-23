@@ -18,7 +18,7 @@ When he heard the fire whisper in his hand, and when the wind around him and the
 
 Before he finished speaking, he felt the fire in his hand blaze up violently, spreading across his entire body. The fire burned so fiercely, carrying with it an intensely eager desire — as if it were striving desperately to achieve its goal...
 
-But as it burned on, even Jace began to wonder whether they'd been summoned to burn him alive or to help him.
+But as it burned on, even Jace began to wonder whether he had summoned the flames to help him or to burn him alive.
 
 Wait, no.
 

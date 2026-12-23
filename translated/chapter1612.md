@@ -34,7 +34,7 @@ Ursula wasn't in the Telogrus Rift right now. Instead, the void lord Gaothoros w
 
 "Ah." Jace nodded. "So she should be in Stormwind. Thank you, Lord Gaothoros."
 
-"You're welcome, master. Though I feel your understanding of my words might be slightly off." Gaothoros said. "Additionally, I overheard your conversation with Lord Kallrez. You and the mortals are attempting to destroy Blackrock Spire, occupied by a powerful shadow lord and his followers of flesh. Though I am not a mortal, but a pure shadow being, that doesn't mean I will side with the shadows in this war. I will fight for you, Jace Sesso, my master — as long as you give the order."
+"You're welcome, master. Though I feel your understanding of my words might be slightly off," Gaothoros said. "Additionally, I overheard your conversation with Lord Kallrez. You and the mortals are attempting to destroy Blackrock Spire, occupied by a powerful shadow lord and his followers of flesh. Though I am not a mortal, but a pure shadow being, that doesn't mean I will side with the shadows in this war. I will fight for you, Jace Sesso, my master — as long as you give the order."
 
 That was the issue. Jace had actually considered bringing Gaothoros to Blackrock Spire. But black dragons were all immensely powerful shadow creatures. Nefarian himself was a shadow manipulator with few equals — whether it was mind control or destructive shadowflame, he was far more pure than his sister.
 

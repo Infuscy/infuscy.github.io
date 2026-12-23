@@ -14,7 +14,9 @@ The succubus strained against his dark magic, lifting her head, and replied in D
 
 "He's your summoner, you clueless thing," Jace said.
 
-The succubus coughed under the pressure of the shadow energy and said, "I would never let this ugly black lump of flesh command me…" Jace snorted coldly. "Tell him your true name now, or I'll send you back with a banishment incantation!"
+The succubus coughed under the pressure of the shadow energy and said, "I would never let this ugly black lump of flesh command me…"
+
+Jace snorted coldly. "Tell him your true name now, or I'll send you back with a banishment incantation!"
 
 "A banishment incantation?" The succubus laughed. "That's just a return ticket. Go ahead and chant it now. Why would I be afraid of going back where I came from? Anyway, I can't for the life of me figure out what deal you and this dwarf have going on, putting on this ridiculous summoning ritual. I will never obey a weakling like that!"
 

@@ -26,7 +26,7 @@ Khadgar glanced at a passing soldier outside the corridor and lowered his voice.
 
 "And will that make the Kirin Tor listen to the Church?" Jace asked.
 
-"The Kirin Tor has many mages who question the Holy Light. That doesn't mean the Kirin Tor can ignore the Church." Khadgar explained. "Even setting faith aside, mages traveling and researching across the Seven Kingdoms still rely on the Church's support and assistance."
+"The Kirin Tor has many mages who question the Holy Light. That doesn't mean the Kirin Tor can ignore the Church," Khadgar explained. "Even setting faith aside, mages traveling and researching across the Seven Kingdoms still rely on the Church's support and assistance."
 
 "Dalaran isn't floating in the sky, after all, Jace." The archmage smiled and pointed upward.
 
@@ -34,7 +34,7 @@ Jace looked at his finger with a complicated expression. "No, it isn't."
 
 "What about Blackrock Spire? I met Archmage Drenden before. King Varian said he thought Archmage Antonidas would agree to let the Kirin Tor help the allied forces and the Dark Iron dwarves retake Blackrock Spire."
 
-"On the condition that it lets the Dark Iron dwarves allow the Kirin Tor into Shadowforge City, to have proper exchanges with the fire sages, mages, and demonologists there." Khadgar said. "Dalaran is far smaller than it appears on the surface. It's full of all kinds of people. To get the Kirin Tor to support us, you need to win over every faction within it, not just the six seats... Fortunately, those scholars who care about nothing but knowledge hold a good chunk of the influence. Winning their support is simple enough."
+"On the condition that the Dark Iron dwarves allow the Kirin Tor into Shadowforge City, to have proper exchanges with the fire sages, mages, and demonologists there," Khadgar said. "Dalaran is far smaller than it appears on the surface. It's full of all kinds of people. To get the Kirin Tor to support us, you need to win over every faction within it, not just the six seats... Fortunately, those scholars who care about nothing but knowledge hold a good chunk of the influence. Winning their support is simple enough."
 
 "But are you sure Shadowforge City will want to deal with the Kirin Tor?" Jace asked.
 
@@ -42,21 +42,21 @@ Jace looked at his finger with a complicated expression. "No, it isn't."
 
 "They'll be willing." Jace nodded helplessly. "They'll be willing."
 
-"I knew it." Khadgar muttered. "But being considered reliable isn't always a good thing. The reason I'm a few days late finding you is because of something tricky — and it's related to Karazhan."
+"I knew it," Khadgar muttered. "But being considered reliable isn't always a good thing. The reason I'm a few days late finding you is because of something tricky — and it's related to Karazhan."
 
 "You should know about the Guardian's staff. From the first Guardian — the half-elven archmage Alodi, who first concentrated all the Council's power into one person — there's been a mysterious staff passed down. Aegwynn entrusted it to her son as well. After Karazhan was destroyed, the staff was returned to the Kirin Tor. Now the problem is that two of the staff's keepers have since died for inexplicable reasons, both of them experienced archmages. So the Kirin Tor plans to entrust the staff to me... It's hard to say what their intentions are."
 
 Jace knew what that was — the legendary Atiesh. After leaving Medivh's hands, the staff had killed several of its holders in succession. Finally, Archimonde shattered it when he destroyed Dalaran, putting an end to the so-called curse.
 
-"You're a hero of the Expedition. They wouldn't deliberately harm you." Jace said. "Maybe they think that since you were Medivh's student and mastered the powerful magic you learned from Karazhan, you'd have an easier time controlling the thing."
+"You're a hero of the Expedition. They wouldn't deliberately harm you," Jace said. "Maybe they think that since you were Medivh's student and mastered the powerful magic you learned from Karazhan, you'd have an easier time controlling the thing."
 
-"I honestly can't think of a reason they'd want to harm me either." Khadgar said.
+"I honestly can't think of a reason they'd want to harm me either," Khadgar said.
 
 "So did you accept?" Jace asked.
 
 Khadgar opened his hands to show his silver staff. "Not yet. For one thing, I know very little about that staff. Naturally, I need to think carefully before taking on something so dangerous. For another, I'll be going in and out of Karazhan for a while, like I told you before — trying to use Karazhan's own power to repair its darkness. I'm worried that carrying the Guardian's staff might cause unpredictable consequences. So let's thoroughly survey the tower first, and then I'll go back and give them my answer."
 
-"I'm not commenting on your decision." Jace said. "This is Kirin Tor business, after all."
+"I'm not commenting on your decision," Jace said. "This is Kirin Tor business, after all."
 
 "It's not exactly a secret anymore." Khadgar sighed. "It wasn't just me and Lothar involved in that operation. There were plenty of Alliance elites. I didn't bring that staff back alone."
 
@@ -76,6 +76,6 @@ Jace didn't say anything. He just glanced to the side.
 
 Khadgar's eyes shifted too. He sighed. "She's nearby right now, isn't she?"
 
-"Yes. She's been following me." Jace said. "Now that her soul is complete, she's very different."
+"Yes. She's been following me," Jace said. "Now that her soul is complete, she's very different."
 
 "I knew something felt off." Khadgar rubbed his brow. "Then let's invite the lady to come along and give it a try."

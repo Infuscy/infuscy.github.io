@@ -16,7 +16,7 @@ Khadgar shook his head. "Observers can't see through Nathrezim disguises. That's
 
 Khadgar smiled. "Don't underestimate the Kirin Tor, Jace. The Kirin Tor of the past was nothing like it is now. Back then, the Order of Tirisfal hadn't fallen this far. And don't underestimate the Nathrezim either."
 
-"Don't underestimate Illidan Stormrage either, Khadgar." Jace said. "You were Sargeras's student. So was he. And I think what he got from the Dark Titan is closer to the true nature of the Twisting Nether..."
+"Don't underestimate Illidan Stormrage either, Khadgar," Jace said. "You were Sargeras's student. So was he. And I think what he got from the Dark Titan is closer to the true nature of the Twisting Nether..."
 
 "First of all." Khadgar coughed guiltily. "I am NOT Sargeras's student. And second, I have no disrespect for that demon scholar..."
 
@@ -52,7 +52,7 @@ Khadgar rubbed his eyes. "So the last 'step' isn't even one you're taking."
 
 "Uh." Jace thought for a moment. "The Holy Light? Can arcane magic actually heal people?"
 
-"No, the arcane worked better." Khadgar said. "Counterintuitive, isn't it?"
+"No, the arcane worked better," Khadgar said. "Counterintuitive, isn't it?"
 
 "The patient healed by arcane energy regained her sight immediately, just like a normal person. Her family was moved to tears. So was she. But the one healed by the Holy Light... I'm not sure I'd even call it 'healed.' He said he could see *something*, but he had no idea what he was looking at."
 
@@ -74,9 +74,9 @@ Khadgar propped his head up, looked like he wanted to say something, and finally
 
 "Do you have a place in Dalaran where we can summon an observer?" Jace looked up at the ceiling. "Like some property owned by deceased members of the Order of Tirisfal?"
 
-"Impossible." Khadgar said. "Under the current circumstances, Antonidas's protective barrier would directly cut off any portal to the Twisting Nether. We can't fight the Eye of Dalaran. Even if you used Ulthalesh's power to punch a hole in the barrier, it would shake the entire city and completely cement your reputation as an archfiend — and me as your shameless accomplice. In short, it's not feasible."
+"Impossible," Khadgar said. "Under the current circumstances, Antonidas's protective barrier would directly cut off any portal to the Twisting Nether. We can't fight the Eye of Dalaran. Even if you used Ulthalesh's power to punch a hole in the barrier, it would shake the entire city and completely cement your reputation as an archfiend — and me as your shameless accomplice. In short, it's not feasible."
 
-"I know. I meant outside the city." Jace said. "Is there any place nearby you trust? Like Ambermill, or Dalaran's outer district, or Hillsbrad..."
+"I know. I meant outside the city," Jace said. "Is there any place nearby you trust? Like Ambermill, or Dalaran's outer district, or Hillsbrad..."
 
 "I do know a few places," the archmage said. "But I can't go with you."
 
@@ -84,11 +84,11 @@ Khadgar propped his head up, looked like he wanted to say something, and finally
 
 "Because... for this projection to remain stable, I can't leave the barrier's vicinity." Khadgar traced a circle around his forehead with his finger. "But do you really need me there to complete the summoning? I can write down the incantation, the materials — everything you need for summoning an observer. Then you take them out of Dalaran and try the summoning... Wait, how are you going to bring the observer back inside?"
 
-"After the summoning, we won't have time to earn the demon's trust. So we'll just take its eye." Jace said. "The eye will be separated from the demon's body, but it will still fear the Nathrezim's power... it will react when it sees through their disguise. At least, that's what the Kaldorei prisoner said."
+"After the summoning, we won't have time to earn the demon's trust. So we'll just take its eye," Jace said. "The eye will be separated from the demon's body, but it will still fear the Nathrezim's power... it will react when it sees through their disguise. At least, that's what the Kaldorei prisoner said."
 
-"Interesting." Khadgar said quietly. "And that way, we won't trigger Dalaran's protective barrier."
+"Interesting," Khadgar said quietly. "And that way, we won't trigger Dalaran's protective barrier."
 
-"Exactly." Jace said. "But he also mentioned that to keep the demon eye stable after infusing it with soul shard energy, we'd need a sufficiently skilled arcane master to crystallize it."
+"Exactly," Jace said. "But he also mentioned that to keep the demon eye stable after infusing it with soul shard energy, we'd need a sufficiently skilled arcane master to crystallize it."
 
 "Great idea. Truly a great idea." The mage's tone was flat. "And thank you for your trust and high praise, Sesso. But I'm not that 'arcane master' you're talking about. The real master is currently sitting in the Violet Citadel having tea, listening to the two of us chat."
 

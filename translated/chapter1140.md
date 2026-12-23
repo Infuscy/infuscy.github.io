@@ -104,11 +104,11 @@ The crowd of Quel'dorei outside was silent — they'd probably all heard what Ma
 
 Jace knew that she, like Malicia, had thought about the destruction of the Sunwell before. Malicia's words must have struck a chord with her.
 
-"Let's leave Quel'Thalas first with the things we found, Jace. Don't waste any more time with them." Vereesa said in a low voice. "Leave Dar'Khan's accomplices to the magisters and Farstriders to interrogate... if there's any truly valuable information, both I and Sylvanas will know immediately and inform you."
+"Let's leave Quel'Thalas first with the things we found, Jace. Don't waste any more time with them," Vereesa said in a low voice. "Leave Dar'Khan's accomplices to the magisters and Farstriders to interrogate... if there's any truly valuable information, both I and Sylvanas will know immediately and inform you."
 
 "Alright. Remember to thank your sister for me," Jace said. "It's a pity Malicia didn't reveal anything about that orc and Kel'Thuzad, or the Draenor coordinates. Actually, I didn't expect her to get this emotionally agitated either. So we still need to make a trip to the Alterac Mountains, find the orc tribes there, and see if they've preserved Draenor's teleportation coordinates."
 
-"She believed she could save Quel'Thalas together with Dar'Khan." Vereesa said. "Now that this dream is gone — it's not surprising she ended up like this. Next I'll arrange a ship to Lordamere, and then we'll take a dragonhawk to Alterac City. How does that sound?"
+"She believed she could save Quel'Thalas together with Dar'Khan," Vereesa said. "Now that this dream is gone — it's not surprising she ended up like this. Next I'll arrange a ship to Lordamere, and then we'll take a dragonhawk to Alterac City. How does that sound?"
 
 "Fine," Jace said.
 

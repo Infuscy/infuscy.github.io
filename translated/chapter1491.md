@@ -24,31 +24,31 @@ Whatever Orguril suspected, he didn't speak. He exchanged a few low words with W
 
 "What if something goes wrong again this time?" Erlan murmured.
 
-"Same as last time. We've got experience now." Ursula said flatly.
+"Same as last time. We've got experience now," Ursula said flatly.
 
 "Besides, this time we have a whole lot of... things to plug the well with." Surena looked at the ogres.
 
 "Last time Zardeth used every method he could to minimize the Soul Well's scale, Sul." Erlan lowered his voice. "This time, look at Jace's stance. Does he look like he wants to limit this well's scale?"
 
-"He told me he'll try not to let the well get out of control." Zardeth said. "Look — he's not even using his staff to cast."
+"He told me he'll try not to let the well get out of control," Zardeth said. "Look — he's not even using his staff to cast."
 
-"Regardless, that's Jace Sesso's well. I don't want to be the one who has to... stop that warlock's magic." Jalane Ayrole said weakly.
+"Regardless, that's Jace Sesso's well. I don't want to be the one who has to... stop that warlock's magic," Jalane Ayrole said weakly.
 
 "By the way, what's the deal with that ring of yours?" Surena asked curiously. "You never told me about it."
 
-"Now isn't the time." Jalane said. "We'll talk when we get back."
+"Now isn't the time," Jalane said. "We'll talk when we get back."
 
 Erlan watched Jace raise his hands and muttered, "Get back... we're getting back?"
 
 "Wait, you're all prepared to die here?" Mathias looked at Erlan. "That's not what you said before we came."
 
-"Dark magic experiments, Shaw." Surena said. "What did you expect?"
+"Dark magic experiments, Shaw," Surena said. "What did you expect?"
 
 "Ah, may the Light protect me." Mathias sighed. "I told King Wrynn not to worry before I left."
 
 "If something goes wrong, he won't have a chance to punish you anyway, right?" Erlan said.
 
-"You people are way too good at being reassuring." Mathias muttered.
+"You people are way too good at being reassuring," Mathias muttered.
 
 Gul'dan's manuscript was nothing like Medivh's grimoire. Once you got past the language, the content was much more detailed — after all, it was written to teach the students he'd left behind in Draenor.
 

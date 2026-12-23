@@ -16,7 +16,7 @@ The gondola below was fully deserving of being called a ship. Of course, it coul
 
 The reason the gondola had looked so small from below was that when you stood here and looked up, the balloon portion was so huge it nearly blotted out the entire field of vision.
 
-After their tickets were checked, Jace held his hood and cloak and hesitated for a moment at the gaping chasm between the platform and the deck. The gap between the Deeprun Tram tunnel in Stormwind and Ironforge was, by comparison, practically the gold standard of safety.
+After their tickets were checked, Jace held his hood and cloak and hesitated for a moment at the gaping chasm between the platform and the deck. The platform gap on the Deeprun Tram between Stormwind and Ironforge was, by comparison, practically the gold standard of safety.
 
 But the goblin engineers and guards beside them were completely unfazed, chatting and laughing in Goblin about something, utterly oblivious to the passengers facing mortal peril.
 
@@ -30,7 +30,7 @@ Jace looked at him. He looked back at Jace. The two stared at each other for a m
 
 "Good idea." Grede nodded and pointed at the airship. "So you go first."
 
-"If you slip… I'll catch you, master." Morophil said soothingly at his side, then suddenly covered her mouth. "Damn it, I forgot I don't have wings anymore…"
+"If you slip… I'll catch you, master," Morophil said soothingly at his side, then suddenly covered her mouth. "Damn it, I forgot I don't have wings anymore…"
 
 With that, she stepped forward on her hooves and leaped easily across the gap to the other side — just like a young, powerful flame-colored gazelle.
 
@@ -86,7 +86,7 @@ Jace asked, "Are you crew on this airship, sir?"
 
 "Could you walk me through the flight route?" Jace asked.
 
-"Looking to see the sights?" The goblin asked as he pulled a tattered map from his pack and unfolded it.
+"Looking to see the sights?" the goblin asked as he pulled a tattered map from his pack and unfolded it.
 
 This was a rough map of Kalimdor. Compared to the in-game map, the continent's eastern coastline was quite detailed, with roughly the same orientations as the game's depiction — only the proportions differed. But the western part — the coasts of Desolace and Maraudon, and places like Feralas and Silithus — was extremely vague, bordering on abstract.
 
@@ -136,7 +136,7 @@ Vereesa said, "I remember him saying that too. But what could we possibly do for
 
 Jace thought for a moment, then looked out at the distant sand slopes and mountains. "Gadgetzan's facing a lot of problems right now. You heard that transport goblin earlier — sand bandits, wild beasts, ogres… And on top of that, probably sand trolls. We're mercenaries, Vere. Think about what a magnate would want with a group of mercenaries. It's just the sort of thing mercenaries do."
 
-"Fine." Vereesa said. "I'm just not used to the role of doing things for money."
+"Fine," Vereesa said. "I'm just not used to the role of doing things for money."
 
 "You can give your share to me from now on." Jace beckoned with a finger. "I'm very used to it."
 

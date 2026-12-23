@@ -64,7 +64,7 @@ Using this time while Mosa recovered — since there was no leaving this room an
 
 Morophil answered candidly, "My understanding of how mortals manipulate their own emotions to influence their magic only became this clear after I came to know you, master. If you don't try it, it's hard to say for certain."
 
-"Then I'll try." Jace glanced at Mosa and Grede, who were sleeping soundly over there, told Vereesa to take the two demons to the second level, and headed into the passage.
+"Then I'll try." Jace glanced at Mosa and Grede, who were sleeping soundly over there, told Vereesa he was taking the two demons to the second level, and headed into the passage.
 
 Arriving at the empty platform he and Grede had searched before, he placed a small soul shard on the ground and said to the two demons watching from the side, "I'm going to summon an uncontrolled felhound. Keep watch for me — if my demon-enslavement spell fails, make sure you restrain it."
 

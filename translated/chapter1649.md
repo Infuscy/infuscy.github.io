@@ -18,7 +18,7 @@ Vaelastrasz turned back. "I originally thought Nefarian and Onyxia were gatherin
 
 "But those whelps aren't just suppressed — they flew out to attack the Alliance army," Vereesa said.
 
-"Exactly." Vaelastrasz said. "I only recently realized Nefarian has found a way to control those whelps' minds. Normally, once any chromatic whelp escaped the toxic fumes, it would try to flee immediately. If released from Blackrock Spire, they should fly straight for Grim Batol or further north."
+"Exactly," Vaelastrasz said. "I only recently realized Nefarian has found a way to control those whelps' minds. Normally, once any chromatic whelp escaped the toxic fumes, it would try to flee immediately. If released from Blackrock Spire, they should fly straight for Grim Batol or further north."
 
 "Nefarian might be able to mentally dominate a few young dragons and whelps with shadow magic, but not dozens at once. So there's something wrong here. Combined with the necrotic plague..."
 
@@ -36,7 +36,7 @@ Vaelastrasz glanced back at the warlock and shook his head. "No. It has to do wi
 
 "Wait — you mean Sintharia is in the Spire?" Jace asked.
 
-"No. She wouldn't come to Blackrock Spire." Vaelastrasz said. "But Nefarian has one of Sintharia's treasures. It might have been left to him by Deathwing, or brought by Onyxia. Either way, it's an artifact that commands all whelps, whether or not they belong to the Blackwing brood. I heard about it from the lair's guardian, the mad Razorgore. Later, I found the thing in the deepest part of Hordemar — a shadow egg of the broodmother."
+"No. She wouldn't come to Blackrock Spire," Vaelastrasz said. "But Nefarian has one of Sintharia's treasures. It might have been left to him by Deathwing, or brought by Onyxia. Either way, it's an artifact that commands all whelps, whether or not they belong to the Blackwing brood. I heard about it from the lair's guardian, the mad Razorgore. Later, I found the thing in the deepest part of Hordemar — a shadow egg of the broodmother."
 
 A shadow egg of the broodmother?
 
@@ -50,9 +50,9 @@ Since Jace's arrival had pushed the assault on Blackrock Spire years ahead, they
 
 "What is Hordemar?" Vereesa asked.
 
-"The Horde's garrison." Vaelastrasz explained. "Right beneath our feet. The orcs named their camp with some Orcish word, and I've gotten used to calling it that. The corrupted egg is guarded by the dragonkin commander, Wyrmthalak. Taking him down won't be a problem — he's a strong and skilled warrior, but no match for the lot of you. The hard part is getting into that heavily guarded place without being noticed. Even orcs aren't allowed near it."
+"The Horde's garrison," Vaelastrasz explained. "Right beneath our feet. The orcs named their camp with some Orcish word, and I've gotten used to calling it that. The corrupted egg is guarded by the dragonkin commander, Wyrmthalak. Taking him down won't be a problem — he's a strong and skilled warrior, but no match for the lot of you. The hard part is getting into that heavily guarded place without being noticed. Even orcs aren't allowed near it."
 
-"I'm worried that if they realize we're going to destroy that artifact, they'll move it somewhere else immediately. Let alone the fact it can command those whelps — when I saw it, I felt like I was back in the highland brood nest. So we need to destroy it quickly. Once it's gone, the imprisoned dragons of other colors inside Blackrock Spire won't just stop blocking the Alliance — they'll help us fight the Horde and the black dragons."
+"I'm worried that if they realize we're going to destroy that artifact, they'll move it somewhere else immediately. Never mind the fact that it can command those whelps — when I saw it, I felt like I was back in the highland brood nest. So we need to destroy it quickly. Once it's gone, the imprisoned dragons of other colors inside Blackrock Spire won't just stop blocking the Alliance — they'll help us fight the Horde and the black dragons."
 
 Vaelastrasz led the three to a broken window and looked down. Below was a mess of rubble, broken tiles, and ancient ruins.
 
@@ -72,9 +72,9 @@ The red dragon gave the young black dragon a skeptical look, then sighed. "Enoug
 
 "Yes," Jace said.
 
-"North of the bridge is the ogre base camp." Vaelastrasz said. "After we destroy the shadow egg and while Hordemar is in chaos, we'll come back here and take out the Spirestone 'King.'"
+"North of the bridge is the ogre base camp," Vaelastrasz said. "After we destroy the shadow egg and while Hordemar is in chaos, we'll come back here and take out the Spirestone 'King.'"
 
-"You've figured it right. Even though the ogres obey Nefarian and Rend Blackhand, they still get to pick their own king. Even the Blackwing Prince and the Horde's Warchief have to accept that title. Kill that king, and the ogres will need time to recover from chaos and re-establish communication with the upper Spire. That buys your coalition enough time to wipe out their resistance."
+"You heard right. Even though the ogres obey Nefarian and Rend Blackhand, they still get to pick their own king. Even the Blackwing Prince and the Horde's Warchief have to accept that title. Kill that king, and the ogres will need time to recover from chaos and re-establish communication with the upper Spire. That buys your coalition enough time to wipe out their resistance."
 
 "Where is this shadow egg?" Vereesa asked.
 
@@ -86,7 +86,7 @@ Everyone nodded and continued along the wall. Jace followed the red dragon and a
 
 "They were taken to the upper Spire?" Jace said. "I can't be a hundred percent sure. Didn't you check?"
 
-"Nefarian knows you're attacking Blackrock Spire." Vaelastrasz said. "He's sealed the entire top of the Spire with his dragon claw seal — what they call Blackwing Lair — to protect his precious eggs and chromatic dragon research, slowing the Alliance's advance."
+"Nefarian knows you're attacking Blackrock Spire," Vaelastrasz said. "He's sealed the entire top of the Spire with his dragon claw seal — what they call Blackwing Lair — to protect his precious eggs and chromatic dragon research, slowing the Alliance's advance."
 
 "I wanted to risk staying inside longer to investigate the necrotic and shadow magic. But I knew I couldn't break his dragon claw seal. Staying inside would be suicide. Nefarian would see through me sooner or later. So I slipped out early. At least I got the information about the shadow egg."
 

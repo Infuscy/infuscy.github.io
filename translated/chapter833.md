@@ -74,7 +74,7 @@ The elf looked up. "What are you doing?"
 
 "My alchemist friend asked me to find out what alchemy recipes the natives of Kalimdor have," Jace said. "These furbolgs aren't willing to trust me. Without your help, they'd probably just ignore me."
 
-"Hmph." Vereesa stood up. "Down south, I helped your alchemist friend risk her life going into an insect nest to gather samples. Now here, you want me to go into a furbolg settlement looking for mysterious alchemy recipes. I'd say you and that alchemist friend of yours have a very unusual relationship."
+"Hmph." Vereesa stood up. "Down south, I risked my life going into an insect nest to gather samples for your alchemist friend. Now here, you want me to go into a furbolg settlement looking for mysterious alchemy recipes. I'd say you and that alchemist friend of yours have a very unusual relationship."
 
 Jace said, a little embarrassed, "She's helped me out a lot — an enormous amount. If not for her, I probably wouldn't have lived to this day."
 
@@ -108,11 +108,11 @@ A low growl came from within. Though it was a bear's growl, it carried no hostil
 
 The two exchanged a glance and tried ducking into the tree hole. Inside, they found a small, brown-furred furbolg squatting and watching a large pot, clutching several bundles of unidentified herbs in his hands.
 
-In the game, the most famous potion brewed by furbolgs was Winterspring Firewater — a drink that could enlarge a person and boost their attack power.
+In the game, the most famous potion brewed by furbolgs was Winterfall Firewater — a drink that could enlarge a person and boost their attack power.
 
 The furbolgs were obsessed with this green beverage. Many of the furbolgs living in Winterspring carried it on their persons and took a sip whenever they had a moment.
 
-However, this Winterspring Firewater was actually brewed by satyr demons using raw materials corrupted by fel energy from Felwood. The goal was to corrupt all the furbolgs of Winterspring, turning them into demons' servants and sowing chaos.
+However, this Winterfall Firewater was actually brewed by satyr demons using raw materials corrupted by fel energy from Felwood. The goal was to corrupt all the furbolgs of Winterspring, turning them into demons' servants and sowing chaos.
 
 At this point, the forest hadn't been corrupted yet, and Mount Hyjal hadn't been invaded. Even if there were satyrs lurking here, they wouldn't dare show their faces easily beneath the holy peak of Hyjal and the flourishing Nordrassil, in an environment where the night elves and furbolgs were united against external threats. The raw materials for brewing firewater were even harder to come by, so there was no chance of getting a taste either.
 

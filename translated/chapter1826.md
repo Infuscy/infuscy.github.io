@@ -34,7 +34,7 @@ The chest piece dragged Jace in a different direction. By the time he realized h
 
 Everything spun. Space seemed to invert. With no discernible up or down, he fell through empty air like he'd dropped into a sky without gravity.
 
-Tumbling endlessly, the portal kept flashing past his vision. In his peripheral sight, a familiar yet unfamiliar figure seemed to fly straight through the chaotic magical gale toward Khadgar's position.
+As he tumbled endlessly, the portal kept flashing past his vision. In his peripheral sight, a familiar yet unfamiliar figure seemed to fly straight through the chaotic magical gale toward Khadgar's position.
 
 She spoke no words, made no unnecessary movements. Merely glowing motes of starlight surrounded her...
 

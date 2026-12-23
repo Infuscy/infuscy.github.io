@@ -1,6 +1,6 @@
 ## Chapter 298: Amateur Hunter
 
-Jace gathered his way back to the black dragon's corpse. Looking at it again, it was barely recognizable after what he had drained from it.
+Jace worked his way back to the black dragon's corpse. Looking at it again, it was barely recognizable after what he had drained from it.
 
 On top of that, the sustained burning of Shadowflame had turned the body into a blackened mummy. The scales and skin had lost all their luster, clinging to the bones like a layer of black oil. Even the belly and chest, once thick with muscle, had withered badly.
 
@@ -90,7 +90,7 @@ He had thought that was what Shadowflame looked like, but having seen the real t
 
 Jace raised his head and gazed at the hazy peak of Blackrock Mountain in the distance, imagining the power of the Shadowflame Nefarian could unleash.
 
-If a single drake was this terrifying, let alone an adult dragon — or Nefarian himself.
+If a single drake was this terrifying, what would an adult dragon be like — or Nefarian himself?
 
 By now the boar had stopped moving. Bright red blood pooled on the ground.
 

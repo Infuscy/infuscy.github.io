@@ -24,7 +24,7 @@ It was deep grey all over, with only the feathers ringing its neck tinged silver
 
 Though it wasn't as large overall as that white gryphon ridden by the Kirin Tor mage, according to Grede, gryphons living in the Hinterlands were generally smaller than those in Alterac. This Hinterlands gryphon was already bigger than any of its kind Jace had seen before.
 
-Grede said something in Dwarvish. The gryphon grew visibly more agitated, shaking its head a few steps and backing up further.
+Grede said something in Dwarvish. The gryphon grew visibly more agitated, shaking its head and backing up a few more steps.
 
 Unexpectedly, not only did Grede not grow anxious or displeased at the gryphon's reaction — he threw down his shield and hammer, roared a few sentences in Dwarvish, and actually started laughing as he roared.
 

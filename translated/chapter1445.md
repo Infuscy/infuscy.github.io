@@ -16,7 +16,7 @@ Either way, the brightness and liveliness in the distance only made their own su
 
 "Interested in attending the ball in the banquet hall?" Khadgar asked quietly.
 
-"I can't dance." Jace said.
+"I can't dance," Jace said.
 
 "Unexpected answer." Khadgar pointed at the darker passage ahead. "We take the left staircase. That's the way to the library. Hopefully that stairwell survived the explosion."
 
@@ -26,7 +26,7 @@ Either way, the brightness and liveliness in the distance only made their own su
 
 "Of course, the arcane golems are another story. So Lady Morophil, make sure you stay hidden."
 
-"Master already instructed me before we came, Archmage." Morophil said.
+"Master already instructed me before we came, Archmage," Morophil said.
 
 "Good." Khadgar swallowed, muttered "good" again under his breath, and headed down that corridor.
 
@@ -36,7 +36,7 @@ The three reached the end of the hallway and climbed a badly damaged staircase, 
 
 "Later, during the collapse of Draenor, standing before the Dark Portal... I was holding the Skull of Gul'dan, realizing the next decision might mean the destruction or rebirth of two worlds. And suddenly I remembered that moment at the top of Karazhan — facing Medivh, holding a sword at his chest."
 
-"But you made the right decision in the end." Jace said.
+"But you made the right decision in the end," Jace said.
 
 "It only looks right now because you lot showed up from Auchindoun." Khadgar gave a bitter laugh. "That decision saved Azeroth, yes. But it also doomed thousands of people. Almost every one of them was a hero of the Orc Wars, people worthy of respect."
 
@@ -52,7 +52,7 @@ He suddenly remembered sitting in Darkshire next to Morgan Ladimore, agonizing o
 
 "What about you? Have you ever had moments like that, Jace Sesso?" Khadgar asked teasingly.
 
-"Probably. But I don't remember them well." Jace said. "I don't like to admit it, but I know I make decisions impulsively. I don't think much about the consequences."
+"Probably. But I don't remember them well," Jace said. "I don't like to admit it, but I know I make decisions impulsively. I don't think much about the consequences."
 
 Morophil gave a meaningful smile. Khadgar glanced at the succubus, then took a deep breath. "That's something we have in common. Maybe this Karazhan expedition is the product of that very trait."
 
@@ -76,9 +76,9 @@ That meant entering Karazhan was essentially entering another space. Jace was so
 
 "Can you fly up there?" he asked, looking at Morophil.
 
-"I can try, Master." The succubus said.
+"I can try, Master," the succubus said.
 
-"I wouldn't advise flying directly through that chaotic storm." Khadgar said.
+"I wouldn't advise flying directly through that chaotic storm," Khadgar said.
 
 "Then what? Is there another way to the library?" Jace asked.
 
@@ -118,7 +118,7 @@ And there wasn't just one of these strange things on the wall. More and more mon
 
 Fleshbeasts.
 
-"Don't worry, Khadgar. Keep going with your ritual." Jace said, raising his hands.
+"Don't worry, Khadgar. Keep going with your ritual," Jace said, raising his hands.
 
 Khadgar didn't respond, continuing his chant. But the disturbed emotions had already settled back down.
 

@@ -28,7 +28,7 @@ A soldier with a thick beard said, "The earliest reports the Wildhammer riders b
 
 "As long as we win here again and push through the Dark Portal, linking up with the Expedition on the other side, victory is certain."
 
-Jace knew the people here had no idea that Draenor was on the verge of collapse — it was just that world's destruction wasn't unfolding as quickly as he'd expected. He wondered whether, in these few days, the Expedition could make it back from across all of Draenor to the Dark Portal?
+Jace knew the people here had no idea that Draenor was on the verge of collapse — it was just that world's destruction wasn't unfolding as quickly as he'd expected. He wondered whether, in these few days, the Expedition could make it back from across all of Draenor to the Dark Portal.
 
 Just thinking about it, it seemed nearly impossible. Draenor was a sufficiently massive planet too — not as large as Azeroth, sure, but it was still an entire world.
 

@@ -20,7 +20,7 @@ This was also a warlock. A master of soul energy.
 
 Jace stared at him, chanted a spell to refresh his anti-evil Mage Armor, and clenched his fist to gauge how much strength the healing spell had restored.
 
-"I am Doom'rel." The last sage murmured in ancient Dwarvish. "I can't remember the last hero who defeated the other six sages to reach me. It was about seventy years ago — Lord Incendius, wielding the Great Flame Hammer, a legend."
+"I am Doom'rel," the last sage murmured in ancient Dwarvish. "I can't remember the last hero who defeated the other six sages to reach me. It was about seventy years ago — Lord Incendius, wielding the Great Flame Hammer, a legend."
 
 "He died in Blackrock Spire ten years ago, Sage Doom'rel." A dwarven noble called out.
 
@@ -28,7 +28,7 @@ Jace stared at him, chanted a spell to refresh his anti-evil Mage Armor, and cle
 
 "One day their souls will help us retake Blackrock Spire." Some other noble muttered.
 
-"Quiet." Dagran Thaurissan said quietly.
+"Quiet," Dagran Thaurissan said quietly.
 
 "Shall we begin, Sage Doom'rel?" Jace asked in Dwarvish.
 
@@ -120,6 +120,6 @@ With a demonic throat, Jace could use an even more effective delaying tactic: Cr
 
 The Dark Iron warlock shouted, abandoning his spell. Jace immediately commanded the felhound back in Demonic, chanted a countersummon spell, and sent it back to the Twisting Nether.
 
-"You won, Jace Sesso." Doom'rel said quietly. "You have proven your power to Shadowforge City."
+"You won, Jace Sesso," Doom'rel said quietly. "You have proven your power to Shadowforge City."
 
 With that, he turned and returned to his black coffin. All seven sages saluted Jace together, then slowly faded away. The Summoners' Tomb was once again lit bright by the lava's glow, just as it had been when the Dark Iron dwarves first brought Jace inside.

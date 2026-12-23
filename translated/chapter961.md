@@ -26,7 +26,7 @@ By now, whispers were spreading through the crowd.
 
 Hearing Sola's words, the irritable dwarves seemed to deflate all at once. After a moment's hesitation, they stopped pestering and went on their way.
 
-Jace noticed something strange. Recalling how the Dark Iron dwarves he'd encountered earlier had been quite respectful toward Sola — calling her "madam" and speaking courteously, even the less-educated soldiers occasionally using honorifics —
+Jace noticed something strange. He recalled how the Dark Iron dwarves he'd encountered earlier had been quite respectful toward Sola — calling her "madam" and speaking courteously, even the less-educated soldiers occasionally using honorifics —
 
 Actually, he'd had a nagging worry: that the female prisoner Sola had met in the prison might not be ordinary. But that shouldn't be possible — Sola had said she'd made some modifications to avoid being recognized…
 
@@ -82,7 +82,7 @@ Jace ignored him and kept walking. The Dark Iron dwarf kept rambling at the spot
 
 "She might be an eredar demon. A female eredar is just a succubus without wings."
 
-"You've ever seen an eredar?"
+"Have you ever seen an eredar?"
 
 "That's a stupid question — I've seen everything! I've seen a doomguard's rear end too. Remember the day Maigeloda got his eyes blackened? Hah!"
 

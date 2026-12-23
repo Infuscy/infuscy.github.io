@@ -2,13 +2,13 @@
 
 Opening his eyes, Jace sat up from the bed, which carried a stifling, damp smell. It was eerily quiet all around.
 
-Ironforge was a city built inside the mountains of Khaz Modan. Lighting relied entirely on roadside braziers, and the deep lava trenches along the edges of the streets… so the light and dark were extremely uneven. Looking out the narrow window, which was like an arrow slit in a battlement, the city streets outside — patches of shadow on the yellowish walls, patches of blinding light — but everywhere was deserted, with hardly anyone around. Of the few figures walking the streets, there was even an elf.
+Ironforge was a city built inside the mountains of Khaz Modan. Lighting relied entirely on roadside braziers, and the deep lava trenches along the edges of the streets… so the light and dark were extremely uneven. Looking out the narrow window, which was like an arrow slit in a battlement, he saw streets patched with shadow on the yellowish walls and with blinding light — but everywhere was deserted, with hardly anyone around. Among the few figures walking the streets, there was even an elf.
 
 Jace shifted to glance the other way and found it was the same. Compared to the lively scene of last night, it was as if the entire dwarf population of the city had suddenly moved out.
 
 He glanced at his pocket watch — it was already past eight in the morning.
 
-Walking downstairs, a dwarf was clinging to the wall and climbing back up, squinting and groggy. Hard to tell if he was sick, hadn't woken up properly, or was still drunk.
+As Jace walked downstairs, a dwarf was clinging to the wall and climbing back up, squinting and groggy. Hard to tell if he was sick, hadn't woken up properly, or was still drunk.
 
 He muttered something in Dwarvish when he saw Jace. Jace thought he was greeting him, so he replied in Dwarvish — "Good morning." The dwarf stared at him wide-eyed in surprise for a while, but didn't say anything else.
 
@@ -20,7 +20,7 @@ Stepping out onto the street, as he passed the residences he could even hear the
 
 By now, shops were opening one by one and guards were appearing on the streets, but the clanging hammer strikes, the boisterous laughter and noise from last night were nowhere to be seen.
 
-Looks like being a heavy sleeper wasn't Grede's own problem.
+It looked like being a heavy sleeper wasn't just Grede's problem.
 
 Returning to the Hunters' Guild doorway he'd passed last night, Jace confirmed the sign of the wild stag pierced by an arrow. He walked up the steps and knocked on the door. It was a long while before someone finally opened it.
 
@@ -66,7 +66,7 @@ But Jace couldn't be bothered to prove anything either. Grede was right — when
 
 "What's this?" Hajik picked up the ring and examined it for a while. "A gold ring… my, this is quite a beautiful eye-stone. The lion emblem on it — this is something from the Kingdom of Stormwind? Sorry, mage, I don't really recognize this ring, but this thing is indeed very valuable. Are you looking to use it as collateral for your information?"
 
-"What collateral," Jace said, snatching the ring back. "This is the Court Mage's sigil of the Kingdom of Stormwind, Hajik. I'm King Varian Wrynn's arcane advisor. I think this identity alone is enough to make you take my words seriously, don't you?"
+"Collateral, nothing," Jace said, snatching the ring back. "This is the Court Mage's sigil of the Kingdom of Stormwind, Hajik. I'm King Varian Wrynn's arcane advisor. I think this identity alone is enough to make you take my words seriously, don't you?"
 
 "Wait," Hajik said, stunned. "I know where I've heard your name before, Jace Sesso!" He lowered his head and thought for a moment, then said, "Wait — I need to get someone up."
 
@@ -92,7 +92,7 @@ Jace said, "Neither the centaur nor the tauren tribes use that name anymore. Onl
 
 "The goblins, of course," Salban said.
 
-"The goblins are also outsiders to Kalimdor," Jace explained. "You might even find some records related to 'Terramok' in a high elf library, after all they're the descendants of exiles who crossed the sea from Kalimdor seven thousand years ago."
+"The goblins are also outsiders to Kalimdor," Jace explained. "You might even find some records related to 'Terramok' in a high elf library; after all, they're the descendants of exiles who crossed the sea from Kalimdor seven thousand years ago."
 
 "Then where is Terramok right now?" Salban asked eagerly.
 
@@ -126,7 +126,7 @@ Salban went down to the basement and rummaged around for a while, finally produc
 
 "How can that be?" Salban said in surprise. "I know Maraudon — plenty of goblins have heard of that place. That's a huge tomb! You're saying that crocolisk is hiding inside the centaur burial grounds? How does he live, by eating centaur corpses?"
 
-Had to admit this dwarf knew quite a bit. Jace had originally thought he'd need to explain what Maraudon was — looks like this Hunters' Guild actually had some substance.
+Jace had to admit this dwarf knew quite a bit. Jace had originally thought he'd need to explain what Maraudon was — looks like this Hunters' Guild actually had some substance.
 
 "Deep inside the centaur burial grounds is another world," Jace said. "In the ancient legends of the tauren, they once summoned an ancient deity at that place called Maraudon, and the centaur are the offspring of that deity. Later they angered this deity and were driven out of the cavern. From then on, they treated the entrance to that cavern as sacred ground."
 

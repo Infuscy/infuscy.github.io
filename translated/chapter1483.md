@@ -48,7 +48,7 @@ He knocked, got no response, and was about to assume no one was home when the al
 
 "Mr. Sesso?" Malin looked at the books in the cart. "What are all these? Donating old books to the Wizard's Sanctum library?"
 
-"No, these are ones I haven't finished yet, Master." Jace said. "Could I temporarily store them here? I'll take them back to the Tower of Ilgalar when I go."
+"No, these are ones I haven't finished yet, Master," Jace said. "Could I temporarily store them here? I'll take them back to the Tower of Ilgalar when I go."
 
 Malin lowered his voice. "What kind of books are these? Black magic? I don't want to sound suspicious, but these books — and you — have a... necromantic scent. Don't tell me you've started studying necromancy. That would cross every line anyone has. There are demonologists in the Violet Citadel, but the necromancy experts are all in the Violet Hold."
 

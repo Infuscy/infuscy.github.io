@@ -10,7 +10,7 @@
 
 ## The problem
 
-Each step gives gradients for nearly all of the model's 763 billion parameters ([below](#who-updates-what)). The simplest rule moves each weight against its gradient by a fixed fraction of it. In a model like V4.1, that rule meets three problems:
+Each step gives gradients for nearly all of the model's 763 billion parameters ([below](#who-updates-what)). The simplest rule moves each weight against its gradient by a fixed fraction of it. In a model like V4.1, choosing an optimiser raises three problems:
 
 - **One step size doesn't fit every weight.** Parts of a Transformer differ in how sharply the loss curves around them ([Zhang et al.](https://arxiv.org/abs/2402.16788)). So no single **learning rate**, the fraction of the gradient that each step takes, suits them all. **Adam** gives each number its own step size, set by the typical size of its own gradient. That costs two extra numbers for every weight.
 - **A few directions take over.** For a weight matrix, the update that gradients suggest is lopsided. A few directions carry nearly all of it. Directions that matter but are rarely pushed get almost nothing ([Jordan et al.](https://kellerjordan.github.io/posts/muon/)). **Muon** rebuilds each matrix's update so that it pushes equally in every direction.

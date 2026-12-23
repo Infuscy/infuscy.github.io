@@ -38,7 +38,7 @@ After the priest left the room, Vereesa pushed the door open and came in first, 
 
 The mage picked up one of the ointment boxes, opened it, and sniffed. "Wild Steelbloom, Swiftthistle, and a pinch of expensive Elemental Air. Exactly what I expected — these Church folks know their stuff."
 
-"I told ye he was fine," Grede said, arms crossed, looking at Needleflame. "In that fire plane yer stepmother cooked up, he took a claw swipe head-on. Ye know how big her claws are. Didn't die from that, so what's there to cry about? Doesn't seem very black..."
+"I told ye he was fine," Grede said, arms crossed, looking at Needleflame. "In that fire plane yer stepmother cooked up, he took a claw swipe head-on. Ye know how big her claws are. Didn't die from that, so what's there to cry about? Not very black dragon of ye..."
 
 "Shut up, dwarf! I know he's fine too!" Needleflame snapped, plopping down next to Jace and sneaking a glance at the burn marks on his hands.
 

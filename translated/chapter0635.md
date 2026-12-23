@@ -10,7 +10,7 @@ Jarel's smile faded. "She is. Got back the day before yesterday."
 
 Jace didn't waste any more words with him and headed straight for the hidden door.
 
-The familiar smell of simmering potions had drifted up through the entire basement. Jace made his way down the passage to the alchemy lab, rapped on the wall, and called, "That especially powerful, ultra-mysterious potion of yours — had any luck with it, Ursula?"
+The familiar smell of simmering potions had drifted through the entire basement. Jace made his way down the passage to the alchemy lab, rapped on the wall, and called, "That especially powerful, ultra-mysterious potion of yours — had any luck with it, Ursula?"
 
 "Just been waiting for you to show up." Ursula wiped her forehead with a towel, walked back to the cabinet, and pulled out a green, conical flask with a grin.
 

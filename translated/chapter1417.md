@@ -32,13 +32,13 @@ When they'd set out from Lakeshire to Stormwind, some priests had informed the E
 
 Besides, Jace had heard that the Sons of Lothar had other celebrations when they returned to Lordaeron. Stromgarde and Lordaeron each had their own welcoming ceremonies. The ceremony in Lordaeron's capital might be even grander, since it was the heart of the Alliance of Lordaeron and the Expedition's starting point.
 
-But Jace hadn't expected that the true master of this cathedral, the leader of the church, Archbishop Faol himself would be here. He'd assumed Faol would stay in Lordaeron to await the Expedition's return.
+But Jace hadn't expected that the true master of this cathedral, the leader of the church, Archbishop Faol himself, would be here. He'd assumed Faol would stay in Lordaeron to await the Expedition's return.
 
 Come to think of it, despite having lived in Tirisfal for fifteen years before the First and Second Wars, Jace had never once seen Alonsus Faol. His mother sometimes saw him when she visited the cathedral.
 
 Not because the archbishop kept himself aloof from common folk. Jace had heard he traveled frequently, moving between the monasteries and villages of Eastweald and Tirisfal, sometimes visiting other kingdoms to teach, spread doctrine, and help the poor.
 
-Also, Jace had never had much interest in priests. He only went when his mother dragged him along, and even then, it wasn't to see the high-ranking clergymen. He was mostly trying to sneak some sweet biscuits and sunfruit, since the church priests didn't seem to mind chasing after the kids running wild through the city.
+Also, Jace had never had much interest in priests. He only went when his mother dragged him along, and even then, it wasn't to see the high-ranking clergymen. He was mostly trying to sneak some sweet biscuits and sunfruit, since the church priests didn't seem to bother chasing after the kids running wild through the city.
 
 Maybe thanks to the Holy Light's favor, Faol looked much younger than Jace had expected. His golden hair and beard gleamed healthily in the sunlight. He stood tall and solid, looking barely older than his student Benedictus.
 
@@ -72,7 +72,7 @@ Not just the citizens. The priests and bishops. The nobles too.
 
 Gasps and cheers erupted across the square. Though Jace figured most of them didn't really know what the Scepter of Sargeras was, the archbishop had explained it clearly enough in just a few sentences.
 
-"Come, Jace." Turalyon said softly, gesturing.
+"Come, Jace," Turalyon said softly, gesturing.
 
 Jace nodded. He left the Expedition procession, following the priests' guidance toward Alonsus Faol.
 

@@ -78,7 +78,7 @@ Looking at the strange object, Vereesa asked: "Is this the most secret, most cen
 
 With that, Khadgar raised Atiesh in his hand and pointed it at the small altar. He began reciting another long incantation. As he chanted, the altar began to glow, clean arcane energy surging and flowing through it like real water.
 
-"The Forge of the Guardian. What you see before you is the implement the Guardians of Tirisfal used to focus their power and inherit their responsibility. Of course, ever since Lady Aegwynn took office, this thing had lost its original purpose. Today, it finally sees the light again, to help me complete this ritual that only a Guardian can perform. Hopefully."
+"The Forge of the Guardian. What you see before you is the implement the Guardians of Tirisfal used to focus their power and inherit their responsibility. Of course, ever since Lady Aegwynn took office, this thing has lost its original purpose. Today, it finally sees the light again, to help me complete this ritual that only a Guardian can perform. Hopefully."
 
 As the others stared in astonishment, Khadgar walked up to the "Forge" and murmured as if to himself: "You must have witnessed everything that happened on Lordamere Lake too. You know better than anyone who truly deserves the title of 'Guardian' of Azeroth. Please help me complete this ritual — help me bring him back."
 
@@ -120,7 +120,7 @@ The black dragon was silent for a moment, then looked over. "At the summit of th
 
 The hall fell quiet. None of them knew what had truly happened atop that demonic throne except the black dragon before them.
 
-"In the end, he failed. That proves my concerns were justified." Sabellian continued. "Even though the Scepter of Sargeras was on the verge of collapse, just like Ulthalesh now — failure was still failure. To stop the Burning Legion from using its power any further, the only options were to take it away in time, or find a strong enough soul to finish the scepter for good."
+"In the end, he failed. That proves my concerns were justified," Sabellian continued. "Even though the Scepter of Sargeras was on the verge of collapse, just like Ulthalesh now — failure was still failure. To stop the Burning Legion from using its power any further, the only options were to take it away in time, or find a strong enough soul to finish the scepter for good."
 
 "That's where we disagreed... He defeated me. Pressed the Spell-Weaver's blade against my eyes. I thought he'd choose the latter — use my soul to finish the job. I was prepared to accept that outcome. But he didn't. He let me live."
 

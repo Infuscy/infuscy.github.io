@@ -78,7 +78,9 @@ Vereesa stroked the blade. "This isn't a later enchantment — this sword carrie
 
 "There's also a fairly complete short staff here — or hammer, I'm not sure what it is, but it should be a hammer." He picked up a copper-brown short-hafted hammer. The head was a four-sided rectangular block, each face bearing a large and a small triangular pyramid.
 
-"This one looks pretty decent. Should sell for a bit more." he nodded. "You planning to sell this?" Sola asked. "Not use it yourself?"
+"This one looks pretty decent. Should sell for a bit more," he nodded.
+
+"You planning to sell this?" Sola asked. "Not use it yourself?"
 
 "This one, like the sword just now, is tainted with the same evil aura as Jace." Grede looked up at them. "How could I possibly use something like that."
 
@@ -102,7 +104,7 @@ Grede gave a complicated glance at the thing wrapped in torn cloth on the table,
 
 He pulled out a broad cloak from within. "Look at this long brown cloak. I think the material's quite good — might be bear pelt, something a noble would wear. What do you all think this is?"
 
-Jace looked it back and forth. The cloak bore some whitish marks. They looked familiar to him, but he couldn't place where he'd seen them. Before he could think of it, Vereesa said, "This is a Stromgarde royal house cloak..."
+Jace looked it over. The cloak bore some whitish marks. They looked familiar to him, but he couldn't place where he'd seen them. Before he could think of it, Vereesa said, "This is a Stromgarde royal house cloak..."
 
 "What?" Grede blinked, then looked it over. "Now that you mention it... it does look like it. I think I saw someone wearing a cloak like this in Stromgarde. Damn it, it's already stained with dead men's blood. How do you know this, Vereesa?"
 
@@ -158,7 +160,7 @@ Jace said, "When we get back to the Eastern Kingdoms, I can ask the Thorium Brot
 
 "Thorium Brotherhood — are you serious?" Grede's eyes seemed to light up all at once.
 
-"Aren't you not interested in those Dark Iron dwarves?" Jace asked.
+"I thought you weren't interested in those Dark Iron dwarves?" Jace asked.
 
 "I'm very interested in the weapons they forge!" Grede said excitedly. "That's a promise. When I get back..."
 

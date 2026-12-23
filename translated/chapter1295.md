@@ -24,7 +24,7 @@ According to Khadgar's records, the arakkoa might not be able to fly anymore, bu
 
 "It'd be nice to figure out why they act this way, Sola," Jace said. "If communication really proves impossible, I won't risk further compromises with them. But also — don't attack them on sight. It's one thing if we can't reach an agreement — it's another entirely to provoke them into becoming another bunch of die-hard enemies for the expedition."
 
-"I'll listen to you, Jace." The green dragon answered readily enough, but there was still reluctance in her voice.
+"I'll listen to you, Jace," the green dragon answered readily enough, but there was still reluctance in her voice.
 
 In this area, the bare yellow soil was already showing between the trees on the slopes. That meant they were approaching the Arak region. Once, this had been a vibrant, beautiful forest rivaling Nagrand. But a magical explosion from an ancient civil war among the Apexis — the old arakkoa empire — had changed the landscape forever, turning it into a wasteland of barren peaks where only a few patches of woodland still clung to life.
 
@@ -90,7 +90,7 @@ Jace clenched his hand, snuffing out the remaining flames. "Fast mover. But pick
 
 Sola landed, folding her wings. "But she seemed very good at fighting dragons. I'm not making excuses for my lapse, Jace — but she really knew how to hit my weak points."
 
-"I could feel it too. When she attacked you, there wasn't a moment of hesitation. Like she'd been waiting for us a long time." Jace said.
+"I could feel it too. When she attacked you, there wasn't a moment of hesitation. Like she'd been waiting for us a long time," Jace said.
 
 Neither of them needed to say it out loud. They both understood what had made this giant spider so familiar with fighting dragons.
 

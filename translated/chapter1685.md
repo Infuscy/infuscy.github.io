@@ -24,7 +24,7 @@ She spread her wings. The brilliant gold of her belly and wing membranes shimmer
 
 "I thought you, being a dragon yourself, would understand better than me," Jace said.
 
-"Hard to say." Vaelastrasz said. "I've heard of dragons who traveled with mortals. Blue dragons do it most. Bronze dragons, I've heard of some cases. Almost none of the others."
+"Hard to say," Vaelastrasz said. "I've heard of dragons who traveled with mortals. Blue dragons do it most. Bronze dragons, I've heard of some cases. Almost none of the others."
 
 "Why? Does it have to do with color?" Jace asked.
 
@@ -32,7 +32,7 @@ She spread her wings. The brilliant gold of her belly and wing membranes shimmer
 
 "Actually, I'd love to go on adventures with you to unknown places."
 
-"You're welcome, Vaelastrasz." Jace said. "That way I can fill in the 'missing' stories of other-colored dragons traveling with mortals."
+"You're welcome, Vaelastrasz," Jace said. "That way I can fill in the 'missing' stories of other-colored dragons traveling with mortals."
 
 Vaelastrasz laughed twice. "Unfortunately, the Queen would never permit it. And my responsibilities wouldn't allow it either. So, regrettably, no."
 
@@ -46,13 +46,13 @@ The wind was like a signal — a whistle. As it calmed slightly, more and more f
 
 Jace could even feel the demonic energy still lingering on these insects, though much of it had been purified by that gust. The swarm grew thicker, gradually gathering into a black cloud in the air. Now every Alliance soldier watching panicked — the priests had just warned that the main vector spreading the necrotic plague was the flies in Blackrock Spire. Many dwarves yelped, slapped their heads, and ducked into doorways to hide.
 
-"Didn't Sola say she was going to deal with the bugs? Now I feel like she's planning to solve us with the bugs instead!" Grede shouted.
+"Didn't Sola say she was going to deal with the bugs? Now I feel like she's planning to finish us off with the bugs instead!" Grede shouted.
 
 "Aren't dwarves immune to bug bites?" Jace asked.
 
 "Damn, that's too many bugs!" Grede yelled.
 
-The dwarf's shouts were nearly drowned out by the insect's buzzing. They gathered around the green dragon, their mass darkening even the dreamlight on her scales.
+The dwarf's shouts were nearly drowned out by the insects' buzzing. They gathered around the green dragon, their mass darkening even the dreamlight on her scales.
 
 Just as the onlookers' hearts began to pound, not knowing what would happen next, the oppressive swarm suddenly became chaotic. The buzzing lost its rhythm. The flying insects began to fly in disarray.
 
@@ -76,7 +76,7 @@ Jace raised his fist in excitement too. Sola twisted her head to look over, squi
 
 "That was... astonishing!" Kurdran shouted.
 
-"The one who should thank Sola most is the master of this tower — Dagran Thaurissan, that is." Muradin said disapprovingly. "Where is he?"
+"The one who should thank Sola most is the master of this tower — Dagran Thaurissan, that is," Muradin said disapprovingly. "Where is he?"
 
 "He was worried the Blackrock Spire treasury would be emptied by fleeing orcs and dragonkin, so he took a personal guard of Dark Irons to secure the gate — under the pillared hall Prince Nefarian and Master Sesso wrecked, Thane!" a Wildhammer dwarf shouted.
 

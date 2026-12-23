@@ -32,7 +32,7 @@ He continued, "So when I heard a few days ago that the Three Hammers had truly r
 
 "Yes," Malin said. "In Dalaran, earning that title before forty is no small feat. The last person to become an archmage in their teens like Khadgar is the stuff of history books. But I have faith in her. She's the most gifted mage I've ever seen in frost magic."
 
-"I couldn't agree more." Jace said. "You might not know this, Master, but Amy's help was incredibly — maybe even critically — important in our conquest of the Molten Core. She used water magic to contact Duke Hydraxis of the Hydraxian Waterlords, and through that, we obtained what we needed to break through the Molten Core's planar defenses. Didn't she mention it?"
+"I couldn't agree more," Jace said. "You might not know this, Master, but Amy's help was incredibly — maybe even critically — important in our conquest of the Molten Core. She used water magic to contact Duke Hydraxis of the Hydraxian Waterlords, and through that, we obtained what we needed to break through the Molten Core's planar defenses. Didn't she mention it?"
 
 "So that's the help she was talking about..." Malin paused. "She didn't tell me she could do something like that now."
 
@@ -44,7 +44,7 @@ Though Malin, as one of the leaders of the Wizard's Sanctum, had never exactly h
 
 But before the Molten Core, hearing this news might have made Jace as purely happy for Amy as Malin was. Now, after SI:7's string of suspicions, hearing the name "Archmage Vargoth" made something catch in his throat.
 
-"Master, you must have heard about the Dark Rider rumors in the north too." Jace said. "Amy and I are good friends — a lot of people have known that since Draenor. If you're writing back to her, Master, tell her I'm fine and not to worry. I don't want my problems to drag her into anything."
+"Master, you must have heard about the Dark Rider rumors in the north too," Jace said. "Amy and I are good friends — a lot of people have known that since Draenor. If you're writing back to her, Master, tell her I'm fine and not to worry. I don't want my problems to drag her into anything."
 
 "You should write to her yourself, Mr. Sesso." Malin pressed his hand on a sheet of paper. "Nothing would reassure her more than a letter in your own hand."
 
@@ -62,7 +62,7 @@ At the appointed time the next morning, Jace arrived at the alchemy lab. Ursula 
 
 "Restorative Potion, Invisibility Potion, Shadow Protection Potion, Elixir of Greater Agility, Elixir of the Mongoose, Multi-Resistance Elixir..." Ursula's finger swept across the bundled bottles before stopping at the four small ones in back. "And the most important — Destruction Potion."
 
-"I used some improved Dalaran formulas for the Invisibility Potion. The old version — once you entered the magical layer of invisibility, you couldn't see anything clearly except ghosts. Now at least you can detect living creatures in front of you through fluctuations in arcane energy." Ursula said. "I packed you a few extra bottles. Remember to test them before you actually need them — get used to the new potion's vision."
+"I used some improved Dalaran formulas for the Invisibility Potion. The old version — once you entered the magical layer of invisibility, you couldn't see anything clearly except ghosts. Now at least you can detect living creatures in front of you through fluctuations in arcane energy," Ursula said. "I packed you a few extra bottles. Remember to test them before you actually need them — get used to the new potion's vision."
 
 "Got it," Jace said.
 
@@ -76,7 +76,7 @@ At the appointed time the next morning, Jace arrived at the alchemy lab. Ursula 
 
 "I know, I know." Jace cleared his throat and bent down to pretend to check the bottle count.
 
-"You're going after black dragons." Ursula asked. "Do you need any Fire or Shadow Protection Potions? I've been working on your order the last couple days — didn't have time to brew the various protection potions, or healing and mana potions."
+"You're going after black dragons," Ursula asked. "Do you need any Fire or Shadow Protection Potions? I've been working on your order the last couple days — didn't have time to brew the various protection potions, or healing and mana potions."
 
 "The Wizard's Sanctum and the king have those covered. Plus Shadowforge City..." Jace tugged the binding rope around the bottles. "No need to trouble yourself."
 
@@ -86,7 +86,7 @@ At the appointed time the next morning, Jace arrived at the alchemy lab. Ursula 
 
 "Not really," Jace said. "I haven't met anyone better than you."
 
-"When you get back from Blackrock Spire, come sign a contract with me." Ursula said. "Let Arkhana of the Arcane Star Alchemy Lab become Court Mage Jace Sesso's personal apothecary. I need to seize this chance to make a name for myself."
+"When you get back from Blackrock Spire, come sign a contract with me," Ursula said. "Let Arkhana of the Arcane Star Alchemy Lab become Court Mage Jace Sesso's personal apothecary. I need to seize this chance to make a name for myself."
 
 "Aren't you already?" Jace asked.
 

@@ -22,13 +22,13 @@ Jace thought he remembered this place. To get to Karazhan's back door, you had t
 
 "Are you sure we're going the right way, Khadgar?"
 
-"Should be." Khadgar said doubtfully, glancing up at the tower with lingering unease, then at the cold, dark wall across from them. "But I don't remember a river here..."
+"Should be," Khadgar said doubtfully, glancing up at the tower with lingering unease, then at the cold, dark wall across from them. "But I don't remember a river here..."
 
 "You didn't see this river when you came with Lady Aegwynn?" Jace asked.
 
 "Do you think I had the presence of mind to notice the scenery when I was traveling with one of the most powerful mages in the world?" Khadgar said. "And we didn't come this way. Back then, the Violet Eye had gone to Stonewatch, so there weren't as many mages watching here."
 
-"Then let's just cross." Jace said firmly.
+"Then let's just cross," Jace said firmly.
 
 "Aren't we trying to get into the tower?" Khadgar asked. "Why cross the river? I think we should look over there — maybe I got it mixed up."
 
@@ -38,9 +38,9 @@ Jace thought he remembered this place. To get to Karazhan's back door, you had t
 
 The succubus stayed silent, just staring at the river below. Khadgar looked back at Jace.
 
-"I don't know." Jace said. "But whatever it is, it's worth checking the other side."
+"I don't know," Jace said. "But whatever it is, it's worth checking the other side."
 
-"You're my shadow magic advisor now, Jace Sesso." The mage said quietly. "I'll follow your lead."
+"You're my shadow magic advisor now, Jace Sesso," the mage said quietly. "I'll follow your lead."
 
 "Then Morophil, take us across." Jace grabbed the succubus's hand.
 
@@ -58,7 +58,7 @@ After a moment, he turned back to look at where they'd come from, at the murky s
 
 Jace certainly didn't know whether the river from the game was some kind of Deadwind Pass illusion. Listening to Khadgar's description, looking at the strange trees and crumbling walls around him, even he felt a chill running down his spine.
 
-"If the tower really created that illusory river to stop us, maybe it doesn't want us to enter." Morophil said softly.
+"If the tower really created that illusory river to stop us, maybe it doesn't want us to enter," Morophil said softly.
 
 Jace and Khadgar both looked at the demon. Morophil put on an innocent smile. "I'm just guessing what it's thinking."
 

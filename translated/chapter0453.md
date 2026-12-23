@@ -96,7 +96,7 @@ Finding a young person who had inherited such a trade and was willing to join th
 
 Jace nodded. "Yes, I spent some time at the Wizard's Sanctum. I'd like to know — is this robe you're wearing your own work? It looks beautiful."
 
-He wasn't flattering her. The quality of this robe was genuinely excellent. Even setting the materials aside and looking purely at the craftsmanship, it was no inferior to the robes in Larson's place that went for two or three gold apiece.
+He wasn't flattering her. The quality of this robe was genuinely excellent. Even setting the materials aside and looking purely at the craftsmanship, it was in no way inferior to the robes in Larson's place that went for two or three gold apiece.
 
 Jalane nodded and smiled. "I made it myself. Thank you."
 

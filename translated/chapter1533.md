@@ -14,7 +14,7 @@ The address Lokhtos had given pointed to a wizard's tower connecting the ground 
 
 "I'm the steward of this tower." The dwarf walked closer. "Answer the question, boy."
 
-"I've returned from outside Shadowforge City and have something to report to Master Kremhoud in person." Jace said. "It's important. He'll take it very seriously."
+"I've returned from outside Shadowforge City and have something to report to Master Kremhoud in person," Jace said. "It's important. He'll take it very seriously."
 
 The dwarf squinted, sizing Jace up, then spat to the side. "I'm sure it's not as important as getting into a drunken bar brawl. Go back to the pub, you stinking piece of filth."
 
@@ -30,7 +30,7 @@ He muttered this out in a trembling voice. Sazeno, perched on Jace's shoulder, y
 
 The dwarf scurried past the demon and ran up the stairs. Morophil glanced at him sideways, then smiled. "I'm already in love with this city, my master."
 
-"Your love is as indiscriminate as ever." Jace said, walking up.
+"Your love is as indiscriminate as ever," Jace said, walking up.
 
 "Your tone when you say that is getting weaker and weaker, though." Morophil leaned closer.
 
@@ -52,11 +52,11 @@ The dwarf observed Jace and Morophil in the hall, then said, "Who are you, to ba
 
 "But since he's still alive, he must have something quite unusual to tell me. Listen—"
 
-"You can call me Slovakia." Jace said.
+"You can call me Slovakia," Jace said.
 
-"Slovakia." The dwarf said. "That's not your real name."
+"Slovakia," the dwarf said. "That's not your real name."
 
-"Kremhoud isn't your real name either." Jace said.
+"Kremhoud isn't your real name either," Jace said.
 
 Kremhoud glanced at Morophil, snorted, and said, "Aegwynn, Antonidas, Krasus... Isn't a mysterious single name a kind of fashion for a wizard?"
 
@@ -68,25 +68,25 @@ Kremhoud glanced at Morophil, snorted, and said, "Aegwynn, Antonidas, Krasus... 
 
 The mage rested his elbow on the table, propping his rough, black-bearded cheek in his fist, and said quietly, "No matter which nobles can go, it has nothing to do with him or me."
 
-"The Sulfuron Hammer is complete, wizard." Jace said.
+"The Sulfuron Hammer is complete, wizard," Jace said.
 
 "Ah, that's good news." Kremhoud laughed. "Did Incendius forge it on the Black Anvil for the Thorium Brotherhood?"
 
-"No. On the Khardros Anvil." Jace said. "Have you heard what happened at Grim Batol? The Khardros Anvil, touched by Deathwing's flames, successfully forged the Sulfuron Ingot. Then the Lava Core and the Blood of the Mountain poured energy into it, to the point that even the one who forged it could hardly get close afterward. The last person capable of picking it up will tame its heat, cool its fury, and complete the final step of the entire war hammer."
+"No. On the Khardros Anvil," Jace said. "Have you heard what happened at Grim Batol? The Khardros Anvil, touched by Deathwing's flames, successfully forged the Sulfuron Ingot. Then the Lava Core and the Blood of the Mountain poured energy into it, to the point that even the one who forged it could hardly get close afterward. The last person capable of picking it up will tame its heat, cool its fury, and complete the final step of the entire war hammer."
 
 Kremhoud listened to Jace finish all of this, his eyes growing wider and wider. Even after the last words had died away, he didn't utter a single syllable for a long time.
 
 After quite a while, when the room had become so quiet that the surging lava sounds from the deepest Hall of Magic could be heard, the dwarf mage finally spoke. "You're a warlock. But you know more about the Sulfuron Hammer than most smiths."
 
-"Because I witnessed its birth with my own eyes, and brought it into Shadowforge City with the one who wields it." Jace said. "It's in that filthy, stinking bar right now, Master Kremhoud. That's why Lokhtos Darkbargainer decided to send me to you."
+"Because I witnessed its birth with my own eyes, and brought it into Shadowforge City with the one who wields it," Jace said. "It's in that filthy, stinking bar right now, Master Kremhoud. That's why Lokhtos Darkbargainer decided to send me to you."
 
 "So it really has been forged. After two hundred years of bad luck, Lokhtos Darkbargainer has finally caught a break..." Kremhoud swallowed hard, drummed his fingers on the table for a moment, then stopped suddenly.
 
 "So, the Thorium Brotherhood plans to move against Executus during the ceremony?" he said. "You want the list of nobles at the ceremony's core so you can find people to help you get close to the Majordomo."
 
-"Looks like you've already thought the whole thing through." Jace said.
+"Looks like you've already thought the whole thing through," Jace said.
 
-"The legend of the Sulfuron Hammer has been around for over a hundred years." Kremhoud said, displeased. "You're Dark Iron too, Slovakia. Blood-red eyes, coal-grey skin — Ragnaros's curse runs in your blood. So don't use that kind of distant tone with me. You know exactly what happens after this hammer is forged."
+"The legend of the Sulfuron Hammer has been around for over a hundred years," Kremhoud said, displeased. "You're Dark Iron too, Slovakia. Blood-red eyes, coal-grey skin — Ragnaros's curse runs in your blood. So don't use that kind of distant tone with me. You know exactly what happens after this hammer is forged."
 
 The mage stood up. "I do have a list here. It's three years old, but it won't have changed much from this year. The ones who were going to die already died in the war between Blackrock Spire and Shadowforge City. The ones left are holed up in the city — even a famine won't starve them out."
 
@@ -100,19 +100,19 @@ Jace frowned. Did they really have to impersonate the nobles themselves at the c
 
 Kremhoud noticed Jace's expression and asked, "So who's the champion who wields the Sulfuron Hammer? Do I know them? Are they on this list? The most suitable Dark Iron warriors all died at Incendius's hands. I thought there was no one left in Shadowforge City capable of the task. I'm impressed you really forged that hammer. Genuinely impressed."
 
-"The one who wields the hammer isn't from Shadowforge City." Jace said.
+"The one who wields the hammer isn't from Shadowforge City," Jace said.
 
 "Not from Shadowforge City?" Kremhoud's face turned cold. "Then who? The Mountain King Muradin Bronzebeard, or his brother King Magni? Or the wild chief of Aerie Peak?! How could that old fool Lokhtos allow this? You should know — we'd rather let those worthless Anvilmar heirs retake the throne, start everything over, and turn two hundred years of the War of the Three Hammers into a complete joke, than let the shameless descendants of Khardros and Madoran step on our heads!"
 
-"The one who wields the hammer isn't a shameless descendant of Khardros or Madoran, Master Kremhoud." Jace said. "It's the gryphon rider who took part in killing Deathwing and fought the black dragon princess Onyxia in single combat."
+"The one who wields the hammer isn't a shameless descendant of Khardros or Madoran, Master Kremhoud," Jace said. "It's the gryphon rider who took part in killing Deathwing and fought the black dragon princess Onyxia in single combat."
 
-"You mean Grede of the Thunderfist clan." Kremhoud said blankly.
+"You mean Grede of the Thunderfist clan," Kremhoud said blankly.
 
-"Correct." Jace said.
+"Correct," Jace said.
 
 "I heard that one is a rogue Wildhammer who left his clan. Why would he come to Shadowforge City?" the mage asked.
 
-"Probably wanted to test the quality of the legendary hammer." Jace said. "Anyway, he's here."
+"Probably wanted to test the quality of the legendary hammer," Jace said. "Anyway, he's here."
 
 Kremhoud glanced at the list in Jace's hand again. "So what are you going to do? Replace a few of these through some special warlock means?"
 
@@ -122,9 +122,9 @@ Kremhoud glanced at the list in Jace's hand again. "So what are you going to do?
 
 "And what do I see? I see nothing but doubt and uncertainty in your eyes, over and over again. What's wrong with you? You don't believe this hammer can challenge the Firelord? Then why did you come this far? Or are you just in it for the money, or to trade for some depraved secret that old three-hundred-year coot is hoarding?"
 
-"The Thorium Brotherhood, Lokhtos, even you — all of you believe the Sulfuron Hammer can change everything." Jace said. "But honestly, after seeing the Anvilrage soldiers' fanatical devotion to the Firelord in Shadowforge City, I still have my doubts."
+"The Thorium Brotherhood, Lokhtos, even you — all of you believe the Sulfuron Hammer can change everything," Jace said. "But honestly, after seeing the Anvilrage soldiers' fanatical devotion to the Firelord in Shadowforge City, I still have my doubts."
 
-"Fine, I understand." Kremhoud said. "You look maybe thirty or forty, at most still a clueless brat, led around by the nose by shadow and fel like those wretches below the Hall of Magic, your brain sucked dry by a succubus... Of course you wouldn't believe what we elders believe."
+"Fine, I understand," Kremhoud said. "You look maybe thirty or forty, at most still a clueless brat, led around by the nose by shadow and fel like those wretches below the Hall of Magic, your brain sucked dry by a succubus... Of course you wouldn't believe what we elders believe."
 
 "Isn't that a valid concern?" Jace said. "There are plenty like me in Shadowforge City. Dark Irons like Lokhtos Darkbargainer who've lived since the War of the Three Hammers can be counted on one hand. Even if that hammer can kill Executus, the Anvilrage troops, the golem legions... are you sure they'll wake up and turn from 'darkness to light' once the Firelord's deputy falls?"
 

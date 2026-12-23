@@ -34,7 +34,7 @@ Jace laughed. "I don't think the captain would have actually thrown you overboar
 
 "So it's all thanks to you! Hope we meet again someday, Mr. Yurk!"
 
-The dwarf stuffed the pearl into his pocket and darted back into the street. Jace watched him go, then looked at his little box, confirmed it hadn't been contaminated by the pearl, and placed the frost crystal back inside from his robe.
+The dwarf stuffed the pearl into his pocket and darted back into the street. Jace watched him go, then looked at his little box, confirmed it hadn't been contaminated by the pearl, and took the frost crystal from his robe and placed it back inside.
 
 When the Flowing Ice Crystal settled into the box, the chill it radiated instantly swept away any lingering doubt Jace had about the box's cleanliness. Jace let out a long sigh. The work of a real master was something else.
 

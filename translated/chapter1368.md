@@ -14,9 +14,9 @@ The other side went quiet for a moment — probably briefly discussing the conte
 
 "In any case, Khadgar means that the arcane energy intensity mentioned in this scroll is probably approaching the absolute limit of what Dalaran can provide. In other words, they might need an artifact on the level of the Eye of Dalaran. But the Eye of Dalaran still has to power the subsequent Telogrus portal. If they use it to locate Telogrus, there won't be enough energy left for the portal."
 
-"What's with the Alterac dancing?" The demon asked.
+"What's with the Alterac dancing?" the demon asked.
 
-"An old joke from Dalaran." Jace said. "If the mana's strong enough, it could make the Alterac Mountains dance."
+"An old joke from Dalaran," Jace said. "If the mana's strong enough, it could make the Alterac Mountains dance."
 
 It was originally a joke students and teachers told to complain about assignments. But if Khadgar was saying it, he might mean it literally — making a mountain dance.
 
@@ -32,19 +32,19 @@ Hell, ethereals had even shown up in Silvermoon working with Prince Kael'thas. S
 
 "No other solutions?" Jace asked.
 
-"Khadgar says there's one option now." Kallrez said quietly. "Ask King Anasterian to borrow the power of the Sunwell. But no non-high elf has ever set foot on Quel'Danas. And judging by the attitude in the Kirin Tor council, Prince Kael'thas himself seems to be deliberately avoiding any mention of the Sunwell. Khadgar feels that even if King Anasterian really agreed to use the Sunwell, it would take a terribly long debate to finalize..."
+"Khadgar says there's one option now," Kallrez said quietly. "Ask King Anasterian to borrow the power of the Sunwell. But no non-high elf has ever set foot on Quel'Danas. And judging by the attitude in the Kirin Tor council, Prince Kael'thas himself seems to be deliberately avoiding any mention of the Sunwell. Khadgar feels that even if King Anasterian really agreed to use the Sunwell, it would take a terribly long debate to finalize..."
 
-Jace felt a surge of anger. He asked, "But Vereesa and her sister Sylvanas's older sister, Quel'Thalas's own hero Alleria Windrunner, is still trapped here! Not to mention all the magisters and Farstriders here beside her. To save Silvermoon's most elite forces, they still can't authorize the use of the Sunwell?!"
+Jace felt a surge of anger. He asked, "But Vereesa and Sylvanas's older sister, Quel'Thalas's own hero Alleria Windrunner, is still trapped here! Not to mention all the magisters and Farstriders here beside her. To save Silvermoon's most elite forces, they still can't authorize the use of the Sunwell?!"
 
 "You too have been acknowledged as a hero of Quel'Thalas by Prince Kael'thas and the Sun King." Kallrez relayed. "Khadgar says if you and the other heroes weren't confirmed alive, the Sunwell option wouldn't even be brought up. Those high elves are actually worried that establishing a void connection with the Telogrus Rift might contaminate the Sunwell and destroy the very foundation of Quel'Thalas's survival. Khadgar agrees. He thinks it's a legitimate concern."
 
-"Yes. It is." Jace said quietly.
+"Yes. It is," Jace said quietly.
 
 Actually, in another timeline, the Sunwell did nearly get corrupted by void energy — and it was caused by Alleria herself, after she'd become a void elf. Kael'thas and Silvermoon's magisters fearing this was completely understandable. It affected the safety of tens of thousands of Quel'dorei.
 
 "What about the Well of Eternity, then?" Jace asked. "I mean, the Well of Eternity on Mount Hyjal."
 
-"Khadgar considered that too." Kallrez said. "But he thinks getting that reclusive race, who doesn't even care about their ancient Kaldorei allies, to help a group of soldiers from another continent touch their ten-thousand-year-old sacred site... well, the difficulty might not be much less than convincing the Sunstrider royal family to use the Sunwell."
+"Khadgar considered that too," Kallrez said. "But he thinks getting that reclusive race, who doesn't even care about their ancient Kaldorei allies, to help a group of soldiers from another continent touch their ten-thousand-year-old sacred site... well, the difficulty might not be much less than convincing the Sunstrider royal family to use the Sunwell."
 
 "And it all has to happen within a month." Jace rubbed his brow.
 
@@ -56,7 +56,7 @@ Then the demon lord said, "Khadgar says he has one more powerful backup mana sou
 
 Jace's eyes shifted behind his eyelids as he tested, "Karazhan?"
 
-"Yes, Karazhan." The demon lord said. "But Khadgar also says it's a very risky choice. It could cause an even worse disaster. Considering the last disaster there affected half of Elwynn, the Kirin Tor probably won't approve his plan, and the King of Stormwind might have concerns too."
+"Yes, Karazhan," the demon lord said. "But Khadgar also says it's a very risky choice. It could cause an even worse disaster. Considering the last disaster there affected half of Elwynn, the Kirin Tor probably won't approve his plan, and the King of Stormwind might have concerns too."
 
 "So to do it, he'd have to go alone. The upside is he's familiar with Karazhan. The downside is losing Kirin Tor and Stormwind support. The chance of things spiraling out of control is high. So Khadgar himself isn't sure whether to do it."
 
@@ -78,11 +78,11 @@ Kallrez relayed, "Khadgar says the Order of Tirisfal searched for Aegwynn until 
 
 Kallrez muttered a few curses in obscure Ered'ruin. The other side went quiet again, then the demon said grumpily, "He wants to confirm you're not joking."
 
-"I want to confirm too." Jace said. "If we could really find Aegwynn, would she be willing to help?"
+"I want to confirm too," Jace said. "If we could really find Aegwynn, would she be willing to help?"
 
 "Khadgar says before the Dark Portal opened, Aegwynn tried to warn the kings that Medivh was attempting something very dangerous. But back then, no one — including him — realized what it meant..." Kallrez relayed word for word. "She also tried to stop her son, but failed, and went into hiding again. So she probably feels some guilt about this whole affair."
 
-"North of Dustwallow Marsh, south of the Southfury River's mouth, east of the great plains." Jace said slowly in Demonic. "We met Aegwynn there."
+"North of Dustwallow Marsh, south of the Southfury River's mouth, east of the great plains," Jace said slowly in Demonic. "We met Aegwynn there."
 
 "What?" Morophil asked in surprise. "Are you sure that female mage was Aegwynn, master?"
 
@@ -90,11 +90,11 @@ Kallrez muttered a few curses in obscure Ered'ruin. The other side went quiet ag
 
 "Hey, Master Khadgar?"
 
-"He's already teleported away, master." Kallrez said.
+"He's already teleported away, master," Kallrez said.
 
 "Fine." Jace sighed. "If there's nothing else, we're done here, Lord Kallrez."
 
-"Yes." The demon said.
+"Yes," the demon said.
 
 As the array burned out, Jace practically collapsed to the floor.
 

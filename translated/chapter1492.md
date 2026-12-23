@@ -46,7 +46,7 @@ Jace replied, "There are plenty of warlocks loyal to Blackhand on Blackrock Spir
 
 "Why?" Jace asked.
 
-"Just now, even at the edge of that vortex, I could feel the terrible power at its dark center. Let alone those ogres — I felt like my own soul was being dragged in." Mathias explained. "My young agents witnessed something truly monumental today. I'm starting to worry this might leave them with psychological scars they'll need the Church to sort out."
+"Just now, even at the edge of that vortex, I could feel the terrible power at its dark center. Let alone those ogres — I felt like my own soul was being dragged in," Mathias explained. "My young agents witnessed something truly monumental today. I'm starting to worry this might leave them with psychological scars they'll need the Church to sort out."
 
 "We only avoided being dragged in by the magic — and suffering the same fate as those ogres — thanks to the guidance of our partners at the Dagger Society. One of my agents who was a bit slow to retreat was wounded by shadow corrosion and only avoided serious consequences thanks to one of Ms. Deline's potions. And by your own account, this was just a rehearsal, a test."
 

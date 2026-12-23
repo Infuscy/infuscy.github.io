@@ -50,7 +50,7 @@ Just as Jace was trying to figure out how to subdue the man, a sudden gust of wi
 
 Hearing Jace's shout, the succubus switched her sword to her other hand and drove a hoof into the dark figure's face, sending the man tumbling several rolls before slamming into the wall. The man scrambled up and tried to swing his dagger again, but Morophil's tail whipped across his wrists, carving several bloody furrows and sending the dagger flying far away. The tip of her sword pressed against his neck an instant later.
 
-"What exactly are you ordering, master?! I should kill him right now!"
+"What kind of order is that, master?! I should kill him right now!"
 
 The succubus stared at Jace and shrieked wildly, her voice as frenzied as a wrathful demon's — nothing like the gentle tone from before.
 
@@ -84,7 +84,7 @@ The man lay on the ground, one side of his face swollen purple. There was almost
 
 But he stared straight at the ceiling of the cave, showing no reaction even when Jace passed an arcane light in front of his eyes.
 
-Jace dragged him out of the cave, propped him against a rock, and slapped him hard across his unbruised cheek. Only then did the man finally gasp a huge breath, wailed a few times out of control, and his eyes began darting around wildly.
+Jace dragged him out of the cave, propped him against a rock, and slapped him hard across his unbruised cheek. Only then did the man finally gasp a huge breath and wail a few times uncontrollably, and his eyes began darting around wildly.
 
 When he made out Jace in front of him, he actually scrambled away in terror, crawling on all fours…
 

@@ -62,7 +62,7 @@ But as its whole body came up from the steps, Jace noticed the creature was wear
 
 This was the first time he'd seen a living, breathing tauren outside of a book. And he was huge!
 
-Jace felt he was no shorter than those ogres he'd encountered in Duskwood — at least three meters tall. Those weighty hooves were as broad as a black round shield, and every step he took on the wooden walkway shook the planks so hard Jace could barely keep his footing.
+Jace felt the tauren was no shorter than those ogres he'd encountered in Duskwood — at least three meters tall. Those weighty hooves were as broad as a black round shield, and every step he took on the wooden walkway shook the planks so hard Jace could barely keep his footing.
 
 This tauren had no weapons of any kind, no arms of any sort on him at all, but Jace had the feeling this fellow was the most lethal monster in all of Booty Bay right now.
 

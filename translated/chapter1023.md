@@ -66,7 +66,7 @@ Amid Pokodiaz's cheers, Somaelir said nothing, and Jace had nothing to say eithe
 
 Returning to that quiet stretch of beach from before, the two climbed off the dragon's back, and Somaelir leapt straight into the air, disappearing into the shadows of the trees without a backward glance.
 
-Jace watched her retreating figure and couldn't help but feel a twinge of unease. This part hadn't been in their script. Would Sola be unhappy that he'd gone back to Stormwind?
+Jace watched her retreating figure and couldn't help but feel a twinge of unease. This part hadn't been in their script. Was Sola so unhappy that she'd gone back to Stormwind?
 
 But it wasn't really a problem either, after all—the vial of blood was with Sola. The sooner he got it back to Master Krasus to study and replicate the tablet, the better, and Jace couldn't be of much help anyway. Taking the ship back slowly would be about ten days. By the time he reached Stormwind, the new tablet might already be finished.
 
@@ -128,4 +128,4 @@ Jace looked at her thoughtful expression and thought to himself that it went eve
 
 He knew that deep within Jintha'Alor, the troll city in the Hinterlands, the Amani trolls preserved an Ancient Egg—a holy relic kept from the distant past, imbued with the power of the blood god Hakkar, and at the same time the key to summoning Hakkar's true form.
 
-Sylia, as a former Hinterlands priestess, should have some understanding of that Ancient Egg and even the blood god Hakkar herself. At the same time, she seemed to have dealings with some of the Gurubashi trolls, so she might know a few things about the situation inside the temple.
+Sylia, as a former Hinterlands priestess, should have some understanding of that Ancient Egg and even the blood god Hakkar himself. At the same time, she seemed to have dealings with some of the Gurubashi trolls, so she might know a few things about the situation inside the temple.

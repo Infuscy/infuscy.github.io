@@ -60,7 +60,7 @@ The ranger and the warlock embraced in the middle of the street. She sobbed agai
 
 "You're hurt. Your eyes, your skin... who did this to you?" she asked, wiping her tears.
 
-"This amount of fel isn't enough to affect my mind, Ver. Just residual wounds and scars. Ask Sola — she's been looking after me the whole time." Jace said.
+"This amount of fel isn't enough to affect my mind, Ver. Just residual wounds and scars. Ask Sola — she's been looking after me the whole time," Jace said.
 
 "I'm sorry, Ver. I couldn't fully heal Jace..."
 
@@ -72,9 +72,9 @@ Before Sola could finish, Vereesa stepped over and hugged her too, steadying her
 
 "But everything went wrong. The gryphon riders' attack hit snags. The arcane bomb broke the barrier, but the Kirin Tor mages couldn't destroy the portal. The Defiler... I didn't know what was happening then. I saw dragonhawks fleeing toward Lordaeron without their riders. I knew they couldn't help the gryphon riders retreat. Something had gone wrong. Needleflame took me straight to Fenris Isle. None of us could abandon that dwarf. But then the 'blizzard' came."
 
-"Needleflame protected me," she went on. " But the shockwave blasted her out of the sky. The forest broke her fall, but she was badly hurt. I couldn't do anything. Luckily, the city had cleared a space for wounded dragons — the 'Dragon's Lair' under the north wall. A red dragon is trying to heal her. You should see her, Jace. She kept calling your name. And Sola's."
+"Needleflame protected me," she went on. "But the shockwave blasted her out of the sky. The forest broke her fall, but she was badly hurt. I couldn't do anything. Luckily, the city had cleared a space for wounded dragons — the 'Dragon's Lair' under the north wall. A red dragon is trying to heal her. You should see her, Jace. She kept calling your name. And Sola's."
 
-"We'll find Grede. Take us to the Dragon's Lair first." Jace said.
+"We'll find Grede. Take us to the Dragon's Lair first," Jace said.
 
 "Yes."
 
@@ -82,7 +82,7 @@ But then the horns on the wall sounded a long, mournful note. Alerting everyone.
 
 "Retreat?" Vereesa asked. "Why?"
 
-"Archdruid Malfurion Stormrage has reached Dalaran, Ver." Jace said. "He believes Archimonde will come for the royal city first — right after he finishes summoning his army. He wants to drain every innocent soul here to fuel his destruction of Dalaran and the Sunwell. This is the largest city on the continent — more people than Stormwind and Stratholme combined. If we don't evacuate..."
+"Archdruid Malfurion Stormrage has reached Dalaran, Ver," Jace said. "He believes Archimonde will come for the royal city first — right after he finishes summoning his army. He wants to drain every innocent soul here to fuel his destruction of Dalaran and the Sunwell. This is the largest city on the continent — more people than Stormwind and Stratholme combined. If we don't evacuate..."
 
 "But..." The ranger looked toward the north gate. "It's a frozen wasteland out there. Worse than in here. And the demons will be hunting us. Countless people will die."
 

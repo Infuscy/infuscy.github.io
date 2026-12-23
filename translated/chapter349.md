@@ -40,7 +40,7 @@ The means of interrupting spells were varied and many — even within the arcane
 
 "Let me demonstrate." Malin raised his right hand. "Sense the magical disturbance caused by the opponent's casting, capture their resonance with the ley lines, and use the incantation to sever their connection to arcane energy… It is an extremely aggressive magic, demanding intense mental focus and draining a great deal of energy. So if your timing is off, if you cast too slowly, or if the opponent notices and pulls back in time, you will quickly be put on the defensive, Mr. Sesso."
 
-With that, the old mage spoke the incantation and pointed a finger this way. Jace clearly felt the ambient magic suddenly scrunch tight, and under the influence of that arcane shock, his mind felt as though something had bound it, and the sounds around him turned muffled.
+With that, the old mage spoke the incantation and pointed a finger at him. Jace clearly felt the ambient magic suddenly scrunch tight, and under the influence of that arcane shock, his mind felt as though something had bound it, and the sounds around him turned muffled.
 
 But that oppressive feeling vanished in a flash, and Jace quickly returned to normal.
 
@@ -84,7 +84,7 @@ The old mage let out a long breath. "That's enough for today, Mr. Sesso. My ener
 
 "And read more — make up the lessons you've missed."
 
-Standing off to the side, Jace's mouth opened and closed without stopping. When he finally felt his tongue was his own again, he said, "I will… Master…"
+Standing off to the side, Jace kept opening and closing his mouth. When he finally felt his tongue was his own again, he said, "I will… Master…"
 
 Through attempting to use Counterspell, he'd gained a deep appreciation for the gulf between himself and the great mage of the Wizard's Sanctum standing before him. If the opponent had been anyone but Malin, Jace would have tried using Fear to interrupt the casting.
 

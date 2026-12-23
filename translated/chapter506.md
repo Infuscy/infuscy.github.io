@@ -64,7 +64,7 @@ Ursula brought the water over. "But clearly they didn't do a very good job. The 
 
 Ursula stared at the crumpled corpse as she spoke. Jace scooped some water from the basin and washed his wounds. "I'm going away for a while after this. Are you sure you'll be all right? Want me to leave Morophil behind to protect you?"
 
-"I don't want you or anyone else from the Slaughtered Lamb getting mixed up in this, Jace. I treasure you guys too much — you're my friends." Ursula said. "Anyway, this is my problem. You came to see me today and got hurt on my account — I already feel terrible... After this, I'm planning to move into the Slaughtered Lamb and lie low for a while. With Basadim and everyone else's help, you don't need to worry about me."
+"I don't want you or anyone else from the Slaughtered Lamb getting mixed up in this, Jace. I treasure you guys too much — you're my friends," Ursula said. "Anyway, this is my problem. You came to see me today and got hurt on my account — I already feel terrible... After this, I'm planning to move into the Slaughtered Lamb and lie low for a while. With Basadim and everyone else's help, you don't need to worry about me."
 
 Jace nodded. She brought over a towel. "Let me wipe you down. Is the water too cold?"
 

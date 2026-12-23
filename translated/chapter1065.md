@@ -104,9 +104,9 @@ He could tell Sola still had plenty of questions on her mind — she just didn't
 
 "Summoning Hakkar sacrificed every green dragon in this temple, Jace." Sola shook her head. "I can't hear his voice anymore. I can't sense his existence anymore."
 
-"How is that possible? He's Queen Ysera's consort." Vereesa asked in surprise. "Are you sure, Sola?"
+"How is that possible? He's Queen Ysera's consort," Vereesa asked in surprise. "Are you sure, Sola?"
 
-"I'll tell Queen Ysera everything that happened here." Sola said softly. "We prevented Hakkar's descent — that's what matters most. And this is exactly what the prince and his entire legion wanted to achieve. The rest…"
+"I'll tell Queen Ysera everything that happened here," Sola said softly. "We prevented Hakkar's descent — that's what matters most. And this is exactly what the prince and his entire legion wanted to achieve. The rest…"
 
 "Don't jump to conclusions yet." Jace pushed himself up the wall. "Think about it — if Eranikus had truly let Jammal'an pour his soul and flesh into Hakkar's avatar, we never could have survived. The power at his disposal was far greater than what we saw. He has to be somewhere in this temple still."
 
@@ -120,7 +120,7 @@ Grede said, "Besides, we came all this way and put in this much effort, fighting
 
 Sola said, hesitating. She started to take off the Chain of Will to return it to Jace, but he stopped her.
 
-"Keep wearing it, Sola. Nothing's gone wrong so far, has it? Give it back when we leave." Jace said. "I have the Dragonqueen's power protecting me. I'm not going to be taken down that easily."
+"Keep wearing it, Sola. Nothing's gone wrong so far, has it? Give it back when we leave," Jace said. "I have the Dragonqueen's power protecting me. I'm not going to be taken down that easily."
 
 Sola still nodded with some reluctance. Grede wagged his finger. "This green dragon's temperament doesn't fit with our crew at all."
 

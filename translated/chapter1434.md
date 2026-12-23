@@ -14,7 +14,7 @@ Just as Jace's thoughts began drifting toward Andorhal, Stratholme, and Northren
 
 "Well said, King Varian. And that was the very purpose of the Alliance's founding." Thoras Trollbane raised his glass.
 
-"Innumerable sacrifices have forged this unbreakable Alliance." Daelin Proudmoore said. "Do not forget the glory, and do not forget the pain. Let us also raise our glasses to those who have fallen. For the Alliance!"
+"Innumerable sacrifices have forged this unbreakable Alliance," Daelin Proudmoore said. "Do not forget the glory, and do not forget the pain. Let us also raise our glasses to those who have fallen. For the Alliance!"
 
 "For the Alliance! Long live the Alliance! Long live Azeroth!"
 
@@ -36,9 +36,9 @@ Jace set down his glass and chuckled. "You don't think I was eating emperor salm
 
 "If you trust it, then I trust it." Varian took a gulp of wine.
 
-"The Sons of Lothar have been ready to attack Blackrock Spire for a long time, King Varian." Turalyon said. "Ever since we retreated from the base of Blackrock Mountain, I knew this wasn't over. It's about time we went back."
+"The Sons of Lothar have been ready to attack Blackrock Spire for a long time, King Varian," Turalyon said. "Ever since we retreated from the base of Blackrock Mountain, I knew this wasn't over. It's about time we went back."
 
-"Having your confirmation is tremendously reassuring, Turalyon." The king said. "To be honest, I just have this vague unease. At least King Thoras and General Danath have already promised troops to attack Blackrock Spire and eradicate the Blackrock orcs."
+"Having your confirmation is tremendously reassuring, Turalyon," the king said. "To be honest, I just have this vague unease. At least King Thoras and General Danath have already promised troops to attack Blackrock Spire and eradicate the Blackrock orcs."
 
 Turalyon's eyes flicked to something behind Jace and Varian. Varian turned to look as well — Vereesa had just approached. Seeing that Jace was deep in conversation, she seemed hesitant about whether to come closer.
 
@@ -54,7 +54,7 @@ With the Lordaeron prince's arrival and the Midsummer Fire Festival celebrations
 
 "You finally rescued me." Jace leaned against the wall. "I felt like I was in there for a year."
 
-"Turalyon was the one who came to rescue you." Vereesa whispered.
+"Turalyon was the one who came to rescue you," Vereesa whispered.
 
 "He came to rescue me?" Jace said. "He came over and laid this heavy conversation on me — the Holy Light, the future of the Alliance, all that — and left me with no idea how to respond."
 
@@ -80,7 +80,7 @@ She babbled a mess of words. Jace nodded. "I can't wait, Vereesa."
 
 "What about you? Would you be willing?"
 
-"Of course I would." Jace said. "Lady Sylvanas has been so good to both of us. But..."
+"Of course I would," Jace said. "Lady Sylvanas has been so good to both of us. But..."
 
 "You're wondering..." Vereesa watched a guard pass by, then smiled mysteriously. "Where her other half is, right?"
 
@@ -92,7 +92,7 @@ Vereesa pursed her lips and leaned in. "Were you serious earlier when you said y
 
 "Of course I was serious," Jace said.
 
-"Ah, we'll have to wait a little longer then!" Vereesa clasped her hands behind her back and kicked at the base of the wall. "Who would've thought our Sylvanas Windrunner — always acting so cold and aloof — would be this shy? Having someone she likes but being too embarrassed to admit it! The whole Farstriders — no, the whole Silvermoon — must be laughing at her!"
+"Ah, we'll have to wait a little longer then!" Vereesa clasped her hands behind her back and kicked at the base of the wall. "Who would've thought our Sylvanas Windrunner — always acting so cold and aloof — would be this shy? Having someone she likes but being too embarrassed to admit it! The whole Farstriders — no, the whole of Silvermoon — must be laughing at her!"
 
 She peeked furtively toward the door to make sure Sylvanas wasn't looking their way, and they both broke into quiet laughter again.
 

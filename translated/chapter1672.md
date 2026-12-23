@@ -38,7 +38,7 @@ But the paladin's heavy blow didn't even leave a scratch on the bracers. A stran
 
 "Damnit, that's Arcanite!" a member of the Dark Iron Brotherhood screamed. "That treacherous black dragon stole our fiery treasures and used them to armor this freak!"
 
-"That's the material used to craft Sulfuron, Jace." Grede said angrily. "If I still had the strength, if I weren't injured, I'd smash his armor with Sulfuras! Just like I did to Ragnaros!"
+"That's the material used to craft Sulfuron, Jace," Grede said angrily. "If I still had the strength, if I weren't injured, I'd smash his armor with Sulfuras! Just like I did to Ragnaros!"
 
 "He's not a summoned elemental. You don't need to break him down that way. Your main job right now is to protect yourself, Grede!" Vereesa shouted. "Stay out of his way! Aim for the monster's weak points!"
 

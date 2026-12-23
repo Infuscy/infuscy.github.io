@@ -28,7 +28,7 @@ At the name, Vereesa stiffened. "You know about him too?"
 
 "Yes." Vereesa nodded, lowering her voice. "Well, you'd have to ask Sylvanas about that. I don't know exactly what he ever got up to in Quel'Thalas, and I don't care to."
 
-Just then a barmaid came up to the table, and she added offhandedly, "It's not just Quel'Thalas that keeps dragonhawks, you know. Forest trolls do too."
+Just then a barmaid came up to the table, and Vereesa added offhandedly, "It's not just Quel'Thalas that keeps dragonhawks, you know. Forest trolls do too."
 
 Jace shot Vereesa a look, then turned to the barmaid. "Roasted raptor meat — with roasted apples, please. Plus a steamed pumpkin, an omelette, some sweet biscuits… let me think… smoked meat strips, dried black mushrooms, three portions of dried bread chunks, and a big block of cold cheese."
 
@@ -74,7 +74,7 @@ Having already encountered that father and son pair whose minds were controlled 
 
 Yet, by the time night had fully fallen, Jace hadn't sensed anything amiss. He hadn't even spotted anyone suspicious — no strangers huddling together for whispered conversations. The two of them ate late, and even ordered another round of food. After all, this was the last inn on their journey — best to eat their fill while they could.
 
-Just as he watched a dwarf and a human arguing heatedly about something in the distance, Vereesa said, "You've been distracted all evening tonight."
+Just as he watched a dwarf and a human arguing heatedly about something in the distance, Vereesa said, "You've been distracted all evening."
 
 Jace glanced over at the grilled channel catfish on her tray — picked completely clean, nothing but the bones left — then back at her. He figured there was no point hiding it, and told her about his previous encounter with the dragonkin here, along with what Master Malin had told him about the dragon-worshippers.
 

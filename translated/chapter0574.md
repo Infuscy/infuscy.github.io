@@ -20,7 +20,7 @@ Jace said, "Maybe we should find time to take a closer look at the clues we foun
 
 "That couldn't be helped. We needed to leave Desolace as quickly as possible," Vereesa said. "Not to mention the centaur harassment before — we didn't have much way to get food either, and the rations we'd stored were basically gone. Look at this forest, dwarf. Life everywhere, things to eat everywhere. It's a lot more reassuring than that wasteland before."
 
-Grede took a deep breath, hand on his hip. "It's only you elves who'd find a dense forest even more exaggerated than the Hinterlands reassuring. I'd say this is only marginally better than Stranglethorn Vale, and the trees here are packed so tight — tree after tree — the animals all hide inside where you can't see them. Even if you spot one, you can't catch it."
+Grede took a deep breath, hand on his hip. "It's only you elves who'd find a dense forest even more extreme than the Hinterlands reassuring. I'd say this is only marginally better than Stranglethorn Vale, and the trees here are packed so tight — tree after tree — the animals all hide inside where you can't see them. Even if you spot one, you can't catch it."
 
 He kicked viciously at a thick bush beside him. "Look at this stuff tripping us up. Nearly knocked me over several times. We can't live on grass from here on out, can we!"
 

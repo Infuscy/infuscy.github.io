@@ -92,7 +92,7 @@ As long as Deathwing or Kel'Thuzad helped him get the Eye of Dalaran, he'd immed
 
 "I know, I know!" the imp said. "It's just that guy was such a pain. If it weren't for him, Master would be way stronger by now!"
 
-"I'm sure if it weren't for him I'd be dead," Jace said, folding his arms. "And you'd still be a slave and servant to whatever lord of yours, liable to be wiped out at any moment. You want to go back?"
+"I'm sure if it weren't for him I'd be dead," Jace said, folding his arms. "And you'd still be a slave and servant to some lord or other, liable to be wiped out at any moment. You want to go back?"
 
 "Of course not!" the imp said with a grin. "Ah, so that fat dwarf isn't completely useless after all! But Master, why did you call me out here?"
 

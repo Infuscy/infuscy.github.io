@@ -66,7 +66,7 @@ Vereesa couldn't help but smile. "Where's Grede?"
 
 "The day at Grim Batol," Jace said.
 
-"Exactly." Vereesa said. "That's just what I was about to say."
+"Exactly," Vereesa said. "That's just what I was about to say."
 
 Jace explained, "It's a gift from a red dragon emissary, Vere. A cloak made of black dragon skin and scales, which a red dragon then enchanted, so the magical aura is probably quite complex."
 
@@ -104,7 +104,7 @@ Recalling the expression on the Lord of Dalaran at the time, Jace frowned. "Mayb
 
 Grede asked, "You didn't even mention a traitor. Why would he jump to that conclusion?"
 
-"Because before I left for Grim Batol, only the members of the Kirin Tor Council knew about this." Jace said quietly. "As long as I implied that someone might have leaked word to Deathwing, wasn't that tantamount to pointing at one of those six? Maybe I was too impulsive. Antonidas's reputation out there made me think I could trust him, but..."
+"Because before I left for Grim Batol, only the members of the Kirin Tor Council knew about this," Jace said quietly. "As long as I implied that someone might have leaked word to Deathwing, wasn't that tantamount to pointing at one of those six? Maybe I was too impulsive. Antonidas's reputation out there made me think I could trust him, but..."
 
 "Dalaran is Dalaran," Grede said.
 
@@ -130,7 +130,7 @@ But thinking of how Prince Kael'thas Sunstrider would repeatedly ally himself wi
 
 "Don't the Dark Iron dwarves have plenty of mages?" Jace said.
 
-"They can go fuck themselves, they count as... dwarves!" Grede muttered under his breath, then said, "Oh right, Jace, did you tell Vereesa that I'm going back to Aerie Peak?"
+"They can go fuck themselves, they hardly count as... dwarves!" Grede muttered under his breath, then said, "Oh right, Jace, did you tell Vereesa that I'm going back to Aerie Peak?"
 
 "You're not coming with us to Lordaeron?" Vereesa asked.
 
@@ -166,7 +166,7 @@ Vereesa said, "Don't worry, Jace. We don't have to walk. After leaving Lordaeron
 
 "Compared to a real dragon, a dragonhawk doesn't count for much, does it?" Vereesa said. "Of course you can ride one."
 
-"So in the end, you're still letting me ride." Jace said with some satisfaction.
+"So in the end, you're still letting me ride," Jace said with some satisfaction.
 
 "What?" Vereesa asked.
 
@@ -202,7 +202,9 @@ Jace slowly shifted downward, burying his head between Vereesa's legs. The elf s
 
 "I don't know..." Vereesa lowered her eyes and looked at him. "I can feel it. You seem a little... unhappy. Am I overthinking it?"
 
-"Magic perfume," Jace laughed. "It can't even affect my mind, Vere. A little magic like this is really..." Vereesa's face flushed red. She turned her head and buried it hard in the pillow. "I should have thought of that."
+"Magic perfume," Jace laughed. "It can't even affect my mind, Vere. A little magic like this is really..."
+
+Vereesa's face flushed red. She turned her head and buried it hard in the pillow. "I should have thought of that."
 
 Jace continued, "But the real reason is, I don't like the perfume. I like your scent. Unfortunately."
 

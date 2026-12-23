@@ -16,7 +16,7 @@ Hearing this, the group couldn't help but feel a flicker of disappointment. They
 
 "Could she have gone to our side?" Grede couldn't help asking.
 
-"Impossible," Vereesa said. "If she were on the other side, the Reliquary would have dug her up long ago. She couldn't leave behind the barest trace of magic — no way, Grede."
+"Impossible," Vereesa said. "If she were on the other side, the Reliquary would have dug her up long ago. She couldn't go without leaving even the barest trace of magic — no way, Grede."
 
 "We found some clues among the satyr in Maraudon, General Shandris," Jace said. "Those satyr intended to summon a demon into Maraudon, one likely tied closely to Dasmora, to achieve some purpose. The demon should be a doomguard — or, an Ered'ruin."
 

@@ -6,7 +6,7 @@ This time, standing before the statue fountain in the small square in front of t
 
 He wondered whether Kel'Thuzad was in the Violet Citadel at this moment.
 
-Following a Dalaran mage up the steps and through the citadel's gate, stepping into the dim lobby — the purple carpet, the glass windows suffused with a dim yellow glow, wrapped in a thick, almost oppressive fragrance of flowers.
+Following a Dalaran mage up the steps and through the citadel's gate, Jace stepped into the dim lobby — the purple carpet, the glass windows suffused with a dim yellow glow, wrapped in a thick, almost oppressive fragrance of flowers.
 
 The lobby was quiet enough that you could hear the footsteps of the mage leading him and his own, muffled by the carpet.
 

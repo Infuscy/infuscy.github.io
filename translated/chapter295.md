@@ -64,7 +64,7 @@ Mage Armor wasn't a spell shield or a barrier, but that didn't mean it could end
 
 Once he'd finally recovered his strength, the pain hit in waves. Behind him, the black dragon screeched again and again in the sky.
 
-He turned to look. Thin blue lines stabbed hard into the shadow wobbling across the sky. Several times the black dragon tried to veer to the side — not a single one dodged. All it could do was roar and spew flame at the ground.
+He turned to look. Thin blue lines stabbed hard into the shadow wobbling across the sky. Several times the black dragon tried to veer to the side — not once did it manage to dodge. All it could do was roar and spew flame at the ground.
 
 It was attacking Vereesa down there!
 
@@ -94,7 +94,7 @@ Jace struck the black dragon in the face with another Scorch. Crimson flame erup
 
 Jace leveled his staff and, without hesitation, began draining the black dragon's life force. The dragon felt the tearing of the magic and howled in agony. Its head finally couldn't keep pace with Vereesa's movements.
 
-But it only caught its breath for a moment before its long tail rose like a war hammer behind him.
+But it only caught its breath for a moment before its long tail rose like a war hammer behind it.
 
 Its target wasn't him — it was Vereesa!
 
@@ -106,7 +106,7 @@ Jace continued to drain the black dragon's life force without relent. The injuri
 
 But this black dragon, even as he drained with all his might, only grew sluggish in its movements — its temper, if anything, only more savage. It shrieked madly as it pursued Vereesa, attacking without pause. The creature had gone berserk, snapping and swiping. Though Vereesa dodged every strike, it was driving her further and further back. The black dragon charged after her into the dust, and soon Jace's magic couldn't reach it anymore.
 
-The black dragon roared, heaving up chunks of ruined wall after chunk of ruined wall. Vereesa could barely avoid the brunt of its fury — but it was clear she'd nearly been caught several times over.
+The black dragon roared, heaving up chunk after chunk of ruined wall. Vereesa could barely avoid the brunt of its fury — but it was clear she'd nearly been caught several times over.
 
 Jace shouted after it in Orcish as he ran: "Black monster! Over here! Here!"
 
@@ -158,7 +158,7 @@ The beast continued to back away, its tail furiously leveling a vast stretch of 
 
 Bailing? The black dragon flapped its wings, trying to take off. When it reached halfway into the air, Vereesa stared into the black dragon's eyes and loosed her arrow. The shaft flew a slight arc and struck the neck dead-center. The black dragon howled and nearly plummeted — tucking its body as it furiously beat its wings, trying to climb higher.
 
-By now, Jace had sprinted to the area nearby. He caught sight of what looked like a firework rocket — a flame-tipped arrow — flying up from somewhere. It hadn't even touched the black dragon before it fizzled out.
+By now, Jace had sprinted to the area nearby. He caught sight of what looked like a firework rocket — the imp's Firebolt — flying up from somewhere. It hadn't even touched the black dragon before it fizzled out.
 
 Alright, I know you did your best…
 

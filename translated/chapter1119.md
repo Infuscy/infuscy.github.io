@@ -60,7 +60,7 @@ But this was his first time in Caer Darrow. Even in the game in his past life, h
 
 "What?" Jace asked.
 
-"Nothing," the woman said with a shaking head and a smile. "Not long ago I painted a portrait here for a very good friend and his family. The family had come here on a trip and wanted to leave behind some memories of Caer Darrow, and as it happened I was someone who could paint, so I suggested it. Only, Caer Darrow had just gone through the war and was in chaos — really not suitable as a backdrop — so I chose this place."
+"Nothing," the woman said, shaking her head with a smile. "Not long ago I painted a portrait here for a very good friend and his family. The family had come here on a trip and wanted to leave behind some memories of Caer Darrow, and as it happened I was someone who could paint, so I suggested it. Only, Caer Darrow had just gone through the war and was in chaos — really not suitable as a backdrop — so I chose this place."
 
 The smile on her face faded a little. She continued, "While painting for the family, I felt as though I'd found the scenery of the past again — the Darrowmere of my memories. But ever since they left, it's as if I've lost that feeling again. Can you understand that feeling, Master Mage?"
 
@@ -120,9 +120,9 @@ Although this celebrated artist had poured boundless emotion into the painting, 
 
 Because a few years from now, the Lord of Hearthglen, Tirion Fordring, would be tried for treason. The "orc" who had "ambushed" him was in fact the very person who had saved him from a collapsing tower.
 
-This incident had caused this hero of the Orc Wars to gradually begin to wonder whether orcs were really a bunch of brainless otherworldly devils. But his sympathy for orcs had ultimately landed him in the courtroom of Stratholme.
+This incident would cause this hero of the Orc Wars to gradually begin to wonder whether orcs were really a bunch of brainless otherworldly devils. But his sympathy for orcs would ultimately land him in the courtroom of Stratholme.
 
-From that point on, he became a name that couldn't be spoken in Stratholme, or in all of Lordaeron. To protect this painting, Renfray had hidden "Of Love and Family" away in a secret place in Stratholme.
+From that point on, he would become a name that couldn't be spoken in Stratholme, or in all of Lordaeron. To protect this painting, Renfray would hide "Of Love and Family" away in a secret place in Stratholme.
 
 All the way until the Scourge had destroyed everything, and she herself had become a wraith wandering Caer Darrow, yet still thinking of giving adventurers who came here a chance to rescue the painting and bring it back into the light.
 

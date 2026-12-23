@@ -60,7 +60,7 @@ Jace said, "Yeah, that's the one. He said he'd already captured Krasus."
 
 "Kel'Thuzad," Vereesa said. "He's a member of the Council of Six. Between you and him, the Kirin Tor might not side with you…"
 
-"Krasus will side with me," Jace said. "I'm going to find a way to go to him first and tell him about this. But you're right — besides him, the Kirin Tor will probably not speak up for me. Until I find solid evidence, I have to pretend I know nothing at all to the other Kirin Tor members."
+"Krasus will side with me," Jace said. "I'm going to find a way to go to him first and tell him about this. But you're right — besides him, the Kirin Tor will probably not speak up for me. Until I find solid evidence, I have to pretend I know nothing at all in front of the other Kirin Tor members."
 
 Just then the waitress brought over a plate of blood sausage, glistening and dark, and said in Dwarvish, "Good appetite to you all."
 

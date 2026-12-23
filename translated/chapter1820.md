@@ -8,7 +8,7 @@ In the adjacent corridor, Jace watched the keepers calming the gryphons. "We sho
 
 "Just ask if there've been signs of demonic activity across Lordaeron lately, especially around Lordamere Lake," Khadgar said. "Either way, we're mostly killing time. The main thing is to let Lady Morophil get a look at General Garithos and his magical advisor — or whoever else in that castle might be possessed by a dreadlord. Is Lady Morophil here?"
 
-"I'm right here, mages." The demon answered from the shadowy corner behind them.
+"I'm right here, mages," the demon answered from the shadowy corner behind them.
 
 "Damnit." Khadgar startled and glanced aside at her. "I can never get used to that fear of demonic presence that I can't detect at all. Even if you're on Jace Sesso's side."
 
@@ -24,11 +24,11 @@ Khadgar looked between master and servant. "Wait — do you two actually think h
 
 "You're that sure there's no Tirisfal sanctuary beneath Fenris Keep?" Jace asked.
 
-"I've read a lot of Order of Tirisfal files and records, Jace — more than most people realize. That was actually a major part of my 'spy mission' to Karazhan." Khadgar said. "All those years of reading idle books, and I still remembered what I was actually there to do."
+"I've read a lot of Order of Tirisfal files and records, Jace — more than most people realize. That was actually a major part of my 'spy mission' to Karazhan," Khadgar said. "All those years of reading idle books, and I still remembered what I was actually there to do."
 
 "Fenris Keep is closely tied to Dalaran. The ley lines even intersect there. In the past, the demon lord Kathra'natir tried to corrupt the waters of Lordamere Lake and create a plague disaster. That island has almost no secrets left from the Kirin Tor these days. After all, the island isn't even as big as the area enclosed by Stormwind's walls — easy enough to search thoroughly."
 
-"You read all those secret files, but you still didn't know Ulthalesh still existed." Jace said. "Even the Order of Tirisfal's most secret records don't write everything down without concealment."
+"You read all those secret files, but you still didn't know Ulthalesh still existed," Jace said. "Even the Order of Tirisfal's most secret records don't write everything down without concealment."
 
 "How do you know I didn't suspect it?" Khadgar muttered. "When the Dark Titan possessed Medivh's body, he commanded his undead mercenaries to search the world for traces of Ulthalesh. His desire was so strong that even after Medivh died and his soul was banished to the Twisting Nether... the command never expired. He always wanted to reclaim Ulthalesh for himself. He didn't even trust the Deceiver with it — he used Medivh's body to do it himself."
 
@@ -38,13 +38,13 @@ The mage paused for a moment. "But I admit — you're right. I had no idea about
 
 "Then after this, what about Gilneas?" Jace said. "Do we go see King Genn Greymane first?"
 
-"Of course." Khadgar said. "The Gilnean Peninsula isn't Lordamere Lake. King Greymane has no love for the Kirin Tor either, especially with our identities... but leave that to me, Jace. Don't worry about it."
+"Of course," Khadgar said. "The Gilnean Peninsula isn't Lordamere Lake. King Greymane has no love for the Kirin Tor either, especially with our identities... but leave that to me, Jace. Don't worry about it."
 
 "Masters, two gryphons are ready to depart whenever you are!" A dwarf called out from under the eaves.
 
 "Much obliged, sir!" Khadgar replied. Morophil had already vanished into the shadows. "Did you tell Grede and the others about our itinerary?" The mage turned back to ask.
 
-"Grede's gone to Blackrock Mountain." Jace said. "We need him to rally Shadowforge City to join the Alliance of Lordaeron. But I told Needleflame — she's watching Sola, who's connected to the Emerald Dream. When Sola wakes up again, she can pass on our movements."
+"Grede's gone to Blackrock Mountain," Jace said. "We need him to rally Shadowforge City to join the Alliance of Lordaeron. But I told Needleflame — she's watching Sola, who's connected to the Emerald Dream. When Sola wakes up again, she can pass on our movements."
 
 Khadgar took the gryphon's reins from the dwarf and nodded, but hesitated to mount. For once, a rare unease stirred in his heart.
 
@@ -52,15 +52,15 @@ After the keeper withdrew, the mage looked over and asked, "Do you think we'll e
 
 "Didn't you tell Grede just a few days ago that even Archimonde was nothing to fear?" Jace asked.
 
-"I could see he was nervous, so I figured I'd try to cheer him up a bit." Khadgar said.
+"I could see he was nervous, so I figured I'd try to cheer him up a bit," Khadgar said.
 
-"I don't think he's nervous because of any powerful enemy we might have to face." Jace said.
+"I don't think he's nervous because of any powerful enemy we might have to face," Jace said.
 
 "Then why?" Khadgar asked.
 
 The mage had barely asked the question when he glanced at the staff in Jace's arms and felt it was an unnecessary question.
 
-"A few years ago, before you all crossed the Dark Portal, beside the Nazferiti River, Grede Thunderfist saw me use shadow magic for the first time." Jace said slowly. "Just a simple Fear spell — scared off a dozen forest wolves that were trying to surround and eat us. But back then, he hated all magic, especially dark magic, so much that he didn't even really thank me."
+"A few years ago, before you all crossed the Dark Portal, beside the Nazferiti River, Grede Thunderfist saw me use shadow magic for the first time," Jace said slowly. "Just a simple Fear spell — scared off a dozen forest wolves that were trying to surround and eat us. But back then, he hated all magic, especially dark magic, so much that he didn't even really thank me."
 
 "A Wildhammer dwarf. Doesn't surprise me at all." Khadgar chuckled.
 
@@ -68,7 +68,7 @@ Jace smiled too. "Then he said, if I ever fell to dark magic and became a demon 
 
 Khadgar stared at him for a long moment. "Just like every Wildhammer dwarf loves their comrades and brothers. The same way they love their gryphons."
 
-"Yeah." Jace said.
+"Yeah," Jace said.
 
 "So do you think your skull can withstand a hit from Sulfuras, Jace Sesso?" Khadgar joked as he swung onto the gryphon's saddle.
 

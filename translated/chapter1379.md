@@ -28,7 +28,7 @@ Enough chill to power a pretty strong Corruption spell that could take down a ta
 
 Sola looked north into the distance. "Needleflame told me that since the Auchenai crypts fell, the Farstriders have focused on helping Honor Hold soldiers retreat. Meanwhile, some of the draenei and Broken who escaped Shattrath — rather than following the Aldor in continuing to call upon the Holy Light — feel that following Velen out of Draenor is the better choice."
 
-"She's a formidable warrior and tracker. But more importantly, she's a Ranger Lord, Jace. Among the Quel'dorei currently with the expedition, at least nominally, she holds the highest rank." The green dragon said. "I know you miss her. But you know how badly Vereesa wants to prove she's worthy of that title, don't you?"
+"Vereesa is a formidable warrior and tracker. But more importantly, she's a Ranger Lord, Jace. Among the Quel'dorei currently with the expedition, at least nominally, she holds the highest rank," the green dragon said. "I know you miss her. But you know how badly Vereesa wants to prove she's worthy of that title, don't you?"
 
 Jace nodded. "Without her and the Farstriders handling reconnaissance, the soldiers at Honor Hold never could have slipped away right under the Burning Legion's and the orcs' noses. Of course I understand how important that is. Same with Grede — he's on the front lines at Wildhammer Stronghold, standing with his kin. If they and Turalyon withdrew early, the demons would immediately realize we're planning to run."
 
@@ -76,13 +76,13 @@ But as Jace watched him approach, along with the many draenei spirits appearing 
 
 Jace nodded. "To be honest, my intention wasn't to do good. I've completed our task. I've helped you achieve vengeance. Now it's your turn."
 
-"I understand your concern. Shaking off the shadows of the past doesn't mean we forget our promises." The former Exarch said quietly. "Besides, countless draenei lives depend on your plan... The demons cannot be allowed to think they can destroy the last true eredar."
+"I understand your concern. Shaking off the shadows of the past doesn't mean we forget our promises," the former Exarch said quietly. "Besides, countless draenei lives depend on your plan... The demons cannot be allowed to think they can destroy the last true eredar."
 
 "Return to Auchindoun, Jace Sesso." A white-robed draenei spirit beside him said. "When the time comes, call for our aid. We will appear to help you complete the final step of the portal. And those Shadow Council members who think they've taken Auchindoun will pay for decades of shameless desecration."
 
 "You'll help the expedition and the draenei deal with the remaining orcs?" Jace asked.
 
-"Now is not the time for us to beg for peace." The former Exarch's spirit said.
+"Now is not the time for us to beg for peace," the former Exarch's spirit said.
 
 Jace felt a wave of relief at that. Sola looked at him and nodded.
 
@@ -90,7 +90,7 @@ They'd been worried that there were still many hardliners in the cult who were u
 
 Now, with the souls in Auchindoun helping, those orcs would at least be caught completely off guard from the start. After all, these spirits had long been the raw material for their soul shards. How many would dare stand up and fight back directly?
 
-"I have no other requests." Jace said.
+"I have no other requests," Jace said.
 
 "Then may everything go smoothly for you from here on. Always remember the Holy Light."
 

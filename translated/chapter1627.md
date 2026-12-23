@@ -6,17 +6,17 @@ Khadgar gripped his staff tightly as he stepped onto the wasteland scorched by f
 
 "Netherbloom," Khadgar said. "Lady Ursula Deline really did it."
 
-"The Destruction Potion might prove useful in the coming battle at Blackrock Spire, Archmage." Morophil said. "The alchemist and my master have basically worked through all the difficulties in the formula. All that's left is time."
+"The Destruction Potion might prove useful in the coming battle at Blackrock Spire, Archmage," Morophil said. "The alchemist and my master have basically worked through all the difficulties in the formula. All that's left is time."
 
-"Your master and I are among the few spellcasters who've drunk the Destruction Potion and understand what kind of power it holds." Khadgar said. "I used a single bottle to withstand the combined force of the Scepter of Sargeras and the Twisting Nether, holding an entire floating island together—even I couldn't imagine I could do that. He used a bottle to devour the energy of a void-corrupted black dragon and destroy the Scepter of Sargeras itself."
+"Your master and I are among the few spellcasters who've drunk the Destruction Potion and understand what kind of power it holds," Khadgar said. "I used a single bottle to withstand the combined force of the Scepter of Sargeras and the Twisting Nether, holding an entire floating island together—even I couldn't imagine I could do that. He used a bottle to devour the energy of a void-corrupted black dragon and destroy the Scepter of Sargeras itself."
 
 "Memorable moments." Morophil glanced at her master beside her.
 
-"I know what you mean, Khadgar." Jace said. "The Destruction Potion definitely can't be sold openly like Mana Potions."
+"I know what you mean, Khadgar," Jace said. "The Destruction Potion definitely can't be sold openly like Mana Potions."
 
 "I'll take that as confirmation that you've already reminded Lady Deline of that," the mage said.
 
-"But it's not just Ursula driving the development of the Destruction Potion. The Kirin Tor has a big share in it too." Jace said. "When the time comes, the Destruction Potion will bring huge benefits to the Kirin Tor's research on magic intensity. But most of the work—from cultivating the raw materials, to the facility, to the final brewing—has been on us. We can't be volunteers just because the work is dangerous."
+"But it's not just Ursula driving the development of the Destruction Potion. The Kirin Tor has a big share in it too," Jace said. "When the time comes, the Destruction Potion will bring huge benefits to the Kirin Tor's research on magic intensity. But most of the work—from cultivating the raw materials, to the facility, to the final brewing—has been on us. We can't be volunteers just because the work is dangerous."
 
 "Is that so?" Khadgar said. "I've been in Karazhan all this time. I haven't been out long enough to catch up with Master Vargoth or the alchemists of Dalaran about this."
 
@@ -32,13 +32,13 @@ Khadgar gripped his staff tightly as he stepped onto the wasteland scorched by f
 
 The doom lord spread his wings and descended from the high floating island to land before them. He studied Khadgar beside him and rumbled in Demonic, "No wonder the strain on my portal felt many times heavier than last time... so it's you, the intruder, sneaking through with Jace Sesso. If the Kirin Tor intends to gift us this place, they should have the decency to stay far away."
 
-"An intruder? I thought we were old acquaintances by now, Lord Kallrez." Khadgar replied politely in Demonic.
+"An intruder? I thought we were old acquaintances by now, Lord Kallrez," Khadgar replied politely in Demonic.
 
 "Relax. Khadgar's not here to spy on me. He's just curious about my magic," Jace said. "When I was experimenting with Dark Meteor recently, I accidentally discovered a way to summon demons while gathering power from the Twisting Nether through the meteor's main body. Have you heard of this summoning method?"
 
-"Infernal Meteor, or the eredar's Conflagration." Kallrez said. "They call that spell—the kind capable of destroying an entire mortal town—Armageddon."
+"Infernal Meteor, or the eredar's Conflagration," Kallrez said. "They call that spell—the kind capable of destroying an entire mortal town—Armageddon."
 
-"Not fel constructs like infernals. Real demons—felhounds, imps, even eredar." Jace said. "But it's not a pact summoning ritual. The demons brought through by this spell are very likely from the Burning Legion."
+"Not fel constructs like infernals. Real demons—felhounds, imps, even eredar," Jace said. "But it's not a pact summoning ritual. The demons brought through by this spell are very likely from the Burning Legion."
 
 "Hmm. So you want my help finding a way to control these summoned demons and make them serve you," Kallrez said.
 
@@ -88,7 +88,7 @@ Khadgar asked, "How exactly are you enslaving these demons, Kallrez? A spell, or
 
 At those words, the fear inside the doomguard warlock surged out like a tidal wave. After all, dying in the Twisting Nether meant utter annihilation.
 
-Just as everyone was talking, the Ered'ruin moved with astonishing speed, using the shadow energy of the Telogrus Rift to tear open a small void portal in an attempt to flee. Jace didn't even have time to stop his spellcasting with Asphyxiate.
+Just as everyone was talking, the Ered'ruin moved with astonishing speed, using the shadow energy of the Telogrus Rift to tear open a small void portal in an attempt to flee. Jace didn't even have time to interrupt the demon's casting with Asphyxiate.
 
 He was, after all, from the demon race that built portals for the Burning Legion. But there was another Ered'ruin here... Kallrez simply raised a finger and ripped the portal apart, then slammed the demon warlock to the ground with a Cripple spell.
 

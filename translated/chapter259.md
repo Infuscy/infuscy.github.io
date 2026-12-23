@@ -40,7 +40,7 @@ The Twilight's Hammer was a cult that worshipped the Old Gods, founded by the og
 
 Right now, Cho'gall and the orc fugitives loyal to him hadn't even recovered from Gul'dan's death. They were already considered traitors even among the orcish Horde. They wouldn't have had the reach to establish ties with the black dragons so quickly and begin operating in the Redridge region.
 
-Bringing Henbury to the mouth of the ravine, Henbury saw his son leaning against a tree, fast asleep.
+Jace brought Henbury to the mouth of the ravine, where Henbury saw his son leaning against a tree, fast asleep.
 
 "Cark?"
 
@@ -94,7 +94,7 @@ After the two had sobered up a bit, Jace led them to the dragonkin's corpse lyin
 
 Neither father nor son could say a word. The son stepped forward and ventured, "It seems somewhat familiar… is this the monster that turned herself into a woman to deceive us? Light above."
 
-"She didn't turn herself into a monster," Jace explained. "She simply used magic to deceive your minds. Her true appearance has been like this from start to finish."
+"She didn't turn herself into a woman," Jace explained. "She simply used magic to deceive your minds. Her true appearance has been like this from start to finish."
 
 Hearing Jace's words, young Ronmeis stared at the dragonkin for a long time without saying another word.
 

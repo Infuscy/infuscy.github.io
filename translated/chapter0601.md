@@ -106,7 +106,7 @@ Grede, not caring that he was drenched through and through, stared blankly at it
 
 Mosa kept coughing up water. Grede asked, flustered and anxious, "Mosa, Mosa? Can you hear me?" Jace noticed that the wounds beneath the tattered fabric of her robes had turned white under the soaking — clearly healing at a remarkable speed!
 
-The tauren's arm moved, propping up the cold ground. Vereesa also ran over in surprise, hugging her arm. The powerful tauren let out a sob and, with three thick fingers, stroked Grede's face.
+The tauren's arm moved, pushing against the cold ground. Vereesa also ran over in surprise, hugging her arm. The powerful tauren let out a sob and, with three thick fingers, stroked Grede's face.
 
 She turned her head to look over, touched the sheath at her hip — Azuresong, its sheath already split by the arcane blasts — and said, "Jace Sesso. I killed it. The magic tower."
 

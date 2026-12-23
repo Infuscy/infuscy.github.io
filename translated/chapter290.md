@@ -82,12 +82,12 @@ Its rhythm was slow and drawn out, the style much like that Lament of the Highbo
 
 He eyed the leaf in the elf's hand, watching the shape of her mouth and the movement of her hands, pondering how she coaxed such a lilting sound out of it.
 
-If he tried, at best it would come out sounding like a fart. Even Grede could only manage a sharp whistle — after all, the limited free time he'd had in his past life had all been spent practicing skipping stones.
+If he tried, at best it would come out sounding like a fart. Even then he could only manage a sharp whistle — after all, the limited free time he'd had in his past life had all been spent practicing skipping stones.
 
-Just then Vereesa noticed him. Her gaze shifted this way, but she didn't stop playing.
+Just then Vereesa noticed him. Her gaze shifted toward him, but she didn't stop playing.
 
 Jace was struck still.
 
 He seemed to understand now why so many heroes would sacrifice everything they had, even their lives, to protect this world — why, even before the gates of the Legion, facing a being like Sargeras who could shake the Twisting Nether itself, they still did not flinch.
 
-This was what they were protecting — the forest before their eyes, the soldiers listening quietly in the distance, the cold night wind brushing through the branches, all of this beautiful and heartbreaking.
+This was what they were protecting — the forest before their eyes, the soldiers listening quietly in the distance, the cold night wind brushing through the branches, all of it beautiful and heartbreaking.

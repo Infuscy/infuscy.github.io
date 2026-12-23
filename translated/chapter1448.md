@@ -18,15 +18,15 @@ But neither Jace nor Khadgar intended to mingle with these ghostly nobles from w
 
 It was clear Khadgar felt uncomfortable here too. He led Jace and Morophil quickly through the colonnade, heading straight for the backstage area on the side of the grand theater. He gave perfunctory responses to the ghosts who greeted them along the way, until eventually he stopped acknowledging anyone at all.
 
-"There's a passage behind the grand theater's backstage that leads to the exhibition hall." Khadgar said quietly. "The show hasn't started yet. We should be able to slip into backstage easily. Stay close to me. Don't talk to anyone, don't make eye contact... The longer we stay here, the more likely we'll slip up."
+"There's a passage behind the grand theater's backstage that leads to the exhibition hall," Khadgar said quietly. "The show hasn't started yet. We should be able to slip into backstage easily. Stay close to me. Don't talk to anyone, don't make eye contact... The longer we stay here, the more likely we'll slip up."
 
-"I thought we might actually get to watch a performance." Morophil said, looking disappointed.
+"I thought we might actually get to watch a performance," Morophil said, looking disappointed.
 
 "Stratholme's grand theater is no worse than this, milady." Khadgar glanced back. "Maybe your master can take you there sometime."
 
 "Really?" Morophil swished her tail and sidled up to Jace. "Will you take me, master?"
 
-"Let's survive this place first." Jace said quietly.
+"Let's survive this place first," Jace said quietly.
 
 The three slipped to a side door beneath the stage. Khadgar looked around to make sure no one was watching, then reached out and pushed the door open a crack to peer inside.
 
@@ -60,7 +60,7 @@ Sympathetic sighs rose from the audience above. Khadgar stood up, grabbing his w
 
 A ghostly chill drifted from above. Something seemed to be coming their way.
 
-"Khadgar. Someone's noticed us." Jace warned.
+"Khadgar. Someone's noticed us," Jace warned.
 
 "Damn it." Khadgar cursed. "Move. There's only one way in and out."
 
@@ -74,11 +74,11 @@ Several more ghosts were hurrying down the stairs toward them, led by a skull-he
 
 The ghost guard that Morophil had confused emerged hesitantly from the door and met with the skull servant, exchanging some words. But clearly, neither had figured out what was happening, and neither looked in their direction.
 
-"I never knew a succubus could charm the undead." Khadgar said quietly.
+"I never knew a succubus could charm the undead," Khadgar said quietly.
 
-"That's because you hadn't met Lady Morophil yet." Morophil said proudly. "If you want to hunt and kill a Nathrezim skilled at corpse manipulation, you have to learn to do the impossible."
+"That's because you hadn't met Lady Morophil yet," Morophil said proudly. "If you want to hunt and kill a Nathrezim skilled at corpse manipulation, you have to learn to do the impossible."
 
-"Makes sense." Khadgar replied.
+"Makes sense," Khadgar replied.
 
 On the stage, a young girl ran helplessly to the center, sobbing as she collapsed to the ground.
 
@@ -88,13 +88,13 @@ Several ghost guards gathered around the area Jace and the others had just escap
 
 "How long is the show?" Jace asked.
 
-"That depends on how much you enjoy it." Khadgar said grumpily.
+"That depends on how much you enjoy it," Khadgar said grumpily.
 
 Jace resignedly leaned against a nearby pillar. After a while, the guards seemed to find nothing and moved on to other areas. Khadgar breathed a slight sigh of relief.
 
 Beside him, Morophil looked sympathetically at the stage, letting out a long sigh. She clutched Jace's hand tightly, her voice sorrowful. "Why does it have to be this way? Why does this kind of... love have to exist? I don't dare to hope that every love will have a happy ending. This world has no shortage of regrets. But... why, master?"
 
-"Probably because there's always some kind of 'demon' tormenting innocent men and women." Jace said.
+"Probably because there's always some kind of 'demon' tormenting innocent men and women," Jace said.
 
 "Not all men and women are innocent." Morophil stared hard at Jace's eyes.
 

@@ -10,7 +10,7 @@ He left Sazeno with Ursula as a temporary assistant for brewing the Destruction 
 
 "Morophil." Jace stood in the shade, watching apprentices and mages rush through the garden in the Mage Quarter, speaking quietly to the succubus hidden behind him. "My life could be on the line this time. If you don't want me to die for nothing or get locked in the Violet Hold forever separated from you, then come clean about your abilities — can you see through a Nathrezim's disguise or not?"
 
-"If it's 'emissaries' or spies sent by the rulers of Nathreza to various worlds, their disguises are worthless before me, dear." Morophil answered confidently. "Rest assured — none of the mages over there are Nathrezim."
+"If it's 'emissaries' or spies sent by the rulers of Nathreza to various worlds, their disguises are worthless before me, dear," Morophil answered confidently. "Rest assured — none of the mages over there are Nathrezim."
 
 "I know that," Jace said. "So what about the rulers themselves? For instance, Tichondrius the Darkener."
 
@@ -30,7 +30,7 @@ Morophil didn't answer right away. She seemed to be thinking something over. Jac
 
 "Why?"
 
-"Why do you think Kil'jaeden assigned Brutallus to guard the Scepter of Sargeras? You must understand clearly by now." Morophil's voice went cold. "Kil'jaeden wanted you to use Ulthalesh to take the remaining half of my soul. He didn't believe you'd spare me for my sake, to recover what was missing. He thought you'd seize every bargaining chip you could to destroy the Scepter of Sargeras — and that would drive us apart."
+"Why do you think Kil'jaeden assigned Brutallus to guard the Scepter of Sargeras? You must understand clearly by now." Morophil's voice went cold. "Kil'jaeden wanted you to use Ulthalesh to take the remaining half of my soul. He didn't believe you'd leave it for my sake, so I could recover what was missing. He thought you'd seize every bargaining chip you could to destroy the Scepter of Sargeras — and that would drive us apart."
 
 "Actually, I did almost fail to destroy that Scepter in the end." Jace glanced sideways at her. "If I'd taken that half of your soul, it really would've gone more smoothly."
 
@@ -38,7 +38,7 @@ Morophil didn't answer right away. She seemed to be thinking something over. Jac
 
 "Love my ass," Jace muttered. "Get to the point."
 
-"The problem is, this means Kil'jaeden already knows I'm loyal to you now." Morophil said. "Maybe Lord Batas's soul told him, at the same time it reported the Book of Fel Names and Ulthalesh to the Legion... That's how he came up with the plan: send Brutallus through a portal to the Throne of Kil'jaeden, holding the last line of defense."
+"The problem is, this means Kil'jaeden already knows I'm loyal to you now," Morophil said. "Maybe Lord Batas's soul told him, at the same time it reported the Book of Fel Names and Ulthalesh to the Legion... That's how he came up with the plan: send Brutallus through a portal to the Throne of Kil'jaeden, holding the last line of defense."
 
 "Which means Kil'jaeden knows I have a hunter succubus by my side who can expose a Nathrezim disguise," Jace said.
 
@@ -46,7 +46,7 @@ Morophil didn't answer right away. She seemed to be thinking something over. Jac
 
 "Is that why Khadgar wouldn't let me go to Lordaeron?" Jace asked. "I really don't want to suspect him."
 
-"He's definitely not a demon, my dear master — that much I can guarantee." Morophil said. "Even a dragon's form shift would show cracks in a heated battle. A transformed Nathrezim could never escape my eyes while casting spells. Maybe even your demon detection would catch something off. Looking on the bright side — maybe he's already communed with the Twisting Nether in Karazhan and pledged himself to Kil'jaeden."
+"He's definitely not a demon, my dear master — that much I can guarantee," Morophil said. "Even a dragon's form shift would show cracks in a heated battle. A transformed Nathrezim could never escape my eyes while casting spells. Maybe even your demon detection would catch something off. Looking on the bright side — maybe he's already communed with the Twisting Nether in Karazhan and pledged himself to Kil'jaeden."
 
 "You sure know how to comfort a guy." Jace crossed his arms.
 
@@ -60,7 +60,7 @@ Jace continued, "He didn't think it through carefully. He figured that under the
 
 "I can't go to Lordaeron, but you can, Morophil. After Blackrock Spire is over, head straight to Lordaeron. I'll draw up a list of suspects, and you can check who's actually tangled up with demons."
 
-"Then I won't be able to protect you at all times, dear. How heartbreaking." Morophil said.
+"Then I won't be able to protect you at all times, dear. How heartbreaking," Morophil said.
 
 "Then I'll just summon another succubus," Jace said casually.
 
@@ -74,9 +74,9 @@ Jace smiled. "I'm sitting in the Tower of Ilgalar — which Nathrezim would dare
 
 "Oh, now you're on her side," Jace said.
 
-"Facing Kil'jaeden, even a paladin would ally with a black dragon." Morophil said in Demonic.
+"Facing Kil'jaeden, even a paladin would ally with a black dragon," Morophil said in Demonic.
 
-"Logically sound." Jace said. "No more joking. Keep yourself hidden and come with me to the mage tower ahead. SI:7 says the Wizard's Sanctum has no traitors, but that doesn't reassure me. I need you to look it over. And — what if those dreadlords really aren't worried about you?"
+"Logically sound," Jace said. "No more joking. Keep yourself hidden and come with me to the mage tower ahead. SI:7 says the Wizard's Sanctum has no traitors, but that doesn't reassure me. I need you to look it over. And — what if those dreadlords really aren't worried about you?"
 
 "Ah, so last night, you were so forward, so vigorous and focused, just to have me help you scout for Nathrezim today?" Morophil said. "Oh, that feeling won't fade for years. I'm still savoring it."
 

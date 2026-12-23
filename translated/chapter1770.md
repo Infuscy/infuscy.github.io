@@ -36,13 +36,13 @@ The gate swung open as the mage approached, and after crossing the courtyard, th
 
 "Then how do you think you ended up arrested?" Jace countered.
 
-"Somehow word got out that we went to Karazhan." The mage shook his head. "Then add in the fact that Lordaeron's king was cured by that medicine you brought back from Kalimdor, plus some of the details of your earlier conflicts with Dar'Khan Drathir that Kael'thas Sunstrider's people dug up from the magisters... before long, some troublesome leads about Ulthalesh, the Deadwind Harvester started surfacing."
+"Somehow word got out that we went to Karazhan." The mage shook his head. "Then add in the fact that Lordaeron's king was cured by that medicine you brought back from Kalimdor, plus some of the details of your earlier conflicts with Dar'Khan Drathir that Kael'thas Sunstrider's people dug up from the magisters... before long, some troublesome leads about Ulthalesh, the Deadwind Harvester, started surfacing."
 
 "The Council of Six figured I must know your secrets. And as it turns out, they were damn right. It's a frustratingly reasonable deduction."
 
 "So..." Jace's eyes widened slightly.
 
-"Suspicion, still suspicion. I didn't sell you out that fast. But if you'd stayed away much longer, that might've been a different story." Khadgar said. "Right now, even the six of them can't say for sure."
+"Suspicion, still suspicion. I didn't sell you out that fast. But if you'd stayed away much longer, that might've been a different story," Khadgar said. "Right now, even the six of them can't say for sure."
 
 "Like I said, nobody knows what Ulthalesh actually looks like — not even Aegwynn. And this matter has been kept under tight lock. Right now, only the highest-ranking members of the Kirin Tor know about it. Antonidas believes that the possibility of you possessing Ulthalesh absolutely cannot be allowed to leak out. Otherwise..."
 
@@ -62,7 +62,7 @@ Jace looked down, thinking for a moment, then said, "I heard people from the Vio
 
 "What evidence does the Kirin Tor have right now? Has Archmage Antonidas told you?" Jace asked.
 
-"They're not going to tell a suspect like me." Khadgar said. "But their evidence can't be complete, or I wouldn't still be living in a luxury suite in the Violet Citadel. I'd already be neighbors with Archmage Kel'Thuzad, and you wouldn't be getting away either. The matter's still under investigation, which is why the Violet Eye wants to search the Tower of Ilgalar."
+"They're not going to tell a suspect like me," Khadgar said. "But their evidence can't be complete, or I wouldn't still be living in a luxury suite in the Violet Citadel. I'd already be neighbors with Archmage Kel'Thuzad, and you wouldn't be getting away either. The matter's still under investigation, which is why the Violet Eye wants to search the Tower of Ilgalar."
 
 "Have they met Midnight?" Jace asked.
 

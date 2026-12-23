@@ -1,6 +1,6 @@
 ## Chapter 1256: Mark of the Burning Legion
 
-"I know Deathwing wasn't beaten by Gruul." Grede glanced outside at Jorin Deadeye, who was stretching lazily toward the sun over the farmland, and said in a low voice. "But did he fight Gruul at all?"
+"I know Deathwing wasn't beaten by Gruul." Grede glanced outside at Jorin Deadeye, who was stretching lazily toward the sun over the farmland, and said in a low voice, "But he did fight Gruul, didn't he?"
 
 "You might have been fast asleep at the time, Jace. Captain Alleria and Archmage Khadgar told us they watched Gruul and Deathwing grappling with each other with their own eyes… You know what grappling means? Me smashing a whelp with one hammer blow — that's not grappling. Two monsters locked together, trading punches — that's grappling! Do you really think we need to go provoke a son of that King of Monsters just to help this one-eyed orc?"
 
@@ -26,11 +26,11 @@ The orc turned, scratched his bare forehead, and ambled back over. "Go ahead."
 
 "You don't seem to resent the Alliance over your father's death," Jace said.
 
-"For the Deadeye, death is more like a play that's been performed countless times over." Jorin said. "We know how it begins, how it ends — we even remember the details. At most we're mildly surprised by the timing of its arrival. But when my father drank demon blood and followed Gul'dan through the Dark Portal, even that last trace of surprise vanished for us. I won't say he brought it on himself, but there isn't a better way to put it."
+"For the Deadeye, death is more like a play that's been performed countless times over," Jorin said. "We know how it begins, how it ends — we even remember the details. At most we're mildly surprised by the timing of its arrival. But when my father drank demon blood and followed Gul'dan through the Dark Portal, even that last trace of surprise vanished for us. I won't say he brought it on himself, but there isn't a better way to put it."
 
 "You're saying your father knew how he would die?" Grede asked.
 
-"Yes." Jorin said. "Long ago, when I was very small, he told me he would die at the hands of a strange warrior in silver armor, and that blood would stain the pale ground. I think when he led the Bleeding Hollow warriors to the gates of Stormwind and saw the soldiers there, he must have understood what it meant."
+"Yes," Jorin said. "Long ago, when I was very small, he told me he would die at the hands of a strange warrior in silver armor, and that blood would stain the pale ground. I think when he led the Bleeding Hollow warriors to the gates of Stormwind and saw the soldiers there, he must have understood what it meant."
 
 "Does that have something to do with your lost eye?" Vereesa asked.
 
@@ -54,7 +54,7 @@ Grede was taken aback for a moment. Jace glanced at Sola beside him and felt his
 
 Jace nodded. "We'll accept. We'll help you deal with that gronn."
 
-"Good." Jorin said. "Jorin Deadeye — clearly you already know who I am."
+"Good," Jorin said. "Jorin Deadeye — clearly you already know who I am."
 
 "Vereesa Windrunner, Ranger of the Farstriders."
 
@@ -76,7 +76,7 @@ The orc pulled a stack of scrolls from a pile of leather-bound booklets and held
 
 "I can," Jace said.
 
-"Summon a succubus here. She'll help us blend into Highmaul more smoothly." Jorin said. "The demons in Highmaul all bear a symbol called the Mark of Kil'jaeden — a sigil carried by demons loyal to the Burning Legion. The Shadow Council members and demons there use it to recognize their own. But I have a way to forge this Mark of Kil'jaeden as well — it's just a rather troublesome process. So to avoid wasting time, you'd best start learning now. If your imitation is convincing enough, with luck we may be able to sneak all the way into the depths of Highmaul with the help of your demon minion…"
+"Summon a succubus here. She'll help us blend into Highmaul more smoothly," Jorin said. "The demons in Highmaul all bear a symbol called the Mark of Kil'jaeden — a sigil carried by demons loyal to the Burning Legion. The Shadow Council members and demons there use it to recognize their own. But I have a way to forge this Mark of Kil'jaeden as well — it's just a rather troublesome process. So to avoid wasting time, you'd best start learning now. If your imitation is convincing enough, with luck we may be able to sneak all the way into the depths of Highmaul with the help of your demon minion…"
 
 Jace knew this mark. In Outland, killing demons had a chance to drop these marks, and turning them in to the Aldor could increase reputation.
 
@@ -84,7 +84,7 @@ But a problem occurred to him all at once.
 
 "Are you certain every Burning Legion demon carries this mark?" Jace said. "When I brought my demon into Auchindoun disguised as a Shadow Council member, they didn't realize at all that she lacked a Mark of Kil'jaeden."
 
-"Impossible." Jorin said. "Let me see your succubus."
+"Impossible," Jorin said. "Let me see your succubus."
 
 "She's outside," Jace said.
 

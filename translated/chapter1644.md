@@ -56,7 +56,7 @@ Alleria gave the command in Thalassian. Unlike the soldiers streaming toward the
 
 Midnight gave no response but had already started moving. The black infernal steed cut around the Farstriders' flank, weaving back and forth through the advancing soldiers, heading straight for the Kirin Tor mages' formation. Jace had not even given a clear direction — he just looked that way, and the horse felt its rider's intent.
 
-Another horn blast from Blackrock Spire cut through all the shouting. The heavy doors before the Silver Hand knights groaned and shifted. Not closed tighter — open a little wider.
+Another horn blast from Blackrock Spire cut through all the shouting. The heavy doors before the Silver Hand knights groaned and shifted. Not shut tighter — opened a little wider.
 
 "Hahaha, haha!"
 
@@ -82,7 +82,7 @@ The Silver Hand knights and soldiers could not break through the ogres' blockade
 
 Fortunately, the Farstriders had prepared for this. Volleys of arcane arrows flew upward like inverted raindrops. On the Silver Hand's side, the Wizard's Sanctum's mages launched strings of Arcane Missiles to help the soldiers on the bridge shake off the whelps' harassment. With the timely arrival of gryphon riders sweeping across the bridge, lightning tearing through the whelps' encirclement, the formation was finally stabilized.
 
-Jace urged Midnight forward. A blue whelp with an arcane arrow through its chest fell at his feet. He glanced down and noticed — this one was blue.
+Jace urged Midnight forward. A whelp with an arcane arrow through its chest fell at his feet. He glanced down and noticed — this one was blue.
 
 Not just this one. Looking up, red ones made up most of the swarm, but blue and green ones were visible too, and even a few bronze ones now and then. They darted back and forth, screeching and spewing acid, frost, and flame. Individually they were not that strong, but in numbers they were deadly enough to disrupt an army assaulting the gates.
 

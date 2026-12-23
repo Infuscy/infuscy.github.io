@@ -28,7 +28,7 @@ The whole of Searing Gorge was still in Dark Iron hands. They'd built towers, fo
 
 A month was a short window to go looking for a hidden stronghold a thousand miles to the north. But Jace didn't want to waste the time, either. At least trying would be something.
 
-So that day he arranged to meet Grede at the Pig and Whistle Tavern and pre-ordered a spread he couldn't afford to eat once in several months: ale-braised Hillsbrad mountain lion cutlets, spicy Redridge vulture wings, Loch Frenzy broth…
+So that day he arranged to meet Grede at the Pig and Whistle Tavern and pre-ordered a spread he could only afford once every several months: ale-braised Hillsbrad mountain lion cutlets, spicy Redridge vulture wings, Loch Frenzy broth…
 
 When he spotted Grede coming through the door, he added a flagon of mead. All told, a rough estimate put the bill at somewhere north of ten silver — especially the Loch Frenzy broth. Even in Thelsamar, on the shores of the Loch, it wasn't a cheap dish, because the vicious green predator was the deadliest killer in those waters.
 
@@ -132,4 +132,4 @@ Marrying into a foreign race, carving out a new life in a strange land — that 
 
 But even knowing all that, Jace felt a twinge in his chest — not because he didn't want Grede to be happy.
 
-At that moment, Grede fell silent at the same time, quietly mopping up the last of the broth in his plate with a piece of bread.
+At that moment, Grede fell silent too, quietly mopping up the last of the broth in his plate with a piece of bread.

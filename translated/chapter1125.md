@@ -10,7 +10,7 @@ The reason Jace's impression of her was so distinct was that she was the high el
 
 Jace had once thought that the high elves there had only joined the Scourge and come to Caer Darrow to study at Scholomance after Quel'Thalas was destroyed by the Scourge.
 
-He hadn't expected that as early as ten years ago, or even earlier, they'd already gotten tangled up with the Barov family?
+He hadn't expected that as early as ten years ago, or even earlier, they'd already gotten tangled up with the Barov family.
 
 Perhaps, considering the reputations of quite a few shadow mages in Quel'Thalas, plus the Barov family's murky relationship with these orcish ruins, the future fate of Caer Darrow might have already had its seeds planted at this very time.
 
@@ -36,7 +36,7 @@ Though Jace felt he'd handled it quite cleanly, Vereesa's sense of smell was far
 
 He sniffed his sleeve again, then said, "It might have something to do with the smell from the orc ruins over there. I'm not sure. I went over and had a quick chat with that young Alexi just now — quite fruitful, Vere."
 
-Vereesa nodded with half a doubt, but she was clearly more interested in what Alexi Barov had said, so she called out toward the magister in a low voice, "Magister Aeridania, could you come over here?"
+Vereesa nodded, half doubtful, but she was clearly more interested in what Alexi Barov had said, so she called out toward the magister in a low voice, "Magister Aeridania, could you come over here?"
 
 Jace glanced over toward young Alexi again. The young man was staring at him right now, his emotions a bit complicated.
 
@@ -88,7 +88,7 @@ Jace knew what the elven magister was talking about.
 
 He could feel it — the greed that could be sensed on both young Alexi and old Alexei. More precisely, it was a desire to survive. Especially on young Alexi, it was even more obvious.
 
-To Jace, it was hard to feel that kind of intense survival instinct from a young man who lived in comfort, was physically and mentally healthy, and faced no threat to his life whatsoever.
+To Jace, it was strange to sense that kind of intense survival instinct from a young man who lived in comfort, was physically and mentally healthy, and faced no threat to his life whatsoever.
 
 Unless what he sought was "immortality."
 
@@ -108,7 +108,7 @@ Though gryphons were much faster, having just exchanged words with young Alexi a
 
 Jace didn't want to offend the Barov family — especially didn't want them to feel he was going to tell Quel'Thalas about their secretly selling runestones — so he had Caer Darrow's gryphons take them to Darrowshire on the lake's northeastern shore.
 
-Darrowshire also had a gryphon roost, but as in the Kingdom of Stormwind, unless it was official business, or a privately raised gryphon from a great family, or a hired gryphon rider and so on, generally even having money it was hard to rent a gryphon.
+Darrowshire also had a gryphon roost, but as in the Kingdom of Stormwind, unless it was official business, or a privately raised gryphon from a great family, or a hired gryphon rider and so on, generally even with money it was hard to rent a gryphon.
 
 Still, shipping in the Eastweald was quite developed. Getting on a boat here and going north along the Thondroril River straight to Stratholme was probably a two-day, two-night journey — acceptable.
 

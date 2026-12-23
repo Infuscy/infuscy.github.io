@@ -16,7 +16,7 @@ The green dragon nodded. They stepped into the corridor outside.
 
 "Ah, right. Her..." Jace ran a hand through his hair. "How is she?"
 
-"I might not be the best teacher when it comes to nature magic, Jace." Sola said. "But I know this much — whether in the forest or the plains, everything natural I've ever seen loves Vereesa. And she enjoys being protected by it, even if she doesn't realize it herself."
+"I might not be the best teacher when it comes to nature magic, Jace," Sola said. "But I know this much — whether in the forest or the plains, everything natural I've ever seen loves Vereesa. And she enjoys being protected by it, even if she doesn't realize it herself."
 
 "Maybe when we get back to Azeroth, she could go to High Priestess Tyrande Whisperwind in Astranaar for guidance. Lady Tyrande has been wanting to meet you both. But every time I mentioned her name before... Vereesa would change the subject with a sour look."
 
@@ -24,7 +24,7 @@ The green dragon nodded. They stepped into the corridor outside.
 
 Sola sighed slightly. "That's not why you came, is it?"
 
-"It's about the black dragons." Jace explained. "I had a brief talk with Sabellian last time. He was very firm. He won't let us take Needleflame or any of the black dragons born here back with us."
+"It's about the black dragons," Jace explained. "I had a brief talk with Sabellian last time. He was very firm. He won't let us take Needleflame or any of the black dragons born here back with us."
 
 "He doesn't trust us," Sola said.
 
@@ -56,11 +56,11 @@ The moment she spotted Sola, she crawled over like an alert predatory lizard, fo
 
 "Sister Somaelir... your transformation barely gives off any dream-dragon aura. How do you do it? Even my father can't."
 
-"Your father and his kind don't lack the ability. They lack the will." Sola said. "We change shape to move unseen, to enter tight spaces, or to observe mortal society and learn their cultures. Concealing our presence is the most important part. You black dragons only transform to show off your power and enslave other races."
+"Your father and his kind don't lack the ability. They lack the will," Sola said. "We change shape to move unseen, to enter tight spaces, or to observe mortal society and learn their cultures. Concealing our presence is the most important part. You black dragons only transform to show off your power and enslave other races."
 
 "So you have to promise me — once you learn to shapeshift, you can't use it for evil..."
 
-"I promise." Needleflame answered instantly.
+"I promise," Needleflame answered instantly.
 
 "Completely unconvincing," Jace said.
 
@@ -70,11 +70,11 @@ The moment she spotted Sola, she crawled over like an alert predatory lizard, fo
 
 Sola shot him a look. Needleflame was already swishing her tail eagerly back and forth.
 
-"For many dragons, shapeshifting is an innate ability, Needleflame." Sola said. "If you've never mastered it, it's probably because you don't know yourself well enough."
+"For many dragons, shapeshifting is an innate ability, Needleflame," Sola said. "If you've never mastered it, it's probably because you don't know yourself well enough."
 
-Needleflame said. "Father says we should be able to shapeshift more easily in Draenor after its destruction. In the mountains farther north, many of my elders who couldn't do it in Azeroth mastered the ability after Draenor was shattered. They can transform into arakkoa, even ogres or orcs."
+Needleflame said, "Father says we should be able to shapeshift more easily in Draenor after its destruction. In the mountains farther north, many of my elders who couldn't do it in Azeroth mastered the ability after Draenor was shattered. They can transform into arakkoa, even ogres or orcs."
 
-"Because the endless shadow power pouring in through the Scepter of Sargeras gave you a boost." Sola said. "Now. I'll try to transform slowly. See if you can learn anything from it."
+"Because the endless shadow power pouring in through the Scepter of Sargeras gave you a boost," Sola said. "Now. I'll try to transform slowly. See if you can learn anything from it."
 
 "Yes!" Needleflame said excitedly.
 

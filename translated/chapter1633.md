@@ -58,15 +58,15 @@ Jace laughed and subconsciously mulled over what Ursula had just said.
 
 "During the Destruction Potion brewing process, judging from what you said, does shadow manipulation affect more than just Shadowflame?"
 
-"Of course it does." Ursula said. "But I'm not surprised. A lot of potions and elixirs place demands on the alchemist's own magical skill."
+"Of course it does," Ursula said. "But I'm not surprised. A lot of potions and elixirs place demands on the alchemist's own magical skill."
 
-"You know Master Vargoth's apprentice? The one called Naberius." Jace asked.
+"You know Master Vargoth's apprentice? The one called Naberius," Jace asked.
 
-"Of course I do." Ursula said. "He was a very important member of our Destruction Potion collaboration. I've kept records of the brewing process—many of the steps were recorded and revised by him."
+"Of course I do," Ursula said. "He was a very important member of our Destruction Potion collaboration. I've kept records of the brewing process—many of the steps were recorded and revised by him."
 
 "Do you see any problems with the steps and procedures he wrote?" Jace asked.
 
-"Nothing I can see. They match the draenei records pretty closely." Ursula said. "I can tell his understanding of shadow power is far behind yours. The reason he could successfully brew the Destruction Potion is partly his alchemy skill, and partly—as you guessed earlier—because Kirin'Var Village was surrounded by the Void, which provided a much better environment than my lab."
+"Nothing I can see. They match the draenei records pretty closely," Ursula said. "I can tell his understanding of shadow power is far behind yours. The reason he could successfully brew the Destruction Potion is partly his alchemy skill, and partly—as you guessed earlier—because Kirin'Var Village was surrounded by the Void, which provided a much better environment than my lab."
 
 She spread her hands. "But even though we have Telogrus and we're not far behind them, I'd still prefer alchemy to be more controllable. Especially on the first try, with costs this high."
 

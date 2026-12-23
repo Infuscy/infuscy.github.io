@@ -8,7 +8,7 @@ The guard nodded and stepped aside. "Go all the way down these stairs and you'll
 
 "Thank you, sir."
 
-Jace nodded and, supporting himself along the wall, made his way all the way down. He pushed open the wooden door at the bottom and stepped out to find he was at the very top of the tallest tower in Nethergarde Keep.
+Jace nodded and, supporting himself along the wall, made his way all the way down. He pushed open the wooden door at the bottom and stepped out to find he had been in the tallest tower in Nethergarde Keep.
 
 And the sight before him was one he hardly recognized.
 

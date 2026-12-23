@@ -58,11 +58,11 @@ Lightning flickered continuously within the tornado, like blinking eyes and open
 
 This was a wind elemental lord, still desperately controlling the sandstorm, trying to bury every living thing in this city under sand. But under Jace's contamination and infusion of emotion and will, this elemental lord was clearly not as composed as he looked.
 
-"Your power is considerable, warlock." The thunder rumbled with growing rhythm, becoming distinguishable words. "The elemental remnant you carry has deceived you... I am Sarsalun, the herald of King Al'Akir. I am the master you should serve. Surrender the Windseeker's Brass Prison and go to Silithus. For bringing his cage back to Kalimdor, I may forgive your foolishness and even grant you the chance of elemental ascension!"
+"Your power is considerable, warlock." The thunder rumbled with growing rhythm, becoming distinguishable words. "The elemental remnant you carry has deceived you... I am Sarsalun, the herald of King Al'Akir. I am the master you should serve. Surrender the Windseeker's Bindings and go to Silithus. For bringing his cage back to Kalimdor, I may forgive your foolishness and even grant you the chance of elemental ascension!"
 
 Go to Silithus for elemental ascension? This wind elemental lord thought they were mercenaries coming to join the Twilight's Hammer?
 
-"I'm Jace Sesso. I imagine you've heard of me." Jace shouted.
+"I'm Jace Sesso. I imagine you've heard of me," Jace shouted.
 
 "Jace Sesso..." The storm suddenly roared wildly: "Jace Sesso?!"
 
@@ -86,7 +86,7 @@ He released all the sand inside him, detached from the ground, and pulled himsel
 
 Jace dropped shadowform and asked Thunderaan, "Who's Sarsalun?"
 
-"In terms you can understand, he is one of my many brothers. A weak, self-important waste." Thunderaan replied quietly.
+"In terms you can understand, he is one of my many brothers. A weak, self-important waste," Thunderaan replied quietly.
 
 "And compared to you now, who's weaker?" Jace asked.
 
@@ -94,6 +94,6 @@ Jace dropped shadowform and asked Thunderaan, "Who's Sarsalun?"
 
 "Point is," Jace said, "our deal didn't include defeating a wind elemental lord in the desert. You'd better have a decent thank-you ready."
 
-"If I cannot be reborn, there can be no thank-you." Thunderaan said in Elemental.
+"If I cannot be reborn, there can be no thank-you," Thunderaan said in Elemental.
 
 "Get over here and help, Jace Sesso! Needleflame is buried under a collapsed tower! She just landed and doesn't have the mana to shift back to dragon form!" Grede's shout came from the distance.

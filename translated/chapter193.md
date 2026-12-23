@@ -54,7 +54,7 @@ Several soldiers heard the commotion and rushed over with their swords drawn. Th
 
 Jace looked at the bloodied man from the Kingdom of Stormwind being pressed to the ground with a sword to his head, and for a moment he didn't quite know how to feel about it.
 
-It was like he'd been cursed twice over, and yet also had the wind taken out of his sails twice on his behalf. Empathizing with either side felt wrong.
+It was like he'd been cursed twice over, and yet also had someone stick up for him twice. Empathizing with either side felt wrong.
 
 While he was still watching the commotion up top, the fight below had already ended. An old orc crouched in the middle of the floor, holding a younger orc and asking him something over and over, but blood was already streaming from the younger one's mouth. He looked badly hurt. Soon a dozen knights dragged them away — the standing and the lying alike, all of them.
 

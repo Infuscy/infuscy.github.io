@@ -66,7 +66,7 @@ Jace frowned. "Honestly, sir, I may not have much time left to help you develop 
 
 "How high is the risk of memory loss?" Jace asked.
 
-"About twenty percent, from what I've heard." Mithershield said. "But you know how it is — some weirdos drink it, and even if they lose their memory they can't exactly tell you, can they? Maybe some people drink this stuff specifically to forget their embarrassing pasts. Some of them probably forget they ever drank Noggenfogger Elixir at all. Yeah, memory loss might actually be a feature. For all I know, Noggenfogger originally set out to make a forgetting potion. Maybe the fake-death part was just a side effect in the first version."
+"About twenty percent, from what I've heard," Mithershield said. "But you know how it is — some weirdos drink it, and even if they lose their memory they can't exactly tell you, can they? Maybe some people drink this stuff specifically to forget their embarrassing pasts. Some of them probably forget they ever drank Noggenfogger Elixir at all. Yeah, memory loss might actually be a feature. For all I know, Noggenfogger originally set out to make a forgetting potion. Maybe the fake-death part was just a side effect in the first version."
 
 Either way, memory loss was absolutely a risk Jace couldn't afford.
 

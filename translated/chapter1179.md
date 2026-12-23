@@ -106,7 +106,7 @@ This wasn't the time for hesitation. Going on like this, the entire practice roo
 
 Jace gripped Ulthalesh and seized the shadow power gathered in the room, then ignited it with flame elements, conjuring a brilliant orb of Shadowflame from his hand.
 
-He put his arm into a full swing and hurled this orb of flame into the body of the voidwalker before him. The voidwalker's body was instantly flooded with blood-red from its pure purple.
+He put his arm into a full swing and hurled this orb of flame into the body of the voidwalker before him. The voidwalker's body instantly turned from pure purple to a flooding blood-red.
 
 The flames emanating from its body became uncontrolled and chaotic, and in an instant lost the savage energy from before that had wanted to completely devour everyone present.
 

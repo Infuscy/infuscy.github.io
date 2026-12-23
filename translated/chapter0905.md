@@ -82,9 +82,9 @@ Jace nodded. He thought: the Abercrombie of the future had gone from a corpse-ho
 
 At the very least, there wouldn't be an abomination stitched together by this Abercrombie charging into town to slaughter everyone in the future.
 
-But listening to the cause Waller was pursuing now, Jace also thought of the medicinal broth recipe he'd gotten from the furbolgs in Kalimdor to cure the Frostwhisper Gorge undead plague.
+But listening to the cause Waller was pursuing now, Jace also thought of the medicinal broth recipe he'd gotten from the furbolgs in Kalimdor to cure the Darkwhisper Gorge undead plague.
 
-Many Wizard's Sanctum mages believed that the undead resurrection in Duskwood was influenced by Karazhan's shadow and soul power, which seemed similar to how the evil power leaking from Ulthalesh into the dreamscape seeped into reality and poisoned the creatures of Frostwhisper Gorge.
+Many Wizard's Sanctum mages believed that the undead resurrection in Duskwood was influenced by Karazhan's shadow and soul power, which seemed similar to how the evil power leaking from Ulthalesh into the dreamscape seeped into reality and poisoned the creatures of Darkwhisper Gorge.
 
 So he took out the recipe that Sola had translated and said, "When I traveled to Kalimdor, I got a recipe from the local natives to deal with the undead plague, Mr. Waller. They seem to face a similar predicament."
 

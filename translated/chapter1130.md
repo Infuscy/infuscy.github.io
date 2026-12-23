@@ -86,7 +86,7 @@ This Philemon was not tall, but wore an expensive shirt, jacket, and trousers, a
 
 Jace shook his hand. "Jace Sesso."
 
-"Jace Sesso?" The circus owner's eyes widened in surprise, then glanced at the ring on Jace's hand, and nervously rubbed his palms together. "I'm sorry, Master Sesso. No one told me you were coming to visit my circus today… please, sit down."
+"Jace Sesso?" The circus owner's eyes widened in surprise; then he glanced at the ring on Jace's hand, and nervously rubbed his palms together. "I'm sorry, Master Sesso. No one told me you were coming to visit my circus today… please, sit down."
 
 "And I didn't tell anyone either, Mr. Philemon," Jace said. "I won't sit. Make it quick — I heard your circus sold a faerie dragon to an elven noble before. Is that true?"
 

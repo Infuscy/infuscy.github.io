@@ -104,7 +104,7 @@ Just occasional glances, and Jace wasn't even sure they were really looking at h
 
 "No." Vereesa wiped his forehead. "Your hands were just a little shaky, your face was a little red, you were sweating a bit — like you were getting heatstroke. Oh, do you want to come back to the embassy with me and have something to drink? Honey water, maybe?"
 
-"Sure." Jace said. "I just felt like a lot of people were watching me. I thought I'd done something wrong."
+"Sure," Jace said. "I just felt like a lot of people were watching me. I thought I'd done something wrong."
 
 Vereesa glanced at the Lordaeron prince, who was now surrounded by a crowd, and said quietly, "I think it's because a lot of the people here attended the Expedition's victory ceremony, Jace."
 

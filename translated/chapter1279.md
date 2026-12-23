@@ -50,7 +50,7 @@ Vereesa said, "The eredar lord's name was Batas. He was indeed a special envoy K
 
 "I don't find it strange. On one hand, the corruption of Mannoroth's blood can change a lot. On the other... orcs aren't dwarves, High Thane," Khadgar said, looking at the orc sightings marked on the Nagrand map. "Since the new chief of the Bleeding Hollow orcs has clearly expressed his position, then we must reconsider our relationship with them as well."
 
-"Next," he set his gaze on the evil grimoire beside Jace's hand. "We should talk about this book. Do you know how to use its power, Jace?"
+"Next." He set his gaze on the evil grimoire beside Jace's hand. "We should talk about this book. Do you know how to use its power, Jace?"
 
 Frankly, Jace had no idea how to use the immense magic contained in this book. In the game, the process by which the demon hunter Varedis drew its power was only briefly described in the story.
 

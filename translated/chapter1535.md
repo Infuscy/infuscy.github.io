@@ -20,11 +20,11 @@ Vereesa let out a small sigh. "Even though I've crammed some Dark Iron dwarf lan
 
 "Just think back to when you were away from Quel'Thalas for weeks with no magic source, little elf," Grede said. "Even the most fanatical cultist would have a hard time matching that weird starving look you had."
 
-"At least it's not as bad as some battlefield butcher who got burned senseless by Sulfuron's power and started talking nonsense." Vereesa said flatly.
+"At least it's not as bad as some battlefield butcher who got burned senseless by Sulfuron's power and started talking nonsense," Vereesa said flatly.
 
 Grede coughed violently. Sola asked, "So, do we need Lord Vaelastrasz's help this time?"
 
-"No." Jace said. "According to that Dark Iron wizard, the Twilight's Hammer members in Shadowforge City already cover many races. Humans, gnomes, dwarves, tauren, even Quel'dorei. You and Needleflame can just shapeshift into something suitable. Grede, me, and Vereesa just need to change clothes. Maybe Vereesa will need a bit of makeup to avoid being recognized by any kinsmen from Quel'Thalas — your face and your sisters' are far too recognizable."
+"No," Jace said. "According to that Dark Iron wizard, the Twilight's Hammer members in Shadowforge City already cover many races. Humans, gnomes, dwarves, tauren, even Quel'dorei. You and Needleflame can just shapeshift into something suitable. Grede, me, and Vereesa just need to change clothes. Maybe Vereesa will need a bit of makeup to avoid being recognized by any kinsmen from Quel'Thalas — your face and your sisters' are far too recognizable."
 
 "I'll keep that in mind," Vereesa said. "I have some confidence in how to not look like them."
 

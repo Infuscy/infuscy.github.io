@@ -60,7 +60,7 @@ These Broken had already admitted they had no ability to repair the coordinate. 
 
 "The Arcane Eye sigil on that castle," Noboru said. "We know this magical organization. They possess many powerful arcanists. Can you really find a member of the Kirin Tor to try to repair this coordinate?"
 
-"I can't guarantee a hundred percent," Jace showed the sigil on his Kirin Tor trust ring, "but at present, you seem to be out of options."
+"I can't guarantee a hundred percent," Jace said, showing the sigil on his Kirin Tor trust ring, "but at present, you seem to be out of options."
 
 "That is indeed the case." Noboru glanced at the sigil, then looked at the other Broken companions and said in Eredun, "Even if Magtoor were to wake up, he probably wouldn't have the ability to repair this teleportation coordinate. We must seek help from these otherworlders."
 

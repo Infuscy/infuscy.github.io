@@ -6,7 +6,7 @@ Jace figured the others were probably inside the Telogrus Rift. Of all the Dagge
 
 He found Ursula in the alchemy lab. She was holding a magnifying lens, examining a blue-spotted petal in her hand. She looked up at him. "Good evening, Jace. Lady Morophil said you'd be coming to see me later. I was hoping we could have dinner together."
 
-"I ran into a friend and had to sort out some other business." Jace said. "Is that Talador Orchid? How's your research on draenei herbs going? Any new progress?"
+"I ran into a friend and had to sort out some other business," Jace said. "Is that Talador Orchid? How's your research on draenei herbs going? Any new progress?"
 
 "It's hard to make exciting progress without solving the Netherbloom problem." Ursula carefully put the petal away. "And I've been swamped... Oh, I almost forgot to tell you. A few weeks ago, shortly after you left, Zardeth, Erlan, Surena, and I went to the Jangolode Mine — the one with the gnolls, about a dozen miles west of Furlbrow's Farm."
 
@@ -16,11 +16,11 @@ Ursula pressed a hand to her forehead and sighed. "Zardeth and Erlan wanted to t
 
 "The gnolls were tough?" Jace asked.
 
-"If only it were that simple." Ursula said. "Zardeth had prepared thoroughly — didn't use any means of amplifying shadow power, we didn't even attempt the later parts of the manuscript about drawing and refining souls from the well. We just spread out a very small-scale Soul Well for a first attempt... and it still triggered an uncontrollable shadow storm. I can't tell if Zardeth of the Black Claw has too much shadow talent, or not enough."
+"If only it were that simple," Ursula said. "Zardeth had prepared thoroughly — didn't use any means of amplifying shadow power, we didn't even attempt the later parts of the manuscript about drawing and refining souls from the well. We just spread out a very small-scale Soul Well for a first attempt... and it still triggered an uncontrollable shadow storm. I can't tell if Zardeth of the Black Claw has too much shadow talent, or not enough."
 
 "The manuscript mentions how to suppress a Soul Well that's lost control," Jace said.
 
-"Yes." Ursula said. "We followed the instructions — sent in all our demon servants, including felguards and felhounds, plus the succubi's mentally enslaved gnoll sentries — used their bodies to block the Soul Well's power and stopped the magic from spiraling further. It worked in the end, but Zardeth and Surena were both injured. Zardeth lost his felguard — its soul seems to have been destroyed by the well."
+"Yes," Ursula said. "We followed the instructions — sent in all our demon servants, including felguards and felhounds, plus the succubi's mentally enslaved gnoll sentries — used their bodies to block the Soul Well's power and stopped the magic from spiraling further. It worked in the end, but Zardeth and Surena were both injured. Zardeth lost his felguard — its soul seems to have been destroyed by the well."
 
 "Serious injuries?" Jace asked.
 
@@ -28,7 +28,7 @@ Ursula pressed a hand to her forehead and sighed. "Zardeth and Erlan wanted to t
 
 "Surena's succubus servant — you mean that pleasure demon," Morophil said.
 
-"Yes, the one you nearly killed — Gakres. But that cunning demon's soul seems to have escaped again. Surena's been recovering for a few days and has been planning to summon him back." Ursula said. "The injuries are secondary — it's not the first time we've been hurt in dark magic experiments. Erlan nearly got himself killed in that felguard incident. That's why the Dagger Society can't do without me."
+"Yes, the one you nearly killed — Gakres. But that cunning demon's soul seems to have escaped again. Surena's been recovering for a few days and has been planning to summon him back," Ursula said. "The injuries are secondary — it's not the first time we've been hurt in dark magic experiments. Erlan nearly got himself killed in that felguard incident. That's why the Dagger Society can't do without me."
 
 "The real problem was that with things spiraling out of control, we couldn't clean up properly. The Wizard's Sanctum and SI:7 both sent people. Mathias Shaw even approached Zardeth and asked if this was connected to us. In short, they don't want any more rumors about demons or dark magic around Moonbrook right now — it's been hard enough for people to forget about the Lighthouse incident."
 
@@ -52,11 +52,11 @@ The green imp lowered its head in fear, then scurried back into its cabinet. Saz
 
 "I heard about an ogre hideout in Darkshire, in the mountains south of Raven Hill heading toward the coast," Jace said. "If they don't want us experimenting near Moonbrook, Duskwood should be fine, shouldn't it? Besides, those mountains almost reach Stranglethorn. If anything gets wrecked, it's the Gurubashi trolls' territory."
 
-"I heard about the ogres making trouble near Raven Hill too." Ursula said. "But the Vul'Gol hills stretch all the way to Stranglethorn. Do you know exactly where they're hiding?"
+"I heard about the ogres making trouble near Raven Hill too," Ursula said. "But the Vul'Gol hills stretch all the way to Stranglethorn. Do you know exactly where they're hiding?"
 
 Jace thought for a moment. "The king's army has tried to hunt them. SI:7 should have intelligence. I'll have Jarel tell Zardeth — we'll gather at the Darkshire sanctuary, then head toward Raven Hill. I'll contact Shaw in the next couple of days, talk to him about it, and ask about the ogres' location."
 
-"Fine." Ursula said. "But that's not exactly good news for me, Jace Sesso. If the magic goes wrong again, I'll be the one running around mixing potions for you. It's not like you're going to ask the Church for help, right? You know what I'm waiting for. Don't tell me you forgot..."
+"Fine," Ursula said. "But that's not exactly good news for me, Jace Sesso. If the magic goes wrong again, I'll be the one running around mixing potions for you. It's not like you're going to ask the Church for help, right? You know what I'm waiting for. Don't tell me you forgot..."
 
 "Of course not." Jace smiled mysteriously and pulled out Morae's research notes. "A draenei herbalist's notes. Take a look."
 
@@ -66,11 +66,11 @@ Jace thought for a moment. "The king's army has tried to hunt them. SI:7 should 
 
 After a moment, Ursula scowled at the shelf holding draenei herb samples. "Damn it. So our entire research direction was wrong. Netherbloom... really does come from nothing."
 
-"Not exactly nothing." Jace said. "Did you see the part about the emotions of the entire world of Draenor reacting with Twisting Nether energy?"
+"Not exactly nothing," Jace said. "Did you see the part about the emotions of the entire world of Draenor reacting with Twisting Nether energy?"
 
 "I saw it." Ursula sighed. "So cultivating Netherbloom is almost identical to casting a long, complex shadow magic ritual. That's really..."
 
-"You summoned me back from Kil'jaeden himself, Ursula." Jace said. "Why the lack of confidence now? You know what kind of demon Kil'jaeden is, don't you?"
+"You summoned me back from Kil'jaeden himself, Ursula," Jace said. "Why the lack of confidence now? You know what kind of demon Kil'jaeden is, don't you?"
 
 "Of course I know." Ursula breathed heavily, her tone impatient. "But that was you. I don't have any emotional connection to Netherbloom."
 

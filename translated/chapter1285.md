@@ -34,7 +34,7 @@ The stone room carried the scent of Sunstrider Isle incense stirred with the sme
 
 "Including you?" Jace asked.
 
-"Clearly that version of me was already done in by you, Jace Sesso, right on the shores of the Loch." Vereesa said, exasperated.
+"Clearly that version of me was already done in by you, Jace Sesso, right on the shores of the Loch," Vereesa said, exasperated.
 
 Jace raised an eyebrow. "So the noble ladies of Silvermoon all eat with their hands at the dinner table too, tearing right in…"
 
@@ -78,7 +78,7 @@ This corridor was in the deepest part of the keep, newly built not long ago, so 
 
 He hadn't made it far down the corridor when something ahead felt off, and he slowed his pace.
 
-Suddenly, a shadowy demonic figure lunged at him from his field of vision with a cold, ambushing strike. Even though Jace had sensed what it might be, he still instinctively raised his hands.
+Suddenly, a shadowy demonic figure lunged at him from the edge of his vision with a cold, ambushing strike. Even though Jace had sensed what it might be, he still instinctively raised his hands.
 
 "Yukroni…"
 

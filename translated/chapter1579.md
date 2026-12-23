@@ -78,11 +78,11 @@ Emperor Thaurissan approached Jace, looked up at him with ruby-like eyes, and gr
 
 "I'm only fulfilling my promise, Windrunner. Everything was to be decided after Executus died." the Emperor said coldly. "But rest assured, the elementals are surrounding this mountain. I can't 'stand by' anymore no matter what. So you'd better move fast -- before we're all swallowed by those flames and lava."
 
-"You don't need to rush me, Your Majesty." Jace said.
+"You don't need to rush me, Your Majesty," Jace said.
 
 "So what's the deal with the black dragon?" Thaurissan grabbed his collar, but immediately let go, startled by the demon face that suddenly appeared on Jace's robes.
 
-"Now's not the time for explanations. Just know the black dragon is on your side." Jace said.
+"Now's not the time for explanations. Just know the black dragon is on your side," Jace said.
 
 Thaurissan frowned, glanced over, then turned and shouted to all the Dark Iron soldiers: "Hold the junction! Don't let that mad lava in here!"
 
@@ -100,7 +100,7 @@ Needleflame muttered. She'd already shifted back into her human girl form, holdi
 
 Then it hit him. The moment Executus broke the ritual, the first thing he'd done was "disappear" the green dragon who'd been healing the whole group.
 
-"We need to find Sola first." Jace said. "Executus teleported her out of the fight with his magic."
+"We need to find Sola first," Jace said. "Executus teleported her out of the fight with his magic."
 
 Grede blinked. "She's not still in Blackrock Mountain, is she?"
 
@@ -108,9 +108,9 @@ Jace thought back. In the game, Executus did have the ability to forcibly telepo
 
 Executus shouldn't have enough power to reach beyond Molten Core. From what Jace knew about translocation magic, even Khadgar and Krasus would struggle to send someone that far in an instant.
 
-"She's definitely still nearby. At least inside Molten Core." Jace said. "You know nature magic, Vereesa. If she's in trouble, she'll use it to fight back. You should be able to track her."
+"She's definitely still nearby. At least inside Molten Core," Jace said. "You know nature magic, Vereesa. If she's in trouble, she'll use it to fight back. You should be able to track her."
 
-Vereesa nodded. Not far away, Thaurissan frowned. "Didn't you hear that Flamewaker lord? They're planning to have the Firelord appoint a new Majordomo! Without a Majordomo, summoning Ragnaros here won't be easy. But this isn't the time to be wasting!"
+Vereesa nodded. Not far away, Thaurissan frowned. "Didn't you hear that Flamewaker lord? They're planning to have the Firelord appoint a new Majordomo! Without a Majordomo, summoning Ragnaros here won't be easy. But there's no time to waste!"
 
 "Wasting time? Do you think I care about you short, black little dwarves who should've died long ago, Dagran Thaurissan?" Jace stared him down. "If the price of helping you is losing that green dragon, I'd rather let Ragnaros in and take all of Blackrock Mountain down with him! And save the Alliance a massive headache to boot! So shut your mouth now!"
 

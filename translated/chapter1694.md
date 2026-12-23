@@ -4,7 +4,7 @@ The rain continued on and off, and hadn't stopped even when the Allied army arri
 
 Even though the weather wasn't cooperating, countless citizens still gathered by the bridge and on the walls, wrapped in raincloaks, to watch as Nefarian's head was hung from the archway at the entrance to the Valley of Heroes. Even the gryphon roost was packed with people. Murmurs, cheers, curses aimed at the black dragons and orcs, the rain, the grating of sturdy Dark Iron chains against grey-white stone...
 
-The gryphons were all too terrified by the enormous magical beast's skull to make a sound. Even the war gryphons that the Wildhammer elite knights had brought to the front lines of Blackrock Spire had trembled at the sight of dragons flying through the sky. These younger, less experienced gryphons had no chance. No matter how brave and fearless a beast, faced with a true adult black dragon, it was nothing but weak and pale. Let alone facing Nefarian himself.
+The gryphons were all too terrified by the enormous magical beast's skull to make a sound. Even the war gryphons that the Wildhammer elite knights had brought to the front lines of Blackrock Spire had trembled at the sight of dragons flying through the sky. These younger, less experienced gryphons had no chance. No matter how brave and fearless a beast, faced with a true adult black dragon, it was nothing but weak and pale. And that was before facing Nefarian himself.
 
 But even Nefarian's head, surrounded by the massive statues in the Valley of Heroes, didn't look as "spectacular" as it had when he fell in that valley.
 

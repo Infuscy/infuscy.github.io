@@ -72,17 +72,17 @@ The soldiers immediately tensed up again. Jace held up his Court Mage's Signet a
 
 "Jace Sesso?"
 
-The captain stepped forward suspiciously, examining Jace closely, his hand still gripping that hammer tightly. Jace looked at the hammer's design — it seemed like he'd seen it somewhere before.
+The leader stepped forward suspiciously, examining Jace closely, his hand still gripping that hammer tightly. Jace looked at the hammer's design — it seemed like he'd seen it somewhere before.
 
 The other man took Jace's ring and examined it carefully. "This is the real thing. You really are Jace Sesso?"
 
 "Yes," Jace said. "I've been entrusted by His Majesty and Lady Katrana Prestor to investigate the situation with the black dragons here."
 
-The captain smiled and pointed at the sky nearby. "So that's how it is… earlier our scouts saw a black dragon land in this area, so we came to take a look, Archmage Sesso."
+The leader smiled and pointed at the sky nearby. "So that's how it is… earlier our scouts saw a black dragon land in this area, so we came to take a look, Archmage Sesso."
 
 So that scout had mistaken Sola for a black dragon. None of them had sensed any human scouts tracking them nearby. He wasn't sure whether to say SI:7's standards were high or that their group was just incredibly sloppy. Without Vereesa around, they really couldn't manage.
 
-"We were also lingering around here to avoid tracking by that black dragon," Jace put on the tone of someone who'd just barely escaped danger.
+"We were also lingering around here to avoid tracking by that black dragon." Jace put on the tone of someone who'd just barely escaped danger.
 
 That was when he suddenly noticed a black ring on the soldier's raised finger, and the shadow from the dream seemed to seize his mind once more…
 

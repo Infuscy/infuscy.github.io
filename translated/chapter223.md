@@ -54,7 +54,7 @@ His expression began to twist. His lips twitched uncontrollably. He wanted to cl
 
 He felt unbearable discomfort all over, but couldn't tell where it hurt.
 
-"Demon… demon!" he growled, though he didn't know where he was growling. Eventually his curses turned to sobs. He tried to crawl away desperately, but found the skin on his arms visibly withering before his eyes. He couldn't muster any strength at all, couldn't even drag his own body. The sobs quickly became low moans — "Ow, ow…"
+"Demon… demon!" he growled, though he didn't know who he was growling at. Eventually his curses turned to sobs. He tried to crawl away desperately, but found the skin on his arms visibly withering before his eyes. He couldn't muster any strength at all, couldn't even drag his own body. The sobs quickly became low moans — "Ow, ow…"
 
 Jace clenched his hand and looked down. The crossbow bolt was on the ground, still stained with some blood — and his belly had already healed.
 

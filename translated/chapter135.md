@@ -2,7 +2,7 @@
 
 Before dawn, the panther was finally dragged up onto the deck.
 
-The goblins and sailors who'd been sent down to help had trussed it up in layer after layer of ropes. By now it had lost the will to fight back, lying on the ground motionless like a mummy. With even its mouth bound shut, the only thing it could move were its eyes.
+The goblins and sailors who'd been sent down to help had trussed it up in layer after layer of ropes. By now it had lost the will to fight back, lying on the ground motionless like a mummy. With even its mouth bound shut, the only things it could move were its eyes.
 
 But Jace was more concerned about his cloak than the panther.
 

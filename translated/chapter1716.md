@@ -14,17 +14,17 @@ He looked at Vereesa, Sola, and Grede. "Can one of you command black dragons? Wh
 
 Jace looked at the dark shadow slowly landing in the black smoke by the finish line up ahead. "Maybe things will be different in the future, Mr. Noggenfogger. This world is changing rapidly. Maybe we should all adapt to these changes and welcome a new era."
 
-"That's certainly true, Master Sesso." Noggenfogger said. "But either way, this gives me more confidence that you can find those black dragon lairs in the marsh. Maybe the Steamwheedle Cartel can peacefully coexist with the black dragons in the marsh after all!"
+"That's certainly true, Master Sesso," Noggenfogger said. "But either way, this gives me more confidence that you can find those black dragon lairs in the marsh. Maybe the Steamwheedle Cartel can peacefully coexist with the black dragons in the marsh after all!"
 
 With that, the goblin mayor laughed heartily, jumped out of the balloon basket, and turned back. "So, Master Sesso, when can you depart for the marsh?"
 
-"Soon." Jace said. "But I can't guarantee we'll actually find where the black dragons are hiding."
+"Soon," Jace said. "But I can't guarantee we'll actually find where the black dragons are hiding."
 
 "Just having Master Jace Sesso's name attached is enough to scare those black devils!" Noggenfogger laughed.
 
 In the crowd, drums and gongs sounded. An ogre grinned stupidly as he carried Pozzik out of the smoke, streamers flying everywhere.
 
-The goblin already had a bunch of gold medals hanging around his neck and a big gold cup in his hands. In less than thirty seconds of racing, Jace felt like he'd won a world cup.
+The goblin already had a bunch of gold medals hanging around his neck and a big gold cup in his hands. In less than thirty seconds of racing, to Jace he looked as if he'd won a world cup.
 
 "Master Jace Sesso! Thank you! Thank you for giving me this chance! Thank that black dragon too! Thank you!"
 
@@ -42,9 +42,9 @@ Pozzik's voice was hoarse, almost tearful. Jace and the others had been trying t
 
 "Victory! Glory!" Having delivered that final message, the goblin shouted, half-laughing, half-crying, "Long may it be!"
 
-"This guy's lost it." Grede muttered.
+"This guy's lost it," Grede muttered.
 
-"Those first few days after you defeated Ragnaros, you weren't much better, dwarf." Vereesa said.
+"Those first few days after you defeated Ragnaros, you weren't much better, dwarf," Vereesa said.
 
 "That was Ragnaros! The Firelord! An actual god! It's not the same!" Grede huffed.
 
@@ -52,7 +52,7 @@ Jace looked at the silver medal in his hand, inscribed in both goblin and Common
 
 "Where'd she go?" Vereesa asked.
 
-"She's not too embarrassed to show her face and ran north to find her aunt already, has she?" Grede said.
+"She hasn't gotten too embarrassed to show her face and run north to find her aunt already, has she?" Grede said.
 
 "Don't be stupid." Sola frowned. "She probably shifted back to mortal form to avoid trouble. Let's spread out and look."
 
@@ -66,13 +66,13 @@ Needleflame was sitting in an inconspicuous corner of the stands, chin in hand, 
 
 "Something to remember." Needleflame snatched the medal. "What was my time?"
 
-"27.94 seconds. Also under 28 seconds. Just a hair behind Pozzik. Even faster than his personal best." Jace said.
+"27.94 seconds. Also under 28 seconds. Just a hair behind Pozzik. Even faster than his personal best," Jace said.
 
 "But I still lost." The little black dragon's eyebrows drooped.
 
 "You lost to a rocket propelled by the essence of a wind lord's son that can't even last thirty seconds before exploding?" Jace said.
 
-"He couldn't slow down and flipped out on his own. I didn't touch him." Needleflame said.
+"He couldn't slow down and flipped out on his own. I didn't touch him," Needleflame said.
 
 "I know." Jace took a deep breath and looked into the distance. "The way you chased that goblin rocket left a real impression on me, Needleflame. Your whole body burning with fire, giving it everything you had... It was beautiful. Like a true warrior, charging head-on at a powerful enemy."
 
@@ -84,7 +84,7 @@ Needleflame was sitting in an inconspicuous corner of the stands, chin in hand, 
 
 "It was nice." Needleflame raised an eyebrow and tilted her head. "I'm beautiful anyway. I don't need you to tell me. My wings, my tail, my scales. You can't say we're not beautiful just because most black dragons are bad guys."
 
-"I never thought that. I realized it even more after watching you fly that race." Jace said.
+"I never thought that. I realized it even more after watching you fly that race," Jace said.
 
 "Ah. So getting a true connoisseur of a black wyrm's elegance to recognize it — I guess this race wasn't a total loss." Needleflame clutched the silver medal and stood up, brushing the dust off her clothes and wiping the soot from her face. "Come on. Come look at that trophy with me, Sesso. You're just sitting around wasting time. What if one of those other goblins steals the bottle? Then I'd have done all that for nothing! And I'm not even hurt. You don't think I actually care that much about winning or losing, do you? It was just a little goblin with a piece of scrap metal!"
 

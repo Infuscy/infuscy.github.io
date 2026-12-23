@@ -16,7 +16,7 @@ Was he trying to gather all soul power into himself through the Ata'mal crystal'
 
 Just looking at the directionless flow of shadow, Jace couldn't figure it out. The most important thing now was that the Invisibility Potion's effect would fade soon. Sola's Tranquility was also nearly spent. Shadow energy would soon surge back with Nefarian's blessing, pressing down on every allied soldier. Khadgar would have to waste energy controlling the shadow instead of using shadow magic to restrain Razorgore.
 
-If they didn't find the source of that mind magic soon, the allied army would either have to retreat to avoid the wild energy building up inside Razorgore, or take it head-on. Neither was acceptable, let alone stopping Nefarian's ritual or killing him.
+If they didn't find the source of that mind magic soon, the allied army would either have to retreat to avoid the wild energy building up inside Razorgore, or take it head-on. Neither was acceptable, and neither would stop Nefarian's ritual or kill him.
 
 Jace knew his knowledge had limits. What he'd seen through the Invisibility Potion had to be shared with Khadgar and Vaelastrasz. They might have different insights.
 
@@ -36,9 +36,9 @@ Jace grabbed a fallen guard's corpse and tossed it at the doorway, igniting it w
 
 "Yes, master." Morophil raised her hand to the old warlock's forehead. His previously calm face twitched, and he muttered, "I... I... what should I do... master?"
 
-"Send your General Razorgore back to the dragonkin lines." Jace said in Orcish. "As far away as possible. Then detonate him where the allied army won't be caught in the blast."
+"Send your General Razorgore back to the dragonkin lines," Jace said in Orcish. "As far away as possible. Then detonate him where the allied army won't be caught in the blast."
 
-"Do as he says, old man." Morophil said.
+"Do as he says, old man," Morophil said.
 
 "But that will cost me the chance for promotion... That would betray Lord Nefarius." The old warlock stammered.
 

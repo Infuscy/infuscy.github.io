@@ -22,7 +22,7 @@ He'd just put on a bit of weight these past few months apart.
 
 "The arena," Jace said. "The master of Blackrock Spire's favorite."
 
-"The arena... I didn't understand much orcish either, but I could tell from the excitement in those scoundrels' eyes." Denton said with some tension, still looking a bit shaken.
+"The arena... I didn't understand much orcish either, but I could tell from the excitement in those scoundrels' eyes," Denton said with some tension, still looking a bit shaken.
 
 "Right." Jace frowned. "How'd you know it was me?"
 

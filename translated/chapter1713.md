@@ -4,19 +4,19 @@
 
 Outside Buckshot's gun shop, Grede peeked back at the two goblin shadows through the door curtain, making sure they weren't eavesdropping. Then he huddled closer to the other four companions. "So what do we do? What if that goblin already used up all the elemental power?"
 
-"I don't think so." Vereesa said. "He spent so much money and effort to get that thing — no way he'd just pour it all out in one go. And if it's powerful enough to resurrect a wind elemental lord's remnant soul, he must know something about magic. I think he'll find someone to make proper use of it."
+"I don't think so," Vereesa said. "He spent so much money and effort to get that thing — no way he'd just pour it all out in one go. And if it's powerful enough to resurrect a wind elemental lord's remnant soul, he must know something about magic. I think he'll find someone to make proper use of it."
 
-"So here's the problem." Jace said. "He spent all that money, hired all those people, went through all that trouble. How do we get him to hand it over?"
+"So here's the problem," Jace said. "He spent all that money, hired all those people, went through all that trouble. How do we get him to hand it over?"
 
-"Smash his car." Needleflame said. "Just steal it. Does he sleep in the car every night? Where's this Shimmering Flats? Leave it to me."
+"Smash his car," Needleflame said. "Just steal it. Does he sleep in the car every night? Where's this Shimmering Flats? Leave it to me."
 
 "Isn't that going a bit far, Needleflame?" Sola said quietly.
 
-"The fact that she's thinking of stealing instead of just eating the guy is way more than I expected." Grede said. "Don't forget, she's Deathwing's child, Morophil's student, the Burning Legion's pawn, and an ally of ancient evil gods — all working together in her blood."
+"The fact that she's thinking of stealing instead of just eating the guy is way more than I expected," Grede said. "Don't forget, she's Deathwing's child, Morophil's student, the Burning Legion's pawn, and an ally of ancient evil gods — all working together in her blood."
 
 "Shut up, dwarf!" Needleflame hissed.
 
-"We still need to talk to Noggenfogger." Jace said. "But we absolutely can't let him know what this thing really is."
+"We still need to talk to Noggenfogger," Jace said. "But we absolutely can't let him know what this thing really is."
 
 "Does this Pozzik know?" Grede asked. "Hopefully they didn't learn from Twilight's Hammer what this thing is actually for, or they'll jack up the price sky-high."
 
@@ -28,15 +28,15 @@ Outside Buckshot's gun shop, Grede peeked back at the two goblin shadows through
 
 Grede waved toward the door. Noggenfogger came out and asked, "Have you decided?"
 
-"Take us to meet this Mr. Pozzik, Mr. Noggenfogger." Vereesa said.
+"Take us to meet this Mr. Pozzik, Mr. Noggenfogger," Vereesa said.
 
 "So you still want that thing." The goblin mayor rubbed the bit of flesh behind his pointed chin. "It's not that I don't want to help. Truth is, you're all heroes from the other continent. After the Orc Wars, the Steamwheedle Cartel had some friction with the Alliance. Maybe Revilgaz and Gazlowe aren't too fond of the Alliance, but at least I've always advocated rebuilding relations. After all, we'll all be traveling across the Great Sea and doing business together in the future."
 
 "But Mr. Pozzik — I should warn you — he values his racing career more than life itself, and more than gold. He even gave up his senior engineer position in the Bilgewater Cartel to come to Gadgetzan and build the Mirage Raceway on the Shimmering Flats. Frankly, if that cooling system is really that amazing, it's not something money can solve."
 
-"I think we still need to go to his racetrack and talk to him in person." Jace said.
+"I think we still need to go to his racetrack and talk to him in person," Jace said.
 
-"Of course, that's your choice. I just wanted to give you a heads-up about what to expect." The goblin said. "Since that's the case, follow me."
+"Of course, that's your choice. I just wanted to give you a heads-up about what to expect," the goblin said. "Since that's the case, follow me."
 
 Noggenfogger arranged for several desert striders to carry them out of Gadgetzan and up the mountain path to the Shimmering Flats.
 
@@ -80,11 +80,11 @@ These gunners were highly professional. In Jace's eyes, they showed no fear at f
 
 "Relax, Noggenfogger! Those Twilight's Hammer bastards have scrambled your brains, but I'll set you straight!" Pozzik yelled.
 
-"We're not Twilight's Hammer cultists, Mr. Pozzik." Jace said. "I'm Jace Sesso. If you know much about the other side, you should know who I am. A lot of warlocks only came to Kalimdor to join Twilight's Hammer because of me."
+"We're not Twilight's Hammer cultists, Mr. Pozzik," Jace said. "I'm Jace Sesso. If you know much about the other side, you should know who I am. A lot of warlocks only came to Kalimdor to join Twilight's Hammer because of me."
 
 "You're Jace Sesso?" Pozzik frowned. "Then I'm Orgrim Doomhammer! Jace Sesso has a blue dragon's sword. Show me!"
 
-"I'll have to draw my sword. Tell your men not to shoot." Jace said.
+"I'll have to draw my sword. Tell your men not to shoot," Jace said.
 
 "Go ahead! Let's see what you pull out!" Pozzik shouted behind him. "Everyone, let him draw first!"
 
@@ -94,6 +94,6 @@ Jace carefully drew Azuresong. The blue light it released shone brightly in the 
 
 "I really don't understand how the title 'High King' can't compare to 'the youngest Windrunner.'" Grede muttered unhappily.
 
-"That's mainly because news travels slower than I fly, dwarf." Sola said.
+"That's mainly because news travels slower than I fly, dwarf," Sola said.
 
 "Bloody hell. This is really—" Pozzik seemed to relax with relief, waving for the gunners to lower their weapons. "My apologies, my lords, lady, Master Wizard Sesso. It's just that in the past few months, countless Twilight bastards have been trying to get me — sneaky, open, every kind. They've forced me to keep upgrading my defenses here... But why do you want to see my cooling system?"

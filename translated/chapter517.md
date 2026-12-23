@@ -74,7 +74,7 @@ Jace slowly nodded. The elf continued, "You're a comrade worth trusting, and you
 
 She paused there, then said flatly, "Besides, even if we're good friends, I can't meddle in your private life."
 
-Now she'd said it like that, Jace didn't know how to continue. After a moment, he asked, "So when you get back this time, can you become a Ranger Lord?"
+Now that she'd put it like that, Jace didn't know how to continue. After a moment, he asked, "So when you get back this time, can you become a Ranger Lord?"
 
 The moment Ranger Lord came up, the shadow that the succubus had cast over Vereesa's face dissipated quite a bit.
 

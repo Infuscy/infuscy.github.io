@@ -36,7 +36,7 @@ So he could only improvise as best he could.
 
 "He said he wanted to find Marshal Anduin Lothar's body, and that he was sustaining his existence through the altar here. Relying on a Dark Iron dwarf's shadow altar to sustain himself? I couldn't help but be suspicious. Like you said before, this isn't some normal temple — it's something dark that the Dark Iron dwarves worshiped. More importantly, I remembered his aura, Vereesa. The moment that thing walked up to me, I knew my suspicions were right."
 
-Truth be told, Jace had expected their initial ambush to cripple him outright. After all, in the game, stripped of his body he'd been nothing but a seemingly powerless orc spirit who had to trick people into gathering his relics from life in order to be reborn.
+Truth be told, Jace had expected their initial ambush to cripple him outright. After all, in the game, stripped of his body he'd been nothing but a seemingly powerless orc spirit who had to trick people into gathering the relics from his life in order to be reborn.
 
 He hadn't expected him to unleash such fearsome power in his rage.
 

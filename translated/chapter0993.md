@@ -20,7 +20,7 @@ He shook his head. "Our surveillance work is running into more and more obstacle
 
 "She's not in Stormwind?" Jace asked.
 
-Mathias said, "Actually, ever since we dealt with the dragonkin problem, she's rarely involved herself in Stormwind affairs. Now she's living a relaxed retirement in Lakeshire — fishing, gardening, leaving the rest of us with any stamina left to run around. Even when I visit, she doesn't like me talking intelligence business."
+Mathias said, "Actually, ever since we dealt with the dragonkin problem, she's rarely involved herself in Stormwind affairs. Now she's living a relaxed retirement in Lakeshire — fishing, gardening, leaving those of us with any stamina left to run around. Even when I visit, she doesn't like me talking intelligence business."
 
 "Best not to mention her — makes me sound like a kid who never grew up."
 
@@ -48,7 +48,7 @@ Mathias thought for a moment. "But so far, the queen and Prestor haven't met pri
 
 "I want to meet the queen," Jace said.
 
-Mathias gave a bitter laugh. "Do you know how many rumors there are about you and that princess? No fewer than the gossip about the king and her. I've even heard both sides going at it in a Lakeshire tavern — one side saying that princess from Alterac rose to power through her connection with the king, since you're a Lordaeronian too, and the other side saying the king was seduced by her beauty and means to grant Moonbrook to her and her family. Given all that, imagine what would happen if I arranged a meeting between you and the queen. Or are you trying to fight fire with fire — spread a rumor about a court mage and the beautiful queen to launch an all-out assault on every other piece of gossip, and single-handedly destroy Stormwind's entire rumor mill with one tornado?"
+Mathias gave a bitter laugh. "Do you know how many rumors there are about you and that princess? No fewer than the gossip about the king and her. I've even heard both sides going at it in a Lakeshire tavern — one side saying that princess from Alterac rose to power through her connection with you, since you're a Lordaeronian too, and the other side saying the king was seduced by her beauty and means to grant Moonbrook to her and her family. Given all that, imagine what would happen if I arranged a meeting between you and the queen. Or are you trying to fight fire with fire — spread a rumor about a court mage and the beautiful queen to launch an all-out assault on every other piece of gossip, and single-handedly destroy Stormwind's entire rumor mill with one tornado?"
 
 "I can see you're stressed, Mathias," Jace said, resting his chin on his hand. "But since you trust the king and queen's relationship so much, why not consider that the queen's worries might have an external cause? And I've heard the queen's distress has been affecting her health. She's carrying the future of the kingdom — doesn't that warrant attention? I only need to see the queen once. A public setting is fine. A single glance is enough for me to judge whether she's under the influence of dark magic. It doesn't have to be some specially arranged meeting."
 

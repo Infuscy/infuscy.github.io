@@ -1,6 +1,6 @@
 ## Chapter 1043: The Silent Forest
 
-As Somaelir flew over Elwynn Forest, despite trying to fly as high as she could, the flocks of sheep below a farm still panicked and scattered in every direction the moment they sensed her.
+As Somaelir flew over Elwynn Forest, despite trying to fly as high as she could, the flocks of sheep on a farm below still panicked and scattered in every direction the moment they sensed her.
 
 "I'm so sorry," she muttered under her breath. Grede, draped over her back, grunted. "Even though I'm not a warlock, I can tell you're enjoying this!"
 
@@ -54,7 +54,7 @@ After the green dragon brought everyone down to land, she exhaled a cloud of pin
 
 Back when Jace had studied the geography around the Kingdom of Stormwind in the Wizard's Sanctum, he'd learned that over a century ago, this place — the South Elwynn region, present-day Duskwood — had been an almost untouched primeval forest between the Gurubashi Empire and the Kingdom of Stormwind.
 
-Let alone the area enclosed by forest tall enough to inspire dread — neither humans nor trolls had ever been willing to venture deep into that mysterious, silent place to find out what lay within.
+As for the area enclosed by forest tall enough to inspire dread — neither humans nor trolls had ever been willing to venture deep into that mysterious, silent place to find out what lay within.
 
 Even years later, after humans had taken control of the region and fought an utterly brutal war against the Gurubashi trolls, not a single army had attempted to enter and see what was inside.
 
@@ -72,7 +72,7 @@ As they drew closer, the pillars, high walls, and terraces began to reveal thems
 
 "Our ancestors once possessed the whole world," Vereesa said. "It's not strange that they settled here."
 
-Vereesa's statement wasn't exactly rigorous. After all, even at the height of the Kaldorei empire, they hadn't been able to wipe the trolls out entirely. Especially the eastern half of the ancient Kalimdor continent — what was now the Eastern Kingdoms — had still been occupied by trolls across vast stretches of land.
+Vereesa's statement wasn't exactly rigorous. After all, even at the height of the Kaldorei empire, they hadn't been able to wipe the trolls out entirely. The eastern half of the ancient Kalimdor continent in particular — what was now the Eastern Kingdoms — had still been occupied by trolls across vast stretches of land.
 
 But that didn't mean these structures couldn't possibly be the work of the Highborne. In Jace's view, though, this looked more like the handiwork of the night elves. The place reminded him of Darnassus, the night elf capital in the game.
 

@@ -12,7 +12,7 @@ After all, this wasn't far from Stormwind City. A demon like Kallrez could sprea
 
 Added to that, this time Jace had used the full incantation and spell components, and had summoned Kallrez with the full power of the Altar of Storms. The oppressive force radiating from him was nothing like that first summoning, when he'd deliberately used a closed portal to badly wound him.
 
-Even the mages weren't the only ones on edge. Khadgar himself looked unsettled, and even Jace—the demon's master—felt his chest tighten under the terrifying fel energy pressure.
+The mages weren't the only ones on edge. Khadgar himself looked unsettled, and even Jace—the demon's master—felt his chest tighten under the terrifying fel energy pressure.
 
 Jace continued, "I need you to work with the mages of the Wizard's Sanctum here to erect a portal using the Altar of Storms' power. As a reward—once you do it perfectly—you can follow me to Blackrock Spire and do what you want."
 
@@ -54,7 +54,7 @@ Khadgar chuckled. "Longer incantations usually require more complex power to cha
 
 "I'll need to keep picking your brain on this," Jace said.
 
-"Picking my brain is a bit much." Khadgar said. "After Blackrock Spire, you can come to Karazhan whenever you want. Midnight can get you in safely—few ghosts there dare mess with that horse."
+"Picking my brain is a bit much," Khadgar said. "After Blackrock Spire, you can come to Karazhan whenever you want. Midnight can get you in safely—few ghosts there dare mess with that horse."
 
 "Then it's settled."
 

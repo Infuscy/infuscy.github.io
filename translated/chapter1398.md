@@ -16,7 +16,7 @@ Demons were already entering the main hall. It wouldn't be long before they clim
 
 But the Book of Fel Names didn't record Brutallus's name. Which meant he was probably the new commander the Burning Legion had summoned here.
 
-"Don't give me orders, my master." The succubus said quietly. "Go. Let me finish what I have to do. Go finish yours."
+"Don't give me orders, my master," the succubus said quietly. "Go. Let me finish what I have to do. Go finish yours."
 
 "It's not that hard a choice, human." Brutallus tilted his enormous mouth full of fangs, corrosive drool dripping as he rumbled, "Today, I'll sever the lives and souls of all of you... including Ulthalesh. Then I'll put them in my soulstone."
 

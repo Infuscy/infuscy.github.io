@@ -2,7 +2,7 @@
 
 The joy of cleaning and settling into the new home passed quickly, and the sky darkened.
 
-Jace needed to make a trip back to his rental place first to put down the things he'd brought back from Quel'Thalas and Stratholme — spell materials, spellbooks, and so on, plus the materials he'd scavenged from Dar'Khan definitely couldn't be left at his parents' house.
+Jace needed to make a trip back to his rental place first to put down the things he'd brought back from Quel'Thalas and Stratholme — spell materials, spellbooks, and so on. Besides, the materials he'd scavenged from Dar'Khan definitely couldn't be left at his parents' house.
 
 After saying goodbye to his parents, he and Vereesa came outside. Looking at the lights coming on in the house behind them, Jace let out a long breath.
 
@@ -66,7 +66,7 @@ At the same time, Sazeno immediately scooted over. The moment it got close and t
 
 It looked up at Jace in a daze, then looked at Morophil, unable to utter a single word.
 
-"She? What for — thanking me for not slitting her throat in the forest?" Morophil chuckled and tried stroking the surface of the cloth bundle. The blazing flames in her eyes immediately dimmed quite a bit.
+"Her? What for — thanking me for not slitting her throat in the forest?" Morophil chuckled and tried stroking the surface of the cloth bundle. The blazing flames in her eyes immediately dimmed quite a bit.
 
 "This… no, that's not right…"
 

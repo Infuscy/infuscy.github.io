@@ -168,7 +168,7 @@ Truth be told, although arrows made in Quel'Thalas were beautiful and of high qu
 
 The ranger raised the bow. As her movement gradually exerted force, the vines on the bow body also twisted in an unobtrusive way, as if wanting to lend her a hand.
 
-Vereesa loosed her hand. The arrow whistled and vanished into the distant temple ruins and forest.
+Vereesa released the string. The arrow whistled and vanished into the distant temple ruins and forest.
 
 Truth be told, given Jace's knowledge of archery, he couldn't tell much from it. But as the arrow was loosed, Grede gave a startled "Ow!" and Vereesa's eyes went wide — that basically said everything.
 
@@ -192,7 +192,7 @@ Taerar added, "It's just that the power of dreams may be restricted in certain p
 
 "Thank you for the reminder, esteemed dragon." Vereesa nodded. "I'll remember."
 
-"You're welcome." Taerar said. "You defeated Deathwing, and you helped save the Emerald Dream from its crisis — rescuing the Lord from the dark domain of the Shadowy One. And you saved Somaelir, my young sister, keeping her from being lost to the Nightmare and degenerating into something beyond saving."
+"You're welcome," Taerar said. "You defeated Deathwing, and you helped save the Emerald Dream from its crisis — rescuing the Lord from the dark domain of the Shadowy One. And you saved Somaelir, my young sister, keeping her from being lost to the Nightmare and degenerating into something beyond saving."
 
 Somaelir lowered her head shyly. Taerar continued, "Compared to these, this counts as only a simple favor. It can hardly repay the kindness you've shown. If you run into other trouble in the future, you can come find me in this forest. I should be guarding near this Dream Gate for a very long time to come, everyone."
 

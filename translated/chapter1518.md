@@ -12,15 +12,15 @@ Maybe once they actually saw the fire runes, they'd know what to do.
 
 Fog shrouded the sea. The harbor was hazy. Jace remembered the beach where they'd said goodbye to Mosa during their first trip to Kalimdor. It had looked much the same.
 
-"Before this visit to Grim Batol, the War of the Three Hammers was practically an ancient legend from another world to me." Amy said. "It's truly an honor to witness the Three Hammers coming together again after so long."
+"Before this visit to Grim Batol, the War of the Three Hammers was practically an ancient legend from another world to me," Amy said. "It's truly an honor to witness the Three Hammers coming together again after so long."
 
-"I think we're still a long way off, Lady Amy Malin." Grede said. "Just wait till you hear how foul the Dark Irons' mouths are. But I have to admit, the leaders of the Three Hammers haven't been in the same hall together in over a hundred years. It seems that if you leave Thaurissan out of it, a lot of conflicts can be resolved."
+"I think we're still a long way off, Lady Amy Malin," Grede said. "Just wait till you hear how foul the Dark Irons' mouths are. But I have to admit, the leaders of the Three Hammers haven't been in the same hall together in over a hundred years. It seems that if you leave Thaurissan out of it, a lot of conflicts can be resolved."
 
-"You're starting to sound like an Anvilmar already, Lord Grede Thunderfist." Amy said.
+"You're starting to sound like an Anvilmar already, Lord Grede Thunderfist," Amy said.
 
 "What?!" Grede, holding the black-cloth-wrapped warhammer, stepped back in alarm. "Don't you dare link me with the name Anvilmar!"
 
-"It might be a bit late to distance yourself now." Vereesa said softly. "Didn't you see the way those dwarves looked at you when you lifted that hammer? And that song -- it sings of the high mountains of Ironforge. But the 'Ironforge' in the song isn't the Bronzebeards' Ironforge. It's every dwarf's Ironforge. In other words, even though you're a Thunderfist, they're already treating you like an Anvilmar. That's the condition that comes with taking the hammer, Grede. I thought you understood that by now."
+"It might be a bit late to distance yourself now," Vereesa said softly. "Didn't you see the way those dwarves looked at you when you lifted that hammer? And that song -- it sings of the high mountains of Ironforge. But the 'Ironforge' in the song isn't the Bronzebeards' Ironforge. It's every dwarf's Ironforge. In other words, even though you're a Thunderfist, they're already treating you like an Anvilmar. That's the condition that comes with taking the hammer, Grede. I thought you understood that by now."
 
 "I only said I'd help the Dark Irons deal with the Firelord. I never said I'd become some kind of king myself." The dwarf turned around. "That's what I thought then, and that's what I think now. At least in Grim Batol, no one brought up anything else. I didn't promise them anything more..."
 
@@ -36,7 +36,7 @@ Just thinking about it made it hard for Jace to suppress a grin.
 
 "Trust me, mage. Next time we meet, I'll still be this same Grede Thunderfist. Not one bit different!" Grede emphasized solemnly.
 
-"If that's how you feel, Lord Thunderfist." Amy said.
+"If that's how you feel, Lord Thunderfist," Amy said.
 
 "Safe travels, Amy." Vereesa hugged Amy. "When you get back to Dalaran, don't forget to write to me and Jace."
 
@@ -44,7 +44,7 @@ Just thinking about it made it hard for Jace to suppress a grin.
 
 "This warlock..." Vereesa shot a sidelong glance at Jace. "Getting him to write a letter is harder than making him recite an entire grimoire from memory using demonic incantations."
 
-"I'll remember. I'll remember." Jace said hastily.
+"I'll remember. I'll remember," Jace said hastily.
 
 "As well as you remembered to finish my father's homework?" Amy asked.
 
@@ -66,7 +66,7 @@ Amy lowered her head. "This reminds me of when you went through that door from t
 
 Amy hugged Jace. "I really enjoyed the trip to Lake Valar, Jace. I hope we can go hiking like that again sometime."
 
-"There'll definitely be opportunities." Jace said.
+"There'll definitely be opportunities," Jace said.
 
 The mage smiled and nodded, slung her bag over her shoulder, and walked toward the gryphon roost. The group waved, their smiles gradually fading.
 
@@ -74,31 +74,31 @@ After seeing Amy off, it was time for them to return to Stormwind. They left Men
 
 "When Blackrock Mountain is over, I want to go back to Kalimdor to find Mosa." Grede walked, watching his step on the wet mud, his tone casual. "Like you told me last time, Jace."
 
-"You really aren't interested in becoming the High King." Vereesa said.
+"You really aren't interested in becoming the High King," Vereesa said.
 
-"You think I'm like you? Graduate and immediately want to be a ranger captain, then a ranger lord." Grede said.
+"You think I'm like you? Graduate and immediately want to be a ranger captain, then a ranger lord," Grede said.
 
 Vereesa shot the dwarf an unhappy glare but didn't say anything.
 
-"I'll go with you. Vereesa and I have been wanting to meet the Kaldorei leader, the priestess Tyrande Whisperwind, but we've never found the right opportunity." Jace said.
+"I'll go with you. Vereesa and I have been wanting to meet the Kaldorei leader, the priestess Tyrande Whisperwind, but we've never found the right opportunity," Jace said.
 
 "Don't forget to bring me, Jace Sesso." Needleflame counted on her fingers. "I want to see kodos, thunder lizards, wind serpents, chimaeras..."
 
-"I'd like to go back to Kalimdor too, Jace." Sola said.
+"I'd like to go back to Kalimdor too, Jace," Sola said.
 
 "Then after Blackrock Mountain, let's just arrange a trip to Kalimdor!" Grede walked ahead, walking backward. "Everyone go to the other side of the sea together. And this time, let's not have Sola carry us. Let's take a ship. What do you think?"
 
-"Oh, I've never been on a ship before." Sola said, looking excited.
+"Oh, I've never been on a ship before," Sola said, looking excited.
 
-"I'm in favor. Let's do it." Jace said.
+"I'm in favor. Let's do it," Jace said.
 
-"Count me in too." Vereesa said.
+"Count me in too," Vereesa said.
 
 "Ah, Vereesa! Then it's settled!"
 
 Needleflame jumped up excitedly and ran past Grede, stomping straight into a stream and splattering mud all over her pants.
 
-"Good thing she can fly, or I wouldn't want to carry this little dirtball." Sola muttered. The companions couldn't help laughing.
+"Good thing she can fly, or I wouldn't want to carry this little dirtball," Sola muttered. The companions couldn't help laughing.
 
 They found a clearing under an old tree. Sola and Needleflame transformed back into their draconic forms. Vereesa, Grede, and Morophil climbed onto Sola's back.
 

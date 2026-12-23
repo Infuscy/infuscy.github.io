@@ -78,7 +78,7 @@ Jace glanced at her and nodded. "Anyway. Wildhammer Stronghold just finished a m
 
 When her sharp nails traced across his collarbone, Jace drew in a breath. "I'm glad, Morophil."
 
-"What a surprise. I thought our last time had left you traumatized." Morophil said.
+"What a surprise. I thought our last time had left you traumatized," Morophil said.
 
 "I'm not talking about the mana." Jace caught her hand. "I mean I'm glad you're back to your old self. I was worried that demon tome had some unknown effect on you."
 
@@ -88,7 +88,7 @@ Morophil slowly released his neck, pushing him onto the bed. She leaned over him
 
 "Yes. I thought..." Morophil's voice dropped.
 
-"You thought I'd end up like him. Surrendering to the Legion." Jace said.
+"You thought I'd end up like him. Surrendering to the Legion," Jace said.
 
 "Don't blame me for thinking that. The terms Kil'jaeden offered you were far richer than what he gave Brutallus." Morophil's eyes flickered with burning emotion. "The Scepter of Sargeras. The ultimate artifact forged from countless sacrificed demon souls. Capable of twisting the boundary between illusion and reality... You can't imagine how attractive that is to the countless demons in the Great Dark Beyond. Even I..."
 

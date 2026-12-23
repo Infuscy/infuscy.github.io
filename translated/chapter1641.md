@@ -20,9 +20,9 @@ He pointed northwest with his dark brown finger. "I can sense the necromantic an
 
 The Farstriders looked back. Khadgar shouted, "Listen to the demon, Farstriders. He spent his time in the Burning Legion conquering shadow creatures. Don't feel bad that a demon outclasses you in tracking this kind of evil!"
 
-"Yes, Master Khadgar." One of the elven rangers replied.
+"Yes, Master Khadgar," one of the elven rangers replied.
 
-"Under your guidance, everyone in this Alliance that prides itself on light and justice grows more corrupt by the day, darling." Morophil murmured.
+"Under your guidance, everyone in this Alliance that prides itself on light and justice grows more corrupt by the day, darling," Morophil murmured.
 
 "You don't like it?" Jace asked.
 
@@ -42,7 +42,7 @@ Figures were moving near the walls -- clusters of orcs heading toward Blackrock 
 
 "No doubt about it. Summoning Lord Kallrez was the right call, Jace!" Khadgar shouted.
 
-"Should we call for reinforcements, Masters?" A ranger asked.
+"Should we call for reinforcements, Masters?" a ranger asked.
 
 Khadgar called back, "You return to Draco'dar. Notify Turalyon and the others. The rest of you, follow me!"
 
@@ -62,7 +62,7 @@ Jace had barely jumped down from Kallrez's back when the successive waves of sea
 
 "Leave one alive, Kallrez!" Jace shouted. But the demon was already striding away.
 
-"You've been keeping him pent up too long, Master. I think we'd better keep our distance." Morophil said. "His Shadow Bolts don't discriminate."
+"You've been keeping him pent up too long, Master. I think we'd better keep our distance," Morophil said. "His Shadow Bolts don't discriminate."
 
 Jace started to chase after him, but a skeleton's head, caked with black rotten flesh, emerged from the rubble of the wall Kallrez had trampled. Its hollow eye sockets burned with bloody lights, useless decayed eyeballs still dangling inside.
 
@@ -94,15 +94,15 @@ Beneath the demon lay a burial pit, piled with stinking corpses corroded by shad
 
 Khadgar went over and examined the human knight specifically. He shook his head. "He's not Anduin Lothar. The hair color alone is wrong. But we should take him back for burial too... but why would there be a reanimated drake here? And some resurrected dead."
 
-"The aura on them is very similar to those corpses we saw in Blackrock Mountain before." Morophil said.
+"The aura on them is very similar to those corpses we saw in Blackrock Mountain before," Morophil said.
 
-"Infusing these corpses with shadowflame to reanimate them. A very heavy power." Kallrez said in a low voice.
+"Infusing these corpses with shadowflame to reanimate them. A very heavy power," Kallrez said in a low voice.
 
-"If you hadn't killed all the orc warlocks here so thoroughly, we could at least have caught one to ask what's going on, Lord Kallrez." Morophil said.
+"If you hadn't killed all the orc warlocks here so thoroughly, we could at least have caught one to ask what's going on, Lord Kallrez," Morophil said.
 
 "There's still time, sayaad huntress. Don't forget who I am." Kallrez raised one hand and clenched it suddenly. An ethereal scream came from his palm. Out of nowhere, he had captured the ghost of an orc warlock, holding it fast so it couldn't escape.
 
-"Who reanimated the dead here? Be honest with me, and I'll send you where you belong." The demon asked.
+"Who reanimated the dead here? Be honest with me, and I'll send you where you belong," the demon asked.
 
 "The great power of Victor Nefarius. He commands life and death over this land from atop Blackrock Spire."
 

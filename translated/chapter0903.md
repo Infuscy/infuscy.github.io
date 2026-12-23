@@ -114,7 +114,7 @@ The other one-eyed head said, "That's right. High King Golkrash fears big things
 
 The gronn were giants of Draenor, like walking mountains, believed to be the ancestors of both ogres and orcs. Many ogres worshipped gronn.
 
-When this ogre mentioned gronn, Jace was a little surprised that this so-called Golkrash was quite something. But when the ogre mage said a doomguard was just a slightly bigger gronn, Jace realized the gronn he'd defeated probably wasn't anything impressive — most likely just a juvenile.
+When this ogre mentioned gronn, Jace was a little surprised; this so-called Golkrash was quite something. But when the ogre mage said a doomguard was just a slightly bigger gronn, Jace realized the gronn he'd defeated probably wasn't anything impressive — most likely just a juvenile.
 
 "I don't want to be their king, Sesso, my master," Kallrez muttered in Eredun.
 

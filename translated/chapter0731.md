@@ -10,7 +10,7 @@ Jace didn't remember this village from the game. The brown-red mountain ranges o
 
 If not for the nagging worry about whether something might go wrong with that demon lord at the Altar of Storms, and the matters waiting at Stonewatch and the Tower of Ilgalar afterward, he honestly would have loved to spend a few days properly enjoying this place.
 
-As Mor'zul led him to a remote little house, Jace swept the interior with Sense Demons and faintly sensed two demons inside. One wasn't very powerful — felt like a succubus. Because they were indoors, the impression wasn't very clear. The other — was that the doomguard? Its aura felt weak as an imp's.
+As Mor'zul led him to a remote little house, Jace swept the interior with Sense Demons and faintly sensed two demons inside. One wasn't very powerful — felt like a succubus. Because they were indoors, the impression wasn't very clear. The other — was that the doomguard? Its aura felt as weak as an imp's.
 
 Mor'zul knocked on the door. It was opened by an extremely fat, slovenly woman.
 

@@ -16,7 +16,7 @@ Through the snow blowing across the white hill, Grede squinted and spat out the 
 
 Grede faltered. He looked at Vereesa, Sola, and Needleflame, then turned back to the silent Mosa. "But... on what grounds?!"
 
-"Don't go back, Jace." Vereesa said. "Stay here where we still have room to move, where we're still free. Right now we're in Kalimdor hunting Onyxia. King Varian can use that as a legitimate reason to block them from the Tower of Ilgalar, block any investigation into you. But once you go back, you'll have to shoulder all that pressure yourself. You'll fall right into their trap, get pulled every which way, and have no energy left to deal with the hidden demons."
+"Don't go back, Jace," Vereesa said. "Stay here where we still have room to move, where we're still free. Right now we're in Kalimdor hunting Onyxia. King Varian can use that as a legitimate reason to block them from the Tower of Ilgalar, block any investigation into you. But once you go back, you'll have to shoulder all that pressure yourself. You'll fall right into their trap, get pulled every which way, and have no energy left to deal with the hidden demons."
 
 Vereesa was right. And Ulthalesh was still in his hands. No matter what, they'd need solid evidence to convict him. Right now, neither the Tower of Ilgalar nor the Dagger Society had any evidence linking him to Ulthalesh. The most suspicious thing was a handwritten book by Gul'dan.
 
@@ -26,11 +26,11 @@ But if he stayed here, wasn't he just letting the dreadlords spread lies and pla
 
 Right now, the only reliable way to identify dreadlords was in Jace's hands. On the other side, besides trying to summon a sayaad huntress stronger than Morophil, there wasn't much else practical. And even if there were stronger sayaad hunters in the Twisting Nether, ninety percent of them were on the Burning Legion's side. Hard to say whether that would help or make things worse.
 
-"I know you're right, Vereesa. But I have to go back." Jace said. "I need to find Khadgar first — at least figure out what's happened to him. If he's not imprisoned yet, maybe there's still a chance. Rumors can spread fast. The Violet Eye can act fast. But Khadgar is the leader of the Sons of Lothar and a de facto leader of the Kirin Tor. They can't just throw him in the Violet Hold that easily."
+"I know you're right, Vereesa. But I have to go back," Jace said. "I need to find Khadgar first — at least figure out what's happened to him. If he's not imprisoned yet, maybe there's still a chance. Rumors can spread fast. The Violet Eye can act fast. But Khadgar is the leader of the Sons of Lothar and a de facto leader of the Kirin Tor. They can't just throw him in the Violet Hold that easily."
 
 "And you think the mages of Dalaran will let you see him?" Grede asked.
 
-"The mages of Dalaran didn't let me go to Karazhan with Khadgar either." Jace said. "So we'll just sneak in. We've snuck into demon fortresses, orc strongholds, draenei tombs. Why not a city of mages?"
+"The mages of Dalaran didn't let me go to Karazhan with Khadgar either," Jace said. "So we'll just sneak in. We've snuck into demon fortresses, orc strongholds, draenei tombs. Why not a city of mages?"
 
 "Exactly!" Needleflame slapped Jace on the hip. "I second that!"
 
@@ -56,7 +56,7 @@ Sola said this with a cold detachment, as if she'd turned back into that icy fig
 
 "There's another important reason I have to go back." Jace took a deep breath. "My parents. I can't leave them there unprotected. Morophil is watching over them, but those mages — or at least the dreadlord — will definitely try to use them to make a breakthrough."
 
-"Don't worry, Jace." Vereesa said. "When we get to Dalaran, I'll contact the Farstriders and tell Sylvanas to send someone to the Stormwind embassy to negotiate with the Violet Eye. Tell them to stay away from Mr. and Mrs. Sesso."
+"Don't worry, Jace," Vereesa said. "When we get to Dalaran, I'll contact the Farstriders and tell Sylvanas to send someone to the Stormwind embassy to negotiate with the Violet Eye. Tell them to stay away from Mr. and Mrs. Sesso."
 
 "What reason?" the dwarf asked.
 
@@ -64,7 +64,7 @@ Sola said this with a cold detachment, as if she'd turned back into that icy fig
 
 "Alright." The dwarf planted his hands on his hips and blew out a big puff of white breath. "Then there's only one question left — what if we get caught?"
 
-"We leave." Vereesa said. "If we can't deal with them, then fine. We come back to Kalimdor. Take Mr. and Mrs. Sesso to Gadgetzan or Everlook."
+"We leave," Vereesa said. "If we can't deal with them, then fine. We come back to Kalimdor. Take Mr. and Mrs. Sesso to Gadgetzan or Everlook."
 
 "Jace Sesso's mom and dad share his blood." Needleflame clasped her hands behind her back, staring at the gray sky. "It shouldn't be any different carrying them."
 
@@ -80,7 +80,7 @@ Everyone laughed again. Things suddenly seemed much simpler. Sneak in, find the 
 
 "Damn it, dwarf, you ask too many questions," Vereesa said testily.
 
-"Last one." Grede said. "What if Khadgar really is in prison? Even if we make it into Dalaran and find out where he is, we can't see him... Are we really going to bust him out by force?"
+"Last one," Grede said. "What if Khadgar really is in prison? Even if we make it into Dalaran and find out where he is, we can't see him... Are we really going to bust him out by force?"
 
 Everyone looked at Jace. Jace cleared his throat and said:
 

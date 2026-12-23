@@ -94,7 +94,7 @@ The dwarf asked, "Evil Claws — you mean the claws of those cursed beasts wreat
 
 "Learned something new."
 
-"That I did." Grede chuckled, then asked, "So where are you planning to go?"
+"That you did." Grede chuckled, then asked, "So where are you planning to go?"
 
 "Raven Hill."
 
@@ -106,7 +106,7 @@ Jace said, "If we want Grave Moss, that's the only place to find it. We go fast,
 
 The dwarf traced an arc in the air. "Unless you can fly across."
 
-Jace thought about it — Stormwind didn't have a gryphon service yet. They didn't even have enough roosts for the people, let alone gryphon aeries.
+Jace thought about it — Stormwind didn't have a gryphon service yet. They didn't even have enough roofs for the people, let alone gryphon aeries.
 
 He'd never seen a real gryphon up close since coming to this world, not even back in Lordaeron. He had no idea whether the gryphon masters in the game had just been "fast travel points" that bowed to gameplay convenience.
 

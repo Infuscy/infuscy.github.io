@@ -58,13 +58,13 @@ He pointed inside and said, "We'll know everything once we're in. Morophil, take
 
 "You've got the nerve to say that?" Vereesa said.
 
-Grede fired back a couple more lines. Sola looked at the two of them, then also holding her cloak, walked into the cave.
+Grede fired back a couple more lines. Sola looked at the two of them, then, also holding her cloak, walked into the cave.
 
 The interior of the cave, piled with feathers, broken branches, and rotting leaves, was still fairly spacious — at least enough for the group to walk upright without difficulty. The owlbeasts had probably dug it out as a dwelling.
 
 The tunnel was filled with the smell of scalding water on chicken feathers — unpleasant to breathe in. But within that odor also lingered a faint, bloody scent, like the smell of Shadow, yet not as sharply explosive as the flame belched by a black dragon.
 
-After entering the cave, the wind outside and the sound of branches scraping were suddenly muffled without. Footsteps became crystal clear, and though everyone moved forward with great care, it was inevitable that they'd step on something.
+After entering the cave, the wind outside and the sound of branches scraping were suddenly muffled. Footsteps became crystal clear, and though everyone moved forward with great care, it was inevitable that they'd step on something.
 
 Jace braced against the wall, trying to keep his boots from making too much noise, but at this point even the sound of his hand rubbing against the earth wall seemed deafeningly clear.
 

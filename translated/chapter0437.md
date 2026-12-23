@@ -84,7 +84,7 @@ Grede looked across at Vereesa. "This smells like a fine drink — perfect for t
 
 The elf eyed Grede. "Then let's go."
 
-By now Jace glanced at the two of them, then at the drinks, then at the barmaid carrying plates of food over. He casually grabbed a piece of broken jerky from one and popped it in his mouth to test the flavor.
+Meanwhile Jace glanced at the two of them, then at the drinks, then at the barmaid carrying plates of food over. He casually grabbed a piece of broken jerky from one and popped it in his mouth to test the flavor.
 
 Grede grinned sideways through his beard, staring at Vereesa. "You've clearly never seen the world."
 

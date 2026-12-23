@@ -4,7 +4,7 @@ Stormwind Keep's already cramped banquet hall felt even more crowded now. Banner
 
 Compared to that, the musicians and singers Varian had hired sounded almost shabby.
 
-Jace stood in a corner of the hall, watching the King of Stormwind from his high seat. Even from this distance, he could feel the barely concealed tension radiating from him. Despite having been preparing for today's ceremony and banquet ever since the Expedition's victory parade, Varian clearly hadn't done enough mental preparation. The young king had gradually figured out how to govern this shattered nation over the past few years, but in matters of banquets, ceremonies, and formal occasions — he was still clearly out of his depth.
+Jace stood in a corner of the hall, watching the King of Stormwind on his high seat. Even from this distance, he could feel the barely concealed tension radiating from him. Despite having been preparing for today's ceremony and banquet ever since the Expedition's victory parade, Varian clearly hadn't done enough mental preparation. The young king had gradually figured out how to govern this shattered nation over the past few years, but in matters of banquets, ceremonies, and formal occasions — he was still clearly out of his depth.
 
 Servants filed in with platters of every kind of dish and pastry. Some still carried a faint metallic tang of arcane energy on their surfaces.
 
@@ -44,11 +44,11 @@ There was no way Sylvanas missed that little gesture. She also glanced over at J
 
 "And Sabellian?" Jace asked.
 
-"He was too powerful." Turalyon said. "We never expected Deathwing to send one of his own sons to infiltrate us."
+"He was too powerful," Turalyon said. "We never expected Deathwing to send one of his own sons to infiltrate us."
 
 "Guess I'm not powerful enough yet." Jace chuckled. "Honestly, I wasn't trying to hide it from you. I just didn't want to interfere with Prince Arthas's ceremony. I'm honored that Archbishop Faol was willing to let a warlock like me into the cathedral for such an important Holy Light ceremony."
 
-"Of course you were invited." Turalyon said. "Archbishop Faol and I were more worried you wouldn't want to come — especially considering what happened at the square during the last ceremony. He could tell how hard that was on you."
+"Of course you were invited," Turalyon said. "Archbishop Faol and I were more worried you wouldn't want to come — especially considering what happened at the square during the last ceremony. He could tell how hard that was on you."
 
 "It wasn't much better this time, even though the Holy Light wasn't shining directly on me," Jace said dryly.
 
@@ -66,7 +66,7 @@ Turalyon chuckled along with him, but the easy expression on his face was quickl
 
 "Alright." Jace nodded. "Here's what I think... Arthas is a prince. He's going to rule an entire kingdom one day, maybe even the whole Alliance of Lordaeron. There's no way his mind can be as pure and devoted as someone who's served the Light their whole life. So I don't think it's a big deal."
 
-"But he's Uther's most valued and trusted student, Jace." Turalyon said. "Besides, it's not only people who've served the Light their whole lives who receive its favor. You're the best example."
+"But he's Uther's most valued and trusted student, Jace," Turalyon said. "Besides, it's not only people who've served the Light their whole lives who receive its favor. You're the best example."
 
 "You might see Archbishop Faol's blessing as some kind of punishment, but every paladin could feel it — the Light affirmed the archbishop's blessing. The Light accepted his blessing, Jace. It doesn't care whether you're a dark mage, whether you study demonic magic, or whether you genuinely respect the Light. If anything, after that ceremony with the Sons of Lothar... the contrast is even stronger. Especially for someone like me, who attended both."
 
@@ -74,7 +74,7 @@ Jace was momentarily speechless. The paladin thought for a moment and added, "Bu
 
 "So what does Arthas himself think?" Jace asked.
 
-"He's like he was as a child — a young man who doesn't like expressing his thoughts to outsiders." Turalyon said. "If he were willing to share his confusion and doubts, everything would be much easier. Maybe the Light has different expectations and plans for him. Or maybe this is its own kind of test."
+"He's like he was as a child — a young man who doesn't like expressing his thoughts to outsiders," Turalyon said. "If he were willing to share his confusion and doubts, everything would be much easier. Maybe the Light has different expectations and plans for him. Or maybe this is its own kind of test."
 
 "He's joined the Silver Hand now." Jace took a sip of wine. "Then his path forward isn't just his teacher Lord Uther's responsibility — it's yours too, as one of his predecessors."
 

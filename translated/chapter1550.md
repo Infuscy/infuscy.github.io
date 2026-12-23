@@ -24,7 +24,7 @@ But setting aside preconceptions about elemental beings, it was entirely possibl
 
 "A threat critical to the Molten Core, Gerstahn? Do you know what you're saying?" The baron's voice merged with the roar of the flames — or rather, the stirring of fire and air was itself part of his voice.
 
-Gerstahn squinted painfully, looking up, and mustered all her strength to shout in elemental at the terrifying fire tornado before her. "If I did not have certain information, I would not come to the Molten Core to speak with you, great Baron, child of Ragnaros!"
+Gerstahn squinted painfully, looking up, and mustered all her strength to shout in Elemental at the terrifying fire tornado before her. "If I did not have certain information, I would not come to the Molten Core to speak with you, great Baron, child of Ragnaros!"
 
 "Spare me the nonsense!" Geddon's sudden bellow shattered several protruding rocks on the cliff.
 
@@ -32,13 +32,13 @@ The Twilight Lord's composure wavered from the blast. But soon, an inner energy 
 
 Jace knew that power was related to Morophil. But it was hard to say if it was Morophil's magic at work, or just the Twilight Lord's burning infatuation with Morophil.
 
-"Aqual Quintessence, Baron Geddon." Gerstahn said directly. "We have discovered a vial of Aqual Quintessence. We do not know its source, nor who brought it into Shadowforge City."
+"Aqual Quintessence, Baron Geddon," Gerstahn said directly. "We have discovered a vial of Aqual Quintessence. We do not know its source, nor who brought it into Shadowforge City."
 
-"Hydraxis." Geddon rumbled. "I will burn that contemptible creature into a cloud of miserable steam sooner or later."
+"Hydraxis," Geddon rumbled. "I will burn that contemptible creature into a cloud of miserable steam sooner or later."
 
 "There is no need to make a fuss, Twilight's Hammer. For the past hundred years, that ignorant fountain has continuously sent mortals or Dark Iron spies to infiltrate here, trying to destroy things with his Aqual Quintessence. But they have all failed, every one. Executus and the incompetent Thaurissan line cannot guard the gates of Blackrock Mountain, but that does not mean the Sons of Flame are equally blind."
 
-"This Aqual Quintessence is not Hydraxis's elemental essence, great Baron." Jace shouted in Elemental. "It seems to come directly from Neptulon the Tidehunter. According to records we have brought from Silithus... its characteristics match the description."
+"This Aqual Quintessence is not Hydraxis's elemental essence, great Baron," Jace shouted in Elemental. "It seems to come directly from Neptulon the Tidehunter. According to records we have brought from Silithus... its characteristics match the description."
 
 "Neptulon the Tidehunter?"
 
@@ -80,7 +80,7 @@ Jace felt Geddon's attention settle on him. An invisible pressure and temperatur
 
 "What is his name, Gerstahn?"
 
-"Slovakia." Gerstahn answered quietly. "He is the most talented elementalist among us, great Baron."
+"Slovakia," Gerstahn answered quietly. "He is the most talented elementalist among us, great Baron."
 
 "Talent? Yes. He sounds quite knowledgeable about wind elementals. But at the same time, I can sense a strong connection to fire within him. Hmm..."
 

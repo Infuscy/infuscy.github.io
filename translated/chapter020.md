@@ -36,7 +36,7 @@ Jace looked at the cheese and felt even hungrier. He took it and stuffed it in h
 
 "Yes — not as salty, but the milk flavor's richer." The dwarf popped a piece into his own mouth. The two leaned against each other under a tree.
 
-The milky, sticky melt in their mouths — neither of them wanted to stand up again.
+With the milky, sticky cheese melting in their mouths, neither of them wanted to stand up again.
 
 "If we can't find Kingsblood, let's just head back," Jace said, licking his lips and fingers. "We'll sell what we've collected, and I'll use my share to buy enough materials outright."
 
@@ -100,7 +100,7 @@ Jace bit his lip and whispered back, "Then we try our luck."
 
 "I'm going! Don't loose!" Jace shouted, backing up step by step.
 
-The elf dropped from the tree, threw back his hood, and golden long hair streamed in the cold evening wind — strikingly visible in the pitch-black world.
+The elf dropped from the tree, threw back his hood, and long golden hair streamed in the cold evening wind — strikingly visible in the pitch-black world.
 
 He was a very tall man. When the hood came off, his eyes glowed with a faint blue light, like a lone wolf in the deep of night.
 

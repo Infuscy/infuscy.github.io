@@ -80,7 +80,7 @@ Henny seemed to sense something. "This journey wasn't easy, was it?"
 
 His parents exchanged a look. His father said, "They're still in that magical rift — the one leading to the Twisting Nether. The Kirin Tor didn't want us risking going in there."
 
-"The mages are right. That rift is an extremely dangerous place." Jace said. "I need to go find them, Mom, Dad. Otherwise they'll still think I'm trapped in there. When we get back to Stormwind, we can talk properly."
+"The mages are right. That rift is an extremely dangerous place," Jace said. "I need to go find them, Mom, Dad. Otherwise they'll still think I'm trapped in there. When we get back to Stormwind, we can talk properly."
 
 "We know how much they've been hoping to see you safe. Go on, Jace." Henny nodded, then held Vic's hand tightly.
 
@@ -112,7 +112,7 @@ She must have been seriously injured. Even with Sola and the priests tending to 
 
 "Don't stare at my wounds! You have no idea how many demons I killed!" Needleflame's voice was practically a shriek. The wooden door thumped twice, and Khadgar's voice came through. "Everything all right in there, Jace?"
 
-"Fine." Jace replied, then asked, "So, how many did you kill?"
+"Fine," Jace replied, then asked, "So, how many did you kill?"
 
 "One doomguard," Needleflame said hoarsely. "And countless felguards. Countless!"
 
@@ -124,7 +124,7 @@ Jace finally understood why she was so upset. He hadn't died, which meant Sabell
 
 "He's not much of a warrior. He's not much of a warrior..." The little black dragon trembled all over. "He shouldn't have left you behind and abandoned that mountain!"
 
-"He's really not much of a warrior, Needleflame." Jace said. "But he has a large family to take care of. You should know what would have happened to your kind on Draenor if he hadn't been there. Don't get me wrong — I'm pretty pissed that he left Morophil and me behind and ran. But I can't blame him for his choice."
+"He's really not much of a warrior, Needleflame," Jace said. "But he has a large family to take care of. You should know what would have happened to your kind on Draenor if he hadn't been there. Don't get me wrong — I'm pretty pissed that he left Morophil and me behind and ran. But I can't blame him for his choice."
 
 Jace hadn't expected to be the one defending the guy who'd nearly killed him. He'd thought about laying it on thick about how the bastard had tried to pick up Sargeras's scepter, to make Needleflame more committed to staying in Azeroth.
 

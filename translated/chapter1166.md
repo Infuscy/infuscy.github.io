@@ -2,7 +2,7 @@
 
 That evening, the Pig and Whistle Tavern. Jace sat with Vereesa. The elf's fingers tapped nervously on the table without pause — she'd lost all the composure a Ranger Lord ought to have.
 
-"You look awfully nervous," Jace asked, leaning back in his chair.
+"You look awfully nervous," Jace said, leaning back in his chair.
 
 "A legendary bow, Jace…" Vereesa lowered her voice, as if plotting some crime. "Considering the wondrous magic of the green dragons, this time tomorrow I might already have it in my hands."
 
@@ -16,7 +16,7 @@ A dwarf with a head of black hair walked in from outside, looking around. "Where
 
 "Over here!" Jace raised his voice. "Grede!"
 
-"Ha!" Grede pointed at them. His legs went drumstick-fast, his short and stocky body barreling through the crowd to deliver him to Jace's front, then he threw himself straight into Jace's arms.
+"Ha!" Grede pointed at them. His legs went drumstick-fast, his short and stocky body barreling through the crowd until he stood before Jace, then he threw himself straight into Jace's arms.
 
 Jace was slammed by this hundred-plus-kilo wrecking ball. He had to brace the table behind him to keep from toppling over.
 
@@ -94,7 +94,7 @@ Vereesa frowned and said nothing. Sola slowly nodded. "I felt that way too."
 
 Hearing that, Vereesa snorted in displeasure.
 
-Grede took another gulp of the wooden mug the serving wench had brought, licked the foam off, and said, "Of course I'm only praising the High Priestess herself — not trying to compare you two groups. After all, most of the dark-skinned elves over there are plenty arrogant too. Before they knew I was Grede Thunderfist, they nearly wanted to grab me like a stunted black bear, string me up, and drag me back to Astranaar."
+Grede took another gulp from the wooden mug the serving wench had brought, licked the foam off, and said, "Of course I'm only praising the High Priestess herself — not trying to compare you two groups. After all, most of the dark-skinned elves over there are plenty arrogant too. Before they knew I was Grede Thunderfist, they nearly wanted to grab me like a stunted black bear, string me up, and drag me back to Astranaar."
 
 "I really wish I'd been there," Jace said.
 

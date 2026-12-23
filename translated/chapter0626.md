@@ -34,7 +34,7 @@ Death Coil was an aggressively invasive shadow magic that drained the target's l
 
 He'd just use the tree of moderate size beside them.
 
-He recalled the tone in Teron Gorefiend's voice when he'd shouted those words in the memory fragment, the look on his hand, the motion of his hands…
+He recalled the tone in Teron Gorefiend's voice when he'd shouted those words in the memory fragment, the shape of his hand, the motion of his hands…
 
 Jace couldn't be sure whether the scene in his memory was still clear after all this time, but he had nothing else to reference.
 
@@ -56,7 +56,7 @@ Jace pointed at the tree he'd marked as the target. The demon skull immediately 
 
 The evening sun was already somewhat dim, and the green-fel-lit tree illuminated the view unnaturally, making everything around it appear even more gloomy.
 
-The poor lone tree was tormented by shadow, withering rapidly… Jace felt his whole body filled with a scorching life force, and the exhaustion from all that spellcasting invigorated him considerably.
+The poor lone tree was tormented by shadow, withering rapidly… Jace felt his whole body filled with a scorching life force, and despite his exhaustion from all that spellcasting, he felt considerably invigorated.
 
 He stared at the tree, yet couldn't describe what he was feeling inside. The joy of a successful first cast? Not at all.
 

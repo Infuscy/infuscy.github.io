@@ -8,7 +8,7 @@ No wonder there weren't any waterfowl in that whole stretch of swamp, or any cro
 
 The fog wasn't as thick here anymore. Looking east from this point, by the light of the moon they could see a dense forest stretching on until it vanished into the night.
 
-The place they were standing seemed safe enough. After that desperate sprint, they'd finally walked what felt like an endless stretch of dark muck. The moment the three of them realized it, their nerves relaxed — and aside from the demon, none of them could stay on their feet.
+The place they were standing seemed safe enough. After that desperate sprint, they'd finally crossed what felt like an endless stretch of dark muck. The moment the three of them realized it, their nerves relaxed — and aside from the demon, none of them could stay on their feet.
 
 "What the hell were those monsters?" Vereesa asked.
 
@@ -36,7 +36,7 @@ The others agreed. They followed Grede toward the trees, dragging their heavy st
 
 He tossed aside the hooked shortsword he'd carried out of the great swamp, pulled a chunk of dwarven cheese from the little food pouch at his belt, and bit off a piece. It was damn salty, but even that one small bite satisfied something deep inside him.
 
-Grede picked up the broadsword. "Orc work. I know Blackhand's shield-guards love carrying this kind of blade."
+Grede picked up the sword. "Orc work. I know Blackhand's shield-guards love carrying this kind of blade."
 
 "You mean the Blackrock orcs?" Vereesa asked.
 
@@ -52,7 +52,7 @@ Grede picked up the broadsword. "Orc work. I know Blackhand's shield-guards love
 
 Vereesa asked, "But if the Dragonmaw and Blackrock are in contact, there might be other Blackrock orcs here too, Jace. They won't know you either…"
 
-"Of course I'd have to watch out for that!" Sazeno said. "That's why you two need to help my master. If sweet talk doesn't work, then you step in and handle it the hard way — help him deal with those potential threats!"
+"Of course he'd have to watch out for that!" Sazeno said. "That's why you two need to help my master. If sweet talk doesn't work, then you step in and handle it the hard way — help him deal with those potential threats!"
 
 "True," Vereesa added. "If his cover's at risk of being blown, we can cause a distraction at the right moment to give Jace a chance to slip away in the chaos."
 

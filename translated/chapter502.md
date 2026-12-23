@@ -16,13 +16,13 @@ The felhound had barely turned to meet Jace's gaze — before it could even show
 
 Jace didn't hesitate. It was the first name on the Eredun felhound-naming list Mor'zul had given him.
 
-Grede stood half-raising his axe, staring at the felhound as if unsure whether to treat it as the enemy or keep his attention on the mage. In the middle of his bewilderment, Jace spoke in Eredun: "Find the undead arcanist, Dazarm. See through the illusions. Seek the truth!"
+Grede stood half-raising his hammer, staring at the felhound as if unsure whether to treat it as the enemy or keep his attention on the mage. In the middle of his bewilderment, Jace spoke in Eredun: "Find the undead arcanist, Dazarm. See through the illusions. Seek the truth!"
 
 His Eredun was fluent, laced with that peculiar demonic cadence — after all, it had been taught to him personally by two demons. But to Grede, hearing it made his skin crawl.
 
 "You're getting more and more like an eredar, Jace."
 
-"Can't help it," Jace said. "The harder the enemy I'm dealing with, the harder I have to become… for people to accept."
+"Can't help it," Jace said. "The harder the enemy I'm dealing with, the harder it gets… for people to accept what I become."
 
 Grede nodded. "That's how it is, all right."
 

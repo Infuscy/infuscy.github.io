@@ -6,7 +6,7 @@ Of course, they never actually attacked. A dwarf carrying a long staff, with a l
 
 Still, the two of them had been worried the whole way. This day had drained them of every last bit of energy. Having to fight a pack of starving mad wolves would really be asking too much.
 
-In the evening, Raven Hill was as desolate as yesterday, even the old man who usually sat outside the inn was gone.
+In the evening, Raven Hill was as desolate as the day before; even the old man who usually sat outside the inn was gone.
 
 But the inn was still brightly lit. A short man sat by the window, watching the new customers come in. He glanced with disinterest at the various luggage they were carrying, then turned his attention back to the cheese in front of him.
 
@@ -30,7 +30,7 @@ And so, a small bonfire party got going in the middle of town. One giant wolf bo
 
 A lot of townsfolk were too scared of the "worgen" at night to come out, so only about a dozen people showed up. Most of them were old men who weren't particularly afraid of dying anymore.
 
-Grede drank and sang and danced with an old human woman about his age, singing and jumping around the bonfire in the center of town as big as a campfire, as if the day of running around hadn't tired him out in the slightest.
+Grede drank and sang and danced with an old human woman about his age, singing and jumping around the bonfire, no bigger than a campfire, in the center of town, as if the day of running around hadn't tired him out in the slightest.
 
 Jace clutched his wooden cup, staring at the red wine inside without daring to drink. But the distinctive aroma was so enticingly alluring. After a few bites of the cloying wolf meat, he really did want to wash it down with a gulp — but he was afraid of poisoning.
 
@@ -38,7 +38,7 @@ Just then, Morgan Ladimore walked over with his cup and clinked his against Jace
 
 "To still being alive today." he said with a smile.
 
-"To still being alive." Jace replied, and took a small sip.
+"To still being alive," Jace replied, and took a small sip.
 
 After realizing that Morgan Ladimore was the legendary Mor'Ladim, Jace couldn't quite look at the young man the same way anymore.
 
@@ -58,19 +58,19 @@ And he himself was powerless to change any of it, only able to let the mad rumor
 
 Jace looked toward a window that had just gone dark. "The people here are still living normal lives because of your efforts."
 
-"You call this normal? People are leaving, and the ones staying are thinking about leaving too." Morgan said. "They don't trust me. The other young people and I who want to protect this place all feel helpless. And now even they're slowly giving up. I think they'll choose to move to Grand Hamlet, or somewhere farther, soon. It's not because of any worgen curse — it's because they don't think this place is worth protecting anymore."
+"You call this normal? People are leaving, and the ones staying are thinking about leaving too," Morgan said. "They don't trust me. The other young people and I who want to protect this place all feel helpless. And now even they're slowly giving up. I think they'll choose to move to Grand Hamlet, or somewhere farther, soon. It's not because of any worgen curse — it's because they don't think this place is worth protecting anymore."
 
 He took a drink and shook his head. "I don't think I'm doing enough. Maybe it's a lack of ability. I'm young, I haven't trained enough. I'm too far from a real warrior who can bear this responsibility on his own — not enough to stand on my own yet. It's no wonder they all see me as a kid, even though I'm married and have a child of my own. So sometimes, I really envy adventurers like you who can leave your homeland without shame and have the chance to prove yourselves. I hope I get a chance like that too — to let everyone know I have what it takes to make Raven Hill prosper again, so that when people see me here, they won't have to worry about this town facing any threat."
 
 He'd drunk too much. He was drunk, Jace could tell — drunker than Grede, who hadn't stopped drinking since the start.
 
-"Put your family first." Jace said. "Your family is your most important treasure. No… no treasure compares to them, Mr. Ladimore."
+"Put your family first," Jace said. "Your family is your most important treasure. No… no treasure compares to them, Mr. Ladimore."
 
 The dwarf, who'd been dancing, seemed to overhear the conversation. He was still shouting and singing songs that were completely unintelligible, but his gaze flickered this way.
 
 "Of course." Morgan smiled. "I love my wife and daughter. They're the most important people in the world to me. I'll protect them with my life. Take care of them."
 
-"I don't doubt it." Jace said without thinking. "But what I'm trying to say is — never leave them."
+"I don't doubt it," Jace said without thinking. "But what I'm trying to say is — never leave them."
 
 Morgan let out a long breath. "Stay in this little town forever? Then…"
 
@@ -100,7 +100,7 @@ What was even stranger was that Grede wasn't snoring either.
 
 "You're not asleep either." the dwarf said low.
 
-"What's wrong."
+"What's wrong?"
 
 "Sometimes I really don't think you're a seventeen-or-eighteen-year-old man, lad. I'll admit — I heard what you said to Morgan."
 
@@ -116,6 +116,6 @@ Yeah — this so-called not wanting to interfere with the course of this world w
 
 Jace didn't argue. Grede seemed to feel the atmosphere had gotten a little strange, so he added, "Tell me, what type do you like? When we get back to Stormwind, I can set you up. Young, mature, skinny, fat, rich, poor, human, dwarf, gnome."
 
-"I just want an elf girl." Jace said.
+"I just want an elf girl," Jace said.
 
 Grede rolled over with his back to Jace and started snoring away.

@@ -8,7 +8,7 @@ Twilight seemed to stand still. Bathed in the radiance of the Sunwell, the deep 
 
 Jace leaned against the golden filigree entwined like vines and gazed down at the elves chatting and laughing in the small square below, listening to the slightly mournful melody and lyrics trading back and forth. Light and shadow picked out their sharp, sculpted features and elegant, slender silhouettes, interweaving with the shadows of the trees, the fountain's magic, and the transparent glow of the magic stones, making one feel all the more that this was no place in the real world.
 
-Among them, a female elf had been pulled into a lover's lap on a stone bench by the fountain. She giggled, her drifting gaze seeming to catch sight of the gaze from above. When she noticed it was a human, her expression stiffened slightly — but she said nothing.
+Among them, a female elf had been pulled into a lover's lap on a stone bench by the fountain. She giggled, her drifting eyes seeming to catch sight of someone watching from above. When she noticed it was a human, her expression stiffened slightly — but she said nothing.
 
 Jace had no intention of intruding on the elves' amusement any longer. He breathed in the slightly cool air and turned back inside. Behind layers of violet curtains, Vereesa was reclining in a chair, watching this way.
 
@@ -122,7 +122,7 @@ The chances were probably not much higher than with the Frostwolf orcs, Orgrim D
 
 Perhaps they should take the opportunity to look for those Lost Ones near the Pool of Tears. But considering how, on the way there, Sola had been anxious to learn the situation in the temple, and on the way back, everyone had been physically and mentally exhausted... they truly didn't have the energy to go making trouble for those little monsters hiding deep in the swamp.
 
-Right now they were heading north across the continent of Lordaeron. Jace was just about to open his mouth to tell Vereesa it would be best to find a chance to visit the Alterac mountains and ask those Frostwolves. But before the words came out, it occurred to him that besides the Frostwolf clan themselves, seemingly few people in this world knew their exact hiding spot. Otherwise, they couldn't have survived for over a decade under the joint encirclement of humans and Farstriders.
+Right now they were in the far north of the continent of Lordaeron. Jace was just about to open his mouth to tell Vereesa it would be best to find a chance to visit the Alterac mountains and ask those Frostwolves. But before the words came out, it occurred to him that besides the Frostwolf clan themselves, seemingly few people in this world knew their exact hiding spot. Otherwise, they couldn't have survived for over a decade under the joint encirclement of humans and Farstriders.
 
 And the ranger before him was one of the key leaders of those encirclers.
 
@@ -164,6 +164,6 @@ His vision blurred for a moment. Vereesa had already gotten up and come over, pr
 
 The damp, slightly warm lips brought him back to alertness. The clumsy effort he made to stiffen his body made the elf giggle.
 
-"Aren't you drunk?" Jace asked. "I drank quite a bit too."
+"Aren't you drunk?" Jace asked. "You drank quite a bit too."
 
 "Don't forget, even Grede can't outdrink me." Vereesa threw herself onto Jace and said softly. "Tonight you're mine..."

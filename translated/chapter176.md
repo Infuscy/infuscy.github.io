@@ -66,7 +66,7 @@ What was that? Jace felt the spell he was channeling suddenly lose its anchor, d
 
 The shadowlight faded. Jace watched the enormous shell rapidly wither until it could no longer stand and toppled off the roof. A lifeless thud echoed from below.
 
-Jace pushed himself up and realized his shoulder hardly hurt anymore. He reached over — a hole, his fingers flinched. It had that strange numbness, like being under anesthesia in surgery.
+Jace pushed himself up and realized his shoulder hardly hurt anymore. He reached over — a hole. His fingers flinched. It had that strange numbness, like being under anesthesia in surgery.
 
 Had the shadow already devoured his body? Was he going to turn into a shadow creature, just like the imp had warned? Jace didn't want to think about it any further. He made his way to Kael'fal, who was slumped against a wall on another rooftop, coughing in pain, his right hand weakly clutching the bloody wound below his ribs. The grazing blow from Teron's war hammer had nearly killed him.
 
@@ -82,7 +82,7 @@ Jace was too tired to argue. He'd just gotten to his feet when Kael'fal coughed 
 
 "Instructor Kael'fal—"
 
-Vereesa came running up from halfway across and pulled a bottle from her pouch, pressing it to Kael'fal's lips. He immediately widened his eyes and took a small sip, then let out a huge breath. Color rushed back to his face. So the reason he'd been worried about Vereesa was that she had a healing potion… the bastard…
+Vereesa came running up from across the way and pulled a bottle from her pouch, pressing it to Kael'fal's lips. He immediately widened his eyes and took a small sip, then let out a huge breath. Color rushed back to his face. So the reason he'd been worried about Vereesa was that she had a healing potion… the bastard…
 
 Jace figured the two of them could manage, so he stood back up. He'd already wasted too much time — he had to find Grede. But he'd barely taken a few steps before his body convulsed and he vomited a spray of greenish filth onto the ground. He stared at the puddle of green slime. This was bad.
 

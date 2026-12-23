@@ -58,7 +58,7 @@ Somehow Hogger hauled himself back up, retrieved the dwarf's weapon, and now wie
 
 Jace's heroic resolve froze solid on his face. So this was how he died — for a single silver.
 
-He grabbed a militia man's long staff off the ground and tried to hold a guarding stance. Hogger swayed his axe — and then, in a swirl of dust and smoke, turned into a sheep.
+He grabbed a militia man's long staff off the ground and tried to hold a guarding stance. Hogger swung up his axe — and then, in a swirl of dust and smoke, turned into a sheep.
 
 Polymorph?
 
@@ -68,7 +68,7 @@ Was that Gandalf… or… Archmage Antonidas?
 
 When the mage drew closer, Jace finally made out his features. It was Malin!
 
-He shouted an incantation. The crystal head of his staff at the tip steadily blazed with arcane light as he chanted, illuminating the road and the woods on both sides.
+He shouted an incantation. The crystal at the head of his staff blazed steadily with arcane light as he chanted, illuminating the road and the woods on both sides.
 
 The gnolls still fighting were caught in the light. When they looked to the center and saw their chieftain had turned into a sheep crouching by the roadside chewing grass, panic spread through their ranks. No small number of them covered their eyes and retreated into the forest.
 

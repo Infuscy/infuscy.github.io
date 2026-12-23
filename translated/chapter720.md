@@ -2,7 +2,7 @@
 
 "I'll do it, Mor'zul," Jace said. "I'll attend your gathering. Tell me the location."
 
-Mor'zul said, "Our previous meeting point was in an abandoned mine to the south. But now that we're preparing to go to the Blackrock orcs' great altar, I'll notify the other warlocks to head to one of our old gathering places — an abandoned orc shelter about several dozen kilometers northwest of Redridge, less than two days' walk from the mountains where the great altar sits. That place once hid a Blackrock orc force being pursued by Anduin Lothar's army. The position is extremely well-hidden. Later, after Alliance forces withdrew from Blackrock Mountain, they abandoned that place and followed the Blackrock chieftain into Blackrock Mountain."
+Mor'zul said, "Our previous meeting point was in an abandoned mine to the south. But now that we're preparing to go to the Blackrock orcs' great altar, I'll notify the other warlocks to head to one of our old gathering places — an abandoned orc shelter several dozen kilometers northwest of Redridge, less than two days' walk from the mountains where the great altar sits. That place once hid a Blackrock orc force being pursued by Anduin Lothar's army. The position is extremely well-hidden. Later, after Alliance forces withdrew from Blackrock Mountain, they abandoned that place and followed the Blackrock chieftain into Blackrock Mountain."
 
 "Sounds good," Jace said. "But I'm not sure I can find it that quickly."
 
@@ -14,7 +14,7 @@ Mor'zul said, "Our previous meeting point was in an abandoned mine to the south.
 
 Jace felt around himself and finally handed over the naga bead bracelet from his wrist. Mor'zul said, "Wait for my word, Jace. Welcome to our group."
 
-Jace said, "I don't know who among you are, and I don't know what your organization has been doing all this time. It's too early to talk about joining."
+Jace said, "I don't know who any of you are, and I don't know what your organization has been doing all this time. It's too early to talk about joining."
 
 "At least you're planning to join the ritual," Mor'zul said. Jace couldn't deny it.
 
@@ -72,7 +72,7 @@ Ursula sighed. "Fine, fine — who can I blame for having no temper around you, 
 
 "It should be a saying from around here," Jace said.
 
-Jace was quite certain he'd heard a saying similar to this in his past life here — he just couldn't remember who'd said it exactly.
+Jace was quite certain he'd heard a saying similar to this somewhere around here — he just couldn't remember who'd said it exactly.
 
 "Still, this does sound like something Mor'zul would do," Ursula said. "Actually, I can understand it too. It's like alchemy — if I were afraid of being harmed by potions, it would be hard to make great progress. If you're not willing to take risks, how can you learn the secrets of the Twisting Nether? The Twisting Nether itself is extremely dangerous. The Wizard's Sanctum has it written — 'do not seek to know the matters of the Twisting Nether'…"
 

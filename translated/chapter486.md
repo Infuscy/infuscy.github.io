@@ -86,6 +86,6 @@ He said in Demonic: "Seek enchanted treasures, seek the corpse of the Man'ari!"
 
 Then he explained the meaning of both phrases in Common, and helped Volis practice. Once Volis had gotten them roughly right, she called the felhound's name and repeated the commands.
 
-Sure enough, the felhound immediately began sniffing around with its tentacles. These monsters had been enslaved by the demon lords in their homeland of Annihilan to seek out arcane sources, so they were naturally adept at tracking warlocks and magic treasures. They quickly picked up a trail and bounded off excitedly.
+Sure enough, the felhound immediately began sniffing around with its tentacles. These monsters had been enslaved by the Annihilan demon lords in their homeland to seek out arcane sources, so they were naturally adept at tracking warlocks and magic treasures. They quickly picked up a trail and bounded off excitedly.
 
 "Follow it!" Obrik said.

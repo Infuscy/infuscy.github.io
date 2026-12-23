@@ -18,7 +18,7 @@ But at Sola's current size, she could easily deflect spells of this magnitude wi
 
 The chromatic dragonkin — whether from fear or rage at having their spells dispelled — chose to focus their attacks on the cramped green dragon. It was a stupid decision. Jace could hear the orc commanders behind them cursing these precious experiments in Orcish. But it did not change anything.
 
-Jace remembered it was similar in the game. All chromatic dragons seemed to have something wrong with their minds. Even the ones considered the most "successful" experiments were the same. They had immense power and the special abilities of other dragon flights, but they acted like simple beasts. It seemed even the chromatic dragonkin were not much better.
+Jace remembered it was similar in the game. All chromatic dragons seemed to have something wrong with their minds. Even the ones considered the most "successful" experiments were the same. They had immense power and the special abilities of other dragonflights, but they acted like simple beasts. It seemed even the chromatic dragonkin were not much better.
 
 Sola disposed of three or four chromatic dragonkin and their orc guards easily with her claws and teeth, without even using acid breath or poison mist. But when she went for the next target, she charged straight into a gap between a dwarf stone pillar and the wall and got stuck. Several crossbow bolts hit her — though none could pierce her scales.
 
@@ -26,7 +26,7 @@ But Sola could not break free. The Curse of Recklessness had burned through its 
 
 But the orcs were in a similar state. Jace saw the orcs still fighting at the front had lost the blood-red in their eyes. Their skin had turned back to gray-black. They were moving noticeably slower than before. The Bloodlust boost had passed. Now it was the Alliance's turn to counterattack.
 
-Arcane magic was ineffective against the chromatic dragons, so the dwarves simply charged in and smashed their heads to pulp. Chromatic dragonkin still trying to cast spells at the soldiers from behind were pierced by bullets, handheld cannons, and Farstrider arrows.
+Arcane magic was ineffective against the chromatic dragonkin, so the dwarves simply charged in and smashed their heads to pulp. Chromatic dragonkin still trying to cast spells at the soldiers from behind were pierced by bullets, handheld cannons, and Farstrider arrows.
 
 Seeing Nefarian's "secret weapons" being defeated one after another, the orcs deeper in Blackrock Spire shouted again. Their tone was frantic — even tinged with fear.
 
@@ -38,7 +38,7 @@ Seeing Nefarian's "secret weapons" being defeated one after another, the orcs de
 
 "The Hall of Blackhand might not actually hold a Blackhand, everyone." Khadgar looked up. "If my judgment is correct, that orc's command came from higher up. If that was Rend Blackhand himself, we might still be far from him."
 
-"Unless Nefarian plans to help him escape, the only outcome for him is death in this tower. No matter how high he hides." Alleria said.
+"Unless Nefarian plans to help him escape, the only outcome for him is death in this tower. No matter how high he hides," Alleria said.
 
 "Then what are you waiting for, chatting?! Rend Blackhand's head!"
 
@@ -84,7 +84,7 @@ Khadgar dusted arcane residue from his hands and stepped forward. "Don't waste y
 
 "Uh." Khadgar glanced back at Jace, then at his other stunned colleagues. "While I'd very much like to send it back where it came from, Article Three of Dalaran's Basic Regulations on Teleportation Use clearly states: It is absolutely forbidden to use teleportation magic to attempt to enter or pass through walls or rock... In any case, I certainly did not do that."
 
-"What?" The dwarf asked.
+"What?" the dwarf asked.
 
 "I didn't see anything," Jace shook his head.
 

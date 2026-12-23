@@ -28,7 +28,7 @@ In the evening, the two of them arrived at Amy's doorstep and knocked. Amy opene
 
 "You actually… defeated Deathwing. When I first heard the news, I could hardly believe it was true. Deathwing? The Father of Black Dragons? That demon who had threatened the entire world since ancient times?"
 
-Amy frowned. "Jace, do you understand what Deathwing was? If you did, you couldn't have said a single word about it when you saw me earlier. Vereesa Windrunner — you too. You can't possibly not know who Deathwing was."
+Amy frowned. "Jace, do you understand what Deathwing was? If you did, you couldn't possibly have kept so quiet about it when you saw me earlier. Vereesa Windrunner — you too. You can't possibly not know who Deathwing was."
 
 "How could we not know?" Vereesa said. "The moment Deathwing showed himself, he destroyed half of Grim Batol with a single spell and burned several valleys into a hellscape of flame… Against the assault of dozens of drakes and adult dragons, he was virtually unscathed. At that moment, no legend could compare to what we saw with our own eyes. I'm certain Jace felt it even more deeply than I did."
 

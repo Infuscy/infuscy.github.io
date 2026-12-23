@@ -8,7 +8,7 @@ He casually glanced that way and was surprised to find Vereesa sitting there. Ve
 
 "May I sit here, Miss Aselwen?" Jace asked as he approached.
 
-"Of course." Vereesa said. "Jace, it's been a while."
+"Of course," Vereesa said. "Jace, it's been a while."
 
 "It has. When did you get back?" Jace sat down.
 
@@ -78,7 +78,7 @@ He cleared his throat, and Vereesa narrowed her eyes as if catching on.
 
 Jace nodded. "Then I'll leave it to you. I'm not selling that sword for money, but I'll definitely show you. So what did you find?"
 
-"Some fabric." Vereesa said. "I think it's clothing a death knight wore — deteriorated over time and left behind as fabric. It clearly reeks of an orcish death knight."
+"Some fabric," Vereesa said. "I think it's clothing a death knight wore — deteriorated over time and left behind as fabric. It clearly reeks of an orcish death knight."
 
 "Where did you get it?"
 
@@ -102,7 +102,7 @@ Vereesa scooped a piece of fish into her mouth with a spoon, stuck out her tongu
 
 "Then I'm not staying here any longer. Time to move to Boralus Harbor early." Jace sighed. "But your suspicion makes sense. How about we take everything out and look? Can you sense the magical traces on these items?"
 
-"You mean like the Reliquary mages do? Certainly not." Vereesa said confidently. "But maybe we won't need such complicated magical abilities to tell if they belong to the same person."
+"You mean like the Reliquary mages do? Certainly not," Vereesa said confidently. "But maybe we won't need such complicated magical abilities to tell if they belong to the same person."
 
 Jace suddenly wondered — that weapon had been carried by the succubus all the way around the Redridge Mountains. Would Vereesa be able to smell it on him?
 

@@ -112,6 +112,6 @@ He raised his arm and gestured casually out the window. "The last person in this
 
 "All right." The green dragon nodded, then seemed to remember something and stood up, walking to the cabinet inside the room. "Oh, right — you came for the mooncloth, didn't you?"
 
-"Ah, yes." Jace rubbed his head. "Chatting about Grede and I completely forgot. Thanks for keeping all this safe for me along the way, Sola."
+"Ah, yes." Jace rubbed his head. "Chatting about Grede, I completely forgot. Thanks for keeping all this safe for me along the way, Sola."
 
 "It's nothing." Sola smiled.

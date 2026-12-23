@@ -24,7 +24,7 @@ But that was just his own selfish desire. Once the Expedition returned to Azerot
 
 "Arcane teleportation hasn't been viable since the Scepter of Sargeras tore Draenor apart, let alone now," the image of Archmage Vargoth said.
 
-"Our gryphon riders can't break through the shadow storms in the Void like black dragons can..." High Thane Kurdran said, looking at Turalyon in a low voice.
+"Our gryphon riders can't break through the shadow storms in the Void like black dragons can..." High Thane Kurdran said in a low voice, looking at Turalyon.
 
 "Alright, alright." Sabellian raised both hands impatiently. "I understand what you're all saying. I already promised General Turalyon this. We just need a timeline now."
 

@@ -14,7 +14,7 @@ Still, he could hear what Antonidas was really saying between the lines. That "n
 
 "Thank you, Archmage Antonidas. This is far too precious to me."
 
-"Given the sacrifices and contributions you have made, this is truly nothing." Antonidas said.
+"Given the sacrifices and contributions you have made, this is truly nothing," Antonidas said.
 
 "Archmage, may I ask where Master Krasus is?" Jace said. "I would like to pay him a visit."
 

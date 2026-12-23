@@ -150,9 +150,9 @@ Khadgar glanced at the thing in Jace's hand, his eyes slowly widening, as if he 
 
 "To eliminate this danger, we must follow my teacher's example and help its master find release. Then, before it can claim a second soul, seal it again. And this time, we will do it better than anyone — even Scavell himself — ensuring no accidents occur."
 
-"But we already have a perfect keeper!" Khadgar quickly cut in. "You saw the ceremony at the Cathedral. The Holy Light's own representative among the kingdoms, Archbishop Faol himself bestowed the Sigil of Tyr's Guardian on Jace. It's on his shoulder right now. He's also a friend of Alexstrasza the Dragonqueen herself, and even the Spell-Weaver was willing to give him gifts. Lady Aegwynn... you... you all should understand what this means!"
+"But we already have a perfect keeper!" Khadgar quickly cut in. "You saw the ceremony at the Cathedral. The Holy Light's own representative among the kingdoms, Archbishop Faol himself, bestowed the Sigil of Tyr's Guardian on Jace. It's on his shoulder right now. He's also a friend of Alexstrasza the Dragonqueen herself, and even the Spell-Weaver was willing to give him gifts. Lady Aegwynn... you... you all should understand what this means!"
 
-"Do they know what our hero is carrying?" The voice echoing through the hall asked.
+"Do they know what our hero is carrying?" the voice echoing through the hall asked.
 
 "Do *they* know?" Khadgar asked cautiously, turning to Jace.
 
@@ -162,4 +162,4 @@ Khadgar glanced at the thing in Jace's hand, his eyes slowly widening, as if he 
 
 "Are you sure you want to help me, Khadgar?" Jace asked.
 
-"Not entirely sure yet. But if we survive this, you'll owe me a big one." Khadgar said through gritted teeth.
+"Not entirely sure yet. But if we survive this, you'll owe me a big one," Khadgar said through gritted teeth.

@@ -8,7 +8,7 @@ Just as he was wondering whether to take another book with him, Malin walked int
 
 "Practice makes perfect, Master." Jace tidied up his things and was about to leave when Malin stopped him. "Right, there's something I need to tell you."
 
-"Do you remember what you told me before about the gnolls secretly making poison in the alchemy lab? You asked me to mention it to the Royal Mages. I did, and we just got the latest news yesterday."
+"Do you remember what you told me before about the gnolls secretly making poison in the alchemy lab? You asked me to mention it to the Court Mages. I did, and we just got the latest news yesterday."
 
 "The King sent investigators to look, and they confirmed that the gnolls were indeed manufacturing poison. Those murloc corpses weren't them experimenting on murlocs — they were using murloc eyeballs as part of the poison's ingredients, and the corpses were just dumped there as emergency food. Those gnolls got hold of a recipe from somewhere and were planning to unleash a plague across the entire kingdom. But Stormwind has already sent a squad to destroy that alchemy lab and destroy all the materials."
 

@@ -18,7 +18,7 @@ Unlike the game, where entering the Violet Hold meant arriving directly in a spa
 
 "So that's it. I'm guessing there was a case in the past where a demon used the elevator's arcane energy to cause chaos?" Jace said.
 
-"Precisely, Mr. Sesso." Kassan replied. "But it wasn't a demon — it was a member of the Order of Tirisfal. This prison's anti-magic barriers are by no means infallible. In the two thousand-plus years since this prison was built, the Order of Tirisfal and the Kirin Tor have been constantly improving the wards."
+"Precisely, Mr. Sesso," Kassan replied. "But it wasn't a demon — it was a member of the Order of Tirisfal. This prison's anti-magic barriers are by no means infallible. In the two thousand-plus years since this prison was built, the Order of Tirisfal and the Kirin Tor have been constantly improving the wards."
 
 "This prison is over two thousand years old?" Sola asked in surprise.
 
@@ -76,15 +76,15 @@ For the first time, Needleflame dropped the amusement-park attitude she'd worn s
 
 "Are black dragons the same?" Needleflame asked. "Did they become evil because of these Old Ones?"
 
-"Many scholars — especially elven scholars — believe so. They think black dragons were cursed by the Old Ones, just like the naga. But no black dragon has ever admitted this." Kassan said. "Many naga act in Azshara's name, but they also mention more abstract 'idols' — the deep sea, the abyss — which can be traced in their language and records. But black dragons are different. They always act in Deathwing's name."
+"Many scholars — especially elven scholars — believe so. They think black dragons were cursed by the Old Ones, just like the naga. But no black dragon has ever admitted this," Kassan said. "Many naga act in Azshara's name, but they also mention more abstract 'idols' — the deep sea, the abyss — which can be traced in their language and records. But black dragons are different. They always act in Deathwing's name."
 
 This wasn't surprising. Even the elder dragons who followed Deathwing in his betrayal — Deathwing himself included — believed their relationship with the Old Gods was one of cooperation, not subordination. They would never admit that what they did in Azeroth was according to the Old Gods' will.
 
 Hearing this, Needleflame looked at the grape-like glowing curtains deeper in the passage. "Are there others? Prisoners affected by this kind of curse, Master Kassan?"
 
-"That's hard to say." Kassan replied. "Even the naga curse... is still just speculation at this point. And prisoners of that type are a minority here. Most of the inmates are demons."
+"That's hard to say," Kassan replied. "Even the naga curse... is still just speculation at this point. And prisoners of that type are a minority here. Most of the inmates are demons."
 
-"Then let's look at demons first." Needleflame asked. "Who's the most powerful demon here?"
+"Then let's look at demons first," Needleflame asked. "Who's the most powerful demon here?"
 
 "A Nathrezim, named Kathra'natir," Kassan said. "But it's confined to a special cell, and without the Kirin Tor council's permission, no one is allowed near it."
 
@@ -92,7 +92,7 @@ Hearing this, Needleflame looked at the grape-like glowing curtains deeper in th
 
 "So there are many different sections here, even secret cells. Where is Kel'Thuzad being held?" Jace asked.
 
-"In a different section, Mr. Sesso." Kassan said. "Kirin Tor criminals, along with mages and warlocks who have committed dark magic crimes or researched necromancy, are held on the other side. The prisoners here are useful for demonologists and Twisting Nether scholars, which is why this area has a degree of openness."
+"In a different section, Mr. Sesso," Kassan said. "Kirin Tor criminals, along with mages and warlocks who have committed dark magic crimes or researched necromancy, are held on the other side. The prisoners here are useful for demonologists and Twisting Nether scholars, which is why this area has a degree of openness."
 
 "Can I see him?" Jace asked.
 
@@ -100,6 +100,6 @@ Kassan looked at Jace expressionlessly for a moment before speaking. "As King Va
 
 "You said that ring doesn't work in the prison!" Needleflame muttered unhappily.
 
-"You go ahead, Jace." Sola said. "I'll look after her."
+"You go ahead, Jace," Sola said. "I'll look after her."
 
 "Lead the way, then, Master Kassan," Jace said.

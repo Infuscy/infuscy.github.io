@@ -54,7 +54,7 @@ Before anyone could react, Alleria had barely shouted her husband's name when se
 
 Varian and a group of Stormwind knights were knocked flying by a sweep of the dragon wing. Some tumbled back into the entrance. Others rolled down the stairs, crashing into soldiers rushing to reinforce. Varian landed at the edge of a step, barely catching himself.
 
-Walls and floor tiles were inexplicably crushed and shattered, as if battered by a violent storm. Following shadows flashed past old Fordring. The elderly paladin swung his hammer hurriedly, but hit nothing. His son beside him was struck by some invisible force and knocked unconscious against the wall. Chromaggus's massive form flickered and was somewhere else...
+Walls and floor tiles were inexplicably crushed and shattered, as if battered by a violent storm. A string of shadows flashed past old Fordring. The elderly paladin swung his hammer hurriedly, but hit nothing. His son beside him was struck by some invisible force and knocked unconscious against the wall. Chromaggus's massive form flickered and was somewhere else...
 
 Jace realized it wasn't that the monster was too fast. It was that everyone else was too slow.
 

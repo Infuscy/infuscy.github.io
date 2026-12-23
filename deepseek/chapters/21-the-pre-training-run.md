@@ -204,7 +204,7 @@ The optimisers' own settings are in [chapter 18](18-optimisers.md#values-deepsee
 ### Formulas
 
 ```text
-step(T)  = T / 100.6 × 10⁶                      T is the number of tokens read
+step(T)  = T / (100.6 × 10⁶)                    T is the number of tokens read
 x        = (T − 28 × 10¹²) / (12 × 10¹²)        how far the decay has come, 0 to 1
 rate(T)  = 2.6 × 10⁻⁵ + 2.34 × 10⁻⁴ × (1 + cos(π·x)) / 2
 sequences per step = 100.6 × 10⁶ / length       1,535 of 65,536, or 96 of 1,048,576
@@ -244,7 +244,7 @@ You need:
 
 Try it before reading on.
 
-1. 45 × 10¹² ÷ 100.6 × 10⁶ ≈ 447,316 steps.
+1. 45 × 10¹² ÷ (100.6 × 10⁶) ≈ 447,316 steps.
 2. 6 × 16 × 10⁹ × 45 × 10¹² = 4.32 × 10²⁴ operations. Epoch AI gives 4.3 × 10²⁴. One step takes 9.7 × 10¹⁸.
 3. x = 0.25 and cos(π ÷ 4) = 0.707, so the rate is 2.6 × 10⁻⁵ + 2.34 × 10⁻⁴ × 1.707 ÷ 2 ≈ 2.26 × 10⁻⁴. After a quarter of the decay, 87% of the peak rate is left.
 

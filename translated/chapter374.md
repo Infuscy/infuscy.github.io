@@ -2,7 +2,7 @@
 
 Covered head to toe in the filthy blood of the troggs, so exhausted and sleepy he could barely keep his eyes open, Jace stared at the dwarf before him. Grede was like a statue carved from marble — every movement produced the grinding of stone rubbing against stone.
 
-Grede looked at himself, straightened his chest with effort, and opened his stiff nostrils to try taking a few breaths. As his chest rose and fell, his skin finally returned to its original color, and his frame gradually shrunk back down.
+Grede looked at himself, straightened his chest with effort, and opened his stiff nostrils to try taking a few breaths. As his chest rose and fell, his skin finally returned to its original color, and his frame gradually shrank back down.
 
 "That's the first time I've ever seen a dwarf undergo such a trial and gain the power of the ancestors," Daggett marveled. "Truly astonishing. Just now, you really looked like a genuine earthen."
 

@@ -78,7 +78,7 @@ As the Wildhammer dwarf chanted in Elemental, little sparks of lightning crackle
 
 "That's why the ceremony requires his presence, Lord Incendius," Jace said. "Please leave here for now. Once we've finished questioning him, we'll tell you everything the Windseeker tells us about the Aqual Quintessence."
 
-The flames on Incendius settled back to normal. He hesitated a moment, then picked up the cage from the altar, staring at it. "What game are you playing, Thunderaan? You think these foolish Twilight's Hammer fools can help you escape my grasp?"
+The flames on Incendius settled back to normal. He hesitated a moment, then picked up the cage from the altar, staring at it. "What game are you playing, Thunderaan? You think these Twilight's Hammer fools can help you escape my grasp?"
 
 "If that's the case, the ceremony is over." The flame's voice dropped. "I'll return to the Molten Core and report everything to the Firelord."
 

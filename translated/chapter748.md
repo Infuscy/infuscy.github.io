@@ -2,11 +2,11 @@
 
 Now Jace found this a bit strange. Dasmora's scroll had mentioned the wailing — or howling — of souls in Demonic. Why repeat it again in Ered'ruin?
 
-Was she trying to translate demonic into Ered'ruin, or the other way around?
+Was she trying to translate Demonic into Ered'ruin, or the other way around?
 
 Jace recalled how, when he'd translated Teron Gorefiend's orders, he'd run afoul of Teron Gorefiend himself over a single missed tense. So this time he didn't dare jump to conclusions, and instead turned to the next word.
 
-"Uultfrikiaz." Jace had to exert considerable effort just to pronounce the syllable — he even doubted whether the imp could actually say the word.
+"Uultfrikiaz." Jace had to exert considerable effort just to pronounce the syllables — he even doubted whether the imp could actually say the word.
 
 "Maze," Kallrez said. "It comes from an allusion passed down from an ancient world you've never seen — speaking of a maze full of danger, and moreover a living maze. Perhaps it's a spell? Where did you hear this word, Jace Sesso?"
 
@@ -40,9 +40,9 @@ At Feathermoon Stronghold, Shandris Feathermoon had said that Dasmora had disapp
 
 Jace felt his thinking had been boxed into the Eastern Kingdoms. Could Ulthalesh have been hidden on Kalimdor?
 
-A Guardian's magical power was formidable — using a teleportation spell to send oneself to another continent was nothing unusual. And if he'd wanted to place Ulthalesh as far away from human habitation as possible, then Kalimdor would be perfectly normal.
+A Guardian's magical power was formidable — using a teleportation spell to send oneself to another continent was nothing unusual. And if he'd wanted to place Ulthalesh as far away from human habitation as possible, then Kalimdor would be a perfectly natural choice.
 
-The moment Kalimdor crossed his mind, Jace suddenly felt like he'd opened up his thinking. So where was that mountain?
+The moment Kalimdor crossed his mind, Jace suddenly felt his thinking open up. So where was that mountain?
 
 Jace suddenly realized — Dasmora was a demon. A mountain she found unsettling and terrifying… could it be sacred, even blessed, to the enemies of demons?
 

@@ -30,7 +30,7 @@ He backed up in a series of quick steps, keeping both Jace and Grede in his line
 
 "Just for a single herb, hmm?" The elf looked between the two of them. "Not worth dying for."
 
-"Aren't you?" Jace said. "You're the one outnumbered two to one."
+"Isn't it?" Jace said. "You're the one outnumbered two to one."
 
 Grede said, "The herb doesn't matter anymore, pointy-eared rat. Time to die."
 

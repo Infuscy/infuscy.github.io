@@ -6,9 +6,9 @@ Just as Vereesa had said, even though Jace held the deed to the Tower of Ilgalar
 
 Without the king's approval, a plan like this would've felt like floating in the air — impossible to rest easy about. For something as major as exploring Draenor, they needed to secure safeguards on as many levels as possible before they could proceed with confidence.
 
-After returning to the Tower of Ilgalar, the forest surrounding the mage tower had grown increasingly lush and vibrant under Sola's care. She hadn't just blessed the wood inside the tower — she'd also used the life force of the surrounding forest to counter the Shadow energy that occasionally leaked out of the Tower of Ilgalar, completely preventing the demons' power from spreading.
+By the time he returned to the Tower of Ilgalar, the forest surrounding the mage tower had grown increasingly lush and vibrant under Sola's care. She hadn't just blessed the wood inside the tower — she'd also used the life force of the surrounding forest to counter the Shadow energy that occasionally leaked out of the Tower of Ilgalar, completely preventing the demons' power from spreading.
 
-The green dragons really had their own methods, guardians of the Emerald Dream for tens of thousands of years. You could only blame the opponent for being too powerful.
+The green dragons really had their own methods, guardians of the Emerald Dream for tens of thousands of years. If they had ever failed, it was only because their enemy was too powerful.
 
 But being in this environment only made Jace more and more restless. Watching Amy grow more excited and more certain with each passing day, he knew that day was drawing closer and closer.
 

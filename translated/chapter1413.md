@@ -12,17 +12,17 @@ So if he ever wanted to do anything with Vereesa on the tower roof, he'd have to
 
 "I'm planning to open another rift to this place elsewhere, Kallrez." Jace turned to look at the doomguard. "Can you do that?"
 
-"No problem." Kallrez said. "Although this rift is small and well-hidden, there's nothing difficult about teleporting here from Azeroth. As long as I have Master Khadgar's precise coordinates."
+"No problem," Kallrez said. "Although this rift is small and well-hidden, there's nothing difficult about teleporting here from Azeroth. As long as I have Master Khadgar's precise coordinates."
 
 "He's already returned the coordinates to me," Jace said.
 
-"Then take me to wherever you want to open the rift." Kallrez said. "That way I can open or close the portal whenever you need."
+"Then take me to wherever you want to open the rift," Kallrez said. "That way I can open or close the portal whenever you need."
 
 "Take you..." Jace muttered. "I can't exactly bring you into Stormwind City."
 
 "Does the Dagger Society have any safe houses outside Stormwind and Darkshire?" he asked Ursula beside him.
 
-"Not that I know of." Ursula said. "But you'd need to ask Erlan Drudgemoor about the specifics."
+"Not that I know of," Ursula said. "But you'd need to ask Erlan Drudgemoor about the specifics."
 
 "Jace!"
 
@@ -32,7 +32,7 @@ A muffled shout came from the distance. Jace looked toward the rift and saw a ma
 
 Zardeth, usually so emotionally flat, was clearly excited by Jace's return. Though honestly, Jace felt he was more thrilled that Ursula's summoning ritual had succeeded than that Jace himself had come back.
 
-"I'll admit, when we couldn't summon you at first, I was pretty frustrated. I thought maybe there was some problem with our research into the ritual." Zardeth said. "I was planning to head to Booty Bay to ask the warlocks there if we'd missed something, or if there were special requirements for the casting materials. I'd even bought the ticket. Then I heard you were back."
+"I'll admit, when we couldn't summon you at first, I was pretty frustrated. I thought maybe there was some problem with our research into the ritual," Zardeth said. "I was planning to head to Booty Bay to ask the warlocks there if we'd missed something, or if there were special requirements for the casting materials. I'd even bought the ticket. Then I heard you were back."
 
 "We were looking for Erlan," Ursula said. "Didn't he come back with you?"
 
@@ -42,23 +42,23 @@ Zardeth, usually so emotionally flat, was clearly excited by Jace's return. Thou
 
 "Are you sure the Kirin Tor is willing to leave the Telogrus Rift to us?" Jalane asked cautiously, looking around the rift. "The Dalaran mages have all left, at least."
 
-"Pretty much confirmed." Jace said. "I agreed to some conditions with Khadgar. He has to clear things up with the Kirin Tor."
+"Pretty much confirmed," Jace said. "I agreed to some conditions with Khadgar. He has to clear things up with the Kirin Tor."
 
 "Khadgar..." Jalane raised her eyebrows, looking particularly stunned.
 
 "What?" Jace said.
 
-"Nothing." Jalane said. "Actually, I'm still a bit dazed. Not long ago, when I first joined the Dagger Society, Master Khadgar was still someone I could barely even imagine meeting, let alone knowing he'd joined the Expedition and was presumed dead on Draenor. And now he's speaking up for a bunch of warlocks in the Kirin Tor. Don't you think that's... fantastical?"
+"Nothing," Jalane said. "Actually, I'm still a bit dazed. Not long ago, when I first joined the Dagger Society, Master Khadgar was still someone I could barely even imagine meeting, let alone knowing he'd joined the Expedition and was presumed dead on Draenor. And now he's speaking up for a bunch of warlocks in the Kirin Tor. Don't you think that's... fantastical?"
 
 "That's because you came later, Jalane." Ursula leaned close. "If you'd come to Stormwind when Gakin did, and seen everything Jace Sesso has gotten up to along the way, you wouldn't be so surprised now."
 
 Jalane shook her head. "I know all about it. I just haven't fully adjusted yet. I mean, this is Master Khadgar we're talking about. But never mind — you probably don't understand how those of us who grew up in magic academies view the Kirin Tor masters."
 
-"That's fair." Zardeth said. "My doomguard can handle the Telogrus Rift portal channel. Of course, not at the Slaughtered Lamb. We can use that demon to help open a smaller portal here as a backup route."
+"That's fair," Zardeth said. "My doomguard can handle the Telogrus Rift portal channel. Of course, not at the Slaughtered Lamb. We can use that demon to help open a smaller portal here as a backup route."
 
 "Where is this doomguard?" Jace asked.
 
-"In Darkshire." Ursula said. "He's certainly not as powerful as Lord Kallrez, but he's still a demon skilled in void magic, Jace. He can help us open the portal."
+"In Darkshire," Ursula said. "He's certainly not as powerful as Lord Kallrez, but he's still a demon skilled in void magic, Jace. He can help us open the portal."
 
 Zardeth looked at Jace. "Before Khadgar found us, we'd already thoroughly researched the portal method with the help of your Gaothoros. The only thing we were missing was a precise set of coordinates."
 
@@ -66,7 +66,7 @@ Jace nodded. "I can go help that demon set the coordinates and try to establish 
 
 Zardeth looked around. "Years ago, when Gakin and I found Jarel Moor and rented that basement from him, I never imagined we'd one day get a real fragment of the Twisting Nether as a sanctuary."
 
-"Here, I have conditions that almost no alchemist in all of Azeroth can match — even Dalaran's alchemists — for making demon and void-related potions." Ursula said.
+"Here, I have conditions that almost no alchemist in all of Azeroth can match — even Dalaran's alchemists — for making demon and void-related potions," Ursula said.
 
 "You're not the only one with those conditions." Jalane looked into the distance. "Think about the robes and cloaks I can make here. Speaking of which, Jace, you spent so long on Draenor. How's that robe — Morophil's Defeat — holding up?"
 
@@ -76,15 +76,15 @@ She glanced toward the rift portal to make sure Morophil hadn't followed Jace he
 
 "Prince Sabellian that Khadgar mentioned?" Jalane gasped. "Sorry, Jace. I don't think I can blame my craftsmanship for that."
 
-"Of course not." Jace said. "But I was wondering..."
+"Of course not," Jace said. "But I was wondering..."
 
 "A new one." Jalane raised an eyebrow. "No problem, Jace. Let me show you my latest work, especially now that we have this rift."
 
-"I didn't just come back from Draenor with a burned robe, everyone." Jace said. "I also got some things from the Shadow Council. Including the production of soul shards, and some other things..."
+"I didn't just come back from Draenor with a burned robe, everyone," Jace said. "I also got some things from the Shadow Council. Including the production of soul shards, and some other things..."
 
 "I've been waiting for you to say that, Jace." Zardeth's voice, though he tried to keep it steady, was already barely containing his excitement.
 
-"That was one of my main goals in going to Draenor." Jace said with some satisfaction.
+"That was one of my main goals in going to Draenor," Jace said with some satisfaction.
 
 ---
 

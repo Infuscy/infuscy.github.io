@@ -16,13 +16,13 @@ Jace shook his head. "We came up empty. There was no Nathrezim in the Chamber of
 
 "Did I do something wrong..." Sola said quietly.
 
-"No, Sola." Jace said. "It's more likely that... we were heading in the wrong direction."
+"No, Sola," Jace said. "It's more likely that... we were heading in the wrong direction."
 
 "Damn it. We never should have trusted that black dragon," Grede said. "She's probably in league with those demons. One sentence from her and we got played for fools!"
 
 "She left Blackrock Spire a long time ago!" Needleflame glared at the dwarf. "After that, how those demons and Prince Nefarian cooperated and schemed — she might not know all the details either! How can you be so quick to accuse her?!"
 
-"Get real, black dragon." Grede said quietly. "Don't think that just because she's your mother now, everything she says is right. That she-dragon ran wild in Stormwind, wreaked havoc on who knows how many people, and almost killed me — almost killed Jace Sesso. And you think she suddenly turned into a nice old lady just because she was afraid we'd hurt her thousands of eggs? Today we wreck her nest, tomorrow she could lay just as big a batch!"
+"Get real, black dragon," Grede said quietly. "Don't think that just because she's your mother now, everything she says is right. That she-dragon ran wild in Stormwind, wreaked havoc on who knows how many people, and almost killed me — almost killed Jace Sesso. And you think she suddenly turned into a nice old lady just because she was afraid we'd hurt her thousands of eggs? Today we wreck her nest, tomorrow she could lay just as big a batch!"
 
 "Shut up!" Needleflame snarled.
 
@@ -32,7 +32,7 @@ Jace shook his head. "We came up empty. There was no Nathrezim in the Chamber of
 
 "Should we trust what the Kirin Tor says?" Vereesa asked. "Even setting aside that demon 'guarding the necromantic artifact,' the fact is that there were still three dreadlords running around Lordaeron doing whatever they pleased, and the first one we caught was by our own hands..."
 
-"I'm inclined to trust Master Krasus. You know he's more than just Kirin Tor, Ranger Lord." Khadgar said quietly, though noticeably lacking in confidence.
+"I'm inclined to trust Master Krasus. You know he's more than just Kirin Tor, Ranger Lord," Khadgar said quietly, though noticeably lacking in confidence.
 
 So that meant, even in the most optimistic scenario, they still had to deal with at least two more.
 

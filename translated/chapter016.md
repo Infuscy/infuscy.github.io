@@ -108,7 +108,7 @@ Jace said, "Since he said it, let's just put off the herb-gathering until tomorr
 
 Of course worgen existed. In the game, worgen ran absolutely rampant all over Duskwood.
 
-But Jace remembered that being a much later affair — tied to some ancient holy relic, the Scythe of Elune, that had been left behind here after a night elf was killed. Could it be that Duskwood's worgen had already been around a decade and a half ago?
+But Jace remembered that being a much later affair — tied to some ancient holy relic, the Scythe of Elune, that had been left behind here after a night elf was killed. Could it be that Duskwood's worgen had already been around a decade and a half before that?
 
 Maybe, like Grede said, these people were just mistaking some other monster for a worgen. After all, worgen legends had always been a popular bedtime story around here.
 

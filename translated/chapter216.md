@@ -18,7 +18,7 @@ Jace called from a distance, "It's this dark and you can still see how many you 
 
 The dwarf handed Jace a shard of roof tile, pointed at the water, and said, "Go on, try."
 
-Jace gave him a meaningful look. A technique he'd practiced God-knows-how-many times in his past life, and it still got to show off?
+Jace gave him a meaningful look. A technique he'd practiced God-knows-how-many times in his past life, and this dwarf thought he could show off?
 
 Dwarf, you asked for it.
 
@@ -96,7 +96,7 @@ As he spoke, Grede picked up the crab leg, cracked the shell straight open with 
 
 The waitress set two dark beers on the table. The two of them watched her leave again, and Jace continued: "Don't you think the Redridge gnoll trouble might have been stirred up by that death knight? The goal being to help the Horde retreat into the Dark Portal, split Stormwind's forces?"
 
-"Not impossible, but that's baseless speculation too," Grede said. "So what's that death knight doing in Duskwood? Last time you said you thought the Duskwood worgen were a death knight, but Duskwood hasn't had much gnoll activity since the Cataclysm. If you ask me, Raven Hill's a big cemetery. That death knight probably went there to raise reinforcements. Those Dalaran zombies were truly terrifying — scarier than Duskwood ghouls. The more human they look, the scarier they are."
+"Not impossible, but that's baseless speculation too," Grede said. "So what's that death knight doing in Duskwood? Last time you said you thought the Duskwood worgen were a death knight, but Duskwood hasn't had much gnoll activity since the war. If you ask me, Raven Hill's a big cemetery. That death knight probably went there to raise reinforcements. Those Dalaran zombies were truly terrifying — scarier than Duskwood ghouls. The more human they look, the scarier they are."
 
 "Could be," Jace said.
 

@@ -8,7 +8,7 @@ They agreed to rest up for the morning, meet outside the Gilded Rose that aftern
 
 Back in his tiny rented room — after five or six nights in an inn — Jace almost couldn't readjust to the cramped space.
 
-The room was maybe four or five square meters, probably only a little bigger than the bathroom in his old-life home. A sloping eaves ate into a big chunk of the ceiling, and the bed was so small that at just under a meter eighty, his feet hung off the edge if he stretched out his legs.
+The room was maybe four or five square meters, probably only a little bigger than the bathroom in his old-life home. A sloping eave ate into a big chunk of the ceiling, and the bed was so small that at just under a meter eighty, his feet hung off the edge if he stretched out his legs.
 
 But for an era that resembled the Middle Ages or the Renaissance, a regular city worker having a place of his own — even one this small — already far exceeded anything Jace had imagined.
 

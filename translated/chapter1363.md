@@ -38,7 +38,7 @@ He remembered the first time he'd tried communicating with Kallrez — after les
 
 Some of that was definitely thanks to the draenei soul shards, but Jace thought the more important factors were the soul energy shared by the Book of Fel Names and the void energy he'd drawn from that nether dragon named Sagrol'ku.
 
-One was Kil'jaeden's key stronghold left in Draenor, the other was Zuluhed's precious work, carefully crafted with the Scepter of Sargeras...
+One was Kil'jaeden's key asset left in Draenor, the other was Zuluhed's precious work, carefully crafted with the Scepter of Sargeras...
 
 In the half-year or so he'd spent in Draenor, Jace felt like a completely different person from when he'd first arrived.
 
@@ -52,7 +52,7 @@ Even old shaman Drek'Thar had struggled to open that little box using the Shadow
 
 If it were present-day Jace trying to pry it open... it'd definitely be a completely different story.
 
-That morning, when he'd told Needleflame about leaving Draenor and described the terrors of the other world, Jace had also hesitated about whether to keep Needleflame by his side. It wasn't just to make her clearly understand how dangerous Azeroth was, how many threats there were, and be honest with her about the situation.
+That morning, when he'd told Needleflame about leaving Draenor and described the terrors of the other world, Jace had also hesitated about whether to keep Needleflame by his side. He hadn't described them just to make her clearly understand how dangerous Azeroth was, how many threats there were, and be honest with her about the situation.
 
 It was also because he wasn't entirely sure whether staying by a warlock's side was a good thing or a bad thing for Needleflame.
 
@@ -78,7 +78,7 @@ Kallrez replied, "Khadgar says when he heard Medivh talk about astral travel in 
 
 "What, divinatory travel?" Jace was taken aback.
 
-"A sufficiently powerful mage can see worlds deep within the Twisting Nether, even the activities on those worlds." Kallrez explained. "Even I can do it to some degree. For instance, I can sense Draenor's fragmentation and fragility from Azeroth. But anything more detailed, I can't see clearly."
+"A sufficiently powerful mage can see worlds deep within the Twisting Nether, even the activities on those worlds," Kallrez explained. "Even I can do it to some degree. For instance, I can sense Draenor's fragmentation and fragility from Azeroth. But anything more detailed, I can't see clearly."
 
 "Khadgar thinks Medivh used some prophecy magic to find the Draenor orcs, to find Gul'dan and establish the Dark Portal. The ethereal arcanists can use the ethereal, elusive mana of prophecy magic to directly establish contact with a target world... Of course, 'elusive' to humans. To pure arcane beings like ethereals, it might be more 'concrete.'"
 

@@ -80,7 +80,7 @@ Thaurissan faltered for a moment.
 
 "So he really does want to become High King."
 
-"If he wants to become High King," Jace said.
+"If he wants to become High King..." Jace said.
 
 "That's not what we agreed on!" Thaurissan spat out a furious breath.
 
@@ -102,7 +102,7 @@ Dagran Thaurissan eyed Shadowforge City outside.
 
 "Sulfuras is now a symbol of the Three Hammers' reconciliation. He can't just carve his name onto that burning warhammer that easily! Never mind him now -- even if he actually becomes the High King in the future, he couldn't!"
 
-"Yesterday, you must have seen the look in Muradin Bronzebeard's and Kurdran Wildhammer's eyes when he picked up Sulfuras, Jace Sesso. Those two practically wanted to kill Grede Thunderfist, take credit for defeating the Firelord, and become the hammer's master themselves. You're a warlock. You must have seen it more clearly than I did."
+"Earlier, you must have seen the look in Muradin Bronzebeard's and Kurdran Wildhammer's eyes when he picked up Sulfuras, Jace Sesso. Those two practically wanted to kill Grede Thunderfist, take credit for defeating the Firelord, and become the hammer's master themselves. You're a warlock. You must have seen it more clearly than I did."
 
 "Maybe what we saw was slightly different, Your Majesty," Jace said.
 

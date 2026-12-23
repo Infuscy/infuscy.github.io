@@ -88,7 +88,7 @@ He straightened the collar of his robe and continued. "But since you're interest
 
 He looked at the pyromancer beside him. "Yulda, take them to the Halls of the Law."
 
-"Yes, Master." Yulda said. "Follow me."
+"Yes, Master," Yulda said. "Follow me."
 
 Who would have thought that after going in a circle, they'd end up right back where they started—but Jace didn't feel this had been a waste of effort at all. If he could get even a shred of a clue from that orc, even just a trace of magic, he might be able to track down the source of those tablets.
 

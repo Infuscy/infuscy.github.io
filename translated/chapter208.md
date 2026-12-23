@@ -104,7 +104,7 @@ Not only was the bastard's eye healed — his strength had increased quite a bit
 
 He let go, grabbed Jace by the collar, and said, "From now on, no matter what trouble comes, no matter how terrifying the danger — orcs, ogres, black dragons, red dragons, any damn dragon — you only need to say the word, and I'll charge straight through the Dark Portal without a moment's hesitation."
 
-"No need for such dramatics. I want to buy my parents a house in Goldshire or Stormwind — just help me cover some of the cost when the time comes." Jace said.
+"No need for such dramatics. I want to buy my parents a house in Goldshire or Stormwind — just help me cover some of the cost when the time comes," Jace said.
 
 "Hack — cough! Cough!"
 

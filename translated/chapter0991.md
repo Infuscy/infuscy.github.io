@@ -1,6 +1,6 @@
 ## Chapter 991: Blood Vial
 
-Opening his eyes, sunlight poured through the window into the bed from the crisp winter air. The dappled shadows of the oak trees along the walkway outside swayed across the sheets.
+When he opened his eyes, sunlight was pouring through the window into the bed from the crisp winter air. The dappled shadows of the oak trees along the walkway outside swayed across the sheets.
 
 "Good morning, Jace."
 

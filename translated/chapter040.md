@@ -26,7 +26,7 @@ Jace glanced at him, then at himself, and immediately shouted, "We're not bandit
 
 The man in the middle of his sprint looked back, then kept running without stopping, all the way into the grain storehouse.
 
-The two of them chased after him to the storehouse. The man suddenly charged out clutching a pitchfork. Grede immediately caught the pitchfork between the blades of his sword and swept it aside, pinning it into the dirt.
+The two of them chased after him to the storehouse. The man suddenly charged out clutching a pitchfork. Grede immediately caught the pitchfork with the blade of his sword and swept it aside, pinning it into the dirt.
 
 "We're here to help you — what do you think you're doing?"
 

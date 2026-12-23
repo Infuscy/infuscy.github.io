@@ -50,7 +50,7 @@ He stared at his blackened fingertips in shock. "If I was twenty years younger, 
 
 Nobody had a great idea. The ice-blue blade was still crackling with electricity, lighting up the entire top of Freewind Post. Looking at it too long made their eyes ache.
 
-If Jace hadn't just recently defeated Nefarian single-handedly, he'd be wrapping this thing up as tightly as Ulthalesh right now, to keep the wyverns flying through Thousand Needles or the Grimtotem on other stone pillars from noticing them.
+Even having just recently defeated Nefarian single-handedly, Jace would want to wrap this thing up as tightly as Ulthalesh, to keep the wyverns flying through Thousand Needles or the Grimtotem on other stone pillars from noticing them.
 
 When they took it with them, they'd need a similar approach. Otherwise, they'd have no way to hide their trail, and they'd have to explain the thing's origin to everyone they met — though admittedly, this was far less incriminating than Ulthalesh.
 

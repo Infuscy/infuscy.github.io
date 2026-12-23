@@ -42,7 +42,7 @@ Reading Jace's faintly suspicious look, Mor'zul said, "You don't care for the id
 
 "You're not worried she might hurt you?"
 
-"I'm not suspecting anything," Jace said. "It's just that I've already stayed far too long, Mor'zul. Still, I appreciate the thought. Besides, I left my horse at the inn — I need to get back to Moonbrook tonight to prepare for tomorrow's journey."
+"I don't suspect anything of the sort," Jace said. "It's just that I've already stayed far too long, Mor'zul. Still, I appreciate the thought. Besides, I left my horse at the inn — I need to get back to Moonbrook tonight to prepare for tomorrow's journey."
 
 Mor'zul smiled slightly. "Then farewell, Jace. I hope you'll give my proposal serious thought — the rewards would be generous. Since you're not willing to accept her kindness, at least take this pouch of soul shards. They're not easy to come by in Stormwind." He held out the pouch in his hand.
 

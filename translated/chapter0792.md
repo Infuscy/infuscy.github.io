@@ -94,7 +94,7 @@ Jace licked his lips and said, "Thrilling."
 
 "They were," Jace replied.
 
-"That's strange," Grede craned his neck. "They actually agreed — what did you give them, gold? I don't believe it myself."
+"That's strange." Grede craned his neck. "They actually agreed — what did you give them, gold? I don't believe it myself."
 
 Jace propped his cheek on his hand and tapped his fingers guiltily on the table a few times. "I taught them how to summon succubi."
 

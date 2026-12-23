@@ -86,7 +86,7 @@ Like that day in the wastes beyond Auchindoun, standing with Sabellian, watching
 
 But in his eyes, these flying demons seemed even more fragile than those draenei and orc skeletons. At least... they were more tempting.
 
-As he thought this, the bleeding Ulthalesh began to emit an ethereal blue light from between the horns atop his head.
+As he thought this, the bleeding Ulthalesh began to emit an ethereal blue light from between the horns atop its head.
 
 His chanting of Demonic words fell like heavy footsteps, pounding the defenders along that stretch of wall. In the middle of battle, they couldn't help glancing up at the lone figure atop the tower, bathed in ghostly blue light.
 

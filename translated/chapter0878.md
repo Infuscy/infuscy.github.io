@@ -26,7 +26,7 @@ Vereesa said, somewhat discouraged, "Before I came, I didn't realize Eldarath wa
 
 Vereesa's eyes lit up. "That's actually a great idea, Jace. I'll go find somewhere up ahead where we can spend the night."
 
-"I'll go with you, Vereesa." Mosa growled low.
+"I'll go with you, Vereesa," Mosa growled low.
 
 "All right, Mosa. Come on."
 

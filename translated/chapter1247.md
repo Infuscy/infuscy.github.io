@@ -6,7 +6,7 @@ The diminutive Lost Ones huddled in the dark cracks and beneath the awnings, sta
 
 "Why are you in a place like this, Levixus?" Grede couldn't help asking. "I thought you'd be in that holy temple."
 
-"I am not an Aldor priest." Levixus explained as he walked. "They refuse to let me, or any Auchenai member, near that so-called temple."
+"I am not an Aldor priest," Levixus explained as he walked. "They refuse to let me, or any Auchenai member, near that so-called temple."
 
 "So-called temple?" Jace asked. "What exactly is that thing?"
 

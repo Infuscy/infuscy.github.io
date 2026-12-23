@@ -134,4 +134,4 @@ The female dwarf smiled, nodded, and turned back into the side room. Before long
 
 "I hope I won't have to keep this appearance too long," Sola said, somewhat displeased.
 
-"You only need to get through the orcs' encirclement looking like this, Sola. Don't worry." Jace said, holding back a laugh.
+"You only need to get through the orcs' encirclement looking like this, Sola. Don't worry," Jace said, holding back a laugh.

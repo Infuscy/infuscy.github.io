@@ -4,7 +4,7 @@ Jace said, "Teron Gorefiend's spirit tried to take over my body, but it didn't s
 
 "I'm not surprised. But why didn't you go to the Wizard's Sanctum for help at the time?" Malin asked.
 
-As soon as he'd asked, the old mage shook his head. "It nearly dragged you into enormous trouble just from using a little shadow power against me. Of course you wouldn't have wanted to explain."
+As soon as he'd asked, the old mage shook his head. "Just using a little shadow power against me nearly landed you in enormous trouble. Of course you wouldn't have wanted to explain."
 
 Jace paused, then asked, "How is Amy? Was she hurt?"
 

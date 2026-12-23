@@ -18,7 +18,7 @@ He mulled it over for a moment before saying, "Thinking about something. Zoned o
 
 Grede wagged his finger. "Something's off. Tell me — what did that mage say to you yesterday?"
 
-"He's sending me to the Wetlands to run an investigation. It's related to that old business about the connection between the orcs and the dragonflight — remember? That period when I kept going to Lakeshire." Jace answered.
+"He's sending me to the Wetlands to run an investigation. It's related to that old business about the connection between the orcs and the dragonflight — remember? That period when I kept going to Lakeshire," Jace answered.
 
 "Ah, that business. That orc war banner, right? I remember," Grede asked. "Then do you need my help this time? How long's it gonna take?"
 

@@ -24,7 +24,7 @@ Jace nodded and followed Grede back, but his mind stayed fixed on that white mon
 
 At some point, a man in a heavy coat had fallen into step beside them. He wore glasses and clutched an old book to his chest. The moment he caught up he asked, "Gentlemen, have you just come off that goblin merchant ship? Any cargo you need shipped to Stratholme?"
 
-"You talk to him," Grede elbowed Jace.
+"You talk to him." Grede elbowed Jace.
 
 Lordaeron's depots had plenty of middlemen like this — either professional brokers or caravan hires looking for jobs. Jace had never dealt with them, but he'd known they existed back when he was in the capital.
 

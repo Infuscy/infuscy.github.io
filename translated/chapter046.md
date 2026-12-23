@@ -64,7 +64,7 @@ Centuries ago, after Sargeras' avatar was defeated, Medivh's mother — who by t
 
 Gul'dan had wanted to claim this relic along with the power of Sargeras' avatar, but was instead consumed by the demonic forces within and died a miserable death.
 
-The Eye of Dalaran was kept in Dalaran's vault, and the Book of Medivh was under the control of the king of Alterac, the Perenolde family. Because the Kingdom of Alterac had betrayed the Alliance during the Orc Wars, the king was imprisoned and the Alliance took over governance of the kingdom, so Gorefiend simply led black dragons and orcs in an assault on Alterac and seized the Book of Medivh.
+The Eye of Dalaran was kept in Dalaran's vault, and the Book of Medivh was under the control of Alterac's royal house, the Perenolde family. Because the Kingdom of Alterac had betrayed the Alliance during the Orc Wars, the king was imprisoned and the Alliance took over governance of the kingdom, so Gorefiend simply led black dragons and orcs in an assault on Alterac and seized the Book of Medivh.
 
 In the end, with the help of the Black Dragonflight, Gorefiend successfully took all three relics, returned to Draenor, and handed them over to Ner'zhul, who used them to open a portal — that was the "from one world to another."
 

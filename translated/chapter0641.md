@@ -60,7 +60,9 @@ Jace said quietly, "Thank you."
 
 "A 'thank you' is it?" Grede said, pointing at Vereesa. "You'd better pay Quel'Danil back in coin when the time comes, and don't you dare delay her promotion to whatever it is."
 
-"Ranger Lord," Vereesa said, still a little huffy but clearly having cooled down quite a bit. "Ranger Lord," Grede nodded.
+"Ranger Lord," Vereesa said, still a little huffy but clearly having cooled down quite a bit.
+
+"Ranger Lord," Grede nodded.
 
 "I will," Jace said.
 
@@ -70,7 +72,9 @@ Jace said, "Even if Gorjet was fine, I don't think we should ride gryphons there
 
 Vereesa said, "Jace is right. Even if he's much bigger than a regular gryphon, he'd still have his hands full with drakes, never mind the fact that the Dragonmaw orcs definitely have more than one drake."
 
-Grede thought it over for a moment, then waved a hand. "Fine, all that can be sorted out later. Let's drink first." Vereesa reminded him, "There's a critical mission right in front of us and you're still drinking?"
+Grede thought it over for a moment, then waved a hand. "Fine, all that can be sorted out later. Let's drink first."
+
+Vereesa reminded him, "There's a critical mission right in front of us and you're still drinking?"
 
 "How big do you think the Wetlands are?" Grede said. "Drink up today — once we're in those mountains around Grim Batol, you'll forget you ever drank in this life."
 

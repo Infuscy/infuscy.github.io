@@ -16,7 +16,7 @@ So he had to prepare as many shadow protection potions and various elixirs for e
 
 The only regret was that he'd already drunk the two Flasks of Distilled Wisdom from Ursula. He had one flask of "Ursoc's Strength" left in his hand. Draenor didn't have Black Lotus, so making more of those flasks was out of the question.
 
-But from the flasks Alleria had given Vereesa before, the draenei had apparently taught the Alliance Expedition some flask recipes too. Maybe there was a suitable substitute.
+But judging from the flasks Alleria had given Vereesa before, the draenei had apparently taught the Alliance Expedition some flask recipes too. Maybe there was a suitable substitute.
 
 "Welcome to my alchemy lab, Mr. Jace Sesso!"
 
@@ -28,7 +28,7 @@ In the stronghold's alchemy lab, a bald gnome with a handlebar mustache and unib
 
 "But wait — this is an alchemy lab, right?" Jace looked around at all the bottles and jars.
 
-"Ah, well." The gnome said. "I'm doing this for my cousin back in Gnomeregan. I'm no engineering expert, but I happened to get a slot in the expedition. Not everyone gets to go on an adventure to another world, so he asked me to test his new creations in an alien environment. But that's beside the point. How can I help you, honored sir? I forgot to introduce myself. I'm Gribby, the alchemist of Wildhammer Stronghold."
+"Ah, well," the gnome said. "I'm doing this for my cousin back in Gnomeregan. I'm no engineering expert, but I happened to get a slot in the expedition. Not everyone gets to go on an adventure to another world, so he asked me to test his new creations in an alien environment. But that's beside the point. How can I help you, honored sir? I forgot to introduce myself. I'm Gribby, the alchemist of Wildhammer Stronghold."
 
 "Jace Sesso." Jace nodded politely. "You should know about the plan to assault Dragonmaw Fortress with the black dragons, Mr. Gribby."
 
@@ -38,7 +38,7 @@ He patted the potion pouch strapped to his belt. "I need some potions for dealin
 
 The liquid inside was a very bright purple, with a hint of starlight. It clearly wasn't ordinary.
 
-"The shadow protection potions you asked for." The gnome said. "But the Draenor version. You have no idea how convenient it is to extract shadow motes in Draenor after the collapse! You can't imagine. Compared to here, Azeroth's connection to the Twisting Nether might as well be completely severed — even with the Dark Portal! Of course, political correctness in the stronghold means I can't freely celebrate Draenor's destruction. So I can only chat about it here with a warlock like you. Heh heh!"
+"The shadow protection potions you asked for," the gnome said. "But the Draenor version. You have no idea how convenient it is to extract shadow motes in Draenor after the collapse! You can't imagine. Compared to here, Azeroth's connection to the Twisting Nether might as well be completely severed — even with the Dark Portal! Of course, political correctness in the stronghold means I can't freely celebrate Draenor's destruction. So I can only chat about it here with a warlock like you. Heh heh!"
 
 "Er, I mean — a mage of your particular kind, Mr. Sesso!" He quickly corrected himself.
 
@@ -64,7 +64,7 @@ When he'd told the black dragon yesterday that he wasn't counting on getting bac
 
 "Hmm." Gribby nodded. "Tell you what — I'll put together a 'gift pack' for you. Things that are easy to preserve, plants and materials that can survive outside their native environment for a while. That way, when we get back to Azeroth, you can take the pack to your friend and call it a job well done."
 
-"Thanks a lot, Mr. Gribby." Jace said.
+"Thanks a lot, Mr. Gribby," Jace said.
 
 "Nothing to thank me for, Mr. Sesso." Gribby waved a hand. "You and Lady Vereesa Windrunner coming here gave everyone a huge morale boost. Knowing the other side hasn't forgotten us..."
 
@@ -74,7 +74,7 @@ When he'd told the black dragon yesterday that he wasn't counting on getting bac
 
 Jace nodded, trying not to think about the terrible fate awaiting Gnomeregan. But the gnome's bravado didn't last long either.
 
-He sighed, then mustered his courage again. "We're really not going back, are we? Give me some inside info, sir! The people in the stronghold haven't wanted to talk about it lately. Has General Turalyon and the other Sons of Lothar leaders already decided to fight here forever? I mean, we're already allying with black dragons. Bloody hell... uh, I'm not cursing our own side."
+He sighed, then mustered his courage again. "We're really not going back, are we? Give me some inside info, sir! The people in the stronghold haven't wanted to talk about it lately. Have General Turalyon and the other Sons of Lothar leaders already decided to fight here forever? I mean, we're already allying with black dragons. Bloody hell... uh, I'm not cursing our own side."
 
 "No," Jace said. "All the leaders are thinking about how to break through the demon blockade. I think once we make contact with Kirin'Var Village or the draenei leaders, things will become clearer. But for now, we have to survive the Burning Legion's threat first."
 

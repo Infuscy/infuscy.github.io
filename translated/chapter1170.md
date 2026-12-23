@@ -124,7 +124,7 @@ But Jace could also hear a thread of hard-to-make-out Orcish amid the souls' cri
 
 …I, Nagiva, am willing to offer my own soul for the return of the High King.
 
-Nagiva's skull was burned completely to ash, scattered by the currents of air churned up by the magic. The shadow of the forest clearing where the altar stood rotated and gathered together toward the center of the altar, into the ribcage of Ulthalesh's bones.
+Nagiva's skulls were burned completely to ash, scattered by the currents of air churned up by the magic. The shadow of the forest clearing where the altar stood rotated and gathered together toward the center of the altar, into the ribcage of Ulthalesh's bones.
 
 At this moment, Jace only felt his mana burning violently like kindled firewood. The purple-red flame and arcane light born of this burning mana vied to light the clearing, rising into the sky like evil claws, tearing open a fearsome wound in mid-air before the utterly astonished gazes of Vereesa, Grede, and Sola.
 

@@ -4,7 +4,7 @@ Jace sat at the table drinking tea for a while. Before long, Amy emerged from he
 
 She'd changed into her Kirin Tor robes — white with gold and purple trim. She took a few light steps, the boots barely making a sound on the wooden floor.
 
-The mage turned slightly, lifting the edge of her robe to reveal one blue sheepskin boot. "What do you think, Jace?"
+The mage turned slightly, lifting the edge of her robe to reveal one blue goatskin boot. "What do you think, Jace?"
 
 Jace felt like the boots had changed somehow on her feet. He'd been worried that the unknown Guardian Larniriel might have had a very different height from Amy and the boots wouldn't fit. But they seemed to have adapted themselves, snugly conforming to the mage's feet.
 
@@ -12,7 +12,7 @@ They even made her legs, which had been worryingly thin, look a bit healthier, a
 
 He gave her a final once-over. "They look great, Amy. Really suit you. I can already picture you channeling frost magic in them."
 
-"I'm sure they still looked better on Guardian Larniriel in the paintings." Amy muttered, a hint of disappointment in her voice.
+"I'm sure they still looked better on Guardian Larniriel in the paintings," Amy muttered, a hint of disappointment in her voice.
 
 "What? Paintings?" Jace rested his chin on his hand. "Have you been to the Wizard's Sanctum to see my portrait? It looks nothing like me. Larniriel was a former Guardian — the highest-ranked mage in Dalaran in her day. Imagine how hard the painter worked to beautify her."
 
@@ -40,11 +40,11 @@ The mage gave a mischievous smile and changed the subject. "Weren't you asking m
 
 "Too close?" Jace frowned. "I've barely even met her. I think the longest conversation I've ever had with her was something like, 'Hello, Lady Jaina Proudmoore, nice to meet you.'"
 
-"I'm sure there was at least one longer sentence than that," Amy shook her head. "But not many. Still, every noble and king in the Alliance knows she played a role in the Expedition's return. Look at the other co-conspirators: me; Lady Vereesa Windrunner, obviously; Lord Grede, your close friend; a mysterious green dragon lady who's close to you; and then Jaina, who almost no one has seen with her two demon friends. We can't really blame the prince for thinking that way."
+"I'm sure there was at least one longer sentence than that." Amy shook her head. "But not many. Still, every noble and king in the Alliance knows she played a role in the Expedition's return. Look at the other co-conspirators: me; Lady Vereesa Windrunner, obviously; Lord Grede, your close friend; a mysterious green dragon lady who's close to you; and then Jaina, whom almost no one has seen with her two demon friends. We can't really blame the prince for thinking that way."
 
 And indeed, as a de facto princess of a nation, Dalaran's rising star, and the future queen of Lordaeron — being associated with a dark wizard who'd made headlines, even superficially, was hardly a good thing.
 
-"Anyway." Amy continued. "Jaina naturally disagreed with the prejudice against you and argued her case. But Arthas thought she was just defending herself for finding the Draenor coordinates and opening the demon portal — which set her off completely. In the end... well, you saw what happened at the banquet."
+"Anyway," Amy continued. "Jaina naturally disagreed with the prejudice against you and argued her case. But Arthas thought she was just defending herself for finding the Draenor coordinates and opening the demon portal — which set her off completely. In the end... well, you saw what happened at the banquet."
 
 "I should probably formally apologize to her sometime," Jace thought for a moment. "But if I went to see her, it would only cause her more trouble, wouldn't it?"
 

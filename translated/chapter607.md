@@ -42,7 +42,7 @@ The whole thing happened in the blink of an eye. Jace quickly drew on his long-h
 
 But the felhound was already dead. He hadn't even felt its soul flee back to the Twisting Nether — it had been utterly consumed in the fel fire he'd unleashed.
 
-Morophil's expression was extremely grave, whether from witnessing the sudden annihilation of a weak demon's soul or something else entirely. She stared over and said, "Master, you've been too heavily influenced by that demon's blood."
+Morophil's expression was extremely grave, whether from witnessing the sudden annihilation of a weak demon's soul or something else entirely. She stared at him and said, "Master, you've been too heavily influenced by that demon's blood."
 
 "You don't like the way master looks now?" the imp asked with a grin.
 

@@ -54,7 +54,7 @@ Everyone present was thrown off-balance by this overwhelming force. Even Sabelli
 
 The poor warlocks at the front fared even worse — sent flying from beside Vorpil, slamming into walls or landing among the orcs' tents.
 
-Now only Vorpil himself, still channeling elemental energy, stood at the front. Sabellian and Morophil remained steady, but even Jace, further back, had to lift his cloak to shield himself. The Nature Protection Potion's effects had long been worn clean by the successive blasts.
+Now only Vorpil himself, still channeling elemental energy, stood at the front. Sabellian and Morophil remained steady, but even Jace, further back, had to lift his cloak to shield himself. The Nature Protection Potion's effects had long since been worn away by the successive blasts.
 
 Yet despite this, Vorpil wasn't bluffing. Murmur's form was rapidly disintegrating...
 

@@ -10,7 +10,7 @@ Jace sat at the table and pulled out the Demonic dictionary his little imp had t
 
 "May 2nd, nine o'clock in the evening."
 
-Jace glanced at his pocket watch and thought that the gnome mage Amy knew was pretty impressive — after repairing the watch, it had survived being tossed around all this time without breaking. After all, this thing had endured several direct hits from black dragon fire.
+Jace glanced at his pocket watch and thought that the gnome mage Amy knew was pretty impressive — since being repaired, the watch had survived being tossed around all this time without breaking. After all, this thing had endured several direct hits from black dragon fire.
 
 "Want to head out and eat?" Grede said. "Have a late dinner."
 
@@ -80,7 +80,7 @@ Then the proprietress brought over two skewers threaded on long sticks, both tra
 
 The bear meat chunks on the skewer weren't very abundant compared to the other ingredients, and they were tough and dense, like overcooked beef. Despite appearing well-grilled, they still carried a heavy, bloody flavor.
 
-But under the combined effect of that gaminess, the honey, and a slightly sour-salty dwarven specialty meat sauce, the fruit and vegetables on the skewer had been smoked to extraordinary deliciousness — they even cut through the greasiness of that big rack of ribs from earlier.
+But under the combined effect of that gaminess, the honey, and a slightly sour-salty dwarven specialty meat sauce, the fruit and vegetables on the skewer had been smoked to extraordinary deliciousness — they even cut through the greasiness of that big boar steak from earlier.
 
 Finishing the giant skewer, Jace was already stuffed but still wanted something more — maybe a soup… he wondered what kind of delicious soups and porridges the dwarves of Loch Modan had.
 

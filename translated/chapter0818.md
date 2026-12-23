@@ -10,7 +10,7 @@ Although these dragonkin didn't know how to hide themselves and were easy for ei
 
 But their search formation was extremely tight. Even if you dodged one group, another was waiting further out.
 
-Several times, when they tried to head north, they were blocked by the dragonkin coming back and forth and forced to turn back. In addition to patrols led by powerful dragonkin captains, there were also clearly more keen-eyed dragonkin scouts guarding key positions, so even though they could detect the group's trail, it was hard to slip past them.
+Several times, when they tried to head north, they were blocked by the dragonkin coming back and forth and forced to turn back. In addition to patrols led by powerful dragonkin captains, there were also clearly more keen-eyed dragonkin scouts guarding key positions, so even though the group could spot them, it was hard to slip past.
 
 And Jace had the distinct feeling that the dragonkin net was slowly squeezing the space they had to maneuver in.
 
@@ -30,7 +30,7 @@ Thinking that Jaina was only thirteen or fourteen right now, Jace felt an indesc
 
 "Look at the shore over there, Grede," Vereesa said, pointing at the coast where Theramore would stand. "Those shadows—can you see them? Those are dragonkin patrols. Never mind the dangers in the water. Even if we made it to shore, they'd still be waiting to block us."
 
-Jace glanced warily toward Vereesa, but he couldn't see a thing. Grede stared hard at the distance for a while and then shook his head. Both of them quickly gave up trying to match a ranger's eyesight.
+Jace glanced warily where Vereesa was pointing, but he couldn't see a thing. Grede stared hard at the distance for a while and then shook his head. Both of them quickly gave up trying to match a ranger's eyesight.
 
 "Dragonkin everywhere. I say we just find a weak point in their line and smash through. What do you two think?" Grede said.
 

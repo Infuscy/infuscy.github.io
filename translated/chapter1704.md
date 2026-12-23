@@ -10,7 +10,7 @@ Sola sat motionless beside Needleflame, who was curled up like a little snake. I
 
 "Aren't you tired?" Jace asked.
 
-"I've been sleeping the whole way here, Jace." Sola replied. "You should get some rest. Vereesa is tired too. Morophil didn't come with us, so I can keep watch tonight."
+"I've been sleeping the whole way here, Jace," Sola replied. "You should get some rest. Vereesa is tired too. Morophil didn't come with us, so I can keep watch tonight."
 
 "Alright," Jace said. But he could feel the green dragon's melancholy.
 
@@ -62,7 +62,7 @@ He told her. "I used a trick to destroy the Demon Soul. The power of four Dragon
 
 "And then you," Sola said.
 
-"Yes." Jace said. "Facing Deathwing, every second felt like it could be my last. So I seized the moment and told her. Who knew back then if something like the Shadowlands even existed?"
+"Yes," Jace said. "Facing Deathwing, every second felt like it could be my last. So I seized the moment and told her. Who knew back then if something like the Shadowlands even existed?"
 
 Sola just watched him, listening to him describe that scene. Hard to tell what she was thinking.
 

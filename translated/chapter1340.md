@@ -26,7 +26,7 @@ The paladin's tone wasn't asking about the results of the visit — it sounded m
 
 "They're not willing to sacrifice," Jace said. "But they did propose a trade. The spirit leader — an exarch who died many years ago — wants me to clean out the Shadow Council and the traitorous draenei priests in Auchindoun in exchange for their help."
 
-"But that means our attack will be detected by the demons." Turalyon said. "There are Burning Legion demon underlings in Auchindoun. They might report our movements to Magtheridon through some ritual. I'm worried Kil'jaeden might figure out our intentions."
+"But that means our attack will be detected by the demons," Turalyon said. "There are Burning Legion demon underlings in Auchindoun. They might report our movements to Magtheridon through some ritual. I'm worried Kil'jaeden might figure out our intentions."
 
 "So I still want to follow the original plan," Jace said. "Infiltrate the Shadow Council cult."
 
@@ -46,7 +46,7 @@ Besides, Sola had the strongest crowd control ability among all of them — slee
 
 "Khadgar said the same thing." Turalyon smiled. "Going to talk to the ethereals next about transmitting messages to Azeroth?"
 
-"I want to check Prince Sabellian's thoughts first." Jace asked. "Is he still in the stronghold?"
+"I want to check Prince Sabellian's thoughts first," Jace asked. "Is he still in the stronghold?"
 
 Turalyon pointed to a slope next to the stronghold. "In the cave up there."
 
@@ -68,7 +68,7 @@ Sabellian sat lounging on a dark stone throne carved with dragon claws at the ba
 
 "Showing off stamina," Jace said. "Making the pursuer give up."
 
-"Something like that. I'm not one of Ysera's children, so I can't know what those beasts are thinking." Sabellian said. "But at least you can hold a conversation, so I'm curious what's going on. What prophecy did that so-called prophet give you that made you rush out of Wildhammer Stronghold so urgently?"
+"Something like that. I'm not one of Ysera's children, so I can't know what those beasts are thinking," Sabellian said. "But at least you can hold a conversation, so I'm curious what's going on. What prophecy did that so-called prophet give you that made you rush out of Wildhammer Stronghold so urgently?"
 
 "We went to Auchindoun," Jace said. "Talked to the souls there."
 
@@ -124,7 +124,7 @@ Jace shot a pleading look at the massive whelp beside him, but it just drooped i
 
 "Yes," Jace admitted reluctantly.
 
-"I can turn into an orc." Needleflame said, and promptly transformed into a somewhat short female orc with teeth growing every which way, looking none too bright.
+"I can turn into an orc," Needleflame said, and promptly transformed into a somewhat short female orc with teeth growing every which way, looking none too bright.
 
 The two quick shifts seemed to drain her mana completely. She panted pitifully for a couple of breaths, then said in Orcish, "You promised me, Jace Sesso. You said so that day."
 

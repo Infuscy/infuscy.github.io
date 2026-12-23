@@ -6,13 +6,13 @@ His black hair was plastered to his clothes and face by melted snow. He didn't l
 
 "Is he dead?" Jace asked.
 
-"Not yet." Sola said. "There's still life flowing through him. And it's not weak."
+"Not yet," Sola said. "There's still life flowing through him. And it's not weak."
 
 "How is that possible?" Jace looked around at the pine forest. "Back in the day, walking through Tirisfal Glades at night in winter felt like I was losing half my life. This is the Alterac Mountains. It's not uncommon for whole caravans to freeze to death out here, let alone one—"
 
 "One orc," Needleflame finished. "I thought you knew these guys well enough by now, Jace Sesso. Don't underestimate how tough these bastards can be. What do we do? Leave him here? Or put him out of his misery?"
 
-"The Frostwolf clan in these mountains isn't like other orcs." Jace said. "More importantly, they've helped me before. If it weren't for their chieftain Drek'Thar, I might never have made it to Draenor. Even if we don't take him back to their camp, we should at least see if we can wake him up. Looks like he passed out from the cold."
+"The Frostwolf clan in these mountains isn't like other orcs," Jace said. "More importantly, they've helped me before. If it weren't for their chieftain Drek'Thar, I might never have made it to Draenor. Even if we don't take him back to their camp, we should at least see if we can wake him up. Looks like he passed out from the cold."
 
 "Drek'Thar... argh!" The orc coughed twice, muttering in Orcish. "Where... Drek'Thar... I must... I can't die here."
 
@@ -32,7 +32,7 @@ Or maybe this was a messenger sent by the Warsong clan to contact the Frostwolve
 
 "He might be waking up. Should I turn into an orc and ask him?" Sola asked.
 
-"The Frostwolves know me. It's fine, Sola. I'll just ask him directly." Jace said.
+"The Frostwolves know me. It's fine, Sola. I'll just ask him directly," Jace said.
 
 The green dragon was about to use nature magic to heal him, but Jace patted her wrist. "Don't waste your mana. I've got healing potions."
 
@@ -66,7 +66,7 @@ Jace hadn't recognized him at all. Last time they'd met, the kid had only been e
 
 He hadn't heard any news recently about the Durnholde arena star going missing. But then again, if that kind of cash cow suddenly vanished, Jace figured he'd keep it quiet too if he ran that castle.
 
-"You ask too many questions, orc." Jace said. "We're from Dalaran. We came here looking for rare herbs in the Alterac Mountains. We have absolutely no interest in whether you escaped an Alliance internment camp or a cage in Durnholde. As for saving you, we're just following Archmage Antonidas's policy of treating orcs as an 'intelligent race.' Also, I wanted to ask you—"
+"You ask too many questions, orc," Jace said. "We're from Dalaran. We came here looking for rare herbs in the Alterac Mountains. We have absolutely no interest in whether you escaped an Alliance internment camp or a cage in Durnholde. As for saving you, we're just following Archmage Antonidas's policy of treating orcs as an 'intelligent race.' Also, I wanted to ask you—"
 
 "Did you notice any earthroot around here before you passed out?" Sola added in Common. Jace nodded.
 
@@ -90,11 +90,11 @@ The orc narrowed his eyes, squinted at where Jace was pointing, and nodded.
 
 Jace could feel the suspicion radiating off him. He didn't believe Jace's group had come all the way to Alterac just to gather herbs, and he didn't think the reason they saved him was that simple either. But that valley Jace had pointed to might be his only chance to stay alive — he wasn't about to doubt that.
 
-"Oh, and one more thing." Jace said. "If you get lost again, try asking the mountains for help."
+"Oh, and one more thing," Jace said. "If you get lost again, try asking the mountains for help."
 
 "Ask the mountains for help?" The orc's eyes widened slightly as he glanced at the distant Alterac peaks.
 
-"Yes. Ask the mountains for help." Jace repeated in Orcish. "You can go now. Good luck."
+"Yes. Ask the mountains for help," Jace repeated in Orcish. "You can go now. Good luck."
 
 The orc nodded once, then backed away step by step until he reached the forest. Only then did he spin around and bolt into the trees.
 

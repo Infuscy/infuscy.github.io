@@ -78,9 +78,9 @@ But the battle mage didn't seem interested in the demon issue at all. Instead he
 
 "What did Sargeras' scepter look like?" Another mage chimed in. "I heard it was like an emerald green jade scepter, but the green was pure fel energy. They say the Eye of Sargeras was set in its tip."
 
-"It looked like... a withered branch surrounded by demon claws." Jace said. "There was indeed a gem on it — an incredibly powerful demonic gem. I destroyed the gem, and the whole scepter shattered with it."
+"It looked like... a withered branch surrounded by demon claws," Jace said. "There was indeed a gem on it — an incredibly powerful demonic gem. I destroyed the gem, and the whole scepter shattered with it."
 
-"So it's true." The mage before him said, stunned.
+"So it's true," the mage before him said, stunned.
 
 "Archbishop Alonsus Faol said it himself in the Cathedral of Light. How could it be false?"
 
@@ -100,7 +100,7 @@ Soon, the word "Jace Sesso has returned to Nethergarde Keep" spread up to the wa
 
 "So they should build another one in the Valley of Heroes!" the imp shouted.
 
-"Let Varian save his money for the siege on Blackrock Spire." Jace said.
+"Let Varian save his money for the siege on Blackrock Spire," Jace said.
 
 "Why aren't you saying anything, Morophil?"
 

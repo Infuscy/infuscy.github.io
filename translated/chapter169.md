@@ -52,7 +52,7 @@ And even if he dared go, it wouldn't do him any good — after all, Jace was mak
 
 While Kel'Thuzad delivered his speech up on the podium, Jace quickly fabricated a new adventure story about how he'd come across the letter, jotting down the key points in the margins and blank spaces on the sides and back of the speech he'd already written. By now the whole page was covered tight.
 
-Dushan couldn't help but ask, "He's only giving his opening remarks. What's there to write down so much?"
+Dushan couldn't help but ask, "He's only giving his opening remarks. What is there that needs so much writing down?"
 
 "That's Kel'Thuzad, Master Dushan," Jace whispered. "Every word he says I need to carefully write down. A celebrity — his words always have something unique about them."
 

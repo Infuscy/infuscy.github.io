@@ -82,7 +82,7 @@ Jace pulled out a map of the valley from before Karazhan's destruction and compa
 
 "Nothing to be scared of, though," he said, hefting his staff. "If they were really something, they wouldn't be skulking around and dodging the Wizard's Sanctum's mages. If these things really are undead like the legends say, we might be able to extract even stronger Essence of Undeath…"
 
-"Honestly, I'm kind of looking forward to running into these undead monsters too," Grede said, hefting his stone axe. "That counts as doing our part for the defense of the Kingdom of Stormwind, right?"
+"Honestly, I'm kind of looking forward to running into these undead monsters too," Grede said, hefting his war hammer. "That counts as doing our part for the defense of the Kingdom of Stormwind, right?"
 
 "And master — could we find the treasure these people were keeping?!" Sazeno said excitedly. "We should summon a felhound here to help us scout around and track down any arcane treasures!"
 

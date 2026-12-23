@@ -40,7 +40,7 @@ He thought, I literally drank a vial of Sunwell water. It can't possibly fail at
 
 "We'll see how it is tomorrow. We leave in the morning. Meet up at the Azure Encounter, and have your luggage packed ahead of time. Oh right, Grede — don't you still have that tavern job?"
 
-"The dwarf running it couldn't keep it together anymore," Grede said. "Last night got too chaotic. He's worried something else'll blow up, so he paid out wages and's heading home early."
+"The dwarf running it couldn't keep it together anymore," Grede said. "Last night got too chaotic. He's worried something else'll blow up, so he paid out wages and he's heading home early."
 
 "He paid you in full, didn't he?"
 

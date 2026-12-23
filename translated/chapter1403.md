@@ -30,11 +30,11 @@ Khadgar stared at Jace for a moment, then snorted with a laugh. "Are you telling
 
 "Don't tell me Prophet Velen sensed that too," Jace said.
 
-"No. None of us had any idea — including the Prophet." Khadgar said. "It was the black dragon who told us."
+"No. None of us had any idea — including the Prophet," Khadgar said. "It was the black dragon who told us."
 
 "Sabellian went to you?" Jace asked.
 
-"He didn't show up at Auchindoun." Khadgar said. "Gorlorio told us. You should know black dragons have some crude form of communication through their blood."
+"He didn't show up at Auchindoun," Khadgar said. "Gorlorio told us. You should know black dragons have some crude form of communication through their blood."
 
 "True," Jace said.
 
@@ -78,7 +78,7 @@ Jace said doubtfully, "Master Malin said you led the summoning ritual."
 
 "Yes," Jace said.
 
-"I did take part in the summoning, but I can hardly claim to have led it." The archmage grabbed Jace's shoulder. "It was Lady Ursula Deline! I didn't have the power to lead that ritual. Neither could the other Dagger Society warlocks. Only she could! Only that ring — the one with your name engraved on it!"
+"I did take part in the summoning, but I can hardly claim to have led it." The archmage grabbed Jace's shoulder. "It was Lady Ursula Deline! I didn't have the power to lead that ritual. Neither did the other Dagger Society warlocks. Only she could! Only that ring — the one with your name engraved on it!"
 
 So it really was Ursula. None of it had been an illusion.
 
@@ -96,7 +96,7 @@ Khadgar said excitedly, "We tried so many things — so many casters, so many co
 
 "Yes." Jace nodded. "Before I heard the summoning call, I thought I was dead for sure."
 
-"You should donate that ring to Dalaran's vault." Khadgar teased. "They can write the whole story on the display plaque, with my name in it too."
+"You should donate that ring to Dalaran's vault," Khadgar teased. "They can write the whole story on the display plaque, with my name in it too."
 
 "No," Jace said immediately. "Where's my ring?"
 

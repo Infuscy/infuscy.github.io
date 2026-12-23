@@ -36,7 +36,7 @@ Sola looked at Vereesa. "A giant tusked boar?"
 
 "It really is closer to the mammoths of Northrend, Ranger Lord," the First Sergeant said. "Just not as much fur, a bit smaller, and they run frighteningly fast. We owe a lot to those beasts for building Allerian Stronghold in the forest. We call them elekk elephants — or, more simply, thunder elephants."
 
-Jace nodded involuntarily. He hadn't expected to solve a question he'd been curious about for a long time right here — why this beast was translated as "thunder elephant." He'd actually thought they had something to do with lightning, or that their roar was like thunder or something. Turned out it was just a phonetic transcription.
+Jace nodded involuntarily. He hadn't expected to solve a question he'd been curious about for a long time right here — why this beast was nicknamed "thunder elephant." He'd actually thought they had something to do with lightning, or that their roar was like thunder or something. Turned out the name simply echoed the sound of "elekk."
 
 "Allerian Stronghold..." Vereesa murmured the name softly. "Which direction exactly is it, First Sergeant?"
 
@@ -44,7 +44,7 @@ Jace nodded involuntarily. He hadn't expected to solve a question he'd been curi
 
 "Sounds simple," Grede said, hands on his hips.
 
-"I don't know why, but every time you say something like that I feel like we're about to have bad luck, Grede," Sola said, sounding slightly complaining.
+"I don't know why, but every time you say something like that I feel like we're about to have bad luck, Grede," Sola said, sounding slightly reproachful.
 
 "You've finally noticed." Vereesa tossed aside a broken bone she'd just picked up to examine. "Every time this guy starts feeling supremely confident, it means trouble's coming and we have to be on high alert. When you see him scared witless by something, that's when we can pitch camp and have a good sleep."
 
@@ -96,7 +96,7 @@ By now, the members of the party, including the two Alliance soldiers, had all g
 
 Watching the direction the black dragons had flown off toward, Jace even felt that if the black dragons were already at odds with the Shadow Council and the Burning Legion at this point... perhaps they could be courted as allies against the demons.
 
-Deathwing had left behind a massive black dragon population in Outland. Probably because they were far from the Old Gods of Azeroth, or perhaps because they faced attacks from the demons, the hunting of the many gronn and ogres of the Blade's Edge Mountains, and their living environment was precarious — their attitude toward the Alliance and the Horde was far less extreme than their brethren on Azeroth.
+Deathwing had left behind a massive black dragon population in Outland. Probably because they were far from the Old Gods of Azeroth, or perhaps because demons attacked them, the many gronn and ogres of the Blade's Edge Mountains hunted them, and they lived precariously — their attitude toward the Alliance and the Horde was far less extreme than their brethren on Azeroth.
 
 Even if he got portal coordinates for other locations in Outland from the expeditionary mages, Jace might still need to return deep into Auchindoun to get in touch with Kallrez and have him open a rift to go back and hand over the portal coordinates. At that time, he might need the help of these black dragons.
 

@@ -106,7 +106,7 @@ On a hillside, demon corpses lay strewn everywhere. A group of orcs stood in sil
 
 A long-haired orc carrying a bloody axe steadied himself, walked a few steps down the slope, then looked back at the younger one standing higher up. "The true battle has come."
 
-"I know." The young orc replied.
+"I know," the young orc replied.
 
 "Don't think. Don't even think!"
 
@@ -114,7 +114,7 @@ Atop the Violet Citadel, the archmages could barely keep their footing in the ma
 
 He poured every ounce of his will into tearing at those threads. Even with the ley line nexus at his back, even with Atiesh in his hands, he felt like a man trying to hold back the tide with his bare hands.
 
-"This is impossible." Khadgar whispered. "This can't..."
+"This is impossible," Khadgar whispered. "This can't..."
 
 "If you'd spent ten thousand years traveling the Twisting Nether like I have, you'd understand one thing, mortal. Nothing... is impossible."
 

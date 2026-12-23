@@ -70,7 +70,7 @@ Watching the two of them staring at him with serious expressions, the joking loo
 
 "I'd like to take a look," Sola said.
 
-"Ah, Lady Sola needs some — come this way." Tordman said.
+"Ah, Lady Sola needs some — come this way," Tordman said.
 
 After entering the room where orc clothing and armor were stored, Sola carefully examined the garments piece by piece. Tordman leaned over to Jace and said, "Master Sesso, if the Tower of Ilgalar is going to be renovated, I'm worried the gnolls will seize the chance to make a comeback. I've already sent a few capable lads over to patrol and protect the Stonemasons' fellows, but I still want to know when the renovation can be completed. These past few days since you left, I've been on edge the whole time."
 

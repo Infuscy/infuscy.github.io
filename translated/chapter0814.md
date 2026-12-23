@@ -72,7 +72,7 @@ Jace couldn't help but think.
 
 "How are you? Are you hurt?" Vereesa asked anxiously.
 
-"I'm fine. Those birds... were they you calling them to find my trail?"
+"I'm fine. Those birds... was that you calling them to find my trail?"
 
 "Yes."
 

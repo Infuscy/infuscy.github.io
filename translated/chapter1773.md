@@ -6,21 +6,21 @@
 
 "What's he doing out there?" Jace asked.
 
-"Hunting disguised Nathrezim." Khadgar said. "Before the Karazhan incident was exposed and the Kirin Tor put me under house arrest, Vargoth had already been secretly deploying people around the Kingdom of Lordaeron and Dalaran to counter Nathrezim illusions and mind magic."
+"Hunting disguised Nathrezim," Khadgar said. "Before the Karazhan incident was exposed and the Kirin Tor put me under house arrest, Vargoth had already been secretly deploying people around the Kingdom of Lordaeron and Dalaran to counter Nathrezim illusions and mind magic."
 
-"None of that concerns us now." Vereesa said quietly. "Whether he's a demon or not, we should focus on the current operation."
+"None of that concerns us now," Vereesa said quietly. "Whether he's a demon or not, we should focus on the current operation."
 
-"Well said, Ranger Lord." The archmage's mirror image said.
+"Well said, Ranger Lord," the archmage's mirror image said.
 
 "So do the other four all live inside the Violet Citadel?" Grede asked.
 
-"Archmage Antonidas, without a doubt." Khadgar said. "Aside from going to the academy to teach, he spends most of his time in the castle. And when we make our move, he'll definitely be there — after all, he needs to ascend to the castle heights to perform the ritual. So we don't need to worry about him suddenly interfering."
+"Archmage Antonidas, without a doubt," Khadgar said. "Aside from going to the academy to teach, he spends most of his time in the castle. And when we make our move, he'll definitely be there — after all, he needs to ascend to the castle heights to perform the ritual. So we don't need to worry about him suddenly interfering."
 
 "As for the other three: Modera, Drenden, Kael'thas... Kael'thas doesn't like that castle. He'll be at the academy or the Quel'Thalas embassy, so we don't have to worry about him either. That leaves Masters Modera and Drenden as the ones stationed and living in the castle. Modera generally likes to pace the castle halls and corridors while pondering Arcane magic and incantations — she's always believed that only by walking can she clear her mind."
 
 "And the other one, Master Drenden?" Vereesa asked.
 
-"You've hit the nail on the head, Ranger Lord." Khadgar said. "The key to the suite — no, the luxury cell — where I'm being held is in his hands."
+"You've hit the nail on the head, Ranger Lord," Khadgar said. "The key to the suite — no, the luxury cell — where I'm being held is in his hands."
 
 "Didn't you say the Violet Citadel's barrier defenses would be lowered during Antonidas's magical ritual?" Jace asked. "Now there's suddenly a key involved? And it's in the hands of one of the Six?"
 
@@ -32,47 +32,47 @@ Khadgar shot him a sidelong glance. "A Life Ward, crafted by Quel'Thalas's High 
 
 "Master Freywinn?" Vereesa said. "He's Prince Kael'thas Sunstrider's senior advisor. Is he in Dalaran too?"
 
-"The decision to confine me was jointly issued by the Council of Six, and all of them are equally committed to enforcing it. See how valuable I am, everyone." Khadgar said with a helpless look. "This Life Ward monitors the life force in my body. If it drops below a certain threshold, it directly warns Antonidas or Vargoth."
+"The decision to confine me was jointly issued by the Council of Six, and all of them are equally committed to enforcing it. See how valuable I am, everyone," Khadgar said with a helpless look. "This Life Ward monitors the life force in my body. If it drops below a certain threshold, it directly warns Antonidas or Vargoth."
 
-"Sounds like it's for yer own good." Grede said.
+"Sounds like it's for yer own good," Grede said.
 
-"But that also means the moment Khadgar leaves the cell, it triggers an alarm." Jace said.
+"But that also means the moment Khadgar leaves the cell, it triggers an alarm," Jace said.
 
-"Exactly." Khadgar said. "They're the most senior mages in the entire human world. How could they not anticipate that I'd think of using a mirror image to replace my real body in jail? So they came up with this scheme that looks like it's ensuring my health, but is actually a precaution against me pulling a switcheroo."
+"Exactly," Khadgar said. "They're the most senior mages in the entire human world. How could they not anticipate that I'd think of using a mirror image to replace my real body in jail? So they came up with this scheme that looks like it's ensuring my health, but is actually a precaution against me pulling a switcheroo."
 
-"But I have a countermeasure for that too. It depends on Sola." Khadgar said.
+"But I have a countermeasure for that too. It depends on Sola," Khadgar said.
 
-"Inject life force into your magical mirror image." Sola said.
+"Inject life force into your magical mirror image," Sola said.
 
-"Yes. Communicating with a green dragon lady who specializes in channeling natural and life energy certainly saves effort." Khadgar said. "The life force of a normal living person is enough to fool that ward. I've already tested it."
+"Yes. Communicating with a green dragon lady who specializes in channeling natural and life energy certainly saves effort," Khadgar said. "The life force of a normal living person is enough to fool that ward. I've already tested it."
 
 "How did you test it?" Jace asked.
 
-"You don't need to worry about that." Khadgar said. "This has absolutely nothing to do with our operation plan anymore."
+"You don't need to worry about that," Khadgar said. "This has absolutely nothing to do with our operation plan anymore."
 
 "But your Arcane mirror image doesn't have the ability to retain life force. Even if I inject life energy into it, it's still just a false life mass." Sola studied the archmage's mirror image. "It'll probably start deteriorating within two or three weeks... a month at most, and then completely dissipate."
 
-"One month, Lady Sola." Khadgar said quietly. "If one month isn't enough time for us to catch that Nathrezim, then perhaps we never had the ability to save the world this time around. Fate is no longer on our side."
+"One month, Lady Sola," Khadgar said quietly. "If one month isn't enough time for us to catch that Nathrezim, then perhaps we never had the ability to save the world this time around. Fate is no longer on our side."
 
-"Alright." Jace said. "So... at the same time you leave the cell, we send this mirror image of yours — infused with life force — back inside. That way the room maintains a balance of 'one mortal's life volume,' and the alarm won't trigger."
+"Alright," Jace said. "So... at the same time you leave the cell, we send this mirror image of yours — infused with life force — back inside. That way the room maintains a balance of 'one mortal's life volume,' and the alarm won't trigger."
 
-"It's not that simple." Khadgar said. "That cell's threshold also won't allow living things to pass through. Strictly speaking, it's not that it won't allow them — it's that when a living thing passes through... it immediately triggers the alarm. Even though its power will be weakened during Antonidas's ritual, likewise, it won't be fully lowered. Just the sensitivity will decrease."
+"It's not that simple," Khadgar said. "That cell's threshold also won't allow living things to pass through. Strictly speaking, it's not that it won't allow them — it's that when a living thing passes through... it immediately triggers the alarm. Even though its power will be weakened during Antonidas's ritual, likewise, it won't be fully lowered. Just the sensitivity will decrease."
 
 "Can ye speak in plain Common?" Grede said. "I'm about ready to not follow a word of this."
 
-"Half-dead." Jace said. "He means only something half-dead can pass through safely."
+"Half-dead," Jace said. "He means only something half-dead can pass through safely."
 
-"At the same time, the room must maintain what you called, Jace, the balance of 'one mortal's life volume.'" Khadgar added. "Which means my mirror image can't be alive when it enters the cell door. Only after it's inside can we start injecting life force."
+"At the same time, the room must maintain what you called, Jace, the balance of 'one mortal's life volume,'" Khadgar added. "Which means my mirror image can't be alive when it enters the cell door. Only after it's inside can we start injecting life force."
 
 "So if the Kirin Tor decides to adjust the barrier's targeting at that point..." Sola said.
 
-"Yes, you'll have to fly back to the Violet Citadel at top speed." Khadgar said. "The problem now is how to notify you from several dozen miles away. Jace's imp is still in Stormwind — it has to stay there to guard against any new developments in Stormwind..."
+"Yes, you'll have to fly back to the Violet Citadel at top speed," Khadgar said. "The problem now is how to notify you from several dozen miles away. Jace's imp is still in Stormwind — it has to stay there to guard against any new developments in Stormwind..."
 
-"Dalaran is full of greenery." Vereesa said. "They're all Sola's eyes and spies."
+"Dalaran is full of greenery," Vereesa said. "They're all Sola's eyes and spies."
 
-"Yes. When the time comes, you talk to the trees near the Violet Citadel... have them tell me through the outer forest that I should return." Sola said.
+"Yes. When the time comes, you talk to the trees near the Violet Citadel... have them tell me through the outer forest that I should return," Sola said.
 
-"I don't know if that'll work, but if you think it will, then that's what we'll do." Khadgar said. "The mirror image's life replenishment is sorted. Next up is controlling my life force."
+"I don't know if that'll work, but if you think it will, then that's what we'll do," Khadgar said. "The mirror image's life replenishment is sorted. Next up is controlling my life force."
 
 "Why... is this so blasted complicated?" Grede furrowed his brow.
 
@@ -84,4 +84,4 @@ Khadgar shot him a sidelong glance. "A Life Ward, crafted by Quel'Thalas's High 
 
 "Precision decrease. You mean precision-cut off a certain number of arms and legs, mage?" Needleflame asked.
 
-"He's talking about me, Needleflame." Jace said flatly. "You want me to use Drain Life to control your life force. Isn't that right, Khadgar?"
+"He's talking about me, Needleflame," Jace said flatly. "You want me to use Drain Life to control your life force. Isn't that right, Khadgar?"

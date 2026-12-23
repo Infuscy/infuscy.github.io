@@ -50,7 +50,7 @@ Hearing the words "black dragon princess," Needleflame, who'd been snoring, sudd
 
 "That's right." Mosa hung her head. "But the way you've been talking, it always felt like a joke. What I mean is, if you're planning to go deep into the marsh to find the black dragon's lair, could I come too?"
 
-"Last time in Winterspring, you saved me from those Highborne ghosts, but I couldn't follow you to Frostwhisper Gorge to fight those demons and Dark Riders. I've always felt bad about that. This time, facing the Broodmother Onyxia, I have to stand by your side, no matter what. And don't think I'll hold you back. I can at least protect myself and do everything I can to help you fight those black dragons and the lair's guardians."
+"Last time in Winterspring, you saved me from those Highborne ghosts, but I couldn't follow you to Darkwhisper Gorge to fight those demons and Dark Riders. I've always felt bad about that. This time, facing the Broodmother Onyxia, I have to stand by your side, no matter what. And don't think I'll hold you back. I can at least protect myself and do everything I can to help you fight those black dragons and the lair's guardians."
 
 "Holding us back, Mosa?" Vereesa said. "That time in the depths of Eldre'Thalas against the demon Dasmora, if it weren't for you, we'd all have been killed by her magic. Even Morophil the demon was almost helpless."
 

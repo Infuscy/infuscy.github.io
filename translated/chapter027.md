@@ -6,7 +6,7 @@ Three or four gnoll tribes, countless naga lurking in the lakes, the Black Drago
 
 Then again, Redridge probably wouldn't get that bad for many years yet. At this point in time, the Horde had just been defeated and was holed up in Blackrock Mountain, having seized part of the Dark Iron dwarves' surface city — Blackrock Spire. Right now they should be in the middle of a war with the Dark Iron dwarves for control of Blackrock Mountain.
 
-Soon the Blackrock orcs would gain the upper hand — not because they were more numerous or stronger, but precisely because the Dark Iron dwarves, backed by their underground metropolis of Shadowforge City, would launch furious sustained assaults against the surface invaders, driving the Horde to the brink of annihilation in just a few years and on the verge of total victory.
+Soon the Blackrock orcs would lose the upper hand — not because their enemies were more numerous or stronger, but precisely because the Dark Iron dwarves, backed by their underground metropolis of Shadowforge City, would launch furious sustained assaults against the surface invaders, driving the Horde to the brink of annihilation in just a few years bringing the dwarves to the verge of total victory.
 
 And then a group of uninvited guests would arrive. The Black Dragonflight, led by Nefarian — eldest son of the Dragon Aspect Deathwing — would descend on Blackrock Mountain, strike a deal with the orcs, and swiftly drive the dwarves back underground, seizing full control of Blackrock Mountain's surface and turning it into an orcish stronghold.
 
@@ -42,7 +42,7 @@ Since Malin had caught it, Jace couldn't very well deny it. "Yes..."
 
 "Nothing much to show for it," Jace said.
 
-"For Grave Moss to grow, an ordinary grave won't cut it." Malin said. "A knowledgeable herbalist wouldn't go poking into just any cemetery — it would have to be a tomb heavily saturated with necrotic energy... So my guess is that the big cemetery in the south, the one touched by that dark-magic explosion, might have some. But whatever you do, don't try going there. Infecting yourself with corpse poison is no small matter."
+"For Grave Moss to grow, an ordinary grave won't cut it," Malin said. "A knowledgeable herbalist wouldn't go poking into just any cemetery — it would have to be a tomb heavily saturated with necrotic energy... So my guess is that the big cemetery in the south, the one touched by that dark-magic explosion, might have some. But whatever you do, don't try going there. Infecting yourself with corpse poison is no small matter."
 
 "I understand. Thank you for the warning." Jace nodded and started wiping down the lower, grimier shelves.
 
@@ -84,7 +84,7 @@ Malin smiled as he finished. "Oh, would you like me to put you in touch with the
 
 Jace quickly said, "If it's not too much trouble, I'd very much appreciate it."
 
-"Don't hold your breath waiting for results." Malin said. "I don't see him often, and I certainly won't write him a letter — that would look as if I were begging him to let you into his class."
+"Don't hold your breath waiting for results," Malin said. "I don't see him often, and I certainly won't write him a letter — that would look as if I were begging him to let you into his class."
 
 Jace nodded. He hadn't expected finding a chance to learn Orcish to be this simple, or for Malin to be so willing to help. If he could start learning soon, then his progress in studying warlock magic would speed up by a lot — and then he'd be able to crush those back-alley amateurs in the basement of the Slaughtered Lamb.
 

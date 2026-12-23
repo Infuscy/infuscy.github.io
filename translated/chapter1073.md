@@ -70,7 +70,7 @@ Jace looked up and observed the temple's corridor walls for a while, confirmed t
 
 "Grim Batol, Grede, Grim…" The dwarf muttered to himself for a moment, then blinked. "What?"
 
-"The Khardros Anvil." Jace said. "Right now, the Khardros Anvil — burned by Deathwing — is the most likely place to forge the Sulfuron Hammer, besides the Dark Iron anvils of Shadowforge City. But so far that's just a guess, Grede. Until we can get the Thorium Brotherhood members to see what that anvil looks like today, nothing's for certain."
+"The Khardros Anvil," Jace said. "Right now, the Khardros Anvil — burned by Deathwing — is the most likely place to forge the Sulfuron Hammer, besides the Dark Iron anvils of Shadowforge City. But so far that's just a guess, Grede. Until we can get the Thorium Brotherhood members to see what that anvil looks like today, nothing's for certain."
 
 "You're serious?" Grede said. "You told the Thorium Brotherhood? So when you said you wanted to make another trip to Grim Batol, it was for this?"
 

@@ -2,7 +2,7 @@
 
 Jace hung the single Minor Mana Potion he had from his chest strap and crept forward under cover of the cliff.
 
-At a distance that couldn't possibly get any closer, he caught sight of the dragonkin's appearance through the intermittent glow of shadow magic he kept releasing.
+Once he had crept as close as he possibly could, he caught sight of the dragonkin's appearance through the intermittent glow of shadow magic he kept releasing.
 
 Just as Morophil had said, the dragonkin wasn't tall or large — barely any bigger than him.
 

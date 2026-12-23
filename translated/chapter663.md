@@ -84,13 +84,13 @@ The drake snarled at him fiercely, its claws poised to rip the demon's heart ope
 
 Jace remembered that speaking Draconic would only enrage the drake, so he switched to Common: "Don't kill him. Trust me — I will save Alexstrasza!"
 
-The wild gleam in the drake's eyes faded rapidly. Hesitating for that moment, Jace gulped down a Mana Potion, raised his hand toward the demon, and chanted softly: "Vita, tahotusqi, milon, tahototani…"
+The wild gleam in the drake's eyes faded rapidly. As the drake hesitated, Jace gulped down a Mana Potion, raised his hand toward the demon, and chanted softly: "Vita, tahotusqi, milon, tahototani…"
 
 Hearing the incantation, the pinned Nekros immediately burst out laughing.
 
 "You actually think you can enslave me, you lunatic? We're all going to die here. And even after you wicked ones die and follow me into the Twisting Nether, I'll devour your soul there!"
 
-Peals of thunder rolled across the sky. Deathwing laughed as he seized the Dragonqueen's head, gripping her horns with his claws as if to wrench her skull clean off. Beyond low, helpless whimpers and feeble curses, the queen could barely fight back.
+Peals of thunder rolled across the sky. Deathwing laughed as he seized the Dragonqueen's head, gripping her horns with his claws as if to wrench her skull clean off. Apart from low, helpless whimpers and feeble curses, the queen could barely fight back.
 
 He was going to win. The black dragon was going to win. Molten evil coursed through his body — his chest, his back, his neck were covered in terrifying fissures, like cracks in the black sky itself. And yet he still howled madly, laughed madly, and cried victory.
 
@@ -126,7 +126,7 @@ For a demon his size, devouring a palm-sized little disc was as easy as popping 
 
 *—Now. Kill Deathwing.*
 
-"Kill, Deathwing!"
+"Kill Deathwing!"
 
 The demon spread his wings and launched into the sky. The black shape quickly melted into the night…
 
@@ -158,7 +158,9 @@ Morophil, not far off, was also gazing in that direction. Grede had smashed wave
 
 Under everyone's watchful eyes, a brilliant radiance erupted from around the golden haze — yellow, blue, red, green… the power of the Dragon Aspects.
 
-It had worked. This had actually worked. "What trick is this now?"
+It had worked. This had actually worked.
+
+"What trick is this now?"
 
 Deathwing held the barely-resisting Dragonqueen and beat his wings, staring hard at the radiance. "What sorcery are you pulling? My treasure is with you, isn't it?"
 

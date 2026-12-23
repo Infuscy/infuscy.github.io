@@ -28,7 +28,7 @@ It was like some kind of race — burly males proving their strength to females 
 
 Even flying this high, Jace could see them clearly — those colorful feathers, those hard beaks. Although they were broadly similar to the models in the game, they were far more detailed.
 
-It was just that in the game, these tallstriders were just target numbers for quests, or stepping stones for low-level characters leveling up their Skinning and Cooking. Seeing here, running and surviving for all sorts of purposes... brought a rather strange sense of displacement.
+It was just that in the game, these tallstriders were just target numbers for quests, or stepping stones for low-level characters leveling up their Skinning and Cooking. Seeing them here, running and surviving for all sorts of purposes... brought a rather strange sense of displacement.
 
 Of course, having lived in this world for twenty years, Jace had already grown accustomed to this occasional feeling of dislocation.
 

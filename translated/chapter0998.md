@@ -8,7 +8,7 @@ Damn it. It seemed it had already started.
 
 Somaelir saw it clearly too. She flew harder, wrapping herself in a dreamlike, soothing force as she dove straight for the main gate of Stormwind Keep. Grede and Vereesa were silent. After seeing that barely conspicuous flame, they all knew what they were about to face.
 
-Landing in front of Stormwind Keep, the palace guards at the gate roared, "Daring to show your power before Stormwind Keep — dragon?!"
+As they landed in front of Stormwind Keep, the palace guards at the gate roared, "Daring to show your power before Stormwind Keep — dragon?!"
 
 "Hold!" Vereesa leaped down from the air directly, pointing her burning blade at them. "Don't you know who we are?!"
 
@@ -52,7 +52,7 @@ Jace recited a Mage Armor incantation and, together with Morophil, plunged into 
 
 The mist gradually cleared. A tall figure stood blocking the way ahead.
 
-He had black hair and held a longsword with a golden lion guard pointed in their direction. Though Jace had known this person for a long time, he'd never felt as alien as he did today.
+He had black hair and held a longsword with a golden lion guard pointed in their direction. Though Jace had known this person for a long time, he'd never seemed as alien as he did today.
 
 "Stop right there, Jace Sesso. Today you've finally revealed your true colors."
 
@@ -88,7 +88,7 @@ When the group reached the front of the throne room, a woman wreathed in flames 
 
 "Jace Sesso."
 
-Queen Tiffin's golden hair was already burning like flames. She said with a sorrowful expression, "I've never held against you everything you've done. You think to us... how beautiful, how great a word 'father' is? It's a pity you've thrown away every chance I've given you, time and again, responding to my goodwill with vicious, petty tricks. Truly..."
+Queen Tiffin's golden hair was already burning like flames. She said with a sorrowful expression, "I've never held against you everything you've done. Do you have any idea... how beautiful, how great a word 'father' is to us? It's a pity you've thrown away every chance I've given you, time and again, responding to my goodwill with vicious, petty tricks. Truly..."
 
 Jace raised Ulthalesh and immediately fired a Shadow Bolt straight at her. Almost simultaneously, Grede hurled his warhammer, dragging arcs of lightning energy that lit up the entire throne room, making the nearby Shadow Bolt look like a slender black arrow... and an even sharper arcane bolt overtook them all, shooting straight at her — but everything was swallowed by yet another burst of flame.
 

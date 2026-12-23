@@ -18,7 +18,7 @@ He looked at the entire audience. "We respect the wishes of everyone chosen. If 
 
 "What's there to say?" Khadgar swept his gaze quickly across the theater, muttering almost to himself. "Can we even refuse?"
 
-"Probably not." Jace said quietly.
+"Probably not," Jace said quietly.
 
 This was all too deliberate. He looked up to scan the second floor of the theater, trying to pick out from among the guests who was orchestrating all this. He was increasingly feeling like this trip to Karazhan was being arranged by someone.
 
@@ -26,7 +26,7 @@ This was all too deliberate. He looked up to scan the second floor of the theate
 
 "Then please come backstage, three honored guests. Our staff will give you plenty of time to prepare..." Barnes strode dramatically to the edge of the stage, pointing at the passage they'd just tried to escape through.
 
-"So that's how we get in." Jace muttered.
+"So that's how we get in," Jace muttered.
 
 "You don't have to tell me!" Khadgar huffed.
 
@@ -34,7 +34,7 @@ Led by a ghostly attendant, the three approached the wooden door that Khadgar ha
 
 Jace whispered, "What kind of play do you think they'll have us perform? I know nothing about stage plays or operas. I've never even sung a song."
 
-"With this little time and no rehearsal, they can't have high expectations. Just put on a show and make these ghosts happy." Khadgar said.
+"With this little time and no rehearsal, they can't have high expectations. Just put on a show and make these ghosts happy," Khadgar said.
 
 While the ghostly attendant wasn't paying attention, he spoke as he gestured subtly toward the inside. Jace understood — he wanted them to scope out the path inside and find a chance to slip into the passage beyond.
 
@@ -124,4 +124,4 @@ The voice was much thinner, but much clearer. This was definitely not some sound
 
 He immediately crouched down and looked toward the source. A little girl carrying a basket was walking toward him. She wore a simple pale yellow dress like a farm girl from Elwynn Forest, but the red hooded cloak draped over her made her especially conspicuous in the nighttime woods.
 
-Jace lowered the hunting rifle slightly. After all, as the hunter, the little red riding hood in front of him wasn't his target.
+Jace lowered the hunting rifle slightly. After all, as the hunter, the Little Red Riding Hood in front of him wasn't his target.

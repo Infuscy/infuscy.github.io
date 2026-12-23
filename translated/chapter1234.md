@@ -66,7 +66,7 @@ So they still needed Khadgar and the Kirin Tor to think of a more suitable solut
 
 "Their ship has already crashed in Nagrand, Jace. It can't be used anymore," Alleria said.
 
-What Jace actually wanted to say wasn't the ship Oshu'gun that had crashed in Nagrand, but the naaru fleet—the one that would later be seized by Prince Kael'thas Sunstrider and the Sunfury, the "Tempest Keep."
+What Jace actually had in mind wasn't the ship Oshu'gun that had crashed in Nagrand, but the naaru fleet—the one that would later be seized by Prince Kael'thas Sunstrider and the Sunfury, the "Tempest Keep."
 
 But Jace immediately realized that Alleria clearly knew nothing about the naaru fleet. In other words, the leader who would one day lead Shattrath City and the Sha'tar—A'dal and the naaru under his command—had not yet come to Outland to shelter the survivors, and there was no telling when they would arrive.
 

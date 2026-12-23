@@ -1,6 +1,6 @@
 ## Chapter 1606: Always Too Late
 
-Morning. A faint metallic scent mixed with grass clippings masked the acrid stench that permeated all of Shadowforge City.
+A faint metallic scent mixed with grass clippings masked the acrid stench that permeated all of Shadowforge City.
 
 The elf lying beside him was breathing softly, her firm chest rising and falling. Jace snuck a sideways glance and felt his heartbeat quicken, the ache in his lower half becoming sharply distinct again.
 

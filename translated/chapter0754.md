@@ -1,6 +1,6 @@
 ## Chapter 754: Future Itinerary
 
-Returning to the small building where the elven mages lived, it had started to drizzle by this time.
+By the time they returned to the small building where the elven mages lived, it had started to drizzle.
 
 Walking into Vereesa's room and seeing the purple and red decorations and furniture, the cushions — if not for the misty green treetops, pale purple eaves, and stone paths outside the window, Jace almost felt as though he'd returned to Windrunner Spire.
 
@@ -44,7 +44,7 @@ But Blackfathom Deeps had already been occupied by cultists who served the Old G
 
 Would Guardian Scavell have hidden Ulthalesh there?
 
-Jace expressed doubt. As a leading figure of the Guardians of Tirisfal, he must know that naga were by no means good folk. He wouldn't hand over such a terrifying weapon right to the naga's doorstep.
+Jace expressed doubt. As a leading figure of the Guardians of Tirisfal, he must have known that naga were by no means good folk. He wouldn't hand over such a terrifying weapon right to the naga's doorstep.
 
 "Should I help you ask the Reliquary about Darkwhisper Gorge after I return to Quel'Thalas?" Vereesa asked.
 

@@ -36,13 +36,13 @@ Seeing the mage's mood, Jace felt he had already guessed the truth. A chill crep
 
 "I heard from the orcs back in Draenor that when your ship arrived, it brought a treasure called the Ata'mal Crystal," Jace said.
 
-"Strictly speaking, not a single Ata'mal Crystal." Semid said. "The complete crystal was shattered into several pieces by Kil'jaeden the Deceiver's magic over ten thousand years ago. But it was an ancient treasure bestowed upon Argus by the naaru, containing extraordinarily pure power. Even shattered, each piece held its own unique strength, and they have given us irreplaceable aid ever since."
+"Strictly speaking, not a single Ata'mal Crystal," Semid said. "The complete crystal was shattered into several pieces by Kil'jaeden the Deceiver's magic over ten thousand years ago. But it was an ancient treasure bestowed upon Argus by the naaru, containing extraordinarily pure power. Even shattered, each piece held its own unique strength, and they have given us irreplaceable aid ever since."
 
 Semid looked up, his expression heavy. He sighed. "You're asking whether the power in this tower comes from an Ata'mal Crystal."
 
 "Yes," Jace said.
 
-"It feels very similar to what I remember." Semid closed his eyes. "We once guarded these fragments. But several were lost during the Orc Wars. Including one held even by the Prophet himself — Spirit's Song."
+"It feels very similar to what I remember." Semid closed his eyes. "We once guarded these fragments. But several were lost during the Orc Wars. Including even one held by the Prophet himself — Spirit's Song."
 
 That was the name.
 
@@ -62,7 +62,7 @@ But the less he wanted it, the more things seemed to slide in that direction.
 
 "How was Spirit's Song lost?" he asked.
 
-Master Semid shook his head. "When Draenor was torn apart by the Scepter of Sargeras, it was cataclysm. So many painful memories we'd rather not recall happened then, not to mention the ever-increasing demons that followed."
+Master Semid shook his head. "When Draenor was torn apart by the Scepter of Sargeras, it was a cataclysm. So many painful memories we'd rather not recall happened then, not to mention the ever-increasing demons that followed."
 
 "I was at Prophet Velen's side the whole time. Perhaps it was lost in the chaos of the escape, or perhaps a stealthy demon stole it while we fought off the Burning Legion's encirclement. But Spirit's Song was simply gone. In those days, many of my kin saw it as a clear sign that the naaru had abandoned us entirely. The Aldor viewed it as proof that the Prophet had lost his leadership and could no longer represent the naaru's will."
 
@@ -70,7 +70,7 @@ Master Semid shook his head. "When Draenor was torn apart by the Scepter of Sarg
 
 "I admit, the energy here feels very much like the lost fragment." Semid conjured a ball of shadow energy in his palm, then flicked it apart. "But how did it come here from the Twisting Nether?"
 
-"No one can answer that, Master." Khadgar said. "But if it really is Spirit's Song, I can understand why Nefarian is so confident he can hold off the Alliance."
+"No one can answer that, Master," Khadgar said. "But if it really is Spirit's Song, I can understand why Nefarian is so confident he can hold off the Alliance."
 
 "I must inform the Prophet of this as soon as possible, Master Khadgar," the draenei said respectfully.
 
@@ -86,7 +86,7 @@ The soul whispers from orc warlocks in the mass grave. The spreading Dark Rider 
 
 Had the Lich King Ner'zhul persuaded Culuthas, or had some demon brought Spirit's Song to Nefarian?
 
-"Don't worry too much, Jace." Khadgar said. "The draenei lost several Ata'mal fragments. I know the orcs held two. One was called Heart of Fury, which gave its wielder and followers unstoppable strength."
+"Don't worry too much, Jace," Khadgar said. "The draenei lost several Ata'mal fragments. I know the orcs held two. One was called Heart of Fury, which gave its wielder and followers unstoppable strength."
 
 "But so what? The draenei had all seven and still could not defeat the orcs and the Burning Legion. The orcs could not use Heart of Fury to stop the Expedition either. They could not even hold their last stronghold at Karabor. Ner'zhul was forced to use the Scepter of Sargeras and the artifacts Deathwing stole from Dalaran to try to destroy everything with us. And now, even the Scepter of Sargeras has been destroyed by you."
 

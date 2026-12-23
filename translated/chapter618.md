@@ -1,6 +1,8 @@
 ## Chapter 618: The Gnome and the Watch
 
-Outside Master Malin's study, Jace listened for voices within to be certain no one else was there before knocking. "Come in. It's not locked."
+Outside Master Malin's study, Jace listened for voices within to be certain no one else was there before knocking.
+
+"Come in. It's not locked."
 
 He pushed the door open and poked his head in. Malin glanced toward the door. "Mr. Sesso, there's no need to be so cautious — not even a word?"
 
@@ -36,7 +38,9 @@ Malin closed his book. "You mean the gnome, Mr. Thorolum."
 
 The old mage rifled through the volumes in his cabinet, muttering as he went. "As for whether he charges, I truly have no idea — you'd be better off asking him directly. I know there are a few gnome mages studying magic at the Wizard's Sanctum who do indeed earn their living by repairing small odds and ends or helping craftsmen in the Dwarven District with tricky jobs. He may be the same. But I imagine it'll still be cheaper than buying a new one."
 
-"Ah, here it is." He pressed the book flat and set it in front of Jace. "You can copy it down." Jace pulled out a scrap of paper and took the pen. "Thank you, Master."
+"Ah, here it is." He pressed the book flat and set it in front of Jace. "You can copy it down."
+
+Jace pulled out a scrap of paper and took the pen. "Thank you, Master."
 
 "You're welcome, Mr. Sesso," Malin said.
 
@@ -68,7 +72,7 @@ Jace produced his Wizard's Sanctum ring. The gnome glanced at it. "You're Jace S
 
 "Uh… you know about me?"
 
-"Last time I fixed your watch in the Black Morass I knew you weren't dead. But I won't make trouble for you — don't kill me to keep me quiet."
+"When I fixed your watch from the Black Morass last time, I knew you weren't dead. But I won't make trouble for you — don't kill me to keep me quiet."
 
 "That's not possible, Mr. Thorolum…"
 

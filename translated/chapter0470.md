@@ -70,7 +70,7 @@ Though it was a room meant for goblin habitation, the furniture was all sized fo
 
 "It's about a warlock — Dasmora Darkeye," Jace said.
 
-"Dasmora Darkeye." Pokodiaz said, "I knew this name would find its way back here one day. You know this isn't a real name, right."
+"Dasmora Darkeye," Pokodiaz said. "I knew this name would find its way back here one day. You know this isn't a real name, right."
 
 "I know," Jace said.
 

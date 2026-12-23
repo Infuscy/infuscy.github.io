@@ -10,7 +10,7 @@ Jace said, "There'll be a chance. In the next couple days I might need to meet w
 
 "Then next time, after I find Sylvanas and secure a long-term outside assignment," Vereesa said with some regret. "If you don't have anything else, I'll head back tomorrow, since what I wanted to know… I already know."
 
-"Then are you sleeping here tonight?" Jace asked. "Or back at your place in the Mage Quarter."
+"Then are you sleeping here tonight?" Jace asked. "Or back at your place in the Mage Quarter?"
 
 "This is the house you prepared for your parents. How could I move in first?" Vereesa said. "Can't I just come see your rented room?"
 
@@ -38,13 +38,15 @@ Vereesa sized up the single-room dwelling. Morophil, sitting on the bed, asked, 
 
 "Just visiting. No need to worry about your territory being encroached upon, demon," the elf said.
 
-"This isn't my territory, it's the master's territory. Everything is decided by the master. My opinion doesn't matter in the slightest," the succubus said this, but her tone was obviously dripping with sarcasm, and her gaze toward Jace was icy.
+"This isn't my territory, it's the master's territory. Everything is decided by the master. My opinion doesn't matter in the slightest," the succubus said, but her tone was obviously dripping with sarcasm, and her gaze toward Jace was icy.
 
 "Morophil…" Jace sighed. "I haven't seen Vereesa in a while. Letting her see my room is no big deal, right?"
 
 Morophil tilted her head. "Master doesn't need to consider my feelings. After all, I'm just a lump of dark flesh summoned from the Twisting Nether. I have no feelings whatsoever. I'm no different from that pack of felhounds that came out of the portal summoned by that doom lord. Once used, I can be discarded at any time…"
 
-"I've never said I'd discard you, Morophil," Jace cut her off. "Then I'll take you at your word, master."
+"I've never said I'd discard you, Morophil," Jace cut her off.
+
+"Then I'll take you at your word, master."
 
 The succubus said this, smiling as she glanced sideways at Vereesa. But right now, the elf's attention seemed completely elsewhere. She was lowering her head, lost in thought.
 

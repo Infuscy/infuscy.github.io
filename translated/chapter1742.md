@@ -94,7 +94,7 @@ In the pitch-dark village at the heart of the gloomy swamps, faint cheerful laug
 
 "At least she's not illiterate like Sabellian!" Jace laughed.
 
-"My father only named casually because he had to name a whole clutch of whelps at once!" the young black dragon protested quickly. "When I became the best and bravest of my clutch, he had already been tricked and captured by the Dragonmaw orcs. It's not his fault!"
+"My father only picked names casually because he had to name a whole clutch of whelps at once!" the young black dragon protested quickly. "When I became the best and bravest of my clutch, he had already been tricked and captured by the Dragonmaw orcs. It's not his fault!"
 
 "Your new mother would definitely sneer at that," Vereesa laughed. "Stop making excuses for him."
 

@@ -44,7 +44,7 @@ The in-game scenes and models were a pale, simplified shadow of the real thing s
 
 Of course, seeing Stratholme also meant they were already very close to Quel'Thalas. The city sat at the northernmost edge of the Kingdom of Lordaeron; push on a bit further and he'd probably see Eversong Woods soon.
 
-In the game, the southern reaches of Eversong Woods had been thoroughly corrupted by the plague of the Scourge, turned into a gloomy stretch called the Ghostlands. But over a decade ago, although the orcs had burned it, it hadn't been severely corrupted or tainted — so Jace was still looking forward to seeing Quel'Thalas's original appearance, before the Scourge invasion.
+In the game, the southern reaches of Eversong Woods had been thoroughly corrupted by the plague of the Scourge, turned into a gloomy stretch called the Ghostlands. But now, more than a decade earlier, although the orcs had burned it, it hadn't been severely corrupted or tainted — so Jace was still looking forward to seeing Quel'Thalas's original appearance, before the Scourge invasion.
 
 The dragonhawk descended at the foot of a mountain range to the northeast of Stratholme, coming down in a high-elven foothill village.
 

@@ -72,7 +72,7 @@ He was supposed to rest, but sleeping was difficult. His mind kept going back to
 
 "If those orcs were killed by Nathrezim demons, their bodies would probably have bite marks from insects. Insect bites, master!" Sazeno sat off to the side and said. "The rulers of Nathreza don't have the patience to personally slaughter mortals. They release stinking swarms of flies to bite and overwhelm the lesser beings surrounding them, then turn into mist and slip away."
 
-"But it's more likely they'd never reveal their true forms before these mortals. Though these guys have powerful dark magic, frankly, they don't like frontal combat. They'd slip away before being surrounded by beings they consider lesser. Which is also quite different from the style of the master of this tower, wouldn't you agree?"
+"But it's more likely they'd never reveal their true forms before these mortals. Though these guys have powerful dark magic, frankly, they don't like frontal combat. They'd slip away before being surrounded by beings they consider lesser. Which is also quite different from the style of the master of the Spire, wouldn't you agree?"
 
 "You've hunted many Nathrezim in the Twisting Nether," Jace said, looking at Morophil. "Can you detect their magical disguises?"
 

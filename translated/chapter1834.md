@@ -39,24 +39,26 @@ Antonidas, Drenden — the Kirin Tor high-ups he'd always butted heads with — 
 Khadgar walked out of the Violet Citadel, heading for Krasus' Landing. But Ursula Deline was already at the bottom of the castle steps, led by a dragonhawk rider.
 
 "Ursula Deline..."
+
 "Archmage!"
 
 Ursula ran up the steps and immediately demanded, "Where's Jace Sesso?"
 
 "Let me explain, Lady Deline." Khadgar coughed. Ursula didn't want to hear any of it. She cut him off, "They said you disappeared with Jace. You showed up. He didn't!"
 
-"Don't make it sound like I deliberately abandoned him to save myself." Khadgar said. "I care about his life as much as you do! He saved my life more than once. He saved all our lives. Don't forget — when the portal at Auchindoun was about to be torn apart by the Scepter of Sargeras's warping power, who stood with you to the very last moment, completing the summoning ritual!"
+"Don't make it sound like I deliberately abandoned him to save myself," Khadgar said. "I care about his life as much as you do! He saved my life more than once. He saved all our lives. Don't forget — when the portal at Auchindoun was about to be torn apart by the Scepter of Sargeras's warping power, who stood with you to the very last moment, completing the summoning ritual!"
 
 Ursula let out a breath, seeming to calm down slightly. Then she muttered, "'Black Claw' Zardeth too."
 
 "Yes. And Mr. Zardeth." Khadgar nodded. "Before all this, we discovered the demons' and Aegwynn's plan and found their hideout. We tried to stop them from building the portal. We had to face Lady Aegwynn — but you know how impossible it is to defeat her. He was badly injured. Couldn't travel far. So I left him near the Lordamere docks to rest and came back to Dalaran alone."
 
 "He's alive." Ursula stared at the mage.
-"At least he was when I left." Khadgar said.
 
-"Then I need to find him, Archmage." Ursula muttered, looking west. "Can you arrange a gryphon..."
+"At least he was when I left," Khadgar said.
 
-"Every gryphon is precious right now, Ursula Deline." Khadgar said. "Of course, if Jace Sesso were at death's door and you carried a miracle cure that could save him, the Kirin Tor would gladly send an elite dragonhawk escort. But the thing is — he's got a green dragon taking care of him. I know you're one of Stormwind's best alchemists, but even you'd admit you're better at driving people crazy with your potions than keeping them alive."
+"Then I need to find him, Archmage," Ursula muttered, looking west. "Can you arrange a gryphon..."
+
+"Every gryphon is precious right now, Ursula Deline," Khadgar said. "Of course, if Jace Sesso were at death's door and you carried a miracle cure that could save him, the Kirin Tor would gladly send an elite dragonhawk escort. But the thing is — he's got a green dragon taking care of him. I know you're one of Stormwind's best alchemists, but even you'd admit you're better at driving people crazy with your potions than keeping them alive."
 
 "Say no more." Ursula frowned. "It's Sola, Somaelir, isn't it?"
 
@@ -68,21 +70,21 @@ He trailed off, realizing the alchemist seemed completely unfazed, only glancing
 
 "And don't worry about Jace Sesso. He won't be joining the next fight, Lady Deline. I've convinced him to rest and heal. Once he's well enough to leave the Lordamere docks, Lady Sola will bring him back to Dalaran for further treatment. I'll take you to see him then."
 
-"Thank you, Archmage." Ursula said.
+"Thank you, Archmage," Ursula said.
 
 "Not at all, Lady Deline. You're an important ally to both me and the Kirin Tor." Khadgar flashed a quick smile. "So, the Destruction Potion? Don't tell me you didn't bring any either."
 
-"Ah. I did. I was going to demonstrate it for the Dalaran alchemists." Ursula snapped back to reality and pulled a potion pouch from her bag.
+"Ah. I did. I was going to demonstrate it for the Dalaran alchemists," Ursula snapped back to reality and pulled a potion pouch from her bag.
 
 "But I only have two bottles, Archmage."
 
 "Now that is genuinely good news." Khadgar sighed in relief as he took the pouch, examining the two small vials. "This precious stuff isn't meant for prolonged combat anyway. I only need it to fuel one magical ritual."
 
-"Perfect. Let Lady Aegwynn see just how many new little toys we brought back from Draenor." He muttered.
+"Perfect. Let Lady Aegwynn see just how many new little toys we brought back from Draenor," he muttered.
 
 "Within the next day, things are going to get very chaotic." The mage's voice dropped as he addressed the alchemist. "The safest place right now is probably Dalaran itself — the barrier still protects it. Leave the city, and you could run into flying demons anywhere. So stay in the city. Don't go out. Until... it's over. Find the alchemy lab. You should know the people there — Detris, for one. He'll help you find somewhere to stay."
 
-"I understand, Archmage." Ursula replied.
+"I understand, Archmage," Ursula replied.
 
 Khadgar nodded slightly to the elven dragonhawk rider and said in Thalassian, "Thank you, knight. You've been a great help. I'll report this to Prince Kael'thas Sunstrider personally."
 
@@ -100,6 +102,6 @@ The mage handed one bottle back to her. "You keep this, Lady Deline. I only need
 
 Khadgar swallowed. After a moment's hesitation, he said, "If something goes wrong... leave it for Jace Sesso."
 
-"I understand." Ursula said.
+"I understand," Ursula said.
 
-"Hopefully... it won't come to that." Khadgar said.
+"Hopefully... it won't come to that," Khadgar said.

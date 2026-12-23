@@ -78,7 +78,7 @@ Jace produced the Windrunner family token and handed it to the elf. The elf took
 
 Jace froze for a moment, nearly doubting his memory of what Vereesa's letter had said.
 
-What did he mean he couldn't tell if it was Sylvanas's or hers... wasn't it obvious at once?!
+What had she meant, they wouldn't know whether it was Sylvanas's or hers... he'd known at once!
 
 "That's right," Jace replied.
 

@@ -60,7 +60,7 @@ That actually got a laugh out of her. She leaned in closer. "A mage too?"
 
 "Heh." Jace gave a dry chuckle.
 
-"Right." Amy said. "That bastard made me forget why I came over. Master Malin got a letter from the Kirin Tor. You haven't been around much these past couple of days, and he couldn't find you, so he hasn't had a chance to tell you."
+"Right," Amy said. "That bastard made me forget why I came over. Master Malin got a letter from the Kirin Tor. You haven't been around much these past couple of days, and he couldn't find you, so he hasn't had a chance to tell you."
 
 At this, Jace grumbled under his breath. He'd had a run of bad luck lately, so part of him worried the Kirin Tor side of things had gone sideways too. But judging by Amy's expression it probably wasn't anything serious — otherwise she wouldn't be talking about it so casually.
 

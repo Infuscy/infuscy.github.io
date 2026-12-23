@@ -10,7 +10,7 @@
 
 "I don't know Ulthalesh. I never saw the secret my teacher Scavell kept locked deepest in his mind. But before he died, I saw his pain. I saw the curse he bore..."
 
-"Wait." Khadgar said. "Lady Aegwynn, are you saying that Master Scavell was also once... the owner of Ulthalesh?"
+"Wait," Khadgar said. "Lady Aegwynn, are you saying that Master Scavell was also once... the owner of Ulthalesh?"
 
 "He spent his entire life running from that reality." The shadow's voice was faint, ethereal. Those eyes, like shadowflame, fixed unwaveringly on the staff in Jace's hand.
 
@@ -34,7 +34,7 @@
 
 "She... abandoned you?" Khadgar asked.
 
-"She cast me off." The shadow said. "At first, she tried to destroy me completely. But her power was chaotic and frenzied. I nearly faded into nothing. But I survived. I escaped her perception, lingering on with the residual magic of this secret vault, until the demon Mephistroth came here to annihilate me completely. I know she can still sense that I am alive. She doesn't want me left behind... to interfere with her plan."
+"She cast me off," the shadow said. "At first, she tried to destroy me completely. But her power was chaotic and frenzied. I nearly faded into nothing. But I survived. I escaped her perception, lingering on with the residual magic of this secret vault, until the demon Mephistroth came here to annihilate me completely. I know she can still sense that I am alive. She doesn't want me left behind... to interfere with her plan."
 
 "But." She let out a couple of dry laughs. "Even this broken, withered shade? Mephistroth — even that cunning lord — could not withstand my power. It was almost an insult... to herself."
 
@@ -78,6 +78,6 @@ The shadow smiled, like a kindly mother watching her child babble nonsense.
 
 "You think I will destroy the world one day," Jace said.
 
-"No. The person in the prophecy is not you, Sesso." The shadow said. "Ulthalesh was in MY hands... The person in the prophecy was me."
+"No. The person in the prophecy is not you, Sesso," the shadow said. "Ulthalesh was in MY hands... The person in the prophecy was me."
 
 Her murmuring grew increasingly shrill, impossible to tell whether it was still a human voice or the strange shrieking of fel-shadow energy intertwining. The shade burst into violet-red flames and consumed itself entirely, leaving only a wisp of spinning, dissipating ash.

@@ -30,7 +30,7 @@ At the Altar of Storms, quite a few warlocks had gathered around Kallrez. The ru
 
 Kallrez responded from time to time, and lost his temper from time to time, startling all the warlocks into taking a step back. But by now those warlocks also understood that Jace had enslaved this demon and given him orders not to harm anyone, so approaching him wasn't dangerous.
 
-Jace wasn't worried about the warlocks being able to coax anything out of Kallrez — after all, even communication between him and his own master was this difficult. How much easier could theirs possibly be?
+Jace wasn't worried about the warlocks being able to coax anything out of Kallrez — after all, even communication between Kallrez and his own master was this difficult. How much easier could theirs possibly be?
 
 And it was obvious that although Kallrez, as a doom lord, commanded many demon spells, the most powerful among them all required roaring out the incantations with demonic power in order to be successfully cast — like Cripple.
 
@@ -52,7 +52,7 @@ And even without the aid of the souls from the Blasted Lands, he'd guided a rath
 
 Mana burned furiously, and Jace even felt he was nearly losing his grip on it.
 
-Because the two emotions required to cast Hand of Gul'dan — loneliness… and hatred — he'd experienced them both to the fullest during the Grim Batol expedition.
+For the two emotions required to cast Hand of Gul'dan — loneliness… and hatred — he'd experienced them both to the fullest during the Grim Batol expedition.
 
 Thinking back to that stretch of the journey, thinking back to when he'd set out from Stormwind for Menethil Harbor, gazing at the waves of the Great Sea, pondering his path ahead… that sense of solitary travel that had nearly choked him to death, interwoven with his loneliness as a transmigrator stranded alone in this world, growing colder and colder.
 

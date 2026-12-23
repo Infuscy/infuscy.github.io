@@ -88,7 +88,7 @@ Sola froze, stammered for a moment without answering, then looked at Needleflame
 
 "So you do know something." Grede shrugged. "So I wasn't wrong after all."
 
-"But I don't have any intention. I've never thought about becoming the Dream Queen." Sola said. "I just want to stay with all of you."
+"But I don't have any intention. I've never thought about becoming the Dream Queen," Sola said. "I just want to stay with all of you."
 
 Grede chuckled. "None of us are going to outlive you by much. Well, Vereesa Windrunner might last another one or two thousand years — if she's lucky. Me, a hundred or two at most. As for this Sesso fellow, Queen Alexstrasza never gave him any guarantees. Needleflame is a completely different story."
 

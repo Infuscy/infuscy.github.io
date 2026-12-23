@@ -58,7 +58,7 @@ Jace hadn't considered that, but now that the archmage mentioned it, he was genu
 
 Before Andromath locked the iron box back up, Jace stole another glance at the head.
 
-In the game, the bronze dragons had once used Lashlayer to test players' teams, claiming that only by bringing back Lashlayer's head could they prove their strength and earn the bronze dragons' trust — entrusting them with a higher mission: obtaining the Scepter of the Shifting Sands, opening the gates of Ahn'Qiraj, and putting a permanent end to the silithid scourge in Silithus.
+In the game, the bronze dragons had once used Lashlayer to test players' teams, claiming that only by bringing back Lashlayer's head could they prove their strength and earn the bronze dragons' trust — who would then entrust them with a higher mission: obtaining the Scepter of the Shifting Sands, opening the gates of Ahn'Qiraj, and putting a permanent end to the silithid scourge in Silithus.
 
 Now Lashlayer's head was in his possession. The bronze dragons wouldn't, in the future, send mercenaries to kill their way into his tower and snatch this thing to prove their strength, would they?
 
@@ -66,7 +66,7 @@ Jace found his own thought a little amusing. The bronze dragons couldn't possibl
 
 "There's more." Andromath's words interrupted Jace's strange train of thought. He picked up the other box. "And this — I think you'll be quite interested too, Jace."
 
-"What is it this time."
+"What is it this time?"
 
 Jace furrowed his brow and mentally prepared himself for a second shock, thinking this wouldn't be another piece of Lashlayer, would it? A heart, hopefully. Best if it was a heart.
 

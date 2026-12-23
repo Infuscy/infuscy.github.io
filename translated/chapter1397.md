@@ -108,4 +108,4 @@ It had no wings.
 
 "Then I should thank your Lord Kil'jaeden for giving me this precious opportunity." Morophil's voice rose as she spoke, then dropped to a venomous growl: "For letting me kill you with my own hands, Brutallus."
 
-Yes. This was Brutallus. There might be many pit lords, but one without both wings and hands — even in the entire Burning Legion — there was probably only this one.
+Yes. This was Brutallus. There might be many pit lords, but one with neither wings nor hands — even in the entire Burning Legion — there was probably only this one.

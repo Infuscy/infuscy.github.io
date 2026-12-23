@@ -44,7 +44,7 @@ The imp snapped his fingers. A ball of flame instantly incinerated all the spide
 
 "You're welcome, you stinking dwarf!"
 
-"Don't mind me — I'll thank you properly."
+"Oh, don't be modest — I'll thank you properly."
 
 Grede slammed down onto the ground, immediately raised his lightning hammer, and smashed it hard in the imp's direction. Lightning exploded outward, blowing out all the surrounding flames in one go. A massive serpentine current swept toward Sazeno's position — only to see the imp vanish with a mocking laugh in a flash of light. The blinding white light and shockwave from the discharged energy slammed both Jace and Grede into the wall.
 
@@ -86,7 +86,7 @@ He picked up the cloak, shook off the dust, and looked at Jace, then at the bag,
 
 "You're not going to say anything?"
 
-"What am I supposed to say… wasn't the plan to not rush things?" Jace said helplessly.
+"What am I supposed to say… didn't we agree you wouldn't blame me?" Jace said helplessly.
 
 Grede pointed at him, then dropped his hand and sighed. "You goddamn… you always find some new trick to pull on me. That was a demon, right? I shouldn't expect anything else from you warlocks, but when the hell did you get that thing?"
 
@@ -112,9 +112,9 @@ Jace said, "Haven't found any problems so far."
 
 "Got it… should we take some spider silk back?" Jace tried to change the subject. "If we're still heading to Southshore, spider silk sells for coin too — otherwise this really will have been a wasted trip."
 
-"Ah… that's a good point." Grede said. "But we can't take much — it's getting late, and our bags aren't big enough to hold much anyway."
+"Ah… that's a good point," Grede said. "But we can't take much — it's getting late, and our bags aren't big enough to hold much anyway."
 
-"Let's at least take some clean bits — not too much dust and dead bugs." Jace said. "Can we make it to Quel'Danil before dark?"
+"Let's at least take some clean bits — not too much dust and dead bugs," Jace said. "Can we make it to Quel'Danil before dark?"
 
 "Should be doable." Grede nodded and started sorting through the things in his bag.
 

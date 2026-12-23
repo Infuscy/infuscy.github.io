@@ -18,7 +18,7 @@ He thought back to standing here over a year ago, watching the expeditionary for
 
 He had personally fought in the battle of the Dark Portal — and they had even left his statue back at Nethergarde Keep.
 
-All the way home, Jace pulled out his key and opened the door. The place was completely empty.
+Once home at last, Jace pulled out his key and opened the door. The place was completely empty.
 
 "Morophil?"
 
@@ -54,7 +54,7 @@ The bartender nodded, and Jace finally breathed easier.
 
 "Hardly," Jace said. "Morophil's right there, isn't she? If I'd died, she definitely would have felt it."
 
-"She insisted you weren't dead, but Stormwind... at least Zardeth got word that you were dead." Jarel said. "He said you'd been killed by a demon lord."
+"She insisted you weren't dead, but Stormwind... at least Zardeth got word that you were dead," Jarel said. "He said you'd been killed by a demon lord."
 
 "Backwards," Jace said. "I killed that demon lord."
 

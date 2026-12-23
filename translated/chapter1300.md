@@ -28,7 +28,7 @@ Once the corridor was empty, Jace turned to the black-haired man. "What is it? S
 
 Gorlorio didn't look surprised at all. He tilted his head slightly, then lowered his voice and switched to Common. "And loosely speaking?"
 
-"He tried to absorb the Demon Soul's power and kill the Red Dragon Queen." Jace explained. "But his skin and armor couldn't hold out long enough for him to see it through."
+"He tried to absorb the Demon Soul's power and kill the Red Dragon Queen," Jace explained. "But his skin and armor couldn't hold out long enough for him to see it through."
 
 "Absorb the Demon Soul?!" Gorlorio asked in shock. "What do you mean? The Demon Soul broke?"
 
@@ -56,7 +56,7 @@ Hearing that, Gorlorio squinted suspiciously. "You're a warlock, aren't you?"
 
 Jace chuckled. "You don't plan on going back?"
 
-"Why would we?" The black dragon said. "When the Dragonfather left me here to help Sabellian raise the whelps, I thought he'd abandoned me on this pathetic, barren land. But now... well, we're not like you. You annoying lot should just scram already. Leave this place to us. If the prince finds out the Alliance is focused on getting home, he'll be thrilled too. Assuming he's still alive."
+"Why would we?" the black dragon said. "When the Dragonfather left me here to help Sabellian raise the whelps, I thought he'd abandoned me on this pathetic, barren land. But now... well, we're not like you. You annoying lot should just scram already. Leave this place to us. If the prince finds out the Alliance is focused on getting home, he'll be thrilled too. Assuming he's still alive."
 
 "By the way," Jace said. "What if the Dragonmaw warlocks threaten us with his life during the attack on the fortress?"
 

@@ -44,7 +44,7 @@ Just when he thought this trip to Ironforge was pretty much over, Magni suddenly
 
 "…I extend a sincere invitation for you to stay and attend the Winter Veil banquet in a week's time. To us, you are far more than just Stormwind's envoy — you are a living hero."
 
-He glanced toward the door and said, "Dun Morogh has long been plagued by frost trolls. Just the day before yesterday, more than a dozen residents and soldiers were killed in Kharanos. And you may have heard — Moira's mother died at the hands of the frost trolls. If you had arrived a little earlier, a hero like you coming through Ironforge's gates, she never would have treated you that way."
+He glanced toward the door and said, "Dun Morogh has long been plagued by frost trolls. Just the day before yesterday, more than a dozen residents and soldiers were killed in Kharanos. And you may have heard — Moira's mother died at the hands of the frost trolls. If you had come through Ironforge's gates a little earlier, a hero like you, she never would have treated you that way."
 
 "I would truly love to attend Ironforge's Winter Veil banquet, Your Majesty," Jace said. "But Onyxia's whereabouts are still unknown, and there's no telling whether Blackrock Spire might make further moves. As King Varian's dark magic advisor, I must return to Stormwind as soon as possible and stand ready. Not to mention that Queen Tiffin's whereabouts are still unknown…"
 
@@ -70,7 +70,7 @@ King Magni nodded and said, "I understand. A real pity."
 
 Jace's eyebrows trembled slightly. He couldn't help but ask, "Why would the king want to counter the shadow?"
 
-"Not me." Magni said. "The Dark Iron clan."
+"Not me," Magni said. "The Dark Iron clan."
 
 "I lived through the War of the Three Hammers. There are very few dwarves left alive from my era. I personally witnessed the passion, the resolve, and the bravery of the Dark Irons before the schism. Two centuries of division haven't erased those memories. I've always felt that the corruption they suffered could be resisted, even reversed… I've always hoped that one day the Three Hammers could stand together again."
 
@@ -78,7 +78,7 @@ Jace nodded. He'd noticed that every dwarf who'd lived through the War of the Th
 
 "There's actually no trick to it, Your Majesty." He took a breath and tried to explain. "Probably, before I came into deep contact with the shadow, I already knew that engaging with it would eventually twist my nature, so I've been consciously resisting it all along. The negative emotions that shadow power easily breeds — suspicion, self-doubt, arrogance, contradiction, hatred, depression, fear, cowardice, and so on… I can only fight them consciously. The cost is that sometimes these traits are necessary — you need fear to stay alert against danger, cowardice to protect yourself, suspicion to avoid being deceived, hatred to remember who your enemies are… But none of that is more dangerous than falling completely to the shadow and being twisted into a dark monster."
 
-"So you've been fighting this power all along, rather than having a once-and-for-all method to suppress the shadow's corruption." Magni said.
+"So you've been fighting this power all along, rather than having a once-and-for-all method to suppress the shadow's corruption," Magni said.
 
 Jace nodded. "At the start it could be called a fight. By now, I think I've gradually grown accustomed to resisting it, Your Majesty."
 
@@ -108,7 +108,7 @@ Thinking this, Jace simply nodded and bowed slightly.
 
 "I've taken up too much of your time, Jace Sesso," King Magni said. "Still, there is one last thing."
 
-"Yes, Your Majesty." Jace said.
+"Yes, Your Majesty," Jace said.
 
 The king said, "Ever since you and your companions rescued the Dragonqueen and crushed the Dragonmaw orcs in Grim Batol, I've intended to bestow upon you a gift that truly represents Ironforge, as thanks. It's just that in Ironforge, most of our treasures are made for dwarven use — whether armor, helms, weapons, cloaks, or even rings…"
 

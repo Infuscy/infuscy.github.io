@@ -78,7 +78,7 @@ It had nothing to do with him being a king or a noble. It was just because that 
 
 A living, breathing World of Warcraft hero. Even though he wasn't even twenty yet, and compared to the Varian of later years he differed quite a bit in both bearing and appearance… but back when he'd played the game, Jace hadn't had any particular feelings about the character Varian Wrynn either.
 
-Because in the game, he'd actually played the Horde side quite a bit. As the leader of the Alliance — the opposing faction — Varian had just shown up here and there in cutscenes and quest storylines, made a cameo, done a bit part. At best he was more than a familiar face. Not to mention that in the early days, every time he showed up he'd spend half the time cursing out the Horde.
+Because in the game, he'd actually played the Horde side quite a bit. As the leader of the Alliance — the opposing faction — Varian had just shown up here and there in cutscenes and quest storylines, made a cameo, done a bit part. At best he was no more than a familiar face. Not to mention that in the early days, every time he showed up he'd spend half the time cursing out the Horde.
 
 But now that he'd actually spoken to him in the game — er, in person — he really did have this indescribable sense of familiarity, as if he'd known him all along. Anyway, compared to the other people he'd met here, it was this weird feeling of a fictional character and a real person overlapping and blurring together.
 
@@ -106,7 +106,7 @@ So a Mana Potion probably filled that feeling back up, reinvigorated you, cleare
 
 Right now Jace's "mana pool" was way too small. Two or three Fears and he was spent. How was he supposed to guarantee his safety and his partner's?
 
-If he went into every fight from now on carrying a dozen Mana Potions, that orc shaman would definitely be crowd-controlled to death — Fear, stab, Fear, stab. Forget about him, even Orgrim Doomhammer couldn't escape. Of course, it wouldn't be that simple. Either the Mana Potions would be really weak, or cost a fortune, or stop working after a few bottles, or drinking too many would give you a racing heart and kill you like overdosing on coffee. That's what he'd guess.
+If he went into every fight from now on carrying a dozen Mana Potions, that orc shaman would definitely be crowd-controlled to death — Fear, stab, Fear, stab. Forget about him, even Orgrim Doomhammer couldn't escape. Of course, it wouldn't be that simple. Either the Mana Potions would be really weak, or cost a fortune, or stop working after a few bottles, or drinking too many would give you a racing heart and kill you like overdosing on coffee. That was his guess.
 
 Otherwise, wouldn't it mean that as long as you learned one crowd-control spell, brought a cleaver and a whole burlap sack of Mana Potions, you could run rampant across the Seven Kingdoms?
 
@@ -114,7 +114,7 @@ And what about Healing Potions?
 
 Jace poked the bandage on his hand with a finger. A sharp, burning pain flared up.
 
-If I drink a Healing Potion, will this pain go away? However he thought about it, that seemed a bit far-fetched.
+If he drank a Healing Potion, would this pain go away? However he thought about it, that seemed a bit far-fetched.
 
 But he remembered that elf he'd met in Duskwood. He'd had a vial of pink liquid — Grede had said it was a Rejuvenation Potion.
 

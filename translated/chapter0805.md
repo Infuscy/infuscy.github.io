@@ -1,6 +1,6 @@
 ## Chapter 805: Fire Elementals at Sea
 
-Jace didn't know how long it had been when he woke from his groggy half-sleep. The *Moving Pandaria* still hadn't steadied. The corridor outside was soaking wet all over. The sky was overcast and gloomy, impossible to tell day from night. He could only vaguely feel that the sunlight seemed to be stifled behind him, and a cold wind was blowing across the sea.
+Jace didn't know how long it had been when he woke from his groggy half-sleep. The *Moving Pandaria* still hadn't steadied. The corridor outside was soaking wet all over. The sky was overcast and gloomy, impossible to tell day from night. He could only vaguely feel that the sunlight seemed to be stifled behind the clouds, and a cold wind was blowing across the sea.
 
 Grede was lying not far off, gazing out through the window into the distance. Jace came up beside him and said a rather long "good afternoon" in Dwarvish.
 

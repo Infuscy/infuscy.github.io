@@ -12,11 +12,11 @@ But Sola and Sazeno were a different story. She'd occasionally take the imp out 
 
 After one of the lava worms was killed, deep rumbling roars of giant worm-kind often echoed from the bottom of the abyss. Jace guessed that was probably the leader of the lava worms — Magmaw. That first boss in Nefarian's rebuilt Blackwing Descent after the fall of Blackrock Spire, the nightmare that once made Dark Iron dwarves tremble at the mere mention of it, had actually become the pet of the black dragon prince.
 
-The constant roaring put Shadowforge City's soldiers on edge. Quite a few more patrols appeared on the bridge spanning the abyssal chasm, and even the fire elemental guards stepped up their rounds. Those tunnels and passages leading down to the abyss were all guarded by numbers of dwarf soldiers.
+The constant roaring put Shadowforge City's soldiers on edge. Quite a few more patrols appeared on the bridge spanning the abyssal chasm, and even the fire elemental guards stepped up their rounds. Those tunnels and passages leading down to the abyss were all guarded by a number of dwarf soldiers.
 
 Because of this, Jace couldn't go near the lava river again to attempt larger-scale elemental magic. He could only try some small, delicate ways of cooperating with fire elements in the storeroom behind the bar.
 
-But small didn't mean it couldn't show progress. As Lokhtos corrected quite a number of mispronounced pronunciations and bad habits Jace had developed during his solo practice, Jace gradually realized that improvements in these most fundamental skills enhanced even the simple act of igniting a flame in his palm.
+But small didn't mean it couldn't show progress. As Lokhtos corrected quite a number of the mispronunciations and bad habits Jace had developed during his solo practice, Jace gradually realized that improvements in these most fundamental skills enhanced even the simple act of igniting a flame in his palm.
 
 From Lokhtos, Jace learned that those fire elements unwilling to submit to the Old Gods and unwilling to be enslaved acknowledged that the language they communicated in was the Kalimdor tongue, or Kalimag. But fire elements loyal to Ragnaros, like Incendius, preferred to call their elemental-tongue "dialect" "Ignan" — to highlight the distinction between fire elements and the other elements.
 
@@ -108,7 +108,7 @@ Jace glanced at Morophil beside him, who was watching him with an amused look, a
 
 Sola lowered her head. "I've been thinking too. If all my kin have lost their sanity, are we really going to have to kill them one by one with our own hands?"
 
-Morophil stood to one side and said, "When the time comes, we should be more concerned with how we're going to survive, Lady Sola. Or do you think we can really fight an entire green dragon flight led by an adult dragon?"
+Morophil stood to one side and said, "When the time comes, we should be more concerned with how we're going to survive, Lady Sola. Or do you think we can really fight an entire green dragonflight led by an adult dragon?"
 
 "If we don't go in, we have no idea what the actual situation is," Jace said, chanting a spell to restore his human form within a ball of flame. "Let's not agonize over this right now. Orc patrols can appear here at any time — we'd better leave as soon as possible."
 

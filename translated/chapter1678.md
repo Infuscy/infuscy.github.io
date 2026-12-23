@@ -14,7 +14,7 @@ But this was nothing like the way dreams dissolved when a dreamer woke up before
 
 "Don't let go, Jace!" she shouted. "I don't know what happens if you die in here, in the real world. This place isn't a normal dream!"
 
-Jace nodded, stepped on the stone slab in front of him to climb out, and was about to escape the cave together when Vereesa noticed Vaelastrasz still sitting on his throne behind them, murmuring something.
+Jace nodded, stepped on the stone slab in front of him to climb out, and was about to escape the cave with her when Vereesa noticed Vaelastrasz still sitting on his throne behind them, murmuring something.
 
 "Vaelastrasz! Come with us, now!"
 

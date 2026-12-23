@@ -38,7 +38,7 @@ Jace listened to the two of them discussing Azerothian geography and biology, an
 
 With that, Jace turned and slipped into the brush, slung his staff across his back, and climbed the high cliff. While the sentry ogres were still squinting upward, he crept higher and reached an elevated vantage point.
 
-Jace gazed at the lush forests between the gorge and stoked the urge to destroy within him — that impulse to unleash all his pent-up fury.
+Jace gazed at the lush forests in the gorge and stoked the urge to destroy within him — that impulse to unleash all his pent-up fury.
 
 He thought of that night in Elwynn Forest with Morophil. Of course, he was only drawing on the feeling of that night to help him summon the terrible darkness in his hands — not trying to experience total loss of control again.
 

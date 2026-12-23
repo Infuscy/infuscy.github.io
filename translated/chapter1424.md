@@ -18,7 +18,7 @@ Grede kept shooting Jace meaningful glances. Jace caught on. "Master Krasus... t
 
 "According to the Thorium Brotherhood dwarves, they've gathered the materials and can begin forging at any time," Korialstrasz said. "Will you be joining, Jace?"
 
-"Let Grede go with you first, Master — he can't wait. Vereesa and I still have matters to discuss with the queen." Jace said. "I'll come by later."
+"Let Grede go with you first, Master — he can't wait. Vereesa and I still have matters to discuss with the queen," Jace said. "I'll come by later."
 
 "I'll arrange for one of the children to guide you in." Korialstrasz smiled and beckoned to the dwarves. "Follow me, everyone."
 
@@ -38,7 +38,7 @@ Beside them, Sola, who was still chatting with Needleflame, looked over at the m
 
 "I told you, Vereesa," Jace said quietly. "Queen Ysera will be happy to help."
 
-"But not in the name of a druid, Vereesa." The red dragon queen continued. "Druids make ancient pacts with the green dragons to protect the Emerald Dream and the World Tree. I know you want to learn natural magic to protect your kingdom and your people. The two must be kept separate."
+"But not in the name of a druid, Vereesa," the red dragon queen continued. "Druids make ancient pacts with the green dragons to protect the Emerald Dream and the World Tree. I know you want to learn natural magic to protect your kingdom and your people. The two must be kept separate."
 
 *And to duel Morophil,* Jace thought.
 
@@ -50,7 +50,7 @@ Though after the Book of Fel Names was torn up, Vereesa hadn't been happy that M
 
 "I understand, Your Majesty." Vereesa straightened and nodded, looking as confident as if she'd already mastered it.
 
-"Once I go to sleep again... I will speak to Queen Ysera about this." Alexstrasza said. "When she knows, she'll find a way to send word to you."
+"Once I go to sleep again... I will speak to Queen Ysera about this," Alexstrasza said. "When she knows, she'll find a way to send word to you."
 
 "Thank you, Your Majesty," the ranger said.
 
@@ -76,7 +76,7 @@ When Jace approached, Burninate, the master smith of the Thorium Brotherhood, sh
 
 Grede nodded but said nothing. He just stared at the anvil behind them, as if already mentally preparing to shoulder that responsibility.
 
-"I'm just a messenger for Master Lokhtos, everyone." Jace said. "But are the materials for the Sulfuron Hammer really all gathered? I remember when I was here last, there was still a long way to go."
+"I'm just a messenger for Master Lokhtos, everyone," Jace said. "But are the materials for the Sulfuron Hammer really all gathered? I remember when I was here last, there was still a long way to go."
 
 "It's enough, Master Jace Sesso." Burninate nodded. "Enough to forge the legendary thing... The failure last time wasn't because the materials weren't gathered. It was because we chose the wrong place and trusted the wrong people. This time, everything is ready. There are no problems from any angle. The main components — refined Dark Iron bars, transmuted Arcanite from Kalimdor, the most powerful Essence of Fire from Blackrock Mountain, Blood of the Mountain and Lava Cores collected near Molten Core, and most importantly — the Sulfuron Ingot. This strange elemental metal comes from the guardians of Molten Core — the molten giants born in the Firelands, where the Firelord rules. It is the key to forging the Firelord's hammer."
 

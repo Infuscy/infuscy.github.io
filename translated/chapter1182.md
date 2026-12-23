@@ -72,6 +72,6 @@ Jace smiled slightly. "If Amy wants to borrow the power of the Tower of Ilgalar,
 
 "I'll remember, Master," Jace said.
 
-"Then I have nothing else to say. May your journey to Khaz Modan go smoothly." Malin said.
+"Then I have nothing else to say. May your journey to Khaz Modan go smoothly," Malin said.
 
 Jace watched the old mage turn and hurry away, feeling a bit pleased with himself. Well, that saved him the trouble of making a special trip to explain to the Wizard's Sanctum why Kirin Tor members would be conducting activities at the Tower of Ilgalar in the future.

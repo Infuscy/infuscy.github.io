@@ -28,7 +28,7 @@ Sola shuddered at the mention of that dish, but knowing that the black dragon's 
 
 "But I'm still surprised that black dragon agreed so readily to General Turalyon's infiltration plan. Even offered to help with magic." The dwarf took a sip of ale, wiped the foam from his beard, and said, "Think about it. Not long ago they were at the end of their rope, but they were still dragging their feet about allying with us... I heard from Vereesa that Sabellian's subordinate even gave everyone a scare when he came to Wildhammer Stronghold to negotiate the alliance!"
 
-"Prince Sabellian has always enjoyed mingling among mortals. Even my kind knows that." Sola said. "If you ask me, Deathwing disguising himself as that Alterac noble to infiltrate the Alliance of Lordaeron was probably his idea too. He was imprisoned by the orcs for so long -- now that he has a chance for revenge, he won't miss it."
+"Prince Sabellian has always enjoyed mingling among mortals. Even my kind knows that," Sola said. "If you ask me, Deathwing disguising himself as that Alterac noble to infiltrate the Alliance of Lordaeron was probably his idea too. He was imprisoned by the orcs for so long -- now that he has a chance for revenge, he won't miss it."
 
 "I still think we should wait for Archmage Vargoth to return," Vereesa said. "They say his magic can even teach a person Orcish. Then not just Sola and me, but even Grede could go with you. That would be safer."
 
@@ -64,11 +64,11 @@ Sabellian's eyes rolled, as if disappointed the fun had been spoiled. "Of course
 
 "I really can't trust you," Jace said. "Who knows if you're just setting me up for a laugh."
 
-"Everything I said is true." Sabellian said. "But I also want to see you make a fool of yourself."
+"Everything I said is true," Sabellian said. "But I also want to see you make a fool of yourself."
 
 Jace shot him a helpless look. The black dragon continued, "So for the sake of making our cover more convincing and gaining access to higher-level secrets inside Hellfire Citadel... will you wear the cloak or not?"
 
-"I'll wear it when the time comes, damn it." Jace said. "But this is Olastrasz's hide, made by your father himself. Won't it be too recognizable among the Fel Horde?"
+"I'll wear it when the time comes, damn it," Jace said. "But this is Olastrasz's hide, made by your father himself. Won't it be too recognizable among the Fel Horde?"
 
 "Olastrasz was nearly as big as me. You don't think this was the only good piece of hide on his whole body, do you?" Sabellian said. "After my father took this piece, Dragonmaw Fortress used the rest of his body to make other cloaks. Some were lost or destroyed, some remain. Zuluhed kept this one as a personal treasure. Not many people inside Dragonmaw Fortress knew about it, so rest assured."
 

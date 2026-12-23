@@ -46,7 +46,7 @@ After a series of rotations, unfoldings, and combinations of various parts, that
 
 "Maximilin System Prototype booting up. Suspected intruders: two. Initiating elimination protocol."
 
-It raised its thick arms and aimed them right at Jace's direction. Sola flicked her fingers, and a mass of vines grew wildly from the soil, yanking at the robot's arms. But the robot reacted with terrifying speed, jets of spinning flame spraying from its body and burning the vines to a crisp — as if it already had a countermeasure prepared against nature magic.
+It raised its thick arms and aimed them right in Jace's direction. Sola flicked her fingers, and a mass of vines grew wildly from the soil, yanking at the robot's arms. But the robot reacted with terrifying speed, jets of spinning flame spraying from its body and burning the vines to a crisp — as if it already had a countermeasure prepared against nature magic.
 
 "Hostile action 122 detected. Enemy type diagnosis complete…"
 
@@ -72,7 +72,7 @@ The door of the alchemy lab in the distance banged open with a crash, and a gobl
 
 After saying that, the goblin glanced at Sola standing beside Jace, then asked, "So what is it this time? Has this elegant elf lady also been mysteriously struck by some death curse?"
 
-"Speaking of which, thank you for bringing it up." Jace said. "How are the Noggenfogger Elixir sales going? I haven't received the gold you promised me the better part of a year ago in Stormwind."
+"Speaking of which, thank you for bringing it up," Jace said. "How are the Noggenfogger Elixir sales going? I haven't received the gold you promised me the better part of a year ago in Stormwind."
 
 Mithershield rubbed his hands together. "Well, this…"
 
@@ -84,7 +84,7 @@ With that, the goblin trudged off to a distant room. Jace simply sat down in the
 
 "What's this money situation about?" Sola asked.
 
-"The whole story…" Jace looked toward the goblin's direction. "It's complicated. Before going to Kalimdor, he promised to deliver the money to Stormwind within half a year. Now the better part of a year has passed, and he's acting like it never happened."
+"The whole story…" Jace looked in the goblin's direction. "It's complicated. Before going to Kalimdor, he promised to deliver the money to Stormwind within half a year. Now the better part of a year has passed, and he's acting like it never happened."
 
 "Are you sure this goblin would actually know about chromatic dragon blood, Jace?" Sola asked skeptically.
 
@@ -100,11 +100,11 @@ Mithershield knew he was Jace Sesso, and he more or less knew his strength. Yet 
 
 He knew this line of reasoning was quite a stretch, but deep down, he'd gained a sliver of hope.
 
-"Here it comes, here it comes, the gold is here." The goblin said as he came out, holding a bag and tossing it onto the small wooden table beside the lounging chair.
+"Here it comes, here it comes, the gold is here," the goblin said as he came out, holding a bag and tossing it onto the small wooden table beside the lounging chair.
 
 Jace nodded and counted the gold pieces briefly. There were only seventeen. "I believe you promised thirty-one gold and…"
 
-"Seventy silver." Mithershield said, embarrassed. "I still owe you a little over fourteen gold. I'm working hard to raise the funds, truly."
+"Seventy silver," Mithershield said, embarrassed. "I still owe you a little over fourteen gold. I'm working hard to raise the funds, truly."
 
 Jace frowned and looked toward the distant glittering surface of the sea and the tall ship sails. "Tell me what I want to ask you, Master Mithershield."
 
@@ -114,7 +114,7 @@ Jace frowned and looked toward the distant glittering surface of the sea and the
 
 "Ah… hmm?" The goblin glanced suspiciously at Jace, then at Sola. "Why do you ask?"
 
-"There's something I want to make right now that might require materials related to black dragons. I was thinking maybe I could get some here." Jace said.
+"There's something I want to make right now that might require materials related to black dragons. I was thinking maybe I could get some here," Jace said.
 
 "Impossible." The goblin shook his head with a smile. "I have no connection to them, and I have nothing related to black dragons here — neither dragonhide nor dragon's blood… You're not the first person to come asking."
 
@@ -128,19 +128,19 @@ Jace frowned and looked toward the distant glittering surface of the sea and the
 
 Jace felt Sola's mood sour instantly beside him, so he gave her a look that said, hold your temper for now.
 
-"Whelps probably won't do." Jace said. "I know black dragons seem to be at odds with all other dragons. Wouldn't those goblins serving the black dragons have a chance to smuggle out some things from other dragons' bodies and bring them here to sell?"
+"Whelps probably won't do," Jace said. "I know black dragons seem to be at odds with all other dragons. Wouldn't those goblins serving the black dragons have a chance to smuggle out some things from other dragons' bodies and bring them here to sell?"
 
 Mithershield agonized for a moment. "All right, this one… maybe I shouldn't be telling you." He put his hands on his hips and looked at Sola. "Can she be trusted?"
 
-"Completely." Jace said.
+"Completely," Jace said.
 
 "Mm." The goblin lowered his head. "If I tell you, give me another six months on the money, how about that? I really owe a lot of people money for researching the Noggenfogger formula…"
 
-"Six months? Then talk." Jace said.
+"Six months? Then talk," Jace said.
 
 The goblin relaxed at once. He leaned in and said, "Remember Mr. Pokodiaz?"
 
-"Of course. That collector has helped me quite a bit before." Jace said.
+"Of course. That collector has helped me quite a bit before," Jace said.
 
 "If there's anyone in all of Booty Bay who dares to buy things smuggled from the black dragons, it's probably him," Mithershield said. "I hear he's been in contact with goblin alchemists serving the black dragons — or those artificers and smiths — to build his collection of dark magic-related items. But this matter… he would absolutely never readily admit his connection to those goblins. One thing you must be careful about — don't go and ask him this question directly. Not that many people know this little secret of his, and he'll immediately trace it back to me. Don't tell him I told you. You know where he lives — go yourself. Just pretend you never came to me."
 

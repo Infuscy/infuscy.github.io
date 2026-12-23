@@ -1,6 +1,6 @@
 ## Chapter 24: A Strange Scroll
 
-"It's not my blood, it's its." The dwarf moved closer to the wolf's head and looked for a moment. "This isn't an Elwynn wolf. This is an orcish worg. The orcs brought a lot of alien creatures from Draenor. The worst of the lot, besides the ogres, were these wolves. There were no horses to ride on the other side of the Dark Portal, so the orcs rode these into battle."
+"It's not my blood, it's the beast's." The dwarf moved closer to the wolf's head and looked for a moment. "This isn't an Elwynn wolf. This is an orcish worg. The orcs brought a lot of alien creatures from Draenor. The worst of the lot, besides the ogres, were these wolves. There were no horses to ride on the other side of the Dark Portal, so the orcs rode these into battle."
 
 Looking at the giant wolf lying on the ground, Jace gripped his axe. "Are its claws Evil Claws?"
 
@@ -24,7 +24,7 @@ Jace barely held back the urge to give him a premature lore dump. "Maybe."
 
 The two of them worked for half an hour. Grede cut some meat and chopped a leg bone to take back to Raven Hill for a meal. The claws Jace would carry.
 
-It was a shame about the whole wolf pelt. The wolf was absurdly heavy, and skinning it was several times harder than a small wolf. Even if they got it off in one piece, the two of them could barely carry it back. All they could do was leave it out to dry here.
+It was a shame about the whole wolf pelt. The wolf was absurdly heavy, and skinning it was several times harder than skinning a small wolf. Even if they got it off in one piece, the two of them could barely carry it back. All they could do was leave it out to dry here.
 
 Just as they were about to leave, Jace suddenly seemed to remember something.
 
@@ -74,7 +74,7 @@ But he couldn't jump to conclusions either. He was completely in the dark, with 
 
 It wasn't like an English speaker reading a French article, or a Chinese speaker reading Japanese news — at least there'd be a few words or characters you half-recognized on a page, enough to guess the general topic.
 
-Right now these two books were Arabic to him. He didn't know whether to read from the left or the right. He wasn't even sure he wasn't holding them upside down.
+Right now these two books were all Greek to him. He didn't know whether to read from the left or the right. He wasn't even sure he wasn't holding them upside down.
 
 Under this book, at the very bottom of the bag, there was a leather scroll.
 
@@ -88,7 +88,7 @@ There was a dot inside the upper curve of the S, giving the whole symbol a style
 
 Jace kept feeling like he'd seen this symbol somewhere before — in the game… This was the Shadow Council's sigil.
 
-That's right — Outland in the level-70 version of The Burning Crusade, the shattered remnant of Draenor, the draenei tombs of Auchindoun, the Shadow Labyrinth was full of purple banners hanging with this symbol. After all, that was one of the Shadow Council's main gathering points.
+That's right — in Outland, in the level-70 days of The Burning Crusade, the shattered remnant of Draenor, the draenei tombs of Auchindoun, the Shadow Labyrinth was full of purple banners hanging with this symbol. After all, that was one of the Shadow Council's main gathering points.
 
 This orc — was actually a member of the Shadow Council?
 
@@ -122,15 +122,15 @@ Jace shook the bag in his hands. "Look at this pouch, and this scroll… take a 
 
 He handed the scroll to Grede, who turned it over and over. "How am I supposed to read this? I can't read a word. This symbol… I haven't seen it either. Looks like the emblem on the Horde's banner."
 
-"He's wearing a black robe, at least a long robe." Jace said. "And these two books inside… I can't say what they're about, but your average orc warrior probably wouldn't have the patience to read books packed this dense with text. Even if he's not a warlock, he's some kind of scholar."
+"He's wearing a black robe, at least a long robe," Jace said. "And these two books inside… I can't say what they're about, but your average orc warrior probably wouldn't have the patience to read books packed this dense with text. Even if he's not a warlock, he's some kind of scholar."
 
 "Orc scholar." Grede scratched his chin. "Sounds as ridiculous as 'orc thief'."
 
 He used the rod to pick up the pouch. "Whatever it is — staff, walking stick, whatever — it can at least work as a carrying pole to save me some effort hauling this bag. Did you find any herbs?"
 
-"No." Jace said. "This orc definitely didn't come here to gather anything."
+"No," Jace said. "This orc definitely didn't come here to gather anything."
 
-"Then we came all this way for nothing." Grede said. "At least we got some meat."
+"Then we came all this way for nothing," Grede said. "At least we got some meat."
 
 Jace looked at the scroll. "You think this scroll could be a letter from the orcs? Conveying orders or something? If we translate it, we might be able to figure out their movements."
 

@@ -1,6 +1,6 @@
 ## Chapter 101: Full Circle
 
-In the afternoon, Jace went down to the docks to ask if anyone was buying naga scales. He managed to offload a handful of the smaller, Broken to a couple of gnomes working for a dwarf blacksmith, and came away with seven silver.
+In the afternoon, Jace went down to the docks to ask if anyone was buying naga scales. He managed to offload a handful of the smaller, broken ones to a couple of gnomes working for a dwarf blacksmith, and came away with seven silver.
 
 He'd asked around at several places — those two gnomes had offered the fairest price.
 

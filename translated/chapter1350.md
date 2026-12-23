@@ -50,29 +50,29 @@ Coming down from the dais, Vorpil's mind still seemed to hold disappointment and
 
 Sabellian looked at him. "Don't worry, Master Vorpil. The cult members need time to accept that Blackheart was a fraud. And I believe he may have been using some kind of mental magic on your students and guards. That also needs time to heal."
 
-"During this period, we'll protect your safety." Jace said with a sincere expression. "Your loyalty to the Legion is beyond question. When reinforcements from the Twisting Nether arrive at Auchindoun, we will explain to that demon lord how you steadfastly defended another of the Legion's portals... You will become the Shadow Council's supreme leader, and together with Warchief Kargath Bladefist, pave the way for the Horde's glorious future."
+"During this period, we'll protect your safety," Jace said with a sincere expression. "Your loyalty to the Legion is beyond question. When reinforcements from the Twisting Nether arrive at Auchindoun, we will explain to that demon lord how you steadfastly defended another of the Legion's portals... You will become the Shadow Council's supreme leader, and together with Warchief Kargath Bladefist, pave the way for the Horde's glorious future."
 
 As Jace spoke, Vorpil watched his eyes intently. Like any warlock, he instinctively tried to read Jace's sincerity or deception through the flow of shadow. But that was precisely why Jace was best at deceiving shadow manipulators.
 
-After hearing his words, the old warlock coughed a couple of times. "I sincerely thank Master Magtheridon and all of you for your help. Before this, I could never be sure whether Blackheart could actually contact Master Magtheridon. Sometimes his actions were suspicious. Your arrival deepened my doubts — it almost seemed to confirm Blackheart's authority... If not for that ritual publicly exposing his trick, I might never have regained control of the cult."
+After hearing his words, the old warlock coughed a couple of times. "I sincerely thank Master Magtheridon and all of you for your help. Before this, I could never be sure whether Blackheart could actually contact Master Magtheridon. Sometimes his actions were suspicious. Your arrival deepened my doubts, though at first it almost seemed to confirm Blackheart's authority... If not for that ritual publicly exposing his trick, I might never have regained control of the cult."
 
 This was a probe into the fel orcs' origin. Jace worked his lips slightly, adjusting his teeth, using the moment to organize his words. It seemed the old warlock wasn't fully convinced just because he couldn't sense any lies.
 
-"We are not the first batch of emissaries Master Magtheridon sent to Auchindoun." Jace said. "Before Dragonmaw Fortress fell to the Alliance and the black dragons, Master Magtheridon had already sent several emissaries here. Some who successfully returned brought less than positive feedback. Some reported that the leaders controlling the Shadow Council weren't so loyal. Some doubted the Legion. Some wanted to control Auchindoun's souls for their own use. And some..."
+"We are not the first batch of emissaries Master Magtheridon sent to Auchindoun," Jace said. "Before Dragonmaw Fortress fell to the Alliance and the black dragons, Master Magtheridon had already sent several emissaries here. Some who successfully returned brought less than positive feedback. Some reported that the leaders controlling the Shadow Council weren't so loyal. Some doubted the Legion. Some wanted to control Auchindoun's souls for their own use. And some..."
 
 "Some were after Lord Kil'jaeden's demon registry," Sabellian added.
 
 "Yes. Shocking, isn't it?" Jace said. "Master Magtheridon sent us here partly for that reason."
 
-"It's Yurk — that powerful warlock — and a powerful sayaad lord who was with him." Vorpil said with certainty. "Very few emissaries from Karabor or Hellfire Citadel have been able to reach Auchindoun recently. It must have been him!"
+"It's Yurk — that powerful warlock — and a powerful sayaad lord who was with him," Vorpil said with certainty. "Very few emissaries from Karabor or Hellfire Citadel have been able to reach Auchindoun recently. It must have been him!"
 
 The old warlock let out a dejected sigh, lowering his voice to almost a whisper. "Blackheart insisted that the Hellfire Citadel emissary was a human warlock named Jace Sesso in disguise. He claimed the man was sent by the Alliance Expedition to gather intelligence. Within days, Highmaul fell, Lord Batas was killed, and the Book of Fel Names was stolen. Lord Kil'jaeden must have been furious. Fear and worry forced me to believe him..."
 
-"I didn't say who it was. Master Magtheridon didn't tell me to reveal the source of this intelligence." Jace said. "Perhaps the Yurk you mentioned really was Jace Sesso in disguise. No one can say for sure. But the emissary I mentioned did convey Master Magtheridon's wish to build a portal in Auchindoun. And to this day... I see no progress."
+"I didn't say who it was. Master Magtheridon didn't tell me to reveal the source of this intelligence," Jace said. "Perhaps the Yurk you mentioned really was Jace Sesso in disguise. No one can say for sure. But the emissary I mentioned did convey Master Magtheridon's wish to build a portal in Auchindoun. And to this day... I see no progress."
 
 "No, he promised that Master Magtheridon would send more warlocks, even the Legion, to help us build the portal!" Vorpil coughed violently a few times, speaking urgently. "Damn Blackheart. He deceived us all. He thought I was a senile old fool unfit to lead the cult. He thought I would trust anyone... He exploited my weakness! You must believe me, masters! And you too, Lady Sosala!"
 
-"It's not enough for just us to believe you." Sabellian said earnestly. "The point now is to make the whole palace believe you can replace Blackheart — even do better. Let Master Magtheridon and the Legion lord see your capability."
+"It's not enough for just us to believe you," Sabellian said earnestly. "The point now is to make the whole palace believe you can replace Blackheart — even do better. Let Master Magtheridon and the Legion lord see your capability."
 
 Vorpil's fingers trembled. He looked down the passage to make sure no one else was listening. Then he said, "You're right, Master Naihogar. You're absolutely right."
 

@@ -20,7 +20,7 @@ Jace didn't like this kind of coincidence. Another Fire Festival, and another te
 
 By the time he arrived in Stormwind, it was already the middle of the night. Grede had definitely gone to sleep, and the elven embassy had already closed its doors.
 
-Vereesa wasn't staying at the Gilded Rose, so she might have gone to the elven residence in the Mage Quarter. Jace went to the Mage Quarter, but after asking the elven guards on duty, Vereesa wasn't there either.
+Vereesa wasn't staying at the Gilded Rose, so she might have gone to the elven residence in the Mage Quarter. Jace went to the Mage Quarter, but after asking the elven guards on duty, he learned Vereesa wasn't there either.
 
 Looks like he'd have to wait until tomorrow morning and check the elven embassy.
 
@@ -102,7 +102,7 @@ Coming to the alchemy lab, Ursula handed Jace the bag of potions. Jace set the c
 
 Jace hesitated, unsure how to explain. Ursula raised both hands. "Sorry. I asked something I shouldn't have again."
 
-She took a cloth-wrapped package down from her bookshelf. "But about those scrolls — Zardeth left a set here for me. He said if I couldn't figure them out, I should give them to you. This is a copy transcribed by Lady Senlora with Lord Gaothoros's help. It's written in the 'Abyssal tongue' recorded with Eredun pronunciation. Some of it Gaothoros translated the meaning into Eredun in the margins, but most of it is incantations or used in some ritual — it doesn't have much concrete meaning… anyway, it's quite a headache."
+She took a cloth-wrapped package down from her bookshelf. "But about those scrolls — Zardeth left a set here for me. He said if I couldn't figure them out, I should give them to you. This is a copy transcribed by Lady Senlora with Lord Gaothoros's help. It's written in the 'Abyssal tongue' recorded with Eredun pronunciation. Gaothoros translated some of it into Eredun in the margins, but most of it is incantations or used in some ritual — it doesn't have much concrete meaning… anyway, it's quite a headache."
 
 Jace nodded and took the package. After thinking for a moment, he said, "This time it really is far, and I don't know roughly when I'll be back. If the Dagger Society runs into any problems, or if you run into any trouble, go to the Tower of Ilgalar and find a Kirin Tor mage named Amy Malin."
 

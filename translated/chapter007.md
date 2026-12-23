@@ -68,7 +68,7 @@ Seeing the boy looked rather surprised, Amy asked, "How old are you?"
 
 "Seventeen. Almost eighteen."
 
-Amy shook her head. "To become a magic apprentice, training either starts at a very young age — you'd need to enroll around eleven or twelve. If you're your age now and don't have extraordinary talent, it might already be too late to train into a qualified mage. I started studying at the Wizard's Sanctum at twelve, on my father's instructions. I'm twenty-six now and still haven't become a full mage. If I haven't earned my advancement by thirty, Father will probably be disappointed."
+Amy shook her head. "To become a magic apprentice, training has to start at a very young age — you'd need to enroll around eleven or twelve. If you're your age now and don't have extraordinary talent, it might already be too late to train into a qualified mage. I started studying at the Wizard's Sanctum at twelve, on my father's instructions. I'm twenty-six now and still haven't become a full mage. If I haven't earned my advancement by thirty, Father will probably be disappointed."
 
 She sighed and went on. "But there are plenty of apprentice mages in their thirties at the Wizard's Sanctum — the vast majority of them became apprentices before fifteen."
 
@@ -96,7 +96,7 @@ When she finished, Amy handed the unfurled scroll to Jace. "Please make it glow.
 
 "What?" Jace looked at the rune scroll in his hands. "Isn't there some kind of instruction?"
 
-Amy said, "A gifted child will, in the course of growing up, intuit the ability to resonate with the ley lines and habitually practice that resonance — the way a child bites their nails. It's not a pain; it's an addiction… so it's very hard for a child to deliberately suppress it. The high elves could be said to be the extreme manifestation of this habit. If you don't know how to do it, it probably means you truly aren't suited to become a mage."
+Amy said, "A gifted child will, in the course of growing up, intuit the ability to resonate with the ley lines and habitually practice that resonance — the way a child bites their nails. It's not a chore; it's a compulsion… so it's very hard for a child to deliberately suppress it. The high elves could be said to be the extreme manifestation of this habit. If you don't know how to do it, it probably means you truly aren't suited to become a mage."
 
 "Is that so?"
 

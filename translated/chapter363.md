@@ -12,7 +12,7 @@ The excavation site was ringed by mountains. When they arrived in the afternoon,
 
 "Muradin Bronzebeard?" Jace asked.
 
-"No, no." Grede shook his head. "It wasn't Muradin here — apparently it was Dun Morogh, though that's only rumor… the royal family keeps pretty tight-lipped about that."
+"No, no." Grede shook his head. "It wasn't here that Muradin did it — apparently it was in Dun Morogh, though that's only rumor… the royal family keeps pretty tight-lipped about that."
 
 "Actually, I suspect Muradin Bronzebeard mastered the Avatar inside Ironforge itself, because I heard a rumor that there's an ancient titan-forged ruin deep beneath Ironforge too… or maybe they're just born knowing how to reclaim the power of their earthen ancestors."
 
@@ -36,7 +36,7 @@ After a few minutes of conversation, Grede walked back shaking his head. "Nobody
 
 "What about the people who went?" Jace asked.
 
-"They don't know." Grede said. "The dwarves here are all pretty young — twenty, thirty. They probably weren't even born yet when Ironforge discovered that ruin."
+"They don't know," Grede said. "The dwarves here are all pretty young — twenty, thirty. They probably weren't even born yet when Ironforge discovered that ruin."
 
 "Let's rest a bit first, then ask again later?" Jace looked toward the deeper part of the excavation site. "Seems like some folks haven't come back yet."
 

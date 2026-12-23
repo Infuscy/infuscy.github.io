@@ -38,7 +38,7 @@ The next two days dragged by agonizingly. On the appointed afternoon, Grede and 
 
 Unsurprisingly, the Lescovars hadn't sent any family members — they'd sent several servants. Of course, those servants were dressed more handsomely than King Varian himself.
 
-When Jace set the bag of gold coins on the table, listening to the clinking cascade from within, his mind flashed continuously through Lordaeron to Stranglethorn, from the Burning Steppes to the Black Morass, the depths of Eldre'Thalas and Maraudon…
+When Jace set the bag of gold coins on the table, listening to the clinking cascade from within, his mind flashed continuously from Lordaeron to Stranglethorn, from the Burning Steppes to the Black Morass, the depths of Eldre'Thalas and Maraudon…
 
 Vereesa, Grede… the imp and the succubus, the dead felhounds, friends, and one foe after another. The Lescovars counted the money, and when they finished, the way they looked at Jace had changed.
 
@@ -70,7 +70,9 @@ Maybe daily life was supposed to be this plain and uneventful.
 
 Thinking this, he locked the door and turned around — only to see a figure in a dark red cloak standing by the canal, looking straight at him.
 
-Backlit by the evening sun coming from the direction of the sea, Jace couldn't make out his face, but he felt an inexplicable sense of familiarity. "Good afternoon, Mr. Jace Sesso."
+Backlit by the evening sun coming from the direction of the sea, Jace couldn't make out his face, but he felt an inexplicable sense of familiarity.
+
+"Good afternoon, Mr. Jace Sesso."
 
 The figure removed his hood, revealing shoulder-length pale golden hair — a rather tall elven mage. Hearing his voice, Jace suddenly remembered…
 

@@ -34,7 +34,7 @@ Another one that was somewhat similar was the Headmaster's Charge. No one knew w
 
 "All right, it's just that this place is too oppressive. Staying here too long makes people uncomfortable."
 
-Grede moved aside. Beside him, Kenluk had been pacing in place the whole time. After hearing Vereesa's words, he was already somewhat annoyed. He pointed at the furbolg and said in Elvish, "Enough. You're annoying."
+Grede moved aside. Beside him, Kenluk had been pacing in place the whole time. After hearing Vereesa's words, Grede was already somewhat annoyed. He pointed at the furbolg and said in Elvish, "Enough. You're annoying."
 
 The furbolg, called out by the dwarf, sniffed twice, hefted his spear, and shuffled aside to sit down. Jace looked at Grede. "So it turns out you do know a few words of Elvish after all."
 
@@ -44,7 +44,9 @@ The furbolg, called out by the dwarf, sniffed twice, hefted his spear, and shuff
 
 Grede and Jace laughed too. But the lighthearted atmosphere didn't even last until their smiles faded. Vereesa suddenly raised her eyes and locked onto the space above.
 
-Jace noticed the change in her expression. "What is it?" Morophil appeared from the doorway. "They're here."
+Jace noticed the change in her expression. "What is it?"
+
+Morophil appeared from the doorway. "They're here."
 
 "Who's here?" Grede asked.
 
@@ -104,7 +106,9 @@ If that staff really was Ulthalesh…
 
 His throat had just started to feel better when the sound of iron boots stomping the ground rumbled up. The noise grew close to the doorway, then suddenly went still.
 
-Had they noticed something was off about the Dream? "I see it."
+Had they noticed something was off about the Dream?
+
+"I see it."
 
 "Yes, that satyr deceived us, Ariden."
 
@@ -124,7 +128,9 @@ Another unfamiliar voice said, "We don't need the satyrs' help. Ulthalesh is rig
 
 "But Ulthalesh doesn't look the same as the eredar's records described," another Dark Rider said.
 
-"We just need to take it back and hand it over to our master. The rest is for our master to judge," the deep voice said. "To our master," the Dark Riders said in unison.
+"We just need to take it back and hand it over to our master. The rest is for our master to judge," the deep voice said.
+
+"To our master," the Dark Riders said in unison.
 
 No sooner had the words faded than the clang of metal came even more vividly — almost as if passing right behind him. Jace felt a sudden, crushing fear grip his neck.
 

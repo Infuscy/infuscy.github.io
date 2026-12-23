@@ -8,7 +8,7 @@ Jace pointed at the "shield" on the ground, then clapped his hands, repeating bo
 
 Grede scrunched his nose like he didn't get it, then got tackled by a Violet Guard. Jace smacked the railing in frustration. When the dwarf finally fought his way free and glanced back through a tangle of legs and arms, Jace spun his finger in a cyclone motion, then clapped his hands again. Grede's expression froze. He understood. He definitely understood.
 
-The dwarf yanked the people grabbing him, reclaimed his "shield," tore off the wrapping, and touched the blade. He muttered something under his breath — impossible to hear over the noise of the chaotic hall — but then the sky outside the gates visibly darkened. In an instant, an eerie wind kicked up, howling and shrieking...
+The dwarf shook off the people grabbing him, reclaimed his "shield," tore off the wrapping, and touched the blade. He muttered something under his breath — impossible to hear over the noise of the chaotic hall — but then the sky outside the gates visibly darkened. In an instant, an eerie wind kicked up, howling and shrieking...
 
 "What are you doing here, apprentice?" a Kirin Tor guard asked, walking up beside him.
 

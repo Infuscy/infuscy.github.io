@@ -6,7 +6,7 @@ In the depths of a chamber with a half-closed stone door, Sabellian sat on a cha
 
 "What did you two talk about with Vorpil?" Sola asked, confused.
 
-"Ask him." Sabellian said. "From back there, I knew we were on the same page."
+"Ask him," Sabellian said. "From back there, I knew we were on the same page."
 
 "Draining Murmur's soul." Jace took a shelled seed from a handful he was holding and bit into it. "Then we achieve our final goal."
 
@@ -18,7 +18,7 @@ In the depths of a chamber with a half-closed stone door, Sabellian sat on a cha
 
 "So how do you get at Murmur's soul?" Sola said. "Or did you already convince Vorpil?"
 
-"That otherworldly elemental is sealed in the deepest part of this palace, a place called the Screaming Hall." Sabellian said. "We'll find a way in."
+"That otherworldly elemental is sealed in the deepest part of this palace, a place called the Screaming Hall," Sabellian said. "We'll find a way in."
 
 "Why don't we just kill Vorpil, Prince, and take over the Shadow Council? That was the plan anyway!" Needleflame's orc eyes widened. "Once we do that, we can go in whenever we want..."
 
@@ -26,17 +26,17 @@ In the depths of a chamber with a half-closed stone door, Sabellian sat on a cha
 
 "For another." He set the skull down in his palm. "Right now, Vorpil might be the only one who knows how to control Murmur. Until we've thoroughly studied the incantations in the Codex of Blood, we'd better not send him to his death."
 
-"Or at least trick him into dealing with Murmur before he dies." Jace said.
+"Or at least trick him into dealing with Murmur before he dies," Jace said.
 
 "On what pretext?" Sabellian asked.
 
-"There are plenty of reasons." Jace said. "He just convinced us not to banish Murmur on Magtheridon's orders..."
+"There are plenty of reasons," Jace said. "He just convinced us not to banish Murmur on Magtheridon's orders..."
 
 "Magtheridon ordered Murmur banished?" Sola asked in surprise.
 
-"Of course that was a lie." Sabellian said. "The vigilance you showed me back in the Arcane Sanctum, madam, has been thoroughly undone by that question."
+"Of course that was a lie," Sabellian said. "The vigilance you showed me back in the Arcane Sanctum, madam, has been thoroughly undone by that question."
 
-"I couldn't care less about you lot's good opinion." Sola said flatly.
+"I couldn't care less about you lot's good opinion," Sola said flatly.
 
 "Never mind him." Jace patted Sola's wrist, then grabbed another handful of seeds from beside her, nibbling as he continued. "If he wants us to believe the Shadow Council can control Murmur, I think it's only natural for emissaries from Karabor to take a look inside the Screaming Hall, wouldn't you say?"
 
@@ -44,25 +44,25 @@ In the depths of a chamber with a half-closed stone door, Sabellian sat on a cha
 
 Jace nodded. "Then, while we're in there, we create chaos — while Vorpil still has the ability to bind that elemental — and devour its soul. Of course, that's assuming we figure out what's in the Codex of Blood first."
 
-"Best to do it after we deal with the Auchenai Exarch." Sabellian said. "We show our strength a little, prove our good faith to Vorpil."
+"Best to do it after we deal with the Auchenai Exarch," Sabellian said. "We show our strength a little, prove our good faith to Vorpil."
 
-"Makes sense." Jace said.
+"Makes sense," Jace said.
 
-"I want to fight in the assault on the Auchenai too, Prince." Needleflame said seriously.
+"I want to fight in the assault on the Auchenai too, Prince," Needleflame said seriously.
 
-"No, you don't." Jace said. "While the cult attacks the Auchenai crypts, you need to grab as many soul shards as you can and bring them to the ritual circle Morophil is guarding. The imp knows the way. You go with him."
+"No, you don't," Jace said. "While the cult attacks the Auchenai crypts, you need to grab as many soul shards as you can and bring them to the ritual circle Morophil is guarding. The imp knows the way. You go with him."
 
-"You promised I'd get to be a warrior." Needleflame said irritably. "And instead I'm stuck doing sneaky thief work!"
+"You promised I'd get to be a warrior," Needleflame said irritably. "And instead I'm stuck doing sneaky thief work!"
 
 "What sneaky thief work?" Jace said. "If you don't get the soul shards, I can't transmit the method of connecting Draenor and Azeroth to the other side. Then we can't go home. The Burning Legion wins. Prince Sabellian and I will be trapped here forever. If that doesn't make you a great warrior fighting the Burning Legion, I don't know what does."
 
 Needleflame licked her lips, glanced at Sola, and asked, "Is that true?"
 
-"Of course it's true." Sola said.
+"Of course it's true," Sola said.
 
 Sabellian smiled. "More importantly, you agreed to behave when we came here, Needleflame. Fighting a bunch of necromancers is no big deal. Once the demon army is besieging Auchindoun, you won't be complaining about a shortage of enemies."
 
-"I'm not afraid." Needleflame said. "I hope it comes to that!"
+"I'm not afraid," Needleflame said. "I hope it comes to that!"
 
 Sola said worriedly, "So the final battle really is unavoidable."
 
@@ -82,9 +82,9 @@ Sabellian grinned smugly. "He should regret assigning two female orcs to watch u
 
 "What?" Jace asked.
 
-"I am using my lower half to weave a tight underground intelligence network in this labyrinth, Master Naigag." Sabellian said gravely. "This is for the sake of our... group. No — it's for the Lord of Karabor, the great Magtheridon!"
+"I am using my lower half to weave a tight underground intelligence network in this labyrinth, Master Naigag," Sabellian said gravely. "This is for the sake of our... group. No — it's for the Lord of Karabor, the great Magtheridon!"
 
-"There's no need to dress it up so nicely, Master Naihogar." Sola said.
+"There's no need to dress it up so nicely, Master Naihogar," Sola said.
 
 "Still a more reasonable excuse than 'replenishing mana,' wouldn't you say?" Sabellian's eyes slid toward Jace. Sola sighed faintly. Needleflame let out a delighted snicker.
 
@@ -94,6 +94,6 @@ The black dragon prince's shoulders shook with laughter. He reached for the nuts
 
 Jace stopped mid-chew and looked at the table. Sure enough, all the shells were piled in front of him. Everyone else had been too caught up in the conversation.
 
-"Your shelling speed is truly astonishing, even with those sharp saber teeth." The black dragon prince said. "I can't help but wonder if you've got the soul of a kaliri bird living inside you."
+"Your shelling speed is truly astonishing, even with those sharp saber teeth," the black dragon prince said. "I can't help but wonder if you've got the soul of a kaliri bird living inside you."
 
 Jace spit out what was left in his mouth and grinned. "I figured you all wouldn't be interested in these seeds, so I'd save you the trouble."

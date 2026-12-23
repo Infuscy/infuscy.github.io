@@ -18,7 +18,7 @@ That was just Ursula's way. If she was working on something that excited her, sh
 
 "It's been five days since Marshal Lothar's funeral, and only half a day was sunny, Khadgar." Jace glanced at Vaelastrasz beside him. "Besides, we're not taking a goblin zeppelin. We're not that delicate. If it's really a problem, you can convince 'the master' here to take us to Kalimdor."
 
-"Enough, Sesso." Vaelastrasz said. "At least don't make jokes like that in front of outsiders!"
+"Enough, Sesso," Vaelastrasz said. "At least don't make jokes like that in front of outsiders!"
 
 "I'm an outsider now, Master Vaelan?" Khadgar leaned in and lowered his voice. "I thought after you told me the secret about you and Master Krasus, I was considered one of the family."
 
@@ -80,17 +80,17 @@ Thank goodness they had Needleflame now. Otherwise asking Sola to carry this who
 
 Grede watched Needleflame splashing through the waves on the jetty, then looked at Vereesa and Sola, sidled up to Jace, and whispered, "That demon came too, right?"
 
-"She's staying to protect my parents. We're not hunting demons this time, and her power would be wasted." Jace said.
+"She's staying to protect my parents. We're not hunting demons this time, and her power would be wasted," Jace said.
 
 "Having her in Stormwind means the Kirin Tor can worry less about a lot of things while investigating the Nathrezim," Khadgar said.
 
-"The Dagger Society will also investigate the Nathrezim quietly, Khadgar." Jace said. "Don't tell the other Kirin Tor members — we don't know who the Nathrezim might be hiding among. But if the Dagger Society's investigation conflicts with the Kirin Tor's, I hope you can give them some leeway."
+"The Dagger Society will also investigate the Nathrezim quietly, Khadgar," Jace said. "Don't tell the other Kirin Tor members — we don't know who the Nathrezim might be hiding among. But if the Dagger Society's investigation conflicts with the Kirin Tor's, I hope you can give them some leeway."
 
 "You don't have to tell me." The archmage nodded.
 
 Sola snuck a glance at Vereesa, looking almost amused. Vereesa stared serenely at the sea, utterly indifferent, as if she hadn't heard a thing.
 
-"Looks like we're all here. Let's go." Jace said.
+"Looks like we're all here. Let's go," Jace said.
 
 "Excellent." Grede clapped his hands.
 

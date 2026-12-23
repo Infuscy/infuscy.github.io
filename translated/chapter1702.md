@@ -68,7 +68,7 @@ The ranger relaxed a little. Grede's shout came from behind: "Wait, no fighting?
 
 "Why aren't there any big animals?" Needleflame called over. "I was hoping to see one of those 'thunder lizards' Jace Sesso keeps scaring me with!"
 
-"There's no animal bigger than you." Jace shouted toward the green dragons. "Let's just find a place to land!"
+"There's no animal bigger than you." Jace shouted toward the green dragon. "Let's just find a place to land!"
 
 "The north looks good," Vereesa said.
 

@@ -2,7 +2,7 @@
 
 Since the situation on the other side was completely unknown, Jace had Kallrez temporarily close the rift to prevent anything from squeezing through — or noticing the existence of the teleportation rift. Even though that side was silent as the dead.
 
-Right now, there still hung in the air a trace of otherworldly breath that clearly didn't belong to the Tower of Ilgalar.
+Right now, there still hung in the air a trace of otherworldly air that clearly didn't belong to the Tower of Ilgalar.
 
 A group of them sat on the library level looking at each other. Jace had just described what he'd seen on the other side, and none of them quite knew how to react.
 
@@ -66,9 +66,9 @@ Of the most important cities the draenei had built on Draenor, aside from the Te
 
 Although the Shadow Council had summoned the otherworldly elemental lord Murmur, triggering a massive explosion that destroyed Auchindoun and conquered the city, countless draenei defenders had survived and hidden in the ruins. Some of these defenders even survived until the Dark Portal was reopened twenty years later.
 
-But by then, their final leader, Maladaar — a powerful follower of the Holy Light — had been driven insane by uncontrolled emotions of corruption from Auchindoun's failure and the deaths of countless comrades, turning to Shadow and necromantic magic.
+But by then, their final leader, Maladaar — a powerful follower of the Holy Light — had been driven insane by uncontrollable, corrupting emotions over Auchindoun's fall and the deaths of countless comrades, turning to Shadow and necromantic magic.
 
-If he were still sane enough, he might actually be able to help this group. After all, the draenei should have attacked the orcs in Auchindoun alongside the Expedition soldiers. Unfortunately, that had been before Draenor's great explosion. Jace had no way of gauging his current state, so they'd have to be as careful as possible.
+If he were still sane enough, he might actually be able to help this group. After all, the draenei would have attacked the orcs in Auchindoun alongside the Expedition soldiers. Unfortunately, that had been before Draenor's great explosion. Jace had no way of gauging his current state, so they'd have to be as careful as possible.
 
 Another clue was that Jace hadn't sensed any traces of demons on the other side of the portal.
 
@@ -90,7 +90,7 @@ The Burning Legion demons and the arakkoa who pursued dark magic had been drawn 
 
 "So we could be surrounded by countless vengeful spirits," Vereesa said.
 
-Having experienced the dark energy from Karazhan spreading through Duskwood and raising the entire Raven Hill, the Farstriders familiar with this region had a very clear idea of what happened when dark magic got mixed up with graveyards.
+Having experienced the dark energy from Karazhan spreading through Duskwood and raising the entire Raven Hill, a Farstrider familiar with that region had a very clear idea of what happened when dark magic got mixed up with graveyards.
 
 "Damn it," Grede frowned and let out a long sigh. "Why do we have to deal with ghosts in another world too? Are you serious, Jace? I still have nightmares about that troll temple! The winding passageways were designed specifically to piss me off — like you'd never find the exit."
 

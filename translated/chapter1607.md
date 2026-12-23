@@ -62,7 +62,7 @@ Vaelastrasz looked at him for a moment. "If a young red dragon said that to me, 
 
 "Any other questions?" Vaelastrasz asked as they walked.
 
-"Actually, yes." Jace said. "What would happen if a humanoid and a dragon had offspring?"
+"Actually, yes," Jace said. "What would happen if a humanoid and a dragon had offspring?"
 
 "Wh... what?" Vaelastrasz sounded like he couldn't believe what he'd heard.
 
@@ -70,7 +70,7 @@ Vaelastrasz looked at him for a moment. "If a young red dragon said that to me, 
 
 "The Wizard's Sanctum didn't deny you advancement to full mage, did it? And now you're running to me for help with a dragonfolk research report, hoping to score extra credit?" Vaelastrasz asked.
 
-"You know more than I thought." Jace said. "But you're underestimating me. Master Andromath agreed I could advance to full mage ages ago. I just never got around to going through the process."
+"You know more than I thought," Jace said. "But you're underestimating me. Master Andromath agreed I could advance to full mage ages ago. I just never got around to going through the process."
 
 "The process?" Vaelastrasz smirked. "From what I know, there have been many cases of dragons associating with mortals. But most of them involve Ysera's children and the Kaldorei, or the Spell-Weaver's offspring and the Quel'dorei. Others... even if they happened, probably didn't get recorded, you know, because of the lifespan difference. But there are exceptions. Rumor has it that Aegwynn and Lord Arcanagos had a relationship beyond friendship. But it's just rumor."
 

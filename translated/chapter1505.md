@@ -16,7 +16,7 @@ The little black dragon was backing through the door, gesturing wildly to the ra
 
 "You'll regret not sticking around to see it," Needleflame said.
 
-"That mage told us it was an undead creature from a place called Zul'Drak." Sola said. "Evidence related to a mysterious plague that Kirin Tor scouts brought back from Northrend."
+"That mage told us it was an undead creature from a place called Zul'Drak," Sola said. "Evidence related to a mysterious plague that Kirin Tor scouts brought back from Northrend."
 
 Jace nodded. This was probably a good thing. Zul'Drak was the territory of the ice troll empire; finding ice trolls transformed into undead meant the Kirin Tor should realize the mysterious plague's influence was spreading. The more evidence like this piled up, the sooner the Alliance in Lordaeron would take it seriously.
 
@@ -36,7 +36,7 @@ Vereesa nearly choked on a piece of venison, coughing several times. Needleflame
 
 "Khadgar didn't want me telling anyone." Jace ran his fingers over the wrapping of Ulthalesh. "But now this involves more than just me... Are you sure this room is safe, Vereesa? No Kirin Tor listening spells?"
 
-"This room is reserved for our kingdom's ambassadors." Vereesa said. "Don't worry about security. And definitely not about eavesdropping."
+"This room is reserved for our kingdom's ambassadors," Vereesa said. "Don't worry about security. And definitely not about eavesdropping."
 
 "What about elves listening in?" Needleflame whispered.
 
@@ -56,7 +56,7 @@ So this little menace only had nerve around him. He really had spoiled her too m
 
 "Did you ever think about why he asked you to go along, Jace?" Sola asked. "If it hadn't been dangerous, would he have thought of you?"
 
-"I'd just agreed to tear up the Book of Fel Names for him." Jace said. "I thought him letting me into Karazhan's Great Library was some kind of repayment. But we made it out alive, barely. Still, there were things we couldn't figure out. For instance, Lady Aegwynn apparently already knows I have Ulthalesh."
+"I'd just agreed to tear up the Book of Fel Names for him," Jace said. "I thought him letting me into Karazhan's Great Library was some kind of repayment. But we made it out alive, barely. Still, there were things we couldn't figure out. For instance, Lady Aegwynn apparently already knows I have Ulthalesh."
 
 "How did she know?" Sola picked up her wine glass.
 
@@ -64,7 +64,7 @@ So this little menace only had nerve around him. He really had spoiled her too m
 
 The Ranger Lord stepped to the window, practically steaming. "But what if Aegwynn does know? Does she plan to listen to a demon's manipulation, hunt down the master of Ulthalesh, and 'redeem' her teacher — even after her target risked his life to clean up the disaster her son caused? Let her come!"
 
-"I'm not afraid either, Jace." Sola said. "As long as I live, I won't let her hurt you."
+"I'm not afraid either, Jace," Sola said. "As long as I live, I won't let her hurt you."
 
 "Is there going to be a fight?" Needleflame asked.
 

@@ -36,7 +36,9 @@ Heading toward the alchemy lab, before he'd even reached the door Ursula poked h
 
 "Just up north. It's not like I was in Kalimdor," Jace said with a smile.
 
-Entering the alchemy lab, Ursula brewed a cup of herbal tea and handed it to Jace. "But it feels like you were gone a month, almost…" Jace held the warm tea. "What?"
+When they entered the alchemy lab, Ursula brewed a cup of herbal tea and handed it to Jace. "But it feels like you were gone a month, almost…"
+
+Jace held the warm tea. "What?"
 
 Ursula leaned against the desk and took a sip, her eyes flicking over Jace's. "You seem like you've got your spirit back. You're not all skin and bones and run-down like before. I'm glad to see you've recovered from whatever happened at the Dark Portal. Actually, I think you're even better than before — you've grown so tall, after all. You're turning into quite the handsome young man."
 
@@ -70,7 +72,9 @@ Without Ursula, Jace never could have gotten his hands on all those potions in t
 
 "What?" Jace asked.
 
-"Forget it." The alchemist waved her hand. "There's really nothing I need you to do. Just knowing you're alive is enough." Jace said, "Say it. If I can't get it, then I can't — but if I can, I'll find a way to help you."
+"Forget it." The alchemist waved her hand. "There's really nothing I need you to do. Just knowing you're alive is enough."
+
+Jace said, "Say it. If I can't get it, then I can't — but if I can, I'll find a way to help you."
 
 "That serious?"
 

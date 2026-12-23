@@ -80,7 +80,9 @@ The breastplate of the golem clanged to the ground, snapping Jace — who had be
 
 This Flame Shock was far more powerful than any Jace had managed before. But Jace could also clearly feel the heat of the fire rapidly leaving him.
 
-"The elementals are angry, Sesso." The dwarf leaned against the window and looked outside. "Your rude behavior offended the elementals!" Jace said innocently, "I just wanted to try… and I was following your instructions."
+"The elementals are angry, Sesso." The dwarf leaned against the window and looked outside. "Your rude behavior offended the elementals!"
+
+Jace said innocently, "I just wanted to try… and I was following your instructions."
 
 "I didn't think the elementals would respond to you at all!" Ruige sighed. "But it's no big deal. You can try to beg the elementals for forgiveness. I'm sure it's only temporary. After all, elementals only disappoint you if they have expectations of you. A complete fool isn't even worth the elementals' anger!"
 

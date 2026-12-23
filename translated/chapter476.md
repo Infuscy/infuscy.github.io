@@ -48,7 +48,7 @@ Morophil said, "Oh, Lady Surena Caledon, you must be quite something yourself, t
 
 Hearing that, Jace glanced at the incubus.
 
-So he was an unusually high-ranking succubus too? Clearly.
+So he was an unusually high-ranking incubus too? Clearly.
 
 A pleasure-demon — Jace wasn't quite sure what sort of demon that was in the Twisting Nether — but if Surena had summoned him… well, it wasn't exactly surprising.
 
@@ -56,7 +56,7 @@ Jace recalled the incubus he'd chased through Old Town, the one Gakin had summon
 
 Gakres's twin horns curled high, and even folded tight against his back, his wings billowed like a cloak — never mind what they'd look like spread wide.
 
-But why would a succubus of this caliber have been subdued by Surena without any trouble at all?
+But why would an incubus of this caliber have been subdued by Surena without any trouble at all?
 
 Neither Erlan nor Ursula had mentioned Surena running into any danger while summoning him. Could it really have been the felhound Basadim's doing?
 
@@ -78,7 +78,7 @@ Gakres seemed to sense Jace sizing him up. He spoke softly. "Mr. Jace Sesso, hav
 
 "Having Mr. Sesso and Lady Morophil join our little gathering." Gakres's eyes, glinting with arcane light, flicked between Jace and Morophil.
 
-Jace didn't feel him attempting to seduce — but the danger in that gaze was no less than a psychic disruption spell.
+Jace didn't feel him attempting to seduce him — but the danger in that gaze was no less than a psychic disruption spell.
 
 Not to mention the fact that his lower half had been standing at full attention the whole time, like some kind of deliberate provocation.
 

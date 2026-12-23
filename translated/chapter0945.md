@@ -26,7 +26,7 @@ Jace went on. "The gold you offered is indeed no small sum. It's just not enough
 
 "You think all I want is to save my father so I can inherit his lands and title?" Katrana demanded. The politeness, the smile, the courtesy — all swept away in an instant.
 
-Jace met her silence with his own. Katrana parted her lips as if to speak, then stopped herself. After a moment she said, "Even when they slandered him as a warlock who meant to enslave King Terenas, as an evil sorcerer using a black dragon's death to exonerate himself — I never once thought of cutting myself off from the name Prestor."
+Jace answered only with silence. Katrana parted her lips as if to speak, then stopped herself. After a moment she said, "Even when they slandered him as a warlock who meant to enslave King Terenas, as an evil sorcerer using a black dragon's death to exonerate himself — I never once thought of cutting myself off from the name Prestor."
 
 Her voice went cold. "I once held out hope for you, Jace Sesso. And I'm not disappointed in you now either — because you're simply on the same level as everyone else."
 

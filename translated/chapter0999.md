@@ -60,11 +60,11 @@ A wisp of shadow slipped through the black dragon's fingers, but the dragon imme
 
 Jace, who had just urgently cast a Shadowstep and a Shadow Shield spell, gasped and spat out a mouthful of blood. Seeing the black dragon strike again without a moment's pause, he simply raised Ulthalesh, already glowing with blood-light.
 
-Seeing this blood-light, Onyxia's eyes clearly hesitated — but this claw carried tremendous force and a momentum that would destroy everything, and it was already too late to pull back. Jace swung the scythe to meet it head-on. A blinding flash of blood-light and metal collision, accompanied by a grinding noise that made one's whole body uncomfortable, Onyxia was yanked backward several steps by the burning chain behind her, a deep blood-colored mark already left in her palm.
+Seeing this blood-light, Onyxia's eyes clearly hesitated — but this claw carried tremendous force and a momentum that would destroy everything, and it was already too late to pull back. Jace swung the scythe to meet it head-on. There came a blinding flash of blood-light and a clash of metal, with a grinding noise that made one's whole body uncomfortable, and Onyxia was yanked backward several steps by the burning chain behind her, a deep blood-colored mark already left in her palm.
 
 Seizing the opportunity while Onyxia was injured, Jace immediately cast a Curse of Weakness on her, adding a layer of Curse of Agony on top.
 
-As the incantation was recited, Jace could practically hear Ulthalesh's scream with his naked ears. It wanted to devour the soul of the giant creature before it more than anything — but clearly it hadn't given much consideration to its master's strength or survival.
+As the incantation was recited, Jace could practically hear Ulthalesh's scream with his own ears. It wanted to devour the soul of the giant creature before it more than anything — but clearly it hadn't given much consideration to its master's strength or survival.
 
 The opponent wasn't some dragonkin, wasn't some Dark Rider... she was Deathwing's daughter.
 
@@ -86,7 +86,7 @@ At the same time, Jace seized this opportunity to continuously fire Shadow Bolts
 
 Instantly destroy both him and Grede completely.
 
-Recalling the force of Onyxia's claw that he'd just blocked with Shadow Shield, Jace had already lost much hope of defeating this she-dragon deep down. Grede was also being restricted of too much power in this strange elemental plane. If he could call upon the power of the storm now, this continuous hammering would already have inflicted extremely serious damage on the black dragon — even if she was Onyxia.
+Recalling the force of Onyxia's claw that he'd just blocked with Shadow Shield, Jace had already lost much hope of defeating this she-dragon deep down. Grede was also cut off from too much of his power in this strange elemental plane. If he could call upon the power of the storm now, this continuous hammering would already have inflicted extremely serious damage on the black dragon — even if she was Onyxia.
 
 But just then, Jace felt that while the opponent's power had barely been depleted at all, the chain binding Onyxia's tail suddenly dimmed, shattering like a cloud of dust. Onyxia laughed wildly and whipped her long tail around, shaking her head to fling Grede away. She stared at Jace and said, "Game on!"
 
@@ -122,7 +122,7 @@ Jace sprinted toward Grede, who was crawling with difficulty toward his warhamme
 
 "Maybe I shouldn't have charged in here without asking anything first. Sorry." Grede lay on his back clutching his warhammer. After taking that blast, he had almost no strength left either.
 
-"Save the apologies." Jace raised his head and stared at the black dragon's silhouette. "Just don't go saying you save my life every other time from now on."
+"Save the apologies." Jace raised his head and stared at the black dragon's silhouette. "Just don't go saying you saved my life every other time from now on."
 
 "Sola told you?"
 

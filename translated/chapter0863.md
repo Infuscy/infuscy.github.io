@@ -8,7 +8,7 @@ But then, Jace's group was either blessed folk with strong constitutions, a dwar
 
 So for them, the furbolgs' food was nutritious and energy-rich. After resting in the cave for a bit, they set out the next day before dawn under the furbolg hunter's lead.
 
-Before leaving, Jace warned the furbolgs about a group of ill-intentioned Dark Riders heading their way. He described the demonic sword he carried, Apocalypse, in as much detail as he could, and convinced them not to go looking for these outside intruders — otherwise a lot of innocent furbolgs might die.
+Before leaving, Jace warned the furbolgs about a group of ill-intentioned Dark Riders heading their way. He described the demonic sword their leader carried, Apocalypse, in as much detail as he could, and convinced them not to go looking for these outside intruders — otherwise a lot of innocent furbolgs might die.
 
 Maybe because Jace himself was quite wary of that sword, his description was rather terrifying, and it left the furbolgs a little unsettled. However, upon learning that the Dark Riders had also come here searching for that curse, the furbolgs relaxed slightly.
 
@@ -20,7 +20,7 @@ And judging by the direction the guide furbolg hunter had indicated for the dark
 
 The furbolg hunter's name was Kenluk. As a relatively young Frostmaul furbolg, his white fur was extremely thick, and his whole build was broad and robust. He stood roughly two-point-three to two-point-four meters tall, by rough estimate.
 
-More importantly, he knew some Elvish, which was no small feat in this remote Frostwhisper Gorge.
+More importantly, he knew some Elvish, which was no small feat in this remote Darkwhisper Gorge.
 
 After all, even their leader — that old furbolg — had Elvish skills about on par with Jace's, and probably not even as good as Jace's current level.
 

@@ -14,7 +14,7 @@ The flamewaker chuckled. "Then have you ever wondered why, having consumed most 
 
 The flamewaker lord suddenly felt something grip his throat. Chains of darkness bound his arms and chest tight. They hadn't restrained his neck or head, but shadow magic control had already silenced him.
 
-Gehennas's features twisted rapidly, turning fierce and savage. He tried to scream but couldn't. His consciousness began fighting desperately against Jace's shadow control, but the badly wounded flamewaker was on his last legs — he couldn't even cast his own Gehennas's Curse.
+Gehennas's features twisted rapidly, turning fierce and savage. He tried to scream but couldn't. His consciousness began fighting desperately against Jace's shadow control, but the badly wounded flamewaker was on his last legs — he couldn't even cast his own curse.
 
 On top of Asphyxiate, Jace raised Ulthalesh without hesitation and added a Curse of Agony and a Corruption. The wound in Gehennas's chest festered quickly, purple-red lava oozing from the shadow-corrupted gash.
 
@@ -22,7 +22,7 @@ Before long, the towering flamewaker collapsed. After a few convulsions, he lay 
 
 "Why didn't you let him finish, Jace?" Grede asked.
 
-"He was just trying to create a rift between us and the Prince of Air's soul, Thunderfist." Morophil said. "The master made the right call."
+"He was just trying to create a rift between us and the Prince of Air's soul, Thunderfist," Morophil said. "The master made the right call."
 
 The demon looked at Vereesa and Sola nearby and continued: "Right now, our most important goal is destroying all the fire runes. This flamewaker lord is treacherous. He knew that once he told us Shazzrah's method for devouring the Prince of Air's soul, it would mean the Prince of Air's risk in siding with us was far greater than staying imprisoned by the Firelord, who didn't know the method."
 

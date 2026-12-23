@@ -36,7 +36,7 @@ Jace tried to read something from Kel'Thuzad's demeanor, but the Violet Hold gav
 
 As Archmage Kassan had said, Kel'Thuzad was isolated in another dimension. So while he couldn't use magic, Jace also couldn't sense his emotions at all — he couldn't rely on reading shadow energy to determine whether he was lying.
 
-"I'm not here for that reason." Jace asked. "I've always had one question — why? Why me?"
+"I'm not here for that reason," Jace said. "I've always had one question — why? Why me?"
 
 "I thought you'd figured that out by now," Kel'Thuzad said. "From the moment you revealed the existence of the 'Three Artifacts' to all of Dalaran — no, from the moment you decided to use Drain Life to kill that whelp — you caught Deathwing's attention. It's like not needing to see a drop of water fall into a lake to know ripples will spread. He knew your future would be anything but ordinary."
 
@@ -80,14 +80,14 @@ Even without sensing emotions, Jace could see the confidence on Kel'Thuzad's fac
 
 "Kel'Thuzad is no young man, Master Kassan." Jace walked up to him. "I was wondering — if an elderly mage prisoner were to pass away in prison, where would you bury him?"
 
-"After investigating the cause, notify the family, and send him home." Kassan said. "If there's no special cause of death, no known hometown, and no family or friends to contact, he'd generally be sent to the Sepulcher cemetery. However, while Kel'Thuzad has been expelled from the Kirin Tor, he was once a member of the Council of Six and a student and close friend of Archmage Antonidas. I imagine the master of Dalaran would have other arrangements."
+"After investigating the cause, notify the family, and send him home," Kassan said. "If there's no special cause of death, no known hometown, and no family or friends to contact, he'd generally be sent to the Sepulcher cemetery. However, while Kel'Thuzad has been expelled from the Kirin Tor, he was once a member of the Council of Six and a student and close friend of Archmage Antonidas. I imagine the master of Dalaran would have other arrangements."
 
 "Could I meet with Archmage Antonidas?" Jace asked.
 
-"I am the warden of the Violet Hold." Kassan said. "If you wish to see Archmage Antonidas, you can go directly to the Violet Citadel, Mr. Sesso. You don't need my permission."
+"I am the warden of the Violet Hold," Kassan said. "If you wish to see Archmage Antonidas, you can go directly to the Violet Citadel, Mr. Sesso. You don't need my permission."
 
 "I'll go see him, then." Jace nodded. "Also, will my two friends be kicked out when I leave the Violet Hold?"
 
-"Of course not." Kassan said. "I'll assign a knowledgeable mage to continue guiding them through the demon and void creature exhibits."
+"Of course not," Kassan said. "I'll assign a knowledgeable mage to continue guiding them through the demon and void creature exhibits."
 
 "Thank you very much, Master Kassan." Jace nodded, then turned and hurried toward the passage exit.

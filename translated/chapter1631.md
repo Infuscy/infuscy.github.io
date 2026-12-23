@@ -36,7 +36,7 @@ Khadgar said, "The misunderstanding has been cleared up. Fortunately, Jace Sesso
 
 Varian glanced at Khadgar, a flicker of doubt in his eyes—though it was gone in an instant, and Jace couldn't quite parse what he was weighing.
 
-"You're not being overly sensitive. That is exactly what's happening." Varian said. "In fact, before Lord Tirion Fordring brought news from Lordaeron, I hadn't seriously considered these sporadic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know, the black dragons have always been entangled with Teron Gorefiend and the death knights. But based on the information at hand, I'm increasingly convinced that—"
+"You're not being overly sensitive. That is exactly what's happening," Varian said. "In fact, before Lord Tirion Fordring brought news from Lordaeron, I hadn't seriously considered these sporadic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know, the black dragons have always been entangled with Teron Gorefiend and the death knights. But based on the information at hand, I'm increasingly convinced that—"
 
 The king turned to Jace again.
 
@@ -44,7 +44,7 @@ Khadgar finished quietly, "Your Majesty, you also realize this might be aimed at
 
 "Yes." Varian agreed. "If I were the black dragon prince, I'd try something similar. The Alliance's preparations for the decisive battle at Blackrock Spire are inseparable from Jace's efforts. He himself is one of our key offensive weapons. If someone could shake the Alliance's trust in him, it would severely weaken our offensive."
 
-"If you look at it that way, your encounter with the Silver Hand at Three Corners was truly dangerous, Jace." Khadgar said. "If Taelan Fordring—or his father—had been seriously injured or killed in that conflict, it's hard to say what direction this hard-won coalition campaign would take. Those Silver Hand knights would have had a hard time getting the better of you and Lady Morophil, I'll give them that."
+"If you look at it that way, your encounter with the Silver Hand at Three Corners was truly dangerous, Jace," Khadgar said. "If Taelan Fordring—or his father—had been seriously injured or killed in that conflict, it's hard to say what direction this hard-won coalition campaign would take. Those Silver Hand knights would have had a hard time getting the better of you and Lady Morophil, I'll give them that."
 
 "Though a king probably shouldn't say this, it might actually be a good thing." Varian gripped the edge of the table. "Lord Tirion Fordring has already sent his apology letter. I can tell his apology for offending Jace is genuine, and he's clarified the Silver Hand's position. He also reiterated Archbishop Alonsus Faol's stance on Jace."
 
@@ -52,7 +52,7 @@ Khadgar finished quietly, "Your Majesty, you also realize this might be aimed at
 
 "That's true." Khadgar let out a slight sigh and glanced sideways. "But the prerequisite is that your dark magic is indeed being used against the black dragon, Jace. Shadow energy isn't as easy to control as Arcane. You need to be sure."
 
-"Mathias already reminded me of that." Jace said. "I probably won't be attacking from the front with the Dark Iron dwarves and the Alliance army. With the help of Master Vaelan—Master Krasus's student—I'll approach from the flank and help the main force take those tough strongpoints, to minimize any misunderstandings."
+"Mathias already reminded me of that," Jace said. "I probably won't be attacking from the front with the Dark Iron dwarves and the Alliance army. With the help of Master Vaelan—Master Krasus's student—I'll approach from the flank and help the main force take those tough strongpoints, to minimize any misunderstandings."
 
 Khadgar leaned sideways and said in a joking tone, "I nearly forgot you have a killer among your companions who can handle even Kil'jaeden's lieutenants."
 
@@ -64,7 +64,7 @@ Khadgar leaned sideways and said in a joking tone, "I nearly forgot you have a k
 
 After taking his leave from the king and stepping out of the tent, Jace looked at the large stack of iron boxes guarded by the Dark Iron dwarves in the distance and said to the archmage beside him, "I need to get this Elemental Earth to Stormwind City next. I'll find an alchemist to rush the Restorative Potions and prepare for the coming assault, Khadgar. If Ursula Deline successfully makes the Destruction Potion, I'll come straight to Lakeshire to let you know."
 
-"Then I'll wait for your news in Lakeshire." Khadgar said. "In the meantime, I'll carefully study Lord Kallrez's incantations. I've already made good progress over the past couple of nights—those two sections of the spell are quite complete, and we have the original working incantation as reference. You can rest assured."
+"Then I'll wait for your news in Lakeshire," Khadgar said. "In the meantime, I'll carefully study Lord Kallrez's incantations. I've already made good progress over the past couple of nights—those two sections of the spell are quite complete, and we have the original working incantation as reference. You can rest assured."
 
 The archmage took a deep breath and looked south. "Good news is coming from the Dark Portal. The draenei's efforts are bearing fruit. Meanwhile, Karazhan is slowly returning to normal. That's not my doing alone—without you, I couldn't have managed it."
 
@@ -78,6 +78,6 @@ The king watched the archmage's retreating figure as he left the gates of Morgan
 
 "What?" Jace asked.
 
-"He initially traced the rumors back to the Mage Quarter, so he focused his investigation on the mages of the Wizard's Sanctum—including your teacher, Master Malin." Varian said.
+"He initially traced the rumors back to the Mage Quarter, so he focused his investigation on the mages of the Wizard's Sanctum—including your teacher, Master Malin," Varian said.
 
 "But soon, SI:7's agents realized it wasn't the Wizard's Sanctum." He turned to face Jace. "It was the Kirin Tor."

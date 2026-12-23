@@ -28,7 +28,7 @@ Morophil raised a hand lightly toward the orc she'd kicked, who had been on the 
 
 "Who is controlling the dragonkin commander below? The mad one who charged into the allied ranks?" Morophil cut him off coldly.
 
-"You mean Captain Razorgore." The orc said.
+"You mean Captain Razorgore," the orc said.
 
 "Razorgore?" Morophil turned to look at Jace. Sazeno piped up, "He mentioned that name, master! He said it was a mad dragonkin general who told him about the shadow dragon egg! You must remember, master!"
 
@@ -38,7 +38,7 @@ Morophil raised a hand lightly toward the orc she'd kicked, who had been on the 
 
 "It's Master Gritok. Lord Victor Nefarius appointed him as the orb's controller..." The orc answered obediently.
 
-"Lead the way. Take us to him." Morophil said.
+"Lead the way. Take us to him," Morophil said.
 
 "How convenient. It's very close from here, noble mistress." The orc bobbed his head eagerly. "I was actually in charge of guarding the controller, Master Gritok, so we'll be there soon..."
 
@@ -50,7 +50,7 @@ Morophil followed, looking back with a smug expression. Jace muttered, "Hurry up
 
 "Oh? Vomiting? That's a new game..." The succubus covered her mouth with a soft gasp.
 
-This demon didn't care at all about the allied soldiers below, but Jace wasn't in the mood to banter with her. Fortunately, the orc moved fast enough. His chest injury from the kick looked serious -- he limped with every step -- but whether from the overwhelming "love" for Morophil, he still forced himself forward at a brisk pace. It was almost touching.
+This demon didn't care at all about the allied soldiers below, but Jace wasn't in the mood to banter with her. Fortunately, the orc moved fast enough. His chest injury from the kick looked serious -- he limped with every step -- but, thanks to his overwhelming "love" for Morophil, he still forced himself forward at a brisk pace. It was almost touching.
 
 "What's going on down there with those two? You, Rudta, Bigg -- take some men down to check! Lord Nefarius ordered that the orb must not falter before Captain Razorgore dies! Do you want them to throw me to Chromaggus as a snack?!"
 

@@ -114,7 +114,7 @@ Then why had she been captured after returning to Eldre'Thalas?
 
 Perhaps to obtain even greater magical power to attempt entering Scavell's dream fragment again. Or perhaps to search for a treasure that could break the Dream — after all, Eldre'Thalas was Azshara's treasury.
 
-Thinking here definitely wouldn't yield any clues.
+Thinking about it here definitely wouldn't yield any clues.
 
 Sola continued, "After wasting some time, I discovered that they actually responded to my calls. I called for them to leave just as I would dispel the ordinary trees and plants blocking my path in the Dream. But I knew this wasn't my own power."
 

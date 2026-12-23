@@ -132,7 +132,7 @@ Jace quickly glanced at Vereesa, then asked, "Do you know about the Taralfsin Cr
 
 She lowered her voice. "I'm not going to help you steal that thing from the Violet Hold, Jace Sesso. Forget me — even if Kel'Thuzad lost his mind, he couldn't do it!"
 
-"No, no, Amy." Vereesa said quickly. "Grand Magister Belo'vir plans to install a fragment of the Taralfsin Crystal in the Tower of Ilgalar after the renovation work is complete."
+"No, no, Amy," Vereesa said quickly. "Grand Magister Belo'vir plans to install a fragment of the Taralfsin Crystal in the Tower of Ilgalar after the renovation work is complete."
 
 Amy looked stunned, as if she hadn't quite understood what Vereesa was saying.
 

@@ -72,7 +72,7 @@ Mosa hesitated as she surveyed the woodland. The thick grove and hills before he
 
 "Queen Ysera's spirit has returned to the Emerald Dream, Mosa Woodmane." The archdruid gazed at the lush, garden-like mound. "Though the human leaders in that capital succeeded in stopping the Defiler's mad attempt to drain the souls of the entire city... Ysera, still recovering from the Nightmare, could not withstand his power."
 
-"Returned... to the Dream." Mosa murmured.
+"Returned... to the Dream," Mosa murmured.
 
 "Now is not the time for grief," the archdruid said. "Though the portal, deprived of the Defiler's support, has collapsed, tens of thousands of demons have already set foot in this wounded world. They won't just lie down and die."
 
@@ -86,7 +86,7 @@ Mosa stood frozen. She couldn't help recalling that familiar presence, that stra
 
 "Please... permit me, honored Archdruid." She stammered, then steadied her breathing and lowered her head. "Please allow me to go into that city to find them."
 
-"That place has been consumed by darkness, Mosa Woodmane. Until the land beneath is healed, even souls cannot escape its torment." Malfurion said. "We all wish to enter quickly, to find Jace Sesso and any possible survivors. But recklessness will only bring more needless death."
+"That place has been consumed by darkness, Mosa Woodmane. Until the land beneath is healed, even souls cannot escape its torment," Malfurion said. "We all wish to enter quickly, to find Jace Sesso and any possible survivors. But recklessness will only bring more needless death."
 
 Mosa shook her head. "Then they would be..."
 

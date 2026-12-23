@@ -1,6 +1,6 @@
 ## Chapter 1348: Vorpil's Decision
 
-Vorpil was an accomplished Shadow Council warlock, but he was also quite old and frail, so he retired early.
+Vorpil was an accomplished Shadow Council warlock, but he was also quite old and frail, so he turned in early.
 
 That night, though, the group took the opportunity to discuss what to say when they met Vorpil the next day — how to guide him toward confirming that Blackheart was putting on an act.
 
@@ -58,7 +58,7 @@ If his guess was right, the reason Vorpil hadn't fully shared his suspicions wit
 
 The old warlock emerged from behind the altar, handed a bundle of scrolls to Sabellian, and asked, "Have you told Blackheart Master Magtheridon's orders?"
 
-"The master demands we deliver the orders directly to you, Master Vorpil." Sabellian said. "You are to build a portal in Auchindoun. Use all the soul energy in this draenei necropolis to summon a Legion lord and his demon soldiers to Draenor. He will help you coordinate with the Legion's forces to crush the Alliance and let the Legion rule this world completely."
+"The master demands we deliver the orders directly to you, Master Vorpil," Sabellian said. "You are to build a portal in Auchindoun. Use all the soul energy in this draenei necropolis to summon a Legion lord and his demon soldiers to Draenor. He will help you coordinate with the Legion's forces to crush the Alliance and let the Legion rule this world completely."
 
 Hearing these words, Vorpil was silent for a long time, head bowed. Finally, he said, "Come with me, guests of Karabor. There are some things I want to ask Master Magtheridon myself."
 

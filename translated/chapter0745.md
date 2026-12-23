@@ -30,7 +30,7 @@ The doom lord acted as though he hadn't heard the imp at all. He just let out a 
 
 "I feel like the dark magic you know is no less than any of those Shadow Council orc warlocks, Kagel," Martha asked. "Are you really just an outer member?"
 
-"After leaving the Shadow Council, I used some… unsavory methods to get a few incantations from my old master, Stein," the orc said with a grin.
+"After leaving the Shadow Council, Stein, I used some… unsavory methods to get a few incantations from my old master," the orc said with a grin.
 
 "What methods?" Gladys asked.
 
@@ -80,7 +80,7 @@ Him trying to reinvent the wheel in Azeroth — any weird spell he came up with 
 
 However, when he shared this thought with Morophil in the evening, her reaction surprised him quite a bit. "Hasn't master already 'invented' a spell?"
 
-"What?" Jace said, astonished. "I don't know I've invented any spell."
+"What?" Jace said, astonished. "I don't know of any spell I've invented."
 
 "Remember Shadowstep?" Morophil reminded him. "Of course, that might not be quite what you imagine invention to be."
 

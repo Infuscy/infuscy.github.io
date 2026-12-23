@@ -34,13 +34,13 @@ Last time they'd met, Jace had sensed that Vereesa's emotions were off, but he h
 
 "How should I know." Vereesa lowered her head. "Maybe when Grede told me we might be fighting a real ancient black dragon? Or maybe... after meeting Lady Katrana Prestor at the banquet?"
 
-Jace recalled Varian's words from yesterday and hesitated for a moment. "You wouldn't be because of the rumors between her and me..."
+Jace recalled Varian's words from yesterday and hesitated for a moment. "You wouldn't be feeling this way because of the rumors between her and me..."
 
 "Nonsense." Vereesa cut him off at once, staring at him. "How could I possibly be jealous of a human?" As she said it, she seemed to remember something and frowned almost imperceptibly.
 
 "Fine, she's a dragon — but that changes nothing."
 
-The half-open door pushed open and Sola entered first. "Good morning."
+The half-open door swung open and Sola entered first. "Good morning."
 
 Grede and Krasus followed behind her. The group exchanged greetings and embraces, like just another casual get-together of friends rather than the prelude to facing some terrifying foe.
 

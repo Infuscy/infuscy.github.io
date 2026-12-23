@@ -86,7 +86,7 @@ Jace had never used it himself, because he'd never been summoned by the Dagger S
 
 Because Erlan Drudgemoor, as the Dagger Society's summoning ritual "lab rat," had once frantically practiced how to draw this circle more precisely, so for a while the whole training hall and lobby had been covered with these things.
 
-Although, just as Alionnis had said, reconstructing it through Purification Potion couldn't restore all the runes. But just this general appearance was already enough to make Jace unable to scrub this suspicion from his mind.
+Just as Alionnis had said, reconstructing it through Purification Potion couldn't restore all the runes. But just this general appearance was already enough to make Jace unable to scrub this suspicion from his mind.
 
 "I… have a rough idea." Jace parted his lips.
 

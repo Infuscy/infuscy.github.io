@@ -30,7 +30,7 @@ On his way out of the Mage Quarter, Jace noticed someone who seemed to be dresse
 
 Because of the Onyxia affair, the Church of the Holy Light and the Wizard's Sanctum had been in close contact lately, so there was nothing strange about a priest showing up here — the mages were used to it.
 
-What surprised Jace was that the priest was no other than Morgan Ladimore, who'd moved to Stormwind from Raven Hill not long ago.
+What surprised Jace was that the priest was none other than Morgan Ladimore, who'd moved to Stormwind from Raven Hill not long ago.
 
 When Jace looked over in that direction, Morgan noticed Jace too. He quickly wrapped up his conversation with the mage and walked over.
 

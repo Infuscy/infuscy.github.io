@@ -40,7 +40,7 @@ Jace looked at Needleflame for a moment, thinking. Why was he afraid of rain, an
 
 "Where's fun?" Needleflame asked. "Want to go drinking with me?"
 
-"Save that for Grede." Jace said. "Let's do something different. How about I take you fishing?"
+"Save that for Grede," Jace said. "Let's do something different. How about I take you fishing?"
 
 "Fishing?" Needleflame scratched her ear. "I don't know how to fish."
 
@@ -72,7 +72,7 @@ But Needleflame didn't see it that way at all. She stared at the quill floating 
 
 "No," Needleflame said.
 
-"A terrifying legend passed down among the citizens." Jace said. "They say there's a giant crocolisk in these canals... Of course, not as terrifying as the black dragon in the Mage Quarter."
+"A terrifying legend passed down among the citizens," Jace said. "They say there's a giant crocolisk in these canals... Of course, not as terrifying as the black dragon in the Mage Quarter."
 
 Needleflame narrowed her eyes unhappily. Jace coughed. "The black dragon in the Mage Quarter doesn't eat people. But according to the legend, this crocolisk really does. If you caught it, King Varian might even knight you."
 
@@ -94,7 +94,7 @@ But he was thinking: these old fish, seasoned veterans of countless Stormwind fi
 
 "Fish not biting is even LESS fun!" Needleflame grumbled.
 
-"Patience, Needleflame." Jace said. "When you finally catch one, you'll find it's way more interesting than jumping in and grabbing them. Even a warrior has to learn how to solve special problems without violence sometimes."
+"Patience, Needleflame," Jace said. "When you finally catch one, you'll find it's way more interesting than jumping in and grabbing them. Even a warrior has to learn how to solve special problems without violence sometimes."
 
 Needleflame sat back down with a scowl, as if she somewhat agreed.
 
@@ -108,13 +108,13 @@ Needleflame sat back down with a scowl, as if she somewhat agreed.
 
 "You're a tough one to please, you know that?" Jace sighed.
 
-"How about this — get Lady Morophil to teach me combat in the future." Needleflame said. "Back in Auchindoun... I saw how she butchered those demons. I want to learn how to fight in this form from her. And Vereesa is going to learn natural magic from Queen Ysera anyway. She can teach me then."
+"How about this — get Lady Morophil to teach me combat in the future," Needleflame said. "Back in Auchindoun... I saw how she butchered those demons. I want to learn how to fight in this form from her. And Vereesa is going to learn natural magic from Queen Ysera anyway. She can teach me then."
 
 "You don't hate her for being a demon anymore?" Jace asked.
 
 "She's an evil, sinister female demon. But she's too good." Needleflame leaned in. "I heard Khadgar say she single-handedly defeated a pit lord as strong as Magtheridon. Is that true?"
 
-"Absolutely true. Not a word of exaggeration." Jace said. "That pit lord was named Brutallus, the guardian of Kil'jaeden the Deceiver."
+"Absolutely true. Not a word of exaggeration," Jace said. "That pit lord was named Brutallus, the guardian of Kil'jaeden the Deceiver."
 
 "Quick, quick!" The black dragon bit her lip in excitement, grabbing Jace's cloak. "Promise me you'll have her teach me, and I'll forgive you, Jace Sesso!"
 

@@ -8,7 +8,7 @@ Jace guessed it was because this place was simply too close to Maraudon. Even th
 
 Jace knew this place. He even remembered there was an isolated island and bay to the north, occupied by naga.
 
-But in the game, he'd never considered why this place looked so much more normal than the interior of Desolace — it just had struck him as a bit off.
+But in the game, he'd never considered why this place looked so much more normal than the interior of Desolace — it had just struck him as a bit off.
 
 Having made a full circuit through Maraudon, truly feeling Theradras's terrifying power, and then seeing this landscape with his own eyes, he actually felt a sense of satisfaction, as if he'd found an answer.
 

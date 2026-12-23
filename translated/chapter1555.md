@@ -18,7 +18,7 @@ The voice from the cage said, "You brought out a part of me."
 
 "Well, well." Grede looked at Jace. "I can't believe the great sages prayed so long and got this thing on the other end."
 
-"'This thing' is your only hope of destroying Molten Core." The Cranial Prison let out a faint whistling sound. "Bring that Aqual Quintessence closer. My perception has weakened beyond imagination."
+"'This thing' is your only hope of destroying Molten Core." The Bindings let out a faint whistling sound. "Bring that Aqual Quintessence closer. My perception has weakened beyond imagination."
 
 Jace brought the crystal bottle next to the cage. The face within the cloud seemed to twist slightly.
 
@@ -30,9 +30,9 @@ Jace brought the crystal bottle next to the cage. The face within the cloud seem
 
 Jace shot him a look. Sola guiltily glanced at the dwarf too. But neither of them corrected anything.
 
-Prince Thunderaan had existed in this world for who knows how many tens of thousands of years — perhaps even before the Old Gods came to Azeroth. He had every right to be arrogant. Jace understood his arrogance. But he also needed some fresh knowledge to slightly improve their willingness to cooperate.
+Prince Thunderaan had existed in this world for who knows how many tens of thousands of years — perhaps even before the Old Gods came to Azeroth. He had every right to be arrogant. Jace understood his arrogance. But he also needed some fresh knowledge to slightly improve his willingness to cooperate.
 
-Jace clenched his fist, letting the hot blood burn in his chest no longer restrained. He picked up the cage and asked, "Can you feel the Dragon Blood Blessing within me, Prince of Air?"
+Jace clenched his fist, letting the hot blood in his chest burn unrestrained. He picked up the cage and asked, "Can you feel the Dragon Blood Blessing within me, Prince of Air?"
 
 "Alexstrasza." The cage voice spat out the name, its tone suddenly much lower. "That explains why he naively thought you could wield the Eternal Quintessence."
 
@@ -44,11 +44,11 @@ Jace clenched his fist, letting the hot blood burn in his chest no longer restra
 
 "So this really is the Eternal Quintessence," Jace said. "How do we use it to destroy Molten Core's rune?"
 
-"Neptulon's incantation," the Cranial Prison said. "I still remember that spell. In the age when water and wind united against Sulfuron, Neptulon's Eternal Quintessence was the thing the Fire Lords feared most."
+"Neptulon's incantation," the voice in the Bindings said. "I still remember that spell. In the age when water and wind united against Sulfuron, Neptulon's Eternal Quintessence was the thing the Fire Lords feared most."
 
 "Just a spell?" Jace asked. "Can you teach us?"
 
-The Cranial Prison let out an intermittent whistling sound. Though its power was very weak, Jace could still sense it — it was like laughing.
+The Bindings let out an intermittent whistling sound. Though their power was very weak, Jace could still sense it — it was like laughing.
 
 "I suggest you don't waste time learning this Elemental incantation," the voice from within said. "The Tidehunter never intended for mortals to wield the Eternal Quintessence. Or rather, in that age, there were no 'mortals.'"
 
@@ -56,11 +56,11 @@ The Cranial Prison let out an intermittent whistling sound. Though its power was
 
 Grede snorted. "Summon a water elemental in Shadowforge City. That sounds like a short Bronzebeard joke."
 
-Jace gave him a sideways look. The voice from the Cranial Prison said, "The dwarf's concern isn't unfounded. Even if I taught a water elemental here how to manipulate the Aqual Quintessence, that poor little thing could never get inside Molten Core. That's why Neptulon sought the wind elementals' help to enter Ragnaros's domain — because wind is everywhere."
+Jace gave him a sideways look. The voice from the Bindings said, "The dwarf's concern isn't unfounded. Even if I taught a water elemental here how to manipulate the Aqual Quintessence, that poor little thing could never get inside Molten Core. That's why Neptulon sought the wind elementals' help to enter Ragnaros's domain — because wind is everywhere."
 
 "But," Jace said, "I heard Hydraxis once sent many mortals to try entering Shadowforge City to destroy the runes. They used ordinary Aqual Quintessence, but —"
 
-"So none succeeded. They didn't even manage to destroy a single one of the seven runes." The Cranial Prison's voice said. "I don't doubt that some powerful mortal elementalists or priests could, through diligent study, prolonged meditation, and attunement, eventually merge with the elements' power and drive the Eternal Quintessence. But can you, human?"
+"So none succeeded. They didn't even manage to destroy a single one of the seven runes." The voice from the Bindings said. "I don't doubt that some powerful mortal elementalists or priests could, through diligent study, prolonged meditation, and attunement, eventually merge with the elements' power and drive the Eternal Quintessence. But can you, human?"
 
 Jace didn't answer immediately. The fire elementals had agreed to help because of the Red Dragonqueen's Blood Blessing. But the other elements — earth, wind, water — aside from the water elementals cooperating with him because he was going after Ragnaros, none had given any response.
 
@@ -80,7 +80,7 @@ Right — players included shamans, and they just clicked a button. Damn it... J
 
 "Can't you help, Prince Thunderaan?" Jace asked.
 
-"As I said, human." The cage voice said. "You only brought out a part of me — a remnant part. This remnant has no foundation for manipulating elemental power. Everything you see here — the currents, the cold — are just faint traces of energy leaking because I can't hold onto it. Unless..."
+"As I said, human," the cage voice said. "You only brought out a part of me — a remnant part. This remnant has no foundation for manipulating elemental power. Everything you see here — the currents, the cold — are just faint traces of energy leaking because I can't hold onto it. Unless..."
 
 "Unless we find you the other half too," Grede said. "I could've guessed."
 

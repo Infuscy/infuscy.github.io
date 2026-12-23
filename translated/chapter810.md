@@ -88,7 +88,7 @@ The airship swept past another towering stone pillar on the left, but this time 
 
 "This is already the safest route, dwarf!" one of the goblins beside them said. "Shut up and help. Anything else you say now is useless!"
 
-Jace more or less understood why the airship had to pass through the stone forest. If they went north over the flats and over the mountains from the Shimmering Flats, they'd be charging straight into the black dragons' lair. Even if the goblins didn't know about the black dragons, they should know from the local natives that it was absolutely a cursed place. And if they detoured in a big arc, they'd have to fly over the quilboars' Razorfen.
+Jace more or less understood why the airship had to pass through the stone forest. If they went north from the Shimmering Flats over the mountains, they'd be charging straight into the black dragons' lair. Even if the goblins didn't know about the black dragons, they should know from the local natives that it was absolutely a cursed place. And if they detoured in a big arc, they'd have to fly over the quilboars' Razorfen.
 
 Hard to say which was worse — the magic of centaur windcallers or quilboar geomancers. So for now, it was down to fate…
 

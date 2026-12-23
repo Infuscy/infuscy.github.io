@@ -18,11 +18,11 @@ But even so, Needleflame was flying ahead excitedly. To her, diving into this as
 
 "You've lived here?" Grede asked curiously.
 
-"She and the Farstriders hunted a death knight here." Jace said. "That death knight whose things we found in the Riverpaw gnoll camp — remember? His soul possessed another hero's body in the great cemetery, and he ended up here, finding the Shattered Hand orcs."
+"She and the Farstriders hunted a death knight here," Jace said. "That death knight whose things we found in the Riverpaw gnoll camp — remember? His soul possessed another hero's body in the great cemetery, and he ended up here, finding the Shattered Hand orcs."
 
 "We used the intel he left behind to wipe out several Shattered Hand and Bleeding Hollow camps." Vereesa's sharp voice carried a note of pride. "That's how I became the youngest ranger captain in Quel'Thalas history. One of them."
 
-"That's nothing. I'm the youngest gryphon rider captain in Aerie Peak history too." Grede muttered.
+"That's nothing. I'm the youngest gryphon rider captain in Aerie Peak history too," Grede muttered.
 
 "You were never a gryphon rider captain, Grede." Vereesa sounded like she'd caught him in a lie. "Finished training at fifteen, joined the 'Watchers' of Aerie Peak. At twenty-two, sent to Stromgarde under the Kurdran Wildhammer-Liam Trollbane agreement to defend against Dark Iron raids. At twenty-seven, promoted into the Thunderfist Knights for merit in an ambush against the Witherbark trolls. At forty-two, became a Wildhammer vanguard."
 
@@ -44,11 +44,11 @@ Jace snorted. "So you like being a noble, huh? Heh."
 
 "I don't like Stormwind. I don't like humans. Dirty and messy!" Needleflame craned her neck to shout back.
 
-"That's great." Jace called. "I don't like you much either, and neither does Stormwind. The sooner we drop you off at Grim Batol, the happier everyone will be!"
+"That's great," Jace called. "I don't like you much either, and neither does Stormwind. The sooner we drop you off at Grim Batol, the happier everyone will be!"
 
 "I don't like you either, Jace Sesso!" Needleflame screeched, then flew off into the distance, becoming a faint blue speck on the horizon.
 
-"Stop teasing her, Jace." Sola murmured, flapping her wings to catch up.
+"Stop teasing her, Jace," Sola murmured, flapping her wings to catch up.
 
 "What's the problem? It's not like she'll turn back into a dragon and scare people now." Jace grinned.
 
@@ -60,7 +60,7 @@ But Needleflame seemed to be flying faster and faster in anger. By the time they
 
 Needleflame was as reliable on dangerous missions as she was unreliable when bored and wandering around. Now that everyone was relaxed, who knew what that little thing would do?
 
-"Chase her, Sola." Jace said immediately. "Lord Kurdran can keep up. There are still Wildhammer villages around here. No need to worry about them getting lost."
+"Chase her, Sola," Jace said immediately. "Lord Kurdran can keep up. There are still Wildhammer villages around here. No need to worry about them getting lost."
 
 Sola nodded and sped up, letting out a sharp, high-pitched call to get Needleflame to respond. The gryphon riders behind, sensing the green dragon's tension, also accelerated to follow.
 
@@ -70,7 +70,7 @@ What was going on?
 
 A black shadow burst out from between the peaks, with two red shapes in pursuit. The young dragon's raspy roars came one after another.
 
-"Damn — the reds think she's an enemy." Jace said.
+"Damn — the reds think she's an enemy," Jace said.
 
 Sola lunged toward the flying shapes. One of the young red dragons, noticing Sola's approach, roared in Draconic, "Child of Queen Ysera! Join us! Capture and execute this arrogant black dragon! How dare she invade Grim Batol again!"
 

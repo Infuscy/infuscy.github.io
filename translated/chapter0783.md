@@ -76,7 +76,7 @@ Jace flipped through the book a few pages and then realized that apart from the 
 
 "Aren't you Varian Wrynn's magical advisor?" Ruige asked.
 
-"That's a court mage. It's a completely different organization from the Wizard's Sanctum — no promotion track between them." Jace said. That was how it was supposed to work, but Jace still cleared his throat, a little sheepishly.
+"That's a court mage. It's a completely different organization from the Wizard's Sanctum — no promotion track between them," Jace said. That was how it was supposed to work, but Jace still cleared his throat, a little sheepishly.
 
 "Isn't there another edition of this book? Like a Common translation?"
 
@@ -84,7 +84,7 @@ Jace flipped through the book a few pages and then realized that apart from the 
 
 "So I need a Dwarvish-Common dictionary too." Jace rubbed his temples. "Can I take this book back to Stormwind?"
 
-"Sure." Ruige said. "Just leave collateral. This book is the Thorium Brotherhood's property."
+"Sure," Ruige said. "Just leave collateral. This book is the Thorium Brotherhood's property."
 
 "How much?" Jace asked.
 
@@ -106,7 +106,9 @@ Ruige stared at Jace. "You're really going to stay and read here?"
 
 Jace didn't take the bait on that "friends" business. He said, "Does this book contain any actual incantations? Like the one you taught me last night."
 
-"Strictly speaking, that doesn't count as an incantation. If you insist on understanding it as one, I can't stop you," the dwarf said. "What do you mean?" Jace asked.
+"Strictly speaking, that doesn't count as an incantation. If you insist on understanding it as one, I can't stop you," the dwarf said.
+
+"What do you mean?" Jace asked.
 
 Ruige sat down across from Jace, pulled a cloth wrap from his pocket, and set it on the table. When he unfolded it, there was a whole baked loaf with a crispy crust.
 

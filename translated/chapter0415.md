@@ -32,7 +32,7 @@ A roar suddenly echoed from the other side of the mine, followed by the chaotic 
 
 "We're nearly at the deepest point, Sergeant," a miner behind them panted.
 
-The way he said it, Jace could feel the shadow magic growing stronger too.
+Even as he said it, Jace could feel the shadow magic growing stronger too.
 
 Passing through a timber-reinforced opening, several succubi suddenly came into view — and right in the middle, a number of imps were channeling shadow magic!
 

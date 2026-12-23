@@ -6,7 +6,7 @@ In the game, the area where Arcanist Shazzrah stood was also part of Baron Geddo
 
 But right now, Jace didn't see any sign of that rampaging fire lord. Maybe the Baron was patrolling the whole of Molten Core and had wandered off somewhere else.
 
-And what about Garr, the other half of the binding?
+And what about Garr, holder of the other half of the binding?
 
 Jace looked past the black hill in the opposite direction -- behind the column's path of travel. In the game map, a raid pushing into Molten Core would first pass through the cave guarded by the lava lord Garr before reaching this lava river where Geddon and Shazzrah stood.
 
@@ -46,13 +46,13 @@ Twilight's Hammer cultists were chatting nearby. Some who'd arrived in Shadowfor
 
 Jace thought for a moment, then sighed. "Truly magnificent."
 
-"Chaotic. Blazing." Gerstahn said from ahead. "Perfectly matches everything I imagined the Hour of Twilight would be."
+"Chaotic. Blazing," Gerstahn said from ahead. "Perfectly matches everything I imagined the Hour of Twilight would be."
 
 The Hour of Twilight seemed a bit too specific for this place, Jace thought.
 
 He nodded in apparent agreement, then turned to Vereesa, who was following behind. "What do you think the distance is from that hill to the center of the lava lake?"
 
-"Hard to tell from here." Vereesa said flatly. "We'll need to get to the top before it becomes clearer."
+"Hard to tell from here," Vereesa said flatly. "We'll need to get to the top before it becomes clearer."
 
 Her tone was exactly like those insufferably arrogant elves you'd meet in Dalaran. For a moment, it made Jace feel she'd become a stranger. Clearly, the Ranger Lord had put some real work into how to pose as an elemental worshipper.
 
@@ -124,7 +124,7 @@ For a moment, officers, minor nobles, merchants, and blacksmiths -- at least a t
 
 Prayers, wailing, mingling with the rumble of rock and flame from deep within Blackrock Mountain, made Jace's scalp prickle.
 
-"We go, Master Slovakia." Gerstahn said woodenly, looking at those dwarves. "They are not where we should stop. We stand closer than they do to the Majordomo, closer to the great Firelord's power."
+"We go, Master Slovakia," Gerstahn said woodenly, looking at those dwarves. "That is not where we should stop. We stand closer than they do to the Majordomo, closer to the great Firelord's power."
 
 Jace grunted in acknowledgment and looked up at the heights of the black hill. Between layers of ash, he could already make out the shadows of those enormous Flamewakers.
 

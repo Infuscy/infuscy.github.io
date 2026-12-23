@@ -18,9 +18,9 @@ They'd barely slept the whole time in the swamps, tense from start to finish -- 
 
 "Why would humans think that?" Mosa asked. "Didn't Jace defeat Nefarian and help the human kingdoms' soldiers take Blackrock Spire? Then he goes and spreads plague to everyone?"
 
-"Because of Ulthalesh, Mosa." Vereesa said. "Because of the staff in his hand. Not many people know Jace holds Ulthalesh right now, but the demons know. You heard the black dragon princess -- those demons are lurking among humans, spreading rumors, smearing Jace's name."
+"Because of Ulthalesh, Mosa," Vereesa said. "Because of the staff in his hand. Not many people know Jace holds Ulthalesh right now, but the demons know. You heard the black dragon princess -- those demons are lurking among humans, spreading rumors, smearing Jace's name."
 
-"The plague the dreadlords control is the exact same thing as the undead plague caused by Ulthalesh's dark energy leak back in Winterspring," Sola said grimly. "When Jace brought that furbolg potion recipe back to Kalimdor, he was trying to save the innocent farmers in Duskwood infected with corpse poison. Now we have to worry about it becoming evidence of his crimes."
+"The plague the dreadlords control is the exact same thing as the undead plague caused by Ulthalesh's dark energy leak back in Winterspring," Sola said grimly. "When Jace brought that furbolg potion recipe back from Kalimdor, he was trying to save the innocent farmers in Duskwood infected with corpse poison. Now we have to worry about it becoming evidence of his crimes."
 
 Mosa lowered her head. "It's all my fault. If I hadn't been chasing those ethereal legends for... help, if I hadn't been so blinded by revenge, I never would have taken everyone to Winterspring."
 
@@ -42,7 +42,7 @@ Mosa lowered her head. "It's all my fault. If I hadn't been chasing those ethere
 
 "Back then he didn't know a demon had already infiltrated the Kirin Tor council and become one of the six!" Grede's eyes went wide. "You said yourself that Vargoth doesn't seem like a demon. Jace thinks so too. And our demon Morophil met him and didn't see through him. What if Jace is wrong and the demon turned into Antonidas instead? What if it's your boss, Prince Sunstrider? If one of those two is plotting against Jace, what does he do?"
 
-"I hate to say it, but you're not wrong." Vereesa murmured. "If it's Antonidas, that's even harder. Think about Kel'Thuzad... He worked for the black dragon and the orcish Horde for a long time. Jace provided a ton of evidence just to get him thrown in prison. If the demon really is disguised as Archmage Antonidas... he doesn't even need to do it himself. When Jace gets suspected of creating the plague, that demon council member will certainly use that as an excuse to let Kel'Thuzad out. Don't forget, Kel'Thuzad was his favorite student."
+"I hate to say it, but you're not wrong," Vereesa murmured. "If it's Antonidas, that's even harder. Think about Kel'Thuzad... He worked for the black dragon and the orcish Horde for a long time. Jace provided a ton of evidence just to get him thrown in prison. If the demon really is disguised as Archmage Antonidas... he doesn't even need to do it himself. When Jace gets suspected of creating the plague, that demon council member will certainly use that as an excuse to let Kel'Thuzad out. Don't forget, Kel'Thuzad was his favorite student."
 
 "Yes, yes, that guy too." Grede cursed in Dwarvish and said: "Why doesn't Dalaran have a straightforward death penalty? Isn't that traitor ready for the gallows?!"
 
@@ -54,7 +54,7 @@ Mosa lowered her head. "It's all my fault. If I hadn't been chasing those ethere
 
 "You want their help?" Grede pointed at Mosa. "The tauren are nearly extinct. They wouldn't even agree to give them shelter, and the tauren's enemies are just a bunch of dumb centaur. And you're saying you want to go see that elven priestess you've never met, to ask her to help you fight a bunch of demon lords?"
 
-"But don't forget, centaur are native to Kalimdor, Grede." Sola said. "The Kaldorei probably don't want to interfere too much in their neighbors' disputes. Sorry, Mosa. But if demons show up, they won't back down."
+"But don't forget, centaur are native to Kalimdor, Grede," Sola said. "The Kaldorei probably don't want to interfere too much in their neighbors' disputes. Sorry, Mosa. But if demons show up, they won't back down."
 
 "What about the Dark Portal, then?" Grede said. "Orcs and demons have been invading for years. I didn't see any dark-skinned elves on the battlefield."
 
@@ -78,4 +78,4 @@ After all, in another timeline, it was with the night elves' help that the Allia
 
 Either way, he had to inform the night elves of the potential crisis on their side. What they decided to do was beyond Jace's control.
 
-"But I agree with the rest of what you said, Grede." Jace said. "No matter what, we need to speed up. Eat dinner, sleep tonight, set off at dawn tomorrow. I'll find the materials I need and communicate with Kallrez about all this."
+"But I agree with the rest of what you said, Grede," Jace said. "No matter what, we need to speed up. Eat dinner, sleep tonight, set off at dawn tomorrow. I'll find the materials I need and communicate with Kallrez about all this."

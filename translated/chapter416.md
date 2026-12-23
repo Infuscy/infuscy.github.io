@@ -34,7 +34,7 @@ After a frenzy of stabs and chops, the she-demon who'd been so savage and rampan
 
 The shivarra had been ferocious, but against three and a half mages and twenty or so soldiers, she'd ultimately been outmatched. But if there had been a few succubi mixed in to support her back then, the situation probably wouldn't have been so clean.
 
-The soldier who'd been run through the back had already died. The other wounded soldiers varied in the severity of their injuries, but at least they could still howl in pain.
+The soldier who'd been run through from behind had already died. The other wounded soldiers varied in the severity of their injuries, but at least they could still howl in pain.
 
 Sergeant MacLeare led the soldiers who'd come to help, along with the rest, to carry the wounded out. Once they reached the outside, even the wind blowing from the Dark Portal — carrying its stench of fel — felt like a relief.
 

@@ -48,13 +48,13 @@ But seeing that the others in the camp weren't surprised that Sola had been expo
 
 Alleria nodded. "You truly are a remarkable warlock, Jace. You must have sensed my tension."
 
-"Sorry, Captain." Jace said, a little embarrassed.
+"Sorry, Captain," Jace said, a little embarrassed.
 
 "I'm glad it was you who smelled my tension this time, and not an orc." The ranger captain said, "Yes, I thought she was a black dragon, or a red dragon... but the red dragons in Outland were mostly drakes captured by the orcs — they wouldn't take our form. But black dragons were a completely different story."
 
 "Have black dragons tried to infiltrate the expeditionary force?" Vereesa asked.
 
-"Not just black dragons — demons have tried too." Alleria said. "Which is also why we carefully inspect every stranger of unknown identity."
+"Not just black dragons — demons have tried too," Alleria said. "Which is also why we carefully inspect every stranger of unknown identity."
 
 She pulled out the goggles she'd worn while riding the nether ray and gave them a shake. "The gnomish engineers crafted goggles that can detect demonic aura, which has greatly increased the difficulty of demons infiltrating our ranks. But for dragons... there really isn't much to do besides guess."
 
@@ -74,7 +74,7 @@ Sola inclined her head in return. "Likewise, Lady Alleria. But this black dragon
 
 "One of Deathwing's sons — was it Nefarian?" Grede asked.
 
-"I don't know, but that black dragon called himself Baron Sablemane and claimed to be a mage from Alterac." Alleria said. "I have to say, that was a rather good angle. We'd only just entered Draenor at the time, facing countless unfamiliar and chaotic circumstances, and the situation in the Kingdom of Alterac was a complete mess — perfect cover for him to fish in troubled waters. If it were now, he'd never get inside our walls with such a clumsy lie again."
+"I don't know, but that black dragon called himself Baron Sablemane and claimed to be a mage from Alterac," Alleria said. "I have to say, that was a rather good angle. We'd only just entered Draenor at the time, facing countless unfamiliar and chaotic circumstances, and the situation in the Kingdom of Alterac was a complete mess — perfect cover for him to fish in troubled waters. If it were now, he'd never get inside our walls with such a clumsy lie again."
 
 "It's Prince Sabellian," Sola said. "He's always liked that peculiar title."
 
@@ -118,7 +118,7 @@ The two immediately started bickering again. Jace quickly raised both hands. "Wi
 
 "Is Archmage Khadgar that powerful?" Grede asked. "He defeated Deathwing head-on!"
 
-"Truly and honestly." Alleria said seriously.
+"Truly and honestly," Alleria said seriously.
 
 "No wonder Jace was dead set on finding him, always telling me that as long as he could get the Kirin Tor on our side, he could definitely bring everyone back," Grede said.
 

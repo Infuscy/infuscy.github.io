@@ -16,7 +16,7 @@ Grede had barely sat down when he started laughing. Finally, he pointed at Jace.
 
 "To be fair, it wasn't that obvious, Grede." Sola, sitting beside Jace, said. "But I was surprised Archbishop Faol showed no resistance to his... shadow affinity."
 
-"I think the church's leadership is more practical than those fanatical believers down below." Grede said as a barmaid squeezed through the crowd carrying a tray of sliced bread and smoked cod. She set it down on the table, glanced at the group, seemed to recognize something, but wasn't sure.
+"I think the church's leadership is more practical than those fanatical believers down below," Grede said as a barmaid squeezed through the crowd carrying a tray of sliced bread and smoked cod. She set it down on the table, glanced at the group, seemed to recognize something, but wasn't sure.
 
 After she left, Vereesa took a piece of smoked fish and bit into it. "I've heard that the Church of the Holy Light once had a group of shadow priests. Maybe high-ranking clergymen like Alonsus Faol or Benedictus have a less narrow understanding of the Light and Shadow..."
 
@@ -46,7 +46,7 @@ Needleflame stared at the bubbles on the glass. "I've never had that. What's The
 
 "Are you from Kalimdor, little girl?" the barmaid laughed. "You don't know Thelsamar?"
 
-"In a way, she really is from Kalimdor." Jace teased.
+"In a way, she really is from Kalimdor," Jace teased.
 
 The barmaid's smile froze. She put down the glass and left, stunned. Grede couldn't stop laughing.
 
@@ -62,17 +62,17 @@ Grede watched her drink, and some of the confidence in his eyes faded. Had those
 
 "You could tell them the Light helped you, Jace," Vereesa said. "I don't know... if the Holy Light wouldn't help at a decisive moment like destroying the Scepter of Sargeras, when would it ever show up?"
 
-"I thought about that too." Jace said. "But look at it this way..."
+"I thought about that too," Jace said. "But look at it this way..."
 
 "Like you said earlier, plenty of people nearby saw how I react under the Holy Light. How many of them do you think would believe the Light helped me destroy that scepter? And even if they did, how could someone like me summon enough Holy Light power to destroy something like that? And how badly would that much Light power torture me in return?"
 
-"At least Turalyon and that draenei prophet can believe you, Jace." Vereesa said.
+"At least Turalyon and that draenei prophet can believe you, Jace," Vereesa said.
 
 "Four cups!" Needleflame snatched Jace's cup and downed it. Grede shouted across, "Fill our table up, Langston!"
 
-"If you ask me, Jace, don't worry about it too much." Sola said. "Master Khadgar believes you. And no one else really understands that scepter. They didn't actually touch the thing like Prince Sabellian did. They don't know how hard it was to destroy."
+"If you ask me, Jace, don't worry about it too much," Sola said. "Master Khadgar believes you. And no one else really understands that scepter. They didn't actually touch the thing like Prince Sabellian did. They don't know how hard it was to destroy."
 
-"You're right, Sola." Jace said.
+"You're right, Sola," Jace said.
 
 Rain began pattering on the roof. Vereesa asked, "Where did this sudden rain come from?"
 
@@ -90,17 +90,17 @@ That was when he felt someone watching him.
 
 He turned around. Amid the dark, shifting figures, a thin, cloaked silhouette stood across the street, watching him.
 
-"You were waiting for me." Jace said. "Ma'am?"
+"You were waiting for me," Jace said. "Ma'am?"
 
 "There's something I'm curious about." The female mage's voice was low, but it cut through the rain like it was entering his mind directly.
 
 "How did you destroy the Scepter of Sargeras?"
 
-"Soul power." Jace answered. "Kil'jaeden's demon registry helped a lot."
+"Soul power," Jace answered. "Kil'jaeden's demon registry helped a lot."
 
 The female mage sighed faintly. "In the end... an eredar creation destroyed an eredar creation. A demon's soul ended a demon's soul."
 
-"I suppose so." Jace said.
+"I suppose so," Jace said.
 
 "You accomplished what I could not." She lifted her head, her tone weary. "I am grateful for what you did, Jace Sesso."
 

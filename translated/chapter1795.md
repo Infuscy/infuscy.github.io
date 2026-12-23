@@ -1,6 +1,6 @@
 ## Chapter 1795: The Eye-Bearer?
 
-"A Kirin Tor inquiry — exactly." Khadgar said. "Archmage Antonidas mentioned this to me before. He wanted me to persuade you to come to Dalaran and face the Kirin Tor once you returned from Kalimdor. If you agree this time, they'll certainly be happy to get it done quickly."
+"A Kirin Tor inquiry — exactly," Khadgar said. "Archmage Antonidas mentioned this to me before. He wanted me to persuade you to come to Dalaran and face the Kirin Tor once you returned from Kalimdor. If you agree this time, they'll certainly be happy to get it done quickly."
 
 "We'll have all six of them present at once, and test them all with the Eye in one go. No need to take the risk of meeting each Council member separately, and they'll have no reason to refuse to attend."
 
@@ -48,7 +48,7 @@ Khadgar looked at the assembled group. "The Nathrezim threat is now in front of 
 
 "The cloudstone pillars floating above the Violet Citadel?" Sola asked.
 
-"Yes, that's the place." Khadgar said. "Getting in requires passing through a heavily guarded portal. Sneaking in or infiltrating with a disguise is virtually impossible."
+"Yes, that's the place," Khadgar said. "Getting in requires passing through a heavily guarded portal. Sneaking in or infiltrating with a disguise is virtually impossible."
 
 "Unless you're a Nathrezim," Vereesa said.
 
@@ -68,7 +68,7 @@ Khadgar pondered for a moment. "I can't say for certain that King Magni would us
 
 "I agree," Khadgar said. "We can approach King Varian."
 
-"He's not like the Mountain King — and he doesn't know demons the way you or I do, Khadgar." Jace said. "If that Eye makes some sound and tips off the demon, if it bursts out like it did in the library... the demon that infiltrated the Council of Six is bound to be even stronger than the one we just faced. Their position is more critical, they're taking a bigger risk. We don't know what tricks they'll have up their sleeve at the last minute. The risk to Varian is just too great."
+"He's not like the Mountain King — and he doesn't know demons the way you or I do, Khadgar," Jace said. "If that Eye makes some sound and tips off the demon, if it bursts out like it did in the library... the demon that infiltrated the Council of Six is bound to be even stronger than the one we just faced. Their position is more critical, they're taking a bigger risk. We don't know what tricks they'll have up their sleeve at the last minute. The risk to Varian is just too great."
 
 "We just don't have many reliable options left — high enough rank, guaranteed to attend, and absolutely trustworthy." The mage leaned in. "Think about it — when King Varian finds out about this, will he agree, or will he refuse out of fear?"
 

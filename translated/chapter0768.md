@@ -44,7 +44,7 @@ When he left the Pig and Whistle, it was already dark. Grede headed northwest ba
 
 The moment he spotted Jace, he stood up.
 
-Looks like it was time to test Dazarm IV's abilities.
+It looked like it was time to test Dazarm IV's abilities.
 
 Following Denton Het to the SI:7 headquarters, Jace brought the felhound out of the magic holding cell in the basement and headed to the open ground among the trees behind the villa.
 

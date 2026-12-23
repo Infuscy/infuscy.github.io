@@ -78,7 +78,7 @@ Jace's lips curled into a faint smile at the thought. He was genuinely happy tha
 
 "Please convey my thanks to Emperor Dagran Thaurissan for the gift." Jace put the letter away. "And I appreciate you delivering the goods despite the danger."
 
-"It is my honor, Master Jace Sesso." The Anvilrage officer said. "May the Flame bless you, and guide our coming assault!"
+"It is my honor, Master Jace Sesso," the Anvilrage officer said. "May the Flame bless you, and guide our coming assault!"
 
 "Flame bless you," Jace replied.
 

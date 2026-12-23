@@ -156,7 +156,7 @@ Actually, Jace thought he'd guessed what this was too, but he still couldn't bel
 
 But his heart was already pounding.
 
-Until all the silk was unwrapped. As the silk slid past the blade, a series of pleasant arcane chimes rang out, as if carrying a wondrous melody of its own — though not quite so distinct.
+At last all the silk came away. As the silk slid past the blade, a series of pleasant arcane chimes rang out, as if carrying a wondrous melody of its own — though not quite so distinct.
 
 Once the blade was fully released, a faint, unobtrusive blue arcane glow gently radiated from the steel and slowly swirled around it.
 

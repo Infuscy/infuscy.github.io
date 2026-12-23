@@ -32,7 +32,7 @@ Jace nodded. "That's a good idea. Of course, we're not handing over research mat
 
 "Something that wasn't worth a damn a thousand years ago isn't worth much more now." Jace tossed the coin back into the water. "Besides, nothing in here is exactly clean. The sooner we get out of this place, the better. The blood contamination down here is way worse than the upper level."
 
-"Yes, getting out of here soon will help your recovery too, Jace." Vereesa said. "You seem even weaker than you were up above."
+"Yes, getting out of here soon will help your recovery too, Jace," Vereesa said. "You seem even weaker than you were up above."
 
 "I've got those stone totems upstairs to thank for that." Jace cursed under his breath, then suddenly remembered something and went over to Sola. "Is there any way to cleanse the Hakkar curse from green dragon blood?"
 
@@ -78,7 +78,7 @@ At this point, Grede looked up and said, "Is that green dragon lord still awake?
 
 "He's asleep," Sola said. "I cast a nature spell on that gem so he could get some rest. Why?"
 
-"I was just thinking about how to get him back to Kalimdor." Grede said.
+"I was just thinking about how to get him back to Kalimdor," Grede said.
 
 "You're thinking about how to go back and see Mosa, aren't you?" Vereesa laughed.
 

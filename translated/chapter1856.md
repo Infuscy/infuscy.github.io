@@ -30,7 +30,7 @@ He roared at the dark shape below him, even though he didn't expect anyone to he
 
 "You're Jace Sesso! I'm Grede Thunderfist!"
 
-"Remember this — you're... Sesso. I'm... get out of here... get out of here!" "Don't waste your time on me... you fool. Get out, get out!"
+"Remember this — you're... Sesso. I'm... get out of here... get out of here! Don't waste your time on me... you fool. Get out, get out!"
 
 The shadow shouted as he sank — pulled down by something, faster and faster. The figure grew blurrier and blurrier.
 
@@ -116,7 +116,7 @@ The young man looked closer. This wasn't the gray-robed oarsman from before — 
 
 "Who?" the young man asked.
 
-"Grede Thunderfist of the Hinterlands, and Vereesa Windrunner of Quel'Thalas, of course." The tauren woman said. "Take care of Vereesa — she's a fierce and kind ranger. And you're a good warlock. I know that."
+"Grede Thunderfist of the Hinterlands, and Vereesa Windrunner of Quel'Thalas, of course," the tauren woman said. "Take care of Vereesa — she's a fierce and kind ranger. And you're a good warlock. I know that."
 
 "I... alright. Thank you for the advice." The young man nodded and hurried toward the pier.
 

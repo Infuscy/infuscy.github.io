@@ -10,7 +10,7 @@ Jorin Deadeye strode without hesitation past those corpses, severely withered by
 
 Durn's size and strength had actually taken Jace somewhat by surprise, and now he couldn't stop himself from imagining just how powerful the King of the Gronn, Gruul, must be.
 
-Gruul's strength was more than a full tier above his sons'. Factor in the number of black dragons he'd killed, and Durn didn't even rank among his sons. Thinking back to that nearly unstoppable momentum and brute force Durn had shown at the very beginning, before Jace's Curse of Exhaustion and shadow magic had worn him down…
+Gruul's strength was more than a full tier above his sons'. Factor in the number of black dragons he'd killed, and Durn didn't even rank near the top among his sons. Thinking back to that nearly unstoppable momentum and brute force Durn had shown at the very beginning, before Jace's Curse of Exhaustion and shadow magic had worn him down…
 
 The "grappling" scene the Sons of Lothar had described between him and Deathwing no longer seemed so hard to imagine.
 
@@ -28,7 +28,7 @@ Vereesa lowered her bow and examined those things with a grimace. "What in the w
 
 Grede picked one up in surprise. "Such a tiny gronn? Then how big a gem would Durn's eyeball turn into?"
 
-"The gem is called a Gronn-Eye — it doesn't mean it's actually a gronn's eyeball." Jorin explained as he sifted through the pile. "Ogre sorcerers believe these gems, being intimately connected to the power of earth, grow even stronger when placed beside a gronn and amplified by the gronn's own power."
+"The gem is called a Gronn-Eye — it doesn't mean it's actually a gronn's eyeball," Jorin explained as he sifted through the pile. "Ogre sorcerers believe these gems, being intimately connected to the power of earth, grow even stronger when placed beside a gronn and amplified by the gronn's own power."
 
 "So plenty of ogres have been exploiting the gronn too," Vereesa said.
 

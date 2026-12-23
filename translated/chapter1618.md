@@ -24,13 +24,13 @@ After finishing the letter and sealing it with his court mage insignia, Jace wen
 
 A blonde dwarf walked over, glanced at Jace's letter, and before Jace could introduce himself, jumped in shock. He looked up, pointing at the wax seal. "Your master is Court Mage Jace Sesso?"
 
-"I am Jace Sesso." Jace said. "I don't have... servants. At least not normal ones."
+"I am Jace Sesso," Jace said. "I don't have... servants. At least not normal ones."
 
 "You are?!" The dwarf grabbed Jace's collar. "You're Jace Sesso? You... you..."
 
 "Excuse me, sir?" Jace gripped his wrist. "I don't remember you. We don't have any personal grudge, do we? Are you from the Ironforge Boar-Stompers' Hunter Guild?"
 
-"Boar-Stompers? What do they have to do with this?" The dwarf said. "Do you know what you've done? Princess Moira — the news about Moira Bronzebeard in Shadowforge City has already reached Stormwind. Muradin Bronzebeard — the Mountain King — he actually sided with those evil Dark Irons! And those big lugs up in the mountains, those deserters who abandoned Grim Batol, abandoned Khaz Modan and Dun Morogh! Do you know what this means? I can never kill those red-eyed bastards again! All because of you, because of you meddling humans!"
+"Boar-Stompers? What do they have to do with this?" the dwarf said. "Do you know what you've done? Princess Moira — the news about Moira Bronzebeard in Shadowforge City has already reached Stormwind. Muradin Bronzebeard — the Mountain King — he actually sided with those evil Dark Irons! And those big lugs up in the mountains, those deserters who abandoned Grim Batol, abandoned Khaz Modan and Dun Morogh! Do you know what this means? I can never kill those red-eyed bastards again! All because of you, because of you meddling humans!"
 
 "You..."
 
@@ -42,7 +42,7 @@ He suddenly looked up and said in Dwarvish, "My mother's beard, are you really J
 
 "Do you want me to be honest, sir?" Jace replied in Dwarvish. "I don't think the Dark Irons will stay at peace with the Bronzebeards and Wildhammers after they retake Blackrock Spire."
 
-"Stay at peace?" The dwarf said. "I don't know. In the past, the Dark Irons despised us, hated us, attacked us. I had a brother who lost a hand to Dark Iron soldiers in Loch Modan. I don't know what the Wildhammers think, but a lot of people in Ironforge believe that one day, dwarves will stand together again. I know King Magni believes it. Maybe Princess Moira doesn't, but now she's in Shadowforge City! But still, for most people, this is just a distant dream — like a twenty-year-old kid shouting every day that he's going to be a Mountain King. Everyone knows there's nothing wrong with him wanting that, but at the same time they hope he'd drink a little less and do something practical..."
+"Stay at peace?" the dwarf said. "I don't know. In the past, the Dark Irons despised us, hated us, attacked us. I had a brother who lost a hand to Dark Iron soldiers in Loch Modan. I don't know what the Wildhammers think, but a lot of people in Ironforge believe that one day, dwarves will stand together again. I know King Magni believes it. Maybe Princess Moira doesn't, but now she's in Shadowforge City! But still, for most people, this is just a distant dream — like a twenty-year-old kid shouting every day that he's going to be a Mountain King. Everyone knows there's nothing wrong with him wanting that, but at the same time they hope he'd drink a little less and do something practical..."
 
 "A lot of dwarves will hate you. Because they never had even a shred of hope that the Three Hammers could be at peace. They mocked those who longed for peace. They scorned those who believed the Dark Irons were still their kin... They'll hate you because you made them look foolish."
 
@@ -76,7 +76,7 @@ He went into the alchemy lab and found she'd already covered all the bottles and
 
 "Not very convincing," Ursula said flatly.
 
-"Fine." Jace said. "So what scares you in the nightmare?"
+"Fine," Jace said. "So what scares you in the nightmare?"
 
 "I'm not planning to discuss that with you." Ursula smiled faintly, pointing at the cauldron. "Today I'm starting to brew Destruction Potion. I need to boil Nightmare Vine with Shadowflame. Since you're back, I won't waste the effort, Jace."
 

@@ -100,7 +100,7 @@ The imp didn't respond. He turned to look toward the demon-hide pouch and found 
 
 "Uh, I should..."
 
-The imp hesitated for a moment. Jace took the materials translated by the Void lord out of his pack and laid them on the dry ground, then placed the several guesses he'd recorded on the parchment of the incantation Batas had chanted on top. "Use these materials. Help me work out this incantation together."
+The imp hesitated for a moment. Jace took the materials translated by the Void lord out of his pack and laid them on the dry ground, then placed on top the parchment where he'd recorded several guesses at the incantation Batas had chanted. "Use these materials. Help me work out this incantation together."
 
 "No rush, master. We can return to Azeroth any day now — can't we do the work after we're back?" the imp asked with a kindly smile.
 

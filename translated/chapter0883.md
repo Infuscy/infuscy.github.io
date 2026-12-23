@@ -68,7 +68,7 @@ Vereesa wiped her eyes. "Let's not talk about this anymore."
 
 "Ah, we should get going." Vereesa said it and walked toward the cliff's edge.
 
-Climbing onto the green dragon's back, Sola leaped off the cliff and soared out over the sea.
+Once they had climbed onto the green dragon's back, Sola leaped off the cliff and soared out over the sea.
 
 The tauren waving at the cliff's edge grew smaller and fainter, gradually vanishing into the sea mist — and then the whole coast with her.
 

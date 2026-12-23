@@ -32,7 +32,7 @@ These dead black dragons had probably been killed by Onyxia herself. Based on th
 
 But the black dragons killed by Nefarian in Blackrock Spire had at least still had their skin and flesh, just piled up carelessly to rot. Here, the black dragons were nothing but bones.
 
-Onyxia must have fled back to this lair after being wounded at Blackrock Spire, then clashed with the black dragons loyal to her brother — and that timeline was even later. So the flesh on these black dragons hadn't rotted away naturally over time. It had been eaten.
+Onyxia must have fled back to this lair after being wounded at Blackrock Spire, then clashed with the black dragons loyal to her brother — and that would have been even more recent. So the flesh on these black dragons hadn't rotted away naturally over time. It had been eaten.
 
 These scenes made Jace recall what Krasus had told him. Dragons like Onyxia, once seriously wounded, couldn't just be patched up with a few healing potions. They needed a long recovery period, and during that time, both nutrition and treatment had to be kept up.
 
@@ -42,23 +42,23 @@ These scenes made Jace recall what Krasus had told him. Dragons like Onyxia, onc
 
 "I don't get it." Grede grumbled. "Don't they want more power? I figure any dragonkin could probably take a tauren in a fight."
 
-"But it means becoming our slave." Sola whispered. "Most mortals can't accept that."
+"But it means becoming a slave," Sola whispered. "Most mortals can't accept that."
 
 "She's the leader of the Grimtotem. If even she's accepted it, what good does her niece's opinion do?" Grede practically breathed the words.
 
-"I don't think Magatha herself knows the real cost of this power." Jace said.
+"I don't think Magatha herself knows the real cost of this power," Jace said.
 
-"It's not unusual for black dragons to trick mortals into becoming dragonkin to serve them." Sola said.
+"It's not unusual for black dragons to trick mortals into becoming dragonkin to serve them," Sola said.
 
 "Are we going to help her?" Vereesa asked.
 
-"The problem is we don't know how." Jace said.
+"The problem is we don't know how," Jace said.
 
 Sola shook her head too. She wasn't fully adult yet, and she wasn't a black dragon. Not knowing was normal.
 
 "Do you know?" Jace looked at Needleflame.
 
-"I don't know. But my father would." Needleflame said quietly. "Though if he knew you kept calling him 'that guy,' he probably wouldn't want to tell you."
+"I don't know. But my father would," Needleflame said quietly. "Though if he knew you kept calling him 'that guy,' he probably wouldn't want to tell you."
 
 "That guy gave you to me. What else could he possibly hide?" Jace asked.
 
@@ -76,7 +76,7 @@ But originally, Jace had only demonstrated a bit of magic and spun some tall tal
 
 "I don't care about Magatha Grimtotem's fate." Mosa looked at the tauren ahead. "But I think at least Nathra shouldn't be turned into a dragonkin. If Magatha insists on turning the whole tribe into those purple-blooded monsters, I'll find a way to get her out. She's harsh. I know. But she's actually a very kind person."
 
-"I know, Mosa." Jace said.
+"I know, Mosa," Jace said.
 
 The forest on both sides of the "road" grew sparser. Gradually, there wasn't a single tree in sight — only broken stumps remaining in the ground.
 

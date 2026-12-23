@@ -28,11 +28,11 @@ Morophil giggled. "I don't mind you seeking your pleasures, master. I just don't
 
 Jace said, "I can't stomach being mixed in with men like that, and I'm not feeding Surena Caledon some made-up excuse either. And most importantly — same as you — I can't trust other succubi."
 
-"Hmm… trust." Morophil said. "Does this mean I've finally earned my master's trust? What an arduous journey it's been."
+"Hmm… trust," Morophil said. "Does this mean I've finally earned my master's trust? What an arduous journey it's been."
 
 "You could say that." Jace lay down on the bed. "Long day. We've been on the road since morning. Let's sleep early, Morophil — and I've had quite a bit to drink. I'm a little dizzy."
 
-"No." Morophil said. "I can already hear them at it… I don't want to just lie here doing nothing while listening to that all night, master!"
+"No," Morophil said. "I can already hear them at it… I don't want to just lie here doing nothing while listening to that all night, master!"
 
 "So you want to join them?" Jace raised an eyebrow.
 

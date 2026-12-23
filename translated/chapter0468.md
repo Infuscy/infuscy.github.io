@@ -26,7 +26,7 @@ Probably the king couldn't ship everyone away all at once either — that was hi
 
 He could come back and ask after he finished his business.
 
-Jace hadn't imagined that by reporting the situation around the king's circle and to the Church of the Holy Light, he could solve all the refugees' difficulties at once.
+Jace hadn't imagined that by reporting the situation to the king's circle and to the Church of the Holy Light, he could solve all the refugees' difficulties at once.
 
 Arriving at the Auction House on the other side, Jace saw the Auction House's cargo ship docked at the freight pier behind it, the Steamwheedle Cartel's claw-and-gear flag hanging from the ship and fluttering in the sea wind.
 
@@ -50,13 +50,13 @@ The goblin raised his eyebrows. "Essence of Fire, yes. But no Essence of Undeath
 
 "I'm not a necromancer," Jace said.
 
-"Then what good is that?" the goblin asked.
+"Then what do you want it for?" the goblin asked.
 
 Jace said, "My employer wants to use Essence of Undeath for experiments, to deal with the undead plague problem in Duskwood."
 
 The goblin nodded. "Sounds pretty interesting, but unfortunately, what's sold here isn't up to me. It's not even something the Auction House director, Razzlovitz, has any say in."
 
-"Then what about Essence of Fire?" Jace asked this way, even though he neither knew the price nor how such a thing was even packaged.
+"Then what about Essence of Fire?" Jace asked, even though he neither knew the price nor how such a thing was even packaged.
 
 "Three gold and thirty silver a vial, sir," the goblin said. "The Essence of Fire shipped here from Kalimdor is quite plentiful, and that includes the cost of the elemental vials and transport. If you use up the Essence of Fire inside, you could haggle your way to more than a gold for the empty vial in Dalaran. Really a great deal."
 

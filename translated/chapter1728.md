@@ -42,13 +42,13 @@ Dark clouds rolled across the Barrens' prairie, thunder streaking through them. 
 
 "You'd better not have woken me just to test whether my promise holds!"
 
-A series of thunderclaps came from the sky. The voice was very different from Thunderaan's own, more like the sound from inside the Brass Prison. Jace guessed this was because his actual body hadn't arrived — he was just transmitting through the storm clouds.
+A series of thunderclaps came from the sky. The voice was very different from Thunderaan's own, more like the sound from inside the Bindings. Jace guessed this was because his actual body hadn't arrived — he was just transmitting through the storm clouds.
 
 Though his response was full of anger, he was speaking Common. From Mosa's shocked expression, even she hadn't expected that. Who would think a powerful elemental lord summoned by ritual would bother speaking the summoner's language?
 
 "We're not just messing around, Prince Thunderaan," Jace called out. "We wanted to ask — have you heard the prayers of the Kolkar centaur on these plains?"
 
-"Hmm. Long ago, I knew of their reverence for me." Thunderaan asked. "What do they have to do with you, Jace Sesso? Have those Kolkar priests blocked your path?"
+"Hmm. Long ago, I knew of their reverence for me," Thunderaan asked. "What do they have to do with you, Jace Sesso? Have those Kolkar priests blocked your path?"
 
 "They haven't blocked our path," Grede said. "But they're about to block the tauren's path to survival! These centaur have occupied Mulgore. Now they want to drive the tauren off the plains, out of these stone forests entirely. Will they force all tauren to live alongside black dragons? Or flee south to follow your father?"
 
@@ -72,7 +72,7 @@ Now they were trading insults. Jace sighed. Vereesa silently covered one eye wit
 
 "He has a point, Grede," Jace said. "A single problem might be manageable, but the Kolkar centaur presence covers all of Mulgore and most of the plains, plus the stone forests..."
 
-"Think about it. If we cause an elemental disaster on this scale, the whole prairie's climate could change drastically. Even if the tauren defeat the centaur and reclaim their homeland, Mulgore wouldn't be what it is now. You mentioned Desolace — don't forget, the tauren now call it the 'Desolace.' That's what happens when you stir up elemental chaos."
+"Think about it. If we cause an elemental disaster on this scale, the whole prairie's climate could change drastically. Even if the tauren defeat the centaur and reclaim their homeland, Mulgore wouldn't be what it is now. You mentioned Desolace — don't forget what the tauren call it now: 'Desolace.' That's what happens when you stir up elemental chaos."
 
 That left Grede at a loss for words. Mosa looked disappointed too. Grede had studied with the sages of Aerie Peak — he understood perfectly what Jace meant.
 

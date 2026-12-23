@@ -40,7 +40,7 @@ When he was little, he'd wanted to apprentice at the Royal Academy of the Arcane
 
 As for the magical city of Dalaran, far across the southern shore of Lordamere Lake… even if Dalaran was willing to take any human or elf with an interest in magic, by the time Jace reached school age, the Dark Portal had already opened.
 
-Rumor had it that orc war ships had already closed in on the Hillsbrad Foothills, and scouts had slipped into the vast forests south of Dalaran.
+Rumor had it that orc warships had already closed in on the Hillsbrad Foothills, and scouts had slipped into the vast forests south of Dalaran.
 
 His father had been recalled to duty, his mother needed to tend the farm, and a ten-year-old making the long trek alone from Tirisfal Glades straight across Silverpine Forest to Dalaran… he wouldn't have stood a chance.
 
@@ -86,7 +86,7 @@ Malin shot him a glance, twirled the gryphon quill in his hand, and asked, "Your
 
 Jace could tell that Eden Malin couldn't care less about a town-center building that looked like a small church, or whether Brill was lovely at all. He'd said it all with a straight face, out of pure habit — the kind of automatic politeness that meant nothing.
 
-"Where did you graduate? The Menethil Academy of the Arcane, or the University of Stratholme? Have you been to Dalaran?"
+"Where did you graduate? The Royal Academy of the Arcane, or the University of Stratholme? Have you been to Dalaran?"
 
 "I… ahem." Jace cleared his throat. "I only studied at a church school in Lordaeron."
 
@@ -132,7 +132,7 @@ He nodded, waved the book in his hand, and asked, "Have you read this? *History 
 
 "I've read some of it," Jace said firmly, even though it was the first time he'd ever heard of the book.
 
-Malin put the book back, cleared his throat, returned to his desk, sat down, thought for a moment, and immediately asked, "Talk to me about dragons. The dragon flights. I'm quite interested in dragons. For instance — do you think dragons are real, or just a legend the orcs put about to intimidate the Alliance armies?"
+Malin put the book back, cleared his throat, returned to his desk, sat down, thought for a moment, and immediately asked, "Talk to me about dragons. The dragonflights. I'm quite interested in dragons. For instance — do you think dragons are real, or just a legend the orcs put about to intimidate the Alliance armies?"
 
 "Of course dragons are real," Jace said. "Plenty of people have mentioned red dragons burning and pillaging along the coast of the Hillsbrad Foothills."
 
@@ -148,7 +148,7 @@ The reason these proud red dragons had become the orcs' slaves and mounts was th
 
 The orcs used the queen's suffering to drive all the red dragons into battle for them. To this day, the Dragonqueen was still imprisoned by this terrible artifact deep in the distant eastern Wetlands, in the cursed abandoned dwarven city of Grim Batol.
 
-Jace knew all this clearly, of course, but he wasn't sure what Malin was driving at. Did the man genuinely believe red dragons were evil, or was he testing him — probing how much Jace actually knew about the dragon flights?
+Jace knew all this clearly, of course, but he wasn't sure what Malin was driving at. Did the man genuinely believe red dragons were evil, or was he testing him — probing how much Jace actually knew about the dragonflights?
 
 "Uh, Master."
 

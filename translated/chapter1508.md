@@ -8,17 +8,19 @@ Stepping into this embassy district felt like leaving Dalaran and walking into S
 
 Later, when Dalaran was rebuilt as a floating city, this section would become the territory of Silvermoon's Sunreavers and serve as the new Horde's embassy — they wouldn't even need to redecorate.
 
-Vereesa emerged from the purple curtains beneath the golden phoenix banner, waved, and jogged down the steps to Jace. "Morning. How's the work arrangement going?"
+Vereesa emerged from the purple curtains beneath the golden phoenix banner, waved, and jogged down the steps to Jace.
+
+"Morning. How's the work arrangement going?" he asked.
 
 "Orcs, orcs, and more orcs." Vereesa clasped her hands behind her back, thrust out her chest, and stretched hard. "Just from reading the Farstriders' reports coming in from all over Lordaeron — from Arathi to Hillsbrad to Silverpine — you'd think the Horde never lost. Some Alliance members are even suggesting opening the Thandol Span to let the wandering orcs who refuse to surrender pass freely to Blackrock Mountain and join Rend Blackhand's Horde, then wipe them out in one sweep."
 
-"The Bronzebeards are firmly against it, of course." Jace said.
+"The Bronzebeards are firmly against it, of course," Jace said.
 
-"Both ends of the Thandol Span are firmly against it." Vereesa said. "Why are you here this early? Just to talk politics with me? Aren't we heading out for Southshore tomorrow morning? Though if Amy can get the day off today, I'm ready to go anytime."
+"Both ends of the Thandol Span are firmly against it," Vereesa said. "Why are you here this early? Just to talk politics with me? Aren't we heading out for Southshore tomorrow morning? Though if Amy can get the day off today, I'm ready to go anytime."
 
-"She has two classes she needs to finish today." Jace said. "I wanted to ask you about Durnholde. The Farstriders in Dalaran handle intelligence on Durnholde Keep, right?"
+"She has two classes she needs to finish today," Jace said. "I wanted to ask you about Durnholde. The Farstriders in Dalaran handle intelligence on Durnholde Keep, right?"
 
-"Yes." Vereesa said. "But you know that place is less of a castle and more of the Durnholde arena these days."
+"Yes," Vereesa said. "But you know that place is less of a castle and more of the Durnholde arena these days."
 
 "What I'm interested in is the arena." Jace held up a finger. "You remember that star gladiator? The one named 'Thrall.'"
 
@@ -26,9 +28,9 @@ Vereesa emerged from the purple curtains beneath the golden phoenix banner, wave
 
 "Last time? When?" Jace asked.
 
-"A few months ago." Vereesa said. "Blackmoore held a tournament to celebrate the Expedition's return and invited the leaders of the Sons of Lothar. I know Alleria declined the invitation, but Khadgar went. Didn't he mention it when he went to Karazhan with you?"
+"A few months ago," Vereesa said. "Blackmoore held a tournament to celebrate the Expedition's return and invited the leaders of the Sons of Lothar. I know Alleria declined the invitation, but Khadgar went. Didn't he mention it when he went to Karazhan with you?"
 
-"He did mention the Gurubashi Arena a few times." Jace said. "So was Thrall badly hurt?"
+"He did mention the Gurubashi Arena a few times," Jace said. "So was Thrall badly hurt?"
 
 "Yes. For the sake of the show, Blackmoore unusually pitted three elite forest trolls against Thrall and his companions. They weren't given proper weapons, but the trolls were still deadly enough." Vereesa lowered her voice. "Since that tournament, 'Thrall' hasn't fought once. He's supposedly recovering, waiting for a comeback. But a lot of the old arena regulars think he probably died of his injuries."
 
@@ -38,9 +40,9 @@ Vereesa quickly glanced around and lowered her voice further. "Why are you so in
 
 "Not necessarily." Jace asked, "What, am I being too obvious?"
 
-"Very obvious." Vereesa said. "Coming all the way to elven territory this early, asking so directly. But questions about that 'Thrall' are indeed sensitive — they involve a lot of Lordaeronian nobles' interests, especially Blackmoore's own. The Farstriders do have some intelligence, but you have to promise... not to tell anyone."
+"Very obvious," Vereesa said. "Coming all the way to elven territory this early, asking so directly. But questions about that 'Thrall' are indeed sensitive — they involve a lot of Lordaeronian nobles' interests, especially Blackmoore's own. The Farstriders do have some intelligence, but you have to promise... not to tell anyone."
 
-"I promise." Jace said.
+"I promise," Jace said.
 
 Vereesa smiled, took a deep breath, and said, "That 'Thrall' has probably escaped. But no one knows where he went."
 
@@ -60,9 +62,9 @@ If Sola hadn't asked Jace to take her hunting for Alterac rams... if that old ra
 
 If any one of those links had gone differently, Durotan's son might have died in those mountains for no reason. And to think — Thrall had been injured at a tournament celebrating the Expedition's return. That just made everything harder to swallow.
 
-"A lot of people think Blackmoore sees that orc as his own son. His political enemies even use it to attack him as an 'orc sympathizer.' That's clearly unfair to the arena master." Vereesa said. "As far as I know, if 'Thrall' lost a match — even if he just underperformed — like those forest trolls, he'd get a beating."
+"A lot of people think Blackmoore sees that orc as his own son. His political enemies even use it to attack him as an 'orc sympathizer.' That's clearly unfair to the arena master," Vereesa said. "As far as I know, if 'Thrall' lost a match — even if he just underperformed — like those forest trolls, he'd get a beating."
 
-"Hard to imagine he was badly hurt, then punished, and still had the strength to escape the castle under Blackmoore's nose." Jace said.
+"Hard to imagine he was badly hurt, then punished, and still had the strength to escape the castle under Blackmoore's nose," Jace said.
 
 "Blackmoore thinks a teenage human girl named Tari helped him. She was the one who usually looked after the orc." Vereesa leaned against the railing, murmuring. "Her full name was..."
 
@@ -72,13 +74,13 @@ But in another timeline, when Thrall returned to Durnholde and led the orcs in b
 
 "What happened to her?" Jace asked carefully.
 
-"The Farstriders interrogated this Tari before." Vereesa said. "By the time she got to us, her master had already tortured her half to death."
+"The Farstriders interrogated this Tari before," Vereesa said. "By the time she got to us, her master had already tortured her half to death."
 
 "Did she talk?" Jace asked.
 
-"Talk? She insisted she not only didn't help the orc escape — the orc had threatened to kill her and her family if she breathed a word." She sighed. "A clever and strong girl, isn't she? Maybe that 'Thrall' really does have some extraordinary charm, to make a human girl cover for him like that... Wait a minute, Jace. Is this the dead Frostwolf chieftain's only son we talked about during our visit to the Frostwolf camp last time?"
+"Talk? She insisted she didn't help the orc escape — in fact, the orc had threatened to kill her and her family if she breathed a word." She sighed. "A clever and strong girl, isn't she? Maybe that 'Thrall' really does have some extraordinary charm, to make a human girl cover for him like that... Wait a minute, Jace. Is this the dead Frostwolf chieftain's only son we talked about during our visit to the Frostwolf camp last time?"
 
-"Very likely." Jace said. "And I think he might be close to finding his kinsmen in the mountains."
+"Very likely," Jace said. "And I think he might be close to finding his kinsmen in the mountains."
 
 The ranger frowned for a moment. "So this is important. That dead Frostwolf chieftain had a lot of prestige among the wandering orcs."
 
@@ -86,8 +88,8 @@ The ranger frowned for a moment. "So this is important. That dead Frostwolf chie
 
 "Probably doable. But do you think she's really that important to the orc prince?" Vereesa asked.
 
-"I don't know." Jace said. "But think about it — an orc living in a human castle. Other orcs see him as a traitor. Humans see him as an animal. And in that castle, there's a girl who's looked after him since childhood, who risked her life to cover his escape..."
+"I don't know," Jace said. "But think about it — an orc living in a human castle. Other orcs see him as a traitor. Humans see him as an animal. And in that castle, there's a girl who's looked after him since childhood, who risked her life to cover his escape..."
 
-"If I were that gladiator, I might be willing to give my life to save that girl." Vereesa said softly.
+"If I were that gladiator, I might be willing to give my life to save that girl," Vereesa said softly.
 
-"Same here." Jace said.
+"Same here," Jace said.

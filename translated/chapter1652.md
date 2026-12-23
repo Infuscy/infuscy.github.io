@@ -104,6 +104,6 @@ Vaelastrasz was the first to transform into a streak of flame and reach the egg.
 
 From the heights of Hordemar came the screeches of whelps. The red dragon looked up. "The whelps will soon realize they were being protected by a false and evil 'mother's love.' They'll understand who their claws and fangs should be pointed at."
 
-"But this egg is not the source of the shadow, Vaelastrasz." Vereesa said. "These dragonkin mages weren't using the egg to cast spells. They were channeling shadow power from elsewhere in Blackrock Spire into it, making it appear as a broodmother's egg, tricking all the whelps and young dragons here."
+"But this egg is not the source of the shadow, Vaelastrasz," Vereesa said. "These dragonkin mages weren't using the egg to cast spells. They were channeling shadow power from elsewhere in Blackrock Spire into it, making it appear as a broodmother's egg, tricking all the whelps and young dragons here."
 
 Vaelastrasz did not speak. He just looked at the ranger. But Jace knew he had probably figured that out too.

@@ -86,7 +86,7 @@ After a series of splashes, a pair of slender arms wrapped around Jace from behi
 
 This was Vereesa's voice?
 
-It was slightly different from the Vereesa's voice Jace knew — this one was a touch more composed — but the voice was unmistakable. "You've been spacing out again. You do this a lot lately — dreaming strange things. Don't think too much. It's not good for you." Jace turned his head and saw Vereesa's silver hair draped beside him, but his neck ached terribly — he couldn't turn far enough to see her face. Just then, his peripheral vision caught sight of the brook beneath his feet.
+It was slightly different from the Vereesa voice Jace knew — this one was a touch more composed — but the voice was unmistakable. "You've been spacing out again. You do this a lot lately — dreaming strange things. Don't think too much. It's not good for you." Jace turned his head and saw Vereesa's silver hair draped beside him, but his neck ached terribly — he couldn't turn far enough to see her face. Just then, his peripheral vision caught sight of the brook beneath his feet.
 
 In the rippling water, Jace saw that familiar face. Vereesa's gentle expression was as always. She was wearing a dark blue long dress, sleeves rolled up, her snow-white arm tightly wrapped around… looking utterly happy.
 

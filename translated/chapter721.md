@@ -24,7 +24,7 @@ The voice was unfamiliar, but it reminded Jace of the way Sazeno said his name. 
 
 The words were spoken in Demonic. Jace said, "I can come, but where are you—"
 
-The moment he answered, he suddenly felt as if the void had snuffed him out by the river — his whole body shrank into an indigo vortex he couldn't quite describe...
+The moment he answered, he suddenly felt as if the void had snatched him up from the riverside — his whole body shrank into an indigo vortex he couldn't quite describe...
 
 The murky, pitch-black darkness swept him up, spinning and deforming him within it, as if trying to dissolve him entirely. Jace struggled to break free of its grip, finally wrenching his hands and feet out of that swamp-like blackness, and suddenly his feet hit solid ground. He stumbled forward two steps.
 

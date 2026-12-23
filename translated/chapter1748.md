@@ -4,7 +4,7 @@
 
 The Kaldorei leader called out in greeting, something that sounded like "Ishnu-alah," which immediately brought back memories of Jace's previous life. Maybe because he didn't see night elves often, or hear their language and accents, every time he encountered them and heard their greeting, it felt like being transported back through time all over again.
 
-"An honor, High Priestess Tyrande Whisperwind." Vereesa replied in Thalassian.
+"An honor, High Priestess Tyrande Whisperwind," Vereesa replied in Thalassian.
 
 "Ranger Lord Vereesa Windrunner of Quel'Thalas," the High Priestess said in a courteous tone, switching to the Common tongue, "and Master Jace Sesso, magical advisor to King Varian Wrynn. At last I have the chance to thank you in person."
 
@@ -26,7 +26,7 @@ Jace shot him a sideways glance, hoping the dwarf understood that look meant "Yo
 
 Sola glanced apologetically at Jace. "I'm already grateful you don't think I caused you trouble, Jace..."
 
-"Just as Lady Somaelir said... no need to be so modest, Master Jace Sesso." Tyrande said. "You informed the Dragonqueen Alexstrasza that the Emerald Dream had been severely corrupted by the satyr. If it were only the druids and Ysera's children, they might have struggled to fully cleanse this corruption. And we guardians outside the Dream barely realized what calamity had caused this long slumber."
+"Just as Lady Somaelir said... no need to be so modest, Master Jace Sesso," Tyrande said. "You informed the Dragonqueen Alexstrasza that the Emerald Dream had been severely corrupted by the satyr. If it were only the druids and Ysera's children, they might have struggled to fully cleanse this corruption. And we guardians outside the Dream barely realized what calamity had caused this long slumber."
 
 "This not only saved the green dragons, but also saved me and my husband, Archdruid Malfurion Stormrage. I'm sorry he couldn't come to meet you — the Emerald Dream is still fragile after the Nightmare's corruption and needs further restoration. He can hardly get away. Your arrival was also quite sudden — only yesterday I heard from the ancient trees that you had entered Ashenvale, and I hadn't yet sent word to the Great Barrow."
 
@@ -70,6 +70,6 @@ Hearing that name, Tyrande frowned slightly. Even the white tiger beneath her st
 
 Before Needleflame could answer, Jace interrupted. "That's a long story, High Priestess. We can explain slowly later. But you can trust her completely — she's different from the black dragons most people know."
 
-"I can sense that, Master Jace Sesso." Tyrande said quietly. "You may not believe it, but I once saw with my own eyes those guardians clad in black scales... who called themselves emissaries of earth and flame, daring to fight the darkest, most evil things in Kalimdor, protecting this world from corruption. But all that ended with the unforgettable betrayal ten thousand years ago."
+"I can sense that, Master Jace Sesso," Tyrande said quietly. "You may not believe it, but I once saw with my own eyes those guardians clad in black scales... who called themselves emissaries of earth and flame, daring to fight the darkest, most evil things in Kalimdor, protecting this world from corruption. But all that ended with the unforgettable betrayal ten thousand years ago."
 
 "She reminds me of those greatest beings..." She looked toward Needleflame. "And of that age before the irreversible fall and destruction began."

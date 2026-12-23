@@ -4,7 +4,7 @@ At that moment, Jace glanced at the tauren beside them and said, "Perhaps we sho
 
 Vereesa thought for a moment, then turned and explained Jace's meaning to Mosa beside her. The tauren immediately said something in a huff, speaking fast.
 
-"She said she just knew a guy who cooperates with demons like you wouldn't have a single shred of principle," Vereesa said.
+"She said she just knew that a guy like you, who cooperates with demons, wouldn't have a single shred of principle," Vereesa said.
 
 Jace looked at Vereesa. He couldn't help but feel like she was using Mosa's words to express her own thoughts.
 

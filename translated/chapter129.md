@@ -2,7 +2,7 @@
 
 The sun rose from the sea, no longer hiding its face. Sunlight raked across the sides of everything in the harbor, splitting every person and ship into light and shadow.
 
-The *Great Baradin Conqueror* was a black wooden sailing ship built by the Kingdom of Lordaeron. You could tell it had undergone goblin-style modifications — it looked a good deal more aggressive.
+The *Great Baradin Conqueror* was a dark-brown wooden sailing ship built by the Kingdom of Lordaeron. You could tell it had undergone goblin-style modifications — it looked a good deal more aggressive.
 
 Jace knew nothing about sailing, but he could roughly estimate the deck at a hundred and twenty-odd feet, about forty meters long. If his past-life self had seen it, he definitely wouldn't have thought a forty-meter ship was anything impressive — back then, the aircraft carriers he'd heard about were routinely two or three hundred meters. But here, with his own eyes, this ship absolutely qualified as enormous — especially compared to the other vessels at the dock.
 

@@ -92,7 +92,7 @@ He noticed the draenei soul shard was nearly spent too. But he had little left t
 
 He cast his consciousness back into the void. "Lady Alleria and General Danath Trollbane should be arriving at Wildhammer Stronghold soon, Master Khadgar. But I think even when they get here, they'll lean toward your opinion. With your confirmation, I can breathe easy. So, let's leave it here. I'll go study the materials on the Scepter of Sargeras."
 
-Just as Jace raised his hand to dismiss the barrier, Kallrez suddenly spoke again. "Wait, master."
+Just as Jace raised his hand to dismiss the array, Kallrez suddenly spoke again. "Wait, master."
 
 "What?"
 
@@ -112,7 +112,7 @@ The imp reluctantly grabbed two soul shards and brought them to the array, makin
 
 "His question," Kallrez said. "And now it's mine too, master."
 
-So that was it. That was why Kil'jaeden had lowered the barrier only after Khadgar returned to Azeroth. Khadgar had already sensed something was wrong.
+So that was it. That was why Kil'jaeden had raised the barrier only after Khadgar returned to Azeroth. Khadgar had already sensed something was wrong.
 
 He wasn't a transmigrator. He didn't know about Arthas. But he'd heard countless legends from the Twisting Nether. About how Kil'jaeden used every trick imaginable to deceive the greatest wizards and warriors of countless worlds into becoming his pathfinders, paving the way for the demonic horde to trample world after world...
 

@@ -66,7 +66,7 @@ She flashed a quick smile and looked up at the ceiling. "Of course, this house i
 
 Henny stared into Jace's eyes and took a deep breath. "It was far more dangerous than that, wasn't it, Jace?"
 
-"Mom, I'm right here. Not missing any limbs, all parts accounted for." Jace said. "And as the king's advisor, my job in Shadowforge City wasn't to pick fights. The one actually throwing punches was Grede Thunderfist."
+"Mom, I'm right here. Not missing any limbs, all parts accounted for," Jace said. "And as the king's advisor, my job in Shadowforge City wasn't to pick fights. The one actually throwing punches was Grede Thunderfist."
 
 "Then what about the burn on your hand?" Henny asked.
 
@@ -78,7 +78,7 @@ Jace swallowed. Vic said, "We all know. You went to the Dark Irons' territory to
 
 "Yes," Jace admitted.
 
-"Many Alliance heroes have gone, Jace." Henny said. "That day I saw the Prince of Stromgarde. I hear Lord Tirion Fordring of Hearthglen is coming too. Lord Fordring is a leader of the Silver Hand paladins. Those orcs and black dragons can't stand against him."
+"Many Alliance heroes have gone, Jace," Henny said. "That day I saw the Prince of Stromgarde. I hear Lord Tirion Fordring of Hearthglen is coming too. Lord Fordring is a leader of the Silver Hand paladins. Those orcs and black dragons can't stand against him."
 
 Jace took her hand. "Your not-so-bright son isn't new to dealing with black dragons. Grim Batol, Stormwind, even beyond the Dark Portal — I might know black dragons better than any of them. That's why I have to go."
 
@@ -86,7 +86,7 @@ Jace took her hand. "Your not-so-bright son isn't new to dealing with black drag
 
 "I understand what you mean," Jace said. "The king's advisor, Mathias Shaw, gave me similar advice. Vereesa said the same thing. They think that with so many Alliance soldiers present, it might not be the best time for me to use the kind of magic I specialize in. In short, I'm not the main character in this assault on Blackrock Spire. But I'll be fully prepared, just in case something unexpected happens."
 
-"That makes me feel a lot better, Jace." Henny said quietly. "I don't know why, but I've had this knot in my stomach lately. Even seeing you doesn't fully settle it. That tower is the lair of black dragons and orcs. Even Marshal Lothar..."
+"That makes me feel a lot better, Jace," Henny said quietly. "I don't know why, but I've had this knot in my stomach lately. Even seeing you doesn't fully settle it. That tower is the lair of black dragons and orcs. Even Marshal Lothar..."
 
 Henny couldn't finish. Jace felt his own heart sink.
 

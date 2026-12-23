@@ -52,9 +52,9 @@ Turalyon nodded. "About searching for the scepter -- I plan to send someone to s
 
 Jace said, "So I need to act enthusiastic. Let Kil'jaeden think I've taken the bait. The Legion won't be in a hurry to attack. That's the foundation we need to find another way out of this."
 
-"I agree." Turalyon said. "Now I can rest easy."
+"I agree," Turalyon said. "Now I can rest easy."
 
-"One more thing." Jace said. "Has Sabellian mentioned that the black dragons are willing to help the Expedition transport soldiers from Honor Hold and Allerian Stronghold?"
+"One more thing," Jace said. "Has Sabellian mentioned that the black dragons are willing to help the Expedition transport soldiers from Honor Hold and Allerian Stronghold?"
 
 "They're willing? He hasn't said a word to me about it," Turalyon said.
 

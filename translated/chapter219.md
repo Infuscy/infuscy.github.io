@@ -90,7 +90,7 @@ Thinking this, Jace couldn't help shaking his head. Here was a powerful caster w
 
 "The price is a bit higher — how much higher?"
 
-"Twenty silver and seven."
+"Twenty silver and seven copper."
 
 "Let me try it on."
 

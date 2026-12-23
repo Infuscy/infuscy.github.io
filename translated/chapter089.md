@@ -42,7 +42,7 @@ Slowly, he steadied his breathing too, making as little noise as possible. Befor
 
 Jace ran through the tactics he could use once the naga came in — all of them built around an ambush from behind the wall.
 
-Grede had said that no matter what kind of mage you were, as long as she still needed to chant, she'd fear getting up close. And that wasn't even counting the fact that this naga was long and tall — she'd never be able to maneuver properly in a cramped wooden house like this.
+Grede had said that no matter what kind of mage you were, as long as you still needed to chant, you'd fear getting up close. And that wasn't even counting the fact that this naga was long and tall — she'd never be able to maneuver properly in a cramped wooden house like this.
 
 If Jace could land a successful ambush, whatever he managed to hack off her would give him an overwhelming advantage. As long as he could get away and hide again, all he had to do was wait for the naga to get fed up and leave, or decide the cost wasn't worth paying and withdraw on her own.
 

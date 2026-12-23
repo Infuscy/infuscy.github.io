@@ -34,7 +34,7 @@ He pulled a bottle from his pack as he said it. "This one. It'll soften the dama
 
 "Fine."
 
-After they'd eaten and drunk their fill, they booked a room. Alterac City was already in shambles, but for some reason the cost of lodging was a lot more expensive than Southshore's.
+After they'd eaten and drunk their fill, they booked a room. Alterac City was already in shambles, but for some reason lodging was a lot more expensive than in Southshore.
 
 Then again, that was probably just what it cost to stay in a kingdom's capital. Jace had never actually stayed at an inn in a capital city before — he'd always either rented a place or slept in a tent.
 

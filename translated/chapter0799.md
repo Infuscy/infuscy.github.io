@@ -1,10 +1,10 @@
 ## Chapter 799: Another Way to See Ghosts
 
-After resting through the night, early the next morning Jace followed the wooden planks all the way up to the highest point of Booty Bay. By the time he arrived at the front of the alchemist Mixxelder's laboratory, daylight had fully broken.
+After resting through the night, early the next morning Jace followed the wooden planks all the way up to the highest point of Booty Bay. By the time he arrived at the front of the alchemist Mithershield's laboratory, daylight had fully broken.
 
-From a nearby house Jace could hear Mixxelder chattering and making a racket, but another person's voice was inaudible — it sounded as if that goblin were communicating with some sort of telephone-like tool.
+From a nearby house Jace could hear Mithershield chattering and making a racket, but another person's voice was inaudible — it sounded as if that goblin were communicating with some sort of telephone-like tool.
 
-It wasn't early, and Jace had no intention of waiting for him to finish, so he called out directly, "Is Mr. Mixxelder in?" The chattering gradually died down. Mixxelder muttered a few last complaints, then opened the door and glanced out.
+It wasn't early, and Jace had no intention of waiting for him to finish, so he called out directly, "Is Mr. Mithershield in?" The chattering gradually died down. Mithershield muttered a few last complaints, then opened the door and glanced out.
 
 When he saw Jace he was startled for a moment, then immediately stretched his grin up to his ears.
 
@@ -16,15 +16,15 @@ When he saw Jace he was startled for a moment, then immediately stretched his gr
 
 "How are the potions — have they started selling?" Jace asked.
 
-The goblin rubbed his hands. "Of course, of course. After my improvements… no, the potion you and I improved together has been successfully named the Noggenfogger-Mixxelder Potion and launched for sale in Gadgetzan. What a pain in the ass that was…"
+The goblin rubbed his hands. "Of course, of course. After my improvements… no, the potion you and I improved together has been successfully named the Noggenfogger-Mithershield Potion and launched for sale in Gadgetzan. What a pain in the ass that was…"
 
-Hearing the name, Jace asked, puzzled, "Noggenfogger-Mixxelder?"
+Hearing the name, Jace asked, puzzled, "Noggenfogger-Mithershield?"
 
-"It's no surprise. Noggenfogger's got a lot of clout. But considering he wanted to hog the naming rights for this new drug all to himself at the start, this is already pretty good." Mixxelder gave a strained laugh. "So he still has to hand over a cut, and that means your cut shrinks right along with it."
+"It's no surprise. Noggenfogger's got a lot of clout. But considering he wanted to hog the naming rights for this new drug all to himself at the start, this is already pretty good." Mithershield gave a strained laugh. "So he still has to hand over a cut, and that means your cut shrinks right along with it."
 
 "Where's my money, then?" Jace asked.
 
-"Uh." Mixxelder coughed, swallowed hard, glanced back at the laboratory behind him where he kept his "test subjects" imprisoned, and said, "It's being shipped here from Kalimdor as we speak. You know how it is — gold is heavy stuff… takes ages to transport, and the journey from Kalimdor here is a dangerous one! That ship might meet naga or talking storms halfway across. You ever seen a talking storm? After seeing a thing like that, you wouldn't even be surprised if real gods existed."
+"Uh." Mithershield coughed, swallowed hard, glanced back at the laboratory behind him where he kept his "test subjects" imprisoned, and said, "It's being shipped here from Kalimdor as we speak. You know how it is — gold is heavy stuff… takes ages to transport, and the journey from Kalimdor here is a dangerous one! That ship might meet naga or talking storms halfway across. You ever seen a talking storm? After seeing a thing like that, you wouldn't even be surprised if real gods existed."
 
 "Did you spend it yourself?" Jace asked.
 
@@ -32,7 +32,7 @@ Hearing the name, Jace asked, puzzled, "Noggenfogger-Mixxelder?"
 
 "How much?" Jace asked.
 
-Mixxelder said immediately, "Not as much as you'd think — it's all that bastard Noggenfogger muscling in! In the end it came to roughly thirty gold coins — about thirty-one gold and some odd silvers. I can pay it back. Give me a year. No, six months. I'll definitely pay off all my debt, then deliver your share plus all future royalties to Stormwind. How's that sound?"
+Mithershield said immediately, "Not as much as you'd think — it's all that bastard Noggenfogger muscling in! In the end it came to roughly thirty gold coins — about thirty-one gold and some odd silvers. I can pay it back. Give me a year. No, six months. I'll definitely pay off all my debt, then deliver your share plus all future royalties to Stormwind. How's that sound?"
 
 Thirty-odd gold?
 
@@ -40,9 +40,9 @@ That was quite a bit more than Jace had imagined.
 
 Of course, he had no idea who all these goblins were selling the potion to. After all, this wasn't the game — this potion's sales couldn't be that high. It definitely couldn't be sold everywhere like a Mana Potion.
 
-Besides, he had no idea exactly how Mixxelder had calculated the royalties for him, but from the very beginning he hadn't expected to get a single copper out of this alchemist.
+Besides, he had no idea exactly how Mithershield had calculated the royalties for him, but from the very beginning he hadn't expected to get a single copper out of this alchemist.
 
-Since the man was now promising thirty gold, that was still a lot better than pretending the debt didn't exist. So Jace nodded and said, "If I don't hear word from you in Stormwind after six months, I'll come ask you myself, Mixxelder."
+Since the man was now promising thirty gold, that was still a lot better than pretending the debt didn't exist. So Jace nodded and said, "If I don't hear word from you in Stormwind after six months, I'll come ask you myself, Mithershield."
 
 The goblin nodded repeatedly — then his gaze suddenly fastened onto the palm tree leaning against the cliff's edge, and his face changed in an instant. "The Burning Legion… why is there a demon of the Burning Legion in Booty Bay!"
 
@@ -52,13 +52,13 @@ Jace turned and saw Morophil leaning against the tree trunk, watching them. "She
 
 "Yes."
 
-Mixxelder let out a breath. "All right. I thought warlocks' summoned demons didn't have tattoos like that. The Dark Portal business has Booty Bay on edge. You must know there's a world of difference between Burning Legion demons and your demonic servants."
+Mithershield let out a breath. "All right. I thought warlocks' summoned demons didn't have tattoos like that. The Dark Portal business has Booty Bay on edge. You must know there's a world of difference between Burning Legion demons and your demonic servants."
 
 "Yes, they're generally none too bright," Morophil called from afar.
 
-"Truly." Mixxelder nodded repeatedly and said loudly, "You're right, my lady."
+"Truly." Mithershield nodded repeatedly and said loudly, "You're right, my lady."
 
-"One more thing, Mr. Mixxelder," Jace said.
+"One more thing, Mr. Mithershield," Jace said.
 
 "Another thing?" The goblin scratched his head. "Do I still owe you something?"
 
@@ -68,7 +68,7 @@ Mixxelder let out a breath. "All right. I thought warlocks' summoned demons didn
 
 "I know," Jace said. "Among the tools you gave me for that mission, there was a pair of Spectral Goggles. Do you still have those?"
 
-"Spectral Goggles — of course." The tension in Mixxelder's face eased considerably. He put his hands on his hips. "Is your house haunted? I can lend you a pair. If you break one, the compensation is six gold, Mr. Slovakia. How's that?"
+"Spectral Goggles — of course." The tension in Mithershield's face eased considerably. He put his hands on his hips. "Is your house haunted? I can lend you a pair. If you break one, the compensation is six gold, Mr. Slovakia. How's that?"
 
 "Wasn't it four gold twenty-two silver?" Jace asked.
 
@@ -82,7 +82,7 @@ The goblin shook his head. "I've only got two pairs total here. The other pair I
 
 "Hunting?" The goblin scratched his head. "You should have used the Spectral Goggles when you extracted Essence of Undeath last time. Once you put them on, you can't see anything except ghosts. If you're going after ghosts in some unfamiliar or dangerous place, there might be dangers other than ghosts lying in ambush. Last time there was a mercenary who used Spectral Goggles to track a spirit in Duskwood — he ended up getting his neck bitten through by a spider that had been hiding in that run-down house. That spider was later caught by the guards and measured — over ten feet long, a whole lot bigger than you humans. You understand what I mean? For someone wearing Spectral Goggles, a ten-foot spider monster could lie in ambush right under their nose. In the end it turned out the spider had only been imitating a ghost's wail to lure over idiots like that mercenary…"
 
-Mixxelder chattered on and on, and Jace realized he'd overlooked this problem.
+Mithershield chattered on and on, and Jace realized he'd overlooked this problem.
 
 Darkwhisper Gorge was located in a stretch of land between the snowy mountains of Winterspring and Ashenvale. Even without ghosts, it was a place bristling with dangers everywhere. If they got ambushed by other lurking monsters while searching for ghosts, that would be a real headache.
 

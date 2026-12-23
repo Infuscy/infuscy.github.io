@@ -72,7 +72,7 @@ But then again, who was he to worry about Needleflame? The one who would care fo
 
 It was clear that not only the red dragons understood the queen's intent. Grede, Vereesa, and High Thane Kurdran could sense it too.
 
-"Responsibility, lads." Kurdran Wildhammer said in Dwarvish to Grede and his two guards. Grede nodded and leaned toward the ranger, whispering teasingly, "She looks more like a real black dragon princess than Onyxia did, if ye ask me, little elf."
+"Responsibility, lads," Kurdran Wildhammer said in Dwarvish to Grede and his two guards. Grede nodded and leaned toward the ranger, whispering teasingly, "She looks more like a real black dragon princess than Onyxia did, if ye ask me, little elf."
 
 "Hush." Vereesa pressed a finger to her lips.
 
@@ -98,7 +98,7 @@ Jace guiltily glanced up at the red dragon queen's expression and felt that, in 
 
 "I did promise," Jace admitted.
 
-"Then you must keep your word." Alexstrasza said. "You should not... betray her trust."
+"Then you must keep your word," Alexstrasza said. "You should not... betray her trust."
 
 Jace hadn't expected the red dragon queen to let her leave and come with him. Sola looked up, visibly moved — clearly, she too had grown attached to the little one.
 
@@ -110,7 +110,7 @@ Jace let out a quiet sigh and smiled at the little black dragon. "I thought you'
 
 "I do hate Stormwind, Jace Sesso." Needleflame snorted a puff of black soot at him from her nostrils, coating his face, then lifted her chin to look at the green dragon beside her. "Take me to see more places, Sister Sola. I believe Azeroth has more to offer than just Stormwind!"
 
-"I will, Needleflame." Sola said, leaning in a little closer to the small black dragon.
+"I will, Needleflame," Sola said, leaning in a little closer to the small black dragon.
 
 Jace brushed the ash from his hair and watched a green dragon and a black dragon nestling together before the red dragon queen. Even by Azeroth's standards, this was fantastical enough.
 

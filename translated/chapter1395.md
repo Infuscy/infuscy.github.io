@@ -16,7 +16,7 @@ A Wildhammer rider spoke up. "According to the plan, Wildhammer Stronghold has a
 
 Jace gripped his staff. The Black Prince suddenly turned his gaze toward him, his eyes full of warning.
 
-Don't waste the soul energy you fought so hard to gather on holding the portal. The Scepter of Sargeras must be destroyed. The Scepter of Sargeras must be slain.
+Don't waste the soul energy you fought so hard to gather on holding the portal. The Scepter of Sargeras must be destroyed. The Scepter of Sargeras must be cut down.
 
 As Jace hesitated, a stream of arcane energy like golden sunlight — like the Sunwell itself — arced over everyone's heads and poured straight into the portal.
 

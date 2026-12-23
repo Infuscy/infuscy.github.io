@@ -14,7 +14,7 @@ Erlan might have been fine, but Surena was clearly a little drunk. She was huggi
 
 "Hello, I am Gakres, Mr. Jace Sesso." The incubus set down his glass and stared fixedly at Jace — stared enough to make Jace uncomfortable. All he could see was the fire in his eyes flickering with his words.
 
-Then, right before Jace's eyes, the lower half of his waist slowly rose, propped up by the thing beneath to an unimaginable height.
+Then, right before Jace's eyes, the cloth below his waist slowly rose, propped up by the thing beneath to an unimaginable height.
 
 What the hell was this guy trying to do?
 
@@ -26,7 +26,7 @@ Jace immediately understood why Ursula looked at this incubus with such distaste
 
 "I say this, master — you're not upset, are you?"
 
-Surena's smile faded slightly. "You think I don't know your kind, succubus?"
+Surena's smile faded slightly. "You think I don't know your kind, incubus?"
 
 Jace said, "Tell your good friend not to touch me one bit, Surena. Otherwise, I won't even need to lift a finger — Morophil will cut that thing of his off at once."
 

@@ -92,7 +92,7 @@ Jace couldn't recall ever being struck by shadow magic, but he had to be on guar
 
 He instinctively wanted to glance back at that Alteraci princess, but felt such an easily suspicious gesture was entirely unnecessary — yet the more he didn't look back, the more it felt as if that enormous ancient black dragon had already spread its wings and landed behind him... its claws reaching over his head.
 
-Until the iron door scraped open, finally slamming shut with a bang, followed by the sound of locks clicking into place, accompanied by the quiet voices of a master and servant talking.
+The feeling broke only when the iron door scraped open and slammed shut with a bang, followed by the sound of locks clicking into place, accompanied by the quiet voices of a master and servant talking.
 
 At noon, he told Sola and Vereesa the appointed time, then had Morophil go to the Dwarven District to inform Grede, as well as Krasus who was staying at Grede's place.
 

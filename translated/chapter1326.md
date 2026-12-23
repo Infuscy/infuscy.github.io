@@ -24,19 +24,19 @@ If the Burning Legion launched a full assault and Kargath chose to remain loyal 
 
 "Why didn't you fly here on your red dragons, Naihogar and Naigag?" Gargolmar asked as they walked.
 
-"You might not know the situation in the south, Watchkeeper Gargolmar." Jace said. "That would be an easy way to attract the Alliance and the black dragons. Red dragons are too conspicuous. If they could actually fly this far, Chieftain Zuluhed would have sent two Skybreakers to deliver the message, not two warlocks."
+"You might not know the situation in the south, Watchkeeper Gargolmar," Jace said. "That would be an easy way to attract the Alliance and the black dragons. Red dragons are too conspicuous. If they could actually fly this far, Chieftain Zuluhed would have sent two Skybreakers to deliver the message, not two warlocks."
 
 Gargolmar cocked his head. "I've heard some powerful red dragons can fly against the pull of the shattered void -- beyond any magical beast I've ever seen."
 
-"I have to correct that. Only black dragons can do that." Sabellian said, keeping pace beside him. "Red dragons are too weak. That's why Zuluhed is cultivating a new dragon breed from Deathwing's eggs. He believes this dragon kind, matured by void energy, will have the power to soar through the Twisting Nether. May his plan succeed!"
+"I have to correct that. Only black dragons can do that," Sabellian said, keeping pace beside him. "Red dragons are too weak. That's why Zuluhed is cultivating a new dragon breed from Deathwing's eggs. He believes this dragon kind, matured by void energy, will have the power to soar through the Twisting Nether. May his plan succeed!"
 
 "So you do have your own red dragon mounts, just kept at Dragonmaw Fortress," Gargolmar said.
 
-"Of course." Sabellian said with considerable pride. "The one I ride is called Thunderfist. His temper is as volatile as his name suggests."
+"Of course," Sabellian said with considerable pride. "The one I ride is called Thunderfist. His temper is as volatile as his name suggests."
 
 "An interesting name. And yours, Naigag?" Gargolmar asked the other warlock.
 
-"Fire Opal." Jace answered without hesitation. "Her heart is as brave and passionate as her name."
+"Fire Opal," Jace answered without hesitation. "Her heart is as brave and passionate as her name."
 
 "Unfortunately, she lost an arm in one battle. At least she survived."
 
@@ -46,7 +46,7 @@ Just then, a fel orc messenger ran out of a passageway, pounded his chest with a
 
 "Take me to the Warchief." Gargolmar turned back. "Wait here for now."
 
-"No problem, Watchkeeper Gargolmar." Sabellian replied.
+"No problem, Watchkeeper Gargolmar," Sabellian replied.
 
 The black dragon scanned the surrounding fel orcs. Satisfied that they were either training or feeding worgs -- none paying attention -- he looked at Jace. "Sincere. Kind to your kind. And you keep your word. How can one person show such completely different faces to a father and his daughter, my dear Naigag?"
 
@@ -54,7 +54,7 @@ Jace's voice was cold. "What, hard for you to imagine? You, a shape-shifter who 
 
 Sabellian's shoulders shook with laughter. "Alright, alright. Truce. Warchief Kargath Bladefist, whom we're about to meet, isn't stupid like Gargolmar, whose brain was rattled by draenei crystal hammers. He's good at reading people."
 
-"Agreed." Jace said casually, tugging at his cloak.
+"Agreed," Jace said casually, tugging at his cloak.
 
 The Black Dragon Prince smirked, eyeing the warlock sidelong. Before long, the clang of metal boots on stone came from the passage -- a Shattered Hand officer with one hand replaced by a bladed fist, the other still whole.
 
@@ -64,7 +64,7 @@ The Black Dragon Prince smirked, eyeing the warlock sidelong. Before long, the c
 
 "Not really," Jace said.
 
-"Your eventual opponent, Nefarian, loves places like this." Sabellian said. "Maybe watching these performances will give you some insight into his personality and habits."
+"Your eventual opponent, Nefarian, loves places like this," Sabellian said. "Maybe watching these performances will give you some insight into his personality and habits."
 
 "He does have an arena in Blackrock Spire. Makes orc and Dark Iron dwarf prisoners fight for his entertainment every day," Jace said.
 

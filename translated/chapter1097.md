@@ -20,7 +20,7 @@ That shadow tilted its head in satisfaction. Jace went on. "In the end Morgan st
 
 Varian nodded. "A succubus — is she the same demon lady who helped me suppress the black dragon magic at the palace?"
 
-"Yes," Jace said. "But she had to deal with Veras Darkshadow — that killer hiding in the shadows I mentioned to you earlier. The felhound helped me defeat one of the mages, the other dead one, Ressathia. But Dar'Khan killed it soon after, forcing me to face him alone."
+"Yes," Jace said. "But she had to deal with Veras Darkshadow — that killer hiding in the shadows I mentioned to you earlier. The felhound helped me defeat one of the mages, the other one who died, Ressathia. But Dar'Khan killed it soon after, forcing me to face him alone."
 
 "Many Quel'Thalas arcanists are excellent swordsmen too," Varian said. "If it were those old men from the Wizard's Sanctum, they'd have a hard time dealing with a felhound. I know how dangerous those demons are. But I'm really most interested in how you beat that elven mage. I remember when I was a kid, I actually tried to prove I had some arcane talent. But clearly I don't — at least nowhere near as much as Admiral Proudmoore's daughter."
 

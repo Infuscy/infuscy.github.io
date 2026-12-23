@@ -14,7 +14,7 @@ This scorpion was even more massive than the ones Jace had seen with Vereesa on 
 
 Though it looked terrifying, and when dragged over it oozed a green pus that looked like demon blood, after the orc Kagel processed and roasted it, it at least looked presentable — like a giant grilled shrimp.
 
-When the orc sprinkled on spices, Jace smelled the sweet roasting spices commonly used by people of Kingdom of Stormwind, with a hint of heat. Hunters in Elwynn Forest liked using this to roast wolf meat. This orc really knew his stuff.
+When the orc sprinkled on spices, Jace smelled the sweet roasting spices commonly used by people of the Kingdom of Stormwind, with a hint of heat. Hunters in Elwynn Forest liked using this to roast wolf meat. This orc really knew his stuff.
 
 Jace held a thick leg, cracked open the shell, and took a bite of the white meat. It had a texture like crab meat, but mixed in with the roasted meat aroma was a rather strong, bitter, fishy taste unique to insects. Not as good as it looked.
 
@@ -34,7 +34,7 @@ That evening, Jace sat to one side, using Morophil's ever-burning fel eye for li
 
 He was a bit keen to learn that Cripple spell — the one that could slow an enemy's movements, producing a slowing effect on casting, attacking, and movement alike.
 
-Jace even felt that the Cripple spell could interfere with thought itself, making the speed at which the brain turned slow down. That was his genuine feeling. All in all, it was a considerably powerful control spell.
+Jace even felt that the Cripple spell could interfere with thought itself, slowing the speed at which the brain worked. That was his genuine feeling. All in all, it was a considerably powerful control spell.
 
 If he could learn the Cripple spell and combine it with Curse of Weakness, then for warriors who weren't particularly afraid of Fear — such as berserk orc warriors, or undead — it could be called a devastating blow.
 

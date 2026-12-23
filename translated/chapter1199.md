@@ -64,7 +64,7 @@ Jace hadn't expected Quel'Thalas to send such an important figure to transport t
 
 "I didn't expect you to arrive so quickly, Archmage. I'm grateful to the Grand Magister for still keeping my affairs here in mind," Jace said.
 
-"After all, this time the fault lies on our side." Rommath spoke as he looked up to survey the Tower of Ilgalar. "The Grand Magister is very grateful to you for recovering the Staff of the Torrent of the Sunwell for us. Judging by the information obtained from our subsequent interrogation of Malicia and her accomplices, it's hard to imagine what a devastating disaster it would've brought upon all of Quel'Thalas if they had continued to wield that staff. I'm afraid his target wasn't only directed at you, Master Sesso."
+"After all, this time the fault lies on our side." Rommath spoke as he looked up to survey the Tower of Ilgalar. "The Grand Magister is very grateful to you for recovering the Staff of the Torrent of the Sunwell for us. Judging by the information obtained from our subsequent interrogation of Malicia and her accomplices, it's hard to imagine what a devastating disaster it would've brought upon all of Quel'Thalas if they had continued to wield that staff. I'm afraid you weren't his only target, Master Sesso."
 
 Jace nodded. Rommath continued, "So if there is any other information regarding Dar'Khan and his secret plans, I hope you will contact the Magisters or the Farstriders as soon as possible. This is very important to us."
 
@@ -80,7 +80,7 @@ With that, the elven knights carried the base into the tower together. Jace foll
 
 But judging by the way Rommath kept staring into the windows of the uppermost floor, Jace figured he'd most likely already noticed that something was off about this tower.
 
-After all, even the gatekeeper mages of Quel'Thalas could detect the invisible imp in Jace's bag in one glance. Although Sazeno and Morophil both possessed far greater power now, detecting their presence shouldn't be difficult for a magister of Rommath's caliber.
+After all, even the gatekeeper mages of Quel'Thalas could detect the invisible imp in Jace's bag at a glance. Although Sazeno and Morophil both possessed far greater power now, detecting their presence shouldn't be difficult for a magister of Rommath's caliber.
 
 Grede followed the dragonhawk riders all the way to the tower top and helped fix the base onto the tower. By this time, the Magisters had already taken their positions below, surrounding the Taralfsin Crystal.
 

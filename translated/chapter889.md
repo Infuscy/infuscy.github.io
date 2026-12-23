@@ -70,7 +70,7 @@ Vereesa blushed and said softly, "That time wasn't satisfying enough. I always f
 
 "I'll be waiting," Jace said with a laugh.
 
-Returning to Somaelir's side, Grede was holding a piece of elven shortbread and looked at Jace. "After we leave Dalaran, are you still going to the Lordaeron capital?"
+When Jace returned to Somaelir's side, Grede, who was holding a piece of elven shortbread, looked at him. "After we leave Dalaran, are you still going to the Lordaeron capital?"
 
 "If possible, I do want to see my parents. But I need to find Krasus first," Jace said.
 

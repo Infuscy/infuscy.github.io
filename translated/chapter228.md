@@ -22,7 +22,7 @@ Seeing another Shadow Bolt streaking toward him, unable to dodge in time, he rai
 
 That shadow gem… the necromancer was taken aback, and even Jace was a little surprised — but the other immediately began casting another spell. Jace heard it clearly and found it very familiar, something like Curse of Agony.
 
-What did I brew that shadow potion for… if not for exactly this!
+What did I get that shadow potion for… if not for exactly this!
 
 Finally it's being put to proper use!
 
@@ -36,11 +36,11 @@ It was still a gnoll, after all!
 
 The necromancer pulled out a slender dagger and stabbed viciously at Jace's waist. Jace tried to dodge — the dagger's tip grazed his cloak, leaving a white slash across it… which felt even more critical-hit-worthy than having his gut opened up.
 
-But Jace only flashed a wince through his mind — his reaction didn't lag one bit. As he dodged, his other hand drove his sword hard into the thing's cheek. Jace put his full strength into the thrust, nearly piercing clean through the gnoll's massive skull.
+But Jace only winced inwardly — his reaction didn't lag one bit. As he dodged, his other hand drove his sword hard into the thing's cheek. Jace put his full strength into the thrust, nearly piercing clean through the gnoll's massive skull.
 
 The necromancer shuddered twice, clutched the sword hilt sticking out of its head, and backed up two steps. "I am eternal… I am blessed…"
 
-Jace swung the staff with both hands and brought it down with full force, smashing its skull to pieces. The necromancer's skin rapidly turned black and toppled to the ground like a heap of black dung, giving off a foul stench that stirred up unpleasant memories.
+Jace swung the staff with both hands and brought it down with full force, smashing its skull to pieces. The necromancer's skin rapidly turned black and it toppled to the ground like a heap of black dung, giving off a foul stench that stirred up unpleasant memories.
 
 "Come help, master! That dwarf's done for! I'm out of mana!"
 
@@ -90,7 +90,7 @@ Still, Grede took advantage of Hogger's buckling legs and swung his hammer upwar
 
 Hogger let out a muffled grunt and toppled backward, a massive gush of pus-blood pouring from his mouth — but in the end he still staggered a few steps and braced himself with his back legs.
 
-The bastard really had no idea how he'd grown to be this tough. He just kept taking hits.
+There was really no telling how the bastard had grown to be this tough. He just kept taking hits.
 
 Jace ran up and drove his sword into the back of Hogger's neck, then pulled it outward diagonally with force, dragging out a huge gush of blood. Hogger struggled to dodge to the side, clutching the stab wound on his neck, muttering something.
 

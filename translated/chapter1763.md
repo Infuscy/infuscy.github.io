@@ -4,7 +4,7 @@ Riding a dragon solo was certainly more comfortable than squeezing onto Sola's b
 
 None of that mattered much over the Kalimdor plains anyway. But once they left Winterspring with Northrend as their destination, things changed. Sola relied on natural energy to glide at high altitude — quiet and capable of shielding them from both the Burning Steppes' heat and the snowy tundra's freeze.
 
-Needleflame? That little dragon relied almost entirely on raw muscle and bone, powering through by sheer brute force. She had a belly full of lava and thick scales for warmth, but Jace's ass was getting burned on the back while his face was unconsciously layered with frost.
+Needleflame? That little dragon relied almost entirely on raw muscle and bone, powering through by sheer brute force. She had a belly full of lava and thick scales for warmth, but Jace's ass was getting burned on the back while his face was gradually layered with frost.
 
 Jace had complicated feelings about these superficial physical pains these days. Even though his nerves still transmitted warning signals like before, he was well aware that this level of assault could hardly do any real damage to his body anymore.
 
@@ -66,13 +66,13 @@ Vereesa and Grede were arguing about something. From this distance, Jace could o
 
 Needleflame pushed ahead to catch up with Sola. Vereesa looked at Jace and pointed at something messy on the shore below. "Kalu'ak village, Jace. We've made it to Northrend."
 
-"Tuskarr move. And there are tuskarr all along Northrend's southern coast." Grede shouted. "Isn't there anything else we can use to figure out where we are? Something memorable from last time?"
+"Tuskarr move. And there are tuskarr all along Northrend's southern coast," Grede shouted. "Isn't there anything else we can use to figure out where we are? Something memorable from last time?"
 
 "Why don't we just go down and ask those Kalu'ak?" Vereesa asked.
 
 "Remember last time? A lot of tuskarr abandoned their coastal villages and huts and moved elsewhere," Jace said.
 
-"Yeah." Vereesa said. "Because of that undead king. Because of those reborn spider-people."
+"Yeah," Vereesa said. "Because of that undead king. Because of those reborn spider-people."
 
 "Spider... people?!" Needleflame asked. "What the hell is that, Vereesa?"
 
@@ -82,9 +82,9 @@ Needleflame pushed ahead to catch up with Sola. Vereesa looked at Jace and point
 
 Jace smiled. "But look — the Kalu'ak seem to have come back."
 
-"They have." Grede said. "There are tuskarr fishing below that village... Should we fly higher so we don't scare them?"
+"They have," Grede said. "There are tuskarr fishing below that village... Should we fly higher so we don't scare them?"
 
-"They've lived alongside blue dragons for hundreds, thousands of years, Grede. They've even learned Draconic. They're not that timid." Vereesa said. "But really — does this mean the 'undead king' can't affect this place anymore?"
+"They've lived alongside blue dragons for hundreds, thousands of years, Grede. They've even learned Draconic. They're not that timid," Vereesa said. "But really — does this mean the 'undead king' can't affect this place anymore?"
 
 "Are these re-grown forests the work of Prince Korialstrasz?" Sola asked as she continued flying along the coastline. "Using powerful life energy to resist undead corruption — no one's better suited than the red dragons to come here and fight the underground undead."
 
@@ -108,13 +108,13 @@ Even closer than before, Jace still couldn't make out the tower's details. But h
 
 "Are you sure that tower's manned?" Grede asked.
 
-"It is." Vereesa said. "There are two mage-looking people stopped at the base of the tower. I can't tell if they're talking or what."
+"It is," Vereesa said. "There are two mage-looking people stopped at the base of the tower. I can't tell if they're talking or what."
 
 "The Kirin Tor has set up outposts and camps here." The dwarf turned back to look at Jace and the two dragons behind him. "Doesn't that mean Krasus is doing pretty well? He and the red dragons and Dalaran's mages have held back the spider legion that undead king was commanding. Even the tuskarr have come back to live here."
 
 He poked around at the surroundings with his finger. "Look at these forests. These trees... Last time we were here, there was nothing."
 
-Maybe that was really it, Jace thought. The Lich King hadn't yet risen on Arthas and all of Lordaeron's dead, plus the demon legion Kel'Thuzad had summoned. His power was far from what it would become later.
+Maybe that was really it, Jace thought. The Lich King hadn't yet grown strong on Arthas and all of Lordaeron's dead, plus the demon legion Kel'Thuzad would summon. His power was far from what it would become later.
 
 Getting visited early by the Red Dragonflight, plus resistance from various places like the ice trolls of Zul'Drak — that might genuinely stretch him thin.
 

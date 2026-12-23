@@ -14,9 +14,9 @@ He led Ursula to a windowless corner. A barmaid came over quickly. "Good evening
 
 "Since it's Winter Veil, I'll have a glass of eggnog," Ursula said.
 
-"Same for me." Jace said. "And what food do you have lately? Pastries or something?"
+"Same for me," Jace said. "And what food do you have lately? Pastries or something?"
 
-"We've got a popular dessert in Goldshire lately. It came from the north." The barmaid said. "It's called the 'Prince's Favorite' — it's that prince's most beloved food. Would you two like to try it?"
+"We've got a popular dessert in Goldshire lately. It came from the north," the barmaid said. "It's called the 'Prince's Favorite' — it's that prince's most beloved food. Would you two like to try it?"
 
 "Prince's Favorite?" Jace looked up. "The Prince of Stromgarde, or the Prince of Lordaeron?"
 
@@ -28,7 +28,7 @@ The barmaid gestured. "Minced chicken and mushrooms cooked into a sauce, layered
 
 "Sounds pretty good. Not the weirdest combination I've ever eaten," Jace said.
 
-"It's not just tasty." The barmaid said. "A lot of people say eating a 'Prince's Favorite' is like praying to the Holy Light — praying that Lordaeron's king will soon recover from his illness. It's also supposed to keep you healthy. Good omen, right?"
+"It's not just tasty," the barmaid said. "A lot of people say eating a 'Prince's Favorite' is like praying to the Holy Light — praying that Lordaeron's king will soon recover from his illness. It's also supposed to keep you healthy. Good omen, right?"
 
 "Lucky for us, neither of us is exactly healthy today." Ursula flashed a quick smile. "I'll have one."
 
@@ -36,7 +36,7 @@ The barmaid gestured. "Minced chicken and mushrooms cooked into a sauce, layered
 
 "Coming right up, you two." The barmaid left cheerfully. Ursula cleared her throat and said quietly, "What's going on with Terenas II, really? I feel like he's been bedridden for months now."
 
-"Word is it's from mosquito bites in the Wetlands." Jace said. "Kirin Tor mages told me Lordaeron might be using this as an excuse to dodge responsibility for attacking Blackrock Spire. I think that guess has some merit."
+"Word is it's from mosquito bites in the Wetlands," Jace said. "Kirin Tor mages told me Lordaeron might be using this as an excuse to dodge responsibility for attacking Blackrock Spire. I think that guess has some merit."
 
 Ursula nodded. "He's milked enough sympathy from this. Sending the Hearthglen lord makes it so Varian can't argue. Maybe once Blackrock Spire falls, this guy will jump right out of bed and deliver a victory speech on behalf of the whole Alliance of Lordaeron. Or have his good son do it. 'Golden Prince.' Such a Lordaeronian of Lordaeronians. What a pain."
 
@@ -48,7 +48,7 @@ She caught herself and looked up. "Sorry, Jace. I didn't mean to badmouth Lordae
 
 "Speaking of which, it's not easy to get a meal and a drink with you," Jace said.
 
-"That should be my line." Ursula said. "At least Surena, Erlan, Jalane and I still come here occasionally. Though the last time was about a year and a half ago."
+"That should be my line," Ursula said. "At least Surena, Erlan, Jalane and I still come here occasionally. Though the last time was about a year and a half ago."
 
 The barmaid set down two glasses of eggnog. The alchemist took a big gulp and was silent for a while. The rain outside grew louder.
 

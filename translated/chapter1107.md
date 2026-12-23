@@ -18,7 +18,7 @@ Beneath a pure, water-blue sky, the high walls and white towers of Silvermoon la
 
 The moment Vereesa's feet touched the ground, she ran over and threw her arms around a woman in a thin purple dress in the distance. Jace still remembered her face, even though it had been a while since he'd seen her.
 
-"General Sylvanas," he said with a slight bow. "The honor of seeing you again."
+"General Sylvanas," he said with a slight bow. "It's an honor to see you again."
 
 "The honor is mine as well. But, Jace, you don't need to address me that way." The Ranger-General smiled as she walked over. "I remember we were already quite familiar last time, and it hasn't been that long."
 

@@ -80,7 +80,7 @@ Jace shoved through the shoulder-high grass and pushed forward. Right then he he
 
 Just as his senses were returning, a streak of arcane light swept over the tops of the grass and shot forward, leaving a trail of purple flame that set the stalks ablaze. Ahead, black smoke was already rising everywhere, and the thunder lizard roared without pause, its footsteps shaking the ground…
 
-Jace shook his ears and ran on, pulling aside the last curtain of swaying grass in front of him, and came face-to-face with the colossal beast.
+Jace shook his head to clear his ears and ran on, pulling aside the last curtain of swaying grass in front of him, and came face-to-face with the colossal beast.
 
 The thunder lizard was a dull blue-green. It seemed to be quite old. It stood over four meters tall and five or six meters long, and the row of bony plates on its back were still crackling with arcs of electricity.
 

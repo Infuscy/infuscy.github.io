@@ -98,7 +98,7 @@ Jace glanced at her. "How the hell am I supposed to protect you? You didn't see 
 
 "I'd still rather have my master fight those green-skinned little runts to the death to protect me. What fun is turning invisible?" Morophil smiled. "Come to think of it, you're always so cold and heartless. I ought to have you flayed and gutted, just like that other warlock, nailed up alone in a freezing, pitch-black, deserted room to rot and stink."
 
-The dwarf shuddered all of a sudden, then leaped out of his seat in one motion and went scurrying out of the tavern at a run. Seeing his master flee, the succubus ran even faster.
+The dwarf shuddered all of a sudden, then leaped out of his seat in one motion and went scurrying out of the tavern at a run. Seeing her master flee, the succubus ran even faster.
 
 "Sit across from me, Morophil," Jace said. "Help me finish this meat. I really can't eat any more."
 

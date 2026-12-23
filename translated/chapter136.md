@@ -8,7 +8,7 @@ Three of the people who'd gone down into the hold had died, but some had survive
 
 They'd taken a huge risk, no question, but Jace had to admit this was the biggest payday he'd ever had. He'd actually gotten his hands on a gold coin — and half of it was his, not to mention the silver on top of that.
 
-He'd been debating whether to sell the bead bracelet on his wrist, but now it looked like he wouldn't have to. He'd have more than enough left over for the rest of the journey through Lordaeron.
+He'd been debating whether to sell the pearl bracelet on his wrist, but now it looked like he wouldn't have to. He'd have more than enough left over for the rest of the journey through Lordaeron.
 
 Might as well keep the bracelet as a souvenir.
 

@@ -100,7 +100,7 @@ Sabellian held a blackened orc skull in his hand, examining it from different an
 
 "I wouldn't normally worry," Jace said. "But you remember what Blackheart said to Vorpil before — about me sneaking in disguised as Yurk. I'm worried he might not be the only one in this crypt who thinks that."
 
-"I think, you two... if anyone suspects, they could try to explain it as Blackheart's dark curse." Sola said. The other two fel orcs both looked at her.
+"I think, you two... if anyone suspects, you could try to explain it as Blackheart's dark curse," Sola said. The other two fel orcs both looked at her.
 
 "Go on," Jace said.
 

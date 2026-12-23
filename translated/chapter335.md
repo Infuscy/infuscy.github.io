@@ -34,7 +34,7 @@ But those were probably all pirates, or mercenaries like himself.
 
 "Stormwind," Jace said. "What is this place, exactly?"
 
-"I used to serve at the Cathedral of Light myself, sir." The man said. "But since you're from Stormwind, you should know — Booty Bay was built by humans a long time ago, and had close ties with Stormwind. This monastery has been here since early on. It was only abandoned decades ago, after trolls and goblins took turns occupying this town."
+"I used to serve at the Cathedral of Light myself, sir," the man said. "But since you're from Stormwind, you should know — Booty Bay was built by humans a long time ago, and had close ties with Stormwind. This monastery has been here since early on. It was only abandoned decades ago, after trolls and goblins took turns occupying this town."
 
 "Fortunately, the Church of the Holy Light doesn't seem to refuse priests like me from coming here. So I intend to help the struggling people here as best I can."
 
@@ -82,7 +82,7 @@ The priest's expression relaxed considerably.
 
 "But don't worry, sir. That means there's nothing wrong with you."
 
-"I… I see. Thank you." Jace said, a little excited. He rubbed the flowers in his hand and brought them to his nose again. That sharp, choking scent had actually become a lot more pleasant.
+"I… I see. Thank you," Jace said, a little excited. He rubbed the flowers in his hand and brought them to his nose again. That sharp, choking scent had actually become a lot more pleasant.
 
 He'd just stood up when he remembered something and pulled two gold coins from his pocket, holding them out to the priest. "Take these, priest."
 

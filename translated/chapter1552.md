@@ -64,7 +64,9 @@ And more to the point, this was a bottle of Aqual Quintessence.
 
 But then again, Ragnaros had also devoured the Windseeker's "Essence of Wind" to strengthen himself. Maybe fire elementals also had a way to convert water elementals' souls into their own power?
 
-Jace didn't know. There were too many doubts in that single moment. He didn't dare jump to conclusions. "I can't say for sure it's the Tidehunter's Eternal Quintessence, but it does look far stronger than any Aqual Quintessence I've ever seen," Incendius said. "Where did you find it?"
+Jace didn't know. There were too many doubts in that single moment. He didn't dare jump to conclusions.
+
+"I can't say for sure it's the Tidehunter's Eternal Quintessence, but it does look far stronger than any Aqual Quintessence I've ever seen," Incendius said. "Where did you find it?"
 
 "We found it in a secret passage in Shadowforge City," Jace said. "Someone might have been trying to smuggle it into the city but was caught or killed by Anvilrage soldiers. And to Dark Iron dwarves, who aren't particularly sensitive to water elementals, this thing is hardly noticeable."
 

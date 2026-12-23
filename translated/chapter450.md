@@ -98,7 +98,7 @@ He looked further inside and saw Jace standing in the doorway.
 
 He ran over, grabbed Jace's arm, and shook it hard. "Not quite the hero I imagined — you're thinner, Jace — but still solid."
 
-"Look at that old king's gift of a sword," he said eagerly, drawing the longsword at his waist with its blue hilt and golden guard. The blade was engraved with a scepter and the stylized letter that stood for Lordaeron.
+"Look at this sword, a gift from the king," he said eagerly, drawing the longsword at his waist with its blue hilt and golden guard. The blade was engraved with a scepter and the stylized letter that stood for Lordaeron.
 
 Jace could tell at a glance that this emblem differed slightly from the flag of the Kingdom of Lordaeron. This was the crest of the House of Menethil.
 
@@ -108,7 +108,7 @@ Jace could tell at a glance that this emblem differed slightly from the flag of 
 
 "But I never taught you how to fight demons," Vic said.
 
-By now, Henny set the meat soup on the table, then brought over the plate of sliced bread. She smiled. "Eat while you talk, gentlemen!"
+By now, Henny had set the meat soup on the table, then brought over the plate of sliced bread. She smiled. "Eat while you talk, gentlemen!"
 
 "My apologies, Henny."
 

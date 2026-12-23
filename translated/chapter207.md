@@ -12,7 +12,7 @@ In any case, here Jace could feel far more viscerally than in the game exactly w
 
 The appearance of two outsiders had clearly drawn the attention of some of the elves on the street. Two elves who'd been idly playing a bagpipe, along with their audience, stopped to look this way.
 
-As Jace watched the elven woman head toward the hall, he heard a female elf whispering to her companion beside his ear, as if asking some strange question. Another female elf glanced at Jace, gave a soft laugh, and didn't answer. Before long, as if that earlier topic had fermented, a wave of ridicule spread among the male and female elves nearby, making him rather uncomfortable.
+As Jace watched the elven woman head toward the hall, he heard a female elf whispering into her companion's ear, as if asking some strange question. Another female elf glanced at Jace, gave a soft laugh, and didn't answer. Before long, as if that earlier topic had fermented, a wave of ridicule spread among the male and female elves nearby, making him rather uncomfortable.
 
 After stepping inside the hall, he said, somewhat annoyed, "The elves here don't seem to have many who can fight. There aren't many guards either. I wonder how they'd defend this place if the trolls really broke through the forest and attacked."
 
@@ -40,7 +40,7 @@ He was very tall — half a head taller than a guard standing beside him — and
 
 "I am Vinaryal of the Sunseeker Sanctuary. Lady Vereesa Windrunner must have told you about me?" He glanced at the dwarf. "She told me to wait here for you during Winter Veil. I've already waited many days — I can't wait out the entire holiday."
 
-"Truly sorry about that," Jace said. "Because from Dalaran to here, most of the way we traveled on foot… Only the stretch from Alterac to Durnholde did we have horses, so it took a very long time."
+"Truly sorry about that," Jace said. "Because from Dalaran to here, most of the way we traveled on foot… Only on the stretch from Alterac to Durnholde did we have horses, so it took a very long time."
 
 "Lady Vereesa should have found two dragonhawk riders to bring you. But Dalaran… never mind." Vinaryal shook his head. "If you'd arrived two days later, I would have had to return to Silvermoon City."
 
@@ -48,7 +48,7 @@ He was very tall — half a head taller than a guard standing beside him — and
 
 "Let me have a look first."
 
-Vinaryal stepped forward, braced Grede's forehead with his hand, and unwrapped the eye patch bound tightly around him.
+Vinaryal stepped forward, braced Grede's forehead with his hand, and unwrapped the eye patch bound tightly around his head.
 
 Being touched by a male elf clearly made Grede about to die of discomfort — he had the look of someone wanting to break free on instinct, but forcing himself to stay as still as possible.
 

@@ -40,9 +40,9 @@ Jace, Vereesa, and Needleflame returned to the main gate with Vaelastrasz. Every
 
 "So the most likely explanation is that the power comes from the very top of the Spire." Khadgar looked up at the oppressive black ceiling. "So that strong dark suppression force I've been feeling coming down from above — it's not an illusion or some negative emotional magic projection. It's real."
 
-"I felt it too." Vereesa said. "That shadow energy. When Sola and I attacked alongside the Dark Iron forces, I sensed it. But at the time, I thought it was your power, Jace."
+"I felt it too," Vereesa said. "That shadow energy. When Sola and I attacked alongside the Dark Iron forces, I sensed it. But at the time, I thought it was your power, Jace."
 
-"His dark power did mask it to some extent when he was channeling that meteor into the Spire's outer wall." Khadgar said. "That misjudgment isn't your fault, Lady Vereesa Windrunner. I was fooled by Jace's magic too, to a degree. It wasn't until you mentioned the energy source that I could be sure there was another, stronger... I don't know how to describe it... gentler shadow at work."
+"His dark power did mask it to some extent when he was channeling that meteor into the Spire's outer wall," Khadgar said. "That misjudgment isn't your fault, Lady Vereesa Windrunner. I was fooled by Jace's magic too, to a degree. It wasn't until you mentioned the energy source that I could be sure there was another, stronger... I don't know how to describe it... gentler shadow at work."
 
 "I don't understand. What shadow energy could be stronger than Jace's power, yet gentler?" Vereesa asked.
 
@@ -62,9 +62,9 @@ That thing was a dark artifact created during the ancient empires' era, hundreds
 
 And in truth, that was close to what it was.
 
-"It's an ill-omened object passed down from ancient times, Ranger Lord." Khadgar explained. "Master Vaelan, being a close friend of Master Krasus, knows all about it. I don't think the Kirin Tor needs to keep secrets from you anymore. Rumors say that trolls, dwarves, and Gul'dan's servants all possessed it at various times during the Orc Wars. If Nefarian has found it too, everything adds up."
+"It's an ill-omened object passed down from ancient times, Ranger Lord," Khadgar explained. "Master Vaelan, being a close friend of Master Krasus, knows all about it. I don't think the Kirin Tor needs to keep secrets from you anymore. Rumors say that trolls, dwarves, and Gul'dan's servants all possessed it at various times during the Orc Wars. If Nefarian has found it too, everything adds up."
 
-"But Nefarian knows as well as you do what wielding it means." Vaelastrasz said. "I don't think he'd rely on that artifact to complete his plans. That blade would eventually destroy Blackrock Spire and undo all the work he and his father have done."
+"But Nefarian knows as well as you do what wielding it means," Vaelastrasz said. "I don't think he'd rely on that artifact to complete his plans. That blade would eventually destroy Blackrock Spire and undo all the work he and his father have done."
 
 "What if he's arrogant enough to believe he won't share the same miserable fate as the blade's previous owners?" Khadgar asked.
 
@@ -88,4 +88,4 @@ Then another possibility struck Jace.
 
 "It might be wrong, but I need to at least rule out one possibility first," Jace said. "Is there a draenei mage with us here at Blackrock Spire? I met one before, at Draco'dar."
 
-"Master Semid." Khadgar said. "I'll have him brought here."
+"Master Semid," Khadgar said. "I'll have him brought here."

@@ -94,7 +94,7 @@ Demisette nodded and followed him back into the inn. There were quite a few more
 
 "At least guarantee that I learn it," Demisette said.
 
-"Fine, fine, fine." Jace said, helpless. "How about this — come find me at the Tower of Ilgalar in two weeks. You know where it is, right?"
+"Fine, fine, fine," Jace said, helpless. "How about this — come find me at the Tower of Ilgalar in two weeks. You know where it is, right?"
 
 The female warlock nodded. "I know. Exactly two weeks from now?"
 

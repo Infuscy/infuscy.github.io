@@ -26,7 +26,7 @@ Khadgar crossed his arms and frowned. "If I didn't know we'd be heading to the B
 
 "He's right," Jace nodded.
 
-Kallrez narrowed his already near-squinted, fel fire eyes—looking none too pleased that these two humans were questioning his ability to dominate lesser demons.
+Kallrez narrowed his already near-squinted fel-fire eyes—looking none too pleased that these two humans were questioning his ability to dominate lesser demons.
 
 "The creator of this spell received help from high-ranking Legion commanders. So the demons forcibly dragged here are all Legion foot soldiers. If you want to forcibly control these Legion soldiers with enslavement magic, Jace Sesso, you'll have to put in several times the effort. They carry their masters' brands—they may come from Kil'jaeden, or from Archimonde the Defiler, Mannoroth the Destructor, Tichondrius... The presence of these brands helps them resist suppression from high-ranking lords like myself. It helps the Legion's soldiers conquer powerful demon warlords and resist the mental corrosion of the Void."
 
@@ -50,7 +50,7 @@ That difference in mana cost and time investment—added on one side and subtrac
 
 "So what's your solution?" Jace asked.
 
-"Summon wild demons, Jace Sesso." Kallrez said. "As a Legion commander who has crossed countless worlds, I have enslaved who knows how many wild demons, bringing them under mine and Kil'jaeden's command. The Telogrus Rift has no wild demons roaming it—no room for me to work. But I do know how to 'attract' wild demons."
+"Summon wild demons, Jace Sesso," Kallrez said. "As a Legion commander who has crossed countless worlds, I have enslaved who knows how many wild demons, bringing them under mine and Kil'jaeden's command. The Telogrus Rift has no wild demons roaming it—no room for me to work. But I do know how to 'attract' wild demons."
 
 Kallrez crouched down and carved demonic runes into the ground with his sharp claws, murmuring as he carved, "Valtargalga, Payelr'aa."
 
@@ -60,7 +60,7 @@ Kallrez crouched down and carved demonic runes into the ground with his sharp cl
 
 "If the brief lives of mortals bore you so much, it might be worth a try," Kallrez snorted.
 
-"If you can be enslaved, then an eredar can too. I don't think that would be much trouble for Jace Sesso." Khadgar said. "Unless you admit the eredar are inferior."
+"If you can be enslaved, then an eredar can too. I don't think that would be much trouble for Jace Sesso," Khadgar said. "Unless you admit the eredar are inferior."
 
 "Silence... mage!" the demon snarled.
 

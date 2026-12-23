@@ -8,7 +8,9 @@ He finally made his way to the counter and wondered whether to ask about the Dar
 
 But looking at the busy help behind the bar, then at the assortment of men nearby with wilder hair and more chaotic beards than his own, he swallowed the thought.
 
-"What'll it be, lad? Food, drink, or something else?" A young waitress came over. Jace said, "Just bring me whatever's for food. Anything. Boiled beans."
+"What'll it be, lad? Food, drink, or something else?" A young waitress came over.
+
+Jace said, "Just bring me whatever's for food. Anything. Boiled beans."
 
 "You're from Stormwind, young sir?" the waitress asked.
 
@@ -46,7 +48,9 @@ Making sure no one was watching, he took a single bean and dropped it into his p
 
 "Can sayaad shapeshift?" Jace asked in Demonic.
 
-"By all rights, yes," the imp said, taking a bite of the bean and answering in Demonic as well. "Why didn't Morophil tell you?" Jace asked.
+"By all rights, yes," the imp said, taking a bite of the bean and answering in Demonic as well.
+
+"Why didn't Morophil tell me?" Jace asked.
 
 The imp said quietly, "Because that idiot can't. She's a special sayaad — and I mean specially stupid. Besides hunting demons and messing with minds, she's not much good at anything else. If we had one who was good at shapeshifting, master, you wouldn't have to pine day and night for Lady Vereesa Windrunner."
 

@@ -40,7 +40,7 @@ Katrana sat in a small chair by the table. She glanced around the room with an e
 
 "No longer in the black dragons' hands?" Katrana looked somewhat surprised. "Master Sesso, can you be certain? Or have you already been inside Blackrock Spire..."
 
-"Of course I couldn't risk searching the entire Blackrock Spire," Jace said, thinking to himself that if I'd followed your plan I'd have ended up in your dear brother's hands — no chance of coming back to chat with you.
+"Of course I couldn't risk searching the entire Blackrock Spire," Jace said, thinking to himself: if I'd followed your plan I'd have ended up in your dear brother's hands — no chance of coming back to chat with you.
 
 "Truth be told, getting this intelligence involved a bit of luck," he said as he took out the Dark Iron dwarf's stone tablet and held it in his hand.
 
@@ -104,7 +104,7 @@ Vereesa frowned, looking down at Katrana. "The smell of black dragon's blood."
 
 With Vereesa saying it, Jace realized it at once — that's right, this was the smell of black dragon's blood. He'd been so tangled up in what was going on with the incantation that he'd overlooked this.
 
-"The incantation worked," Krasus picked up a stone tablet from Jace's hand. "But it has no definite target — because there's no black dragon here... Jace! It merely broke a black dragon's spell!"
+"The incantation worked." Krasus picked up a stone tablet from Jace's hand. "But it has no definite target — because there's no black dragon here... Jace! It merely broke a black dragon's spell!"
 
 "Damn it, I already drank the potion," Grede muttered.
 

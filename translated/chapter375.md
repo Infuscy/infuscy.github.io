@@ -4,7 +4,7 @@ Along the way, Daggett grew much quieter. He no longer said anything about that 
 
 Jace and Grede didn't say much either — they just kept watch over him the whole way, and slept in shifts, guarding against him losing his mind again.
 
-After returning to Loch Modan, it seemed the lush trees and the moist lake breeze that blew over from time to time refreshed the spirits considerably. He finally became a bit more lively, occasionally saying something to point them in the right direction.
+After returning to Loch Modan, it seemed the lush trees and the moist lake breeze that blew over from time to time refreshed the spirits considerably. Daggett finally became a bit more lively, occasionally saying something to point them in the right direction.
 
 When they reached Thelsamar it was just past noon. From far away, the aroma of roasting meat and bread drifting through the whole town made Jace's stomach growl.
 
@@ -82,7 +82,7 @@ Grede made it sound easy, but Jace knew it was anything but — especially when 
 
 Given that the blow from that tall trogg swinging a hammer down on Grede's head hadn't left a single mark, God only knew what kind of battle had left those scars on his stone skin.
 
-The dwarf murmured, "Everyone says Muradin's avatar was truly godlike on the battlefield, but I'm still far from that. I don't believe this god was about the same height as a human. So this is just the beginning. Just you wait — maybe one day I'll reach Muradin Bronzebeard's level. At the very least, I'm the first Wildhammer I know of who's been able to awaken this kind of power — even if my own kin aren't interested in the ancient creations or tracing their own bloodline."
+The dwarf murmured, "Everyone says Muradin's avatar was truly godlike on the battlefield, but I'm still far from that. I don't believe a god would only be about as tall as a human. So this is just the beginning. Just you wait — maybe one day I'll reach Muradin Bronzebeard's level. At the very least, I'm the first Wildhammer I know of who's been able to awaken this kind of power — even if my own kin aren't interested in the ancient creations or tracing their own bloodline."
 
 Jace looked at him and said, "According to what those explorers said, even among the Bronzebeard, it's been a very long time since anyone's found this power."
 

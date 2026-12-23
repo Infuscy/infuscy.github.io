@@ -2,7 +2,7 @@
 
 The Dragonqueen was sleeping in the Dream, but since they'd come all the way to Grim Batol, it wouldn't be proper to not pay their respects in person.
 
-Right now, the dragons were still debating over who had actually killed Deathwing. Some dragons believed it was the red dragons who had paid the heaviest price — especially that Tyranastrasz's sacrifice to protect the Queen was indelible. Some believed Deathwing had simply died of his own arrogance. And of course, others believed the Grim Batol squad had made the greatest contribution.
+Right now, the dragons were still debating over who had actually killed Deathwing. Some dragons believed it was the red dragons who had paid the heaviest price — especially that Tyranastrasz's sacrifice to protect the Queen could never be forgotten. Some believed Deathwing had simply died of his own arrogance. And of course, others believed the Grim Batol squad had made the greatest contribution.
 
 But no matter what, all dragons agreed that Jace Sesso and his friends were unquestionably the Dragonqueen's saviors. So when they heard Jace wanted to see the Queen, Korialstrasz immediately agreed.
 
@@ -28,7 +28,7 @@ Of course, he didn't think the culprit corrupting the Dream — the satyr lord X
 
 "There's no need for such words, young Somaelir," Korialstrasz said. "Ysera's children are always welcome here."
 
-Korialstrasz landed at the Queen's side. The dragon that had resembled a crimson deity in the forest now, set beside the sleeping Dragonqueen, suddenly shrunk into a pitiful pet.
+Korialstrasz landed at the Queen's side. The dragon that had resembled a crimson deity in the forest now, set beside the sleeping Dragonqueen, suddenly shrank into a pitiful pet.
 
 "After the Queen heard the news that I'd met you in Dalaran, she said she'd been looking forward to your next visit, Jace Sesso."
 
@@ -56,7 +56,7 @@ Jace nodded. Honestly, he hadn't really harbored any extravagant hopes that Apoc
 
 After all, he had personally used Ulthalesh to break this sword, and when it had been in the Dark Rider's possession, it clearly had its own ideas and its own will. If he made an evil thing like this hold a grudge, it would be miserable.
 
-Seeing Stormwind's city walls again was already three days later. To avoid attracting the attention of Lakeshire residents and militia in Redridge, Jace directed Sola to fly over the forest south of Lake Everstill to enter Elwynn Forest.
+It was three days later when they saw Stormwind's city walls again. To avoid attracting the attention of Lakeshire residents and militia in Redridge, Jace directed Sola to fly over the forest south of Lake Everstill to enter Elwynn Forest.
 
 After reaching the forest south of Eastvale Logging Camp, they switched to traveling on foot — after all, any closer to Stormwind and it would be nearly impossible to avoid being spotted by sentries.
 

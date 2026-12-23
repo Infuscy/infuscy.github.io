@@ -14,19 +14,19 @@ Grede glanced back at Jace in the distance, gave him an extra look, and said, "I
 
 Grede dropped what he was doing, rushed over, and opened the bag for a look. He gave it a sniff. "These are the real deal... Let me ask around for you."
 
-"Thanks, Grede." Jace said. "If they actually sell for something, you can keep a cut for yourself."
+"Thanks, Grede," Jace said. "If they actually sell for something, you can keep a cut for yourself."
 
 "You're planning to risk your neck in Dark Iron territory for me, and you think I'd take your money?" Grede cinched the bag shut and walked off. "Besides, we didn't get these together. I don't make money off your back, lad!"
 
 Jace chuckled. "You think there's enough here to forge a suit of armor?"
 
-"Not a chance, damn it." Grede said. "Unless you're just doing decoration — a breastplate with a few dragon scales inlaid for flair. Might be a bit better than ordinary plating when it comes to resisting fire magic."
+"Not a chance, damn it," Grede said. "Unless you're just doing decoration — a breastplate with a few dragon scales inlaid for flair. Might be a bit better than ordinary plating when it comes to resisting fire magic."
 
 "What about a helmet?" Jace asked.
 
 The dwarf stared over for a moment, thinking. "That might actually work. Some kind of dragon-horned helm, maybe. I can ask. But you're a mage — won't wearing that thing get in your way?"
 
-"It's for you, obviously." Jace said. "You can have one made to fit that oversized dwarven skull of yours."
+"It's for you, obviously," Jace said. "You can have one made to fit that oversized dwarven skull of yours."
 
 "A gift for me?"
 
@@ -54,11 +54,11 @@ But the very moment he thought it, the light drifting along the edge dimmed rapi
 
 "You know about Azuresong?" Jace asked.
 
-"Of course." Grede said. "That elf told me about Quel'Thalas's magic sword, Azuresong. She said it was the kind of blade that could turn an entire garden silver-blue at night."
+"Of course," Grede said. "That elf told me about Quel'Thalas's magic sword, Azuresong. She said it was the kind of blade that could turn an entire garden silver-blue at night."
 
 "And when something crosses its edge, it makes a sound like a musical instrument—" Grede suddenly stopped. "Wait... when you pulled that sword out just now, did I hear something?"
 
-"This is Azuresong, Grede." Jace said. "A gift from that elf you're so convinced is trying to scheme against me."
+"This is Azuresong, Grede," Jace said. "A gift from that elf you're so convinced is trying to scheme against me."
 
 "Wh—why?" Grede set his own sword down against his leg. "Why would she give you something like that?"
 
@@ -80,7 +80,7 @@ Jace rolled his shoulders. "Never mind strength — what about technique? Any be
 
 "Hard to say, Jace Sesso. When you're strong enough, you can cover for a lot of technical gaps. Still, I'm confident I can take you." Grede grinned.
 
-"Then again." Jace said.
+"Again," Jace said.
 
 "My turn to attack." Grede gripped his sword with both hands, and his stubby legs suddenly drove forward in a rapid rush — so fast it made Jace's heart skip.
 

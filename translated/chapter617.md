@@ -30,7 +30,9 @@ Jace set the bundle on the table. Something inside clunked against the wood. Urs
 
 Ursula untied the bundle as she spoke, glanced inside, then quickly covered it back up.
 
-"Give me a moment to process this fellow's face, Jace. The actual alchemy experiments — we'll do those in a few days." Jace said, "Your alchemy experiments are your own affair, Ursula. I'm only concerned about my handsome reward."
+"Give me a moment to process this fellow's face, Jace. The actual alchemy experiments — we'll do those in a few days."
+
+Jace said, "Your alchemy experiments are your own affair, Ursula. I'm only concerned about my handsome reward."
 
 "Speaking of reward." Ursula turned and pulled a small leather purse from a cabinet. "I've been keeping this for you — the money Erlan left for you. I don't know how much is inside; see for yourself."
 
@@ -48,11 +50,11 @@ Jace tallied up the gold in his possession, plus the loose silver, and found he 
 
 Maybe he didn't even need to wait for the Quel'Thalas payment to come through — he could go ask at the registry right now. But he'd have to get Grede to come along; dwarves knew more about this sort of thing.
 
-"Wait." Jace said, as if suddenly remembering something. "This is Erlan's payment — not your reward."
+"Wait," Jace said, as if suddenly remembering something. "This is Erlan's payment — not your reward."
 
 Ursula gave an awkward laugh. "Sorry, Jace. I'd originally prepared a secret potion for you, but as you know, I've really been strapped for cash these days."
 
-"Since I couldn't expose my whereabouts, I couldn't run my old potion-and-herb business like before, so I sold off some of the ingredients meant for that secret potion, which set things back a few months. I've got to eat, after all — I didn't very well want to live off the Dagger Society's funds. If I did, I'd have even less standing before Zardeth and Jalane. Still, I've tracked down all the ingredients again."
+"Since I couldn't expose my whereabouts, I couldn't run my old potion-and-herb business like before, so I sold off some of the ingredients meant for that secret potion, which set things back a few months. I've got to eat, after all — I didn't much want to live off the Dagger Society's funds. If I did, I'd have even less standing before Zardeth and Jalane. Still, I've tracked down all the ingredients again."
 
 "All right, I understand. So what's this secret potion?" Jace asked.
 

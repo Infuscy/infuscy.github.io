@@ -80,7 +80,7 @@ Morophil slowly wrapped her arm around Jace's neck. "My master certainly didn't 
 
 She was referring to "fel orcs" — terrifying fel creatures that resulted from drinking a pit lord's blood twice. They were already very close to demons compared to ordinary orcs. Their skin had turned from fel-green to blood-red, their eyes spewed flame like fresh blood, demonic spikes covered their bodies, their frames were larger, and their tempers were more volatile and impulsive. But in return, they followed their demon masters' commands with even greater fervor.
 
-After arriving in Outland and taking over the Horde that Ner'zhul had abandoned, Magtheridon had quickly made the orcs there drink his blood, to better enslave them into his service and more savagely attack the Expedition and the draenei, helping him conquer Outland completely.
+After arriving in Outland and taking over the Horde that Ner'zhul had abandoned, Magtheridon had quickly made the orcs there drink his blood, to better enslave them into his service and have them more savagely attack the Expedition and the draenei, helping him conquer Outland completely.
 
 The Shadow Council members inside Auchindoun, cut off from communication with the outside world, had never had the chance to drink Magtheridon's blood and become fel orcs. So how was Jace, an orc arriving from outside, supposed to explain himself?
 

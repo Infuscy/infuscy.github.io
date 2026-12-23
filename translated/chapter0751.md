@@ -12,7 +12,7 @@ So on the early morning of his return to Stormwind, he dropped his things at hom
 
 The moment they saw him, the guards immediately saluted. Jace explained his purpose to the guard captain, who promptly led him into the palace.
 
-Walking up the long ramp, hearing each announcement shouting his name and the title "Court Mage Advisor," Jace straightened his collar, trying as hard as he could to grow into that title a little more.
+Walking up the long ramp, hearing each announcement call out his name and the title "Court Mage Advisor," Jace straightened his collar, trying as hard as he could to grow into that title a little more.
 
 The guard captain brought him to a side hall. Jace remembered this was the place where the king had met with him after dealing with Teron Gorefiend.
 
@@ -20,7 +20,7 @@ Back then, Varian Wrynn had still been quite green, seemingly still working hard
 
 Standing beside the king was an older woman, but Jace found it hard to bring himself to describe her with words like "old woman" or "crone." Though her age was evident from her deeply wrinkled face and nearly all-white hair, the way she stood and the expression on her face made people feel she was still full of vigor — still a long way from the concept of "aged."
 
-"I heard about the Tower of Ilgalar, Jace," Varian said, glancing at the old woman before looking back. "Not a single soldier sacrificed. Do you know how many years it's been since we've had an operation go this smoothly… dark magic or not, those people will shut their mouths before ironclad facts."
+"I heard about the Tower of Ilgalar, Jace," Varian said, glancing at the old woman before looking back. "Not a single soldier lost. Do you know how many years it's been since we've had an operation go this smoothly… dark magic or not, those people will shut their mouths before ironclad facts."
 
 "So handing the Tower of Ilgalar over to you faced no obstacles at all. Your performance was several times better than we expected. I knew a champion who could rescue the Dragonqueen would have nothing to fear from a bunch of gnolls."
 

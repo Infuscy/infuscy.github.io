@@ -20,7 +20,7 @@ The elf waved a hand. "Never mind all that. I am Kael'fal Brightwing. As I said 
 
 "Brightwing? What's your relation to Halduron Brightwing?" Jace asked, curious.
 
-Kael'fal said, "All I can confirm is that he's a relative of mine. As for the exact nature of our blood tie, I neither know nor care to find out. You seem to know quite a bit about the Farstriders, though. Is Captain Halduron famous in your world?"
+Kael'fal said, "All I can confirm is that he's a relative of mine. As for the exact nature of our blood tie, I neither know nor care to find out. You seem to know quite a bit about the Farstriders, though. Is Captain Halduron famous where you come from?"
 
 "I'm not sure," Jace said. "I've just heard the name mentioned. He's quite the ranger, after all."
 
@@ -84,7 +84,7 @@ Jace got a proper look at her face.
 
 Compared to the striking, almost aggressive exotic beauty of most Quel'dorei women, the curves of her cheeks were softer — because she was clearly young. Even Jace, a human, could tell that much.
 
-She was thin. The hood and cloak hung off her like they'd been draped over a narrow coat rack. Pale strands of hair slipped out from the faintly flushed nape of her neck. If it were long, it would have been tied up in a bun. Jace realized he had never been this close to an elf before.
+She was thin. The hood and cloak hung off her like they'd been draped over a narrow coat rack. Pale strands of hair slipped out from the faintly flushed nape of her neck. If her hair was long, it must have been tied up in a bun. Jace realized he had never been this close to an elf before.
 
 Even now, he still wasn't quite used to the slightly different placement of features on an elf's face compared to a human's. But if he forced himself to set aside that sense of the alien and judged her by elven standards, she could only be called pretty.
 

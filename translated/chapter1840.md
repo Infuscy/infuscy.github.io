@@ -60,7 +60,7 @@ Then Sola spoke again, as if trying to drown out those ominous sounds.
 
 "Don't worry about Grede, Jace. He's the High King. That hammer of his survived Ragnaros the Firelord pounding him into the dirt more times than I can count. Quel'dorei arcane bombs and a few demons won't kill him. He's probably waiting for us on the walls of Lordaeron City right now, and Ver..."
 
-"I'm not worried, Sola." Jace said. "I've already prepared myself. The day I met Grede, he almost drowned in the sea. And since then... that guy's never exactly stopped trying to get himself killed. I'll go find them. Give it everything I've got. But if this is how it ends... I can accept it."
+"I'm not worried, Sola," Jace said. "I've already prepared myself. The day I met Grede, he almost drowned in the sea. And since then... that guy's never exactly stopped trying to get himself killed. I'll go find them. Give it everything I've got. But if this is how it ends... I can accept it."
 
 "Are you afraid of dying, Jace?"
 
@@ -100,7 +100,7 @@ Remembering their tavern days, Jace found himself laughing too. But the smile qu
 
 "I remember." Jace smiled. "Stay optimistic. Do things that make you happy. Maybe it can resist the Nightmare's erosion. But I wasn't sure back then either — just a guess based on what I know about shadow."
 
-"Queen Ysera said I've almost broken free of the Nightmare. Few of my kind have that luck. It's one reason she wants me as a Dream Guardian." Sola said. "So I think your method probably works."
+"Queen Ysera said I've almost broken free of the Nightmare. Few of my kind have that luck. It's one reason she wants me as a Dream Guardian," Sola said. "So I think your method probably works."
 
 As she spoke, Jace felt her heart pound harder — so hard that his seat vibrated beneath him.
 

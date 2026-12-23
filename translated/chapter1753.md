@@ -36,15 +36,15 @@ The hippogryphs looked uneasy, as if they'd been led into an unsettling unknown 
 
 A call came from the forest not far off. Jace and the others looked over. Somehow, a tall, dark green owl-like figure had appeared among the treeline shadows. It wasn't an owl. When the figure stepped out, they saw it was actually a warrior in an enormous owl-headed helm — or rather, one that resembled an owl's head — clad in dark bronze heavy armor beneath a long dark green cloak. The warrior held a strange ring-shaped weapon in both hands, spinning blades along its edge leaving no doubt about its lethality.
 
-"Maiev... Warden." Tyrande said. "It's good to see you. You should have received my letter."
+"Maiev... Warden," Tyrande said. "It's good to see you. You should have received my letter."
 
 *So this is Maiev Shadowsong.*
 
-Actually, seeing the armor, Jace knew this must be one of the legendary Wardens. But there were more than one Warden, so Jace couldn't immediately tell if this was their leader. Still, since the High Priestess herself was visiting, it made sense for Maiev Shadowsong to greet them personally.
+Actually, seeing the armor, Jace knew this must be one of the legendary Wardens. But there was more than one Warden, so Jace couldn't immediately tell if this was their leader. Still, since the High Priestess herself was visiting, it made sense for Maiev Shadowsong to greet them personally.
 
-"Yes, I saw it." The Warden said. "Are you certain you want these outsiders to meet Illidan Stormrage? You should know how dangerous this decision is."
+"Yes, I saw it," the Warden said. "Are you certain you want these outsiders to meet Illidan Stormrage? You should know how dangerous this decision is."
 
-"These 'outsiders' you speak of are heroes blessed by the Dragon Aspects, Maiev." Tyrande said. "I made that clear in my letter. Even if you cannot trust these guests from across the Great Sea, you should at least trust Lady Somaelir, Lady Ysondre, and Queen Ysera."
+"These 'outsiders' you speak of are heroes blessed by the Dragon Aspects, Maiev," Tyrande said. "I made that clear in my letter. Even if you cannot trust these guests from across the Great Sea, you should at least trust Lady Somaelir, Lady Ysondre, and Queen Ysera."
 
 "I do not distrust these guests," the Warden said quietly.
 

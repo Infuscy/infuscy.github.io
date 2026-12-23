@@ -68,7 +68,7 @@ That was Bolvar Fordragon.
 
 More than a decade from now, after Varian disappeared under Onyxia's manipulation, his young son Anduin Wrynn would succeed to the throne, and Bolvar would become Regent of Stormwind. Right now he was also the highest-ranking lord and general in all of Stormwind, serving as the king's counselor and helping him become a qualified ruler after the war.
 
-The slender noblewoman standing beside Lord Bolvar, wearing a long silver gown, wearing a blue pendant that was clearly visible even from this distance, with pale golden hair cascading down — that must be Varian's wife, Queen Tiffin Wrynn.
+The slender noblewoman standing beside Lord Bolvar, wearing a long silver gown and a blue pendant that was clearly visible even from this distance, with pale golden hair cascading down — that must be Varian's wife, Queen Tiffin Wrynn.
 
 Jace searched the crowd eagerly for a woman in a red dress with black hair, but found nothing. As he'd expected, the black dragon princess Onyxia hadn't arrived yet.
 

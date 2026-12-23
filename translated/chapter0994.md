@@ -82,9 +82,7 @@ Jace considered for a moment, then said, "When the time comes, I may need to sum
 
 "Ahem." Jace cleared his throat, hesitating.
 
-Seeing his expression, Varian frowned and asked in a voice so low even Jace could barely hear it, "A doomguard? Or were you planning to summon a green fireball like those eredar? I've heard the soldiers on the Dark Portal front describe those..."
-
-"...Fire giants."
+Seeing his expression, Varian frowned and asked in a voice so low even Jace could barely hear it, "A doomguard? Or were you planning to summon a green fireball like those eredar? I've heard the soldiers on the Dark Portal front describe those fire giants..."
 
 Jace said nothing, just kept looking at the king.
 

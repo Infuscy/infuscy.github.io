@@ -8,7 +8,7 @@ Arriving at the house, this time Dafren finally showed herself. As a succubus, h
 
 Mor'zul was clearly extremely dissatisfied with her performance and tried his best not to look at her. Jace placed both incantations on the table. Mor'zul picked them up and examined them.
 
-"This is what?"
+"What is this?"
 
 "My demon servants and I corrected your incantation based on reliable source material, Mor'zul," Jace said from his seat. "I suspect the source you copied from was also the work of people who don't understand demons particularly well — there were some inaccuracies."
 
@@ -34,11 +34,11 @@ Hearing Jace say this, Mor'zul's expression soured.
 
 Jace said quickly, "I have ample evidence that Dasmora had been dwelling in an ancient Highborne city. You know what the Highborne relied on to maintain their power."
 
-"Highborne." Mor'zul repeated the word Jace had mentioned. This time he couldn't hide his emotions. If Jace had to describe it with a feeling… it was like telling him to his face that he'd taken his wife.
+"Highborne." Mor'zul repeated the word Jace had mentioned. This time he couldn't hide his emotions. If Jace had to describe it with a feeling… it was as if he'd just been told to his face that someone had stolen his wife.
 
 Still, the other man quickly recovered his composure. "I'll show the incantation you corrected to the others. You're the most powerful among us, Jace. I value your opinion — but the decision certainly can't rest with you alone."
 
-"I understand," Jace said. "It's just that I feel what you told me yesterday was still too vague. Are you certain what kind of demon lord you're trying to summon?"
+"I understand," Jace said. "It's just that I feel what you told me the other night was still too vague. Are you certain what kind of demon lord you're trying to summon?"
 
 Mor'zul said, "You needn't worry about everything spiraling out of control. From our casting materials and the mana required for the summoning, we can estimate that its strength won't exceed expectations. We have ways to control it and put it to our use, Jace. Don't think that because you've killed a demon lord with your own hands, you can look down on the abilities of us demon researchers. And don't measure our understanding of demons by those warlocks at the Slaughtered Lamb. I admit they've done impressive work collecting orc incantations, but when it comes to demons… they're utterly clueless."
 
@@ -56,7 +56,7 @@ The three of them went behind the house and entered a dense stretch of woods. Ja
 
 After walking for less than half an hour, Mor'zul led them to an open clearing deep in the back hills, surrounded by trees and low cliffs. Jace could see braziers that had been left behind on the ground, still containing the charred residue of something burned by Shadowflame. There were dried black bloodstains on the earth, and claw marks gouged by something.
 
-But what surprised Jace even more was that the outline of a huge dark circle still lingered on the ground. He could tell that this circle was extremely complex, whether in its phrasing or its structure. Morophil had been staring at the circle observing it the whole time — she seemed quite taken aback as well.
+But what surprised Jace even more was that the outline of a huge dark circle still lingered on the ground. He could tell that this circle was extremely complex, whether in its phrasing or its structure. Morophil had been studying the circle the whole time — she seemed quite taken aback as well.
 
 Mor'zul said, "The back hills of Moonbrook are hidden enough. The Wizard's Sanctum rarely pays attention here. This is the most suitable hermitage I've found after moving several times, Jace. Our previous two attempts were both conducted here."
 
@@ -104,7 +104,7 @@ Jace said, "The real reason the Wizard's Sanctum doesn't care about this place i
 
 This wasn't something Jace had read in his past life — it was investigation records by the mages he'd come across when looking into Stormwind's mana sources. But that was information only visible to those bearing the Wizard's Sanctum's sigil. Mor'zul had likely investigated this summoning site using old, undisclosed materials.
 
-Judging from the expression on Mor'zul's face, Jace had guessed right. He was stunned for a long while before saying, "Actually, after last time, you weren't the only one who brought this up. It seems that's the reason. Which means we should find a new place for the summoning."
+Judging from the expression on Mor'zul's face, Jace had guessed right. Mor'zul was stunned for a long while before saying, "Actually, after last time, you weren't the only one who brought this up. It seems that's the reason. Which means we should find a new place for the summoning."
 
 "Perhaps outside the kingdom's borders," Jace said.
 

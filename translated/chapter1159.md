@@ -38,7 +38,7 @@ Varian glanced at the nobles not far away whispering about the situation below t
 
 "That's true, so he's definitely better with horses than I am," Jace said.
 
-"Glad you're willing to let Mr. and Mrs. Sesso settle in Stormwind, Jace." Varian said in a low voice. "Although this city still has all sorts of troubles and some issues haven't been sorted out yet, I'll work hard to make it a more livable, safer place. I won't let you and your parents down. You might think I'm putting on an act, but this is genuinely what I'm thinking right now."
+"Glad you're willing to let Mr. and Mrs. Sesso settle in Stormwind, Jace," Varian said in a low voice. "Although this city still has all sorts of troubles and some issues haven't been sorted out yet, I'll work hard to make it a more livable, safer place. I won't let you and your parents down. You might think I'm putting on an act, but this is genuinely what I'm thinking right now."
 
 "I know, Your Majesty," Jace said. "And I'll do everything I can to help you."
 

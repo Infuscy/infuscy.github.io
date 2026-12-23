@@ -56,7 +56,7 @@ He had to warn the cavalry in the woods and get them to fall back and defend the
 
 Stonewatch was in such an uproar that even if some corners were still quiet, shouting into the woods from here wouldn't accomplish anything. Wasn't there some horn or bell or something that could carry a warning?
 
-Then he remembered — when he'd first entered the fort, there had been a bugler messenger. But where were they now?
+Then he remembered — when he'd first entered the fort, there had been a bugler messenger. But where was he now?
 
 This little tower at the top of the fort had no horn, no bonfire — nothing that could make a conspicuous signal. There was only a single torch. What if he hurled the torch into the sky?
 

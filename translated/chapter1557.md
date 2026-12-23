@@ -66,11 +66,11 @@ It was almost funny. On one hand she treated Morophil as the most powerful and b
 
 Jace didn't know if Gerstahn was inherently contradictory, or if Morophil's magic had scrambled her brain.
 
-"Has the Windseeker Prince's Cranial Prison revealed anything, Master Slovakia?" Gerstahn couldn't help asking as soon as Jace entered.
+"Have the Windseeker Prince's Bindings revealed anything, Master Slovakia?" Gerstahn couldn't help asking as soon as Jace entered.
 
 "Nothing particularly important yet. It's fine. My friends and I will get him to talk about the Aqual Quintessence," Jace said.
 
-"Please, sit, Master." Gerstahn smiled. "I never imagined that with your help, the Twilight's Hammer would come to witness two elemental treasures — the Eternal Quintessence and the Windseeker's Cranial Prison."
+"Please, sit, Master." Gerstahn smiled. "I never imagined that with your help, the Twilight's Hammer would come to witness two elemental treasures — the Eternal Quintessence and the Windseeker's Bindings."
 
 "Though you are not a true member of the Twilight's Hammer, you carry the same great aspiration as we do. I sincerely invite you to travel to Silithus after this ritual to meet our leader Cho'gall. I believe he will thank you for your contributions to the Twilight's Hammer and invite you to join our church... Perhaps one day you could become a new Twilight Lord and inherit this world alongside the gods at the Hour of Twilight."
 
@@ -94,9 +94,9 @@ Seeing Jace lost in thought, the Twilight Lord added, "It's not that I don't wan
 
 "We've already thought of an agenda for you to discuss." Jace straightened up. "The possibility of Dark Iron dwarves broadly joining the Twilight's Hammer."
 
-"We discussed this privately a few months ago, Master Slovakia." Gerstahn said. "The Dark Iron emperor's stance was still ambiguous then. Though he agreed in principle to eventually allow Dark Iron dwarves into the Twilight's Hammer, I could tell he was trying to stall. But that doesn't benefit Shadowforge City — because the end is near."
+"We discussed this privately a few months ago, Master Slovakia," Gerstahn said. "The Dark Iron emperor's stance was still ambiguous then. Though he agreed in principle to eventually allow Dark Iron dwarves into the Twilight's Hammer, I could tell he was trying to stall. But that doesn't benefit Shadowforge City — because the end is near."
 
-"Not just your end is near, Gerstahn." Jace said. "There are only three weeks until the rune ritual now. You need to take this opportunity to press him again on the matter of Dark Iron followers. What I'm really interested in is His Majesty Thaurissan's attitude toward the elements and the Twilight's Hammer — something I can't hear firsthand outside the palace."
+"Not just your end is near, Gerstahn," Jace said. "There are only three weeks until the rune ritual now. You need to take this opportunity to press him again on the matter of Dark Iron followers. What I'm really interested in is His Majesty Thaurissan's attitude toward the elements and the Twilight's Hammer — something I can't hear firsthand outside the palace."
 
 "Then I'll try to arrange it, Master Slovakia." Gerstahn nodded. "But on the matter of Dark Iron followers, Thaurissan refuses to discuss it openly in the throne room. He always talks about it privately in his reception chamber. In that place, he only allows each guest to bring one personal attendant — a guard or an interpreter, for example."
 

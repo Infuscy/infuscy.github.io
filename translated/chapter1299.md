@@ -34,7 +34,7 @@ Turalyon had guessed right. These black dragons had probably learned of Deathwin
 
 Which meant they probably only knew their father was dead, and nothing else. When Vereesa told them Alexstrasza had been freed, the black dragon finally connected his father's death to that event.
 
-"This guy..." Vereesa looked around the room, grit her teeth, and muttered something under her breath. Then she said, louder, "I'm telling you, the fortress's red dragons don't have to listen to the Dragonmaw anymore."
+"This guy..." Vereesa looked around the room, gritted her teeth, and muttered something under her breath. Then she said, louder, "I'm telling you, the fortress's red dragons don't have to listen to the Dragonmaw anymore."
 
 "Yes, that means we have no fewer than twenty potential powerful allies, Gorlorio," Jace said, looking up. "The biggest thorn in your side — I can handle it."
 
@@ -52,17 +52,17 @@ Gorlorio glanced at the earring, frowned hard — as if he didn't want to think 
 
 "It certainly appears genuine. Let's hope those idiots catch on as quickly as you say."
 
-"Then there are the demons at Karabor." The black dragon continued. "Though Dragonmaw Fortress has some demon defenders, what we really need to worry about is reinforcements from the Black Temple to the north. Dragonmaw Fortress is too close to Magtheridon's stronghold. We have to finish the fight before the demons arrive, or we'll be in a slog. The last operation failed because we couldn't kill that coward Zuluhed before the doomguard legions arrived..."
+"Then there are the demons at Karabor," the black dragon continued. "Though Dragonmaw Fortress has some demon defenders, what we really need to worry about is reinforcements from the Black Temple to the north. Dragonmaw Fortress is too close to Magtheridon's stronghold. We have to finish the fight before the demons arrive, or we'll be in a slog. The last operation failed because we couldn't kill that coward Zuluhed before the doomguard legions arrived..."
 
 "This is where your lady with the power of the Book of Fel Names should step up," Turalyon said to Jace.
 
 "Maybe she should stay here to defend against demon attacks, General," Jace said. "I can handle demons too."
 
-"This is a quick strike mission. In and out fast. We need to put our best tools where they matter most." Turalyon said. "Drag it out too long, and leaving this place vulnerable to a Burning Legion sneak attack means the mission has already gone off course."
+"This is a quick strike mission. In and out fast. We need to put our best tools where they matter most," Turalyon said. "Drag it out too long and leave this place vulnerable to a Burning Legion sneak attack, and the mission has already gone off course."
 
 "Hold on." Gorlorio looked at the group. "What are you talking about? The Book of Fel Names — that demon registry?"
 
-"Yes, the Burning Legion tome that records the weaknesses of many demons." Turalyon said. "We have it now."
+"Yes, the Burning Legion tome that records the weaknesses of many demons," Turalyon said. "We have it now."
 
 "You're sure, human?" Gorlorio said. "The Shadow Council and ogres were spreading rumors about—"
 
@@ -102,7 +102,7 @@ The black dragon looked at Sola again. "Besides, of the Blackwing available to a
 
 "Compared to other orcs, High Thane," Gorlorio emphasized.
 
-"I know, I know." Kurdran said. "So if the other clans noticed your movements, would they call the Dragonmaw for help? Send their flyers to deal with you?"
+"I know, I know," Kurdran said. "So if the other clans noticed your movements, would they call the Dragonmaw for help? Send their flyers to deal with you?"
 
 "Very likely," the black dragon said.
 

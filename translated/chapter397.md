@@ -1,6 +1,6 @@
 ## Chapter 397: Prelude to the Fire Festival
 
-The Midsummer Fire Festival was only two days away. That evening, Jace came up from the basement and walked near the mage tower, seeing the decorations fluttering like sunset clouds in front of the shops all around, and only then realized the summer festival was approaching.
+The Midsummer Fire Festival was only a few days away. That evening, Jace came up from the basement and walked near the mage tower, seeing the decorations fluttering like sunset clouds in front of the shops all around, and only then realized the summer festival was approaching.
 
 In the two weeks since returning from Duskwood, he'd been busy between classes and the basement. The Hand of Gul'dan couldn't be practiced, but using the shadow shield incantation to improve his emotional control wasn't bad.
 
@@ -82,7 +82,7 @@ The city seemed to be getting more and more sweltering at the moment, and the st
 
 He pushed open the door and went home. Sazeno was actually crouching on the window, staring outside. Jace immediately snapped in a low voice, "Are you crazy? Get down, quickly. What if someone sees you?"
 
-"Master, don't you feel it?" The imp turned around, jumped off the table and said. "Both Morophil and I felt it."
+"Master, don't you feel it?" The imp turned around, jumped off the windowsill and said. "Both Morophil and I felt it."
 
 "You mean this demon smell," Jace said. "I smelled it. What do you think? Has a demon entered Stormwind to cause trouble?"
 

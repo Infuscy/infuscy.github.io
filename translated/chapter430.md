@@ -94,7 +94,7 @@ The two stared at each other for a moment before the mage spoke: "You're finally
 
 "Nethergarde Keep," the mage said.
 
-Jace nodded and closed the door again, shuffling back to the bed on the wall's support.
+Jace nodded and closed the door again, shuffling back to the bed, leaning on the wall.
 
 At least it wasn't demons guarding him. That was a small comfort.
 
@@ -134,7 +134,7 @@ After finishing, Malin took a deep breath.
 
 "I…" Jace looked at his hands. "What are these wounds?"
 
-"When you were first brought back, you looked like a corpse devoured by shadow." Malin said flatly. "At first, many people thought you were a victim of that spell, not its caster."
+"When you were first brought back, you looked like a corpse devoured by shadow," Malin said flatly. "At first, many people thought you were a victim of that spell, not its caster."
 
 "Of course, the many mages in the mage tower witnessed the entire process…"
 
@@ -144,7 +144,7 @@ After finishing, Malin took a deep breath.
 
 "Why did they save me?" Jace asked.
 
-"Of course they had to save you." Malin said. "Not a single person in Nethergarde wanted you to die. Everyone wanted to bring you back. Ah, yes, that's right — your magic did frighten a lot of people. I know many were worried about what you might do once you woke up."
+"Of course they had to save you," Malin said. "Not a single person in Nethergarde wanted you to die. Everyone wanted to bring you back. Ah, yes, that's right — your magic did frighten a lot of people. I know many were worried about what you might do once you woke up."
 
 "After all, the Orc Wars ended only three years ago. People still have lingering fear of shadow power and demons. Countless are still in the pain of losing loved ones and friends, my good student."
 

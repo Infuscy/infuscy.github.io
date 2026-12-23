@@ -88,9 +88,9 @@ Jace drew the magic sword at his hip halfway, letting its arcane light flood the
 
 Accompanied by a smooth, musical note, the dwarf drew a soft breath. His gaze rested on Jace's hand gripping the hilt, and he slowly shook his head. "Its blade looks even more like some kind of jade than Azuresong in the paintings. But even if this is the real thing, what does it have to do with proving you're Jace Sesso?"
 
-Only then did Jace realize that Shadowforge City, cut off from other races by diplomacy and from the orcish wars, was practically sealed off from the world. And this blacksmith had been cooped up here god-knows-how-long—it was already remarkable that he'd even heard Jace's name. Not knowing that Vereesa had given him Azuresong was perfectly understandable.
+Only then did Jace realize that Shadowforge City, cut off from other races by diplomacy and by the orcish wars, was practically sealed off from the world. And this blacksmith had been cooped up here god-knows-how-long—it was already remarkable that he'd even heard Jace's name. Not knowing that Vereesa had given him Azuresong was perfectly understandable.
 
-He had no choice but to sheathe the sword, then pull out his Stormwind Court Mage's Signet and the Lordaeron knight's badge, setting them on the table. Both rings were engraved with his name.
+He had no choice but to sheathe the sword, then pull out his Stormwind Court Mage's Signet and the Lordaeron knight's ring, setting them on the table. Both rings were engraved with his name.
 
 The dwarf picked up the two rings and examined them before saying, "Not bad—these are the genuine articles… All right, Jace Sesso, you really are that human I've been hearing about. I'd imagined you'd be a bit more muscular."
 

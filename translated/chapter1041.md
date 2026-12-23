@@ -84,13 +84,13 @@ Vereesa shrugged. "An underpowered Arcane Missile."
 
 "Then you picked a rather strange place for it, Jace Sesso." The ranger spoke softly, both hands coming to rest on the warlock's shoulders as she leaned in bit by bit. "You weren't waiting for me here, were you?"
 
-"Hah." Jace said. "I'm so busy…"
+"Hah," Jace said. "I'm so busy…"
 
 Before he could finish, something slightly cool and warm pressed against his lips.
 
 She lightly pursed her lips and whispered, "Sorry, Jace. The dragonhawk last time caused a small commotion, so the Farstriders reminded me not to casually bring them charging into Stormwind. I landed nearby and came in on foot."
 
-"Well, I came up empty." Jace whispered. "How did you know I was here?"
+"Well, I came up empty," Jace whispered. "How did you know I was here?"
 
 "I am a Windrunner," Vereesa said, lifting her tone.
 
@@ -106,7 +106,7 @@ The two of them shared a quiet laugh. Jace asked, "How's your preparation?"
 
 Vereesa's words made Jace realize this would probably be their first real battle against trolls.
 
-The forest troll they'd encountered in the underground spider nest in the Hinterlands, and the Gurubashi hunter they'd hunted through the jungles of the Cape of Stranglethorn — those had only been minor skirmishes. And even that minor skirmish had nearly cost Jace an axe to the forehead.
+The forest troll they'd encountered in the underground spider nest in the Hinterlands, and the Gurubashi hunter they'd hunted through the jungles of the Cape of Stranglethorn — those had only been minor skirmishes. And even that minor skirmish had nearly earned Jace an axe to the forehead.
 
 This time, delving deep into the lair of the most extreme and evil kind of trolls, they absolutely couldn't let their guard down — especially with green dragons to deal with at the same time.
 

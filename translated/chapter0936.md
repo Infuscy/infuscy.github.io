@@ -10,7 +10,7 @@ At first glance, a young woman strolling alone in an uninhabited primeval forest
 
 Well, besides Jace himself.
 
-According to Sola, she liked the way this forest was both familiar with and wary of humans and everything humans created — it made her feel understood. Because just like her, she wanted to come into contact with dwarves, humans, gnomes, and other races not commonly seen in Kalimdor, yet worried they wouldn't be as kind as she imagined.
+According to Sola, she liked the way this forest was both familiar with and wary of humans and everything humans created — it made her feel understood. Because just like the forest, she wanted to come into contact with dwarves, humans, gnomes, and other races not commonly seen in Kalimdor, yet worried they wouldn't be as kind as she imagined.
 
 As the master of the Tower of Ilgalar, Jace certainly couldn't let her wander around outside alone. He could only accompany her on her strolls around the area while listening to her express some emotions that weren't easy to understand, as well as expressions that were half poetry and half plain talk — somewhat visual but also kind of awkward at the same time.
 
@@ -30,7 +30,7 @@ But he also knew that sooner or later, Sola would go back to face it all — end
 
 Still, King Wrynn hoped he would adjust his mood and rest well here. So he'd better not trouble himself with things that hadn't happened yet — and even if they did, who knew how far off that would be.
 
-When seeing Sola off back to Stonewatch, Jace wandered around Stonewatch, planning to ask the soldiers here for some food — especially vegetables and fruit, which were hard to come by in the gnoll forest.
+After seeing Sola off at Stonewatch, Jace wandered around Stonewatch, planning to ask the soldiers here for some food — especially vegetables and fruit, which were hard to come by in the gnoll forest.
 
 After all, for meat, he only needed Morophil. This female demon's hunting skills were first-rate, and she wouldn't fight you for food.
 

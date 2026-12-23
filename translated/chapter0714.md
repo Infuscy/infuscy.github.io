@@ -38,7 +38,7 @@ Malin looked at Jace, then said: "You mention that when you fought Teron Gorefie
 
 "The Eye of Dalaran," Jace said. "Someone from the Reliquary told me."
 
-Malin nodded. "And that is precisely what the death knights and the black dragons collaborated to steal. Dalaran told us the Wizard's Sanctum that Teron Gorefiend stole the Eye of Dalaran, and that once this treasure was removed from its rightful place, Dalaran's barrier would inevitably be severely compromised. How then could it have withstood the black dragons' assault?"
+Malin nodded. "And that is precisely what the death knights and the black dragons collaborated to steal. Dalaran told us at the Wizard's Sanctum that Teron Gorefiend stole the Eye of Dalaran, and that once this treasure was removed from its rightful place, Dalaran's barrier would inevitably be severely compromised. How then could it have withstood the black dragons' assault?"
 
 Jace said, "After Teron Gorefiend abandoned his body and fled, the barrier was gone."
 
@@ -48,7 +48,7 @@ Jace said, "After Teron Gorefiend abandoned his body and fled, the barrier was g
 
 "Deathwing?!" Malin's tone suddenly lost all composure. "Are you saying Deathwing went to Dalaran in person during that battle? How is that possible?"
 
-Indeed, at the time in Dalaran, everyone on the Alliance side — except for Kel'Thuzad, the near-open traitor, and Jace, who'd been spoiled in advance — even the other members of the Kirin Tor's Council of Six hadn't known Deathwing had appeared.
+Indeed, at the time in Dalaran, no one on the Alliance side — except for Kel'Thuzad, the near-open traitor, and Jace, who'd been spoiled in advance — had known Deathwing had appeared, not even the other members of the Kirin Tor's Council of Six.
 
 Jace thought to himself for a moment, then asked: "So, Master, you think there's a traitor inside Dalaran."
 

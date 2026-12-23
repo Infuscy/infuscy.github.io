@@ -66,7 +66,7 @@ Jace was silent for a moment. "No."
 
 The Demon Soul, Jace thought. Or the Dragon Soul.
 
-Of course, this artifact that had once been hoped to destroy the Burning Legion's invasion during the War of the Ancients had almost never been used for its original purpose. By now, no one was willing to call this evil-corrupted abomination the "Dragon Soul" anymore.
+Of course, this artifact that had once been meant to destroy the Burning Legion's invasion during the War of the Ancients had almost never been used for its original purpose. By now, no one was willing to call this evil-corrupted abomination the "Dragon Soul" anymore.
 
 At that, the man's voice suddenly dropped.
 
@@ -108,7 +108,7 @@ Jace lowered his head and saw a black dragon claw carving a smoky, blood-seeping
 
 "How did you find me?" Jace asked.
 
-The man said, "In any case, your body flows with my blood, Sesso."
+The man said, "In any case, my blood flows in your body, Sesso."
 
 The moment the words fell, a thick black shadow devoured everything. Jace felt as though the ground beneath him had suddenly vanished. His whole body shuddered and he bolted upright.
 

@@ -42,7 +42,7 @@ Now he was certain: demons were tracking this party!
 
 The female elf at the rear seemed to sense that something was off. She stared intently at Jace, as if seeking confirmation. Jace looked back at her. The elf in front was still leading the captain forward, apparently having noticed nothing.
 
-The Farstriders' scouting experience was clearly inadequate against demons capable of hiding themselves. After all, up to now they'd been dealing with orcs and trolls; the only demons they'd encountered were mostly minions summoned by orcs. Facing the demon legion in earnest was only a few days old for them.
+The Farstriders' scouting experience was clearly inadequate against demons capable of hiding themselves. After all, up to now they'd been dealing with orcs and trolls; the only demons they'd encountered were mostly minions summoned by orcs. They had only been facing the demon legion in earnest for a few days.
 
 Just as Jace was about to walk to the front and inform the captain, he suddenly felt a demon's shadow close in abruptly — charging toward the female elf at the rear of the column. Jace spun around and shouted: "Look out, Farstrider!"
 

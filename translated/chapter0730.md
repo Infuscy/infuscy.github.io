@@ -42,7 +42,7 @@ Jace flipped open the demon bag, rummaged inside, and pulled out a few sheets of
 
 "What are you up to, my master?" the imp asked.
 
-"Asking out of order," Jace said. "These alone won't be enough. I need to find other sources and mix in more Ered'ruin writing so he can't see the connections. Oh — throw in the Ered'ruin from that scroll full of profanity too. And of course the writing from Dasmora's other scrolls and circles. Get it all in there."
+"Scrambling the order before I ask," Jace said. "These alone won't be enough. I need to find other sources and mix in more Ered'ruin writing so he can't see the connections. Oh — throw in the Ered'ruin from that scroll full of profanity too. And of course the writing from Dasmora's other scrolls and circles. Get it all in there."
 
 Jace figured he should write a letter to Amy, asking her to copy down some of the Ered'ruin writing from the Order of Tirisfal's records — the parts they hadn't been able to decipher — and send them to him...
 
@@ -54,7 +54,7 @@ The next morning, Jace left the orc camp. At the edge of the cliff ahead, Moroph
 
 By now the thick clouds over Blackrock Mountain had thinned considerably compared to the night before. In the sliver of sunlight that finally managed to leak through, the doom lord's tawny fur and the horns on his head were much clearer than they'd been the previous night. Surrounded by fel-green light, he looked less like a demon commander dwelling in the Twisting Nether and more like a giant minotaur.
 
-Sensing Jace's gaze from behind, Morophil turned her head and glanced at him. After confirming nothing was amiss, Jace headed toward the direction of Mor'zul's battered tent.
+Sensing Jace's gaze from behind, Morophil turned her head and glanced at him. After confirming nothing was amiss, Jace headed in the direction of Mor'zul's battered tent.
 
 After the battle of the previous day, it was obvious that every surviving warlock held Jace in the highest regard. They greeted him first, even addressing him as "sir" or "master." He had to admit these warlocks were rather pure in their way — the moment they realized how powerful your magic was, they'd worship you on the spot. Mere reputation from some unknown source, on the other hand, hardly earned their respect.
 

@@ -8,7 +8,7 @@ Following the familiar path to Master Malin's study, he opened the door and saw 
 
 Sunlight streaming in through the window cast sharply contrasting light and shadow across the room, and for a moment Jace couldn't make out the figure clearly.
 
-"Amy, happy new year! Look what I brought you?"
+"Amy, happy new year! Look what I brought you!"
 
 The woman turned around. Wait… this was actually an elf?!
 
@@ -40,7 +40,7 @@ Aselwen?
 
 Vereesa?
 
-She'd just scrambled her own name?
+She'd just made up a new name?
 
 That "Aselwen" was staring at him with an expression especially stiff. Jace knew exactly what that meant — don't blow her cover.
 

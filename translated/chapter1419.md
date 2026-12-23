@@ -14,11 +14,11 @@ Grede and Needleflame were still staring each other down over their cups. Sola w
 
 "I don't want you to think I'm overly nervous just because of that Ranger Lord title." Vereesa's voice was wary. "But this rain... did it have anything to do with you, Jace?"
 
-"You could say that." Jace said quietly, looking around. "Did anyone come?"
+"You could say that," Jace said quietly, looking around. "Did anyone come?"
 
 At his words, Sola looked up. Grede narrowed his eyes and put down his cup too.
 
-"No." Vereesa said. "What about Morophil? Did she sense anything?"
+"No," Vereesa said. "What about Morophil? Did she sense anything?"
 
 "Nobody suspicious tried to approach, master." A bat-like shadow stirred against the wall. "No need to worry."
 
@@ -40,7 +40,7 @@ Though Aegwynn was mostly forgotten by ordinary people by now — nowhere near a
 
 "How would she know?" Vereesa asked.
 
-"Khadgar reported it to the Kirin Tor and the Wizard's Sanctum right away. Every mage here knows by now." Jace explained. "Maybe that's even part of why Archbishop Alonsus Faol gave me that emblem."
+"Khadgar reported it to the Kirin Tor and the Wizard's Sanctum right away. Every mage here knows by now," Jace explained. "Maybe that's even part of why Archbishop Alonsus Faol gave me that emblem."
 
 He reached out and touched the shield emblem. Still warm, but nowhere near the searing heat from the Cathedral of Light.
 
@@ -58,7 +58,7 @@ Sabellian had mentioned earlier that Deathwing had found Aegwynn's research on d
 
 If Jace's actions hadn't touched on something she'd been brooding over for so long, she probably wouldn't have stayed in Stormwind looking for a chance to talk to him. There were too many Kirin Tor people at the Tower of Ilgalar — she couldn't slip in without attracting attention.
 
-"She doesn't seem hostile." Jace said. "Actually, she thanked me. I think she was thanking us for bringing the Expedition back. After all, the Dark Portal was originally her son's doing."
+"She doesn't seem hostile," Jace said. "Actually, she thanked me. I think she was thanking us for bringing the Expedition back. After all, the Dark Portal was originally her son's doing."
 
 "If she really wants to thank us, she should conjure me ten more tankards of Kharanos Thunder Ale right now." Grede raised his arm. "So I can drink this ungrateful little thing under the table... Ugh. I'm sure that's no trouble for a former Guardian of Tirisfal."
 
@@ -82,19 +82,19 @@ Sola nodded reluctantly and blew a breath at her. The little black dragon crashe
 
 "Grim Batol." Grede's head bobbed up and down. "Grim Batol. Kurdran Wildhammer wants to go too. He heard I'd been to Grim Batol, so he wants to go too. He wants to see it too, before going back to Aerie Peak..."
 
-"Alright, I got it." Jace said. "I'll talk to Lord Kurdran about it."
+"Alright, I got it," Jace said. "I'll talk to Lord Kurdran about it."
 
 "Talk." The dwarf barely managed the word before flopping face-first onto the table, mumbling, "Firelord... fight... fire... iron..."
 
 "Great." Vereesa crossed her arms. "Now we not only have to carry a black dragon, but a dead-weight dwarf as well."
 
-"I can take Needleflame to my place, Vereesa." Sola said. "I noticed some Wildhammer dwarves still on the first floor. We can ask them to help carry Grede back?"
+"I can take Needleflame to my place, Vereesa," Sola said. "I noticed some Wildhammer dwarves still on the first floor. We can ask them to help carry Grede back?"
 
 Jace looked downstairs. A few barmaids and old Langston were gathered around a cluster of passed-out dwarves, looking troubled.
 
 "They're in no better shape than us. We'll have to carry him back ourselves, Ver."
 
-"Fine." The elf said reluctantly.
+"Fine," the elf said reluctantly.
 
 After seeing Sola and Needleflame off, the two of them strapped Grede's belongings to him. Vereesa said, "I was learning some nature magic from Sola before, Jace."
 

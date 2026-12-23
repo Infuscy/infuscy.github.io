@@ -60,7 +60,7 @@ Jace crouched behind the tree, replaying the conversation between these dragonki
 
 His lips moved, silently repeating what they had said, trying his best not to misunderstand. After all, Draconic wasn't as familiar to him as Orcish or Demonic.
 
-But what he was certain of was that the "our master left orders" the dragonkin mage had mentioned was definitely, absolutely correct.
+But what he was certain of was that the "our master left orders" the dragonkin mage had mentioned was something he had definitely, absolutely understood correctly.
 
 The "master" in their mouths was a feminine pronoun. Considering this was Dustwallow Marsh, then it was almost one hundred percent referring to Onyxia.
 

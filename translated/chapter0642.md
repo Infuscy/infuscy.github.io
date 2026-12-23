@@ -28,7 +28,7 @@ Jace said, "Tall, pale blond hair. Other than that, I don't have much of an impr
 
 "She said too many Farstriders had been killed or wounded in the War of the Dark Portal," Vereesa said. "And no one volunteered either."
 
-"The Council of Six isn't the group that rules Dalaran, are they?" Grede belched. "Powerful mages like that should have high standing in Quel'Thalas too. Why were you so cold toward him?"
+"Isn't the Council of Six the group that rules Dalaran?" Grede belched. "Powerful mages like that should have high standing in Quel'Thalas too. Why were you so cold toward him?"
 
 "I'm not sure either." Vereesa tossed a nut into her mouth and chewed as she spoke. "He seems to have been a member of the Silvermoon Council even before my two older sisters were born. Since he's been staying in Dalaran all this time, I'm guessing he switched his allegiance there at some point. Mages like him get treated as traitors by a lot of people — both the Silvermoon Council and the Magisters' Terrace look down on them."
 

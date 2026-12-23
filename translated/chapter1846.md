@@ -86,7 +86,7 @@ But someone like Arthas or Turalyon — nobles who'd grown up in court — would
 
 "The Undercity entrance at the palace moat!" Jace corrected. "Some of those infernals have already stepped into the palace. Ten thousand people can't get underground through the lifts!"
 
-"Right." Arthas added. "The canal Undercity entrance. Notify them!"
+"Right," Arthas added. "The canal Undercity entrance. Notify them!"
 
 "At once, Your Highness!"
 

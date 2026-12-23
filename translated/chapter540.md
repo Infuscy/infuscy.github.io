@@ -4,7 +4,7 @@ The tauren were a quiet people, especially the older ones, who could go half a d
 
 What's more, the residents only spoke the tauren language. The handful who knew a few words of Thalassian were far worse at it than Mosa. So after the group arrived, they had no contact with the other tauren at all. Even those who brought food and water came in silence and left in silence.
 
-This made Jace curious — when and where had Mosa learned the night elves' language?
+This made Jace curious — when and where had Mosa learned the elven language?
 
 But after the fierce battle with the harpies, he didn't have the energy to dwell on unimportant questions.
 

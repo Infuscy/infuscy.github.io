@@ -10,7 +10,7 @@ He'd actually been planning to preserve a little dignity, but he hadn't expected
 
 Although Vereesa had been born in Quel'Thalas, her heart truly had always leaned toward the broader world beyond. No wonder so many Quel'dorei felt she didn't act like an elf at all, but more like a human.
 
-A single day wasn't enough to fly from Quel'Thalas to Alterac Valley. Wind hawks didn't need to sleep every night, but after flying all day they'd still get tired.
+A single day wasn't enough to fly from Quel'Thalas to Alterac Valley. Dragonhawks didn't need to sleep every night, but after flying all day they'd still get tired.
 
 The two of them landed in a dense red pine forest east of Andorhal. It was still rather chilly here, so Vereesa gathered branches, cleared a patch of ground, and started a fire. She took off her cloak and boots and moved close to warm herself by the flames.
 
@@ -36,7 +36,7 @@ Noticing Jace's gaze, Vereesa coughed, crisply sheathed the two blades one after
 
 He figured that if he could influence the emotion of the shadow seal on the box in reverse — nudging it into an emotion unsuitable for the seal's continued existence — he might be able to weaken it, or even make it fail.
 
-It's just that he'd never done anything like this before, so he didn't know if it would work.
+It was just that he'd never done anything like this before, so he didn't know if it would work.
 
 Jace decided to use the rather forceful emotion of persistence to launch an attack against the "loneliness" and loss emanating from the box. Not that he was exactly familiar with the feeling of "persistence" — after all, even when he'd been saving up to buy a house for his parents before, he'd been far from persistent, and there'd been moments in between when he couldn't resist spending lavishly on drinks and meat with Grede.
 

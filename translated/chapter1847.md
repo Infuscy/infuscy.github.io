@@ -76,11 +76,11 @@ A group of Quel'Thalas elves arrived from the northern streets. Sylvanas and Tur
 
 "Sola and Morophil are still out there," Jace said. "Morophil I can summon back. Sola?"
 
-"I tried to reach her through dream magic. Told her we were retreating here." Vereesa said. "I said we'd be at the Dalaran Embassy. Maybe she hasn't gotten the message yet."
+"I tried to reach her through dream magic. Told her we were retreating here," Vereesa said. "I said we'd be at the Dalaran Embassy. Maybe she hasn't gotten the message yet."
 
 "She hasn't," Jace said, shaking his head.
 
-"I'll wait for her here. Try to reach her again." Vereesa said. "You go with the paladins. I heard some people say the demons have already found their way into the Undercity."
+"I'll wait for her here. Try to reach her again," Vereesa said. "You go with the paladins. I heard some people say the demons have already found their way into the Undercity."
 
 "Alright." Jace nodded and hurried down the ramp to the Undercity entrance.
 

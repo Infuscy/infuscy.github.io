@@ -16,7 +16,7 @@ He grabbed Jace's shoulders as Jace jumped down. "The gryphons and dragonhawks w
 
 He gripped Jace's shoulder and murmured these words quietly. On this high terrace, with the burning winds from Vaelastrasz shifting to human form swirling around them, almost no one else could hear. He wasn't trying to declare victory to everyone. He just wanted to share with his close friend the things that were hard to say to others.
 
-"He'll know, Varian." Jace said quietly. "He'll know."
+"He'll know, Varian," Jace said quietly. "He'll know."
 
 "You mean it?" The young king looked up. "That's not just... simple comfort?"
 

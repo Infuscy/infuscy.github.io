@@ -72,7 +72,7 @@ Grede grinned. "The Bronzebeard clan and Ironforge don't have a monopoly on unde
 
 "It's still hot out, no rush," Jace said. "My tiny rundown place can barely fit a single extra set of clothes anymore!"
 
-"Right," Grede said. "About going to Aerie Peak for Winter Veil — have you thought it any more? It's October now. I'd want to set out at least a month early, just in case anything comes up along the way. Look at it this way — you'd want to start preparing from mid-November or so."
+"Right," Grede said. "About going to Aerie Peak for Winter Veil — have you thought about it any more? It's October now. I'd want to set out at least a month early, just in case anything comes up along the way. Look at it this way — you'd want to start preparing from mid-November or so."
 
 Jace picked up a piece of blood sausage and took a bite. He turned over Grede's words in his mind, then thought of the imp he'd just summoned, that terrifying Fear spell, and that staff...
 
@@ -138,7 +138,7 @@ Grede set down his cup and said helplessly, "...Fine, I'll be straight with you.
 
 Grede said, "All right, how about this — let's agree up front: unless it's a life-or-death situation, you're not to use that magic."
 
-"Fine. As long as you stop making every situation life-or-death." Jace said in exasperation.
+"Fine. As long as you stop making every situation life-or-death," Jace said in exasperation.
 
 The dwarf waved a hand. "All right, I get it. Then — let's meet at the old spot by the city gate in an hour."
 

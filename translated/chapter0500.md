@@ -46,7 +46,7 @@ Did that mean this soul could yield Essence of Undeath?
 
 "Sazeno, get ready!"
 
-Grede stepped aside to dodge the hunter soul's lunge, and the imp immediately started cranking the handle. The soul tried to hurl itself at Grede again, but seemed to get yanked backward, drifting toward the machine as if pulled by something.
+Grede stepped aside to dodge the soul's lunge, and the imp immediately started cranking the handle. The soul tried to hurl itself at Grede again, but seemed to get yanked backward, drifting toward the machine as if pulled by something.
 
 This little machine didn't look like much, but its pull on the soul was surprisingly strong. With each turn of the crank, the ghost was drawn closer.
 

@@ -8,7 +8,7 @@ Next, they still needed to cure the plague infection in her body.
 
 Jace pulled from his potion satchel the Restorative Potion he hadn't been able to bring himself to drink a single sip of this entire journey and handed it to Sola. "Make it last..."
 
-"I know what a Restorative Potion is, Jace Sesso." Sola said with a smile as she accepted it. "Drinking too much wouldn't do any good anyway."
+"I know what a Restorative Potion is, Jace Sesso," Sola said with a smile as she accepted it. "Drinking too much wouldn't do any good anyway."
 
 That's what she said, but she lifted the bottle and knocked half of it back without a second thought. Jace nearly bugged his eyes out watching. Even Vereesa raised an eyebrow, glancing carefully at Jace. Off in the distance, Grede choked and broke into a fit of coughing.
 
@@ -68,9 +68,9 @@ All he'd originally wanted was to hole up in Stormwind and survive — survive a
 
 "We should leave here as soon as possible, master." Morophil looked around. "The deathly aura left behind by these Dark Riders is no good for you living folk."
 
-"Mm." Jace said. "Take everything we can carry. Those Dark Riders charged in here... burned through so many of our precious potions. I refuse to believe these treasure hunters didn't have anything on them."
+"Mm," Jace said. "Take everything we can carry. Those Dark Riders charged in here... burned through so many of our precious potions. I refuse to believe these treasure hunters didn't have anything on them."
 
-"Damn right." Grede said. "My warhammer, my shield — even my axe took a chunk out of it! I don't expect these idiots' weapons to match my gear, but we take as much as we can carry..."
+"Damn right," Grede said. "My warhammer, my shield — even my axe took a chunk out of it! I don't expect these idiots' weapons to match my gear, but we take as much as we can carry..."
 
 He grumbled as he picked up a longsword from one of the Dark Riders. The blade was already bent, so he tossed it aside, flipped over a damaged Dark Rider corpse, and reached into the man's pockets.
 
@@ -108,7 +108,9 @@ Forget Grede and Vereesa — even Morophil was stunned into silence, all of them
 
 "But when I held it, it didn't react at all," Sola said. "When I first picked it up, I was very doubtful it was really the demon scythe you described."
 
-"Perhaps your shadow power awakened it, master?" Morophil ventured. "Awakened?"
+"Perhaps your shadow power awakened it, master?" Morophil ventured.
+
+"Awakened?"
 
 Jace hesitated, thinking back over the battle. It seemed that in the final moment, to counter Ariden's assault, he'd channeled Life Tap once more. Life Tap had given him the strength to make one last stand, but it had also further corrupted his flesh and blood.
 

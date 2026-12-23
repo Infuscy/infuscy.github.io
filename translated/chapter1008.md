@@ -10,7 +10,7 @@
 
 Hearing this, Sola seemed to relax a little. Of course, Jace ultimately couldn't bring himself to say the words "besides, I also want to let Ulthalesh have its fill at the bottom of that temple."
 
-"Oh, by the way, if you plan to go back to Shadowforge City to get that staff, you can tell me anytime, Jace," Sola said with a smile. "Now the King and the entire palace have witnessed with their own eyes that you have a green dragon friend, and Onyxia is no longer in Stormwind — we don't need to be so careful anymore. At least I can fly you there from Stormwind to the Burning Steppes."
+"Oh, by the way, if you plan to go back to Shadowforge City to get that staff, you can tell me anytime, Jace," Sola said with a smile. "Now the King and the entire palace have witnessed with their own eyes that you have a green dragon friend, and Onyxia is no longer in Stormwind — we don't need to be so careful anymore. At least I can fly you from Stormwind to the Burning Steppes."
 
 "That's right, of course!"
 

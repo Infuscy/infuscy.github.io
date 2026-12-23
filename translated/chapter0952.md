@@ -58,7 +58,7 @@ When the worgs closed to within a few dozen meters, Jace suddenly intoned the la
 
 The imp caught sight of the flames and laughed at once — a laugh so piercing it made the fire seem all the more abrupt, piercing, and sinister…
 
-The Shadowflame came so fast the worgs couldn't even escape in time. Seeing themselves surrounded by flames, they hesitated and halted their charge. Then, looking at Jace before them, the aura of fear had already vanished entirely.
+The Shadowflame came so fast the worgs couldn't even escape in time. Seeing themselves surrounded by flames, they hesitated and halted their charge. Then, as they looked at Jace before them, their aura of fear had already vanished entirely.
 
 Jace didn't know if they'd realized they'd been tricked. It was just that without any fear at all, all that remained was rage burning ever brighter. Amid the crackling of the flames scorching everything around them, these fearsome beasts from another world grew enraged, their bristles rapidly puffing up — looking as though they were ready to fight to the death.
 
@@ -100,7 +100,7 @@ Morophil said, "After orcs drink demon blood, their passion for war… and the f
 
 "So that's why," Sola nodded.
 
-"Of course, no matter how deep the infection, it can't stand in the way of the Master's magic." Morophil said with a smile.
+"Of course, no matter how deep the infection, it can't stand in the way of the Master's magic," Morophil said with a smile.
 
 Have to say, Morophil's technique of setting up a compliment with a lead-in still had its own style. Jace covered his mouth and coughed. "Let's take these two worgs and leave here as quickly as possible, to avoid running into more trouble. I'm worried the firestorm I summoned might attract the attention of nearby drakes."
 

@@ -86,7 +86,7 @@ He said it like he was thrilled about it.
 
 "Got it!" The imp darted off in a bounce, leaving a trail of flames from his eyes flickering behind him.
 
-He collapsed next to Grede, lifting his arm to check the dwarf's breathing, see if he was still alive.
+He collapsed next to Grede, meaning to lift an arm and check the dwarf's breathing, see if he was still alive.
 
 But he could see the dwarf's mustache fluttering with each breath, and his arm was too sore from the lightning to bother moving.
 

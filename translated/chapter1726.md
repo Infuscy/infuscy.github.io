@@ -46,7 +46,7 @@ Watching Grede and the tauren fuss over the carcass, Jace whispered to Vereesa, 
 
 "Exactly." Vereesa stared at the white clouds in the sky, speaking softly. "No wonder he didn't dare tell Mosa about the High King business. He probably knows he's been squandering the glorious name the Anvilmar family worked so hard to build."
 
-Before the elf could finish, a heavy rumble came from deep within the oasis, followed by an intense surge of anger. If Jace couldn't clearly feel the furious rage rising in whatever was making that sound — so strong he could sense it even from this distance — he would've assumed something had exploded. Maybe goblins conducting some secret demolition tests over here.
+Before the elf could finish, a heavy rumble came from deep within the oasis, followed by an intense surge of anger. If Jace hadn't been able to clearly feel the furious rage rising in whatever was making that sound — so strong he could sense it even from this distance — he would've assumed something had exploded. Maybe goblins conducting some secret demolition tests over here.
 
 The carcass stopped shaking. Needleflame and Sola both raised their long necks, peering into the forest. Vereesa grabbed her bow and stood. Grede and Mosa came around the carcass to look.
 
@@ -60,7 +60,7 @@ Trees in the oasis forest were being knocked down one after another, and whateve
 
 Vereesa instinctively drew and aimed. But Jace raised a hand. "Don't leave Needleflame with childhood trauma, Ver."
 
-"Oh. Right." Vereesa said. "But what if Needleflame gets hurt?"
+"Oh. Right," Vereesa said. "But what if Needleflame gets hurt?"
 
 "You're joking, right? The daughter of Deathwing getting run over by some random thunder lizard?" Jace asked.
 

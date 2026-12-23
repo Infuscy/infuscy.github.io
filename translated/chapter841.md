@@ -84,11 +84,13 @@ But the owlbeast before him swayed and froze. Seizing the opportunity, Jace shot
 
 Jace looked at the succubus. The magical sigils across her body were all blazing with fiery light, and a steady stream of purple-red blood was flowing from the corner of her mouth. Where it dripped onto the snow it instantly melted a furrow.
 
-It must have been the Soul Link sharing a significant portion of the arcane damage that left her wounded like this. "You seduced this monster."
+It must have been the Soul Link sharing a significant portion of the arcane damage that left her wounded like this.
+
+"You seduced this monster."
 
 "It won't last long," Morophil wiped the blood from her chest, licked her hand, and said. "Its will is too strong. We need to leave quickly — there must be more around. I can feel it from this beast's emotions."
 
-Jace nodded, retrieved his shoe, and made his way over to Sola and the others. Vereesa was aiming at the owlbeast, but in the end she lowered her arrow. She had caught sight of several massive dark shapes already moving through the snowy valley below — they seemed to have noticed the sudden arcane explosion and were curiously making their way over. This was no time to get bogged down in a fight.
+Jace nodded, retrieved his boot, and made his way over to Sola and the others. Vereesa was aiming at the owlbeast, but in the end she lowered her arrow. She had caught sight of several massive dark shapes already moving through the snowy valley below — they seemed to have noticed the sudden arcane explosion and were curiously making their way over. This was no time to get bogged down in a fight.
 
 The group quickly withdrew toward the higher forest. Though Jace still had ringing in his ears and ached all over, under the sustained nourishment of the green dragon's magic he was already far better than before.
 

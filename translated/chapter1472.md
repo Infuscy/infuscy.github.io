@@ -56,7 +56,7 @@ The arcane glow throughout the golem dimmed. The mage looked at Jace. "Why did y
 
 Jace hesitated. "I wanted to see what I could ask—"
 
-"Ask what you actually want to ask, Jace. Don't ask around randomly." Khadgar said seriously.
+"Ask what you actually want to ask, Jace. Don't ask around randomly," Khadgar said seriously.
 
 "Uh." Jace nodded. "Got it. But are you sure you can fully control the Curator?"
 
@@ -64,7 +64,7 @@ Jace hesitated. "I wanted to see what I could ask—"
 
 Jace studied Khadgar's expression, then carefully chose his words one at a time. "I want... to find... the records of Masters Aegwynn and Medivh's research... on black dragon magic. Mr. Curator, can you take me to... that area? Is that permitted?"
 
-"Of course, Mr. Jace Sesso." The Curator replied readily.
+"Of course, Mr. Jace Sesso," the Curator replied readily.
 
 "Alright, that should be no joke this time," Jace muttered.
 
@@ -88,7 +88,7 @@ The golem suddenly raised its hand and chanted some kind of password. The shelf 
 
 The lighting inside wasn't arcane — it was bright Shadowflame. Jace stepped in and saw row after row of Shadowflame braziers stretching into an unseeable depth.
 
-"I never knew the library had a place like this." Khadgar said in surprise. "I'll have to ask the Curator later what else in this library apprentices aren't supposed to know."
+"I never knew the library had a place like this," Khadgar said in surprise. "I'll have to ask the Curator later what else in this library apprentices aren't supposed to know."
 
 Jace used demon detection to glance into the darkness ahead, confirmed no demons were waiting for him, then followed the passage down.
 

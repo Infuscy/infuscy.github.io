@@ -96,7 +96,7 @@ After all, when facing the Burning Legion's invasion, even the night elf druids 
 
 And the druids had thought the Emerald Dream had purified the worgen's savagery — it was only after summoning them that they realized the worgen were out of control again, forcing them to find a way to seal them back. But by then, it was too late.
 
-But by the furthest stretch, the strength of this green dragon didn't seem remotely sufficient to stand against the Nightmare's corruption alongside a half-trained tauren druid.
+But even by the most generous estimate, the strength of this green dragon didn't seem remotely sufficient to stand against the Nightmare's corruption alongside a half-trained tauren druid.
 
 But then, thinking back not long ago, when he'd gone to Grim Batol alone, how much better off had he been than this green dragon?
 
@@ -110,7 +110,9 @@ Jace said, "Don't rush, Sola. Once we find Mosa, we'll return to the Eastern Kin
 
 The green dragon turned her head. Though it was hard for a dragon's head to make proper expressions, Jace could still sense her undisguised surprise.
 
-"You can really go to Queen Alexstrasza for help?" Jace said. "She told me so herself."
+"You can really go to Queen Alexstrasza for help?"
+
+"She told me so herself," Jace said.
 
 The green dragon fell silent, pondering for a moment. "That would be an unimaginably great help, Jace Sesso. I hope that queen will remember that you saved her and be willing to hear my story. Honestly, you're nothing like what I expected. I can't see the kind of… a great hero might have…"
 
@@ -124,4 +126,4 @@ In the distance by the frozen lake, the ruins of the Highborne city jutted out f
 
 Jace carefully studied those ruins under the moonlight, still able to sense their grandeur before destruction. This place reminded him of Eldre'Thalas, minus that daunting outer wall.
 
-Kel'Theril had arrived.
+They had arrived at Kel'Theril.

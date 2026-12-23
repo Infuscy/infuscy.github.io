@@ -16,19 +16,19 @@ Vereesa and Sola sat in back, equally unsettled. The anxiety in the room felt li
 
 "Will Needleflame make it back okay?" Sola asked.
 
-"After the mess we made in Dalaran, nobody's paying attention to her anymore." Vereesa said. "She might not even know we've already succeeded. She'll come back at the agreed time."
+"After the mess we made in Dalaran, nobody's paying attention to her anymore," Vereesa said. "She might not even know we've already succeeded. She'll come back at the agreed time."
 
 "I hope so." Sola looked at the sunlight outside the window and spoke softly.
 
-"After today, Sola, I don't think you and Needleflame should just go quiet." Vereesa said. "Tomorrow, the day after... at least for a week, you should still go out and make the rounds. Maybe have Needleflame destroy a few more empty houses, or burn down some forests near the villages. Scare the Lordaeron guards and Dalaran mages."
+"After today, Sola, I don't think you and Needleflame should just go quiet," Vereesa said. "Tomorrow, the day after... at least for a week, you should still go out and make the rounds. Maybe have Needleflame destroy a few more empty houses, or burn down some forests near the villages. Scare the Lordaeron guards and Dalaran mages."
 
 "The key is to show them that the black dragon's recent activity has nothing to do with today's Violet Citadel chaos, or that Wildhammer dwarf suddenly barging in. It's just coincidence. If you go quiet starting today, those clever Kirin Tor folks will connect the dots pretty fast."
 
-"Good point." Jace said. "And for the next phase — making Illidan's demonic artifact — Khadgar and I can handle that ourselves. Sola, you and Needleflame really do need to take some more risky flights. Don't let them get suspicious."
+"Good point," Jace said. "And for the next phase — making Illidan's demonic artifact — Khadgar and I can handle that ourselves. Sola, you and Needleflame really do need to take some more risky flights. Don't let them get suspicious."
 
 "I understand." Sola nodded. "You really think of everything, Vereesa."
 
-"Farstriders who don't prepare for everything suspicious... end up in the stinking pits of Zul'Aman." Vereesa said. "And I've always been the lucky one."
+"Farstriders who don't prepare for everything suspicious... end up in the stinking pits of Zul'Aman," Vereesa said. "And I've always been the lucky one."
 
 As they were discussing the cleanup, Jace heard boots scuffling against uneven stone tiles outside. From the stride and weight, he could tell it was a group of dwarves — nothing like the human and elven mages who'd passed by occasionally.
 
@@ -58,17 +58,17 @@ Kurdran burst out laughing and smacked Grede on the shoulder. "You were a comple
 
 "Good thing Khadgar tipped me off in time. I was just a few steps away from walking into that Kirin Tor dark room." Kurdran pointed at the mage. "This guy really knows how to let me know it's him without letting anyone else figure out who's calling."
 
-"Can't fool any other Sons of Lothar, though." Khadgar said. "Everyone in the Expedition knows how ridiculous my dwarven accent sounds when I give orders on the gryphon."
+"Can't fool any other Sons of Lothar, though," Khadgar said. "Everyone in the Expedition knows how ridiculous my dwarven accent sounds when I give orders on the gryphon."
 
 "Ha! That's damn right!" Kurdran laughed loudly.
 
 He looked around the room at everyone. "The Kirin Tor handed me that strange shield. To avoid trouble, I've already arranged for someone to take it back to Aerie Peak for safekeeping. Come get it whenever you have the time."
 
-"We'll visit Aerie Peak when we've sorted out our current problems, High Thane." Jace said.
+"We'll visit Aerie Peak when we've sorted out our current problems, High Thane," Jace said.
 
 "Even if you haven't sorted them out... you're still welcome." Kurdran lowered his voice. "No matter what these Kirin Tor mages say, I saw what you did in Draenor and at Blackrock Mountain. I trust what I saw, and I won't be led around by baseless suspicions, any of you."
 
-"Thanks, High Thane." Grede said. "You really saved my hide today. Without you, these idiots would have just left me in that dark room and forgotten about me. They don't need me for whatever they're planning to do next anyway."
+"Thanks, High Thane," Grede said. "You really saved my hide today. Without you, these idiots would have just left me in that dark room and forgotten about me. They don't need me for whatever they're planning to do next anyway."
 
 "Oh, you've got Jace Sesso all wrong, Thunderfist!" Kurdran pointed at Grede, and then he and Khadgar both burst out laughing.
 
@@ -78,11 +78,11 @@ He looked around the room at everyone. "The Kirin Tor handed me that strange shi
 
 The dwarf lifted his hand to the door handle, but the smile on his face slowly froze. He hesitated, turned back to look at Khadgar, then at Jace, and said: "These plague troubles lately have got everyone on edge. The Wildhammers live northeast of Hillsbrad. We haven't all moved back to Grim Batol yet, so we're not that far away."
 
-"Yes." Khadgar said.
+"Yes," Khadgar said.
 
-"Maybe I shouldn't be doubting you, or asking this. But if I don't get it off my chest, I won't be able to rest easy." Kurdran said.
+"Maybe I shouldn't be doubting you, or asking this. But if I don't get it off my chest, I won't be able to rest easy," Kurdran said.
 
-"Go ahead, High Thane." Jace said.
+"Go ahead, High Thane," Jace said.
 
 "Ulthalesh — or what they call the Deadwind Harvester — what's the real story?" Kurdran's gaze shifted between the warlock and the mage. "That cursed thing... I've heard some things in Dalaran lately."
 
@@ -94,10 +94,10 @@ The dwarf lifted his hand to the door handle, but the smile on his face slowly f
 
 "Just tell me plainly — is it true or not?" Kurdran stared at the mage.
 
-"No." Khadgar said without hesitation. "I give you my word, Wildhammer. Ulthalesh is still safely kept. You and your people can rest easy."
+"No," Khadgar said without hesitation. "I give you my word, Wildhammer. Ulthalesh is still safely kept. You and your people can rest easy."
 
 Kurdran let out a long breath and nodded. Then he looked at everyone else. "I'm sorry. I wish you all the best. Hope you get through this mess."
 
 After the dwarves had left the street, Khadgar stared outside and said quietly: "Let me remind you again, Sesso... no matter what happens, don't admit to anyone — and I mean anyone outside this room — that this bone-stick you're carrying is the Ulthalesh the Kirin Tor talks about. Otherwise... it's all over."
 
-"I've never forgotten, Khadgar." Jace said. "Even that Kaldorei prisoner has no idea what I'm carrying."
+"I've never forgotten, Khadgar," Jace said. "Even that Kaldorei prisoner has no idea what I'm carrying."

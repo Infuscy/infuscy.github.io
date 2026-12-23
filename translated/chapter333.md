@@ -48,7 +48,7 @@ Jace looked the goblin up and down. Indeed, no visible changes.
 
 "What about the feigned death?" Jace asked. "The most important part is that it has to produce a convincing false death…"
 
-"No problem." Mithershield said. "According to all the data, they all underwent a death that was nearly impossible to distinguish from the real thing. It fooled even my life-signs monitoring instruments! Ugh, last night was three hours of nightmare. If they'd all actually died, I'd have been ruined! And gained one more damn… no, dear creditor!"
+"No problem," Mithershield said. "According to all the data, they all underwent a death that was nearly impossible to distinguish from the real thing. It fooled even my life-signs monitoring instruments! Ugh, last night was three hours of nightmare. If they'd all actually died, I'd have been ruined! And gained one more damn… no, dear creditor!"
 
 Jace felt his heart pound twice in his chest. This trip hadn't been for nothing after all.
 

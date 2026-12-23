@@ -2,7 +2,7 @@
 
 The holy tomb of Auchindoun and its nearby crypts hadn't always been this gloomy. The spirits within hadn't always been this violent.
 
-Though Jace hadn't expected a friendly and cordial conversation — especially with two demons in tow. But he hadn't anticipated that these dead draenei would harbor such hatred and resentment, comparable to the savage emotions of the vengeful spirits around Karazhan's villages.
+Though Jace hadn't expected a friendly and cordial conversation — especially with two demons in tow, he hadn't anticipated that these dead draenei would harbor such hatred and resentment, comparable to the savage emotions of the vengeful spirits around Karazhan's villages.
 
 Auchindoun had stood for centuries. The spirits within were the best of the draenei who had died there over those centuries. But Gul'dan and Teron Gorefiend's dark magic was worse... decades of twisted torment had long since changed them from what they once were.
 
@@ -70,7 +70,7 @@ The dwarf tossed a stone into the curtain of rain. "Does it make more sense now 
 
 Caught off guard by Grede's question, the green dragon flustered. Jace said, "Sorry, Sola. For letting you down."
 
-"No. I've never been disappointed." Sola said quietly. "I just didn't think you should have to bear all this alone, Jace."
+"No. I've never been disappointed," Sola said quietly. "I just didn't think you should have to bear all this alone, Jace."
 
 "Soul link!" Sazeno suddenly shrieked. "Whatever my master suffers, this she-demon takes half. That's the wonderful magic of the eredar!"
 
@@ -118,11 +118,11 @@ Still, it did let Jace breathe a little easier. He had never personally manipula
 
 "He's the only one who can do it now," Jace said. "I'll try to infiltrate the Shadow Council, help the orcs deal with Exarch Maladaar. With us and the black dragons helping, the Shadow Council shouldn't have too much trouble defeating those fallen Auchenai priests. Then once they've built the portal and expended their strength, while they're waiting for that demon lord to arrive, I'll take the chance to kill Vorpil and fulfill the condition they want me to meet."
 
-"Don't take Prince Sabellian's advice lightly, Jace." Sola looked at him with concern. "That day in the stronghold hall..."
+"Don't be too quick to take Prince Sabellian's advice, Jace." Sola looked at him with concern. "That day in the stronghold hall..."
 
 "...He already proved that even freed from Azeroth's influence, those dark things have already become part of his nature. He won't hesitate to enslave and sacrifice others."
 
-"Don't worry, Sola." Jace said. "If he still wants to cooperate with us, it'll be on our terms."
+"Don't worry, Sola," Jace said. "If he still wants to cooperate with us, it'll be on our terms."
 
 A deep rumble came from deep in the Bone Wastes in the distance, drawing everyone's attention.
 

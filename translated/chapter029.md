@@ -6,17 +6,17 @@ Jace and Grede walked into the alchemy shop one after the other, each carrying a
 
 "You didn't, ma'am," Jace said. "But unfortunately, no Grave Moss. Just some Silverleaf and a few other herbs. Would you like to weigh them? We're selling everything in the bag."
 
-"Help me carry them over to the counter, handsome dwarf gentleman." Ruth Lumere said with a smile. Grede's eyes instantly brightened and he cheerfully snatched the bag away by himself, hauling it over.
+"Help me carry them over to the counter, handsome dwarf gentleman," Ruth Lumere said with a smile. Grede's eyes instantly brightened and he cheerfully snatched the bag away by himself, hauling it over.
 
 "However." Ruth Lumere turned back to Jace. "I smell something rather unpleasant on you. You must have searched through quite a few graveyards, didn't you? It's a real shame you didn't find any — it's been so long since my last shipment that I'm planning to raise my price. Naturally, the purchase price will go up too. If you get good news, you be sure to let me know first. Grave Moss is an important ingredient in anti-dark-magic medicines, as you know. Quite a few orc warlocks are still scattered through the forests and mountains, and any soldier who runs into them and gets injured relies on Grave Moss for treatment."
 
-"I heard some trolls actually 'cultivate' Grave Moss." Ruth Lumere said in a low voice, glancing at the dwarf. "You know it's very hard to grow using animal bodies, and the trolls wouldn't use their own people's corpses either — you know what I mean, don't you?"
+"I heard some trolls actually 'cultivate' Grave Moss," Ruth Lumere said in a low voice, glancing at the dwarf. "You know it's very hard to grow using animal bodies, and the trolls wouldn't use their own people's corpses either — you know what I mean, don't you?"
 
 "Oh, I know exactly what you mean." The dwarf nodded. "I'm from the Hinterlands."
 
-"A warrior of the Wildhammer clan." Ruth Lumere said. "Then you must feel it deeply. We might end up having to use that method too, actually. To be honest, if any politician or noble were willing to advise the king to make that decision, I'd be quite gratified. It would show that at least some people still have their wits about them. A dead man's dignity matters less than a living man's life."
+"A warrior of the Wildhammer clan," Ruth Lumere said. "Then you must feel it deeply. We might end up having to use that method too, actually. To be honest, if any politician or noble were willing to advise the king to make that decision, I'd be quite gratified. It would show that at least some people still have their wits about them. A dead man's dignity matters less than a living man's life."
 
-"You're absolutely right." Grede agreed. "If all the living are dead, who's going to respect the dead?"
+"You're absolutely right," Grede agreed. "If all the living are dead, who's going to respect the dead?"
 
 The middle-aged shopkeeper and Grede seemed to hit it off like old friends, but Jace wasn't in the mood to join their idle chat. He secretly sniffed at himself and couldn't smell a thing. Why did both Malin and Ruth say he reeked of death?
 
@@ -26,7 +26,7 @@ Grede handed the plant that looked like Earthroot to the shopkeeper. She examine
 
 "What's Liferoot?" Grede asked.
 
-"A remarkably rare medicinal herb — very hard to find within the kingdom." Ruth Lumere explained. "It's used to make anti-venom potions, and its efficacy is extremely strong, so demand is huge. Strangely enough, Booty Bay always has goblins buying this up — I can't figure out why — which drives the price up too. This one looks in pretty good shape. I'd be willing to buy it for twenty silver. How about it?"
+"A remarkably rare medicinal herb — very hard to find within the kingdom," Ruth Lumere explained. "It's used to make anti-venom potions, and its efficacy is extremely strong, so demand is huge. Strangely enough, Booty Bay always has goblins buying this up — I can't figure out why — which drives the price up too. This one looks in pretty good shape. I'd be willing to buy it for twenty silver. How about it?"
 
 "Twenty silver?" Grede's exclamation startled Jace, who'd been lost in thought.
 
@@ -34,13 +34,13 @@ Jace stared at the plant. "Liferoot's that expensive? Where does it grow in quan
 
 Ruth Lumere said, "Up north — the Alterac Mountains to the Arathi region. Khaz Modan has it too."
 
-"That really is too far." Jace said helplessly.
+"That really is too far," Jace said helplessly.
 
 "Then where did you get it?" Ruth Lumere asked at once.
 
 Naturally, he couldn't say they'd robbed it off an elf.
 
-"An herbalist's secret." Jace said mysteriously.
+"An herbalist's secret," Jace said mysteriously.
 
 Ruth Lumere asked with a smile, "You weren't camped next to some precious herb for several days, waiting to knock out some innocent herbalist who came to gather it and steal their bag, were you?!"
 
@@ -74,15 +74,15 @@ The three of them chatted a bit about herb distribution and prices. Ruth Lumere 
 
 The two of them barely kept their excited faces in check as they left the alchemy shop, then hurriedly opened the money pouch once outside.
 
-"That's a whole pouch full of silver, that is." Grede said. "Gotta thank that elf properly — without him, this bag would be half-empty."
+"That's a whole pouch full of silver, that is," Grede said. "Gotta thank that elf properly — without him, this bag would be half-empty."
 
-"Yeah, if we hadn't run into him, this whole trip would've felt like a losing proposition." Jace said.
+"Yeah, if we hadn't run into him, this whole trip would've felt like a losing proposition," Jace said.
 
 Grede said, "Don't forget your Grave Moss, Kingsblood, and Evil Claw — we kept those too. Those together should come to another ten or twenty silver or so. What are you planning to use them for?"
 
 "Keeping it a secret for now," Jace said. "I don't even know if it'll work yet. If it fails, I'll lose face big time."
 
-"Like I care that much." Grede said. "Well then, let's settle up."
+"Like I care that much," Grede said. "Well then, let's settle up."
 
 Jace counted out forty-four silver and handed it over. "Yours."
 
@@ -92,7 +92,7 @@ Jace said, "I even gave you half a silver extra. You're getting a bargain and yo
 
 Grede's brows knotted together. "What?!"
 
-"Look." Jace said. "Sixty-two silver — that's six-point-two silver per tenth. Six sevens are forty-two, two sevens are fourteen, comes to forty-three point four..."
+"Look," Jace said. "Sixty-two silver — that's six-point-two silver per tenth. Six sevens are forty-two, two sevens are fourteen, comes to forty-three point four..."
 
 Grede cut him off. "Hold on... what is all that? I need to write it down to work it out."
 

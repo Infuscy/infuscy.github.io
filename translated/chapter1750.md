@@ -2,7 +2,7 @@
 
 "Kil'jaeden couldn't use the Scepter of Sargeras to rebuild the Dark Portal and send his armies directly to Azeroth," Jace said. "But that made him even more irritable and impatient. After we returned to Azeroth, he immediately took steps to restart the invasion. The Alliance Expedition's retreat — while it cut off one of his direct invasion routes — actually pushed forward his 'backup plan.'"
 
-"What steps do you mean, Master Sesso?" A rare male night elf asked in Common.
+"What steps do you mean, Master Sesso?" a rare male night elf asked in Common.
 
 "The demons found the black dragons and planned to use them to spread the undead plague," Jace explained, meeting his gaze. "Kil'jaeden wants to poison the entire human world with necromancy, turning every living soul into the demons' undead slaves. In Northrend, they've probably already begun deploying their forces. We have plenty of evidence that the plague spreading across the north, the spider war... all of it may be linked to the demons."
 
@@ -12,7 +12,7 @@ The night elf guests began murmuring among themselves. The High Priestess's expr
 
 "You want Astranaar's help," Tyrande said.
 
-"We're seeking help from anyone who can give it, High Priestess." Vereesa said. "If the black dragons finally wake from the demons' manipulation and decide to help us fight the demon legions, we wouldn't hesitate to stand with them temporarily — just like on Draenor. Let alone you. You are the first force in this world to fight the Burning Legion, and you achieved a great victory."
+"We're seeking help from anyone who can give it, High Priestess," Vereesa said. "If the black dragons finally wake from the demons' manipulation and decide to help us fight the demon legions, we wouldn't hesitate to stand with them temporarily — just like on Draenor. Let alone you. You are the first force in this world to fight the Burning Legion, and you achieved a great victory."
 
 "And your ancestors were the ones who summoned the Burning Legion." A purple-haired Sentinel leader who seemed to hold high rank spoke up. "I mean no disrespect to you personally, Lady Vereesa Windrunner. But this sounds more like humans and many 'Quel'dorei' mages reaping what they sowed."
 

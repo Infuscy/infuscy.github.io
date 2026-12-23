@@ -116,7 +116,7 @@ And her Common had almost no accent at all. There was perhaps a touch of Lordaer
 
 "What are you?" Grede called out as well. "Why don't we need to worry about the dragonkin anymore?" Jace glanced at the two of them in embarrassment. These two definitely had no idea who this woman in front of them might be.
 
-But he couldn't just tell them directly either. Compared to someone who had mysteriously appeared and knew her true identity, this kind of wary questioning was probably completely insignificant to her—entirely understandable.
+But he couldn't just tell them directly either. Compared with a stranger who somehow knew her true identity, this kind of wary questioning was probably completely insignificant to her—entirely understandable.
 
 "I mean no harm either, ranger. No need to be so tense." The woman lowered her hood. Her head of silver hair, combined with her speaking voice, easily made one think she was advanced in years, but her face wasn't as old as her voice suggested—probably only thirty or forty, more or less.
 

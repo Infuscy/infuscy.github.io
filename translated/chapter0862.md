@@ -34,7 +34,7 @@ Many furbolgs came up close to Sola and sniffed her carefully, then bowed their 
 
 They'd probably heard that a green dragon had arrived at the Frostmaul settlement, so they hurried over to get a look. Just like the furbolgs at Timbermaw Hold, they worshipped these emerald guardians of the forest.
 
-The old furbolg scolded the young furbolgs crowding around in furbolg tongue, probably telling them not to be rude to the guests. Then, as he walked, he continued, "I hope you'll eat your fill and enjoy our food. But after you eat, you need to leave quickly. We don't know if this disease can infect outsiders, but all the animals living in the Frostwhisper Gorge are no longer pure. Some carry the plague — they haven't died, but they've become even more savage. The demons in the valley have cursed everything."
+The old furbolg scolded the young furbolgs crowding around in furbolg tongue, probably telling them not to be rude to the guests. Then, as he walked, he continued, "I hope you'll eat your fill and enjoy our food. But after you eat, you need to leave quickly. We don't know if this disease can infect outsiders, but all the animals living in the Darkwhisper Gorge are no longer pure. Some carry the plague — they haven't died, but they've become even more savage. The demons in the valley have cursed everything."
 
 Demons in the valley?
 

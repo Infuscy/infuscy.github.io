@@ -20,7 +20,7 @@ Sola shook her head from behind. "None of us have heard anything, Lady Morophil.
 
 "Have you seen my sister? I mean Alleria." Vereesa turned to ask the demon.
 
-"No, I'm sorry, Vereesa Windrunner." Morophil replied. "By the time I was summoned, there wasn't a living mortal near me. But I can at least tell you that among the fallen Quel'dorei I saw, your sister wasn't among them."
+"No, I'm sorry, Vereesa Windrunner," Morophil replied. "By the time I was summoned, there wasn't a living mortal near me. But I can at least tell you that among the fallen Quel'dorei I saw, your sister wasn't one of them."
 
 "Thank you."
 
@@ -42,7 +42,7 @@ If he didn't know what Archimonde the Defiler was, looking up at this city's sca
 
 It was deep into the night by the time they finally saw the north wall. The so-called Dragon's Lair was really just a hastily converted garden. Many wounded red drakes were resting here. Seeing Jace's party arrive, several lifted their heads to greet him in Draconic. Jace had to tell them all to rest and prepare for the coming fight.
 
-The black dragon was curled up in the middle of all those red dragons — a dark blotch amid the brilliant red. A far cry from the arrogant, all-fighting powerhouse she'd been when she first arrived at Grim Batol.
+The black dragon was curled up in the middle of all those red dragons — a dark blotch amid the brilliant red. A far cry from the arrogant, all-conquering powerhouse she'd been when she first arrived at Grim Batol.
 
 "Needleflame?"
 
@@ -50,7 +50,7 @@ Hearing the warlock's voice, the black dragon flipped open her amber lids. Spott
 
 "Damn you, Jace Sesso... We looked for you for so long, and you just show up on your own. You shouldn't be here. You should have stayed in Dalaran with Sola."
 
-"Too late, little one." Jace said. "I'm already here."
+"Too late, little one," Jace said. "I'm already here."
 
 Needleflame coughed twice, a burnt smell wafting from her mouth. She couldn't help pressing her head between Jace and Sola.
 
@@ -58,11 +58,11 @@ Needleflame coughed twice, a burnt smell wafting from her mouth. She couldn't he
 
 "I'm not that fragile." The black dragon lifted her head immediately, looking at Vereesa. "I think I've mostly recovered, ranger. That last time... I just didn't expect such a strong storm. A minor slip. Grede Thunderfist — the dwarf? Even if we started a drinking contest right now, I wouldn't lose."
 
-"We haven't found him yet, Needleflame." Vereesa said.
+"We haven't found him yet, Needleflame," Vereesa said.
 
 "I can go find him. I can fly up right now and take you, Jace Sesso. Don't look at me like I'm a terminal patient." Needleflame spread her wings and pushed herself up, drawing stares from the nearby red drakes.
 
-"I was thinking the same thing, Jace." Sola said quietly. "We might still have time to find Grede. The Burning Legion is about to attack this city. That Mountain King could be a huge help. If we're fast enough..."
+"I was thinking the same thing, Jace," Sola said quietly. "We might still have time to find Grede. The Burning Legion is about to attack this city. That Mountain King could be a huge help. If we're fast enough..."
 
 Was there really still time?
 
@@ -80,9 +80,9 @@ In this state, if they split up — if either group got surrounded by demons, or
 
 But Grede...
 
-"First, help evacuate the city's people." Jace said. "When we abandon this city and head back to Dalaran, we'll search for him then. It won't be much longer."
+"First, help evacuate the city's people," Jace said. "When we abandon this city and head back to Dalaran, we'll search for him then. It won't be much longer."
 
-"Jace is right." Vereesa said. "Alleria is already out there looking for survivors. Maybe she's already found him. And if we draw the demons' attention here, pull their main force to the walls, we'll help those trying to reach Dalaran."
+"Jace is right," Vereesa said. "Alleria is already out there looking for survivors. Maybe she's already found him. And if we draw the demons' attention here, pull their main force to the walls, we'll help those trying to reach Dalaran."
 
 "Mm." Sola agreed, glancing at Jace one more time.
 
@@ -94,11 +94,11 @@ A paladin entered the garden. Jace turned to look — it was Turalyon. "Vereesa.
 
 "Evacuate everyone in one night... how is that possible..." Sola whispered.
 
-"Do what we can." Jace said. "The fewer souls the Defiler controls, the better our odds. His main target is Dalaran. He won't waste time chasing refugees north. That gives the Alliance time to gather its forces."
+"Do what we can," Jace said. "The fewer souls the Defiler controls, the better our odds. His main target is Dalaran. He won't waste time chasing refugees north. That gives the Alliance time to gather its forces."
 
 "And the Defiler?" Vereesa asked.
 
-"The mages can't see him. They don't have the power — or the nerve — to look further." Turalyon said.
+"The mages can't see him. They don't have the power — or the nerve — to look further," Turalyon said.
 
 "One more thing, everyone." He paused. "The King has just passed. Don't spread this yet. First, ensure the evacuation proceeds in an orderly fashion."
 
@@ -116,4 +116,4 @@ The warlock slowly lifted his head, looking at the paladin not far away. Turalyo
 
 "Me too." The black dragon emphasized. "My wounds are healed, paladin."
 
-"Thank you, all of you." Turalyon said. "It's my honor to fight alongside you."
+"Thank you, all of you," Turalyon said. "It's my honor to fight alongside you."

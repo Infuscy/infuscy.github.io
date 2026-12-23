@@ -102,6 +102,6 @@ Grede and Vereesa followed suit, and soon everyone had transformed into Dark Iro
 
 "During the transformation, you can use magical items, but try not to cast any particularly powerful spells. With weaker spells, at least the transformation won't collapse immediately. If it does fail, wait for it to fully dissipate before using the gem to recast the incantation. It'll need about three to four days to recharge using the heat of this volcano."
 
-"That's more than enough, Vaelastrasz." Jace said. "Thank you very much."
+"That's more than enough, Vaelastrasz," Jace said. "Thank you very much."
 
-"Don't mention it, Jace." Vaelastrasz said. "I need to get back to Blackrock Spire quickly. I wish you all the best of luck."
+"Don't mention it, Jace," Vaelastrasz said. "I need to get back to Blackrock Spire quickly. I wish you all the best of luck."

@@ -10,7 +10,7 @@ From here they could hear the murmur of Vereesa and Mosa talking in the temple's
 
 Jace remembered that in the game, the interior of this temple had been nothing but a single bare, monotonous hall. Here, though, there were a good many side chambers, all connected by corridors.
 
-These halls and rooms were furnished no less with Highborne-style fixtures — and you could tell the materials varied, as if they'd been scavenged from elven ruins in different places and brought here. Had Vyletongue really been trying to deck this place out as his own palace, dreaming of a return to the days of the Kaldorei Empire?
+These halls and rooms were likewise furnished with Highborne-style fixtures — and you could tell the materials varied, as if they'd been scavenged from elven ruins in different places and brought here. Had Vyletongue really been trying to deck this place out as his own palace, dreaming of a return to the days of the Kaldorei Empire?
 
 "Come over here, Jace." Vereesa's voice drifted out.
 

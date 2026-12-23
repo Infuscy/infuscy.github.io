@@ -14,7 +14,7 @@ They were still deep within the forest. There was no distinguishing one place fr
 
 Logically, this should have been a highway built ten thousand years ago, before Eldre'Thalas was destroyed, leading to the regional capital. That traces of it remained after ten thousand years, and the plants hadn't yet managed to swallow these bricks entirely — it must have been the result of terrifying magical energy working hard to maintain it.
 
-After opening his eyes, Rexxar was sitting right across from him, staring unblinkingly. Misha was still sleeping soundly, her whole body rising and falling with the rhythm of her breathing, and the half-orc's body swayed along with her.
+When Jace opened his eyes, Rexxar was sitting right across from him, staring unblinkingly. Misha was still sleeping soundly, her whole body rising and falling with the rhythm of her breathing, and the half-orc's body swayed along with her.
 
 "Human, there's something I can't figure out," he began in Orcish. "If you're not Gul'dan's student, and you're not some ogre warlock's lackey, then how did you learn our language?"
 

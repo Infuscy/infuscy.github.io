@@ -12,11 +12,11 @@ Of course, for Jace, the route was indeed somewhat unfamiliar. The Dark Iron dwa
 
 "Hah." Grede laughed. "Hearing that complaint in your Dark Iron scumbag disguise is especially hilarious!"
 
-"Shh." Jace warned. "Don't let those miners ahead hear a bunch of Dark Iron dwarves speaking Common."
+"Shh," Jace warned. "Don't let those miners ahead hear a bunch of Dark Iron dwarves speaking Common."
 
 Grede proudly craned his neck and leaned toward Vereesa to say in Dwarvish: "Bet you never thought you'd have to speak Dwarvish, little elf. Hope you practiced before we came."
 
-"I don't need your reminders. I've been preparing." Vereesa answered in Dwarvish with a slight Shadowforge City accent. Grede nodded exaggeratedly, like a teacher checking homework.
+"I don't need your reminders. I've been preparing," Vereesa answered in Dwarvish with a slight Shadowforge City accent. Grede nodded exaggeratedly, like a teacher checking homework.
 
 "You're not much better, Grede." Jace turned his head. "Your Dwarvish has no Dark Iron flavor at all. Once we're inside, you should talk to strangers as little as us two, and let Sola handle it."
 

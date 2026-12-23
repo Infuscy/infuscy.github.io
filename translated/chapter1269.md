@@ -1,6 +1,6 @@
 ## Chapter 1269: The Fel Barrier
 
-Perhaps the arcane spell he'd studied most seriously and practiced the most times since coming to this world, Jace had the incantation of Mage Armor down cold, even though this spell was a bit more complicated than the Hand of Gul'dan.
+Being perhaps the arcane spell he'd studied most seriously and practiced the most times since coming to this world, Jace had the incantation of Mage Armor down cold, even though this spell was a bit more complicated than the Hand of Gul'dan.
 
 "Lokpotoria, Arkanoa…"
 
@@ -36,7 +36,7 @@ The doomguard's roar turned into a ferocious blast of fel breath. Morophil sides
 
 The doomguard sucked in a breath and instinctively blocked with his demonic wings, but was cleaved straight through the wing membrane. The Apocalypse Twinblades drove into his black shoulder guard with full force, hacking several metal plates of the armor to pieces.
 
-Forged by a red dragon, the intense explosive energy ignited by the Apocalypse was so powerful that even the fel chains binding the shoulder guard were burned through. The entire shoulder guard crashed to the ground as well.
+The intense explosive energy ignited by the red-dragon-forged Apocalypse was so powerful that even the fel chains binding the shoulder guard were burned through. The entire shoulder guard crashed to the ground as well.
 
 However, although this doomguard was shocked by the strength of the weapon in the sayaad's hands, he didn't lose his head completely.
 
@@ -94,7 +94,7 @@ Jorin Deadeye gritted his teeth. "My mana can't quite keep up."
 
 Jace said, "I know what you want to do. Quick, Sola, give it to him directly."
 
-Sola nodded, raised her staff, and with a strain of laboriously drawn natural force, wrapped Jorin in vines. A lightning-like energy shot from his hands straight into his brain. Jorin took a deep breath and opened his eyes wide, as if he'd been revitalized several times over. Even his back straightened considerably.
+Sola nodded, raised her staff, and with a strain of laboriously drawn natural force, wrapped Jorin in vines. A lightning-like energy shot from her hands straight into his brain. Jorin took a deep breath and opened his eyes wide, as if he'd been revitalized several times over. Even his back straightened considerably.
 
 This was the druid's Innervate. Although it wouldn't fill a person up with energy all at once like the Flask of Distilled Wisdom and boost their mana by a large margin, it could strengthen a person's mental intensity for a short time by vitalizing life force, giving a freakishly large boost to the rate of energy recovery.
 

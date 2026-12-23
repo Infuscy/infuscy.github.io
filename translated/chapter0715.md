@@ -78,13 +78,13 @@ Out in the corridor, Ursula was dozing in a chair. Seeing her sleeping soundly, 
 
 "You still can't relax after all this time?" Jace asked.
 
-"You kill a demon like swatting a fly, so of course you don't understand how terrified people like us are," Ursula said with a complaint. "If Basadim hadn't been watching over me, I wouldn't have been able to sleep at all!"
+"You kill a demon like swatting a fly, so of course you don't understand how terrified people like us are," Ursula complained. "If Basadim hadn't been watching over me, I wouldn't have been able to sleep at all!"
 
 Jace recalled the scene of fighting that satyr demon on the stairs — that was anything but swatting a fly. He glanced back at Morophil behind him, thinking that practicing Shadowstep should be on the agenda soon.
 
 "The Andorhal matter," Jace said. "That succubus has been taken care of, Ursula. That was the only demon I found in Andorhal. And it was an incubus, but it disguised itself as a woman to deceive the locals there."
 
-"an incubus." Ursula let out a breath. "Well, that explains it. They told me the reports mentioned both men and women, and I started thinking there were a whole bunch of succubi in Andorhal. Did you pour the purification potion on like I asked?"
+"An incubus." Ursula let out a breath. "Well, that explains it. They told me the reports mentioned both men and women, and I started thinking there were a whole bunch of succubi in Andorhal. Did you pour the purification potion on like I asked?"
 
 "I did," Jace said.
 

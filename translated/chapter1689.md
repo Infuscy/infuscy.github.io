@@ -14,7 +14,7 @@ But in the eyes of the veterans who'd come back from Draenor, it was thrilling e
 
 Now, maybe because Lothar's body had finally been found, lifting a weight that had hung over every Alliance soldier's heart since the last Battle of Blackrock Spire, the tension of all these years had finally relaxed. Weariness had somewhat dulled the joy of victory.
 
-Sola and Needleflame were wolfing down coarse bread and wolf meat smoked sausages. The two of them hadn't been able to get enough to eat these past couple of days -- they'd been fighting constantly, dealing with the plague, and they were exhausted. Their appalling table manners were almost indistinguishable from scavengers eating carrion in a swamp.
+Sola and Needleflame were wolfing down coarse bread and smoked wolf-meat sausages. The two of them hadn't been able to get enough to eat these past couple of days -- they'd been fighting constantly, dealing with the plague, and they were exhausted. Their appalling table manners were almost indistinguishable from scavengers eating carrion in a swamp.
 
 Vereesa was carefully picking at a piece of bread. Grede had been watching her for a while as he ate, and finally couldn't help asking, "What are you doing?"
 
@@ -46,9 +46,9 @@ But Needleflame, who'd been eating bread, noticed the thing and immediately tilt
 
 "Hard to say if showing this to Onyxia will make her willing to talk or fly into a rage on the spot," Jace said. "But at the very least, it proves we actually killed her brother."
 
-"Uh-huh. Killed her brother, and then she has to sit down for a nice chat." Grede muttered. "But we've already seen how special the Black Dragonflight's family values are back in Draenor. I wouldn't be surprised even if she genuinely didn't care."
+"Uh-huh. Killed her brother, and then she has to sit down for a nice chat," Grede muttered. "But we've already seen how special the Black Dragonflight's family values are back in Draenor. I wouldn't be surprised even if she genuinely didn't care."
 
-"Speaking for myself, at least I'd feel more at ease." Vereesa said quietly. "If Sylvanas ever turned into an undead and kept trying to turn me into one too, all while telling me how great being dead would be... just thinking about it gives me chills."
+"Speaking for myself, at least I'd feel more at ease," Vereesa said quietly. "If Sylvanas ever turned into an undead and kept trying to turn me into one too, all while telling me how great being dead would be... just thinking about it gives me chills."
 
 The others just raised their eyebrows or sighed. Jace stared at Vereesa for a moment. He didn't say anything, but his heart was pounding furiously. He really didn't like this strange coincidence.
 
@@ -58,31 +58,31 @@ The others just raised their eyebrows or sighed. Jace stared at Vereesa for a mo
 
 Grede gave an embarrassed, sheepish laugh. Vereesa smiled too, seeming to breathe a sigh of relief. She exchanged a glance with Sola beside her, and Sola looked at Jace, as if also a little reassured.
 
-"The Prince of Air's head carries too much magical influence, so unfortunately, we can't travel by ship this time." Jace looked at Needleflame and Sola. "But we can take a ship on the way back. Let you two experience the mode of transportation us pitiful mortals use."
+"The Prince of Air's head carries too much magical influence, so unfortunately, we can't travel by ship this time." Jace looked at Needleflame and Sola. "But we can take a ship on the way back. Let you two experience the mode of transportation we pitiful mortals use."
 
 Sola chuckled. "I'm actually looking forward to it."
 
-"Just so you know, I'm not carrying anyone's luggage. Doesn't matter where we're going." Needleflame muttered.
+"Just so you know, I'm not carrying anyone's luggage. Doesn't matter where we're going," Needleflame muttered.
 
 "Don't worry, we won't make you carry luggage. You can carry whatever you want, little one!" Grede said.
 
 "I'm not carrying anything!" Needleflame immediately shoved a sausage into her mouth. Everyone at the table couldn't help but chuckle quietly.
 
-"I'm thinking we head to the southernmost desert in Kalimdor first." Jace continued. "We can rest at Gadgetzan, resupply a bit, then go to the place Prince Thunderaan mentioned. Then head north to the tauren's plains to find Mosa Woodmane. Finally, head to the swamps to find those black dragons. If Mosa's in Ashenvale with the Kaldorei, we'll go find Onyxia first."
+"I'm thinking we head to the southernmost desert in Kalimdor first," Jace continued. "We can rest at Gadgetzan, resupply a bit, then go to the place Prince Thunderaan mentioned. Then head north to the tauren's plains to find Mosa Woodmane. Finally, head to the swamps to find those black dragons. If Mosa's in Ashenvale with the Kaldorei, we'll go find Onyxia first."
 
-"Sounds good. South to north." Sola said. "Just hope the wind elemental's temple isn't too hard to find."
+"Sounds good. South to north," Sola said. "Just hope the wind elemental's temple isn't too hard to find."
 
-"He can talk, can't he? We'll just let him guide us." Vereesa said.
+"He can talk, can't he? We'll just let him guide us," Vereesa said.
 
-"On the way, I want to stop by Mulgore." Grede said. "I hear that's where the tauren lived for generations, before the damn centaur took it from them. I've gotta see what our new home looks like, right? What do you all think?"
+"On the way, I want to stop by Mulgore," Grede said. "I hear that's where the tauren lived for generations, before the damn centaur took it from them. I've gotta see what our new home looks like, right? What do you all think?"
 
-"Looking at the map, it's not too far off our route. As long as Sola's willing, we can do it." Jace said.
+"Looking at the map, it's not too far off our route. As long as Sola's willing, we can do it," Jace said.
 
 Sola nodded. Needleflame looked up again. "You've met Princess Onyxia, Jace. What... what kind of black dragon is she? You all seem really afraid of her."
 
-"She is terrifying." Jace said. "But I don't think she'll necessarily have any ill intent toward you. Even Nefarian didn't try to hurt you."
+"She is terrifying," Jace said. "But I don't think she'll necessarily have any ill intent toward you. Even Nefarian didn't try to hurt you."
 
-"I remember how he looked when he saw you at the end, Needleflame." Vereesa added. "Maybe your kind... even Nefarian... aren't as completely insane as we thought."
+"I remember how he looked when he saw you at the end, Needleflame," Vereesa added. "Maybe your kind... even Nefarian... aren't as completely insane as we thought."
 
 Needleflame didn't say anything, just pondered for a while. But nobody could give her a definite answer now anyway.
 
@@ -102,7 +102,7 @@ Vereesa curled one corner of her mouth, wrapped her arms around Jace's neck, and
 
 "So you controlled him?" Vereesa wagged her finger back and forth. "Or did he control you?"
 
-"Both, I guess." Jace said. "We both controlled each other, but each retained a sliver of consciousness... Anyway, it's complicated. It didn't even last a few seconds, but it was long enough for him to control my hand and stab me with a sword."
+"Both, I guess," Jace said. "We both controlled each other, but each retained a sliver of consciousness... Anyway, it's complicated. It didn't even last a few seconds, but it was long enough for him to control my hand and stab me with a sword."
 
 "Does it hurt?" Vereesa asked.
 
@@ -110,9 +110,9 @@ Vereesa curled one corner of her mouth, wrapped her arms around Jace's neck, and
 
 "You..." Vereesa sighed. "I still don't get it. You already knew black dragon mind control magic?"
 
-"I didn't." Jace said. "But that's the power of Dark Simulacrum. It wasn't me mimicking the spell -- the shadow itself did the mimicking. I still have no idea how to control someone's mind like a black dragon."
+"I didn't," Jace said. "But that's the power of Dark Simulacrum. It wasn't me mimicking the spell -- the shadow itself did the mimicking. I still have no idea how to control someone's mind like a black dragon."
 
-"Incredible." The ranger said softly.
+"Incredible," the ranger said softly.
 
 "I think so too." Jace glanced at his wound. "Do you find it horrifying?"
 

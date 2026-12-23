@@ -1,6 +1,6 @@
 ## Chapter 1245: Where the Light Dwells
 
-In the four or five years since crossing the Dark Portal to Draenor, the expeditionary force had in its early days taken Hellfire Citadel at top speed, then raced against time to seize Auchindoun through the combined assault of demons, orcs, and black dragons, pushing into Shadowmoon Valley. Along the way they'd established Honor Hold near the Dark Portal in the northeast, Allerian Stronghold in Terokkar Forest in the middle, and the Wildhammer Stronghold across the southeastern part of the continent.
+In the four or five years since crossing the Dark Portal to Draenor, the expeditionary force had in its early days taken Hellfire Citadel at top speed, then raced against time to seize Auchindoun in the face of a combined assault by demons, orcs, and black dragons, and pushed into Shadowmoon Valley. Along the way they'd established Honor Hold near the Dark Portal in the northeast, Allerian Stronghold in Terokkar Forest in the middle, and the Wildhammer Stronghold across the southeastern part of the continent.
 
 But before they'd managed to consolidate their gains, the great cataclysm of Draenor began — something none of them had foreseen. Then came what everyone knew: the closing of the Dark Portal, the destruction, the shattering, the survival.
 
@@ -40,7 +40,7 @@ Before he'd finished speaking, a rapidly approaching orc encampment nearby erupt
 
 "Broken," Vereesa said, bow raised.
 
-"We can't just fly into Shattrath like this," Jace said. "The expeditionary force's soldiers can barely tell a green dragon from a black one. They'd have even less chance of telling you apart."
+"We can't just fly into Shattrath like this," Jace said. "The expeditionary force's soldiers can barely tell a green dragon from a black one. The people in Shattrath would have even less chance of telling you apart."
 
 "So you're going in for a look?" Grede asked.
 

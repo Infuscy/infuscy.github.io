@@ -22,7 +22,7 @@ The quiet tavern had only one bartender on duty — a black man with a mustache 
 
 Even with just the one guy, he didn't seem particularly busy.
 
-In the corner, a few male customers who weren't interacting with each other were drinking alone. Most of them were simply dressed, sturdy build — looked like manual laborers not much different from him.
+In the corner, a few male customers who weren't interacting with each other were drinking alone. Most of them were simply dressed and sturdily built — looked like manual laborers not much different from him.
 
 For a business operating in the Mage Quarter, not a single customer was a mage or an apprentice. This place had probably been set up from the start for the workers who helped rebuild the Mage Quarter.
 
@@ -50,7 +50,7 @@ Turned out, it actually worked.
 
 The black man suddenly called out: "Who sent you?"
 
-"Well... a lot of people say that." Jace kept walking toward the exit, but the man relaxed his tone and asked: "You need money, lad?"
+"Oh... word gets around." Jace kept walking toward the exit, but the man relaxed his tone and asked: "You need money, lad?"
 
 "I do need money, yeah."
 

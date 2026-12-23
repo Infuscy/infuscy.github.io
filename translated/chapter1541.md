@@ -18,13 +18,13 @@ If they acted too early, Gerstahn might sense something wrong and rush back imme
 
 Jace glanced toward the Grim Guzzler and the Hall of Magic. He didn't see anyone rushing this way. At this point, no news was the best news.
 
-"Look, Jace. They're leaving." Vereesa said.
+"Look, Jace. They're leaving," Vereesa said.
 
-Needleflame and Jace both moved to the railing beside the ranger and looked toward the small temple. Sure enough, Thaurissan's guards were orderly withdrawing from the platform, heading toward the Hall of Magic. The last guard captain had a brief exchange with one of the fire elemental guards before leaving to catch up with his comrades. Before long, only two fire elemental guards remained at the door.
+Needleflame and Jace both moved to the railing beside the ranger and looked toward the small temple. Sure enough, Thaurissan's guards were withdrawing from the platform in good order, heading toward the Hall of Magic. The last guard captain had a brief exchange with one of the fire elemental guards before leaving to catch up with his comrades. Before long, only two fire elemental guards remained at the door.
 
-"I can't hear what they're saying, Jace. But I don't think... they'll be gone long." Vereesa said. "Should we go now?"
+"I can't hear what they're saying, Jace. But I don't think... they'll be gone long," Vereesa said. "Should we go now?"
 
-"Let's move." Jace replied.
+"Let's move," Jace replied.
 
 The three of them descended the stairs as fast as they could, watching Thaurissan's guards disappear into the magic district as they approached the staircase. They climbed from another direction to the edge of the platform and looked toward the temple entrance. The two flame guards were still standing motionless in front of the door.
 
@@ -50,9 +50,9 @@ But that edge wasn't far away. The temple was very small. They had to seize this
 
 "Three stone breaks, two together, then one." Needleflame looked at the remaining stones in Vereesa's hand. "I remember."
 
-"If you find the gem, don't touch it. Bring it out to me." Jace said.
+"If you find the gem, don't touch it. Bring it out to me," Jace said.
 
-"You've said that many times, Jace Sesso." Needleflame said. "I could forget who my mother is before I forget that."
+"You've said that many times, Jace Sesso," Needleflame said. "I could forget who my mother is before I forget that."
 
 "One more thing." Jace took off the Chain of Will and put it around her neck. "Wear this."
 
@@ -60,7 +60,7 @@ Needleflame touched the cold iron chain, nodded, then vaulted onto the platform.
 
 "Who is her mother?" Vereesa asked.
 
-"Technically speaking, the Red Dragonqueen." Jace said. "She's one of the eggs the Dragonmaw helped Deathwing smuggle out of Grim Batol."
+"Technically speaking, the Red Dragonqueen," Jace said. "She's one of the eggs the Dragonmaw helped Deathwing smuggle out of Grim Batol."
 
 Watching Needleflame's disappearing back, he felt like he and Vereesa were a pair of parents sending their kid to school for the first time.
 

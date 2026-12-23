@@ -44,7 +44,7 @@ The green gryphon could only lower his head and touch down lightly on the ground
 
 Here on his side, Gorjet looked like he wanted to frighten off anyone who came near. Jace kept patting his neck, calling for him to calm down, and it took a good long while before the gryphon abandoned the idea of pecking the nearest gryphon keeper's head off and the battle frenzy fired up inside him was finally quelled.
 
-After finally managing to settle him down, Amy had already walked up.
+By the time Jace finally managed to settle him down, Amy had already walked up.
 
 The female mage smiled at Gorjet, who was still steaming from his sharp beak. "I have to admit, you won, Jace."
 

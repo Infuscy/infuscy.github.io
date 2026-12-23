@@ -18,7 +18,7 @@ This emblem wasn't the same one as before — it had clearly been meticulously r
 
 After the large door opened, the brown-haired dwarf inside glanced out, then slowly raised his head and stared at Jace for a while. Jace could clearly sense his emotions shifting from surprise to astonishment, tinged with a trace of something not quite pleased.
 
-"Jace Sesso! Welcome, welcome!" The dwarf said with a smile. "Come in!"
+"Jace Sesso! Welcome, welcome!" the dwarf said with a smile. "Come in!"
 
 Although he appeared extremely enthusiastic on the surface, there wasn't much joy in his heart. These Bronzebeard hunters seemed completely incapable of concealing their emotions, so every subtle change was perceived clearly by the warlock before him. Jace was already getting a bit of a bad feeling.
 
@@ -64,7 +64,7 @@ Unfortunately, although he wore several mage rings on his person, he wasn't a ma
 
 He raised his eyes, and the braziers throughout the room suddenly shifted to a violet-red. The cozy stone hall was instantly dyed as if by blood.
 
-The dwarves were startled by the sudden change. Before they could react, the three dwarves beside them suddenly burst into hysterical wailing, shouting and rushing out the door to bolt into the street. One of them even left a trail of wet spots from his seat to the door.
+The dwarves were startled by the sudden change. Before they could react, the three dwarves beside him suddenly burst into hysterical wailing, shouting and rushing out the door to bolt into the street. One of them even left a trail of wet spots from his seat to the door.
 
 The entire room was filled with an unsettling shadow stench. Hajik was so frightened he didn't dare breathe, rooted to the spot. Jace stood up and rummaged through the pile of gold coins on the rack beside him — there were only nine. He looked around, then his gaze landed on a pair of crocolisk-skin boots under the rack that were clearly not dwarven-sized.
 

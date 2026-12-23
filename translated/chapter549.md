@@ -48,7 +48,7 @@ Vereesa looked at the crystal clusters and said, "Everything about this place ra
 
 "Let's hope so," Vereesa said. "But these demons have been here for a long time. They must have their own way of surviving — otherwise the centaur here wouldn't be at a loss for what to do with them."
 
-"I'm guessing the centaur don't dare enter Maraudon not because they lack the strength to get in, but because they don't dare," Jace said. "Remember the legend of Maraudon — the story of the centaur ancestors of Mashan'she."
+"I'm guessing the centaur stay out of Maraudon not because they lack the strength to get in, but because they don't dare," Jace said. "Remember the legend of Maraudon — the story of the centaur ancestors of Mashan'she."
 
 "The earth elemental princess drove the centaur out of this place, right?" Grede sighed. "And these idiots actually abide by this so-called ancient pact — even though their souls being threatened by those demons is a real, ongoing problem!"
 

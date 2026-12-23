@@ -38,7 +38,7 @@ The flames hissed and howled, bright enough to hurt his eyes — but as he stare
 
 He gripped the sword with both hands and charged at the two gnolls in front of him, swinging hard. The one in the back was so startled by the blazing inferno that it stumbled and fell right off the wall.
 
-When a gnoll tried to circle behind him, Jace spun and swept the blade at them. The gnolls who'd just climbed up immediately shrank back several paces until their backs hit the wall.
+When a gnoll tried to circle behind him, Jace spun and swept the blade at it. The gnolls who'd just climbed up immediately shrank back several paces until their backs hit the wall.
 
 They seemed terrified of that roaring fire, unwilling to come anywhere near it. Even the ones still approaching hesitated now.
 
@@ -100,9 +100,9 @@ Suddenly a searing pain flared in his right hand — enough to make him drop his
 
 Jace watched the skin on his hand slowly discolor under the shadow's corrosion. He fumbled at his clothes, looking for something to wrap it with — then realized that bandaging a shadow burn wouldn't do any good anyway.
 
-"Master, take this — drink!" The imp held up a bottle of Shadow Protection Potion. "It's the last one, master!"
+"Master, take this — drink!" The imp held up a bottle of Shadow Protection Potion. "Quick, master!"
 
-Jace snatched the bottle and downed it in one gulp, leaning against the wall. The acrid burn in his throat snapped him awake more times than he could count.
+Jace snatched the bottle and downed it in one gulp, leaning against the wall. The acrid burn in his throat jolted him wide awake.
 
 The searing pain of the shadow corrosion on his hand eased considerably, and the fel fire burning in his chest slowly guttered out.
 

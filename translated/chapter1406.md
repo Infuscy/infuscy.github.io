@@ -84,11 +84,11 @@ Sylvanas looked like she wanted to come over and say something. Alleria stopped 
 
 "Jace." She came close, glancing meaningfully at Khadgar behind him. "I don't have anything sentimental to say to you. But don't worry too much about the trouble all this might cause. Alleria and I will do everything we can to help you and Vereesa. The Silvermoon Council, the Kirin Tor... none of them will get to use this opportunity to smear what you've done."
 
-"Thank you, Sylvanas. Alleria." Jace said.
+"Thank you, Sylvanas. Alleria," Jace said.
 
-"Don't thank us, Jace." Alleria said. "We all know what an incredible task you accomplished at the Throne of Kil'jaeden. Compared to that, this is nothing."
+"Don't thank us, Jace," Alleria said. "We all know what an incredible task you accomplished at the Throne of Kil'jaeden. Compared to that, this is nothing."
 
-"That's right. And if you ask me, you don't need to worry about anything." Sylvanas said quietly. "Especially since you've got that human on your side."
+"That's right. And if you ask me, you don't need to worry about anything," Sylvanas said quietly. "Especially since you've got that human on your side."
 
 "That human?" Alleria shot her sister an annoyed look. Sylvanas just stared back defiantly, as if daring her to say something. In the end, the Ranger-Captain and eldest sister could only sigh and let it go.
 
@@ -106,7 +106,7 @@ At this, both Windrunner sisters and Turalyon turned curious looks toward Jace.
 
 "Is Ursula here?" Jace asked.
 
-"Lady Ursula Deline." Turalyon confirmed. "She and the other warlocks are inside the Telogrus Rift. A mage just went in to inform them of your return... did her summoning magic work?"
+"Lady Ursula Deline," Turalyon confirmed. "She and the other warlocks are inside the Telogrus Rift. A mage just went in to inform them of your return... did her summoning magic work?"
 
 "Yes," Jace said. "There may have been some issues with the magic that kept me from appearing in the circle, but I'm certain it was her summoning magic that let me escape that place."
 

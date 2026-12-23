@@ -58,7 +58,7 @@ The Soul Link between them allowed Jace to read Morophil's expression more keenl
 
 With that, he turned and walked toward the wooden gate down the slope.
 
-"Perhaps you've forgotten one thing—there's a reason Grim Batol has held out this long, Master Yurk." Nekros called after him.
+"Perhaps you've forgotten one thing—there's a reason Grim Batol has held out this long, Master Yurk," Nekros called after him.
 
 Jace turned back. The Dragonmaw warlord was staring him down.
 

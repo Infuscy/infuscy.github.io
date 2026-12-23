@@ -98,7 +98,7 @@ He stopped. "You're not afraid?"
 
 "What's there to be afraid of?" the succubus said. "The mortal world is a tedious, sticky quagmire, warlock. If you send me away from here, I ought to thank you. Just another promise-breaking coward, that's all. Eredar, Mo'arg, Nathrezim… I've traversed the Twisting Nether on all sorts of promises, and you're just one more oathbreaker among the countless. Go on, darling — take me to the next stop. Let me continue my endless journey."
 
-The succubus smiled. Jace noticed that her somewhat grotesque demon features had actually started to look almost agreeable. The pale-red skin, once he'd grown accustomed to it, even carried a hint of the allure of a blood elf from the game.
+The succubus smiled. Jace noticed that her somewhat grotesque demon features had actually started to look almost agreeable. The deathly pale skin, once he'd grown accustomed to it, even carried a hint of the allure of a blood elf from the game.
 
 "What did I promise?" Jace couldn't help but ask.
 

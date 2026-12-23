@@ -4,7 +4,7 @@ An adult Netherwing dragon?
 
 It had only been three years since Draenor's collapse. Netherwing eggs were twisted by void energy from the Scepter of Sargeras. In just three years, the Dragonmaw had managed to raise an adult dragon?
 
-Even with Sabellian's care, that was absurd — even Needleflame's growth rate had surprised Sola. And later, when the black dragons created twilight dragons to quickly build combat strength, even that was fast!
+Even with Sabellian's care, that was absurd — even Needleflame's growth rate had surprised Sola. And later, when the black dragons created twilight dragons to quickly build combat strength, even those didn't grow this fast!
 
 But since this adult Netherwing existed, the Netherwing dragonkin that had been blocking them outside made sense. Without an adult dragon's blood, the orcs couldn't have been promoted into such mutated monsters.
 

@@ -14,7 +14,7 @@ He pushed his glasses up. "I was starting to think you weren't planning to come 
 
 Malin looked the student up and down. "Didn't you say you weren't going to live in the apartment? Amy specifically asked you about it back then."
 
-"I do! Back then I was still just an assistant — I barely counted as a mage at all."
+"I did! But back then I was still just an assistant — I barely counted as a mage at all."
 
 "Had a change of heart? Good thing I haven't canceled it yet this year. Want to take a look?"
 
@@ -94,7 +94,7 @@ In the dim fourth-floor corridor reeking of a stale floral scent, Jace counted h
 
 Though this place was even more cramped than his rented room, at least it genuinely looked like a simple study rather than a hole with no toilet. It even had a battered bookcase — though it looked like it might be older than the building itself.
 
-Jace carefully sized up the lodgings. He felt that even with the imp, keeping him in the bag he could keep him locked up here permanently, same as in Dalaran.
+Jace carefully sized up the lodgings. He felt that even the imp, as long as it stayed in the bag, could be locked up here permanently, same as in Dalaran.
 
 But since he was going to learn Demonic, he couldn't take that risk — a demon standing outside copying things all day would eventually get noticed by the mages of all different skill levels in this apartment building.
 
@@ -110,7 +110,7 @@ Jace squinted over at it — the metal plate really did have a not-too-visible "
 
 "That won't be necessary — at least you'll have a place to lie down," Jace said. "Oh, right — so if anyone asks, I'll just use that fake name, Aselwen?"
 
-Vereesa set her pack on the desk and thought for a moment. "Of course — especially don't tell any other Quel'dorei. Just call Aselwen… ah…"
+Vereesa set her pack on the desk and thought for a moment. "Of course — especially don't tell any other Quel'dorei. Just call me Aselwen… ah…"
 
 "Sunfury? Sunblade?" Jace prompted.
 
@@ -120,7 +120,7 @@ Vereesa's face went white. She waved her hands frantically. "No — absolutely n
 
 "Fine, I'm not too familiar with… so be it." Jace pushed in a desk drawer that hadn't been slid shut. "I wish you and your investigation every success, Lady Aselwen Goldthorn. I'll be off."
 
-"And I wish your studies every success, Jace. Thank you truly." Vereesa said.
+"And I wish your studies every success, Jace. Thank you truly," Vereesa said.
 
 Jace nodded, pulled the door shut, and stared back at his own name on the door. What even was this… helping Sylvanas's own flesh-and-blood sister find a place to stay in Stormwind?
 

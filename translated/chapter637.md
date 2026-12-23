@@ -74,7 +74,7 @@ No amount of caution was too much.
 
 After slowly calming down, the next key question was how to shatter the Demon Soul — to return the Aspects' power that Deathwing had tricked out of them with such effort ten thousand years ago back to the Aspects themselves, and gain the means to defeat Deathwing.
 
-Without the Aspects' power, all the other Aspects combined were no match for Deathwing — even wounded as he was on Draenor and not at his peak, the Aspects were far weaker by comparison.
+Without their Aspect powers, all the other Aspects combined were no match for Deathwing — even wounded as he was on Draenor and not at his peak, the Aspects were far weaker by comparison.
 
 Rhonin had used one of Deathwing's scales to cut open the Demon Soul — a scale that Deathwing had originally given Rhonin to keep him under his control throughout the whole affair.
 

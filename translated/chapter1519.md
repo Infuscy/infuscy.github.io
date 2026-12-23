@@ -36,9 +36,9 @@ He handed his circlet and blue cloak to a nearby attendant, pushed open the side
 
 "Everything went smoothly." Jace nodded. "The warhammer is forged. Ironforge will send Lord Muradin Bronzebeard to Blackrock Mountain. High Thane Kurdran of Aerie Peak and his gryphon riders will also be going."
 
-"Kurdran Wildhammer... and the other Sons of Lothar." Varian said quietly. "I hope this battle, nearly ten years overdue, can honor the spirit of Marshal Lothar."
+"Kurdran Wildhammer... and the other Sons of Lothar," Varian said quietly. "I hope this battle, nearly ten years overdue, can honor the spirit of Marshal Lothar."
 
-"Next, we need to take this warhammer into Shadowforge City and find Lokhtos Darkbargainer, the leader of the Thorium Brotherhood." Jace said. "Hopefully he can help us find a way to show this hammer to the Dark Iron dwarves."
+"Next, we need to take this warhammer into Shadowforge City and find Lokhtos Darkbargainer, the leader of the Thorium Brotherhood," Jace said. "Hopefully he can help us find a way to show this hammer to the Dark Iron dwarves."
 
 Varian gestured to a nearby chair. "Earlier, Wildhammer gryphon riders rescued an SI:7 agent from the Dark Iron Excavation Site. He'd been working as a slave miner gathering intelligence there. But because the Bronzebeard spy handling contact was discovered and executed by the Dark Irons, he was trapped inside."
 
@@ -46,7 +46,7 @@ Varian gestured to a nearby chair. "Earlier, Wildhammer gryphon riders rescued a
 
 "I'll discuss it with Mathias." Jace sat down. "Before we set out, do you want to see the warhammer?"
 
-"I know almost nothing about smithing or dwarf history, Jace. Showing it to me would be pointless." Varian said. "You've just come back from veteran smiths of the Dark Irons, historians of Ironforge, and elderly leaders of Aerie Peak. Their authority is immeasurably greater than mine. The important thing is, SI:7 has revealed that there are spies bought by the Anvilrage Legion within these very walls. Many people in Shadowforge City already know the Alliance is planning another attack on Blackrock Mountain. So before you show this hammer to the Dark Irons, it's best not to let it appear in Stormwind."
+"I know almost nothing about smithing or dwarf history, Jace. Showing it to me would be pointless," Varian said. "You've just come back from veteran smiths of the Dark Irons, historians of Ironforge, and elderly leaders of Aerie Peak. Their authority is immeasurably greater than mine. The important thing is, SI:7 has revealed that there are spies bought by the Anvilrage Legion within these very walls. Many people in Shadowforge City already know the Alliance is planning another attack on Blackrock Mountain. So before you show this hammer to the Dark Irons, it's best not to let it appear in Stormwind."
 
 "I understand." Jace coughed lightly behind his hand. "Last time, in the valley of southern Elwynn..."
 
@@ -60,11 +60,11 @@ Varian was getting a bit worked up. He took a deep breath to steady himself. "Th
 
 "That's all you have to say?" The king looked up. "I thought you'd throw every terrifying account of black dragons and orc warlocks in the entire Wizard's Sanctum library in my face, like Mathias Shaw did. Honestly, that day I almost thought he was my magical advisor instead."
 
-"I only know that if you don't do this yourself -- if you don't personally avenge Marshal Anduin Lothar -- you'll spend the rest of your life regretting it." Jace said.
+"I only know that if you don't do this yourself -- if you don't personally avenge Marshal Anduin Lothar -- you'll spend the rest of your life regretting it," Jace said.
 
 "Well said." The king nodded.
 
-"Besides." Jace said. "I've always thought of you as more of a warrior than a king, Varian. I might be able to convince a king to stay in his palace, but I can't stop a warrior from going to the front."
+"Besides," Jace said. "I've always thought of you as more of a warrior than a king, Varian. I might be able to convince a king to stay in his palace, but I can't stop a warrior from going to the front."
 
 Varian laughed a few times and stood up. "If you'd said that in the throne room, I'd have had to give you a piece of my mind."
 

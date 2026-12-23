@@ -40,7 +40,7 @@ He glanced at Jace and added, "I mean the real demon worshipper."
 
 "What a damn name." The dwarf spat. "I haven't even got 'Nathrezim' straight yet."
 
-"One more thing." Vereesa said. "If we're going to Mount Hyjal from here, with sentinels guarding the whole way, how is Jace supposed to contact Archmage Khadgar? He won't have a chance to perform a demonic ritual."
+"One more thing," Vereesa said. "If we're going to Mount Hyjal from here, with sentinels guarding the whole way, how is Jace supposed to contact Archmage Khadgar? He won't have a chance to perform a demonic ritual."
 
 "Don't try to perform any demonic rituals near Mount Hyjal, Jace..." Mosa shook her heavy head. "Not only would it anger the sentinels and even the Wardens, but the demonic energy of the ritual circle would also be severely weakened by the sacred mountain. It wouldn't work as well as your last attempt."
 
@@ -48,7 +48,7 @@ He glanced at Jace and added, "I mean the real demon worshipper."
 
 "So the only reason you haven't heard from that little imp yet is that Khadgar hasn't gone to your Twisting Nether fragment?" Grede asked.
 
-"Don't rush, Jace. It's only been a few days." Vereesa said. "Unless it's urgent, Khadgar won't risk using teleportation to get to the Tower of Ilgalar and draw the Kirin Tor's attention. Even hurrying by gryphon would take several days, let alone the time for the message to reach him."
+"Don't rush, Jace. It's only been a few days," Vereesa said. "Unless it's urgent, Khadgar won't risk using teleportation to get to the Tower of Ilgalar and draw the Kirin Tor's attention. Even hurrying by gryphon would take several days, let alone the time for the message to reach him."
 
 "True." Grede nodded. "Doesn't mean the demons have already taken him out."
 
@@ -56,7 +56,7 @@ Everyone stared at the dwarf. He gave a dry laugh. "What're you looking at me fo
 
 "I brought it up with Priestess Tyrande," Sola said. "But she didn't want me to do it for them."
 
-"Because you're a child of Ysera." Vereesa said. "How could these Kaldorei ask you to enter and exit the Emerald Dream just to deliver a message?"
+"Because you're a child of Ysera," Vereesa said. "How could these Kaldorei ask you to enter and exit the Emerald Dream just to deliver a message?"
 
 "Why couldn't they..." Sola asked.
 

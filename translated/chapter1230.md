@@ -50,7 +50,7 @@ Alleria smiled — a smile full of complicated emotions that even Jace found har
 
 "In the last moment before the Dark Portal was closed... we managed to send back several portal coordinates for Draenor, along with several artifacts that must never fall into the hands of the Burning Legion." Alleria said, "From the moment I heard you had to find the portal coordinate from the Broken... I knew the Kirin Tor definitely wasn't planning to come looking for us."
 
-"I'm sorry, sister." Vereesa said softly.
+"I'm sorry, sister," Vereesa said softly.
 
 "I understand their decision." Alleria nodded. "Every portal opened means the destructive energy of Draenor could reach the other side. The Kirin Tor knows nothing about the situation here — they certainly wouldn't dare risk opening another Dark Portal. Still, how did you decide to find a way to come here?"
 
@@ -60,7 +60,7 @@ Alleria looked at Jace again. "You weren't simply tricked here by her, were you?
 
 "How is it tricking?" Vereesa said, displeased.
 
-"No." Jace raised an eyebrow at Vereesa, signaling for him to do the talking, and explained, "The eredar I summoned once served the Burning Legion. From him I learned that Magtheridon had brought the Legion's demons to invade here again after the great explosion of Draenor, aiming to wipe out all draenei and Alliance forces here and take control of the Horde once more..."
+"No." Jace raised an eyebrow at Vereesa, signaling her to let him do the talking, and explained, "The eredar I summoned once served the Burning Legion. From him I learned that Magtheridon had brought the Legion's demons to invade here again after the great explosion of Draenor, aiming to wipe out all draenei and Alliance forces here and take control of the Horde once more..."
 
 "On Azeroth, everyone thought Draenor had met its doom, including many orcs. But if the Burning Legion needed to send a great army here, I figured the expeditionary force must still have the ability to resist — meaning this world truly wasn't completely destroyed yet."
 
@@ -100,7 +100,7 @@ Alleria looked at Jace with considerable surprise. "Now that you mention it, I r
 
 "Yes," Jace said.
 
-"Then at least we don't have to worry about anything else." The ranger captain said softly.
+"Then at least we don't have to worry about anything else," the ranger captain said softly.
 
 "Hey, Jace! Little elf!" Grede appeared on the slope ahead. He stood on high ground and looked this way. "Let me see what kind of good food you can scrounge up without me!"
 

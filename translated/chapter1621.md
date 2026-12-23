@@ -18,7 +18,7 @@ Ursula seemed to relax a little at that. She glanced at Jace's staff, then quick
 
 "I'll need to call Erlan Drudgemoor to dispose of these bodies. I don't expect to get much money for them this time. I just hope Maginor Dumas and Mathias Shaw's people don't find out too soon and give us trouble."
 
-"Nobody usually comes to Crystal Lake, Ursula. I'll explain it to them." Jace said. "Right now, the important thing is — I don't think my staff was the main reason that doomguard was summoned. Ursula, we only provided the mana. You were the one directing the ritual. You know that. The key is, what emotion were you channeling at that moment?"
+"Nobody usually comes to Crystal Lake, Ursula. I'll explain it to them," Jace said. "Right now, the important thing is — I don't think my staff was the main reason that doomguard was summoned. Ursula, we only provided the mana. You were the one directing the ritual. You know that. The key is, what emotion were you channeling at that moment?"
 
 "This was my first time trying such a terrifying spell. I was nervous just maintaining the required emotions during the incantation. Paying attention to anything else was beyond my ability." Ursula's voice strained to stay calm. "Can't you sense it, Jace? I know you're a powerful shadow manipulator. A warlock at your level can detect the slightest hesitation in someone's tone, the smallest concealment in their heart through shadow perception."
 
@@ -98,4 +98,4 @@ The demon skull stared at Jace, its lips moving once before going still — not 
 
 "He... he hadn't even landed and you killed him, Jace?" Ursula stared wide-eyed.
 
-"No point giving him a chance to fight back. He was going to come after us anyway." Jace said. "The question now is how to make the demons this spell summons obey my commands completely. Just like Gul'dan could."
+"No point giving him a chance to fight back. He was going to come after us anyway," Jace said. "The question now is how to make the demons this spell summons obey my commands completely. Just like Gul'dan could."

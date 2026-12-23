@@ -38,7 +38,7 @@ Grede drooped his head. "Guess that's the only way to comfort myself. What was i
 
 Heading south from the Valley of Spears, across a plain littered with enormous beast bones, Jace gazed at a serpentine skeleton stretching tens or even hundreds of yards along a distant hillside, and a skull several times larger than a kodo's. He thought for a long time and still couldn't figure out what these creatures had been.
 
-Before the Kaldorei appeared before the Well of Eternity, before the troll empires ruled ancient Kalimdor, Azeroth had gone through a long and savage age.
+Before the Kaldorei appeared beside the Well of Eternity, before the troll empires ruled ancient Kalimdor, Azeroth had gone through a long and savage age.
 
 Wild gods, lost Titan servants, and elementals that had survived the fall of the Black Empire walked the surface of the world, fighting and competing for growth, gradually forging the prototype of the modern world.
 

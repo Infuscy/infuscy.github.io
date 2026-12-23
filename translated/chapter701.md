@@ -46,7 +46,7 @@ The dragonhawk swept over the pine forests along the shore of Lordamere Lake. Lo
 
 "But it's hard to believe a mage who killed Teron Gorefiend and held back a demon general's advance at Nethergarde could be so young," the dragonhawk rider said, glancing back. "When I first received Lady Vereesa Windrunner's orders to come here and wait for Jace Sesso, I thought you'd be a middle-aged human with a full beard — famous human heroes of the past tended to look like that."
 
-"I suppose when the War of the Dark Portal comes, more and more young people have no choice but to step up and face it all," Jace said.
+"I suppose when the War of the Dark Portal came, more and more young people had no choice but to step up and face it all," Jace said.
 
 "That's certainly true in Quel'Thalas as well," the dragonhawk rider said. "Lady Vereesa Windrunner, for instance, is the youngest of the Farstriders. Before the Dark Portal, a ranger her age could barely have become a Ranger Lord — even making ranger-captain would have been rare."
 
@@ -56,7 +56,7 @@ The dragonhawk flew into the eastern hills and mountains of Tirisfal Glades, and
 
 That was the Monastery of the Holy Light, Lordaeron's largest church building. The cathedral inside was said to be far bigger than the historic royal capital's cathedral.
 
-But because of its remote location, and the fact that almost only members of the Church and the Order of the Silver Hand lived there, that cathedral's fame fell well short of the one in the heart of the capital. But after the Kingdom of Lordaeron was destroyed, its fame would rise sharply — until no one remembered the capital's cathedral anymore, and only the Scarlet Monastery to the north.
+But because of its remote location, and the fact that almost only members of the Church and the Order of the Silver Hand lived there, that cathedral's fame fell well short of the one in the heart of the capital. But after the Kingdom of Lordaeron was destroyed, its fame would rise sharply — until no one remembered the capital's cathedral anymore, only the Scarlet Monastery to the north.
 
 King Terenas II telling him to go study at the Church probably meant heading to this monastery.
 

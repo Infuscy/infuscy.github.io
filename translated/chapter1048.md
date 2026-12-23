@@ -16,7 +16,7 @@ Somaelir murmured in a low voice. For a young dragon this enormous, her voice wa
 
 Somaelir raised her head slightly and opened her mouth. Grede poured the medicine in. Just looking at the stark contrast between that small amount of potion and the massive, python-like head, Jace didn't hold out much hope for the potion's effectiveness.
 
-But after she drank it, it wasn't long before the wounds on the green dragon's body that had been seeped with poison no longer looked like they were worsening, and her breathing became a little smoother.
+But after she drank it, it wasn't long before the wounds on the green dragon's body where poison had seeped in no longer looked like they were worsening, and her breathing became a little smoother.
 
 Still, Grede shook his head and sighed. "If you fed this potion to me, I reckon I could have my head chopped off and grow a new one. Fed to Sola and you can't see much effect at all…"
 

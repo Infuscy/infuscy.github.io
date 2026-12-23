@@ -6,7 +6,7 @@ The sun hadn't fully set when Jace arrived at the agreed spot — next to the Au
 
 "When you were in Lordaeron, if you had an appointment with the king, would you misjudge time too?" Jace asked.
 
-"If I really couldn't make it, I'd try calling on elemental fire to teleport me there." Sabellian said. "Though that would inevitably burn a few flowers and shrubs in King Terenas's lovely garden. I occasionally admit that the things Queen Ysera and Queen Alexstrasza have carefully guarded do have some value."
+"If I really couldn't make it, I'd try calling on elemental fire to teleport me there," Sabellian said. "Though that would inevitably burn a few flowers and shrubs in King Terenas's lovely garden. I occasionally admit that the things Queen Ysera and Queen Alexstrasza have carefully guarded do have some value."
 
 "You can teleport via fire too?" Jace said. "When your sister fled Stormwind, she used flame teleportation. We chased her into a lava land... and defeated her there."
 
@@ -18,19 +18,19 @@ The sun hadn't fully set when Jace arrived at the agreed spot — next to the Au
 
 "Can you teach me?" Jace asked. "Fire teleportation."
 
-"I'd love to. I get the feeling it wouldn't be that hard to teach you." The black dragon said. "But my willingness alone isn't enough. Draenor doesn't have the conditions."
+"I'd love to. I get the feeling it wouldn't be that hard to teach you," the black dragon said. "But my willingness alone isn't enough. Draenor doesn't have the conditions."
 
 "The Legion's barrier makes teleportation via the elemental plane nearly impossible. Arcane teleportation is error-prone, but at least short-range casting works. Why else wouldn't I just teleport to our meeting? Unless you want to get your existence in Draenor's material plane erased like Murmur... but throwing away your life for a single teleport seems unnecessary, right?"
 
-"But just like the difference between Blink and Teleport — helping others with short-range versus long-range teleportation through elements is also different. I think short-range elemental teleportation should be achievable in Draenor — letting fire deliver you to another spot instantly. If you learn this, once you get back to Azeroth and communicate carefully with the fire there, it'll be much easier to teleport across oceans like Onyxia."
+"But just like the difference between Blink and Teleport — short-range and long-range teleportation through the elements are different too. I think short-range elemental teleportation should be achievable in Draenor — letting fire deliver you to another spot instantly. If you learn this, once you get back to Azeroth and communicate carefully with the fire there, it'll be much easier to teleport across oceans like Onyxia."
 
 After saying this, he suddenly paused. "Huh. Did I just accidentally reveal something?"
 
-"We already know Onyxia's lair is in Kalimdor." Jace said. "Don't worry."
+"We already know Onyxia's lair is in Kalimdor," Jace said. "Don't worry."
 
-"Ah, thank you for instantly erasing that faint trace of guilt I was feeling." Sabellian said.
+"Ah, thank you for instantly erasing that faint trace of guilt I was feeling," Sabellian said.
 
-"I can already do short-range teleportation using shadow." Jace said. "What's the difference?"
+"I can already do short-range teleportation using shadow," Jace said. "What's the difference?"
 
 "That must be the Shadowstep the sayaad taught you." The black dragon dissolved into shadow, his form vanishing, then reappeared behind Jace.
 
@@ -48,15 +48,15 @@ The black dragon explained, "Fire teleportation is closer to Arcane Blink. You v
 
 He gestured a large sphere at his belly and couldn't help chuckling. "Imagine how far you'd have to go."
 
-"That's a fair point." Jace said.
+"That's a fair point," Jace said.
 
-"But fire teleportation — especially for a beginner like you — has another problem." The black dragon said. "The casting time is much longer than Shadowstep. Shadowstep just takes a longer route. But you might be cut in two by Magtheridon's evil halberd halfway through chanting a fire teleport incantation."
+"But fire teleportation — especially for a beginner like you — has another problem," the black dragon said. "The casting time is much longer than Shadowstep. Shadowstep just takes a longer route. But you might be cut in two by Magtheridon's evil halberd halfway through chanting a fire teleport incantation."
 
 "That bastard's fat as hell, but his strength is nothing to sneeze at. Which also means his burst speed far exceeds you mortals... He won't let you finish chanting an elemental incantation."
 
 "Still want to learn?" he asked.
 
-"Yes." Jace said. "Once I get back to Azeroth, I probably won't find another black dragon or shaman willing to teach me elemental teleportation from scratch. Establishing a foundation here isn't bad. And in the two or three weeks before the portal's finished, there's not much else I can do anyway. We can't help on the other side."
+"Yes," Jace said. "Once I get back to Azeroth, I probably won't find another black dragon or shaman willing to teach me elemental teleportation from scratch. Establishing a foundation here isn't bad. And in the two or three weeks before the portal's finished, there's not much else I can do anyway. We can't help on the other side."
 
 "Then let's go." The black dragon beckoned. "Follow me, Jace Sesso."
 
@@ -76,7 +76,7 @@ All at once, the entire slope erupted with all kinds of chaotic sounds. Soil shi
 
 Soon, thin silhouettes emerged from the slope. Their eyes flickered with faint necrotic magical light, like scattered fireflies drifting in the dark.
 
-"These are orcs who died when Teron Gorefiend attacked Auchindoun." Sabellian said. "How could the Auchenai necromancers pass up the chance to raise them to defend Auchindoun? It never required me to wake them."
+"These are orcs who died when Teron Gorefiend attacked Auchindoun," Sabellian said. "How could the Auchenai necromancers pass up the chance to raise them to defend Auchindoun? It never required me to wake them."
 
 These reanimated corpses were mostly orcs — bare bones barely covered by tattered cloth and armor. They found the source of the voice and began walking — or crawling — toward them.
 
@@ -86,9 +86,9 @@ Just as Jace was wondering if they could still perform the spells they'd known i
 
 Sabellian raised a hand, dispersing it with a blast of hot sand. He watched the orc warlock skeleton topple, burned by the very fel fire it had channeled, and asked casually, "How do you guide your Shadow Bolts toward a target?"
 
-"Emotion. My emotions — and the target's emotions — both guide the Shadow Bolt's trajectory." Jace answered.
+"Emotion. My emotions — and the target's emotions — both guide the Shadow Bolt's trajectory," Jace answered.
 
-"Exactly." Sabellian said. "That's why I said Shadow Bolt Volley isn't difficult. Try to feel what each undead in front of you is emitting. Hatred. Resentment. Even the fanaticism, irascibility, impulsiveness, and anger transmitted by the demonic fel energy they're channeling — all of it can be your target. You're as good a hand with shadow as I am, Jace Sesso. Follow your instincts."
+"Exactly," Sabellian said. "That's why I said Shadow Bolt Volley isn't difficult. Try to feel what each undead in front of you is emitting. Hatred. Resentment. Even the fanaticism, irascibility, impulsiveness, and anger transmitted by the demonic fel energy they're channeling — all of it can be your target. You're as good a hand with shadow as I am, Jace Sesso. Follow your instincts."
 
 Jace nodded. He strapped Ulthalesh back onto his back, placed his hands before his chest, and chanted the Shadow Bolt incantation.
 

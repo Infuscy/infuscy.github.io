@@ -26,7 +26,7 @@ Both sides were human. The figures were quite vivid, and there were clear differ
 
 "You're barely ten years older than me," Jace said.
 
-"But separated by the Dark Portal into entirely different generations." Khadgar explained. "This is King's Chess, also called Thoradin Chess. Even if you've never played, surely you've heard of it?"
+"But separated by the Dark Portal into entirely different generations," Khadgar explained. "This is King's Chess, also called Thoradin Chess. Even if you've never played, surely you've heard of it?"
 
 "Ah, right." Jace nodded.
 
@@ -42,7 +42,7 @@ He pointed at the "king" in the center of the right side — crowned, clad in he
 
 "You know that?" Jace asked.
 
-"You mentioned you liked playing board games every once in a while, so I asked around with the warlocks about the different games in Stormwind." Morophil said smugly.
+"You mentioned you liked playing board games every once in a while, so I asked around with the warlocks about the different games in Stormwind," Morophil said smugly.
 
 Well, that was a new piece of knowledge. So the game's lore background was Thoradin's conquest of the Alterac Mountains. Made sense.
 
@@ -60,13 +60,13 @@ Now it made sense. Later, Medivh's already chaotic shadow had replaced the origi
 
 "So it's cheating with the tower's backing?"
 
-"Don't put it so bluntly. We're still in someone else's house." The mage warned.
+"Don't put it so bluntly. We're still in someone else's house," the mage warned.
 
 Khadgar led the warlock and the demon to a nearby passage. At its end was a thick door carved with a golden lion. The door was enchanted — not surprising at all.
 
 "What's the password this time?" Jace asked.
 
-"No password." Khadgar said. "Why would Medivh let his apprentice learn the password to the prize vault?"
+"No password," Khadgar said. "Why would Medivh let his apprentice learn the password to the prize vault?"
 
 He stepped back, raised his staff, tensed his nerves, stared at the center of the door, and chanted a spell under his breath. The magic peeled away, and the door slowly swung open.
 
@@ -94,7 +94,7 @@ Khadgar watched these two and sighed. "Fair enough. But your Dazarm I has alread
 
 "I know, I know," Jace said.
 
-"Since I invited you to help, you choose first. I'll take what's left." Khadgar said.
+"Since I invited you to help, you choose first. I'll take what's left," Khadgar said.
 
 "Then I won't hold back." Jace picked up a nearby brick-red engraved curved blade. The description beneath read "King's Defender."
 
@@ -128,7 +128,7 @@ Jace looked into his eyes for a moment and said, "I'll take this one."
 
 "Exactly what I thought. Perfect as a gift." Jace set the box aside. "You're so good at Pyroblast — shouldn't you pick a fire item instead? Or find something precious in the transmutation field. I'm sure Karazhan has no shortage of that kind of thing."
 
-"Never mind what I want." Khadgar said. "Who are you giving them to?"
+"Never mind what I want," Khadgar said. "Who are you giving them to?"
 
 "Amy," Jace said. "Without her, I couldn't have gone to Draenor."
 

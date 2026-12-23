@@ -40,7 +40,9 @@ Mathias lowered his gaze and thought for a moment, then said, "Actually, we've c
 
 "But," he asked, "if there are non-dragonkin among this group, how did you catch them? Are all of these people Wyrmcult members?"
 
-Mathias said, "They're all warlocks who can use dark magic." Jace nodded. "Take me to see them."
+Mathias said, "They're all warlocks who can use dark magic."
+
+Jace nodded. "Take me to see them."
 
 Mathias Shaw's smile faded. He glanced at Denton Het standing to the side, signaling him to lead the way.
 

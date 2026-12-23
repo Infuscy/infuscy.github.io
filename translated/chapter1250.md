@@ -4,7 +4,7 @@ Among the draenei who defended Shattrath City, there was a high-ranking vindicat
 
 Cut off from the Light, Nobundo had tried repeatedly to make contact with the Aldor in Shattrath, or the draenei who followed Velen, hoping to be accepted — but in the end he was rejected every time.
 
-After all, even Akama, an exarch second only in standing to the Prophet Velen himself, had been cast out. Let alone a mere vindicator like him.
+After all, even Akama, an exarch second in standing only to the Prophet Velen himself, had been cast out. Let alone a mere vindicator like him.
 
 After leaving Shattrath, Nobundo came to the highest point of Nagrand. There he received the elements' care and began learning to become a shaman. Akama had been at his side then. Countless Broken walked the path of the shaman in this way, and in the days that followed they brought the teachings of shamanism and the elements back among the desperate draenei.
 
@@ -14,13 +14,13 @@ Here, with no view of Oshu'gun and no view of the Throne of the Elements, no mat
 
 He squinted as he scanned, following the other two along the cliff edge of the high slope to the east. After leaping across a split ground crevice, they walked into a cluster of earthen mounds rising one after another.
 
-"I feel like we're close to some kind of beast," Vereesa sniffed the air, looking around. "The 'wild goats' we saw earlier may be hiding right here."
+"I feel like we're close to some kind of beast." Vereesa sniffed the air, looking around. "The 'wild goats' we saw earlier may be hiding right here."
 
 "Oh, so you already know what the animals here smell like?" Grede asked.
 
 "Even if I've never been here, I've eaten the meat of several of Lord Kurdran's local animals already," Vereesa said.
 
-"Fair point. But I'm already about to forget what those meats tasted like. There was one — some kind of goat — called a taba-something…" Grede muttered as he walked ahead. He gazed for a moment at the patches of tree shadows cast by the sky's arcane glow in the lowlands in the distance, then said, "Mmm, truly beautiful. You know, I finally understand why those defeated orcs were always muttering about Nagrand, Nagrand."
+"Fair point. But I'm already about to forget what those meats tasted like. There was one — some kind of goat — called a tal-something…" Grede muttered as he walked ahead. He gazed for a moment at the patches of tree shadows cast by the sky's arcane glow in the lowlands in the distance, then said, "Mmm, truly beautiful. You know, I finally understand why those defeated orcs were always muttering about Nagrand, Nagrand."
 
 "But if there's a place this wonderful, why go to our lands at all?" he turned back and asked. "This place could easily hold thirty thousand, even three hundred thousand orcs of all sizes, and every single one could build a house for their kin and children. And this is what it looks like after the whole world has been torn apart… the gods alone know what this place was like a decade and a half ago! I even think Masha should pack up her tauren relatives and leave that centaur-plagued land to settle here."
 

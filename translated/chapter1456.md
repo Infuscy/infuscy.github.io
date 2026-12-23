@@ -18,7 +18,7 @@ This was Nielas Aran. Jace had seen his portrait in the Wizard's Sanctum. The ol
 
 He was a strikingly handsome man. Even this old, even in a rough mental state, his charm was hard to miss. Jace was sure that whatever the nature of the relationship between Aegwynn and this man, he hadn't been chosen as her husband at random.
 
-"So you've come, son. Brought two demons this time." The old mage murmured. "Honestly, I don't want to interfere with your research, but you know the Curator doesn't like demons in the library. Even the ones you bring in. And more importantly, don't let the Stormwind nobles find out... it would embarrass the young king."
+"So you've come, son. Brought two demons this time," the old mage murmured. "Honestly, I don't want to interfere with your research, but you know the Curator doesn't like demons in the library. Even the ones you bring in. And more importantly, don't let the Stormwind nobles find out... it would embarrass the young king."
 
 "I hope you weren't drawn here by the commotion over there. There's been some small trouble... same as before. But it's no real threat. And that hound — don't take my shouting too seriously. I won't really mourn it. After all, out with the old, in with the new..."
 
@@ -38,7 +38,7 @@ The shade suddenly trembled and turned toward him.
 
 "You seem different today. No. Who are you? You're not him."
 
-"I'm not Medivh, Master Nielas Aran." Jace answered honestly. "I'm from Brill. I live in Stormwind now."
+"I'm not Medivh, Master Nielas Aran," Jace answered honestly. "I'm from Brill. I live in Stormwind now."
 
 "I can hear it in your accent. A Brill man." Aran pushed himself up from his knees. "You're not a Kirin Tor spy."
 
@@ -48,7 +48,7 @@ The shade suddenly trembled and turned toward him.
 
 "Tell me. Who's the reckless fool who came here with you?"
 
-"That's Khadgar, Master. He was your son's student." Jace said.
+"That's Khadgar, Master. He was your son's student," Jace said.
 
 "My son's student." Aran let out a dismissive snort.
 
@@ -62,7 +62,7 @@ Jace had a different view. The old mage's shade was indeed confused and lagging 
 
 Though Jace couldn't tell whether Aran's muttering was just jumbled memories from his life, or if it was genuinely connected to what had been going on in the tower — and to all the obstacles he and Khadgar had faced along the way.
 
-"Know nothing?" The archmage's shadow said coldly. "Arrogant judgment, succubus. Perhaps my knowledge is not as vast as my family's — but a demon..."
+"Know nothing?" the archmage's shadow said coldly. "Arrogant judgment, succubus. Perhaps my knowledge is not as vast as my family's — but a demon..."
 
 He took two steps forward. "Take your corrupt servants and get out of this tower, boy. For the sake of that ring, for the sake of the king, I'll spare your life."
 
@@ -74,7 +74,7 @@ He took two steps forward. "Take your corrupt servants and get out of this tower
 
 He lowered his eyes slightly, confirming Jace had no intention of leaving. Then he said, "Do you really think a mana elixir containing black lotus, a succubus servant, and a demonic felhound are enough to take on an elite member of the Order of Tirisfal?"
 
-"I'm not here to fight you, Master." Jace said. "If you could believe we came to—"
+"I'm not here to fight you, Master," Jace said. "If you could believe we came to—"
 
 "Enough. Spare me your self-righteous speeches." Nielas Aran rolled his neck, looking at Dazarm VI. "Many demons, many rogue warlocks have tried to use felhounds to chase down our counter-mages. I've encountered them many times myself, young man. But not one of those felhounds could fly."
 

@@ -20,7 +20,7 @@ When Jace shifted his staff from one hand to tuck it under his arm, the mages al
 
 Khadgar, on the other hand, looked perfectly calm — inside and out — as if none of these mages could throw anything at him that posed any real threat.
 
-Or maybe it was just his usual blind confidence. The kind where meeting his teacher's father face to face only to get turned into a cat and tossed out of the room didn't even make him blink when he was caught.
+Or maybe it was just his usual blind confidence. The kind where getting caught face to face by his teacher's father, turned into a cat, and tossed out of the room didn't even make him blink.
 
 "I am Archmage Modera of the Kirin Tor, a member of the Council of Six." Modera's introduction was quite formal. "I believe we haven't formally met before — Archmage Khadgar excepted, of course."
 
@@ -50,13 +50,13 @@ Priest Voss nodded. The group exchanged glances, and Jace said, "If there's any 
 
 "Naturally, Master Sesso." Modera looked up, took a deep breath, glanced at Grede standing nearby, then quickly shifted her focus back to Khadgar, Jace, and Vereesa.
 
-"Apart from the Nathrezim threat, there's another matter I've come for." Modera said. "Two weeks ago, Dalaran was hit by a rather destructive storm, occurring precisely during the window when the Eye of Dalaran's magical wards were at their most vulnerable. We have sufficient evidence to suspect that storm was no coincidence."
+"Apart from the Nathrezim threat, there's another matter I've come for," Modera said. "Two weeks ago, Dalaran was hit by a rather destructive storm, occurring precisely during the window when the Eye of Dalaran's magical wards were at their most vulnerable. We have sufficient evidence to suspect that storm was no coincidence."
 
 "Ah." Khadgar cleared his throat. "I recall the weather was rather unpleasant those days, Lady Modera."
 
-"Indeed, Archmage Khadgar." Modera said quietly. "But when a powerful artifact of a wind elemental lord also appeared on the streets of Dalaran at the same time, it makes it rather difficult to separate the two."
+"Indeed, Archmage Khadgar," Modera said quietly. "But when a powerful artifact of a wind elemental lord also appeared on the streets of Dalaran at the same time, it makes it rather difficult to separate the two."
 
-"I understand you were resting and preparing in Dalaran during that time, Master Sesso, Ranger Lord, before coming to the monastery to investigate the demon." The female mage continued. "Archmage Khadgar once mentioned that you saved a wind elemental lord's soul in the domain of Ragnaros the Firelord at Blackrock Mountain. You may have some insight into this unusual elemental disturbance. So I've also come here to invite you back to Dalaran to cooperate with the Kirin Tor's investigation."
+"I understand you were resting and preparing in Dalaran during that time, Master Sesso, Ranger Lord, before coming to the monastery to investigate the demon," the female mage continued. "Archmage Khadgar once mentioned that you saved a wind elemental lord's soul in the domain of Ragnaros the Firelord at Blackrock Mountain. You may have some insight into this unusual elemental disturbance. So I've also come here to invite you back to Dalaran to cooperate with the Kirin Tor's investigation."
 
 Despite Modera's polite tone, her tension was affecting her speech. The elite mages behind her were even more tense — elves and Lordaeronians alike, as if they'd come up this mountain prepared to die.
 

@@ -54,7 +54,7 @@ Onyxia nodded, slowly walking toward her throne while closing her eyes. As her g
 
 "Leaving without killing the strongest enemy in the cave, just taking loot and sneaking out..." Grede whispered. "Always feels wrong to me. Like the most important thing's unfinished."
 
-"If you mean you still owe a good thrashing, I'll settle the debt for this black dragon when we get out," Vereesa muttered.
+"If you mean you're still owed a good thrashing, I'll settle the debt for this black dragon when we get out," Vereesa muttered.
 
 "Hard to say who owes a thrashing, elf," Grede said through gritted teeth.
 

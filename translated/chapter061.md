@@ -120,7 +120,7 @@ The fist nearly took his nose off — but the force of his own retreat caught hi
 
 No time to nurse his strength. Jace cast Fear again. The orc's eyes went wide with rage and he dropped to one knee, roaring without pause.
 
-He forced himself together and fixed his eyes on Grede's unconscious form off to the side. He didn't have much fight left in him. This time he sprinted over, hauled Grede up, and ran.
+Jace forced himself together and fixed his eyes on Grede's unconscious form off to the side. He didn't have much fight left in him. This time he meant to sprint over, haul Grede up, and run.
 
 But he hadn't reached the dwarf before the orc started moving again.
 

@@ -1,12 +1,12 @@
 ## Chapter 449: The One Who Should Not Have Appeared
 
-Inside the room, Jace gazed out beyond a few small buildings at the familiar fields beyond — unchanged after all these years — and felt a hollow ache in his chest.
+Inside the room, Jace gazed out past a few small buildings at the familiar fields beyond — unchanged after all these years — and felt a hollow ache in his chest.
 
 The succubus sat beside him. "That innkeeper recognized you, master. I could tell…"
 
 "Could he?" Jace nodded. "Probably…"
 
-"The two of us will stay here for now. When you have time, come check on us. Other times, don't come out. If you've nothing to do, keep working through the incantations. There are only two left — find them and there's a reward."
+"You two will stay here for now. When I have time, I'll come check on you. Otherwise, don't come out. If you've nothing to do, keep working through the incantations. There are only two left — find them and there's a reward."
 
 "No problem, master!" the imp clapped.
 
@@ -68,7 +68,7 @@ The cemetery had been expanded several times since the war and now resembled a p
 
 This was probably the place that had changed the most in Brill.
 
-Jace wandered all the way to the newer section, where many heroes who had fallen in the Orc Wars were buried. Because many at the time hadn't believed they'd ever return home, they had been laid to rest here after death — so there were no shortage of southern nobles' names among them.
+Jace wandered all the way to the newer section, where many heroes who had fallen in the Orc Wars were buried. Because many at the time hadn't believed they'd ever return home, they had been laid to rest here after death — so there was no shortage of southern nobles' names among them.
 
 He found the handsome graves bearing the Stormwind lion crest, checking them against the noble surnames he'd heard while in Stormwind — Lesco, Elgadin, and the like — to see if any of them belonged to those families.
 

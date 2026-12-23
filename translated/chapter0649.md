@@ -30,7 +30,7 @@ Even if it was a prison in a dream, not a real one, it still made his nerves win
 
 Had Deathwing discovered his true purpose, seen through his real intentions, and in a rage thrown him into this dream-prison?
 
-Or was this some kind of symbol. A warning.
+Or was this some kind of symbol? A warning?
 
 A flame flickered to life in a black brazier on the other side of the bars, illuminating a narrow space. A man was kneeling there, his arms chained up by iron locks, fixed firmly to the thick black walls on either side.
 
@@ -128,7 +128,7 @@ The black dragon snorted out a laugh — an extremely stiff, even bizarre sound.
 
 Jace suppressed every emotion he had as best he could — fear, tension, suspicion… maintaining a fragile calm. "I understand, master."
 
-"Then carry on. I have other matters to attend to." Deathwing said coldly.
+"Then carry on. I have other matters to attend to," Deathwing said coldly.
 
 The tall figure of the black dragon rapidly blurred and distanced. Jace felt himself seized by a scorching black claw and hurled out of the prison in one motion…
 
@@ -162,7 +162,9 @@ But in the dark corner ahead, two faint blue glimmers slowly appeared. "You do h
 
 "You think I can't tell you've been heavy-hearted this entire trip?" Vereesa said with a quiet sigh. "Grede knows you better than I do — he sees it as clear as day. I don't know what you're going through. All I know is, no matter what, don't shut us out again. Since we chose to follow you here, we've made our preparations for anything that comes."
 
-"To be honest, dying doesn't frighten me at all. I'm only afraid you'll stop being you." Jace fell silent for a long while, his staff in his arms, as the patter of rain outside once more drowned out the sounds within. "So… can I trust you, Jace?" Vereesa asked.
+"To be honest, dying doesn't frighten me at all. I'm only afraid you'll stop being you."
+
+Jace fell silent for a long while, his staff in his arms, as the patter of rain outside once more drowned out the sounds within. "So… can I trust you, Jace?" Vereesa asked.
 
 Jace's lips trembled. He raised his head and met the elf's eyes. "Yes."
 

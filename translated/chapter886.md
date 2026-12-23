@@ -18,7 +18,7 @@ Jace stared at the dwarf in silence. He hadn't expected Grede's rambling to get 
 
 Vereesa said, "What surprises me more is that the northern continent has already descended into this much chaos, and neither Dalaran nor Quel'Thalas has reacted at all."
 
-Jace said, "Based on Draconic those tuskarr used, this has only happened in the last year or two. They haven't even decided to migrate elsewhere yet. And Dalaran and Quel'Thalas have each had their own troubles these past two years — the theft of the Eye of Dalaran, the Amani trolls, the Dark Portal... It's no surprise they've overlooked the recent changes in the north."
+Jace said, "Based on the Draconic those tuskarr used, this has only happened in the last year or two. They haven't even decided to migrate elsewhere yet. And Dalaran and Quel'Thalas have each had their own troubles these past two years — the theft of the Eye of Dalaran, the Amani trolls, the Dark Portal... It's no surprise they've overlooked the recent changes in the north."
 
 "So what should we do?" Vereesa asked.
 
@@ -32,7 +32,9 @@ Jace nodded. "Then when we reach Dalaran, I'll find Krasus and talk to him about
 
 "You're Wrynn's advisor. Don't forget to remind that young king," Grede said.
 
-"Stormwind is simply too far from the north. Even if Varian is willing to pay attention, I doubt there's much he can do." Grede nodded at that. "Should we bring back some evidence? That'd be more convincing."
+"Stormwind is simply too far from the north. Even if Varian is willing to pay attention, I doubt there's much he can do."
+
+Grede nodded at that. "Should we bring back some evidence? That'd be more convincing."
 
 "You mean we grab some proof related to the undead nerubians?" Jace asked.
 
@@ -46,7 +48,7 @@ He gazed out at the endless tundra stretching along the shore, the distant snow 
 
 Here, he didn't even know where on the Borean Tundra they were, and he didn't have a single reliable map to reference — forget about finding the gates of Azjol-Nerub.
 
-Besides, the landscape twenty years from now might look quite different from the present, given all the battles and conflicts that would happen in between. Azjol-Nerub had gone from an nerubian kingdom to a place ruled by the undead. For these subterranean dwellers, frequently changing their surface entrances was probably routine.
+Besides, the landscape twenty years from now might look quite different from the present, given all the battles and conflicts that would happen in between. Azjol-Nerub had gone from a nerubian kingdom to a place ruled by the undead. For these subterranean dwellers, frequently changing their surface entrances was probably routine.
 
 "Morophil, are you good at tracking undead creatures?" Jace asked.
 
@@ -126,7 +128,9 @@ Because he'd caught a scent. A faint smell of decay riding the wind, blowing str
 
 "I've only got one sword left myself," Vereesa said, patting her waist.
 
-"This can be yours." Morophil lifted the broken Apocalypse she'd been carrying under her arm. "Sod off, demon," Grede said.
+"This can be yours." Morophil lifted the broken Apocalypse she'd been carrying under her arm.
+
+"Sod off, demon," Grede said.
 
 "Then have this." Morophil tossed the Nathrezim black blade over. Grede caught it mid-air, hefted it, and asked, "This isn't that death knight's black sword you got off Hogger, is it, Jace?"
 

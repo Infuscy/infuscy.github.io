@@ -8,11 +8,11 @@ Staring at the yawning hatch, there was something deeply unpleasant about walkin
 
 The five of them lined up single file and made their way through the passenger cabin corridors one deck below. The three volunteers took point, Grede brought up the rear, and Jace was second to last, sticking close to Grede.
 
-The man in front was clean-shaven, shirtless, with a rope slung across his back. He had no clothing or armor whatsoever, just a long fork leveled straight ahead, every muscle in his body tensed and ready.
+The man in front was clean-shaven, shirtless, with a rope slung across his back. He wore no armor whatsoever, just a long fork leveled straight ahead, every muscle in his body tensed and ready.
 
 Jace held his small notebook—the pages already soaked—and squinted at the spell he'd written down earlier, silently mouthing the words to memorize them, in case he blanked at the critical moment and screwed everything up.
 
-"Hey, look at this." The man in front said.
+"Hey, look at this," the man in front said.
 
 There was a goblin's corpse on the stairs leading down to the cargo hold. This goblin was one of the men who'd come down earlier to hunt the panther.
 
@@ -30,7 +30,7 @@ All five of them changed expressions. They'd all clearly heard it.
 
 Grede looked toward the source of the sound and whispered, "Can anyone make out what that is?"
 
-"Help?" The man with the ponytail, holding a fishing net and a short club, said. "I'm hearing someone shout for help. Sounds like a human."
+"Help?" the man with the ponytail, holding a fishing net and a short club, said. "I'm hearing someone shout for help. Sounds like a human."
 
 Now that he mentioned it, Jace thought it sounded like someone shouting for help too.
 
@@ -44,7 +44,7 @@ There were animals on Earth that had mastered this kind of trick—let alone the
 
 "You sure?" Jace asked.
 
-"Of course I'm sure. Why else would I suggest it? Enough talk, Jace." Grede muttered.
+"Of course I'm sure. Why else would I suggest it? Enough talk, Jace," Grede muttered.
 
 "Go ahead, dwarf," the ponytail man said. "We've got your back."
 
@@ -100,7 +100,7 @@ By the time everyone reacted, the ponytail man was gone. Only his club remained 
 
 He'd been taken?!
 
-"It's the one with the ponytail who got taken!" The woman raised her club toward behind them. "I didn't see anything... there's nothing behind us either. I was watching the back the whole time!"
+"It's the one with the ponytail who got taken!" The woman raised her club toward the space behind them. "I didn't see anything... there's nothing behind us either. I was watching the back the whole time!"
 
 "What the hell are you talking about?" Grede ran back to the group. "He just vanished like that?"
 
@@ -118,7 +118,7 @@ But casting a shadow spell could still be passed off as arcane magic—fool thes
 
 "Can we make it back alive?" the woman asked.
 
-"Get it together, all of you." Grede banged his club against his shield. "There's one less person to split the money now! You should be more excited, not less! Forget capturing it alive—bring everything you've got. We're killing this son of a bitch!"
+"Get it together, all of you." Grede banged his pole against his shield. "There's one less person to split the money now! You should be more excited, not less! Forget capturing it alive—bring everything you've got. We're killing this son of a bitch!"
 
 "Agreed," the shirtless man said. "I agree with killing it!"
 

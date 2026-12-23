@@ -44,7 +44,7 @@ Jace said, "Until I understand exactly how much power this spell has and how to 
 
 "So you want to keep practicing?" Grede asked.
 
-"It's too late today." Jace said. "And I've burned through a lot of energy with all these drills. We'll do it another time."
+"It's too late today," Jace said. "And I've burned through a lot of energy with all these drills. We'll do it another time."
 
 Grede strapped the hammer to his belt, leaned against a tree, and sat down. "Anyway, sparring with you tonight has given me a lot more confidence about our trip to the Dark Iron dig site, Jace."
 
@@ -52,7 +52,7 @@ Grede strapped the hammer to his belt, leaned against a tree, and sat down. "Any
 
 Grede looked up. "You said at lunch you went to the Badlands with Vereesa Windrunner, right? How'd you get there — straight through Redridge?"
 
-"Right." Jace said. "But going that way... on paper it looks smooth, except halfway through you've got to cross the Burning Steppes, Grede. And there are black dragons on the Burning Steppes now."
+"Right," Jace said. "But going that way... on paper it looks smooth, except halfway through you've got to cross the Burning Steppes, Grede. And there are black dragons on the Burning Steppes now."
 
 When it came to the journey, Jace suddenly remembered Arna, the mare Varian had given him. He'd have to check on her at the Mage Quarter stables first thing tomorrow morning.
 
@@ -72,7 +72,7 @@ He muttered something in Dwarvish. Jace was sure it wasn't anything pleasant.
 
 "But if we don't take a ship to Menethil Harbor, our only option is to head north from Stonewatch into the forest," Jace said. "Dealing with a pack of gnolls in the forest is still a damn sight better than getting chased across an open plain by flying black devils. You know the Ruins of Thaurissan? Vereesa and I got chased by a black dragon into those ruins. God knows how long we wandered in there before we finally found a way out. Teron Gorefiend was hiding in there."
 
-"Hah, I know exactly why he was hiding in there." Grede said. "He and the ghosts of the Dark Iron clan must've had plenty to talk about."
+"Hah, I know exactly why he was hiding in there," Grede said. "He and the ghosts of the Dark Iron clan must've had plenty to talk about."
 
 At that, the dwarf laughed. "Now I understand why Vereesa Windrunner gave you that sword, Jace Sesso. If someone had dragged me out of Thaurissan, I'd marry them on the spot. I'm not joking."
 

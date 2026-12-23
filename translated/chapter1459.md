@@ -14,7 +14,7 @@ The mage looked up at the door. Beside it was a metal plate inscribed in both Th
 
 "What might we find behind this door?" Jace asked.
 
-"Worst case, we end up brawling with the most powerful arcane constructs in all of Azeroth." Khadgar said. "How bad could it be?"
+"Worst case, we end up brawling with the most powerful arcane constructs in all of Azeroth," Khadgar said. "How bad could it be?"
 
 Even without Morophil being visible, Jace could sense her smile. "Open it," he said.
 
@@ -24,7 +24,7 @@ Khadgar pushed the door hard. Light streamed through the crack. They squinted an
 
 Khadgar took an instinctive step back, but the two constructs made no further move. They didn't seem to notice the invisible demon behind Jace either. Their gem-like eyes simply glowed with arcane energy as they observed the two men.
 
-"Long time no see, Master Khadgar." One of them said. "Welcome back to the Great Library."
+"Long time no see, Master Khadgar," one of them said. "Welcome back to the Great Library."
 
 Khadgar cleared his throat, glanced at Jace, adjusted his collar, and stepped forward. "Hello, Guardian. This is my friend. May I bring him into the Great Library to meet the Curator?"
 
@@ -72,11 +72,11 @@ Khadgar paused. Jace whispered, "I thought you said you didn't go this high with
 
 "That was after we got back to Stormwind," Jace said. "Before I went to Grim Batol?"
 
-"Yes." Khadgar said. "When I came here with her to find the Telogrus Rift coordinates, it was way before that."
+"Yes," Khadgar said. "When I came here with her to find the Telogrus Rift coordinates, it was way before that."
 
 Jace asked the Curator, "The two arcane constructs on the spiral staircase outside the Great Library — did you send them to scout, Curator?"
 
-"I know which constructs you refer to, Master Jace Sesso." The Curator answered calmly. "Those two constructs briefly lost control some time ago. The cause is still under investigation."
+"I know which constructs you refer to, Master Jace Sesso," the Curator answered calmly. "Those two constructs briefly lost control some time ago. The cause is still under investigation."
 
 "Does that mean she's still in the tower?" Khadgar asked.
 
@@ -84,8 +84,8 @@ Jace asked the Curator, "The two arcane constructs on the spiral staircase outsi
 
 Khadgar studied Jace for a moment, looked around the empty exhibition hall, then looked up again. "Besides offering to repair the other arcane guardians, did Lady Aegwynn mention anything else?"
 
-"No comment." The Curator said coldly.
+"No comment," the Curator said coldly.
 
 "Did she go see Master Nielas Aran?" Jace asked again.
 
-"No comment." The Curator said in the same tone.
+"No comment," the Curator said in the same tone.

@@ -38,7 +38,7 @@ But Jace quickly realized the anger wasn't just emanating from the depths of Bla
 
 They were being enraged. Enraged by those words. Since entering Blackrock Spire, Jace hadn't faced such a sudden shift in emotion from so many soldiers at once. The change was so violent that his shadow control began to slip. The fury burning within him through the shadow grew and grew. The shadow energy he could hold in his grasp scattered, and the corruption spreading through the soldiers worsened.
 
-Jace grit his teeth. Dark spiraling runes bloomed beneath his feet. He concentrated, trying to regain control of the shadow. But the soldiers' emotions and the emotions from deep within the Spire seemed to be in perfect sync, feeding each other like stepping on each other's toes to climb higher.
+Jace grit his teeth. Dark spiraling runes bloomed beneath his feet. He concentrated, trying to regain control of the shadow. But the soldiers' emotions and the emotions from deep within the Spire seemed to be in perfect sync, feeding off each other and climbing ever higher.
 
 He burned a tremendous amount of energy just to stabilize the situation. He could feel it was nearly as difficult as communicating with Kallrez through the arcane array across Kil'jaeden's magical blockade.
 
@@ -78,7 +78,7 @@ Jace stood rooted, struggling to maintain his suppression of the violently churn
 
 He felt like he was no longer fighting against the Spirit's Song, but wrestling against the entire world -- these soldiers included.
 
-"He's provoking us, Khadgar!" He shouted, feeling like even the energy to force out those words was almost gone.
+"He's provoking us, Khadgar!" he shouted, feeling like even the energy to force out those words was almost gone.
 
 "I know..." Khadgar raised his hands and traced two circles in the air. "Hold on, Jace!"
 

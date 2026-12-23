@@ -90,7 +90,7 @@ Then he leaped after him… and the fireball detonated right behind him. The bla
 
 He patted out the flames on his trouser legs and checked the potions on his robe. A Mana Potion had shattered — no idea where the pieces had gone, just a few glass splinters stuck in the fabric. The other one seemed intact, and the Shadow Protection Potion was still good.
 
-Grede was fully shielded by the wall and hadn't taken the brunt of the flames, but the soldiers outside — though they'd pressed the attack the moment the dragon turned — the fight didn't seem to be going well either.
+Grede was fully shielded by the wall and hadn't taken the brunt of the flames, but for the soldiers outside — though they'd pressed the attack the moment the dragon turned — the fight didn't seem to be going well either.
 
 The dragon was roaring like a mad thing. Even badly wounded, it wasn't something a few dozen hastily assembled soldiers and militia could handle easily. They needed more reinforcements!
 

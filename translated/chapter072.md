@@ -8,7 +8,7 @@ In the game's original level-60 version, Varian had already been split into two 
 
 In the end, the black dragon didn't even want this puppet anymore.
 
-So, all the way up until the early level-80 version, when Varian reclaimed his throne and his whole personality and personally slew the black dragon princess, he was practically a nonentity. People just assumed he was an incompetent puppet king until he recovered.
+So, all the way up until the early level-80 version, when Varian reclaimed his throne and his whole personality, and personally slew the black dragon princess, he was practically a nonentity. People just assumed he was an incompetent puppet king until he recovered.
 
 But after actually living in Stormwind for a while, Jace realized he'd been overlooking the Varian Wrynn from before Onyxia's arrival.
 
@@ -84,7 +84,7 @@ Man, Jace's mind was already flooding with ideas.
 
 "If you just blurt that out like that, can the king actually refuse you? He's a young man not yet twenty, passionate about everything but knowing nothing about anything. He'd agree on the spot, and then I'd be the one scrambling to find you a place to live in Stormwind, where every inch of land costs a fortune. I'd be the one arguing and haggling with the nobles until every single property-owning lord in the city was furious at me, and I still might not find you your ideal place. And if I did manage to carve out a small house from some minor noble, do you think you could live there peacefully? Could you even survive in Stormwind? Those people are damned vampires — they'd never give up a single scrap of profit, even with the kingdom in crisis!"
 
-Jace had the feeling this guy wasn't actually complaining because of his own situation.
+Jace had the feeling this guy was actually complaining about his own situation.
 
 The baron sighed. "Make a more realistic request. Or just name something else — I'll discuss the possibilities with you. I think you should keep it within what ten gold can cover."
 

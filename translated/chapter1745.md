@@ -64,7 +64,7 @@ The purple flames blew out instantly, leaving only a patch of dark purple ash sc
 
 "Your mana seems much stronger than before, Jace," Vereesa said.
 
-"That's because I'm not crossing through Kil'jaeden's magic from Draenor to talk to Azeroth this time." Jace said. "Still, something feels off. I feel like..."
+"That's because I'm not crossing through Kil'jaeden's magic from Draenor to talk to Azeroth this time," Jace said. "Still, something feels off. I feel like..."
 
 "What?" Vereesa asked.
 

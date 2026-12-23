@@ -66,7 +66,7 @@ Seeing their "mother" thwarted, the whelps fluttering around them also lost thei
 
 Vereesa stared for a moment at the canopy obscured by the drifting black smoke and poison fog behind them, then asked, "Is she dead?"
 
-"I'm afraid…" Grede murmured, gripping the dragon's back.
+"I'm afraid not…" Grede murmured, gripping the dragon's back.
 
 Jace could clearly sense that although that evil vitality was still surging through the forest, it was dissolving like something melting away, fading from the range of his perception.
 

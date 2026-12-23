@@ -2,11 +2,11 @@
 
 That noon, Jace finished his Abjuration class and headed to the Slaughtered Lamb tavern.
 
-He planned to set out for Goldshire that afternoon, spend the night there, and then head to Duskwood the next day. Before setting out, he had to get all the potions for testing the incantation prepared.
+He planned to set out for Goldshire the next morning, spend the night there, and then head to Duskwood the next day. Before setting out, he had to get all the potions for testing the incantation prepared.
 
 He walked in and headed down to the basement. Something felt off about the dim room.
 
-He focused his senses and saw a snoring shadow lunge right up to him. He was about to dodge when he saw the felhound stop right in front of him, growling threateningly twice.
+He focused his senses and saw a snarling shadow lunge right up to him. He was about to dodge when he saw the felhound stop right in front of him, growling threateningly twice.
 
 "Basadim..."
 

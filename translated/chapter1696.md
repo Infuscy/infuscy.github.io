@@ -30,7 +30,7 @@ Father chuckled. "Would King Varian let his returning heroes go hungry, Henny?"
 
 Vereesa clasped her hands together and slowly sat down on a chair nearby. Jace collapsed onto another one beside her. He noticed Vic putting away his still-damp coat and asked, "You just got back too?"
 
-"Yeah." Vic said. "I've been spending a lot of time on the coast north of the harbor lately. I figured tonight you'd be at King Varian's banquet with the Alliance soldiers, so you wouldn't be coming by the canal. But your mother insisted I come home early and make sure everything was ready for you."
+"Yeah," Vic said. "I've been spending a lot of time on the coast north of the harbor lately. I figured tonight you'd be at King Varian's banquet with the Alliance soldiers, so you wouldn't be coming by the canal. But your mother insisted I come home early and make sure everything was ready for you."
 
 "Don't think she's overreacting, Jace." Father placed the sword King Terenas had given him by the door. "We heard a lot about what happened at Blackrock Spire. Orcs, black dragons, Dark Irons, black magic. For a while there, walking through the streets and overhearing the guards talking to people -- it felt like going back to the days when the Horde conquered Stormwind. Rumors everywhere, impossible to feel at ease."
 
@@ -56,9 +56,9 @@ A flash of white light streaked past the window, making his mother jump. Thunder
 
 "Ahem." Vic picked up a piece of pumpkin from his soup and chewed as he said, "I think it's better to avoid mentioning that name."
 
-"He's dead, Mr. Sesso. Finished by Archmage Khadgar's own hand." Vereesa said. "Nothing to worry about."
+"He's dead, Mr. Sesso. Finished by Archmage Khadgar's own hand," Vereesa said. "Nothing to worry about."
 
-"Ever since the Dark Portal opened and the orcs came, dead things come back, living things die -- nothing's certain." Vic said quietly.
+"Ever since the Dark Portal opened and the orcs came, dead things come back, living things die -- nothing's certain," Vic said quietly.
 
 Vereesa could only raise her eyebrows. The former guardsman wasn't entirely wrong. In the past, Jace might have thought his dad was oddly on point. But now, nothing was certain anymore.
 
@@ -76,11 +76,11 @@ Jace and Vereesa exchanged glances. Jace nodded. "It's true."
 
 "The plague didn't infect everyone in the tower, Dad." Jace took a sip of soup. "And the best clergy in the Alliance, the elite of the Church, including Lord Tirion Fordring and Turalyon, were all there."
 
-"That explains it." Henny said, relieved.
+"That explains it," Henny said, relieved.
 
 "Seems like a lot of the stories we heard were embellished." Vic also said. "Some people said most of the tower was infected, that Shadowforge City had turned into a plague town. A lot of folks in the Fighters Guild were even gleeful about it for a while. Honestly, even if the Dark Irons had suffered through a disaster like that, I wouldn't have shed any tears for them."
 
-"More importantly, Sola was there too." Jace said. "She used her magic to purify the rats and insects spreading the disease in the tower, protecting everyone."
+"More importantly, Sola was there too," Jace said. "She used her magic to purify the rats and insects spreading the disease in the tower, protecting everyone."
 
 "Ah, I almost forgot about her." Henny nodded. "That flower she gave us -- Tynax -- it's really something special."
 
@@ -94,6 +94,6 @@ Henny and Vic both froze. Jace stared wide-eyed at Vereesa too.
 
 "Wait... what did you say, Vereesa?" Vic asked.
 
-"Uh, I mean, a lot of adult dragons know shapeshifting spells, Mr. Sesso." Vereesa said. "Even though Sola technically isn't an adult yet, she's been well taken care of..."
+"Uh, I mean, a lot of adult dragons know shapeshifting spells, Mr. Sesso," Vereesa said. "Even though Sola technically isn't an adult yet, she's been well taken care of..."
 
 "A green dragon? She's a dragon in disguise?" Henny cut off Vereesa's words, stammering. "There was a dragon in this house?"

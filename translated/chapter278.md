@@ -4,7 +4,7 @@ After the morning Orcish class, Jace brought Vereesa's letter of guarantee to Ma
 
 He had wanted to peek at the contents, but the letter was carefully sealed, the wax stamped with Vereesa's Windrunner family crest — meant to give the impression it had made the long journey from Quel'Thalas to Elwynn.
 
-Entering the door, Malin was reciting something from memory. He frowned when he came in, still muttering a passage under his breath.
+When Jace came in, Malin was reciting something from memory. He frowned at the sight of him, still muttering a passage under his breath.
 
 "Master, the elven letter has arrived."
 
@@ -48,7 +48,7 @@ He pinched the letter, let out a long sigh, and said, "Centuries ago, when the G
 
 Jace nodded.
 
-"That said, you still need to work hard at your theory exam, my good student." Malin fixed his gaze on him. "Don't capsize in the apprentice-mage theory exam after going through so many dangers — even killing a dragonkin mage in a duel, Mr. Sesso. That would be too much to explain away."
+"That said, you still need to work hard at your theory exam, my good student." Malin fixed his gaze on him. "Don't come to grief in the apprentice-mage theory exam after going through so many dangers — even killing a dragonkin mage in a duel, Mr. Sesso. That would be too much to explain away."
 
 Jace asked, "When is the next apprentice-mage exam?"
 
@@ -68,7 +68,7 @@ Jace asked, "When is the next apprentice-mage exam?"
 
 "Necromancy?" Malin asked. "Related to Teron Gorefiend?"
 
-"Not my problem," Jace said. "There's a retired doctor in Grand Hamlet named Thomas Waller. I suspect he's been researching necromancy in order to bring his dead wife back to life."
+"It's not about me," Jace said. "There's a retired doctor in Grand Hamlet named Thomas Waller. I suspect he's been researching necromancy in order to bring his dead wife back to life."
 
 "What evidence do you have?" Malin asked. "That's a rather serious accusation, especially now, when Duskwood is in urgent need of all manner of doctors and herbalists."
 
@@ -84,6 +84,6 @@ Jace said, "His room carries the aura of necromancy. As a mage who has fought a 
 
 Jace said, "Something that can improve casting efficiency — like with mana, or…"
 
-Malin asked, puzzled, "There's an enchantment that works by keeping the wearer calm and focused, indirectly improving casting efficiency a little. Of course, if you're a manic patient, this sort of magic won't suddenly turn you into a scholar — it can only exert a slight influence."
+Malin said thoughtfully, "There's an enchantment that works by keeping the wearer calm and focused, indirectly improving casting efficiency a little. Of course, if you're a manic patient, this sort of magic won't suddenly turn you into a scholar — it can only exert a slight influence."
 
 "Then that one, Master," Jace said firmly.

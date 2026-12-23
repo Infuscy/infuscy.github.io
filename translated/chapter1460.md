@@ -1,6 +1,6 @@
 ## Chapter 1460: Traces of the Search
 
-"No comment on everything, huh." Jace said. "Aren't you Medivh's student? Why don't you have access?"
+"No comment on everything, huh," Jace said. "Aren't you Medivh's student? Why don't you have access?"
 
 "What kind of student controls his teacher's library, Jace?" Khadgar turned back to the construct. "Then can you at least tell me where Lady Aegwynn is in the tower right now, Curator? I'd like to meet her. Ask her a few things."
 
@@ -16,7 +16,7 @@
 
 "Can you provide the Great Library's borrowing records for the last two months, esteemed Curator?"
 
-"No comment." The Curator said coldly.
+"No comment," the Curator said coldly.
 
 "Let's step outside and talk." Jace pointed toward the exhibition hall's exit.
 
@@ -28,7 +28,7 @@ Back in the dark corridor between the old book section and the exhibition hall, 
 
 "If Aegwynn is in the tower, go find her and ask?" Jace said. "I have a feeling... she wants to see us."
 
-"Wants to see us." Khadgar said. "By sending an ancient dragon that magic could barely touch to ambush us? Forcing us to perform on Karazhan's big stage? Trapping us between two arcane constructs? And letting her dear husband deliver the finishing blow?"
+"Wants to see us," Khadgar said. "By sending an ancient dragon that magic could barely touch to ambush us? Forcing us to perform on Karazhan's big stage? Trapping us between two arcane constructs? And letting her dear husband deliver the finishing blow?"
 
 "Unless it's some kind of trial." He pinched the bridge of his nose. "She wants to test us."
 
@@ -38,7 +38,7 @@ Back in the dark corridor between the old book section and the exhibition hall, 
 
 "Guardian?!" Khadgar stared. "Don't just say whatever comes to mind, demon. We have enough trouble as it is!"
 
-"I was just joking, mage." Morophil said. "Don't get worked up."
+"I was just joking, mage," Morophil said. "Don't get worked up."
 
 "Forget I ever mentioned trials." Khadgar shook his head. "And it's not just obstacles either. What about Little Red? What was that whole bizarre play about being afraid of demons supposed to mean?"
 
@@ -66,9 +66,9 @@ He'd just used his knowledge of the twisted relationship between Nielas Aran and
 
 At the same time, he felt he was beginning to understand Velen's suffering. Foreknowledge wasn't always a blessing. Sometimes it was more like a curse — especially when you had no idea whether it was even true.
 
-"We still need to find a way to question the Curator." Jace said. "See if we can pry more information out of it. Doesn't seem very smart to me."
+"We still need to find a way to question the Curator," Jace said. "See if we can pry more information out of it. Doesn't seem very smart to me."
 
-"The problem isn't whether it's smart." Khadgar said quietly. "The problem is that a lot of the arcane guardians in Karazhan have already gone rogue. How do you know the Curator won't turn on us if you keep pushing its boundaries?"
+"The problem isn't whether it's smart," Khadgar said quietly. "The problem is that a lot of the arcane guardians in Karazhan have already gone rogue. How do you know the Curator won't turn on us if you keep pushing its boundaries?"
 
 "Is there a magic artifact that could give us higher authority?" Jace asked. "Something Medivh left behind, maybe. You'd know."
 
@@ -78,17 +78,17 @@ Jace said, "I just fought him and had to drag his wife into it. I'd be lucky if 
 
 Wait. Why not use sympathetic magic? If Aegwynn had come back to Karazhan and asked Aran's shade to help her find specific books in the Great Library, his shade should have left clear enough traces.
 
-"Use sympathetic magic, Khadgar." Jace said.
+"Use sympathetic magic, Khadgar," Jace said.
 
 "Use sympathetic magic to track Aegwynn?!" Khadgar inhaled sharply, as if he'd heard something earth-shattering. "The Order of Tirisfal tracked Aegwynn for how many years — how many people died trying — and you only now think of using sympathetic magic on her?!"
 
-"To track Nielas Aran's traces. Strictly speaking, his shade's traces." Jace said. "We gamble that what he said about helping Aegwynn was about the task she gave him on this visit to Karazhan."
+"To track Nielas Aran's traces. Strictly speaking, his shade's traces," Jace said. "We gamble that what he said about helping Aegwynn was about the task she gave him on this visit to Karazhan."
 
 "That is actually a workable idea." The mage narrowed his eyes. "Didn't know you knew about that. Aren't you an apprentice mage? Does the Wizard's Sanctum teach this kind of stuff to apprentices?"
 
-"Never mind where I learned it, Khadgar. I already know how to summon all kinds of demons." Jace said.
+"Never mind where I learned it, Khadgar. I already know how to summon all kinds of demons," Jace said.
 
-"Fair enough." Khadgar said.
+"Fair enough," Khadgar said.
 
 Jace certainly wasn't going to tell Khadgar that he'd read about it in a novel where Khadgar was the main character.
 

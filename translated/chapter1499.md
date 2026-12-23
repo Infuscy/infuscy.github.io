@@ -4,7 +4,7 @@
 
 "If it's too much trouble, forget it," Jace said.
 
-"Technically, as the Kingdom of Stormwind's court mage and King Varian's magical advisor, getting permission to visit shouldn't be that hard." Amy said. "You just need to apply to the warden, Archmage Kassan. You don't even need the council's approval. Though, in your case, I imagine Archmage Kassan would report it to the council."
+"Technically, as the Kingdom of Stormwind's court mage and King Varian's magical advisor, getting permission to visit shouldn't be that hard," Amy said. "You just need to apply to the warden, Archmage Kassan. You don't even need the council's approval. Though, in your case, I imagine Archmage Kassan would report it to the council."
 
 "That's fine." Jace joked, "As long as they don't think I'm trying to break someone out."
 
@@ -52,7 +52,7 @@ Amy pulled out a small notebook and flipped through it. "Got it. I'll definitely
 
 "Do you think he'll get it?" Jace asked.
 
-"Very likely, especially since Archmage Khadgar has announced he won't compete." Amy said. "Master Runeweaver is a strong opponent, but because of the Expedition's experience, Archmage Vargoth is much more popular. You brought him back from Draenor, Jace. I'm sure he'll be willing to help."
+"Very likely, especially since Archmage Khadgar has announced he won't compete," Amy said. "Master Runeweaver is a strong opponent, but because of the Expedition's experience, Archmage Vargoth is much more popular. You brought him back from Draenor, Jace. I'm sure he'll be willing to help."
 
 "I hope so," Jace said.
 
@@ -76,7 +76,7 @@ Jace placed Ursula's letter on the table. "I'm delivering a letter for a friend.
 
 "Have we met?" Jace asked.
 
-"Ursula Deline is an extremely cautious woman. She would never trust just anyone to deliver this letter." Egan said. "Unless you are Jace Sesso himself."
+"Ursula Deline is an extremely cautious woman. She would never trust just anyone to deliver this letter," Egan said. "Unless you are Jace Sesso himself."
 
 "So by now, in Dalaran, everyone knows I'm close friends with the alchemist Deline?" Jace said.
 
@@ -98,9 +98,10 @@ He regretted it the moment he said it. But it was too late.
 
 "I can fight?" Needleflame's eyes lit up — literally. Her dragon eyes almost burst through the disguise.
 
-"Ahem. There's something more interesting than that, Needleflame." Jace said. "Didn't you want to see the Violet Hold? Come with me. We're going to the prison."
+"Ahem. There's something more interesting than that, Needleflame," Jace said. "Didn't you want to see the Violet Hold? Come with me. We're going to the prison."
 
 "You'll actually take me?!"
+
 "Take Sola's hand. We're leaving."
 
 If this were any other city, the Violet Hold would be beautiful enough to not look like a prison at all. Peering in through the entrance, there were exquisite stone pillars, gates carved with wing-like arcane runes, purple-red brickwork, silver-white walls... But situated at the eastern edge of Dalaran, surrounded by even more fantastical structures, it gave off an air of solemn grandeur.

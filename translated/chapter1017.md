@@ -38,13 +38,13 @@ Vereesa let out a heavy, stifled breath. "I can't keep going like before, Jace. 
 
 "I'm much better now, Vere," Jace said gently.
 
-"Don't comfort me, Jace. Don't let me slack off again. What I need now is more grueling practice." Vereesa grit her teeth, tested the bow in her hands, and stepped back into the rain.
+"Don't comfort me, Jace. Don't let me slack off again. What I need now is more grueling practice." Vereesa gritted her teeth, tested the bow in her hands, and stepped back into the rain.
 
 "Then do you need this?" Jace asked, lifting the package in his arms.
 
 Vereesa glanced over curiously, then lowered her bow. "What is this?"
 
-"New boots." Jace said. "A gift I brought back from Ironforge."
+"New boots," Jace said. "A gift I brought back from Ironforge."
 
 "Mm." Vereesa looked at the old boots on her feet and smiled. "Since when do you think of buying me gifts, huh?"
 
@@ -54,7 +54,7 @@ As he spoke, Jace set the package down on the rack beside them and opened it. Ve
 
 "Light above, what kind of hide is this… doesn't seem like dragonhide, but it's not inferior in the slightest. It's not really dragonhide, is it? But this color — white with a greenish tint — won't Sola be angry if she sees it?"
 
-"As if I'd make boots out of green dragon hide, Vere." Jace said. "Remember that time we went to Maraudon, that legendary crocolisk I mentioned to Grede?"
+"As if I'd make boots out of green dragon hide, Vere," Jace said. "Remember that time we went to Maraudon, that legendary crocolisk I mentioned to Grede?"
 
 "Ah, some impression of it." Vereesa nodded.
 
@@ -62,19 +62,19 @@ Jace continued explaining, "Earlier I sold the information to a hunters' guild i
 
 "Light above." Vereesa looked like she wanted to laugh but held it back. She lifted the boots and said softly, "I really thought that legend was just something the dwarves made up…"
 
-"Try them on." Jace said.
+"Try them on," Jace said.
 
-"It's raining right now, and I haven't even washed my feet yet, Jace. I'm afraid I'll get the boots dirty." Vereesa said, her brows lowering.
+"It's raining right now, and I haven't even washed my feet yet, Jace. I'm afraid I'll get the boots dirty," Vereesa said, her brows lowering.
 
 "What's there to worry about?" Jace said. "These are battle boots made for rangers and warriors like you. If a little rain could ruin them, they wouldn't be worth anything at all."
 
 "But these are a gift from you." Vereesa smiled.
 
-"Then it matters even less." Jace said. "I'm the one telling you to try them on, after all."
+"Then it matters even less," Jace said. "I'm the one telling you to try them on, after all."
 
 "All right, all right." Vereesa set her bow aside, and the tense look on her face had already relaxed.
 
-The ranger happily kicked off her old boots and swapped on the new shoes. She strutted back and forth a few times with the same solemn air as those spellbreakers patrolling back and forth in Quel'Thalas, then puffed out her chest, barely containing her smile. "Ah, there really is a difference with good things. You didn't secretly find a mage to enchant these boots, did you? They feel both light and sturdy — not like a material that could grow naturally on a wild beast."
+The ranger happily kicked off her old boots and swapped into the new pair. She strutted back and forth a few times with the same solemn air as those spellbreakers patrolling back and forth in Quel'Thalas, then puffed out her chest, barely containing her smile. "Ah, there really is a difference with good things. You didn't secretly find a mage to enchant these boots, did you? They feel both light and sturdy — not like a material that could grow naturally on a wild beast."
 
 "I haven't had time to enchant them yet, but these boots can clearly take some very powerful magic. Maybe that's exactly why the dwarves call it the Crocolisk God!" Jace said, leaning against the empty weapon rack beside him. "Since you like them, I'll go to the Wizard's Sanctum… ah, I just remembered we've got a member of the Kirin Tor's Council of Six staying here. When I get back from Booty Bay, I'll ask him to take a look and see if he can enchant these boots with something useful…"
 
@@ -106,13 +106,13 @@ Back at his rented room, Jace opened the door. Morophil was sitting there, idly 
 
 "Bring that thing out, Morophil." Jace rubbed his fingers together.
 
-"At once, master. I've been guarding this gift you prepared for the Lady Windrunner with my life." Morophil said as she dragged the bundle out from under the bed.
+"At once, master. I've been guarding this gift you prepared for the Lady Windrunner with my life," Morophil said as she dragged the bundle out from under the bed.
 
 "What life, you demon?" the imp jeered from the window.
 
 "Then with my… soul." Morophil corrected herself, glaring at him.
 
-"Truly, Stormwind is far too dangerous. You must have put in tremendous effort to protect this." Jace said as he took the bundle. The succubus rolled her eyes at Jace. Vereesa looked on with the expression of someone enjoying the show.
+"Truly, Stormwind is far too dangerous. You must have put in tremendous effort to protect this," Jace said as he took the bundle. The succubus rolled her eyes at Jace. Vereesa looked on with the expression of someone enjoying the show.
 
 "In any case, this thing… is absolutely precious, Vere." Jace handed the bundle to Vereesa.
 
@@ -122,7 +122,7 @@ When she was halfway through opening it, she twitched her nose — her keen sens
 
 "This is animal… no, how could there be such a, uh, what kind of animal's sinew is this?" Vereesa sniffed it and said softly. "Restorative Potion, wait… this can't be…"
 
-"It is." Jace said. "This is Onyxia's tendon, Vere. I was thinking of making it into a bow."
+"It is," Jace said. "This is Onyxia's tendon, Vere. I was thinking of making it into a bow."
 
 Vereesa's eyes went wide at once. Her lips trembled a couple of times. She looked at Jace, not knowing what to say.
 

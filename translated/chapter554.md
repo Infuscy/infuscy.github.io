@@ -26,7 +26,7 @@ Just then, he felt a rush of clean air sweep over him, scouring away the foul st
 
 That was clearly Mosa's magic. The tauren had finally been willing to heal him.
 
-Jace watched the tauren finish casting on him — then a satyr with a dagger like a tree branch charged in from behind her in one quick stride. Grede threw himself straight in front of her and took the stab on his body, then smashed the satyr's skull in with one hammer blow, kicked its body aside, and swung his axe to engage two more satyrs closing in from the other side.
+Jace watched the tauren finish casting on him — then a satyr with a dagger like a tree branch charged in from behind her in one quick stride. Grede threw himself straight between them and took the stab on his body, then smashed the satyr's skull in with one hammer blow, kicked its body aside, and swung his axe to engage two more satyrs closing in from the other side.
 
 Grede had already awakened his Avatar. He stood a good head taller than before — still not as tall as the tauren, but far broader. Every satyr struck by his war hammer was sent flying, utterly unable to match his strength. Even when a satyr's blade hacked or slashed into him, he just turned and struck back as if nothing had happened, hammering the reckless demon that dared harm him clean out of shape.
 

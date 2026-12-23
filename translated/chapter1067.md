@@ -22,7 +22,7 @@ Vereesa brought the earring up next to the gem. The voice within murmured, "I ca
 
 The voice in the gem answered, "Back then, Ysera's magic didn't completely destroy this temple — which made us overlook the danger lurking here. Not until the Atal'ai successfully completed their summoning ritual, threatening even the Emerald Dream with this evil, did Ysera realize the problem. She had to restore the Emerald Dream as quickly as possible, so she sent me to lead the green dragons here, into this swamp."
 
-"Before coming here, I'd already prepared to fight the Soulflayer to the death. But after defeating many of the Atal'ai's guards and entering the temple, I realized the Atal'ai hadn't actually summoned Hakkar's true form — only his avatar. Still, the avatar was dangerous enough. After all, its descent had even disrupted the peace and balance of the Emerald Dream. And its avatar was the most important step toward his true arrival. But I didn't consider all that at the time. Hakkar's avatar, powerful as it was, couldn't withstand an assault from me and my companions. His immortal form was broken as the souls the trolls sacrificed to him ran out. His body was torn apart, his feathers melted by acid, his bones shattered…"
+"Before coming here, I'd already prepared to fight the Soulflayer to the death. But after defeating many of the Atal'ai's guards and entering the temple, I realized the Atal'ai hadn't actually summoned Hakkar's true form — only his avatar. Still, the avatar was dangerous enough. After all, its descent had even disrupted the peace and balance of the Emerald Dream. And that avatar was the most important step toward his true arrival. But I didn't consider all that at the time. Hakkar's avatar, powerful as it was, couldn't withstand an assault from me and my companions. His immortal form was broken as the souls the trolls sacrificed to him ran out. His body was torn apart, his feathers melted by acid, his bones shattered…"
 
 The voice in the gem fell silent for a long while before continuing. "But we realized this didn't stop the evil here from corroding that pool — and the entire swamp. The avatar's remains weren't losing power the way we'd imagined they would after its soul departed. A deeper cleansing and restoration of the entire region was needed."
 
@@ -34,7 +34,7 @@ The voice in the gem fell silent for a long while before continuing. "But we rea
 
 "You chose to let the green dragons consume Hakkar's avatar, hoping your own power would cleanse this temple quickly," Jace said.
 
-"Yes." The voice in the gem said. "With Ysera's instructions, I shouldn't have taken the problem here so lightly."
+"Yes," the voice in the gem said. "With Ysera's instructions, I shouldn't have taken the problem here so lightly."
 
 Jace now understood why the green dragons here had completely severed their connection to the Emerald Dream — and why the Atal'ai priests had planned to use these dragons' blood to summon Hakkar once more.
 
@@ -48,7 +48,7 @@ The voice in the gem fell quiet for a time, then asked, "How is the swamp outsid
 
 "Though the situation outside isn't exactly great, at least it has nothing to do with the filth in this temple, dragon." Grede stepped forward, examining the gem from side to side. "Are you trapped inside this gem? How do we get you out — smash it open? Is this some kind of troll sealing stone?"
 
-"No, no." The voice in the gem said. "This is my own gem. When I realized the corruption of my legion had grown beyond reversing, I sealed the still-lucid part of my consciousness inside this gem. That way, even if my physical body decayed, the cultists couldn't fully claim my power. Still, I couldn't stop my corrupted flesh from trying to devour the will inside the gem — it just never managed it. But this also protected my essence from being exploited by those trolls, which was a blessing in disguise."
+"No, no," the voice in the gem said. "This is my own gem. When I realized the corruption of my legion had grown beyond reversing, I sealed the still-lucid part of my consciousness inside this gem. That way, even if my physical body decayed, the cultists couldn't fully claim my power. Still, I couldn't stop my corrupted flesh from trying to devour the will inside the gem — it just never managed it. But this also protected my essence from being exploited by those trolls, which was a blessing in disguise."
 
 "You know what to do, Somaelir. Place this gem in the Essence Font, and my consciousness can be fully cleansed and restored. Then I can return to the Emerald Dream on my own."
 
@@ -80,13 +80,13 @@ Yes — Jace guessed that the Atal'ai high priest Jammal'an had summoned Hakkar'
 
 The group walked over to the steps. The voice chanted something in Draconic that Jace couldn't quite follow — but nothing happened.
 
-"My apologies, everyone. With only this gem's power… I can't manage it anymore. This is a magical seal that can only be opened by a pure and healthy member of the Green Dragonflight." The voice in the gem said.
+"My apologies, everyone. With only this gem's power… I can't manage it anymore. This is a magical seal that can only be opened by a pure and healthy member of the Green Dragonflight," the voice in the gem said.
 
 "Can't Sola do it?" Grede asked anxiously.
 
 "I… I…" Sola hesitated. "Even Father's voice can't do it — how could I?"
 
-"You can, my child." The voice in the gem said. "I can feel that by the time you reached here, you'd already exhausted your strength and endured too much pain. Even if these things can't help you find and kill that evil Hakkar cult leader, they can at least help you leave this temple safely. I don't want any more green dragons trapped here because of me."
+"You can, my child," the voice in the gem said. "I can feel that by the time you reached here, you'd already exhausted your strength and endured too much pain. Even if these things can't help you find and kill that evil Hakkar cult leader, they can at least help you leave this temple safely. I don't want any more green dragons trapped here because of me."
 
 "But…"
 
@@ -140,6 +140,6 @@ After all, even for a family like the Windrunners, a treasure sword wielded by a
 
 "Take it, Vereesa." Sola pressed the hilt into the elf's hand.
 
-"All right… thank you, Sola." Vereesa said reluctantly. "Let me hold it for now — we'll discuss it properly once we're outside, because this really is too valuable."
+"All right… thank you, Sola," Vereesa said reluctantly. "Let me hold it for now — we'll discuss it properly once we're outside, because this really is too valuable."
 
 "Did I mishear that?" Grede muttered nearby. "There's actually something you consider too valuable…"

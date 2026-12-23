@@ -48,7 +48,7 @@ Or perhaps he could see hope of learning it, but it would be hard to put to prac
 
 "Not entirely without a way," the imp said, jumping out of the demon bag and holding the bag of soul shards. "As long as my master finds a way to make me stronger... perhaps I'll have enough mana to cast Curse of Tongues! How about it?"
 
-Jace asked, "I've already given you several soul shards, haven't you? Have you gotten stronger now?"
+Jace asked, "I've already given you several soul shards, haven't I? Have you gotten stronger now?"
 
 The imp said immediately, "Of course! I'm much more powerful now than when I first came to Azeroth. But still not strong enough. Oh, my master..."
 

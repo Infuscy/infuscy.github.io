@@ -24,11 +24,11 @@ Khadgar squinted, clasped his hands behind his back, and gazed at the black, sco
 
 "What was he thinking about?" Jace asked.
 
-"I don't know either." Khadgar said. "But it definitely wasn't about a nest of Nathrezim hiding in Ironforge, planning to sway minds with rumors and paint him as some new evil dragon."
+"I don't know either," Khadgar said. "But it definitely wasn't about a nest of Nathrezim hiding in Ironforge, planning to sway minds with rumors and paint him as some new evil dragon."
 
 Jace chuckled. "They told you?"
 
-"That little black dragon's mouth runs like a Gnomeregan machine gun, non-stop. Hard not to hear it." The mage said. "But honestly, I'm not surprised either."
+"That little black dragon's mouth runs like a Gnomeregan machine gun, non-stop. Hard not to hear it," the mage said. "But honestly, I'm not surprised either."
 
 "When I learned Nefarian had gotten an Ata'mal Crystal from the Burning Legion, I already suspected dreadlords might be involved. We'd heard in Draenor that Kil'jaeden had sent Nathrezim to search for the lost Ata'mal Crystals. Combined with the rumors of scythe-wielding Dark Riders and plagues spreading in Lordaeron — which we've discussed before..."
 
@@ -44,7 +44,7 @@ Jace chuckled. "They told you?"
 
 "What do you mean?" Jace asked.
 
-"Become that hero." Khadgar said. "Become the hero who ended the Orc Wars. The dragon-slaying hero who defeated the black dragon prince Nefarian atop Blackrock Spire. Become the hero who won the third Windrunner sister — beloved and admired by both Quel'Thalas and the human kingdoms. And this time, even the High King newly crowned in the Molten Core, or the beautiful and deadly Windrunner princess herself, can't steal your glory."
+"Become that hero," Khadgar said. "Become the hero who ended the Orc Wars. The dragon-slaying hero who defeated the black dragon prince Nefarian atop Blackrock Spire. Become the hero who won the third Windrunner sister — beloved and admired by both Quel'Thalas and the human kingdoms. And this time, even the High King newly crowned in the Molten Core, or the beautiful and deadly Windrunner princess herself, can't steal your glory."
 
 "The Sons of Lothar, returned from Draenor. Hundreds of soldiers from every kingdom who fought in this Blackrock campaign. The Prince of Stromgarde, for one. And King Varian Wrynn. They're all your allies. They can all testify to what you did here. No matter how the kings, nobles, and high mages who've doubted you in the past see you — they can't just blow away the people's flowers and applause with a puff of air."
 
@@ -64,7 +64,7 @@ Jace handed over the soul shard. Khadgar examined it from all sides and continue
 
 Jace nodded. "About the Nathrezim — do you know Onyxia is still alive? I'm planning to go to Kalimdor to find her and ask about Nefarian."
 
-"Vaelastrasz mentioned it." Khadgar said. "Are you sure she'll be willing to talk?"
+"Vaelastrasz mentioned it," Khadgar said. "Are you sure she'll be willing to talk?"
 
 "As long as she wants to take down the demons who destroyed Blackwing Lair's nest," Jace said.
 
@@ -72,6 +72,6 @@ Jace nodded. "About the Nathrezim — do you know Onyxia is still alive? I'm pla
 
 "What is it?" Jace opened the box. Inside was something like a piece of obsidian shard, with silvery liquid flowing inside its black, translucent shell.
 
-"The Kirin Tor found it on Nefarian's horn." Khadgar said. "Back when Lord Daval Prestor visited Lordaeron's capital, his nephew wore this treasure around his neck. Many mages and nobles had very vivid memories of this strange jewel... Thinking about it now, that young Prestor was probably Nefarian himself."
+"The Kirin Tor found it on Nefarian's horn," Khadgar said. "Back when Lord Daval Prestor visited Lordaeron's capital, his nephew wore this treasure around his neck. Many mages and nobles had very vivid memories of this strange jewel... Thinking about it now, that young Prestor was probably Nefarian himself."
 
 No doubt about it. This was Neltharion's Tear.

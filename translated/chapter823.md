@@ -32,7 +32,9 @@ He continued, "I have to admit, my alchemist friend asked me to find traces of f
 
 "For now, the only way to quickly find suitable high-quality arrows is this one. If we'd come to Kalimdor to hunt, the standards wouldn't need to be this high." Vereesa smiled. "Or we could go to the coast and see if there are any naga around. Legend has it that the sea witches' arrows are inherited from the ancient Kaldorei empire — they can bear any enchantment, no matter how powerful."
 
-"You're not actually serious about that, are you, little elf?" Grede couldn't help but ask. "What do you think." Vereesa gave him a sidelong glare.
+"You're not actually serious about that, are you, little elf?" Grede couldn't help but ask.
+
+"What do you think?" Vereesa gave him a sidelong glare.
 
 Jace said, "Actually, that's what I was thinking too, I mean… going to the Kaldorei. We can resupply other things there while we're at it. We drank some potions fighting the dragonkin earlier — those were all supposed to be saved for Winterspring, but we've already used up a fair bit on the way."
 
@@ -44,7 +46,9 @@ Jace nodded. He noticed that the spot Vereesa was pointing at was very close to 
 
 At the mention of Mosa, everyone fell silent for a moment. After a while Vereesa said, "That tauren chief, Baine — did you listen carefully to what he said? He said Mosa wanted to find allies, and the allies were…"
 
-"From another world," Grede imitated Baine's slow tone. "What does that mean?" Vereesa said.
+"From another world." Grede imitated Baine's slow tone.
+
+"What does that mean?" Vereesa said.
 
 "It might not mean anything at all," Grede said. "To the tauren, Ashenvale could be another world. Maybe Baine's Common isn't good enough and he meant to say another region, or another culture."
 
@@ -120,7 +124,7 @@ Both Jace and Vereesa nodded, though he didn't know whether they could still fin
 
 Grede flung his cloak to the ground and plopped down on it, then hugged his already-spotless golden round shield over himself like a blanket and said, "Then it's settled, you two. Next stop, Ashenvale. I'm going to sleep with my precious baby."
 
-Jace glanced at the big cloth bag wrapped in insect-carapace armor beside him. "This is your precious baby, then what about the armor General Shandris Feathermoon gave you?"
+Jace glanced at the big cloth bag holding the insect-carapace armor beside him. "If this is your precious baby, then what about the armor General Shandris Feathermoon gave you?"
 
 "They're all my babies, all of…" Grede kicked the bag with his foot and mumbled drowsily, "Good night, you three."
 

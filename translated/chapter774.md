@@ -18,7 +18,7 @@ The deafening roar of the tram grinding against the rails filled the air. It was
 
 The intense vibration soon numbed Jace's legs and made it hard to stay upright, until a strong hand grabbed him from behind and hauled him behind a stack of crates. It was a dwarf.
 
-This dwarf and two other gnomes lashed Jace firmly to the cargo with ropes. They were probably the cargo escorts. At some point they'd all put on goggles and heavy coats, dressed like a crew of pilots.
+This dwarf and two gnomes lashed Jace firmly to the cargo with ropes. They were probably the cargo escorts. At some point they'd all put on goggles and heavy coats, dressed like a crew of pilots.
 
 Given how terrifyingly fast this tram hurtled along, the outfit was perfectly reasonable.
 

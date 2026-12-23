@@ -16,7 +16,7 @@ The town was much larger than Jace had imagined. He'd heard there was a small to
 
 But actually walking into it now caught him off guard. The town looked about the size of Lakeshire — several streets, a town center, a marketplace, even a small chapel.
 
-Though many ruined buildings looked like they hadn't been destroyed by Karazhan's explosion, but had been abandoned long before it. That wasn't surprising, though.
+Many ruined buildings looked like they hadn't been destroyed by Karazhan's explosion, but had been abandoned long before it. That wasn't surprising, though.
 
 When Medivh lived in the tower, he did often go out to help nearby villagers and townsfolk, and was amiable and tolerant. But that couldn't reverse the terrifying reputation he'd earned in this world. Things like destroying the vanguard of the Gurubashi troll army from Stormwind's walls with a single spell, killing his own father on the day he came of age, having a split personality, being mentally unstable, possessed by a demon...
 
@@ -74,7 +74,7 @@ Morophil looked up at the broken windows high in the dark tower. "Can we just fl
 
 "So we sneak in and risk getting caught?" Khadgar used his fingers to mimic a little walking figure. "I'm not planning to use Blink, teleportation, phased invisibility, or any spatial magic in or near Karazhan. Lady Morophil has her shadow concealment. You and I will have to rely on the skills we picked up as kids sneaking around. If we get caught, Jace, neither of us can explain ourselves. Your peaceful days and my reputation would both go down the drain."
 
-"Sounds like not much of a loss." Jace muttered under his breath.
+"Sounds like not much of a loss," Jace muttered under his breath.
 
 Khadgar smacked his lips but said nothing.
 
@@ -82,6 +82,6 @@ Khadgar smacked his lips but said nothing.
 
 The archmage was still peering toward the courtyard. He slowly turned back at Jace's words. "You know Karazhan has a back door?"
 
-"I don't know." Jace said with an innocent look. "But a wizard tower as big as a castle — it can't not have a back door, can it? It's not the Tower of Ilgalar."
+"I don't know," Jace said with an innocent look. "But a wizard tower as big as a castle — it can't not have a back door, can it? It's not the Tower of Ilgalar."
 
 Khadgar stroked his beard and jabbed a thumb behind him. "Let's go check. I'm not sure if that path is still passable."

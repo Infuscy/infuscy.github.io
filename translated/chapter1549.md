@@ -36,11 +36,11 @@ Jace knew this wasn't just the pain of absolute heat. He could hear roaring flam
 
 Further in, there was chanting. Countless elementals were intoning "Ragnaros."
 
-Those voices were like a spell, driving the heat at the lowest depths of Shadowforge City, baking Jace — who could understand elemental language — like an outsider.
+Those voices were like a spell, driving the heat at the lowest depths of Shadowforge City, baking Jace — who could understand elemental language — as the outsider he was.
 
 After walking through this wide cavern for a while, the surroundings seemed to quiet down. The sound of the distant lava river was muffled as if behind countless walls.
 
-The elementals' chanting rose and fell to a lower level, with only the occasional sound of falling stones from deeper ahead.
+The elementals' chanting subsided to a lower level, with only the occasional sound of falling stones from deeper ahead.
 
 But the temperature was still rising, higher and higher.
 
@@ -70,9 +70,9 @@ This was a molten giant. Jace knew it was the same kind of being as Bael'Gar out
 
 But Bael'Gar looked more like a living giant, while this one seemed like a piece that had just sheared off a solidified black boulder. Just looking at it, it was hard to tell where its arms and legs were.
 
-"State your purpose, worshippers." The giant rumbled.
+"State your purpose, worshippers," the giant rumbled.
 
-"We wish to meet with Baron Geddon, great guardian of the Molten Core." Gerstahn shouted in Elemental. "Twilight's Hammer brings important intelligence from the outside world."
+"We wish to meet with Baron Geddon, great guardian of the Molten Core," Gerstahn shouted in Elemental. "Twilight's Hammer brings important intelligence from the outside world."
 
 The great rock was silent for a moment. Then a crack wider than the eyes opened below them — a mouth — and let out a deep, rumbling roar.
 

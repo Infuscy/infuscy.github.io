@@ -2,7 +2,7 @@
 
 What spell was it — invisibility?
 
-Well, even if it's invisibility, you've still got to jump out and hit me. Jace kept his eyes locked on the room in front of him, ready to strike the moment an apparition appeared and then draw his blade. He didn't remember the naga carrying any weapon. She was going to fight him bare-handed?
+Well, even if it's invisibility, you've still got to jump out and hit me. Jace kept his eyes locked on the room in front of him, ready to draw his blade across it the moment an apparition appeared. He didn't remember the naga carrying any weapon. She was going to fight him bare-handed?
 
 So what if she was a serpent-woman? Now that her tail was chopped off, she wasn't going to strangle him with it, was she?
 
@@ -36,7 +36,7 @@ The naga cried out, slamming into the wall behind her, trying to escape — but 
 
 "Hss… hss!"
 
-The sea-witch's arms kept clawing at the wall behind her. Jace gritted his teeth, forced himself to stay calm, rushed forward, and kicked her in the back, knocking the already off-balance, tail-less sea-witch to the ground. He stepped on her head and brought the blade down on her neck — but it didn't chop all the way through. The naga broke free of Jace with some freakish strength, the half-severed neck still attached to the head by a strip of skin, and madly bolted for the stairs, sobbing and shrieking as she fled — though all that came out were strange, clicking "kacha-kacha" sounds.
+The sea-witch's arms kept clawing at the wall behind her. Jace gritted his teeth, forced himself to stay calm, rushed forward, and kicked her in the back, knocking the already off-balance, tail-less sea-witch to the ground. He stepped on her head and brought the blade down on her neck — but it didn't chop all the way through. The naga broke free of Jace with some freakish strength, her half-severed head still hanging on by a strip of skin, and madly bolted for the stairs, sobbing and shrieking as she fled — though all that came out were strange, clicking "kacha-kacha" sounds.
 
 Jace wanted to give chase, but his legs felt like they'd been filled with lead. A wave of intense nausea surged up.
 

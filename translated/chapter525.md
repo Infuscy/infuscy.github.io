@@ -32,7 +32,7 @@ The centaur's strides were enormous. Even retreating, it moved at an absurd pace
 
 Vereesa had her bow drawn on the centaur, arrow nocked. Jace gently pressed her arm down. "Forget it. If we kill one, the rest of the centaur might hunt us through the whole of the Needles. The road ahead would only get harder."
 
-The elf shot Jace a look, then nodded and lowered her bow. Morophil, who'd appeared from further off, also stopped her chase and slapped her arms in boredom.
+The elf shot Jace a look, then nodded and lowered her bow. Morophil, who'd appeared from further off, also stopped her chase and spread her hands in boredom.
 
 Vereesa went over to the beast, wanting to check its wounds, but it snarled and backed several paces, kicking up a cloud of dust.
 
@@ -58,7 +58,7 @@ The creature wore a heavy sand-blocking leather outer robe and gripped a wooden 
 
 "I've never heard that language!" Sazeno said.
 
-"Probably the tauren's own tongue. This one doesn't speak Common," Jace thought for a moment. "I remember tauren can also commune with the elements. Grede, try speaking to it in the language you use to address the elements. See how it reacts."
+"Probably the tauren's own tongue. This one doesn't speak Common." Jace thought for a moment. "I remember tauren can also commune with the elements. Grede, try speaking to it in the language you use to address the elements. See how it reacts."
 
 "Uh… uh… I, uh…" Grede muttered for a while, then mumbled a string in the elemental tongue. His hammer actually crackled with a flicker of lightning. The tauren looked dazed — whether from Grede's elemental speech or the sudden elemental discharge from the hammer.
 

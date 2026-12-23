@@ -30,7 +30,7 @@ Once he got his bearings, the feeling through his Soul Link became clearer. Befo
 
 "At least nothing went wrong." Jace looked at the fire elemental guards slowly crossing the Dark Iron bridge in the distant abyss. "Where's Sazeno?"
 
-"That imp is with Needleflame. That way, if something urgent comes up, they can let you know inside." The demon said.
+"That imp is with Needleflame. That way, if something urgent comes up, they can let you know inside," the demon said.
 
 "Mm." Jace nodded and glanced at her. In that instant, that festering demon corpse from the dark hall suddenly crashed back into his mind.
 
@@ -50,15 +50,15 @@ That must be what Jace was worried about. It had to be.
 
 The sayaad followed behind him, her voice soft. "Why did I read... fear in your emotions when you looked at me?"
 
-"Just got hit by a Fear spell." Jace said.
+"Just got hit by a Fear spell," Jace said.
 
-"You got hit by Fear? Sounds like something interesting happened in there." Morophil said in Demonic. "But you still won. I picked up some bits from that emperor and a noble's conversation. Not being able to see your dark magic run wild in that tomb is causing me genuine pain."
+"You got hit by Fear? Sounds like something interesting happened in there," Morophil said in Demonic. "But you still won. I picked up some bits from that emperor and a noble's conversation. Not being able to see your dark magic run wild in that tomb is causing me genuine pain."
 
 Jace smiled faintly, but his mind was still full of images from his duel with Doom'rel. Brief, but left a deep impression.
 
 Doom'rel was an incredibly powerful warlock, even as just a soul. Though his position among the Dark Iron clan meant his combat experience couldn't match Jace's — who'd scrapped his way through all kinds of demons and orcs for years — his raw magic and the oppressive force of his shadow energy still left Jace shaken. The effects from that initial Fear exchange were still lingering even now.
 
-From the Summoners' Tomb to this very moment, those desires inside him — devouring souls, draining power — after defeating the shield-warrior, the assassin, and the mage, he'd even looked forward to fighting that last sage-leader, rather than the impatience he'd felt after beating the first warrior, desperate to just get through this forced trial of Thaurissan's.
+From the Summoners' Tomb to this very moment, those desires inside him — devouring souls, draining power — had been growing: after defeating the shield-warrior, the assassin, and the mage, he'd even looked forward to fighting that last sage-leader, rather than the impatience he'd felt after beating the first warrior, desperate to just get through this forced trial of Thaurissan's.
 
 It wasn't just the urge to fight and destroy. There was also worry and unease, and even the occasional sudden terror...
 
@@ -102,7 +102,7 @@ As Incendius drew closer, Jace stared at him, trying to read some emotion from t
 
 Once inside the passage, he turned back and asked in Common, "Ten days have passed. What did the Windseeker say?"
 
-"He confirmed it's genuine Aqual Quintessence." Jace said. "But beyond that, he won't say anything unless we get him the other half of his cage."
+"He confirmed it's genuine Aqual Quintessence," Jace said. "But beyond that, he won't say anything unless we get him the other half of his cage."
 
 "That's completely impossible!" Incendius exploded into a burst of flames, the rolling inferno nearly singeing Jace's eyebrows and hair off. He switched to Elemental, roaring in a low voice, "That fool has no idea what situation he's in... he still can't see the reality!"
 
@@ -110,13 +110,13 @@ Once inside the passage, he turned back and asked in Common, "Ten days have pass
 
 "Don't think about worshiping him or expecting any rewards from him. You don't need to risk offending me or Molten Core to curry his favor... My patience has limits. I want to see progress, and soon!"
 
-"Understood, Lord Incendius." Jace said calmly.
+"Understood, Lord Incendius," Jace said calmly.
 
 Incendius's blazing flames dimmed slightly, and his voice calmed a few degrees.
 
 "I heard Emperor Dagran Thaurissan caught a black dragon scion who'd infiltrated the Twilight's Hammer cult. He's locked in the Ring of Law dungeon now. Do you know about this?"
 
-"Just a dragon-worshipper who drank dragon blood." Jace said. "The seven human kingdoms are full of fools who think throwing themselves at black dragon enemies will earn a black dragon's favor."
+"Just a dragon-worshipper who drank dragon blood," Jace said. "The seven human kingdoms are full of fools who think throwing themselves at black dragon enemies will earn a black dragon's favor."
 
 "That's Gerstahn's territory. Have your superior interrogate him properly. Don't underestimate the tricks that madman Nefarian can come up with."
 

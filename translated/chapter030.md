@@ -34,7 +34,7 @@ When Malin walked in, he caught Jace reading with total focus.
 
 "Yeah," Jace said. "When I was little I actually dreamed of becoming an apothecary or a doctor, though I never had the chance to study under a teacher. It's too late now — I can only read about it to scratch the itch."
 
-"I have an alchemy lab right next door." Malin said. "It might not be as fully equipped as the one in the Wizard's Sanctum, but it can handle some simpler recipes. You can do experiments in there, but you'll need to supply your own materials — don't touch anything of mine on the shelves."
+"I have an alchemy lab right next door," Malin said. "It might not be as fully equipped as the one in the Wizard's Sanctum, but it can handle some simpler recipes. You can do experiments in there, but you'll need to supply your own materials — don't touch anything of mine on the shelves."
 
 "Really? That's amazing!"
 

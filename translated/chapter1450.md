@@ -48,11 +48,11 @@ Little Red Riding Hood turned sharply, staring at the gray figure. It stepped in
 
 A worgen.
 
-Though the beast was hideous and twisted, its eyes glowing with blood-like demonic light, particularly terrifying in the forest. But Jace felt its posture and gait were more like... more like...
+The beast was hideous and twisted, its eyes glowing with blood-like demonic light, particularly terrifying in the forest. But Jace felt its posture and gait were more like... more like...
 
 "Mr. Wolf." Little Red Riding Hood looked up politely. "Hello!"
 
-"Call me ma'am." The worgen said, baring a toothy grin.
+"Call me ma'am," the worgen said, baring a toothy grin.
 
 That was Morophil. Damn it. No wonder Jace felt the wolf's walk was more like a goat's.
 
@@ -62,7 +62,7 @@ Gasps from the audience. Worry for the little girl's fate.
 
 The worgen looked around the depths of the forest. Jace didn't even know if he should let her notice his presence. He didn't know if Morophil had learned the script through some other channel. If not, they'd be in trouble.
 
-"You have a red cloak too." The worgen said. "Who are you?"
+"You have a red cloak too," the worgen said. "Who are you?"
 
 "Don't you know my name, Mrs. Wolf?" Little Red Riding Hood asked.
 
@@ -92,7 +92,7 @@ Little Red Riding Hood hesitated. "It's for my grandmother, Mrs. Wolf. My grandm
 
 "Your grandmother?" The worgen's eyes darted around. "Where does she live?"
 
-"I... I can't say." Little Red Riding Hood said.
+"I... I can't say," Little Red Riding Hood said.
 
 Since when did Little Red Riding Hood get smart? Jace thought. Wasn't she supposed to tell the wolf where her grandmother lived, then the wolf would race ahead while Red Riding Hood dawdled in the forest? Wasn't she going off-script?
 
@@ -118,7 +118,7 @@ Little Red Riding Hood uncertainly followed her description, examining her body.
 
 "True..." Little Red Riding Hood nodded. "Mother was wrong about you."
 
-"It's all right, dear." The worgen said softly.
+"It's all right, dear," the worgen said softly.
 
 Little Red Riding Hood said cheerfully, "My grandmother's house is a quarter of an hour's walk from here. Her cottage is under some big oak trees, next to a fence with a broken lantern... You'll definitely find it. Thank you for scouting the way for me, Mrs. Wolf!"
 

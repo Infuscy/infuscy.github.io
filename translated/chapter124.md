@@ -28,7 +28,7 @@ The journey ahead was a long one, and there was no telling what might go wrong a
 
 In the end, Jace decided to bring the imp along and stash it in the warlock's bag.
 
-If nothing had gone wrong all this time — if a city the size of Stormwind hadn't produced a single person who could tell there was a demon in that bag, not even Morganth up at Stonewatch, not even the gnolls —
+Nothing had gone wrong all this time — a city the size of Stormwind hadn't produced a single person who could tell there was a demon in that bag, not even Morganth up at Stonewatch, not even the gnolls.
 
 Even so, Dalaran was still a hurdle.
 
@@ -80,7 +80,7 @@ Grede nodded. "Just bring it over to me. I'm guessing it's your…"
 
 "Hey." Jace looked around. "There are people everywhere. Give me a break here, man."
 
-"Always slip my mind. But what's the big deal about some books?" Grede lowered his voice and went on. "Your stuff's too dangerous — I'll pack it at the very bottom of the bag and bury it. Don't go thinking you can pull it out and read it whenever you feel like it."
+"Always slips my mind. But what's the big deal about some books?" Grede lowered his voice and went on. "Your stuff's too dangerous — I'll pack it at the very bottom of the bag and bury it. Don't go thinking you can pull it out and read it whenever you feel like it."
 
 "I wasn't planning to," Jace said. "I'm locking that chest up, carrying it there locked, and bringing it back locked. Just so it doesn't sit in my rented room where someone else might find it."
 

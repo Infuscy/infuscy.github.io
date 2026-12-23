@@ -14,7 +14,7 @@ Still, the commotion from this reading process was clearly a bit too much. Suren
 
 "Better… stop," she murmured.
 
-"Yes." The voidwalker answered in Common, yet the rumbling whisper within its body still reverberated for several seconds before finally dying down.
+"Yes," the voidwalker answered in Common, yet the rumbling whisper within its body still reverberated for several seconds before finally dying down.
 
 The three warlocks fell silent. After the basement went completely quiet and they'd confirmed there was no reaction from outside, they all let out relieved sighs.
 
@@ -104,6 +104,6 @@ Noblegarden was actually the in-game Easter. Jace had only learned the festival'
 
 "Will enslaving a voidwalker take a lot of energy?" Jace asked Surena. "Is your Mr. Succubus still alive?"
 
-"Gakres is upstairs." Surena said. "But voidwalkers don't need a 'contract' like other demons do, Jace. The method of enslaving them is different. If you need to leave the Slaughtered Lamb from time to time and don't want to worry about a voidwalker the whole time, you can simply try summoning one out and then let Zardeth or Jalane complete the enslavement."
+"Gakres is upstairs," Surena said. "But voidwalkers don't need a 'contract' like other demons do, Jace. The method of enslaving them is different. If you need to leave the Slaughtered Lamb from time to time and don't want to worry about a voidwalker the whole time, you can simply try summoning one out and then let Zardeth or Jalane complete the enslavement."
 
 Erlan nodded. "Jalane has always wanted a voidwalker to help her refine shadow enchanting, but she hasn't been able to successfully summon one herself."

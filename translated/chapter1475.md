@@ -60,7 +60,7 @@ He closed his eyes, carefully experiencing that sensation, then tried to merge m
 
 To avoid being harmed by the shadow energy in return, he had to release the shadow from his body, grab a mana potion, and take a break.
 
-"Master, your eyes." Morophil said. "They seem... unusually red."
+"Master, your eyes," Morophil said. "They seem... unusually red."
 
 "Do they?" Jace said. "Is there a mirror in this room?"
 
@@ -74,7 +74,7 @@ This attempt had gone unexpectedly smoothly, so Jace downed another mana potion,
 
 "Morophil, come here." He beckoned. "Stand in front of me and try casting Shadowstep."
 
-"Yes, master." Morophil said softly.
+"Yes, master," Morophil said softly.
 
 "See? A succubus can be useless in the library too," Sazeno said, his hands pressing down on the *Chronicle*. "You could learn a shadow spell and try to be useful, my master. Simulate Shadowstep into a Shadow Bolt and blow this bad woman up."
 
@@ -88,7 +88,7 @@ But although the mana reacted faster — even starting after her and only laggin
 
 Morophil walked up from behind Jace, looking at the flickering candles nearby. "Don't be discouraged, darling. It was only the first try."
 
-"I still don't understand how shadow perceives and spontaneously imitates the target caster's spell." Jace said. "Maybe there are details in the book I missed. I need to read it again more carefully."
+"I still don't understand how shadow perceives and spontaneously imitates the target caster's spell," Jace said. "Maybe there are details in the book I missed. I need to read it again more carefully."
 
 Jace thought he might ask Khadgar for advice. The mage was well-versed in shadow, void, and all kinds of magic.
 

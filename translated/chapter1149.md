@@ -38,7 +38,7 @@ Drek'Thar nodded slightly and said in Common, "I understand, Ranger Lord. Rest a
 
 "It's been many years since we last saw that castle. Right now we know nothing about it." Drek'Thar said in the Orcish tongue. "And right now we're in no position to scout human territory. In this snowy mountain, just surviving has already exhausted all our energy."
 
-"That castle is much taller and bigger than the Bleeding Hollow Keep that Kilrogg Deadeye took such pride in, Galvangar." The shaman Bazuen said in the Orcish tongue. "And human cavalry and hunters are tightly guarding the perimeter, from morning to night… When I passed through there a few years ago, I nearly got caught several times. They hunt orcish traces not just out of hatred for their kingdom's enemies, but also for money. That place has already been turned into an arena, used to make orc prisoners fight beasts for entertainment. If you sneak in, you'd be walking right into a trap — unless you've grown tired of fighting the kobolds and troggs in the valley."
+"That castle is much taller and bigger than the Bleeding Hollow Keep that Kilrogg Deadeye took such pride in, Galvangar," the shaman Bazuen said in the Orcish tongue. "And human cavalry and hunters are tightly guarding the perimeter, from morning to night… When I passed through there a few years ago, I nearly got caught several times. They hunt orcish traces not just out of hatred for their kingdom's enemies, but also for money. That place has already been turned into an arena, used to make orc prisoners fight beasts for entertainment. If you sneak in, you'd be walking right into a trap — unless you've grown tired of fighting the kobolds and troggs in the valley."
 
 "You're not a Frostwolf, Bazuen!" Galvangar pointed at the axe-wielding shaman and said coldly.
 
@@ -52,7 +52,7 @@ But she could sense these orcs were discussing something involving a raid on an 
 
 Jace calmed her emotions with a look, then said, "Most importantly, he might not be willing to come here either, chief."
 
-The three orcs arguing in the tent all turned to look at Jace's direction. Galvangar asked, "Why?"
+The three orcs arguing in the tent all turned to look in Jace's direction. Galvangar asked, "Why?"
 
 "Blackmoore raised him as a human," Jace said. "He's twelve years old now. For an orc, that's already old enough to go on the battlefield. His views and perceptions are already approaching maturity. But he thinks he's a human, not an orc."
 
@@ -80,7 +80,7 @@ Galvangar lifted the tent flap and walked out. Drek'Thar didn't stop him. Bazuen
 
 "Now I understand why the snowy mountain wanted me to meet you, Jace Sesso." Drek'Thar nodded.
 
-He braced the iron box. "Perhaps you've already sensed that I was hiding something from you — that I do indeed have the ability to open this box. It's just that for me right now, trying to open this box might come at a great cost. But I believe I haven't misjudged people, and I haven't made the wrong decision. I believe the ice and snow guided me to meet you, to listen to your request for help. The ice and snow sent this name, 'Shadow Council,' which I'd nearly forgotten, back here for a reason."
+He held the iron box steady. "Perhaps you've already sensed that I was hiding something from you — that I do indeed have the ability to open this box. It's just that for me right now, trying to open this box might come at a great cost. But I believe I haven't misjudged people, and I haven't made the wrong decision. I believe the ice and snow guided me to meet you, to listen to your request for help. The ice and snow sent this name, 'Shadow Council,' which I'd nearly forgotten, back here for a reason."
 
 "You're willing to help, chief?" Vereesa asked.
 
@@ -108,7 +108,7 @@ Drek'Thar gently placed the box on the table and tied his eye patch back on. He 
 
 Until the wind gradually died down and the outside returned to calm, he said in a low voice, "It's done, my guests."
 
-Inside the box was something wrapped in a demon hide, giving off a faint smell of fel stench. Vereesa unwrapped the hide, revealing a dim purple crystal inside.
+Inside the box was something wrapped in a demon hide, giving off a faint fel stench. Vereesa unwrapped the hide, revealing a dim purple crystal inside.
 
 When this crystal was exposed to the air, Drek'Thar, though blind, clearly sensed something and even tried to recoil.
 

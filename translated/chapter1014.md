@@ -88,7 +88,7 @@ The interesting thing was that now the jewelcrafter had finally let down his gua
 
 Jace noticed the dwarf looking at the back of his neck. He reached up to touch it and felt a small amount of blood. But it wasn't his blood.
 
-"Ah, probably scraped something somewhere. It's nothing, Master." Jace said.
+"Ah, probably scraped something somewhere. It's nothing, Master," Jace said.
 
 Seeing the dwarf walk away reassured, he immediately picked up the wrapped bundle of Ulthalesh he'd set aside. The cloth around it had indeed seeped through with a little blood.
 

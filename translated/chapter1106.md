@@ -14,7 +14,7 @@ Especially with twenty extra years of past-life experience on top, this lifetime
 
 Jace walked over, craning his neck and pointing to his cheek. "Is there a cut here?"
 
-"No." Vereesa asked, puzzled. "What's wrong?"
+"No," Vereesa said, puzzled. "What's wrong?"
 
 "Worried I'd cut my face shaving." Jace rubbed his chin. "It's fine now. Let's go."
 

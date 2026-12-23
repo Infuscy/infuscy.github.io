@@ -28,7 +28,7 @@ Alleria caught her breath and said in a low voice, "I know, Khadgar."
 
 "They can have those rooms up there that were just built and cleaned out. I've been trying to find an excuse to tell Kurdran I wanted to move in." Khadgar pointed behind him.
 
-Listening to Alleria and Khadgar discuss arranging rest for them, Jace only realized that in this hall, he was probably the only one who genuinely needed to sleep as soon as possible.
+Listening to Alleria and Khadgar discuss arranging rest for them, Only then did Jace realize that in this hall, he was probably the only one who genuinely needed to sleep as soon as possible.
 
 Sola hadn't needed to fight or cast spells along the way, half-asleep and half-awake following the gryphons in flight. The two elven rangers had already rested at Allerian Stronghold and were full of energy right now.
 

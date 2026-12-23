@@ -78,7 +78,7 @@ Dragonkin were indeed divided by sex, and most females were indeed mages. Only a
 
 "Maybe letting this human sleep would do him some good. The magical influence doesn't seem to have gone that deep yet," Morophil said.
 
-Jace said helplessly, "Don't let him sleep yet. Find out where his father is first. Ask him the name Henbury Ronmeis."
+Jace said helplessly, "Don't let him sleep yet. Find out where his father is first. Ask him about the name Henbury Ronmeis."
 
 "I'd like to know where your father is," the succubus said.
 

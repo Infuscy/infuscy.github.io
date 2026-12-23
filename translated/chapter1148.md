@@ -84,7 +84,7 @@ He walked over a few steps and swept Jace up into a hug with a laugh. "You saved
 
 Vereesa sat to the side and said helplessly in a low voice, "I should have learned more of the Orcish tongue."
 
-"I've learned some Common too, the elf companion of Jace Sesso," Bazuen looked at Jace and said. "You have to admit, warlock — back then you definitely wished I'd get killed by just anyone on the road as soon as possible. I also suspected you'd made up some place for me based on bits and pieces of news you knew, just trying to get me killed. But back then I didn't have anywhere else to go either."
+"I've learned some Common too, elf companion of Jace Sesso," Bazuen looked at Jace and said. "You have to admit, warlock — back then you definitely wished I'd get killed by just anyone on the road as soon as possible. I also suspected you'd made up some place for me based on bits and pieces of news you knew, just trying to get me killed. But back then I didn't have anywhere else to go either."
 
 "I really did wish you'd die sooner back then," Jace smiled. "But I really wasn't lying to you."
 

@@ -20,7 +20,9 @@ After everything they'd been through together, Jace could guess what Vereesa was
 
 Amy shook her head. "You're not taking up anything at all. I'm really happy you came — studying alone here all the time is quite dull. Still, I imagine you didn't come find me purely to catch up, did you?"
 
-She saw Jace hesitate and say nothing, and continued, "Now that you've found me, what is there you can't say?" Jace thought it over, then asked, "Do you know what sympathetic magic is?"
+She saw Jace hesitate and say nothing, and continued, "Now that you've found me, what is there you can't say?"
+
+Jace thought it over, then asked, "Do you know what sympathetic magic is?"
 
 "Of course," Amy said. "When a person touches an object, they leave a part of their magical aura upon it. Each person's aura is different. The strength of the aura is related to the number of times and the degree of mental concentration during use. Relying on this principle, one can find out a great many things... things we're not supposed to know."
 

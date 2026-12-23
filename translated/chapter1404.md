@@ -54,7 +54,7 @@ Jace urged his gryphon to catch up, pulling alongside Khadgar. He took a moment 
 
 "That's over a thousand fewer?" Jace asked.
 
-"What?" Khadgar frowned, then realization dawned. "Ah, you got the numbers from General Turalyon? We've never been able to get an accurate count since Draenor was torn apart by Ner'zhul. He and Ranger-Captain Alleria could only make rough estimates, and there may have been some double-counting."
+"What?" Khadgar frowned, then realization dawned. "Ah, you got the numbers from General Turalyon? We've never been able to get an accurate count since Draenor was torn apart by Ner'zhul. Turalyon and Ranger-Captain Alleria could only make rough estimates, and there may have been some double-counting."
 
 "Final count of those who returned through the portal was over four thousand. About two hundred Expedition soldiers died during the final retreat and the battle at Auchindoun, maybe more. Some of them encountered powerful magic in those conditions — getting an accurate count was nearly impossible."
 
@@ -76,7 +76,7 @@ Seeing that Jace still seemed troubled, Khadgar raised a finger. "Tell you what 
 
 "Why?" Jace asked.
 
-"Won't take long. But I think it's necessary." Khadgar said.
+"Won't take long. But I think it's necessary," Khadgar said.
 
 Past Mirror Lake, Lake Everstill wasn't far.
 

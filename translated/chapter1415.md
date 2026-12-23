@@ -18,7 +18,7 @@ By evening, the warlocks left the rift together, grabbed a simple meal at the ca
 
 "How could that be annoying?" Morophil smiled. "Let more people praise my perfect form. Or let my master say one more word. Just one. In Demonic."
 
-"They really are beautiful." Jace said in Demonic.
+"They really are beautiful," Jace said in Demonic.
 
 "Mmm. Your voice is very sexy, master, but maybe don't give in so easily. I kind of liked it more when you had that slightly disdainful tone..." Morophil wrapped an arm around Jace's neck.
 
@@ -28,11 +28,11 @@ By evening, the warlocks left the rift together, grabbed a simple meal at the ca
 
 "Enough!" Kallrez lowered his head, his voice cold. "Either release me to a far corner now, Jace Sesso, or get to the point! Stop wasting my time with this useless chatter!"
 
-"There's still one more who hasn't arrived yet, Lord Kallrez." Jace said. "Wait a moment."
+"There's still one more who hasn't arrived yet, Lord Kallrez," Jace said. "Wait a moment."
 
 "Could we do it now, master? Look, there's no one else around..." Morophil whispered.
 
-"This is the Twisting Nether, succubus." Kallrez said. "If I kill you here, you'll be annihilated forever."
+"This is the Twisting Nether, succubus," Kallrez said. "If I kill you here, you'll be annihilated forever."
 
 "Same to you, doomguard." Morophil's face twisted into a snarl. "You think I haven't killed leaders of your kind before?"
 
@@ -44,7 +44,7 @@ A pitch-black mass drifted between the succubus and the doomguard. From the top 
 
 Kallrez gave a cold chuckle. Jace immediately cut in. "There's no battle for now, honored Lord Gaothoros. I haven't had a chance to thank you yet for helping the Dagger Society and the Kirin Tor enter this rift."
 
-"In the past, my travels were always for consumption. Now, they are for remaining." The void lord murmured in a low voice.
+"In the past, my travels were always for consumption. Now, they are for remaining," the void lord murmured in a low voice.
 
 Jace wasn't sure what he meant by that, but he cleared his throat anyway. "Regardless, I've gathered everyone here for an important purpose — I need you all to help me analyze a strange shadow spell."
 
@@ -58,9 +58,9 @@ Jace wasn't sure what he meant by that, but he cleared his throat anyway. "Regar
 
 "Any incantation?" Kallrez asked.
 
-"I tried recalling everything with Arcane Intellect. I don't remember any incantation." Jace said.
+"I tried recalling everything with Arcane Intellect. I don't remember any incantation," Jace said.
 
-"Interesting." Morophil said. "But he didn't seem able to control which spell he mimicked. Even spells he didn't want to copy ended up being copied."
+"Interesting," Morophil said. "But he didn't seem able to control which spell he mimicked. Even spells he didn't want to copy ended up being copied."
 
 "Maybe the spell itself doesn't tell him what he's copying!" the imp said. "That's why he fell for master's trap..."
 
@@ -88,13 +88,13 @@ Jace knew he shouldn't apply game designs wholesale to the current situation. Sa
 
 "This sounds like a variant of some mind control magic." Gaothoros spoke in deep, echoing Demonic. "A mortal's mind can directly spawn shadow, especially during spellcasting. A powerful shadow manipulator might be able to reach into your mind and steal your spells."
 
-"So during a fast fight, he didn't have time to think about whether the spell my master was casting was suitable for copying. He had to act on the spot, which led to mistakes." Kallrez said.
+"So during a fast fight, he didn't have time to think about whether the spell my master was casting was suitable for copying. He had to act on the spot, which led to mistakes," Kallrez said.
 
 "Maybe it was just arrogance from thinking he was about to win. All the black dragons of Azeroth are like that!" Sazeno said.
 
-"I was not my master's opponent at the time. I cannot tell you what he was thinking." Gaothoros said.
+"I was not my master's opponent at the time. I cannot tell you what he was thinking," Gaothoros said.
 
-"The fight really was fast-paced. He was constantly attacking hard, trying to overwhelm me as quickly as possible, not giving me a moment to breathe." Jace said.
+"The fight really was fast-paced. He was constantly attacking hard, trying to overwhelm me as quickly as possible, not giving me a moment to breathe," Jace said.
 
 "He must have been afraid you'd have time to cast your meteor." Morophil smiled.
 

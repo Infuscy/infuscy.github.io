@@ -28,25 +28,25 @@ Seeing large clearings among the pines ahead meant the logging camp wasn't far. 
 
 The two dragons landed in a dense pine forest. After making sure no hunters or passing woodcutters were around, they let Jace and the others dismount and dropped the Dream Pendant's veil. Without Morophil around, quietly dealing with an innocent witness would be much more troublesome.
 
-"We only have one polymorph stone left." Grede said. "And it doesn't have much power. No lava around either... Not sure why it ran out so fast this time."
+"We only have one polymorph stone left," Grede said. "And it doesn't have much power. No lava around either... Not sure why it ran out so fast this time."
 
 "Maybe turning a Wildhammer into a Dark Iron dwarf didn't use that much energy," Jace said, "but turning one into a tauren would be different."
 
-"No, no, Wildhammer to Dark Iron would take way more energy." Grede said. "There's a fundamental difference between us and those shameless bastards. Maybe they're not even descendants of the mountain and the earth. Maybe Khaz'goroth the Mountain Lord slept with one of Ragnaros's daughters or something..."
+"No, no, Wildhammer to Dark Iron would take way more energy," Grede said. "There's a fundamental difference between us and those shameless bastards. Maybe they're not even descendants of the mountain and the earth. Maybe Khaz'goroth the Mountain Lord slept with one of Ragnaros's daughters or something..."
 
-"All that storytelling won't restore any mana to this stone." Vereesa said. "And were you planning to walk into Ambermill as a Dark Iron dwarf? People's minds have opened up a lot since the Dark Portal, but not that much."
+"All that storytelling won't restore any mana to this stone," Vereesa said. "And were you planning to walk into Ambermill as a Dark Iron dwarf? People's minds have opened up a lot since the Dark Portal, but not that much."
 
-"I think if you just trim your beard a bit and change your cloak, you'll be fine." Jace said. "Don't tell me you Wildhammer boys can recognize every face by those tiny eyes of yours."
+"I think if you just trim your beard a bit and change your cloak, you'll be fine," Jace said. "Don't tell me you Wildhammer boys can recognize every face by those tiny eyes of yours."
 
-"We actually can." Grede said. "At least half the time."
+"We actually can," Grede said. "At least half the time."
 
-"So that's the same as not recognizing anyone." Vereesa said flatly.
+"So that's the same as not recognizing anyone," Vereesa said flatly.
 
-"Not everyone has magic eyes like you elves. But point taken, Jace." The dwarf said.
+"Not everyone has magic eyes like you elves. But point taken, Jace," the dwarf said.
 
 "What about you? You're Lordaeronian. What's your plan?" Vereesa asked Jace.
 
-"Better worry about yourself, little elf." Grede said. "This guy's so shy he barely goes to any banquets. I bet the common folk of Lordaeron still think he's some red-bearded, black-cloaked, scar-faced half-demon old warlock. Look at him now — a mess of hair, pitiful excuse for a mustache that you can't tell from armpit or chest hair, pushing seven feet tall. They'd mistake him for an ancient Arathi barbarian before anything else. Throw in that fake old man Khadgar and they look like long-lost brothers. Just ditch that fake dragonscale cloak."
+"Better worry about yourself, little elf," Grede said. "This guy's so shy he barely goes to any banquets. I bet the common folk of Lordaeron still think he's some red-bearded, black-cloaked, scar-faced half-demon old warlock. Look at him now — a mess of hair, pitiful excuse for a mustache that you can't tell from armpit or chest hair, pushing seven feet tall. They'd mistake him for an ancient Arathi barbarian before anything else. Throw in that fake old man Khadgar and they look like long-lost brothers. Just ditch that fake dragonscale cloak."
 
 "Real dragonscale," Jace said.
 
@@ -60,15 +60,15 @@ The two dragons landed in a dense pine forest. After making sure no hunters or p
 
 "Thank the Light for Lordaeron's cool summer weather," Jace said. "Otherwise your hair would be stuck to your face in no time in that getup."
 
-"Thanks for the concern. I don't sweat nearly as much as you do." Vereesa muttered.
+"Thanks for the concern. I don't sweat nearly as much as you do," Vereesa muttered.
 
 "Right, what about your silver hair?" Grede pointed at the elf ranger's hood.
 
-"Quel'Thalas silver hair is more common than you think." Vereesa said.
+"Quel'Thalas silver hair is more common than you think," Vereesa said.
 
 Sola lowered her head and asked, "Should I take human form or Quel'dorei form? I'm quite skilled at human form now. I don't think anyone in Dalaran except Prince Korialstrasz could easily tell... and he should be in Northrend by now."
 
-"Don't, Sola." Vereesa said. "Stay as Quel'dorei."
+"Don't, Sola," Vereesa said. "Stay as Quel'dorei."
 
 "Won't Quel'dorei stand out too much?" Jace asked.
 
@@ -80,9 +80,9 @@ But this time, instead of her green robe, she wore a brown traveling tunic. She 
 
 The mist hadn't just taken the green dragon — the black dragon was gone too. Needleflame jumped out from a nearby bush, brushed off her dark gray cloak, and announced, "I'm done transforming too!"
 
-"That look won't work." Jace said. "Too many people recognize you. As a black dragon, they'll definitely remember that face. There might be Sons of Lothar or Blackrock Spire veterans in Ambermill."
+"That look won't work," Jace said. "Too many people recognize you. As a black dragon, they'll definitely remember that face. There might be Sons of Lothar or Blackrock Spire veterans in Ambermill."
 
-"Then what do I do?" Needleflame asked. "I can't turn into an orc. Well, I'm good at turning into orcs."
+"Then what do I do?" Needleflame asked. "I can't turn into just anything. Well, I'm good at turning into orcs."
 
 "Might as well go join Orgrim Doomhammer's rebellion in the forest as an orc, kid." Grede looked her up and down. "Can't you turn a little lighter? You look like a child laborer fresh out of a coal mine."
 

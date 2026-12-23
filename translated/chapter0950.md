@@ -104,7 +104,7 @@ Jace said, "No problem. I'll handle communicating with them, trust me — I have
 
 "Orcs use this slogan as a greeting in wartime. I imagine the Blackrock orcs are in exactly that state right now. Learn this one phrase and you can handle most situations."
 
-"Lok'tar." Sola repeated after him.
+"Lok'tar," Sola repeated after him.
 
 Jace was startled when he heard it. Aside from not copying his voice, Sola had gotten nearly every syllable and pronunciation exactly right.
 

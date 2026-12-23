@@ -84,7 +84,7 @@ Jace suddenly realized he didn't know how to say "inflation" in Common. Peasant 
 
 "Then I'll come find you tomorrow morning."
 
-"Wait… tomorrow morning? Hey… don't rush like that," Jace said. "There'll definitely be more than just Hogger. Even if some of them got killed, he won't be fighting alone — there's got to be a whole pack of Riverpaw guards protecting him. You don't think those mercenaries couldn't beat Hogger in a group fight? We need to at least work out a proper plan."
+"Wait… tomorrow morning? Hey… don't rush like that," Jace said. "There'll definitely be more than just Hogger. Even if some of them got killed, he won't be fighting alone — there's got to be a whole pack of Riverpaw guards protecting him. You don't think a whole squad of mercenaries couldn't have beaten Hogger by himself, do you? We need to at least work out a proper plan."
 
 "Can they stop my hammer?" Grede said, shaking his fist.
 

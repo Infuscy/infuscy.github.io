@@ -18,13 +18,15 @@ During their time on the ship, Jace had naturally focused on Dwarvish and the Ka
 
 By now, he could basically understand Thalassian when he heard it, without his brain defaulting to the NPC voice lines from his past life.
 
-"Not bad," he replied in Thalassian, then switched back to Common. "But you should know, Vereesa, these two months on the ship have been boring enough as it is. Add in you quizzing me on Thalassian every chance you get, and it's more miserable than studying in the Mage Quarter."
+"Not bad," he replied in Thalassian, then switched back to Common. "But you should know, Vereesa, these two months on the ship have been boring enough as it is. Add in you quizzing me on Elvish every chance you get, and it's more miserable than studying in the Mage Quarter."
 
 Vereesa asked, "What did you just say?"
 
 "Thalassian," Jace corrected himself immediately.
 
-Vereesa said, "Respect for us elves… no, respect for the Quel'dorei has to be carved into your heart. Ugh, damn it." Jace smiled. "It's not the first time you've slipped…"
+Vereesa said, "Respect for us elves… no, respect for the Quel'dorei has to be carved into your heart. Ugh, damn it."
+
+Jace smiled. "It's not the first time you've slipped…"
 
 "Have we reached Kalimdor?" Vereesa cut him off.
 
@@ -54,7 +56,9 @@ He was an exceedingly old tauren, his mane turned entirely gray.
 
 He was even taller than the tauren guard Jace had seen back in Booty Bay. Leaning against the kodo's belly, he held a massive long-handled greataxe in his hands. His head actually stood a bit higher than Jace, which somehow made the kodo's enormous frame seem a little less colossal.
 
-"I'd like to ask…" Grede started in Common, then suddenly realized the fellow might not understand. "Go ahead, dwarf," the tauren rumbled, his voice thunderous enough to make one's chest tighten.
+"I'd like to ask…" Grede started in Common, then suddenly realized the fellow might not understand.
+
+"Go ahead, dwarf," the tauren rumbled, his voice thunderous enough to make one's chest tighten.
 
 Grede nodded and asked, "Have you heard of Mosa Woodmane?" The tauren shook his head.
 

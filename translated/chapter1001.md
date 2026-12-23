@@ -64,7 +64,7 @@ Jace yanked it out. "Stop hiding. Tell me what happened."
 
 The imp was right. Compared to him and Grede, two fellows who could only rely on luck to shuttle between planes, that doom lord was indeed far more reliable — otherwise he wouldn't have been able to tell at a glance exactly what kind of passage Onyxia had torn open.
 
-Jace picked up the pastry on the ground, blew off the dust, and ate it. The sweet flavor eased quite a bit of the fatigue from last night to now.
+Jace picked up the pastry on the ground, blew off the dust, and ate it. The sweet flavor eased much of the fatigue that had built up since last night.
 
 He sat on the stool by the window and looked out again. Looking north from here, he could only see the tip of Stormwind Keep belching thick smoke.
 
@@ -76,7 +76,7 @@ What was going on — had Onyxia still found a chance to attack the entire city?
 
 Recalling the final moments in that Obsidian realm, Onyxia had vanished before everything collapsed.
 
-Knock knock. The wooden door rapped gently twice.
+Knock knock. Someone rapped gently on the wooden door twice.
 
 "Jace? Are you awake?" Sola's voice came from outside.
 
@@ -108,7 +108,7 @@ Sola said, "Grede is over at Stormwind Keep helping dig survivors out of the rub
 
 "I should've gotten myself a bottle of Ursoc's Strength tonic too." Jace rubbed his temple as he said it.
 
-"I'm curious, Jace." Sola asked. "How did you figure out the queen was Onyxia in disguise? The prince wants to know too. Though he never intended to doubt your judgment, he couldn't quite work it out..."
+"I'm curious, Jace," Sola asked. "How did you figure out the queen was Onyxia in disguise? The prince wants to know too. Though he never intended to doubt your judgment, he couldn't quite work it out..."
 
 Jace cleared his throat, somewhat sheepishly. "It's complicated. I'll explain slowly some other time. The queen?"
 

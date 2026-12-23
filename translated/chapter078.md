@@ -26,7 +26,7 @@ There should be some common ground, at least.
 
 "Let's take it one goal at a time," Malin said. "Let's start with Light. Your first task is to maintain Light for over a minute. For an apprentice, this is a very fundamental exercise, and for an ordinary person, this requirement won't cause serious overexertion. If you achieve it, come to me for a simple test. Once you pass, we'll move on to the next step. I'll give you two weeks to try."
 
-He pulled from behind him a book with yellowed, curling pages — *Felis: Fundamental Arcane Casting Techniques* — and said, "Page twenty-two, the essentials of casting Light. Read the first part for now. Don't worry about the advanced variations in the back — just focus on nailing down the basics."
+He pulled from behind him a book with yellowed, curling pages — *Felice — Fundamentals of Arcane Casting* — and said, "Page twenty-two, the essentials of casting Light. Read the first part for now. Don't worry about the advanced variations in the back — just focus on nailing down the basics."
 
 "Yes, Master." Jace took the book and flipped through it. Light really was an extremely simple spell — its principle was straightforward: just gather arcane energy and emit light. When he was a child in the capital of Lordaeron, he'd seen young apprentices and even children fooling around with it.
 

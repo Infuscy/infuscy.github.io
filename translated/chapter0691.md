@@ -46,7 +46,9 @@ A familiar voice came from inside, and it immediately brought back memories of h
 
 He glanced sideways at the elf beside him. Vereesa was looking at him too. The difference was, this time he wasn't coming alone.
 
-"Jace Sesso and Vereesa Windrunner are here to visit, Amy." Jace called out. "Jace?"
+"Jace Sesso and Vereesa Windrunner are here to visit, Amy," Jace called out.
+
+"Jace?"
 
 The door was flung open with a bang. Amy still looked the same, but she seemed a bit more worn out than before. She stared at Jace, clearly sizing up his height, her eyes full of surprise.
 
@@ -60,7 +62,9 @@ The door was flung open with a bang. Amy still looked the same, but she seemed a
 
 "My." Amy pressed a hand to her forehead. "Hold on, I..."
 
-"Not going to let us in, Amy?" Vereesa asked with a smile. "Ah, right." Amy hurriedly stepped aside. "Please, come in."
+"Not going to let us in, Amy?" Vereesa asked with a smile.
+
+"Ah, right." Amy hurriedly stepped aside. "Please, come in."
 
 Walking into Amy's room, Jace immediately got the sense that despite the frequent disagreements and the seemingly distant relationship between father and daughter, the style of how they arranged their rooms and the decorations they favored were practically identical — especially when two cups of goldthorn tea were set before them.
 

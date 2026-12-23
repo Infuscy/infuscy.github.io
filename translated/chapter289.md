@@ -74,7 +74,7 @@ Jace sighed as he watched his shadow disappear, then walked down the opposite pa
 
 Ursula said without looking up from her book, "I was wondering when you'd finally join the two of them."
 
-"Joined what?" Jace asked — then caught on immediately. "Are they that open?"
+"Join what?" Jace asked — then caught on immediately. "Are they that open?"
 
 "Erlan's said to have several others on the outside," Ursula said. "Surena probably doesn't care either way."
 

@@ -28,7 +28,7 @@ The warlock and the mage stepped out to a corner beside the inn. Khadgar turned 
 
 "Rain?" the mage asked. "I don't understand."
 
-"It's hard to explain quickly." Jace said. "I think that rain is the residual magic. I've seen it somewhere before — in Stormwind, outside the Pig and Whistle. There was a heavy rain that day. Someone was waiting for me outside the inn. She asked me a question... how I destroyed the Scepter of Sargeras. After she left, the rain stopped. That strange rain even drew the attention of some Kirin Tor mages who came to investigate."
+"It's hard to explain quickly," Jace said. "I think that rain is the residual magic. I've seen it somewhere before — in Stormwind, outside the Pig and Whistle. There was a heavy rain that day. Someone was waiting for me outside the inn. She asked me a question... how I destroyed the Scepter of Sargeras. After she left, the rain stopped. That strange rain even drew the attention of some Kirin Tor mages who came to investigate."
 
 "Wait. You suspect Lady Aegwynn?" Khadgar frowned. "You think Lady Aegwynn erased our Runeweaver's memories? You think SHE wants to use the Book of Medivh? You think she's working with Kil'jaeden?"
 
@@ -102,15 +102,15 @@ Jace expected Khadgar to laugh, or dismiss it out of hand.
 
 But the mage didn't. Instead, he said calmly, "Prove you have the ability to cast divination magic, Jace Sesso. Make me believe you."
 
-"Tell me, for example, how I'm going to die." He added.
+"Tell me, for example, how I'm going to die," he added.
 
-"Honestly, I haven't seen how you die." Jace said. "But I know you had a conversation with Medivh. After he was dead."
+"Honestly, I haven't seen how you die," Jace said. "But I know you had a conversation with Medivh. After he was dead."
 
 The mage's face went pale as a sheet. He lowered his head and thought for a moment, then finally raised both hands. "Alright. Alright. That's enough. I believe you."
 
 "But I still don't understand... why? This is insane. Completely insane. From beginning to end..."
 
-"I don't know either. But you have to admit it's worth suspecting." Jace said. "And you remember the Grand Theater, don't you? Remember 'Little Red Riding Hood'?"
+"I don't know either. But you have to admit it's worth suspecting," Jace said. "And you remember the Grand Theater, don't you? Remember 'Little Red Riding Hood'?"
 
 "Of course I do. But Little Red Riding Hood was begging for help from both of us, Jace." Khadgar stressed. "She was afraid she might 'let the demons into this house.' She wasn't planning to LET them in."
 
@@ -124,4 +124,4 @@ The mage's face went pale as a sheet. He lowered his head and thought for a mome
 
 "I don't have that many prophecies," Jace said. "Last time at the Stormwind docks, I asked you whether I'd run into Aegwynn on my way to Kalimdor. You were certain I wouldn't. The thing is — you were TOO certain. Not even a flicker of doubt in your emotions."
 
-"If we survive this, you and I should never see each other again. Damn it all." Khadgar muttered.
+"If we survive this, you and I should never see each other again. Damn it all," Khadgar muttered.

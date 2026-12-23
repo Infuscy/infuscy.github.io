@@ -58,7 +58,7 @@ The one-eyed head was covered in all kinds of magical runes. When Jace had seen 
 
 The one-eyed head spoke. "Hmm. You must be Masters Naihogar and Naigag. And these two ladies — Sosala and Karosha. See, I remembered the names the guards reported to me. Even this short Dragonmaw warrior. That should show my respect for Karabor's emissaries."
 
-"But Master Magtheridon promised me a legion of Bonechewer orcs." The fierce-looking horned head continued. "Yet in the end, only a handful of you arrived."
+"But Master Magtheridon promised me a legion of Bonechewer orcs," the fierce-looking horned head continued. "Yet in the end, only a handful of you arrived."
 
 "What the Lord of Karabor promises will be far more powerful than an entire legion of orcs, Inciter," Sabellian said. "When the time comes, the mission the Legion entrusts to you will go far beyond clearing Auchindoun and destroying Allerian Stronghold."
 
@@ -122,11 +122,11 @@ Just then, the imp poked his head out of the bag. "Let me say something, master.
 
 "Did you find the soul shard storage room?" Jace asked.
 
-"Not far away. Found it in no time." The imp said. "What I wanted to say is about that soul communication ritual."
+"Not far away. Found it in no time," the imp said. "What I wanted to say is about that soul communication ritual."
 
 "What about it?" Jace asked. "What do you think?"
 
-"I studied many Burning Legion summoning and communication arrays under the dreadlord. I've seen arrays like that before. It's not a one-way array. It's a two-way array... Meaning, to set up this kind of demon array, you need another one on the other end too." The imp said. "That's completely different from the array you use to talk to Lord Kallrez! That one is based on a soul contract."
+"I studied many Burning Legion summoning and communication arrays under the dreadlord. I've seen arrays like that before. It's not a one-way array. It's a two-way array... Meaning, to set up this kind of demon array, you need another one on the other end too," the imp said. "That's completely different from the array you use to talk to Lord Kallrez! That one is based on a soul contract."
 
 "But Blackheart couldn't have had a chance to build an array terminus in Karabor," Sabellian said.
 

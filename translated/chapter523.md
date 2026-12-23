@@ -66,7 +66,7 @@ After a long walk they found a gully and huddled in it together, warming up for 
 
 Morophil leaned on Jace's shoulder and looked at the elf. "Then let's work together, Lady Windrunner."
 
-"There's nothing ladylike about it."
+"There's no need to call me Lady."
 
 Vereesa murmured that, got to her feet, wrapped her cloak around herself, and walked out to the edge of the gully.
 

@@ -4,13 +4,13 @@ The potion's effects wore off after an hour, and sprinting from here to Old Town
 
 Climbing slopes, taking stairs, crossing the canal, advancing along crooked little alleys — by the time he saw the gate to Old Town, Jace felt like he was about to collapse.
 
-It was already dark by the time he could read what was on the note.
+It was already so dark that he could barely read what was on the note.
 
 "Limited Immunity, across the street, second floor, door on the left."
 
 He wandered around for about ten minutes before spotting the Limited Immunity shop. The sky had darkened, and reading the sign wasn't easy.
 
-Across the street stood an unremarkable little building. Jace had no watch, so he could only guess how much time he had left by feel.
+Across the street stood an unremarkable little building. Jace had no watch on him, so he could only guess how much time he had left by feel.
 
 When the potion started wearing off, his face would grow hot and his eyes would water. If those signs appeared, it meant less than twenty minutes of potency remained.
 

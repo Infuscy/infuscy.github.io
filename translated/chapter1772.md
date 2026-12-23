@@ -24,7 +24,7 @@ Jace and the others exchanged glances. Vereesa asked, "So how do we get around i
 
 "Right now, Dalaran's arcane vault is more secure than it's been in the last hundred years. After the Kel'Thuzad incident and the reforms, even members of the Council of Six have a hard time accessing it. Even if Deathwing were resurrected, with help from a Council member like Kel'Thuzad, he'd struggle to steal the Eye of Dalaran that quickly and quietly again. So you can forget about copying that crime."
 
-"Wait, Archmage Khadgar." Vereesa said. "If I recall correctly, when Teron Gorefiend attacked Dalaran with the black dragons' cooperation... the black dragons had already started bombarding Dalaran's protective barrier when Gorefiend and his death knight army were already inside the inner city."
+"Wait, Archmage Khadgar," Vereesa said. "If I recall correctly, when Teron Gorefiend attacked Dalaran with the black dragons' cooperation... the black dragons had already started bombarding Dalaran's protective barrier when Gorefiend and his death knight army were already inside the inner city."
 
 "That's right," Jace said. "I remember clearly. I felt the whole city start shaking during the Orcish symposium. When I left the hall and got to the street, death knights had already infiltrated."
 
@@ -32,7 +32,7 @@ Vereesa nodded. "So Dalaran's protective barrier didn't detect those death knigh
 
 "Maybe it was Deathwing's dark magic," Grede said. "We all know those evil black dragons command strange shadow magics even demons don't use. It wouldn't be surprising if his power could nullify Dalaran's barrier."
 
-"I don't doubt that Deathwing could nullify the barrier, Grede." Vereesa said. "But if he could do that, why did he have the black dragons attack the barrier at all? In that battle, Dalaran's mages killed plenty of dragons too. Dead black dragon corpses were everywhere outside the city and in Hillsbrad."
+"I don't doubt that Deathwing could nullify the barrier, Grede," Vereesa said. "But if he could do that, why did he have the black dragons attack the barrier at all? In that battle, Dalaran's mages killed plenty of dragons too. Dead black dragon corpses were everywhere outside the city and in Hillsbrad."
 
 "Kel'Thuzad deceived the Council of Six?" Jace said. "The timing was tight, but he probably had enough time to get back to the Violet Citadel and fabricate some lies... lower the high mages' guard."
 
@@ -42,9 +42,9 @@ Vereesa nodded. "So Dalaran's protective barrier didn't detect those death knigh
 
 "Gorefiend probably didn't consider it significant enough to remember clearly. I... can't recall," Jace said.
 
-"I think I've got it." Khadgar said suddenly.
+"I think I've got it," Khadgar said suddenly.
 
-"What?" Everyone asked in unison.
+"What?" everyone asked in unison.
 
 "Dalaran's protective barrier, while prepared against all evil and dark magic, has its limits," Khadgar said. "A powerful enough mage, like Deathwing himself, could walk into Dalaran freely disguised as Lord Daval Prestor, and the barrier wouldn't react at all. But his children — the two that occasionally accompanied him to Lordaeron — never came to Dalaran with him."
 
@@ -58,11 +58,11 @@ Vereesa nodded. "So Dalaran's protective barrier didn't detect those death knigh
 
 "Teron Gorefiend and his death knight servants slipped into the city," Jace said.
 
-"Exactly." Khadgar said. "As one of the barrier's maintainers, Kel'Thuzad knew this perfectly well. He must have been the one who suggested it to Deathwing."
+"Exactly," Khadgar said. "As one of the barrier's maintainers, Kel'Thuzad knew this perfectly well. He must have been the one who suggested it to Deathwing."
 
 "How does that help our plan?" Grede looked between the two of them. "Go back to Kalimdor and ask Lady Onyxia to help? Have her launch another siege on Dalaran?"
 
-"No need to trouble Princess Onyxia." Khadgar said. "We just need to create the impression that black dragons are targeting Dalaran again. And we have a pure-blooded black dragon right here."
+"No need to trouble Princess Onyxia," Khadgar said. "We just need to create the impression that black dragons are targeting Dalaran again. And we have a pure-blooded black dragon right here."
 
 "You want a drake to alarm the entire city of Dalaran?" Grede asked.
 
@@ -76,11 +76,11 @@ Vereesa nodded. "So Dalaran's protective barrier didn't detect those death knigh
 
 "Leave the scaring to Needleflame," the warlock said. "You just fly and create 'presence.'"
 
-"Exactly." The mage waved his hand. "Make a few passes over towns and villages, Lady Sola. As long as the little Blackwing princess starts a small fire somewhere — no casualties even needed — and the reports of adult black dragons from other outposts will be enough to make Master Antonidas adjust the barrier. Dalaran won't tolerate even a scratch... especially after the death knight breach last time. It severely shook this city's sense of security."
+"Exactly." The mage waved his hand. "Make a few passes over towns and villages, Lady Sola. As long as the little Blackwing princess starts a small fire somewhere — no casualties even needed — the reports of adult black dragons from other outposts will be enough to make Master Antonidas adjust the barrier. Dalaran won't tolerate even a scratch... especially after the death knight breach last time. It severely shook this city's sense of security."
 
 "I understand," the green dragon said.
 
-"So, alright." The dwarf said. "But even if Antonidas really falls for it... how long are we talking?"
+"So, alright," the dwarf said. "But even if Antonidas really falls for it... how long are we talking?"
 
 "Ten minutes," the mage said.
 
@@ -92,4 +92,4 @@ Vereesa nodded. "So Dalaran's protective barrier didn't detect those death knigh
 
 "Fair point," Vereesa said quietly.
 
-"So finding a way past the barrier is just the first step, Vereesa." Jace said. "The details will need more careful planning."
+"So finding a way past the barrier is just the first step, Vereesa," Jace said. "The details will need more careful planning."

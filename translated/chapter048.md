@@ -100,11 +100,11 @@ At that point, an old man said, "Perhaps they're kinder to their own."
 
 Another man said, "When the orcs attacked Westfall, some of the farms didn't suffer much looting. The towns the orcs devastated most severely were the ones with garrisons, the ones that resisted the fiercest… perhaps they didn't want to harm enemies who had no weapons."
 
-"A village in the swamp was completely slaughtered. Do you think those swamp-dwellers had any decent weapons to use against an orc army? I'd say you're not far from being an orc sympathizer — you're ignoring all the dead farmers and burned-out farms from Elwynn to Redridge." A young man retorted.
+"A village in the swamp was completely slaughtered. Do you think those swamp-dwellers had any decent weapons to use against an orc army? I'd say you're not far from being an orc sympathizer — you're ignoring all the dead farmers and burned-out farms from Elwynn to Redridge," a young man retorted.
 
-"Don't be so quick to judge others' positions, boy." The man said sternly. "Are you going to ignore objective facts that exist right in front of you just to express your own righteousness? Then I'd like to see you explain the orcs' motive for being reluctant to harm the Westfall farmers!"
+"Don't be so quick to judge others' positions, boy," the man said sternly. "Are you going to ignore objective facts that exist right in front of you just to express your own righteousness? Then I'd like to see you explain the orcs' motive for being reluctant to harm the Westfall farmers!"
 
-"Slavery, plain and simple — the practice of a backward civilization." An older female classmate said slowly. "Orcs need to eat and drink too. They need slaves to provide them with food."
+"Slavery, plain and simple — the practice of a backward civilization," an older female classmate said slowly. "Orcs need to eat and drink too. They need slaves to provide them with food."
 
 "We're not a cultural or political discussion class." Dushan stopped the debate, which was about to spiral all the way to the moon and into dangerous territory. "As for Orcish values and social concepts, we'll leave those to the historians, sociologists, and ethnologists to discuss. We need to keep our focus on linguistic study."
 

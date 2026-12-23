@@ -8,7 +8,7 @@ Even if they killed Gerstahn now, Cho'gall would just send another Twilight Lord
 
 But fortunately, the Sulfuron Hammer existed now. That made dealing with Gerstahn just one step in defeating the fire elementals.
 
-Jace didn't plan to tell Molus Blacksear about the Sulfuron's power. After all, he was a warlock too. Jace knew exactly what warlocks were like. As long as the warlocks of Shadowforge City could become part of the force that toppled Ragnaros's faith when the Sulfuron Hammer killed Executus, that was enough.
+Jace didn't plan to tell Molus Blacksear about the Sulfuron's power. After all, he was a warlock too. Jace knew exactly what warlocks were like. As long as the warlocks of Shadowforge City could become part of the force that toppled faith in Ragnaros when the Sulfuron Hammer killed Executus, that was enough.
 
 After leaving Blacksear's place, Jace followed the spiral staircase up to the upper level of the Hall of Magic. He found Kremhoud's wizard tower at the far end of the street and waited there until evening, when the wizard finally showed up.
 
@@ -18,7 +18,7 @@ After leaving Blacksear's place, Jace followed the spiral staircase up to the up
 
 "Huh?" Kremhoud's brows knitted together. "Weren't you supposed to be selling her something? How did it turn into her trying to sell you a treasure? Or did I write the letter of introduction backwards?"
 
-"No. I heard Gerstahn might have a scepter with mental protection magic." Jace said.
+"No. I heard Gerstahn might have a scepter with mental protection magic," Jace said.
 
 "Ah, I remember now. That rumor does exist among the wizards." Kremhoud closed the door tight, sealed it with a spell, sat down, and sighed. "But there are a lot of rumors about Twilight's Hammer. This one isn't especially notable. A traveling witch having a small self-protection trinket isn't strange. Even if you're not familiar with witches, you must have heard old legends about witch hunters venturing into sorceresses' lairs. Though I've heard it's a magical yellow cat's eye gem that can block mental disturbance, not a scepter. Where did you hear this news?"
 
@@ -36,9 +36,9 @@ Kremhoud gestured vaguely northward. "Keep going north. Leave the Hall of Magic 
 
 "Is it far from here?" Jace asked.
 
-"Not far." Kremhoud said. "You want to take a look? What are you planning?"
+"Not far," Kremhoud said. "You want to take a look? What are you planning?"
 
-"I'll decide after I see it." Jace said. "Would you mind guiding me, Master Kremhoud?"
+"I'll decide after I see it," Jace said. "Would you mind guiding me, Master Kremhoud?"
 
 "Nothing else to do tonight anyway." The wizard stood and muttered to himself, "Just had dinner. A little walk is good for you."
 
@@ -62,7 +62,7 @@ Unlike the dwarf patrols that occasionally moved around or even walked into near
 
 "How did it become part of the plan?" the wizard asked.
 
-"Warlock tricks, Master Kremhoud." Jace said.
+"Warlock tricks, Master Kremhoud," Jace said.
 
 "Mental magic... Fine." The wizard glanced at the succubus behind him, apparently understanding.
 
@@ -78,9 +78,9 @@ Morophil looked up slightly, gazing at the small temple in the distance. Before 
 
 "And don't underestimate those Dark Iron soldiers." He leaned on the railing, looking toward the temple. "They aren't Anvilrage soldiers. They're the elite guards under His Majesty Thaurissan's personal command. Many of them come from wizard families. One of them is my cousin. They have methods for detecting various types of invisibility magic too."
 
-"From the temple's reconstruction to the elite security — His Majesty Thaurissan has been quite thorough in protecting Twilight's Hammer." Jace said quietly.
+"From the temple's reconstruction to the elite security — His Majesty Thaurissan has been quite thorough in protecting Twilight's Hammer," Jace said quietly.
 
-"The emperor wants to show loyalty to the Firelord and the Twilight's Hammer envoys, to reduce their suspicions." The wizard muttered. "I don't expect you to understand that. Stormwind isn't built on top of Molten Core."
+"The emperor wants to show loyalty to the Firelord and the Twilight's Hammer envoys, to reduce their suspicions," the wizard muttered. "I don't expect you to understand that. Stormwind isn't built on top of Molten Core."
 
 "So, can His Majesty help us get these guards temporarily removed?" Jace asked.
 
@@ -94,15 +94,15 @@ After his angry outburst, he was silent for a while, then muttered quietly, "Alr
 
 "One chance?" Jace thought for a moment. "I plan to invite Gerstahn out to discuss business first, and make our move here at the same time. Once the gem is destroyed and she loses her protection, she won't be a problem anymore. So the exact timing depends on the Twilight Lord's availability."
 
-"Fine. I understand. Keep me informed, then." The wizard said. "And those two fire elemental guards — I can't do anything about them. You'll have to handle it yourselves."
+"Fine. I understand. Keep me informed, then," the wizard said. "And those two fire elemental guards — I can't do anything about them. You'll have to handle it yourselves."
 
-"Thank you very much." Jace said.
+"Thank you very much," Jace said.
 
-"What if you fail?" The wizard asked again. "I don't doubt you'll find a way to escape pursuit and get out. Even Deathwing couldn't kill you. But if Gerstahn figures out the whole thing, I won't be able to talk my way out of it!"
+"What if you fail?" the wizard asked again. "I don't doubt you'll find a way to escape pursuit and get out. Even Deathwing couldn't kill you. But if Gerstahn figures out the whole thing, I won't be able to talk my way out of it!"
 
-"Blame it on the warlocks." Jace said. "Or leave with us and go to the Kirin Tor."
+"Blame it on the warlocks," Jace said. "Or leave with us and go to the Kirin Tor."
 
-"Damn it." The wizard muttered.
+"Damn it," the wizard muttered.
 
 "Do you know Archmage Khadgar?" Jace said. "He's a friend of mine. He can look after you."
 

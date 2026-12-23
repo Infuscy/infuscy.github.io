@@ -34,9 +34,9 @@ When that name finally reached everyone's ears, every night elf's face darkened 
 
 At first, Jace had felt that Tyrande Whisperwind's temperament and style seemed somewhat different from what he'd seen and known in the game. But at this moment, he finally caught a glimpse of the "spirit" that would later let her cut through the Wardens' protection and free Illidan Stormrage from his prison.
 
-"So it is him." Vereesa said softly. "In Quel'Thalas, many thought the Kaldorei had already executed him."
+"So it is him," Vereesa said softly. "In Quel'Thalas, many thought the Kaldorei had already executed him."
 
-"No, Lady Vereesa Windrunner. He is still alive." Tyrande said. "He has been imprisoned in an underground dungeon on Mount Hyjal, watched over by the Wardens, for several thousand years. The Well of Eternity at the summit of Mount Hyjal today was created from two vials of water from the ancient Well that he stole. Though it nourished the World Tree Nordrassil, it also passed the old Kaldorei Empire's problems down to us."
+"No, Lady Vereesa Windrunner. He is still alive," Tyrande said. "He has been imprisoned in an underground dungeon on Mount Hyjal, watched over by the Wardens, for several thousand years. The Well of Eternity at the summit of Mount Hyjal today was created from two vials of water from the ancient Well that he stole. Though it nourished the World Tree Nordrassil, it also passed the old Kaldorei Empire's problems down to us."
 
 "He is an unforgivable traitor, a stubborn magic addict. But he also made his contributions in the War of the Ancients. At the same time, he is without question the person in all of Ashenvale who understands demons best. If you want to know how to see through a Nathrezim... he is the one to ask. As long as Malfurion Stormrage and the Warden in charge of him permit it, I will take you to see him."
 
@@ -46,7 +46,7 @@ At first, Jace had felt that Tyrande Whisperwind's temperament and style seemed 
 
 "Not in my book," Sola whispered.
 
-"Don't worry, you two." Jace said. "No matter how hard he is to talk to, he can't be harder to deal with than Kil'jaeden. For a way to see through demon plots, I think it's worth the risk."
+"Don't worry, you two," Jace said. "No matter how hard he is to talk to, he can't be harder to deal with than Kil'jaeden. For a way to see through demon plots, I think it's worth the risk."
 
 He raised his voice a little, addressing Tyrande and Vereesa. "And... Illidan Stormrage is still locked in his prison, with no risk of escape, correct, High Priestess?"
 

@@ -26,7 +26,7 @@ But this one scale was already enough to prove too much. The goblins might truly
 
 Considering the failure rate of the chromatic dragons, this dragon blood and the broken scales were most likely taken from those imperfect, deformed corpses. Jace guessed these discarded bodies were either used to stitch together abominations, or simply thrown away to feed other chromatic whelps or black dragons. Stealing a bit of material from these waste products would be very hard to detect.
 
-"Dragons are extremely irritable and proud creatures." Jace said. "I'm sorry, but without sufficiently clear results, we have no reason to persuade them to make a special trip to Booty Bay to meet you. As for secretly hiding nearby during our meeting… do you think the keen senses of these magical beasts wouldn't detect a goblin lurking to peek at them? The consequences would be very dire."
+"Dragons are extremely irritable and proud creatures," Jace said. "I'm sorry, but without sufficiently clear results, we have no reason to persuade them to make a special trip to Booty Bay to meet you. As for secretly hiding nearby during our meeting… do you think the keen senses of these magical beasts wouldn't detect a goblin lurking to peek at them? The consequences would be very dire."
 
 "What my partner says is true, it really is so," Sola agreed.
 
@@ -34,7 +34,7 @@ Considering the failure rate of the chromatic dragons, this dragon blood and the
 
 As Pokodiaz said all this, he appeared relaxed on the surface, but that undercurrent of unease had clearly intensified.
 
-He'd already told himself about this chromatic dragon scale fragment and even revealed the source of the goods. This was basically showing all his cards. So what was he still uneasy about? Was he afraid Jace was a spy sent by the black dragons?
+He'd already told them about this chromatic dragon scale fragment and even revealed the source of the goods. This was basically showing all his cards. So what was he still uneasy about? Was he afraid Jace was a spy sent by the black dragons?
 
 Or was there still something he hadn't fully revealed?
 
@@ -42,7 +42,7 @@ Or was there still something he hadn't fully revealed?
 
 "What else could there be?" The goblin spread his hands and said with a joking tone, "Next time you come looking for my help, Slovakia, you definitely won't get to see my treasures and learn such important information for free like this!"
 
-"Then we'll go take a look first." Jace said.
+"Then we'll go take a look first," Jace said.
 
 "Good luck to you both," Pokodiaz said.
 
@@ -62,7 +62,7 @@ Sola hesitated and looked at Jace. Jace answered, "Hard to say."
 
 "I have my methods." The collector glanced at a passing sailor, then continued. "Let's not beat around the bush with each other. What is it you really want?"
 
-"Blood." Jace said directly this time. "We're hoping to find some blood."
+"Blood," Jace said directly this time. "We're hoping to find some blood."
 
 "Ah, I knew it." Pokodiaz nodded exaggeratedly. "Blood… blood, blood. The eternal theme of dark magic — and even more so for your kind, Mr. Slovakia."
 
@@ -88,7 +88,7 @@ But just then, Jace spotted a thick claw placed in a massive jar — like a demo
 
 "Ah." Pokodiaz smiled. "If my investigation is correct, you should have seen this thing before."
 
-"I can't recall." Jace said.
+"I can't recall," Jace said.
 
 Pokodiaz stroked the wall of the bottle and smiled. "This is a claw of the pit lord Azgoth. I paid a fortune for it. Actually, the harder thing to get was this jar. To prevent the terrible fel energy carried by this foot from wreaking havoc on my entire ship, I put in no small amount of effort. The mage who sold me this claw absolutely refused to sell me his box along with it — truly doesn't understand business."
 
@@ -96,7 +96,7 @@ Jace was stunned into silence. This fellow really would buy anything unusual, as
 
 But precisely because of this, it meant the two of them hadn't come to the wrong place.
 
-"However, no matter how much this claw cost, no matter how much effort it took, it's nothing compared to the thing you want to see, Mr. Slovakia." Pokodiaz said mysteriously.
+"However, no matter how much this claw cost, no matter how much effort it took, it's nothing compared to the thing you want to see, Mr. Slovakia," Pokodiaz said mysteriously.
 
 He took an enchanted box from the shelf beside him, pulled out yet another scroll from his pocket, read a different incantation to undo the seal on it, then muttered, "Just the act of opening this box is worth four gold pieces, damn it."
 

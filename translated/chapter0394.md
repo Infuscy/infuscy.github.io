@@ -22,7 +22,7 @@ Jace didn't have the slightest clue about this kind of magic right now. He looke
 
 "Why didn't you say so earlier?" Jace looked around. The quiet forest was empty. Right now, he was actually hoping some giant dire wolf would come ambush him.
 
-"Most of the beasts in Duskwood have already been corrupted by shadow, Morophil. We should be able to find the kind of powerful enough soul shards you're talking about here."
+"Most of the beasts in Duskwood have already been corrupted by shadow, Morophil. We should be able to find soul shards powerful enough here, the kind you're talking about."
 
 In the game, Duskwood was full of wandering hungry wolves. But this forest... was empty. They occasionally heard a beast cry, but when they followed it, there was nothing there.
 
@@ -46,7 +46,7 @@ After climbing back up, he turned to look at the imp behind him, hands on its hi
 
 "How's that? I saved the stupid master's life again!"
 
-Morophil emerged from the shadows, grabbed the imp by the neck, and lifted it up. "Master was trying to lure the spiders over... or what are we going to do about the soul shards?"
+Morophil emerged from the shadows, grabbed the imp by the neck, and lifted it up. "Master was trying to lure the spiders over... how else are we going to get soul shards?"
 
 "Ah... master, I'm sorry..." the imp coughed.
 

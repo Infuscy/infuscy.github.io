@@ -28,7 +28,7 @@ Malin continued: "In the period after the Gurubashi War, he came to South Elwynn
 
 A geography-and-botany expert from Dalaran?
 
-So this was how the fellow had managed, from a pile of texts that even demons couldn't read, to independently research necromancy and abomination constructs that plagued Duskwood.
+So this was how the fellow had managed, from a pile of texts that even demons couldn't read, to independently research necromancy and the abomination constructs that would plague Duskwood.
 
 That death knight had been right about one thing, at least — Mr. Waller really was a genius.
 
@@ -64,7 +64,7 @@ Jace said seriously, "There's been a lot going on lately — the mess with the s
 
 "Not exactly a task," Malin said. "Didn't you mention last time that the dragonkin might already be planning to move into the Redridge area? Last time Master Andromath and I were speaking with those who serve the king about this matter, we learned they'd investigated related leads as well — except they thought it was just some baffling black dragon cultists operating around Lakeshire and the logging camp, and hadn't realized there were dragonkin."
 
-"black dragon cultists?" Jace said. "You're certain there are dragon worshippers? Right at Lakeshire?"
+"Black dragon cultists?" Jace said. "You're certain there are dragon worshippers? Right at Lakeshire?"
 
 "Frankly," Malin said, "our cooperation with the crown on this front isn't all that close — it came up only in passing, in casual conversation. Judging by the way those investigators talked, they didn't seem to take these dragon worshippers seriously either, which is why they brought it up so casually."
 

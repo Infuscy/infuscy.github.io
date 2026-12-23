@@ -46,13 +46,13 @@ Even as he said it, Jace could barely conceal his displeasure.
 
 Vaelan shook his head. "I've come to thank you, Jace. If you hadn't been willing to tell me about Deathwing's dream, Prince Korialstrasz might have suffered unimaginable torment, and I might still have no idea where he was."
 
-"So he really is in Blackrock Mountain." Jace said.
+"So he really is in Blackrock Mountain," Jace said.
 
-Vaelan said, "Yes. I scouted Blackrock Mountain for several days before I found his exact location. He's imprisoned in a deep cell within Blackrock Spire, sealed off by the black dragons and guarded by a powerful mixed force of dragonkin and orcs led by a dragonkin commander. I had no room to attempt a rescue on my own. After confirming his location, I went to Dalaran looking for you, and then heard you'd already left for Quel'Thalas. So I informed Antonidas, and he dispatched an archmage to accompany me deep into Blackrock Spire — that's how we managed to rescue the Prince."
+Vaelan said, "Yes. I scouted Blackrock Mountain for several days before I found his exact location. He's imprisoned in a deep cell within Blackrock Spire, sealed off by the black dragons and guarded by a powerful mixed force of dragonkin and orcs led by a dragonkin commander. I had no chance of attempting a rescue on my own. After confirming his location, I went to Dalaran looking for you, and then heard you'd already left for Quel'Thalas. So I informed Antonidas, and he dispatched an archmage to accompany me deep into Blackrock Spire — that's how we managed to rescue the Prince."
 
 Jace was taken aback for a moment, then asked, "An archmage of the Kirin Tor… who?"
 
-"A mage who made mistakes during the Orc Wars. His name is Rhonin." Vaelan said. "He'd been imprisoned in Dalaran — this was Antonidas giving him a chance to redeem himself. The Kirin Tor Council has now permitted him to return to the Kirin Tor… I suppose a hero never stays buried for long. He proved himself to be an extraordinarily powerful mage. Without him, the Prince and I might both have been locked away in Blackrock Spire with no way out ever again."
+"A mage who made mistakes during the Orc Wars. His name is Rhonin," Vaelan said. "He'd been imprisoned in Dalaran — this was Antonidas giving him a chance to redeem himself. The Kirin Tor Council has now permitted him to return to the Kirin Tor… I suppose a hero never stays buried for long. He proved himself to be an extraordinarily powerful mage. Without him, the Prince and I might both have been locked away in Blackrock Spire with no way out ever again."
 
 "It was also during this rescue that I discovered the black dragons have already taken complete control of Blackrock Spire. I've reported this to the Queen, and next I'll continue infiltrating it to investigate exactly what they're plotting with the orcs."
 
@@ -60,7 +60,7 @@ Hearing this, Jace still felt a little dazed.
 
 Still, he asked, "When did all this happen? I haven't heard a word about it."
 
-"More than ten days ago." Vaelan said. "Actually, that mage came looking for you in Stormwind before he set out — I'd thought of having him borrow that black dragon cloak of yours to infiltrate Blackrock Spire more easily. But in the end he couldn't find you; neither the Wizard's Sanctum nor the king knew where you'd gone, so I could only produce a bead I'd just finished crafting at the time to help him disguise himself."
+"More than ten days ago," Vaelan said. "Actually, that mage came looking for you in Stormwind before he set out — I'd thought of having him borrow that black dragon cloak of yours to infiltrate Blackrock Spire more easily. But in the end he couldn't find you; neither the Wizard's Sanctum nor the king knew where you'd gone, so I could only produce a bead I'd just finished crafting at the time to help him disguise himself."
 
 So while Jace had been in Moonbrook and at the Altar of Storms discussing the demon summoning with those warlocks, Rhonin had followed Vaelastrasz into Blackrock Spire and rescued Krasus.
 
@@ -74,7 +74,7 @@ Vaelan said, "He's in Grim Batol. The Queen is tending to him. His condition is 
 
 Jace glanced around. "Something to do with the Kirin Tor and Deathwing. I'm certain someone in the Kirin Tor sold him out — I'm sure he was captured by Deathwing because of that person."
 
-"The Prince thinks so too." Vaelan said. "And he's almost certain who it is. The Prince will recover quickly under the Queen's care, and when he does, he'll return to the Kirin Tor, Jace. Wait for his good news."
+"The Prince thinks so too," Vaelan said. "And he's almost certain who it is. The Prince will recover quickly under the Queen's care, and when he does, he'll return to the Kirin Tor, Jace. Wait for his good news."
 
 Let's hope so.
 
@@ -96,7 +96,7 @@ None of these were things that could be resolved in the short term — there was
 
 "What is this?" Jace asked.
 
-"After you left Grim Batol, the Queen had been helping you search for your staff, and finally there's a result." Vaelan said. "But unfortunately, Teron Gorefiend's staff has been burned to nothing by Deathwing's magic — only this shadow gem survived."
+"After you left Grim Batol, the Queen had been helping you search for your staff, and finally there's a result," Vaelan said. "But unfortunately, Teron Gorefiend's staff has been burned to nothing by Deathwing's magic — only this shadow gem survived."
 
 Jace took the box. "That staff was forged from a special metal of Draenor. Sturdy as it was, it couldn't possibly withstand Deathwing's magic — I expected as much."
 
@@ -104,12 +104,16 @@ Vaelan glanced at the box. "I'm glad you won't take it too hard. The Queen was r
 
 "Are you heading to Blackrock Spire immediately?" Jace asked.
 
-"Not yet." Vaelan said. "Rhonin and I have been raising havoc in Blackrock Spire these past days — we'll need to wait some time for those orcs and black dragons to calm down and forget about the incident. After that, I'll come up with a completely different identity to infiltrate again and investigate the situation inside further."
+"Not yet," Vaelan said. "Rhonin and I have been raising havoc in Blackrock Spire these past days — we'll need to wait some time for those orcs and black dragons to calm down and forget about the incident. After that, I'll come up with a completely different identity to infiltrate again and investigate the situation inside further."
 
-"Then help me clean this tower." Jace turned and looked up at the tall tower behind him. "Er, this…" the red dragon asked. "The Tower of Ilgalar?"
+"Then help me clean this tower." Jace turned and looked up at the tall tower behind him.
 
-"Right." Jace said, craning his neck. "If all goes as expected, the king intends to grant this tower to me, so I'll be responsible for its upkeep and renovation. A few days ago I fought a battle here against a pack of gnoll warlocks with the Stonewatch soldiers. Now, though it's been roughly cleaned up, there are still some stubborn shadow corruptions and even tainted blood in the upper levels and in the odd corners. My abilities are limited working alone — I'd like to find a helper. So…"
+"Er, this…" the red dragon asked. "The Tower of Ilgalar?"
 
-"Then let me give it a try." Vaelan straightened his collar. "No fire-breathing," Jace warned.
+"Right," Jace said, craning his neck. "If all goes as expected, the king intends to grant this tower to me, so I'll be responsible for its upkeep and renovation. A few days ago I fought a battle here against a pack of gnoll warlocks with the Stonewatch soldiers. Now, though it's been roughly cleaned up, there are still some stubborn shadow corruptions and even tainted blood in the upper levels and in the odd corners. My abilities are limited working alone — I'd like to find a helper. So…"
+
+"Then let me give it a try." Vaelan straightened his collar.
+
+"No fire-breathing," Jace warned.
 
 "Understood." The other nodded.

@@ -22,7 +22,7 @@ The more he traveled inside it, the more he felt that Karazhan Tower itself wasn
 
 "Not that I know of," Jace said.
 
-"Hmph." Khadgar said. "Can't be helped. At least you can still hold a conversation. Collecting arcane traces is something only I can do."
+"Hmph," Khadgar said. "Can't be helped. At least you can still hold a conversation. Collecting arcane traces is something only I can do."
 
 "Then don't expect too much," Jace said.
 
@@ -144,8 +144,8 @@ But the mage was already standing still, staring up at the floor above, motionle
 
 "I thought you said Aegwynn was very cautious?" Jace asked.
 
-"I don't know, Jace. Right now, I don't know anymore." Khadgar murmured.
+"I don't know, Jace. Right now, I don't know anymore," Khadgar murmured.
 
 "So... do you still want to follow the traces and go up there to have a look?" Jace asked.
 
-"Of course. Haven't you noticed? Our goals have merged into one." Khadgar said. "I want to repair the arcane constructs and have them help me restore order to this tower. And right now, it looks like the source of this severe chaos... is Lady Aegwynn's magic — which is exactly what you want to know."
+"Of course. Haven't you noticed? Our goals have merged into one," Khadgar said. "I want to repair the arcane constructs and have them help me restore order to this tower. And right now, it looks like the source of this severe chaos... is Lady Aegwynn's magic — which is exactly what you want to know."

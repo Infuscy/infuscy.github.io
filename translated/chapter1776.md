@@ -78,7 +78,7 @@ Of course, the castle guards weren't looking to draw blood either. They just wan
 
 Jace, Vereesa, and Khadgar used the chaos to inch toward the edge of the highest steps, looking for a chance to cut the line and slip into the castle hall.
 
-They were watching Modera's attention when a roar erupted from the bottom of the steps, followed by a blinding flash of white lightning. A chain of thunderclaps rattled their eardrums — for a moment it was impossible to tell whether it came from below or from the stormclouds above.
+They were keeping an eye on Modera when a roar erupted from the bottom of the steps, followed by a blinding flash of white lightning. A chain of thunderclaps rattled their eardrums — for a moment it was impossible to tell whether it came from below or from the stormclouds above.
 
 The Kirin Tor magic guards who'd been trying to corner Grede stumbled back. A few even grabbed for their swords. Grede hoisted the Wind-Kissed Blade, its leather wrapping half-torn away, and bellowed: "Now open yer blasted eyes and take a look at what I've brought!"
 
@@ -90,7 +90,7 @@ Thunder rumbled overhead. That one they could place now. And then a few drops of
 
 "Mr. Homir Deepstone!"
 
-Another figure emerged from the castle doors, threading through the mages to the top of the steps. A golden-haired man who looked about forty, but the brilliant violet robe he wore was finer than anything on mages twice his age.
+Another figure emerged from the castle doors, threading through the mages to the top of the steps. He was a golden-haired man who looked about forty, but the brilliant violet robe he wore was finer than anything on mages twice his age.
 
 "We're in," Khadgar murmured. "Hah. Couldn't stand having something that good right under his nose and not getting a piece of it."
 

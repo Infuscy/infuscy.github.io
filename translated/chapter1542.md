@@ -142,7 +142,7 @@ The eyeball protruding from the box on the table had withered. The stalk had dri
 
 "Thank you, Vereesa." Jace let out a breath.
 
-"Say 'thank you' again, and I'll take a few swings at your eyeball too." Vereesa said, annoyed.
+"Say 'thank you' again, and I'll take a few swings at your eyeball too," Vereesa said, annoyed.
 
 Jace cracked a smile. "How long was I out? We need to get out of here fast."
 

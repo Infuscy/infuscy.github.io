@@ -16,7 +16,7 @@ Even if this tower really would be handed over to Jace in the future, he had no 
 
 Jace snapped back to reality. He didn't know when the two of them had ended up back at the Pig and Whistle Tavern.
 
-"Did I agree to Varian Wrynn?" Jace asked.
+"Did I say yes to Varian Wrynn?" Jace asked.
 
 "Did you drink yourself stupid?" Grede said, propping his chin on his hand. "Ah, right — you barely ate a thing at the banquet, just drank. I shouldn't have ordered such strong stuff. I only brought you here to get some food in you."
 
@@ -56,7 +56,7 @@ He chuckled. Jace couldn't help but twitch the corner of his mouth upward, then 
 
 "What?" Jace pulled on his cloak. "You want to go see Gorjet?"
 
-"Not just see him." Grede said. "I'm going to ride him out for a spin. And as for where... we'll go to that Tower of Ilgalar!"
+"Not just see him," Grede said. "I'm going to ride him out for a spin. And as for where... we'll go to that Tower of Ilgalar!"
 
 "That whole area's crawling with gnolls, Grede! And it's almost dark," Jace warned.
 

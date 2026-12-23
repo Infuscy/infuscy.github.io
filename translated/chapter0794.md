@@ -102,7 +102,7 @@ Kallrez leaned in and examined the scroll carefully. "My name is on this. This i
 
 Kallrez said, "It needs a few modifications, because you're not a demon."
 
-"You tell Sazeno and have him help modify it," Jace called out the imp's name. The imp reluctantly climbed out of the bag, glanced up at the doom lord's massive head, and weakly jumped to the ground.
+"You tell Sazeno and have him help modify it." Jace called the imp by name. The imp reluctantly climbed out of the bag, glanced up at the doom lord's massive head, and weakly jumped to the ground.
 
 "What, have you truly grown so cowardly that you can't even bear to look at me, Master? You need to use this circle to get knowledge from me?" Kallrez said with a cold laugh.
 

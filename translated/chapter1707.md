@@ -10,7 +10,7 @@ In a street-side restaurant, Needleflame leaned by the window, watching a group 
 
 "What about the Dark Iron dwarves? Even the emperor of Shadowforge City has to bow to me," Grede said.
 
-"Because that Dark Iron emperor saw you fight Ragnaros the Firelord with his own eyes. This goblin..." Vereesa snorted. "He has no idea what he and his little city are actually worth. Honestly, even if Onyxia lost a wing to Nefarian, she could still destroy this ridiculous toy city of a desert in one breath."
+"Because that Dark Iron emperor saw you fight Ragnaros the Firelord with his own eyes. This goblin..." Vereesa snorted. "He has no idea what he and his little city are actually worth. Honestly, even if Onyxia lost a wing to Nefarian, she could still destroy this ridiculous toy city in the desert in one breath."
 
 "So I didn't agree to anything," Jace said. "But he's still useful. Last time he got us a zeppelin to Winterspring. There were some... complications, and we crashed north of the swamp, but—"
 
@@ -48,7 +48,7 @@ Sola huffed. "I think you really are treating me like a zeppelin."
 
 "We don't need a goblin guide. Don't let the people in Gadgetzan know who they really are or what we're carrying. Less trouble that way." Jace lowered his voice. "If we fly close and still can't pinpoint the location, this head will help us. It's not like he can't sense his own temple, right?"
 
-"Fair point." Vereesa said. "Let's get out of the city first."
+"Fair point," Vereesa said. "Let's get out of the city first."
 
 They finished the remaining pastries on the table, packed up, and walked out of Gadgetzan. The moment they stepped through the gate, they were met by an endless sea of sand. No roads, no clear landmarks — just a long-abandoned sand troll watchtower standing in the distance, looking like it wouldn't hold up much longer.
 
@@ -92,10 +92,10 @@ They were architectural styles he'd never seen before. Nothing like troll, human
 
 After flying past a tall dune, they saw a large statue half-buried in the sand behind the hill. It was an eagle-headed monster with shoulders more like a humanoid's.
 
-"This should be it. The ancient city marked on the map." Jace muttered, looking at the map in his hand. "At least the position is about right. There don't seem to be any other ruins nearby."
+"This should be it. The ancient city marked on the map," Jace muttered, looking at the map in his hand. "At least the position is about right. There don't seem to be any other ruins nearby."
 
 And it hasn't been infested by the swarms yet, he thought.
 
-"But it's dead here. Like there's nothing at all, Sesso." Needleflame said. "Nothing alive or dead. I can't even smell any magic. Do you think we'll find what the Windseeker wants?"
+"But it's dead here. Like there's nothing at all, Sesso," Needleflame said. "Nothing alive or dead. I can't even smell any magic. Do you think we'll find what the Windseeker wants?"
 
 "I don't know. We'll just have to take our chances," Jace said.

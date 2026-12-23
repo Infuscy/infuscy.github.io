@@ -50,9 +50,9 @@ He blinked and looked again. The eyes were gone.
 
 "Are there crocolisks in the water here?" he asked Grede, who was walking ahead.
 
-"Few and far between in this stretch. More of them near Menethil Harbor, and further south on the road to Dun Algaz." Grede said. "You worried one's gonna lunge out and bite you?"
+"Few and far between in this stretch. More of them near Menethil Harbor, and further south on the road to Dun Algaz," Grede said. "You worried one's gonna lunge out and bite you?"
 
-"I thought something in the water was staring at me just now." Jace said. "Could there be something toxic around here — like poison-spitting mushrooms, hallucinogenic spores, something like that — giving me visions?"
+"I thought something in the water was staring at me just now," Jace said. "Could there be something toxic around here — like poison-spitting mushrooms, hallucinogenic spores, something like that — giving me visions?"
 
 "Your imagination's running away with you." Grede laughed. "Still, best keep your distance from the water. Even if there aren't crocolisks, there could be murlocs, or Loch fish crazy enough to flop ashore and bite you, or toads with a mouth bigger than my face — tsk, tsk…"
 
@@ -62,7 +62,7 @@ By the evening of the third day, the air was stifling, the light sickly yellow. 
 
 "It wasn't this hot last time I came through, I'll tell you that much." Grede sat down on the stone remains of a collapsed fire-pit. "What time of year is it now — May, right?"
 
-"Almost." Jace said. "Late April, I didn't keep close track, but it's definitely close to May."
+"Almost," Jace said. "Late April, I didn't keep close track, but it's definitely close to May."
 
 "Hot enough to drive a person mad." Grede took a sip of water. "Didn't you say you brought some kind of special anti-heat potion, or some drink? Can I try some?"
 
@@ -70,7 +70,7 @@ Jace said, "That's meant for when we reach the desert. It's not that unbearable 
 
 Grede nodded, looked Jace up and down, and said, "Aren't you a mage? Don't you know some cooling trick — like summoning a blizzard or something?"
 
-"What a coincidence, Grede." Jace said. "I just learned a spell from someone — conjures ice and cold water. Let me try again."
+"What a coincidence, Grede," Jace said. "I just learned a spell from someone — conjures ice and cold water. Let me try again."
 
 "'Try again' — so can you actually do it or not?" Grede asked.
 

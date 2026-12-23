@@ -24,7 +24,7 @@ Even with some expectation of this horse's speed, Jace still felt they'd left Ka
 
 They were still in the valley of Deadwind Pass. They hadn't even reached the northernmost road that went through Duskwood toward the Black Morass. But Karazhan's dark power already seemed much weaker. By Jace's perception, the shadow energy here was even thinner than the sky over Raven Hill as he remembered it.
 
-"That mage's efforts have had an effect, master." Morophil said with a resentful tone. "Even though I went into Karazhan with you, helped you reach the library, and even had a decent time along the way, that doesn't mean I want to watch this powerful void realm shrink back."
+"That mage's efforts have had an effect, master," Morophil said with a resentful tone. "Even though I went into Karazhan with you, helped you reach the library, and even had a decent time along the way, that doesn't mean I want to watch this powerful void realm shrink back."
 
 "So you want the Burning Legion to use that tower's power to invade Azeroth?" The imp grabbed Jace's backpack strap and shouted. "Think about how you provoked Brutallus the pit lord. If he gets a chance to come to Azeroth, he'll come find you first and kill you!"
 
@@ -82,7 +82,7 @@ Morophil stood up with a sigh of defeat. "So we're going to practice this spell 
 
 "What, is it boring?" Jace said. "This is a powerful magic that interested everyone from the black dragons to Medivh."
 
-"Whatever you say." The succubus said dismissively.
+"Whatever you say," the succubus said dismissively.
 
 Jace smiled. "Get ready to Shadowstep. Be good, my Morophil."
 
@@ -100,7 +100,7 @@ Shadow enveloped Jace instantly, dragging him in the direction the succubus had 
 
 "Yes, but... it's still not enough." Jace looked at the grimoire in his hand. "Let's try another one. Try a spell I *don't* know."
 
-"Mm." Morophil said. "Ready?"
+"Mm," Morophil said. "Ready?"
 
 "Ready."
 

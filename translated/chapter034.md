@@ -24,7 +24,7 @@ Malin sat on the desk and poured himself a cup of tea, glancing curiously at the
 
 "Hah!" Malin sighed. "Am I talking too much? Right — about that question we discussed last time, the reason the red dragons were willing to serve the orcs. I felt like you were holding back on me. Got time to chat now? Reading novels, chatting — they're both pretty much the same way to pass the time, aren't they?"
 
-"Of course." Jace answered lightly, but his brain was already racing to find an answer.
+"Of course," Jace answered lightly, but his brain was already racing to find an answer.
 
 Between Westfall and Duskwood these past few weeks, between gathering herbs and selling them, learning the sword and brewing potions, he hadn't given a single thought to how he'd answer the old mage's questions about the red dragons.
 
@@ -80,7 +80,7 @@ Jace paused for a moment. "But, you know…"
 
 "No no, Master Malin, I mean." Jace set down The Golden Shark. "You'll have to pay more."
 
-"Six silver a month right now — if I'm adding what I'm hoping you'll do, that is on the low side. And I'd expect travel expenses to be covered. If you ever have to make a trip to Dalaran, I can't very well expect you to pay for your own ship ticket, can you?"
+"Six silver a month right now — if I'm adding what you're hoping I'll do, that is on the low side. And I'd expect travel expenses to be covered. If you ever have to make a trip to Dalaran, I can't very well expect you to pay for your own ship ticket, can you?"
 
 Malin nodded. "Ten silver — how does that sound? If I have a task sending you to Dalaran, then it's certainly the Wizard's Sanctum's directive, and someone will cover your passage — and that someone isn't necessarily me."
 

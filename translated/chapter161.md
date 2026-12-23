@@ -4,7 +4,7 @@ Jace pulled the wolf-pelt coat out of his luggage. "Dad, try this on."
 
 "You brought a gift back?"
 
-His father slipped the coat on for a size. It fit — luckily, Grede had ordered it a bit large on account of thinking Jace was still a kid who might shoot up another inch, otherwise Vic might not have made it work at all.
+His father slipped the coat on for size. It fit — luckily, Grede had ordered it a bit large on account of thinking Jace was still a kid who might shoot up another inch, otherwise Vic might not have made it work at all.
 
 "Is this from the forest wolves south of Redridge?" his father asked. "Must've cost a fair bit. It's warm, though — winter's coming, so the timing's perfect."
 

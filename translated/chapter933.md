@@ -30,7 +30,7 @@ Jace said, "Strictly speaking, not Moonbrook — the lighthouse. After the Moonb
 
 "The lighthouse?" Ursula frowned. "Yesterday when I went out, I heard at the tavern that something major happened at the western-coast lighthouse — a mage killed a lot of people there, including some warlocks. That lighthouse?"
 
-Before the others could even answer, her eyes suddenly went wide. "That mage wouldn't happen to be you, Jace — seeing as you're sort of with the Wizard's Sanctum..."
+Before Jace could even answer, her eyes suddenly went wide. "That mage wouldn't happen to be you, Jace — seeing as you're sort of with the Wizard's Sanctum..."
 
 "It was me," Jace said. "I didn't expect that many people to die either. I underestimated the black dragon's mental magic."
 

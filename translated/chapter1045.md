@@ -2,9 +2,9 @@
 
 Flying from the Elwynn region to Booty Bay, then setting off northeast toward the Black Morass, actually made for a major detour — the journey more than doubled in length.
 
-But made up for by Somaelir's flying speed, a detour of this magnitude was still acceptable. And it wasn't without its advantages, actually. There was one huge benefit: it allowed them to bypass Karazhan.
+But with Somaelir's flying speed making up for it, a detour of this magnitude was still acceptable. And it wasn't without its advantages, actually. There was one huge benefit: it allowed them to bypass Karazhan.
 
-For Somaelir, she'd rather cut straight across the Gurubashi Empire's present territory, flying right over the capital of Zul'Gurub, than skirt anywhere near Karazhan — especially after having entered Duskwood and felt the dark energy it was radiating.
+Somaelir would rather cut straight across the Gurubashi Empire's present territory, flying right over the capital of Zul'Gurub, than skirt anywhere near Karazhan — especially after having entered Duskwood and felt the dark energy it was radiating.
 
 Of course, choosing this route didn't necessarily mean they had to cross through Zul'Gurub.
 

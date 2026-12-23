@@ -52,7 +52,7 @@ Glowing arrows grew denser across the distant sky. The gryphons flew silently no
 
 "Now!" The Wildhammer High Thane roared almost immediately in Dwarvish. Though his voice was barely audible over the rumbling flames and orc war cries, it was enough for every gryphon rider here to hear.
 
-A gryphon shot past Jace to the front. On it rode a Kirin Tor wizard, holding a pale blue staff. The light on the staff grew fainter as it receded — but brighter and brighter.
+A gryphon shot past Jace to the front. On it rode a Kirin Tor wizard, holding a pale blue staff. The light on the staff should have grown fainter as it receded — instead it grew brighter and brighter.
 
 At the same time, all the gryphons accelerated, following his lead. They formed a wedge formation, stabbing straight toward the northern wall!
 
@@ -150,6 +150,6 @@ The dwarf rider had already raised his war hammer, muttering elemental incantati
 
 The red dragons immediately turned on the two-headed rylaks and their riders. The Gorgrond beasts were no match for the young dragons. The outcome was decided quickly amidst ferocious biting and blazing breath.
 
-"They actually believe you!" The dwarf shouted in astonishment.
+"They actually believe you!" the dwarf shouted in astonishment.
 
 "They have to believe me, Wildhammer brother! They have no choice but to believe me!" Jace shouted back, raising his sword. "Join us, children of the queen! Join our ranks! Join Gorlorio's Blackwing Legion and press the attack on Dragonmaw Fortress! The time for vengeance has come!"

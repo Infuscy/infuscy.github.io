@@ -128,4 +128,4 @@ The blue sword was now wreathed in crimson fire — and not just a flash, but bu
 
 Simply speaking the elemental language wasn't nearly enough. You had to understand what you were saying. More importantly, you had to make the elementals grasp what you were trying to express… This wasn't a matter of lip movements or vocalizations. It was true mutual understanding.
 
-The Dark Iron dwarf beside him was already staring, transfixed. He stared at the sword and said, "Wait here while I find someone to borrow that elemental language tome, Sesso."
+The Dark Iron dwarf beside him was already staring, transfixed. He stared at the sword and said, "Wait here while I find someone to borrow that elemental language tome from, Sesso."

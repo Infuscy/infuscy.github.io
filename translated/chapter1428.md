@@ -4,7 +4,7 @@
 
 Vereesa shuddered and gripped Jace's chest, breathing in short, ragged gasps. She wiped the silver hair plastered to her forehead, then bent down to kiss his lips. "I like feeling you without the stench of fel fire."
 
-"Me too." Jace said, kissing the elf's shoulder.
+"Me too," Jace said, kissing the elf's shoulder.
 
 "Me three, you two." Morophil rested her chin on her hand, staring at their slick, pressed-together skin. "The whole room is filled with a mix of slightly acidic bodily fluids. Intoxicating."
 
@@ -50,7 +50,7 @@ Erlan laughed twice, then his eyes flicked to Morophil, who was sitting on the f
 
 "That's exactly what I was waiting to hear, Drudgemoor." Morophil smiled. "All your past offenses against me can be wiped clean."
 
-"Congratulations, my lady. I'm genuinely happy for you." Erlan said. "I don't know how you did it... but you could truly be called a perfect sayaad now, by any measure."
+"Congratulations, my lady. I'm genuinely happy for you," Erlan said. "I don't know how you did it... but you could truly be called a perfect sayaad now, by any measure."
 
 "If only my master had half your way with words," Morophil said wistfully.
 
@@ -106,13 +106,13 @@ Jace looked around. "How dangerous? More dangerous than the Burning Legion's hea
 
 "I heard from Erlan you're trying to grow Draenor plants here?" Jace asked. "The ones from near Auchindoun?"
 
-"A kind of ice-blue flower called the Talador Orchid." Ursula said. "But it's not going well. It doesn't grow nearly as well here as the samples from Draenor. Probably because this magic flower prefers pure soul energy, not necrotic corruption — or even shadow."
+"A kind of ice-blue flower called the Talador Orchid," Ursula said. "But it's not going well. It doesn't grow nearly as well here as the samples from Draenor. Probably because this magic flower prefers pure soul energy, not necrotic corruption — or even shadow."
 
 "But not everything has gone wrong." The alchemist turned. "I have good news. From what I've heard, you defeated a void-wielding dragon in Draenor using a 'Destruction Potion.' The main ingredient of that potion was..."
 
 "Netherbloom," Jace said.
 
-"Correct!" The alchemist snapped her fingers excitedly. "I'm working with several alchemists from Dalaran and the returning expedition — we plan to grow Netherbloom in the Telogrus Rift. A gnome mage from the expedition suggested it. She said the void storms in the Telogrus Rift are similar to a place in Draenor called Farahlon. We might be able to grow Netherbloom there. Then perhaps we can reproduce that powerful potion in Azeroth. And we have enough resources now to improve the formula — a few seconds at most lets you cast one or two spells, and while the invention of that formula was an incredible achievement under Draenor's harsh conditions..."
+"Correct!" The alchemist snapped her fingers excitedly. "I'm working with several alchemists from Dalaran and the returning expedition — we plan to grow Netherbloom in the Telogrus Rift. A gnome mage from the expedition suggested it. She said the void storms in the Telogrus Rift are similar to a place in Draenor called Farahlon. We might be able to grow Netherbloom there. Then perhaps we can reproduce that powerful potion in Azeroth. And we have enough resources now to improve the formula — right now it lasts a few seconds at most, enough for one or two spells, and while the invention of that formula was an incredible achievement under Draenor's harsh conditions..."
 
 Just then, a white skeleton lifted its head from a roadside flower bed, apparently drawn by the conversation. Before it could make a sound, a felhound burst from the grass and bit its skull clean off.
 

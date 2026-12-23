@@ -84,7 +84,7 @@ A few of the guards blocking the street stared at Jace for peering in. Jace didn
 
 What a shame — he hadn't gotten to see the king.
 
-Jace felt like he was developing a fanboy mentality. But he'd transmigrated without a cheat, without some powerful bloodline — and now he wasn't even allowed to fangirl over a celebrity?
+Jace felt like he was developing a fanboy mentality. But he'd transmigrated without a cheat, without some powerful bloodline — and now he wasn't even allowed to fanboy over a celebrity?
 
 Inside the building the church had set up for temporarily housing sick citizens, there were loads of patients waiting to be seen. Many priests were surrounded by crowds. A tall man — Jace couldn't tell if he was a paladin or a guard — was trying to keep order, but it didn't seem to be working.
 

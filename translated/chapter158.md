@@ -108,7 +108,7 @@ One of the robot's spring-loaded arms whipped toward the boy — but a scoring b
 
 The robot turned its head. The ill-fitting orc head-sack had slipped sideways, revealing the cold metal face beneath and a blinking red light.
 
-Jace was standing right in front of him. "Give me something I can hit with," he said to the goblin beside him.
+Jace was standing right in front of it. "Give me something I can hit with," he said to the goblin beside him.
 
 The goblin handed him something. Jace looked down. It was a big wrench.
 

@@ -14,7 +14,7 @@ The succubus offered a polite smile. Even without deliberately sensing Vereesa's
 
 "Then why not send him?" Morophil pointed at the imp.
 
-"Simple — I can't fly!" The imp said smugly. "Look at all those chasms between here and there. One look down and I'd feel my homeland beckoning!"
+"Simple — I can't fly!" the imp said smugly. "Look at all those chasms between here and there. One look down and I'd feel my homeland beckoning!"
 
 "That's true." Vereesa put on a sweet smile. "You're the only one who can do this, Morophil. Invisibility, stealth, and best of all, you come with your own wings."
 
@@ -28,7 +28,7 @@ Jace studied the aged stonework of the spiral stairs and muttered back, "Maybe t
 
 "Trust me, it's not that easy." Vaelastrasz lowered his voice further. "And don't repeat that conversation to the Queen."
 
-"I know." Jace replied in barely a breath.
+"I know," Jace replied in barely a breath.
 
 "And don't tell Prince Korialstrasz either," the red dragon added.
 

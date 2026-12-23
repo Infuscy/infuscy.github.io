@@ -62,7 +62,7 @@ The old manuals were the first to warn that meditation can make people ill. Mode
 
 ## The Foundation: the seat
 
-Three of the oldest manuals agree on almost everything: a quiet place, a firm seat, a straight spine, nose over navel, and breath that makes no sound. They disagree about the eyes.
+Three old manuals agree on almost everything: a quiet place, a firm seat, a straight spine, nose over navel, and breath that makes no sound. They disagree about the eyes.
 
 |  | Zhiyi, *Concise Śamatha-Vipaśyanā* (6th c., China) | Kamalaśīla, *Stages of Meditation* (late 8th c., India/Tibet) | Dōgen, *Universal Recommendation for Zazen* (1227, Japan) |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ Three of the oldest manuals agree on almost everything: a quiet place, a firm se
 | Mouth | Lips and teeth lightly together, tongue to the palate | Teeth and lips natural, tongue behind the upper teeth | Lips and teeth closed, tongue against the palate |
 | Breath | Silent, unbroken and fine: not audible ("wind"), stuttering ("panting") or coarse ("qi") | Not noisy, forced or agitated; soft and effortless | Gentle, through the nose |
 
-Zhiyi and Dōgen also give an entry and an exit. Before settling, sway the body left and right a few times; Zhiyi adds breathing stale air out through the mouth, up to three times. Afterwards, rise slowly. Zhiyi's exit is the most careful: move the shoulders, hands and neck, then the feet, rub the palms warm and cover the eyes with them, and get up only once the body has cooled.
+Zhiyi and Dōgen also give an entry and an exit. Before settling, sway the body left and right a few times; Both also clear the breath first: Dōgen with one full exhalation, Zhiyi by breathing stale air out through the mouth, up to three times. Afterwards, rise slowly. Zhiyi's exit is the most careful: move the shoulders, hands and neck, then the feet, rub the palms warm and cover the eyes with them, and get up only once the body has cooled.
 
 Where the manuals disagree, on the eyes, choose one way and keep it. A low stool is also old: the Hesychast Gregory of Sinai (d. 1346) had beginners sit on one about a span (some 20 cm) high (Spell 28). The spells that follow assume this seat unless they say otherwise.
 
@@ -191,7 +191,7 @@ In the *Zhuangzi*, Yan Hui lets limbs and body fall away, dismisses perception a
 
 ## Chapter II — Japan
 
-Japan's spells run from Kakuban's 12th-century manual of the letter A to Hakuin's soft butter, published in 1757 and the youngest spell in the book.
+Japan's spells run from Kakuban's 12th-century manual of the letter A to Hakuin's two methods, published in 1757 and the youngest in the book.
 
 ### 8. Just Sitting (*shikantaza* 只管打坐)
 
@@ -205,7 +205,7 @@ Japan's spells run from Kakuban's 12th-century manual of the letter A to Hakuin'
 4. "Think of not-thinking. How? Non-thinking." When a thought arises, notice it; once noticed, it goes. Keep sitting.
 5. To end, rise slowly and calmly, never abruptly.
 
-**Promised effect:** none, by design. Dōgen says zazen is not a technique for learning meditation but the dharma gate of ease and joy in itself.
+**Promised effect:** nothing to strive for: Dōgen says zazen is not a technique for learning meditation but the dharma gate of ease and joy in itself. Yet he adds that body and mind will drop away of themselves and your original face will appear.
 
 **Note:** The "not-thinking, non-thinking" exchange comes from the Chinese master Yaoshan (8th–9th c.), whom Dōgen quotes.
 
@@ -246,7 +246,7 @@ Japan's spells run from Kakuban's 12th-century manual of the letter A to Hakuin'
 
 ### 11. Contemplation of the Letter A (*ajikan* 阿字観)
 
-**Source:** Shingon Buddhism. Tradition credits Kūkai (774–835), who brought Shingon from China in the early 9th century; the oldest detailed manual is the *Ajikan* of Kakuban (1095–1143) ([Green's study](https://www.themathesontrust.org/papers/buddhism/Shingon_Ajikan_Meditation.pdf)). · **Seal:** Silver
+**Source:** Shingon Buddhism. Tradition credits Kūkai (774–835), who brought Shingon from China in the early 9th century; the earliest Japanese instructions are attributed to his disciple Jichie (786–847), and Kakuban (1095–1143) later wrote on the practice at length, as in his *Ajikan* ([Green's study](https://www.themathesontrust.org/papers/buddhism/Shingon_Ajikan_Meditation.pdf)). · **Seal:** Silver
 
 **Casting**
 
@@ -521,7 +521,7 @@ The Greek and Roman schools trained the mind with daily exercises, which the his
 
 ## Chapter VI — The Desert and the Cloister
 
-Christian contemplatives built their methods on one short prayer repeated without end, a practice first written down by John Cassian in the 420s.
+The oldest Christian method here is one short prayer repeated without end, set out by John Cassian in the 420s.
 
 ### 27. The Formula of Abba Isaac
 
@@ -544,7 +544,7 @@ Christian contemplatives built their methods on one short prayer repeated withou
 **Casting**
 
 1. Sit alone in a quiet cell on a low stool about a span high (Gregory of Sinai).
-2. Bow the head, chin toward the chest, and fix the eyes on the middle of the body, at the place of the heart.
+2. Bow the head, chin toward the chest, and fix the eyes on the middle of the belly, at the navel.
 3. Slow the breath so that it does not come and go loudly or freely. The aim is a gentle, restrained breath, not holding it.
 4. Let the mind go down with the breath, searching inwardly for "the place of the heart".
 5. Repeat the Jesus Prayer: "Lord Jesus Christ, Son of God, have mercy on me." It is often divided, the first half on the in-breath and the second on the out-breath ([Kallistos Ware](https://www.orthodoxprayer.org/Articles_files/Ware-7%20Breathing%20Exercises.html)).
@@ -709,4 +709,4 @@ For any spell you take up seriously, read its source in a scholarly translation.
 | 33 | Naqshbandi sources | Itzchak Weismann, *The Naqshbandiyya* (Routledge, 2007) |
 | 34 | al-Ghazālī, book 38 | Anthony F. Shaker, *Al-Ghazālī on Vigilance and Self-Examination* (Islamic Texts Society, 2015) |
 
-The web pages used to check each spell's dates and details are linked inside the spell.
+Where a web page was used to check a spell's dates or details, it is linked inside the spell.

@@ -8,7 +8,7 @@ og_type: article
 twitter_card: summary_large_image
 permalink: /claude-code-2d-engines/
 date_published: 2026-10-31
-date_modified: 2026-11-11
+date_modified: 2026-12-23
 feed_category: Technology
 ---
 
@@ -62,6 +62,7 @@ feed_category: Technology
     .articol .play-size { color: #94a3b8; }
     .articol kbd { border-color: #475569; background: #1e293b; color: #f1f5f9; }
   }
+  .articol .table > tbody > tr > th { font-weight: normal; text-align: left; }
   @media (max-width: 767px) {
     .articol .play-builds { grid-template-columns: 1fr; }
   }
@@ -69,7 +70,8 @@ feed_category: Technology
      every column stays on screen on a phone. */
   @media (max-width: 767px) {
     .articol .table-responsive > .table > thead > tr > th,
-    .articol .table-responsive > .table > tbody > tr > td { white-space: normal; }
+    .articol .table-responsive > .table > tbody > tr > td,
+    .articol .table-responsive > .table > tbody > tr > th { white-space: normal; }
     .articol .table-responsive { border: 0; }
     .articol table { font-size: 15px; }
   }
@@ -78,7 +80,7 @@ feed_category: Technology
 <div class="kicker">Game development · Claude Code · October 2026</div>
 <h1>Which engine for small 2D games on mobile, web and Steam, if Claude Code writes the code?</h1>
 <p class="lede">Short answer: <strong>Godot 4.7 with GDScript</strong>. Claude Code built the same small 2D action game in three engines, and each one was then taken as far toward Steam, Google Play, the App Store and the web as a single Windows PC allows. Godot came first overall and on Steam, and is tied for first on Android and iOS. Pick <strong>Phaser 4</strong> instead if the browser is your main platform, and <strong>Defold</strong> if the smallest possible download or a later console release matters more than anything else. All three builds are <a href="#play">playable in your browser</a>.</p>
-<p class="art-meta"><strong>Published:</strong> 31 October 2026, updated 11 November 2026 &middot; <strong>Author:</strong> Buse Florin-Emilian &middot; ~15 min read &middot; <strong>Tested:</strong> Godot 4.7.2, Phaser 4.2.1 (with Capacitor 8.6 and Electron 45), Defold 1.14.0, Claude Code (Opus 5.5) on Windows 11</p>
+<p class="art-meta"><strong>Published:</strong> 31 October 2026, updated 23 December 2026 &middot; <strong>Author:</strong> Buse Florin-Emilian &middot; ~15 min read &middot; <strong>Tested:</strong> Godot 4.7.2, Phaser 4.2.1 (with Capacitor 8.6 and Electron 45), Defold 1.14.0, Claude Code (Opus 5.5) on Windows 11</p>
 <p class="small-note"><strong>Transparency:</strong> Claude Code, an AI coding agent, ran the benchmarks described here and drafted this article from their results; the author reviewed the text and checked the figures before publication. Editorial responsibility: Buse Florin-Emilian (<a href="/#contact">contact</a>). The weights were set before the scores were computed, but after the first benchmark's raw numbers were known, and Android and iOS joined the question after that benchmark, so this is not a blind test. The weights for store services were added on 5 November, with every earlier score known. Personal impressions from playing the builds were deliberately left out. <strong>Disclosure:</strong> the author also wrote the Claude Code plugin for Defold that the Defold session used (<a href="#benchmark">section 3</a>).</p>
 <p class="small-note"><strong>Corrections and additions, 11 November 2026:</strong> no score changed. Corrected: GodotSteam moved from GitHub to Codeberg in 2025, not in October 2026 (<a href="#steam">section 4</a>); Google Play will refuse updates without 16 KB support from 1 February 2027, so that rule is not yet enforced (<a href="#android">section 5</a>); GameMaker's command line does document iOS and console builds, and what it lacks is an Android App Bundle; Cocos Creator does build from the command line, but still needs a desktop session; GDevelop has a command line, for gameplay tests (<a href="#others">section 10</a>). Added: how Godot's store scores step up as its plugins turn a year old and a row with the graphics weight at zero (<a href="#weights">section 9</a>), the commands behind the iOS exports from Windows (<a href="#ios">section 6</a>), and where the market and store figures come from.</p>
 <p class="small-note"><strong>Update, 5 November 2026:</strong> store services such as purchases, ads, Game Center and push notifications are now scored one by one, and weighted by what people search for, what games ship and where the revenue goes (<a href="#services">section 9</a>). The old checks mostly asked whether a plugin had a recent release, which overrated Defold's Steam extension and underrated Phaser's Steam route. Godot moves from 4.58 to 4.47, Phaser from 4.05 to 4.18 and Defold from 3.85 to 3.89. Godot is still first; Android is now a three-way tie, and Godot and Defold tie on iOS.</p>
@@ -119,7 +121,7 @@ feed_category: Technology
 
 <p>The premise is that <strong>Claude Code writes, builds and tests the game</strong>, and the human mostly reviews. So an engine is judged on three things: how efficiently an AI agent gets a correct, working game out of it; how far a Windows PC gets toward each store; and how the result looks when there is no artist and everything on screen comes from code. Only things that could be measured or looked up in documentation and source code count.</p>
 
-<p>The setup is a solo developer on Windows 11 with no Mac, no iPhone and no artist, a project of 3 to 12 months, and a preference for free, open-source tools. Steam, Google Play and the App Store weigh the same; the web build is a bonus. Three engines were measured hands-on. Thirteen more were screened against documented facts (<a href="#others">section 10</a>).</p>
+<p>The setup is a solo developer on Windows 11 with no Mac, no iPhone and no artist, a project of 3 to 12 months, and a preference for free, open-source tools. Steam, Google Play and the App Store weigh the same; the web build is a bonus. Three engines were measured hands-on. Fourteen more were screened against documented facts (<a href="#others">section 10</a>).</p>
 
 <p>The arithmetic is simple and the same for every engine. A check scores 5 if it passes, 3 if it partly passes and 1 if it fails. A measured quantity, such as build size or session time, scores 5 for the best engine and loses 2 points for every tenfold gap to the best. Store services, such as purchases or Game Center, are scored one at a time and weighted by evidence (<a href="#services">section 9</a>). Each engine ran once, so <strong>gaps of 0.15 or less are ties</strong>. Totals are computed from unrounded scores, so one can sit 0.01 away from what the rounded figures in a table add up to.</p>
 
@@ -130,14 +132,14 @@ feed_category: Technology
 <caption>Weighted scores per criterion, out of 5</caption>
 <thead><tr><th scope="col">Criterion (weight)</th><th scope="col">Phaser 4.2.1 + Capacitor + Electron</th><th scope="col">Godot 4.7.2 GDScript</th><th scope="col">Defold 1.14.0</th></tr></thead>
 <tbody>
-<tr><td>Agent build loop (35)</td><td>4.74</td><td><strong>4.98</strong></td><td>4.36</td></tr>
-<tr><td>Windows/Steam shipping (20)</td><td>3.24</td><td><strong>4.41</strong></td><td>3.85</td></tr>
-<tr><td>Android shipping and testing (20)</td><td><strong>4.22</strong></td><td>4.21</td><td>4.07</td></tr>
-<tr><td>iOS shipping and testing from a Windows PC (20)</td><td>3.72</td><td><strong>3.94</strong></td><td><strong>3.94</strong></td></tr>
-<tr><td>Graphics without an artist (15)</td><td>4.17</td><td><strong>4.50</strong></td><td>2.67</td></tr>
-<tr><td>Web build (5)</td><td><strong>5.00</strong></td><td>3.53</td><td>4.32</td></tr>
-<tr><td>Free and open source (5)</td><td><strong>5.00</strong></td><td><strong>5.00</strong></td><td>3.00</td></tr>
-<tr><td><strong>Weighted total (out of 5)</strong></td><td>4.18</td><td><strong>4.47</strong></td><td>3.89</td></tr>
+<tr><th scope="row">Agent build loop (35)</th><td>4.74</td><td><strong>4.98</strong></td><td>4.36</td></tr>
+<tr><th scope="row">Windows/Steam shipping (20)</th><td>3.24</td><td><strong>4.41</strong></td><td>3.85</td></tr>
+<tr><th scope="row">Android shipping and testing (20)</th><td><strong>4.22</strong></td><td>4.21</td><td>4.07</td></tr>
+<tr><th scope="row">iOS shipping and testing from a Windows PC (20)</th><td>3.72</td><td><strong>3.94</strong></td><td><strong>3.94</strong></td></tr>
+<tr><th scope="row">Graphics without an artist (15)</th><td>4.17</td><td><strong>4.50</strong></td><td>2.67</td></tr>
+<tr><th scope="row">Web build (5)</th><td><strong>5.00</strong></td><td>3.53</td><td>4.32</td></tr>
+<tr><th scope="row">Free and open source (5)</th><td><strong>5.00</strong></td><td><strong>5.00</strong></td><td>3.00</td></tr>
+<tr><th scope="row"><strong>Weighted total (out of 5)</strong></th><td>4.18</td><td><strong>4.47</strong></td><td>3.89</td></tr>
 </tbody>
 </table>
 </div>
@@ -155,12 +157,12 @@ feed_category: Technology
 <caption>Benchmark measurements: the same game built in each engine</caption>
 <thead><tr><th scope="col">Measured on 28 Oct 2026</th><th scope="col">Phaser 4.2.1 + TypeScript</th><th scope="col">Godot 4.7.2 GDScript</th><th scope="col">Defold 1.14.0</th></tr></thead>
 <tbody>
-<tr><td>Checks passed · human help · invented APIs</td><td>12/12 · 0 · 0</td><td>12/12 · 0 · 0</td><td>12/12 · 0 · 0</td></tr>
-<tr><td>Session start to finished change request</td><td><strong>23.0 min</strong></td><td>25.2 min</td><td>about 30 min</td></tr>
-<tr><td>Tool calls, whole session</td><td>115</td><td><strong>81</strong></td><td>about 170</td></tr>
-<tr><td>Edit to screenshot, median</td><td>3.83 s</td><td><strong>3.31 s</strong></td><td>5.72 s</td></tr>
-<tr><td>Failed builds + wrong assumptions corrected</td><td>0 + 1</td><td><strong>0 + 0</strong></td><td>1 + 2</td></tr>
-<tr><td><strong>Agent loop score</strong></td><td>4.74</td><td><strong>4.98</strong></td><td>4.36</td></tr>
+<tr><th scope="row">Checks passed · human help · invented APIs</th><td>12/12 · 0 · 0</td><td>12/12 · 0 · 0</td><td>12/12 · 0 · 0</td></tr>
+<tr><th scope="row">Session start to finished change request</th><td><strong>23.0 min</strong></td><td>25.2 min</td><td>about 30 min</td></tr>
+<tr><th scope="row">Tool calls, whole session</th><td>115</td><td><strong>81</strong></td><td>about 170</td></tr>
+<tr><th scope="row">Edit to screenshot, median</th><td>3.83 s</td><td><strong>3.31 s</strong></td><td>5.72 s</td></tr>
+<tr><th scope="row">Failed builds + wrong assumptions corrected</th><td>0 + 1</td><td><strong>0 + 0</strong></td><td>1 + 2</td></tr>
+<tr><th scope="row"><strong>Agent loop score</strong></th><td>4.74</td><td><strong>4.98</strong></td><td>4.36</td></tr>
 </tbody>
 </table>
 </div>
@@ -186,7 +188,7 @@ feed_category: Technology
 
 <p>Godot and Defold export native Windows executables. Phaser runs in a browser engine, so reaching Steam means wrapping it in Electron, which bundles Chromium. The measured Windows builds were <strong>358 MB for Phaser + Electron, 104 MB for Godot and 9 MB for Defold</strong>.</p>
 
-<p>The Steam integration splits them further. The most-used Steamworks binding for Node, steamworks.js, last shipped a release in August 2024. The newer steamworks-ffi-node covers the whole API and ships often, but it is a single maintainer's 0.x project, and the Steam overlay only draws over Electron with a GPU workaround switch (<code>--in-process-gpu</code>). Godot uses the community GodotSteam extension, which moved from GitHub to Codeberg in 2025 and whose 20 October 2026 release includes a Godot 4.7.2 build, although no game in this test has loaded it yet. Defold's official Steam extension had a release in June 2026, but it bundles an older Steamworks SDK and has no Steam Input or Workshop calls. Every Defold native extension, Steam included, is compiled on Defold's free cloud build server, which publishes no service guarantee; the alternative is self-hosting that build server in Docker.</p>
+<p>The Steam integration splits them further. The most-used Steamworks binding for Node, steamworks.js, last shipped a release in August 2024. The newer steamworks-ffi-node covers the whole API and ships often, but it is a single maintainer's 0.x project, and the Steam overlay only draws over Electron with GPU workaround switches (<code>--in-process-gpu --disable-direct-composition</code>). Godot uses the community GodotSteam extension, which moved from GitHub to Codeberg in 2025 and whose 20 October 2026 release includes a Godot 4.7.2 build, although no game in this test has loaded it yet. Defold's official Steam extension had a release in June 2026, but it bundles an older Steamworks SDK and has no Steam Input or Workshop calls. Every Defold native extension, Steam included, is compiled on Defold's free cloud build server, which publishes no service guarantee; the alternative is self-hosting that build server in Docker.</p>
 
 <h2 id="android">5. Android</h2>
 
@@ -197,13 +199,13 @@ feed_category: Technology
 <caption>Android export results per engine</caption>
 <thead><tr><th scope="col">Android, 29–30 Oct 2026</th><th scope="col">Phaser + Capacitor</th><th scope="col">Godot</th><th scope="col">Defold</th></tr></thead>
 <tbody>
-<tr><td>Estimated Play download</td><td>about 3.1 MB</td><td>about 26.4 MB</td><td><strong>about 2.5 MB</strong></td></tr>
-<tr><td>Signed release build time (warm)</td><td>33.9 s</td><td>7.7 s (APK)</td><td><strong>7.3 s</strong> (APK and AAB)</td></tr>
-<tr><td>Extra installs beyond the engine</td><td>Android SDK, JDK, Gradle, npm packages</td><td>Android SDK, JDK, Gradle</td><td><strong>None</strong></td></tr>
-<tr><td>Game defaults (game category, landscape lock)</td><td>Neither set</td><td>Both</td><td>Both</td></tr>
-<tr><td>Back gesture, safe area, touch joystick, vibration</td><td>Plugins to wire</td><td><strong>All built in</strong></td><td>No vibration; community touch controls</td></tr>
-<tr><td>Store services, weighted (<a href="#services">section 9</a>)</td><td>4.76</td><td>3.98</td><td><strong>4.93</strong></td></tr>
-<tr><td><strong>Android score</strong></td><td><strong>4.22</strong></td><td>4.21</td><td>4.07</td></tr>
+<tr><th scope="row">Estimated Play download</th><td>about 3.1 MB</td><td>about 26.4 MB</td><td><strong>about 2.5 MB</strong></td></tr>
+<tr><th scope="row">Signed release build time (warm)</th><td>33.9 s</td><td>7.7 s (APK)</td><td><strong>7.3 s</strong> (APK and AAB)</td></tr>
+<tr><th scope="row">Extra installs beyond the engine</th><td>Android SDK, JDK, Gradle, npm packages</td><td>Android SDK, JDK, Gradle</td><td><strong>None</strong></td></tr>
+<tr><th scope="row">Game defaults (game category, landscape lock)</th><td>Neither set</td><td>Both</td><td>Both</td></tr>
+<tr><th scope="row">Back gesture, safe area, touch joystick, vibration</th><td>Plugins to wire</td><td><strong>All built in</strong></td><td>No vibration; community touch controls</td></tr>
+<tr><th scope="row">Store services, weighted (<a href="#services">section 9</a>)</th><td>4.76</td><td>3.98</td><td><strong>4.93</strong></td></tr>
+<tr><th scope="row"><strong>Android score</strong></th><td><strong>4.22</strong></td><td>4.21</td><td>4.07</td></tr>
 </tbody>
 </table>
 </div>
@@ -219,12 +221,12 @@ feed_category: Technology
 <caption>iOS export results per engine, built from Windows</caption>
 <thead><tr><th scope="col">iOS, 30–31 Oct 2026</th><th scope="col">Phaser + Capacitor</th><th scope="col">Godot</th><th scope="col">Defold</th></tr></thead>
 <tbody>
-<tr><td>Furthest point from Windows</td><td>Xcode project (13 s)</td><td>Xcode project (5.5 s)</td><td><strong>Unsigned app, packed as a 1.70 MB .ipa</strong></td></tr>
-<tr><td>App Store upload defaults (5 checks)</td><td>3/5</td><td><strong>5/5</strong></td><td>3/5</td></tr>
-<tr><td>Game defaults: landscape only, 120 Hz key, hidden status bar</td><td>0/3</td><td><strong>3/3</strong></td><td>2/3</td></tr>
-<tr><td>Testing without a Mac</td><td>Good</td><td>Weakest</td><td><strong>Best</strong></td></tr>
-<tr><td>Store services, weighted (<a href="#services">section 9</a>)</td><td><strong>4.80</strong></td><td>3.69</td><td>4.42</td></tr>
-<tr><td><strong>iOS score</strong></td><td>3.72</td><td><strong>3.94</strong></td><td><strong>3.94</strong></td></tr>
+<tr><th scope="row">Furthest point from Windows</th><td>Xcode project (13 s)</td><td>Xcode project (5.5 s)</td><td><strong>Unsigned app, packed as a 1.70 MB .ipa</strong></td></tr>
+<tr><th scope="row">App Store upload defaults (5 checks)</th><td>3/5</td><td><strong>5/5</strong></td><td>3/5</td></tr>
+<tr><th scope="row">Game defaults: landscape only, 120 Hz key, hidden status bar</th><td>0/3</td><td><strong>3/3</strong></td><td>2/3</td></tr>
+<tr><th scope="row">Testing without a Mac</th><td>Good</td><td>Weakest</td><td><strong>Best</strong></td></tr>
+<tr><th scope="row">Store services, weighted (<a href="#services">section 9</a>)</th><td><strong>4.80</strong></td><td>3.69</td><td>4.42</td></tr>
+<tr><th scope="row"><strong>iOS score</strong></th><td>3.72</td><td><strong>3.94</strong></td><td><strong>3.94</strong></td></tr>
 </tbody>
 </table>
 </div>
@@ -233,7 +235,7 @@ feed_category: Technology
 
 <p class="small-note">Both manuals say this cannot be done: Godot's says you must export for iOS from a Mac with Xcode, and Defold's that iOS bundling is available only in the Mac editor. That holds for the editors and for a finished, signed app. These exports used the command line instead: Godot's headless <code>--export-release</code>, with <code>export_project_only=true</code> in the iOS preset, writes the Xcode project on Windows, and Defold's <code>bob.jar</code> builds an unsigned bundle with <code>--platform arm64-ios</code>.</p>
 
-<p><strong>The route without a Mac is the same for every engine:</strong> export the project on Windows, let a hosted macOS runner build and sign it, upload it, then test through TestFlight. GitHub's standard macOS runners are free in public repositories and cost $0.062 a minute in private ones after the plan's included credit; Codemagic gives individuals 500 free macOS minutes a month. The upload can run on that Mac or from Windows with Apple's Transporter tool or the App Store Connect API. You still need the Apple Developer Program ($99 a year).</p>
+<p><strong>The route without a Mac is the same for every engine:</strong> export the project on Windows, let a hosted macOS runner build and sign it, upload it, then test through TestFlight. GitHub's standard macOS runners are free in public repositories and cost $0.062 a minute in private ones after the plan's included credit; Codemagic gives individuals free macOS minutes every month (500 when checked on 5 November 2026, 250 by 23 December). The upload can run on that Mac or from Windows with Apple's Transporter tool or the App Store Connect API. You still need the Apple Developer Program ($99 a year).</p>
 
 <p>Godot's weak spot is testing without a Mac: its iOS Simulator libraries shipped broken in 4.6.2 and 4.7.1 (the 4.7.2 status is unverified), and on a device the agent gets logs only. Defold is the most testable on paper, with documented Simulator builds for Apple-silicon Macs and an automation extension that compiles for iOS (not yet tried on an iPhone).</p>
 
@@ -255,14 +257,14 @@ feed_category: Technology
 <caption>Which engine to pick for each priority</caption>
 <thead><tr><th scope="col">If your priority is…</th><th scope="col">Pick</th><th scope="col">Why</th></tr></thead>
 <tbody>
-<tr><td>One codebase for Steam and both mobile stores, web as a bonus</td><td><strong>Godot 4.7, GDScript</strong></td><td>First in every weighting tried, including iOS weighted from zero to three times Steam</td></tr>
-<tr><td>The browser first (web portals, itch.io, instant play)</td><td><strong>Phaser 4</strong>, with Capacitor for mobile and Electron for Steam</td><td>1.3 MB web build; it ties Godot once the web carries about 20% of the weight, more than any single store</td></tr>
-<tr><td>The smallest downloads, or mobile judged only on raw build quality</td><td><strong>Defold</strong></td><td>9 MB on Windows, 2.5 MB on Android, an unsigned iOS app from Windows; it comes within a tie of Godot only if graphics and mobile features are ignored</td></tr>
-<tr><td>A console release later</td><td><strong>Defold</strong>, or Godot through a porting service</td><td>Defold supports Nintendo Switch, PlayStation and, since 1.14.0, Xbox, free for approved developers; Godot reaches consoles through paid third parties such as W4 Games</td></tr>
-<tr><td>Mobile first, Steam not important</td><td><strong>Godot</strong> or <strong>Phaser</strong>, and also try Flutter + Flame</td><td>With Steam's weight at zero the two tie: Godot 4.48, Phaser 4.37</td></tr>
-<tr><td>Purchases and ads are how the game earns</td><td><strong>Phaser</strong> or <strong>Defold</strong></td><td>Their purchase and ad plugins score highest on both mobile stores; Godot's are current but community-run</td></tr>
-<tr><td>Game Center or iCloud saves are a must</td><td><strong>Godot</strong> or <strong>Phaser</strong></td><td>Defold has no maintained route to either</td></tr>
-<tr><td>You want C#</td><td>Godot with GDScript anyway</td><td>Godot's C# can't export to the web, and its iOS export is refused on Windows</td></tr>
+<tr><th scope="row">One codebase for Steam and both mobile stores, web as a bonus</th><td><strong>Godot 4.7, GDScript</strong></td><td>First in every weighting tried, including iOS weighted from zero to three times Steam</td></tr>
+<tr><th scope="row">The browser first (web portals, itch.io, instant play)</th><td><strong>Phaser 4</strong>, with Capacitor for mobile and Electron for Steam</td><td>1.3 MB web build; it ties Godot once the web carries about 20% of the weight, more than any single store</td></tr>
+<tr><th scope="row">The smallest downloads, or mobile judged only on raw build quality</th><td><strong>Defold</strong></td><td>9 MB on Windows, 2.5 MB on Android, an unsigned iOS app from Windows; it comes within a tie of Godot only if graphics, mobile features and the open-source preference are all ignored</td></tr>
+<tr><th scope="row">A console release later</th><td><strong>Defold</strong>, or Godot through a porting service</td><td>Defold supports Nintendo Switch, PlayStation and, since 1.14.0, Xbox, free for approved developers; Godot reaches consoles through paid third parties such as W4 Games</td></tr>
+<tr><th scope="row">Mobile first, Steam not important</th><td><strong>Godot</strong> or <strong>Phaser</strong>, and also try Flutter + Flame</td><td>With Steam's weight at zero the two tie: Godot 4.48, Phaser 4.37</td></tr>
+<tr><th scope="row">Purchases and ads are how the game earns</th><td><strong>Phaser</strong> or <strong>Defold</strong></td><td>Their purchase and ad plugins score above Godot's on both mobile stores; Godot's are current but community-run</td></tr>
+<tr><th scope="row">Game Center or iCloud saves are a must</th><td><strong>Godot</strong> or <strong>Phaser</strong></td><td>Defold has no maintained route to either</td></tr>
+<tr><th scope="row">You want C#</th><td>Godot with GDScript anyway</td><td>Godot's C# can't export to the web, and its iOS export is refused on Windows</td></tr>
 </tbody>
 </table>
 </div>
@@ -271,20 +273,20 @@ feed_category: Technology
 
 <p>Weighting Steam the same as each mobile store is a choice, so it was checked against the 2025–26 market. By total spending, mobile is far bigger: by Sensor Tower's count, players spent about <strong>$82 billion on mobile games in 2025</strong>, with the App Store taking roughly 1.75 times Google Play's game revenue ($52.5 billion against about $30 billion), while <strong>Steam took about $17.7 billion</strong> across all its games, by Alinea Analytics' estimate. Newzoo's 2026 forecast puts mobile at 57% of the games market, consoles at 22% and PC at 21%.</p>
 
-<p>For a solo indie, though, the picture flips. Mobile money concentrates in big free-to-play games with large advertising budgets; mobile game spending grew 1% in 2025 and fell 2% in the first half of 2026 (Sensor Tower again), while Steam grew 15% in 2025 and indie games took about a quarter of it, roughly $4.5 billion. In GDC's 2026 survey, 83% of developers were making PC games. Equal weights sit between these two readings, so the model was re-run with weights taken from each.</p>
+<p>For a solo indie, though, the picture flips. Mobile money concentrates in big free-to-play games with large advertising budgets; mobile game spending grew 1% in 2025 and fell 2% in the first half of 2026 (Sensor Tower again), while Steam grew 15% in 2025 and indie games took about a quarter of it, roughly $4.4 billion. In GDC's 2026 survey, 83% of developers were making PC games. Equal weights sit between these two readings, so the model was re-run with weights taken from each.</p>
 
 <div class="table-responsive">
 <table class="table table-striped">
 <caption>Total scores under different platform weightings</caption>
 <thead><tr><th scope="col">Weights (Steam / Android / iOS)</th><th scope="col">Phaser</th><th scope="col">Godot</th><th scope="col">Defold</th></tr></thead>
 <tbody>
-<tr><td>Equal, 20 / 20 / 20 (this article)</td><td>4.18</td><td><strong>4.47</strong></td><td>3.89</td></tr>
-<tr><td>By store game revenue, 10.6 / 18.0 / 31.4</td><td>4.21</td><td><strong>4.42</strong></td><td>3.89</td></tr>
-<tr><td>Steam 20, mobile split by spending, 20 / 14.5 / 25.5</td><td>4.16</td><td><strong>4.45</strong></td><td>3.88</td></tr>
-<tr><td>Steam ahead, 30 / 10.9 / 19.1</td><td>4.11</td><td><strong>4.48</strong></td><td>3.87</td></tr>
-<tr><td>Steam far ahead, 40 / 7.3 / 12.7</td><td>4.05</td><td><strong>4.52</strong></td><td>3.86</td></tr>
-<tr><td>Equal, plus a console criterion weighted like Steam</td><td>3.73</td><td><strong>4.26</strong></td><td>4.05</td></tr>
-<tr><td>Equal, with the graphics weight at zero</td><td>4.19</td><td><strong>4.46</strong></td><td>4.06</td></tr>
+<tr><th scope="row">Equal, 20 / 20 / 20 (this article)</th><td>4.18</td><td><strong>4.47</strong></td><td>3.89</td></tr>
+<tr><th scope="row">By store game revenue, 10.6 / 18.0 / 31.4</th><td>4.21</td><td><strong>4.42</strong></td><td>3.89</td></tr>
+<tr><th scope="row">Steam 20, mobile split by spending, 20 / 14.5 / 25.5</th><td>4.16</td><td><strong>4.45</strong></td><td>3.88</td></tr>
+<tr><th scope="row">Steam ahead, 30 / 10.9 / 19.1</th><td>4.11</td><td><strong>4.48</strong></td><td>3.87</td></tr>
+<tr><th scope="row">Steam far ahead, 40 / 7.3 / 12.7</th><td>4.05</td><td><strong>4.52</strong></td><td>3.86</td></tr>
+<tr><th scope="row">Equal, plus a console criterion weighted like Steam</th><td>3.73</td><td><strong>4.26</strong></td><td>4.05</td></tr>
+<tr><th scope="row">Equal, with the graphics weight at zero</th><td>4.19</td><td><strong>4.46</strong></td><td>4.06</td></tr>
 </tbody>
 </table>
 </div>
@@ -312,18 +314,18 @@ feed_category: Technology
 <caption>Store services scores per engine</caption>
 <thead><tr><th scope="col">Store services score</th><th scope="col">Phaser stack</th><th scope="col">Godot</th><th scope="col">Defold</th></tr></thead>
 <tbody>
-<tr><td>Google Play</td><td>4.76</td><td>3.98</td><td><strong>4.93</strong></td></tr>
-<tr><td>App Store</td><td><strong>4.80</strong></td><td>3.69</td><td>4.42</td></tr>
-<tr><td>Steam</td><td>3.40</td><td><strong>4.20</strong></td><td>3.27</td></tr>
+<tr><th scope="row">Google Play</th><td>4.76</td><td>3.98</td><td><strong>4.93</strong></td></tr>
+<tr><th scope="row">App Store</th><td><strong>4.80</strong></td><td>3.69</td><td>4.42</td></tr>
+<tr><th scope="row">Steam</th><td>3.40</td><td><strong>4.20</strong></td><td>3.27</td></tr>
 </tbody>
 </table>
 </div>
 
-<p><strong>Purchases and ads dominate on mobile.</strong> They carry the revenue, and they lead search too: in five years of Google Trends, "IAP" and "in app purchase" searches with Unity score 1.08 if AdMob is 1, while push-notification searches score under 0.01. They also lead in shipped games: on Google Play, AdMob is in about 206,000 games, against 63,000 for Firebase push notifications and 44,000 for Play Games (42matters' SDK counts, as read on 1–4 November 2026). Push ranks low because few players opt in, about 28% on Android and 21% on iOS for games, and click rates are around 1% or less. Social sign-in is still common, but Meta has archived Facebook Login for Gaming.</p>
+<p><strong>Purchases and ads dominate on mobile.</strong> They carry the revenue, and they lead search too: in five years of Google Trends, "IAP" and "in app purchase" searches with Unity score 1.08 if AdMob is 1, while push-notification searches score under 0.01. Ads also lead in shipped games: on Google Play, AdMob is in about 206,000 games, against 63,000 for Firebase push notifications and 44,000 for Play Games (42matters' SDK counts, as read on 1–4 November 2026). The same source finds Play Billing in only 25,480, which looks low for how common purchases are; the figure was not corrected. Push ranks low because few players opt in, about 28% on Android and 21% on iOS for games, and click rates are around 1% or less. Social sign-in is still common, but Meta has archived Facebook Login for Gaming.</p>
 
 <p><strong>On Steam, achievements come first:</strong> of the roughly 188,000 games in Steam's store search, 47% list achievements, 27% cloud saves, 8% leaderboards and 2.3% Workshop (counts read on 5 November 2026). Workshop still ranks second because players search for it heavily, probably mostly to browse mods, so its weight is likely too high for a small action game.</p>
 
-<p><strong>Godot's store plugins cover every core service, but they are community-run</strong>, and its Apple plugin still counts as young, so Phaser's company-published Capacitor plugins and Defold's official extensions score higher on both mobile stores. Defold, though, has no maintained route to Game Center, iCloud saves or Play Integrity, and its Steam extension lacks Steam Input and Workshop. <strong>If your game must have Game Center or iCloud saves, rule out Defold.</strong> Changing how the three kinds of evidence are weighted keeps Godot first, 0.26 to 0.33 ahead of Phaser. No store plugin was run for this article: a pass means the plugin documents the feature, not that it works.</p>
+<p><strong>Godot's store plugins cover every core service, but they are community-run</strong>, and its Apple plugin still counts as young, so Phaser's company-published Capacitor plugins and Defold's official extensions score higher on both mobile stores. Defold, though, has no maintained route to Game Center or iCloud saves (nor, like Godot, to Play Integrity), and its Steam extension lacks Steam Input and Workshop. <strong>If your game must have Game Center or iCloud saves, rule out Defold.</strong> Changing the scoring choices, such as how the three kinds of evidence are weighted, keeps Godot first, 0.26 to 0.33 ahead of Phaser. No store plugin was run for this article: a pass means the plugin documents the feature, not that it works.</p>
 
 <h3 id="read-date">How the calendar moves Godot's scores</h3>
 
@@ -334,15 +336,15 @@ feed_category: Technology
 <caption>How Godot's store scores change with the date the facts are read</caption>
 <thead><tr><th scope="col">Godot, with the facts read on…</th><th scope="col">What turns a year old</th><th scope="col">Google Play services</th><th scope="col">App Store services</th><th scope="col">Android</th><th scope="col">iOS</th><th scope="col">Total</th></tr></thead>
 <tbody>
-<tr><td>5 Nov 2026 (this article)</td><td>Nothing yet</td><td>3.98</td><td>3.69</td><td>4.21</td><td>3.94</td><td>4.47</td></tr>
-<tr><td>10 Nov 2026</td><td>Its Firebase plugin</td><td>4.06</td><td>3.77</td><td>4.23</td><td>3.96</td><td>4.47</td></tr>
-<tr><td>20 Nov 2026</td><td>Its Apple plugin</td><td>4.06</td><td>4.14</td><td>4.23</td><td>4.05</td><td>4.49</td></tr>
-<tr><td>24 Dec 2026</td><td>Its sign-in plugin</td><td>4.11</td><td>4.18</td><td>4.24</td><td>4.07</td><td>4.49</td></tr>
+<tr><th scope="row">5 Nov 2026 (this article)</th><td>Nothing yet</td><td>3.98</td><td>3.69</td><td>4.21</td><td>3.94</td><td>4.47</td></tr>
+<tr><th scope="row">10 Nov 2026</th><td>Its Firebase plugin</td><td>4.06</td><td>3.77</td><td>4.23</td><td>3.96</td><td>4.47</td></tr>
+<tr><th scope="row">20 Nov 2026</th><td>Its Apple plugin</td><td>4.06</td><td>4.14</td><td>4.23</td><td>4.05</td><td>4.49</td></tr>
+<tr><th scope="row">24 Dec 2026</th><td>Its sign-in plugin</td><td>4.11</td><td>4.18</td><td>4.24</td><td>4.07</td><td>4.49</td></tr>
 </tbody>
 </table>
 </div>
 
-<p><strong>The order of the totals holds on every date.</strong> Two tie calls shift. On Android, Godot edges past Phaser from 10 November and Defold ends up 0.16 behind Godot, just outside the tie band. On iOS, Godot moves from level with Defold to 0.12 ahead on 20 November, which is still a tie. These steps come from the one-year cut-off, not from anything new about the plugins, so every other score in this article stays as read on 5 November.</p>
+<p><strong>The order of the totals holds on every date.</strong> Two tie calls shift. On Android, Godot edges past Phaser from 10 November and Defold ends up 0.16 to 0.17 behind Godot, just outside the tie band. On iOS, Godot moves from level with Defold to 0.12 ahead on 20 November, which is still a tie. These steps come from the one-year cut-off, not from anything new about the plugins, so every other score in this article stays as read on 5 November.</p>
 
 <h2 id="others">10. The other engines</h2>
 
@@ -353,16 +355,16 @@ feed_category: Technology
 <caption>Other engines considered and why each was not picked</caption>
 <thead><tr><th scope="col">Engine</th><th scope="col">Why it was not picked</th></tr></thead>
 <tbody>
-<tr><td>Unity 6.3</td><td>Strong mobile plugins and a no-Mac iOS cloud build, but closed source, and its Terms of Service (§17.2(ff)) allow AI agents and command-line tools only through "Authorized Agentic Access"</td></tr>
-<tr><td>GameMaker</td><td>Paid licence for commercial release; its command-line manual documents Android APK builds but no App Bundle; iOS builds need a physical Mac</td></tr>
-<tr><td>Flutter + Flame</td><td>The best Android agent tooling among code frameworks, but Steam only through a Windows-only Dart wrapper; worth a benchmark for a mobile-led game</td></tr>
-<tr><td>libGDX</td><td>Billing and Steam bindings lag behind; iOS 27 scene support exists only in an unreleased version</td></tr>
-<tr><td>MonoGame</td><td>Open bugs: the gamepad Back input never triggers on Android 16, and iOS 27 SDK builds crash on launch</td></tr>
-<tr><td>GDevelop</td><td>Signs iOS builds in its own cloud, but it is an event-sheet editor whose documented command line runs gameplay tests, not store builds, and iOS builds need a paid tier</td></tr>
-<tr><td>Cocos Creator, Solar2D</td><td>Cocos Creator builds from the command line, but its docs say that still needs a GUI environment, and an open issue reports a crash on iOS 27; Solar2D's documented build route is its Simulator app</td></tr>
-<tr><td>Bevy, Ebitengine</td><td>Mobile lifecycle issues still open, or every store rule left to hand-written native code</td></tr>
-<tr><td>Unreal 5.8</td><td>Signed iOS builds need a Mac, and minute-long C++ iterations are heavy for a small 2D game</td></tr>
-<tr><td>LÖVE, raylib, pygame-ce</td><td>No official, maintained route to the App Store; only community ports</td></tr>
+<tr><th scope="row">Unity 6.3</th><td>Strong mobile plugins and a no-Mac iOS cloud build, but closed source, and its Terms of Service (§17.2(ff)) allow AI agents and command-line tools only through "Authorized Agentic Access"</td></tr>
+<tr><th scope="row">GameMaker</th><td>Paid licence for commercial release; its command-line manual documents Android APK builds but no App Bundle; iOS builds need a physical Mac</td></tr>
+<tr><th scope="row">Flutter + Flame</th><td>The best Android agent tooling among code frameworks, but Steam only through a Windows-only Dart wrapper; worth a benchmark for a mobile-led game</td></tr>
+<tr><th scope="row">libGDX</th><td>Billing and Steam bindings lag behind; iOS 27 scene support exists only in an unreleased version</td></tr>
+<tr><th scope="row">MonoGame</th><td>Open bugs: the gamepad Back input never triggers on Android 16, and iOS 27 SDK builds crash on launch</td></tr>
+<tr><th scope="row">GDevelop</th><td>Signs iOS builds in its own cloud, but it is an event-sheet editor whose documented command line runs gameplay tests, not store builds, and iOS builds need a paid tier</td></tr>
+<tr><th scope="row">Cocos Creator, Solar2D</th><td>Cocos Creator builds from the command line, but its docs say that still needs a GUI environment, and an open issue reports a crash on iOS 27; Solar2D's documented build route is its Simulator app</td></tr>
+<tr><th scope="row">Bevy, Ebitengine</th><td>Mobile lifecycle issues still open, or every store rule left to hand-written native code</td></tr>
+<tr><th scope="row">Unreal 5.8</th><td>Signed iOS builds need a Mac, and minute-long C++ iterations are heavy for a small 2D game</td></tr>
+<tr><th scope="row">LÖVE, raylib, pygame-ce</th><td>No official, maintained route to the App Store; only community ports</td></tr>
 </tbody>
 </table>
 </div>
@@ -426,7 +428,7 @@ No Godot 4.8 beta. No C# (no web export; iOS export is refused off macOS).
 
 <p><strong>Stores and tooling:</strong> <a href="https://developer.apple.com/news/?id=k1mtkt1k">Apple Developer News, 9 Sep 2026</a> · <a href="https://developer.apple.com/documentation/technotes/tn3192-migrating-your-app-from-the-deprecated-uirequiresfullscreen-key">Apple TN3192</a> · <a href="https://developer.apple.com/documentation/technotes/tn3187-migrating-to-the-uikit-scene-based-life-cycle">Apple TN3187</a> · <a href="https://developer.apple.com/news/upcoming-requirements/">Apple upcoming requirements</a> · <a href="https://help.apple.com/itc/transporteruserguide/en.lproj/static.html">Transporter user guide</a> · <a href="https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview">TestFlight overview</a> · <a href="https://docs.github.com/en/billing/reference/actions-runner-pricing">GitHub Actions runner pricing</a> · <a href="https://codemagic.io/pricing/">Codemagic pricing</a> · <a href="https://developer.android.com/google/play/requirements/target-sdk">Google Play target API</a> · <a href="https://developer.android.com/guide/practices/page-sizes">Android 16 KB page sizes</a> · <a href="https://developer.android.com/about/versions/16/behavior-changes-16">Android 16 behaviour changes</a>.</p>
 
-<p><strong>Market:</strong> <a href="https://gameworldobserver.com/2026/08/26/analytics-in-2026-the-global-video-game-market-will-set-a-revenue-record-thanks-to-gta-vi">Newzoo 2026 forecast (Game World Observer)</a> · <a href="https://sensortower.com/press/press-release-sensor-tower-state-of-gaming-gaming-drove-52-billion-downloads-82b-iap-revenue-on-mobile-and-12b-premium-revenue-on-steam">Sensor Tower State of Gaming</a> · <a href="https://techcrunch.com/2026/01/21/consumers-spent-more-on-mobile-apps-than-games-in-2025-driven-by-ai-app-adoption">TechCrunch on 2025 mobile spending</a> · <a href="https://tech-insider.org/mobile-gaming-market-2026/">Mobile gaming market in 2026 (Tech Insider)</a> · <a href="https://tech-insider.org/mobile-game-revenue-decline-2026/">First half of 2026 and Sensor Tower's 2025 store split (Tech Insider)</a> · <a href="https://gameworldobserver.com/2025/12/22/indie-projects-generated-a-quarter-of-the-total-game-revenue-on-steam-by-the-end-of-2025-analytics">Alinea: indie share of Steam in 2025</a> · <a href="https://www.gamingonlinux.com/2026/01/gdc-2026-report-36pct-of-devs-use-genai-28pct-target-steam-deck-and-8pct-target-linux/">GDC 2026 survey (GamingOnLinux)</a>.</p>
+<p><strong>Market:</strong> <a href="https://gameworldobserver.com/2026/08/26/analytics-in-2026-the-global-video-game-market-will-set-a-revenue-record-thanks-to-gta-vi">Newzoo 2026 forecast (Game World Observer)</a> · <a href="https://sensortower.com/press/press-release-sensor-tower-state-of-gaming-gaming-drove-52-billion-downloads-82b-iap-revenue-on-mobile-and-12b-premium-revenue-on-steam">Sensor Tower State of Gaming</a> · <a href="https://techcrunch.com/2026/01/21/consumers-spent-more-on-mobile-apps-than-games-in-2025-driven-by-ai-app-adoption">TechCrunch on 2025 mobile spending</a> · <a href="https://tech-insider.org/mobile-gaming-market-2026/">Mobile gaming market in 2026 and Sensor Tower's 2025 store split (Tech Insider)</a> · <a href="https://www.pocketgamer.biz/mobile-gaming-iap-dipped-2-as-ad-spend-climbed-in-h1-2026/">Sensor Tower's first half of 2026 (PocketGamer.biz)</a> · <a href="https://gameworldobserver.com/2025/12/22/indie-projects-generated-a-quarter-of-the-total-game-revenue-on-steam-by-the-end-of-2025-analytics">Alinea: indie share of Steam in 2025</a> · <a href="https://www.gamingonlinux.com/2026/01/gdc-2026-report-36pct-of-devs-use-genai-28pct-target-steam-deck-and-8pct-target-linux/">GDC 2026 survey (GamingOnLinux)</a>.</p>
 
 <p><strong>Store services:</strong> <a href="https://data.42matters.com/sdk-analysis">42matters SDK analysis</a> · <a href="https://www.pocketgamer.biz/the-2025-mobile-game-ua-landscape-inside-xmp-and-insightrackrs-newest-report-7532736">Insightrackr and XMP revenue split</a> · <a href="https://trends.google.com/trends/explore">Google Trends</a> · <a href="https://onesignal.com/mobile-app-benchmarks-2024">OneSignal push benchmarks</a> · <a href="https://www.pushwoosh.com/blog/push-notification-benchmarks/">Pushwoosh push benchmarks</a> · <a href="https://developers.facebook.com/documentation/games/archive/facebook-login-for-gaming.md">Facebook Login for Gaming (archived)</a> · <a href="https://play.google.com/console/about/levelup">Google Play Level Up</a> · <a href="https://registry.npmjs.org/steamworks-ffi-node">steamworks-ffi-node on npm</a> · <a href="https://github.com/defold/extension-steam">Defold extension-steam</a>.</p>
 

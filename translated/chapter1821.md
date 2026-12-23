@@ -18,13 +18,13 @@ The man guarding Lordaeron's military core — this very Fenris Keep — was per
 
 "You must know what's been happening lately, Lord Garithos." Khadgar nodded. "The Kirin Tor is conducting a full investigation into Ansirem Runeweaver's whereabouts..."
 
-"The Kirin Tor suspects he's been possessed by a demon." Garithos said as he descended the stairs. "I'm aware. King Terenas has ordered me to conduct a thorough inspection of Fenris Keep. Thule has been cooperating with the Kirin Tor's directives."
+"The Kirin Tor suspects he's been possessed by a demon," Garithos said as he descended the stairs. "I'm aware. King Terenas has ordered me to conduct a thorough inspection of Fenris Keep. Thule has been cooperating with the Kirin Tor's directives."
 
 "I don't know Runeweaver well, but several of the castle's magical advisors — including my own advisor, Archmage Thule — are acquainted with him. Apparently he visited the castle a few times before. But that was before the Dark Portal, before I was appointed commander of this kingdom's bulwark. It was my predecessor, Lord Will Godwin, who received him. He and his son both died in the two Orc Wars — his son in Stormwind, and he himself in Hillsbrad. May the Holy Light guard their souls."
 
 "You might have known his son, Captain Blake Godwin, Master Sesso, since you're from the Kingdom of Stormwind." Garithos turned back.
 
-"I was still here then." Jace said. "I only went to Stormwind after the war, Lord Garithos."
+"I was still here then," Jace said. "I only went to Stormwind after the war, Lord Garithos."
 
 "Ah, right. I forgot." Garithos slapped his forehead. "You weren't in the Orc Wars. You were only... what, in your teens? Time flies."
 
@@ -36,7 +36,7 @@ He stared at Jace. "Back in Hillsbrad, those vicious orcs and death knights — 
 
 "Don't think I don't know what you're really saying." Garithos smirked. "You mages always look down on those of us who fight the real battles on the front lines. Yet in the end, it's always your lot that causes the great disasters, and always us who have to clean up the mess. My father died in the Orc Wars too — all because of your teacher, Medivh."
 
-"I meant every word, Lord Garithos." Khadgar said. "I was on the front lines in Draenor myself. I never shied from danger or battle. And this man, Jace Sesso, fought the black dragon prince to the death atop Blackrock Spire. Maybe not all mages are what you think."
+"I meant every word, Lord Garithos," Khadgar said. "I was on the front lines in Draenor myself. I never shied from danger or battle. And this man, Jace Sesso, fought the black dragon prince to the death atop Blackrock Spire. Maybe not all mages are what you think."
 
 "Let's hope so, Archmage Khadgar. Let's hope so." Garithos nodded, then looked at Jace. "I know about Blackrock Spire, Master Sesso. How did you defeat that black dragon prince up there? With the Deadwind Harvester?"
 
@@ -66,11 +66,11 @@ Better to suspect the castle's magical advisor instead. In another timeline, tha
 
 "My advisor is in the capital city." Garithos pushed open the castle hall's door. "Please, have a seat. You can rest here today. He should be back before nightfall. We have plenty of wine, all from Stratholme. If you're used to Dalaran's fine vintages, you can try something from around here for a change."
 
-"Thank you for your hospitality, Lord Garithos." Khadgar said.
+"Thank you for your hospitality, Lord Garithos," Khadgar said.
 
 Jace was about to follow them in when he felt a pull through the Soul Link. Morophil was calling him — looking for a chance to meet privately. He glanced at both sides of the corridor. "Lord Garithos, I might need to step out. The gryphon flight was a bit... rough on the stomach."
 
-"Ah, go straight down this corridor to the end. Past the iron door in the end chamber, you'll find what you need, Master Sesso. No need to be formal." Garithos said.
+"Ah, go straight down this corridor to the end. Past the iron door in the end chamber, you'll find what you need, Master Sesso. No need to be formal," Garithos said.
 
 "Much obliged."
 
@@ -84,6 +84,6 @@ Jace hurried in the direction Garithos had pointed. When he reached the room beh
 
 "Damnit. Do you know where he is?" Jace asked quietly.
 
-"I couldn't find him. Looking any longer would waste too much time." Morophil said. "Maybe he's not even here."
+"I couldn't find him. Looking any longer would waste too much time," Morophil said. "Maybe he's not even here."
 
 "I'll tell Khadgar right now." Jace grabbed the iron door handle. "We're leaving immediately. Notify the Kirin Tor."

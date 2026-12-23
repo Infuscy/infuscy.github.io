@@ -28,7 +28,7 @@ Jace nodded and stepped inside. Erlan walked into the back room, where his succu
 
 She seemed a bit shorter and smaller than when Morophil had first arrived in Azeroth. Even with the small wings growing from her back, her pale-red skin, the mane on her legs, and the hooves all telling anyone she was a genuine demon and not some little girl — the sight of her sitting there bare, her private parts just exposed, still made Jace's skin crawl.
 
-He remembered that two years ago, the spell to summon a succubus was still something most people in the Kingdom of Stormwind had no idea the purpose of. Zardeth and Gakin, in a state of complete befuddlement, had tested that spell over and over to figure out what it did — and it had ended in a serious accident.
+He remembered that two years ago, the spell to summon a succubus was still something whose purpose most people in the Kingdom of Stormwind had no idea of. Zardeth and Gakin, in a state of complete befuddlement, had tested that spell over and over to figure out what it did — and it had ended in a serious accident.
 
 Now, setting aside the Dark Iron dwarves who'd long known how to summon succubi, even humans had quite a few running around with their own succubi. Even a runt goblin warlock like Gorsuch had managed to get his hands on a succubus with shapeshifting abilities.
 
@@ -128,7 +128,7 @@ Denton Het — Jace had never heard that name either. He asked cautiously, "What
 
 By the time they got back to Stormwind, the sky had darkened. The man who claimed to be an SI:7 agent led Jace to the Stormwind barracks — this was indeed the location of SI:7's base in the game, so Jace let his guard down bit by bit.
 
-They passed through the barracks to the back, to a villa sheltered by trees against the wall. Denton Het led the way while pointing out the directions. He had to say the place was really hidden — following him at a brisk pace there, Jace felt a bit dizzy.
+They passed through the barracks to the back, to a villa sheltered by trees against the wall. Denton Het led the way while pointing out the directions. He had to admit the place was really hidden — following him at a brisk pace there, Jace felt a bit dizzy.
 
 The villa itself wasn't anything special, much like the standalone townhouses outside the Park belonging to the nobility. An old dog lay at the entrance, and there weren't even any guards.
 

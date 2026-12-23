@@ -46,7 +46,7 @@ The things the Kirin Tor set their sights on were good things indeed. Otherwise,
 
 As the crystal's energy activated, the mana quickly returned to calm, and Jace gained an extra layer of confidence in his heart.
 
-He thought back to when he'd originally wanted to borrow the power of the ley line nexus beneath the Tower of Ilgalar to summon Kallrez back from the depths of the lost Twisting Nether. Back then, he hadn't even thought about getting a mage tower crystal to stabilize the mana from anyone.
+He thought back to when he'd originally wanted to borrow the power of the ley line nexus beneath the Tower of Ilgalar to summon Kallrez back from the depths of the lost Twisting Nether. Back then, he hadn't even thought about getting a mage tower crystal from anyone to stabilize the mana.
 
 Referencing the summoning altar built by those ogres in Deadwind Pass — if not for the magic crystal, and with Kallrez being so far away, even if the summoning ritual could be completed successfully, the power of the Twisting Nether would probably be enough to tear the tower apart and collapse it directly…
 

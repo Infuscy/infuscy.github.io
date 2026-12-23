@@ -36,7 +36,7 @@ He walked up to the woman. "Just passing through yourself, miss? Though you don'
 
 "Reckless is right." Grede yawned. "We weren't planning to go in in the first place. Did you see a crashed zeppelin, down south…"
 
-"No." the woman said. "Though it sounds like your journey's been nothing but trouble."
+"No," the woman said. "Though it sounds like your journey's been nothing but trouble."
 
 "No way."
 
@@ -52,7 +52,9 @@ Jace noticed that even this small motion from the elf had put the woman on alert
 
 "Thank you for the warning, miss." Vereesa relaxed her guarded tone. "We just shook off a pack of dragonkin. We really don't want any more trouble."
 
-"Now that we have a clear route, we'd best leave soon." Jace looked at the other two. "Very well. Safe travels."
+"Now that we have a clear route, we'd best leave soon." Jace looked at the other two.
+
+"Very well. Safe travels."
 
 The woman smiled and nodded. Then Jace caught her gaze drop to his hand. No question — she'd seen his ring. That Stormwind court mage's ring.
 
@@ -68,19 +70,25 @@ The moment Grede caught the scent of the sea, he dropped to the ground with a th
 
 Honestly, Jace was so exhausted he was about to lose it. If quilboar really did surround them, so be it — he'd fight.
 
-He'd just leaned against the brush roots and closed his eyes to rest for a bit when sleep refused completely. The image of that woman was seared into his mind.
+He'd just leaned against the brush roots and closed his eyes to rest for a bit when he found that sleep refused to come. The image of that woman was seared into his mind.
 
-By now, Jace couldn't even be sure she was Aegwynn at all. "You also think something's off about that woman, Jace?" Vereesa asked. "Yeah." Jace nodded.
+By now, Jace couldn't even be sure she was Aegwynn at all. 
+
+"You also think something's off about that woman, Jace?" Vereesa asked.
+
+"Yeah." Jace nodded.
 
 "Sazeno." He called the imp out. "Can you sense that mage's power?"
 
-"Of course I can." Sazeno said. "But I don't think there's anything special about her power, Master. Did you sense something different? You definitely know something, don't you?"
+"Of course I can," Sazeno said. "But I don't think there's anything special about her power, Master. Did you sense something different? You definitely know something, don't you?"
 
 Just then Morophil, who'd been covering their rear, caught up. She stepped out of the shadows and said, "No quilboar are following us, Master."
 
 "Remember those quilboar we ran into on the cliffs of Thousand Needles last time, Jace?" Vereesa looked over. "I don't know much about quilboar, but from what I've seen, they mostly live around the hills out on the grasslands. They dig caves into those hills, pitch tents, build their own cities. That woman saying quilboar would be hiding in the forest sounds more like gnoll behavior."
 
-"More like she made up an excuse to chase us off than actually wanted to help." Jace said. "That's exactly the feeling." Vereesa nodded.
+"More like she made up an excuse to chase us off than actually wanted to help," Jace said.
+
+"That's exactly the feeling." Vereesa nodded.
 
 "Morophil, did that female mage detect you?" Jace asked.
 
@@ -144,7 +152,7 @@ That evening, the group made camp beside a massive boulder by the sea. Jace and 
 
 "I have no idea where the tauren around here live," Jace said.
 
-"Should we go look? We're already here." Grede said. "Follow the river north, and if we don't find them, so be it. Those tauren have to drink fresh water, don't they? Seems like besides this river, everything around here is sea!"
+"Should we go look? We're already here," Grede said. "Follow the river north, and if we don't find them, so be it. Those tauren have to drink fresh water, don't they? Seems like besides this river, everything around here is sea!"
 
 Jace nodded. Honestly, he was quite keen to see Mosa again too, to find out what kind of druid she'd become.
 

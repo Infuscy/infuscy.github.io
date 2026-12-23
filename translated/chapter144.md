@@ -30,7 +30,7 @@ Jace felt uncontrollable tension. He was worried he'd get blown away by a blast 
 
 He looked up. Grede had already charged far ahead.
 
-If he still had any fear, its only source was the worry that the dragon would die before he got there — that he wouldn't get to smash it dead with his own hammer.
+If Grede still had any fear, its only source was the worry that the dragon would die before he got there — that he wouldn't get to smash it dead with his own hammer.
 
 Pushing forward through burning debris and dead leaves, Jace saw a middle-aged soldier in chainmail lying in a dirt pit, catching his breath, wiping the sweat from his forehead along with the soot. He wasn't militia — he was a port guard, covered in dust and ash, as if he'd just helped fight the fires in town before answering the call to hunt the fallen black dragon.
 

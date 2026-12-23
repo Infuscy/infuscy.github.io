@@ -50,7 +50,7 @@ Her gaze lingered on Jace's cloak, then she said in a cold tone, "State your nam
 
 Vereesa frowned, displeased. Jace said, "Thus far we've shown no ill will, elf."
 
-"And are you planning to demonstrate this 'ill will' of yours?" the night elf said. "Or am I simply not fluent enough in your language and have misunderstood your meaning."
+"And are you planning to demonstrate this 'ill will' of yours?" the night elf said. "Or am I simply not fluent enough in your language and have misunderstood your meaning?"
 
 Vereesa said coldly, "The superior you mentioned — Sentinel Commander Shandris Feathermoon — she received us with kindness at Feathermoon Stronghold in Feralas, treating us as friends of the sentinels. It's fine if you didn't know about that. But I'd appreciate it if you watched your tone."
 

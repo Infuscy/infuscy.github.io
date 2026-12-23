@@ -166,7 +166,7 @@ Jace held the torch close and looked inside — when suddenly the darkness insid
 
 A mass of blackness poured from the half-opened coffin like boiling mud. In the pitch-black mausoleum, it was impossible to make out clearly.
 
-"If we don't make a gold out of this trip, I'm tying you to Old Town and selling your ass!" Grede roared as he stepped forward again.
+"If we don't make a gold out of this trip, I'm hauling you to Old Town and selling your ass!" Grede roared as he stepped forward again.
 
 "That… would require someone willing to *buy*," Jace said, moving the torch closer. Only then did the two see what all the black things were.
 

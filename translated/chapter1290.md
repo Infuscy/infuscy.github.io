@@ -74,7 +74,7 @@ But Jace knew very well that no matter how difficult activating this ritual circ
 
 He felt his body, then looked toward the black barrel of viscous demon blood in the corner. No — this was exactly when he needed to calm down. The shadow was agitating his restlessness. He had to control his emotions and restore his reason.
 
-After catching his breath for a moment, Morophil's voice came by his ear. "Master…"
+After he'd caught his breath for a moment, Morophil's voice came by his ear. "Master…"
 
 Her burning eyes were fixed on him. The succubus said nothing more, but Jace knew from his soul that she was thinking the same thing he was.
 

@@ -4,7 +4,7 @@ Jace didn't know much about the draconic ascension ritual for dragonkin. He had 
 
 So he had no idea if Magatha Grimtotem standing before him had already drunk the dragon's blood, or if she was just involved in some preparatory rites. If she had drunk it and the ascension had begun, what stage was she at? Had she established a psychic resonance with Onyxia or some other black dragon? Had she fully become a dragon's slave? He was basically flying blind.
 
-But at least externally, she looked like an ordinary black tauren. There was a hint of gray-white pattern on her nose — whether it was natural or age-related, Jace couldn't tell. Either way, he couldn't spot any draconic features. No horns, no cloven hooves, nothing.
+But at least externally, she looked like an ordinary black tauren. There was a hint of gray-white pattern on her nose — whether it was natural or age-related, Jace couldn't tell. Either way, he couldn't spot any draconic features. No scales, no claws, nothing.
 
 He glanced back at Needleflame and Sola behind him. Both of them had their eyes locked on him, clearly sensing something was off too. Vereesa and Grede, who'd dealt with black dragons more times than they could count, were in the same boat. None of them looked particularly relaxed.
 
@@ -34,7 +34,7 @@ The tauren matriarch's expression grew serious. Jace got the feeling she didn't 
 
 "Who sent you?" Magatha asked.
 
-"Kalaran." Jace said, "Report this name to the princess. She'll know."
+"Kalaran," Jace said. "Report this name to the princess. She'll know."
 
 Kalaran Windblade. If the blue dragon Azuregos hadn't tipped him off about this black dragon agent's name, Jace would have completely forgotten this NPC existed.
 
@@ -68,9 +68,9 @@ Mosa watched Jace's eyes and uncomfortably adjusted the collar of her robe. Then
 
 The rain masked the matriarch's silence. Not far away, Nathra Grimtotem watched quietly, not even noticing that a change in the wind had left her standing in the rain.
 
-"Then I have one last question, mercenary." Magatha said quietly.
+"Then I have one last question, mercenary," Magatha said quietly.
 
-"Ask away." Jace said.
+"Ask away," Jace said.
 
 "Resul, Horusador, Kurulsus." Magatha suddenly chanted something. It wasn't elemental language, nor Demonic, nor any shadow magic incantation.
 
@@ -92,6 +92,6 @@ The Grimtotem matriarch turned and walked back into her house. Jace looked back 
 
 "What does it mean?" Jace asked quietly.
 
-"I'm not sure how to translate it. It's like a greeting of trust." Needleflame said. "Father sometimes greeted us and other members of the flight that way."
+"I'm not sure how to translate it. It's like a greeting of trust," Needleflame said. "Father sometimes greeted us and other members of the flight that way."
 
 Jace nodded, exchanging glances with the others. Vereesa said, "I'll keep watch tonight. Especially on that matriarch."

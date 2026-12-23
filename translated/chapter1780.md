@@ -4,7 +4,7 @@ Using the power of Ysera's earring, the group slipped past the guards heading up
 
 "Here." Taking advantage of a moment with no one around, Khadgar handed the transparent, magic-stone key back to Vereesa. "Remember, back in the original pocket."
 
-"I remember perfectly, mage." The elf said.
+"I remember perfectly, mage," the elf said.
 
 "How much time, Vereesa?" Jace asked as he ran.
 
@@ -26,7 +26,7 @@ No time to wonder where Grede had gone. Lucky for them, Archmage Drenden was sti
 
 "Yes, that's me, Archmage." Jace rubbed his hands together. "I came to properly thank you. I've already explained the situation to my teacher and fulfilled my end of the agreement. If not for you and Archmage Modera, only the Holy Light knows if I'd have made it to the second floor alive."
 
-"You flatter me, young sir." Drenden said.
+"You flatter me, young sir," Drenden said.
 
 Jace glanced through the gate at Vereesa, and at Khadgar nearby who'd somehow conjured a wide-brimmed hat from nowhere. The man tipped his brim and gave an OK gesture. The key must be back in Drenden's pocket.
 
@@ -44,9 +44,9 @@ Just as Jace was about to ask if the barrier had gone down before he got out, a 
 
 Antonidas's ritual was complete. Jace didn't need Khadgar to tell him.
 
-"The timing wasn't that precise. I thought I was a few seconds late." Jace said.
+"The timing wasn't that precise. I thought I was a few seconds late," Jace said.
 
-"The barrier-resistance conversion ritual isn't a gnomish machine. You don't set it and get to-the-second, or even to-the-millisecond, precision." Khadgar said. "This is Archmage Antonidas guiding the mana with his own two hands. A little fast or slow is perfectly normal."
+"The barrier-resistance conversion ritual isn't a gnomish machine. You don't set it and get to-the-second, or even to-the-millisecond, precision," Khadgar said. "This is Archmage Antonidas guiding the mana with his own two hands. A little fast or slow is perfectly normal."
 
 "Maybe the Prince of Air's storm interfered with his casting. Maybe his age is catching up with him these last two years. If you ask me, I'd rather say time just chose to be on our side."
 
@@ -62,7 +62,7 @@ In a way, the Violet Citadel's tight magical barrier and life-force monitoring s
 
 But Jace couldn't quite tell whether the intense suspicion that had suddenly flooded his mind in front of that "prison cell" came from uncontrollable shadow energy or from his own reasonable doubts.
 
-"We should find a place to celebrate tonight." Khadgar said. "Just like that gang of thieves who stole 'Althuso's Abacus' from the Dalaran bank a hundred and twenty years ago... our great victory here is no less than theirs. And our objective is far more righteous."
+"We should find a place to celebrate tonight," Khadgar said. "Just like that gang of thieves who stole 'Althuso's Abacus' from the Dalaran bank a hundred and twenty years ago... our great victory here is no less than theirs. And our objective is far more righteous."
 
 He looked at Jace. "Don't tell me we don't have time to waste because we need to save the world. Plenty of rest and proper relaxation is an important part of being a hero."
 
@@ -70,7 +70,7 @@ He looked at Jace. "Don't tell me we don't have time to waste because we need to
 
 "I did pretty well, didn't I, Jace?" Sola asked.
 
-"Way more than 'pretty well.' Honestly, I was the weak link. I almost lost the balance a couple of times." Jace said.
+"Way more than 'pretty well.' Honestly, I was the weak link. I almost lost the balance a couple of times," Jace said.
 
 "Shouldn't the 'victim' — me — be the most qualified to judge that?" Khadgar said. "I say all three of you were brilliant... and bring that dwarf along too."
 
@@ -80,7 +80,7 @@ He looked at Jace. "Don't tell me we don't have time to waste because we need to
 
 "There was no time to ask." Jace patted the pocket watch in his pocket. "I was a few seconds away from being stuck in there."
 
-"Oh no." Vereesa said. "Did that guy get thrown into the Violet Hold?"
+"Oh no," Vereesa said. "Did that guy get thrown into the Violet Hold?"
 
 "You might be misunderstanding the Violet Hold, Ranger Lord." Khadgar lowered his voice. "That place is for catching people like me and Sesso. Disobedient mages, unruly demons. People who go in generally don't come back out. A dwarf from Aerie Peak wouldn't get locked up just for having a bad temper. They probably took him to the security office to cool down and answer some questions."
 
@@ -100,7 +100,7 @@ Leading them was the tallest of them all, the blue arcane energy in his eyes bla
 
 No matter how much he disliked the Violet Citadel, a strange magical device that could stir up an elemental storm over half of Dalaran was bound to catch his attention.
 
-"Good thing we got out when we did. If we'd run into him head-on, we'd be done for. That prince's eyes aren't easy to dodge." Khadgar muttered.
+"Good thing we got out when we did. If we'd run into him head-on, we'd be done for. That prince's eyes aren't easy to dodge," Khadgar muttered.
 
 But strangely, the elves weren't alone. A fully armed squad of Wildhammer warriors was with them, led by none other than High Thane Kurdran Wildhammer.
 
@@ -112,10 +112,10 @@ Vereesa looked in that direction. "Alleria mentioned earlier that after Blackroc
 
 "Couldn't they discuss that any other time? The trolls have been living there for thousands of years." Khadgar was starting to lose his cool. "They're heading toward the security office. If the Kirin Tor calls him in to identify Thunderfist, won't he recognize him on sight?"
 
-"It might not be bad luck, Khadgar." Jace said.
+"It might not be bad luck, Khadgar," Jace said.
 
 Khadgar looked at Jace and raised an eyebrow. "True... true..."
 
 Sola looked between them, confused. Vereesa ventured, "You're... thinking of asking him to bail Grede out? Wouldn't that expose us?"
 
-"If there's anyone we can still trust right now, Ranger Lord, Kurdran Wildhammer is one of them." Khadgar said. "Don't worry. Let's go find him."
+"If there's anyone we can still trust right now, Ranger Lord, Kurdran Wildhammer is one of them," Khadgar said. "Don't worry. Let's go find him."

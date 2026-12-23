@@ -4,7 +4,7 @@ The aerial view of the Kingdom of Stormwind all the way to Khaz Modan should hav
 
 Jace pressed himself flat against Sola's neck, clinging tight. The dream energy that the green dragon channeled to protect her passengers only ended up churning together with the cold outside air, whipping Jace's messy hair wildly and making his tightly bound bundle shudder, as if struggling with all its might for complete freedom.
 
-Even with red dragon blood flowing in his veins and shadow energy supporting him, Jace's stamina and strength far beyond an ordinary person's could barely hold on. Even swallowing was difficult.
+Even with red dragon blood flowing in his veins and shadow energy supporting him, Jace's stamina and strength, far beyond an ordinary person's, could barely hold on. Even swallowing was difficult.
 
 Still, Jace wasn't completely unprepared. Compared to Sabellian's mad dash from Auchindoun to the Throne of Kil'jaeden — thousands of miles — this was still manageable.
 

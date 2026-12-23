@@ -86,7 +86,7 @@ The observer's teeth clacked together, and it slowly flew toward Jace. It looked
 
 "Are you planning to expose me to that goblin?" Jace asked in Demonic.
 
-"My master ordered me to obey that goblin's commands. He ordered me to inspect this place, and I am carrying out his orders now. However, my master did not require me to report everything I find to him." Gadobros floated past behind him, inspecting as he went on in a low voice of Demonic: "Still, I don't want any trouble. I don't want to provoke you, and I even less want to provoke that succubus. But at least make sure she isn't discovered on the boat — that includes that imp, or my master will be very unhappy. Give me your word, and I can pretend I saw nothing."
+"My master ordered me to obey that goblin's commands. He ordered me to inspect this place, and I am carrying out his orders now. However, my master did not require me to report everything I find to him." Gadobros floated past behind him, inspecting as he went on in a low voice, still in Demonic: "Still, I don't want any trouble. I don't want to provoke you, and I even less want to provoke that succubus. But at least make sure she isn't discovered on the boat — that includes that imp, or my master will be very unhappy. Give me your word, and I can pretend I saw nothing."
 
 "Is that succubus really so hard to find?" the goblin shouted from not far off.
 
@@ -162,7 +162,7 @@ The goblin immediately shouted angrily, "What kind of nonsense are you spouting?
 
 Jace muttered as he gave way another step, watching the goblin stride off to tidy up the tools piled up nearby, feeling as if his single question had triggered some kind of stress response.
 
-Come to think of it, the Steamwheedle Cartel was probably the only ones in this world manufacturing airships, wasn't it? This goblin had said a whole lot of nothing.
+Come to think of it, the goblins of the Steamwheedle Cartel were probably the only ones in this world manufacturing airships, wasn't it? This goblin had said a whole lot of nothing.
 
 Seemed no use asking goblins. Most of the goblins in Booty Bay were members of the Steamwheedle Cartel — they'd never say a bad word about their own.
 

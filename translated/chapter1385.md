@@ -10,11 +10,11 @@ Jace nodded. He certainly wasn't going to admit that he'd only come up with thos
 
 "I know." Jace tugged at Needleflame's hood. "That's where you come in."
 
-"I understand." Needleflame answered obediently, glancing at her father.
+"I understand," Needleflame answered obediently, glancing at her father.
 
 Sola frowned. "But what exactly is that soul divination? I get the impression even the orc warlocks here don't fully understand it."
 
-"If they understood it, they wouldn't place so much importance on the Auchenai priests' books." Sabellian said. "And it's best they don't understand. As long as they haven't fully trusted those Broken diviners, we have room to maneuver."
+"If they understood it, they wouldn't place so much importance on the Auchenai priests' books," Sabellian said. "And it's best they don't understand. As long as they haven't fully trusted those Broken diviners, we have room to maneuver."
 
 "Prophet Velen will be leaving Draenor with the expeditionary force." Jace looked at the green dragon. "The Auchenai who escaped from Auchindoun aren't very welcome among the Aldor priests in Shattrath — remember what we saw in Shattrath City? So many Auchenai have gone to Velen instead. Once we're back in Azeroth, we'll have plenty of opportunities to ask the Auchenai directly what this whole thing is about."
 
@@ -24,7 +24,7 @@ Jace replied, "After the Auchenai crypts were breached, the souls of Auchindoun 
 
 "Do you want me to make them disappear?" Needleflame asked.
 
-"Not necessary." Jace said. "They have souls. I have souls too."
+"Not necessary," Jace said. "They have souls. I have souls too."
 
 He looked up at the black vaulted ceiling of the hall. "If they insist on trusting souls, let's see who has more souls on their side."
 
@@ -34,7 +34,7 @@ Sabellian and Sola each left. Needleflame was about to go too, but she seemed he
 
 Needleflame looked at Jace, then moved closer and said quietly, "I don't think all the orcs were convinced, Naigag. Some still have doubts, and they still have the drive to investigate further... I'm worried they'll find their own way to inform the Burning Legion about the situation here."
 
-"I know, I know." Jace said. "But there isn't much time left before the portal is completed. That's the real reason most of the high-ranking Shadow Council and cult members have chosen not to dwell on this. Everyone can afford to wait."
+"I know, I know," Jace said. "But there isn't much time left before the portal is completed. That's the real reason most of the high-ranking Shadow Council and cult members have chosen not to dwell on this. Everyone can afford to wait."
 
 "So, the few high-ranking Shadow Council members who don't trust us are also waiting for the Legion's portal to open — or rather, waiting for us to fail. If the summoning fails, they'll have grounds to purge us from the Shadow Council and take real control of Auchindoun. If it succeeds, everybody wins. Either way, they'll never imagine what's actually waiting on the other side of that portal..."
 
@@ -44,21 +44,21 @@ Needleflame nodded. Some of the worry seemed to ease from her, but the shadow on
 
 "No," Needleflame shook her head. "It's the other side of the portal."
 
-"Ah." Jace asked. "You're worried about those terrible things I mentioned before."
+"Ah," Jace said. "You're worried about those terrible things I mentioned before."
 
 "That's not it either." The young black dragon asked, "What is Azeroth really like?"
 
 "I've heard some of my kin say it's more beautiful than Nagrand. Others say it's more terrifying than Shadowmoon Valley. And you say... that world has countless horrors waiting. But if that's the case, why do so many of the Alliance's mortals dream of going back?"
 
-"It's hard to explain in just a few words." Jace said. "Azeroth is a vast plane. That world contains everything you can imagine. Everyone has something they long for there. The things you've heard about... it wouldn't be surprising if they all exist there at the same time."
+"It's hard to explain in just a few words," Jace said. "Azeroth is a vast plane. That world contains everything you can imagine. Everyone has something they long for there. The things you've heard about... it wouldn't be surprising if they all exist there at the same time."
 
-"Then can you tell me about the beautiful side? Don't just scare me with terrifying enemies." Needleflame said quietly. "That elf told me about lots of good food. But besides food... are there spiders as big as houses? Clefthooves as tall as mountains?"
+"Then can you tell me about the beautiful side? Don't just scare me with terrifying enemies," Needleflame said quietly. "That elf told me about lots of good food. But besides food... are there spiders as big as houses? Clefthooves as tall as mountains?"
 
-"There are lizards that can unleash lightning." Jace said. "When you get there, you can try dueling with the old thunder lizards and see who's tougher."
+"There are lizards that can unleash lightning," Jace said. "When you get there, you can try dueling with the old thunder lizards and see who's tougher."
 
 "Lizards that unleash lightning — shaman lizards?" the young black dragon asked.
 
-"Something like that. And in the far north, there are flying beasts with two heads." Jace said. "Those monsters rule the snowy peaks, breathing frost. Even young dragons are reluctant to tangle with them..."
+"Something like that. And in the far north, there are flying beasts with two heads," Jace said. "Those monsters rule the snowy peaks, breathing frost. Even young dragons are reluctant to tangle with them..."
 
 "Then I'll have to go and see for myself." Needleflame's tone was quite defiant, and the orc guardsman facade she'd been maintaining began to slip. It was as if an enemy was already before her and she'd quickly readied herself for battle.
 
@@ -74,13 +74,13 @@ But in this situation, it only made him more worried.
 
 Because the more one believed they were prepared to face the Old Gods, the more likely they were to fall completely. Countless powerful beings throughout history had proven this through their own bitter experiences — including the previous owners of the Chain of Will he wore.
 
-Though bringing Needleflame to Azeroth had originally been Sola's idea and Queen Alexstrasza's wish, nothing to do with him.
+Bringing Needleflame to Azeroth had originally been Sola's idea and Queen Alexstrasza's wish, nothing to do with him.
 
 But as he'd grown familiar with the young black dragon, worked alongside her in Auchindoun for so long, he couldn't help seeing her as part of the team — as a close friend, even a daughter figure. He couldn't stop himself from worrying about the dangers she might face.
 
 "Let's not discuss this here, Master Naigag." The black dragon's tone reverted to the hoarse, low growl of a Dragonmaw fel orc. "I'll leave as soon as possible... So, what are your plans now?"
 
-"I'll check on the situation on the other side tonight." Jace said. "Remember to ask the alchemists or mages about that Destruction Potion."
+"I'll check on the situation on the other side tonight," Jace said. "Remember to ask the alchemists or mages about that Destruction Potion."
 
 "I remember." The orc guard Karosha nodded, then turned and left the corridor.
 

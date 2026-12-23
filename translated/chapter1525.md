@@ -26,7 +26,7 @@ Morophil, following behind Vereesa, observed the rolling black smoke atop Blackr
 
 As for Needleflame... compared to the lightly-loaded Sola, the little one was practically an Anvilrage heavy infantryman.
 
-She had a spiked heavy helm clamped over her head, thick chainmail over her body, a vicious-looking two-handed axe in her hand, and barbed-chain-wrapped combat boots dragging on her feet. Even Dark Iron dwarves seeing her in this getup near Blackrock Mountain would probably feel hot for her. But Needleflame walked without a word, not complaining, not even willing to let out a labored breath — determined to prove that carrying the Sulfuron Hammer into Shadowforge City was no big deal.
+She had a spiked heavy helm clamped over her head, thick chainmail over her body, a vicious-looking two-handed axe in her hand, and barbed-chain-wrapped combat boots dragging on her feet. Even Dark Iron dwarves seeing her in this getup near Blackrock Mountain would probably feel hot just looking at her. But Needleflame walked without a word, not complaining, not even willing to let out a labored breath — determined to prove that carrying the Sulfuron Hammer into Shadowforge City was no big deal.
 
 According to SI:7's intelligence, they were close to the Dark Iron dwarves' secret passage now and could run into a squad sent from the Dark Iron Excavation Site at any moment. It'd be best to hide the Sulfuron Hammer in advance, just in case.
 
@@ -52,9 +52,9 @@ It wasn't an orc — it was a topless Dark Iron dwarf holding a short broadsword
 
 Before Jace could finish, the dwarf suddenly slumped backward against the rock, his head drooping to one side as if he'd dropped dead on the spot. But his round, gray beer belly was still rising and falling.
 
-"Done." The magical light faded from Sola's eyes. "Let's go down!"
+"Done." The magical light faded from Sola's eyes.
 
-Needleflame's voice came muffled through her helm.
+"Let's go down!" Needleflame's voice came muffled through her helm.
 
 "We won't be entering Shadowforge City with you, Master Sesso," the other agent said. "But we'll stay nearby and keep an eye on things."
 
@@ -62,7 +62,7 @@ Needleflame's voice came muffled through her helm.
 
 The Dark Iron dwarf leaning against the black boulder had an oversized tankard that had tipped over beside him, its spilled contents and remaining liquid mostly evaporated.
 
-"A secret passage guard drinks on duty?" Jace remarked. "Now even if he tells his buddies he saw Dark Iron dwarves magically hypnotize themselves, none of them would believe him."
+"A secret passage guard drinks on duty?" Jace remarked. "Now even if he tells his buddies he saw Dark Iron dwarves magically hypnotize him, none of them would believe him."
 
 "This is why I never drink before a mission," Vereesa murmured.
 

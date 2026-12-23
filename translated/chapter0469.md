@@ -4,7 +4,7 @@
 
 "The Kirin Tor definitely won't come looking for trouble with you," Jace said. "Don't forget, I'm not just an alchemist's assistant — I'm a mage too. Right now I'm tracking down the whereabouts of a demon worshipper."
 
-"Oh, and now there's a demon worshipper." Mithershield said helplessly.
+"Oh, and now there's a demon worshipper," Mithershield said helplessly.
 
 "I won't put you in direct contact with this warlock," Jace said. "I'm still gathering leads on this person. It's just that I know you have wide connections within the Steamwheedle Cartel..."
 
@@ -54,7 +54,7 @@ He did come back to life later, after all — though he was no longer that fears
 
 "Five gold a vial?" Jace said. "I thought you owed a ton of money?"
 
-"Hah, you little shit." Mithershield leaned on the table. "If I had no money, how would I earn money to pay off my debts? Don't worry about the rest — just say whether you're going or not. Let me stress this again — nobody's asking you to actually go to Karazhan. Those haunted towns are still far from Karazhan, they just got the worst of the Karazhan explosion, that's all. And I know you're a good-hearted young man. Helping those ghosts that have lingered there for ages find peace a little sooner isn't a good deed? You don't think lingering in the dark world around Karazhan would be any kind of pleasant, do you?"
+"Hah, you little shit." Mithershield leaned on the table. "If I had no money, how would I earn money to pay off my debts? Don't worry about the rest — just say whether you're going or not. Let me stress this again — nobody's asking you to actually go to Karazhan. Those haunted towns are still far from Karazhan, they just got the worst of the Karazhan explosion, that's all. And I know you're a good-hearted young man. Helping those ghosts that have lingered there for ages find peace a little sooner isn't a good deed? You don't think lingering in the dark world around Karazhan would be pleasant in any way, do you?"
 
 "Then I agree to go take a look," Jace nodded.
 

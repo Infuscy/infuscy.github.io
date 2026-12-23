@@ -32,7 +32,7 @@ But just as he was focused on rehearsing that day, hurried footsteps suddenly ec
 
 The nearby orc warlocks who heard the name hurried over, one of them pressing urgently, "Anotok? Who did he kill?!"
 
-"High Warlocks Kalon and Ormagak, Master." The orc guard answered obediently. "He's probably already fled into the Bone Wastes by now... impossible to track."
+"High Warlocks Kalon and Ormagak, Master," the orc guard answered obediently. "He's probably already fled into the Bone Wastes by now... impossible to track."
 
 Ormagak was the arakkoa artifact keeper Jace and Sabellian had been watching a few days ago. Jace knew that much now. But Kalon — Jace had hardly ever heard that name. As for this Anotok who'd fled, Jace only knew there was such a person; he could barely match the name to a face among the Council.
 
@@ -88,7 +88,7 @@ He smiled and handed over a stitched-together bundle of demon hide. Jace took it
 
 Jace chuckled softly and opened the demonhide book. The texture of the leather felt different from any demon he'd touched before. He was very familiar with the felhound hide and Mo'arg hide commonly made into pages.
 
-"Your guess was right." Sabellian said. "This is indeed Gul'dan's. Most of the contents are related to the souls of Auchindoun. I haven't had time to read it all yet. Take a look first, then figure out how to copy it in a few days."
+"Your guess was right," Sabellian said. "This is indeed Gul'dan's. Most of the contents are related to the souls of Auchindoun. I haven't had time to read it all yet. Take a look first, then figure out how to copy it in a few days."
 
 Jace nodded. The black dragon prince reached over and flipped to a page. "Look here. It records a method for draining the souls of all of Auchindoun to power a portal. Much more efficient than any method I know. Weren't you saying you weren't sure how to manipulate souls to open the portal? This is a good place to start."
 

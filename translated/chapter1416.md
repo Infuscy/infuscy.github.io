@@ -24,7 +24,7 @@ Needleflame rode beside Jace. She'd already changed back into her girl form, tho
 
 She'd never learned to ride, but the warhorse beneath her was the most well-behaved in the entire procession. It knew exactly what was sitting on its back.
 
-"All these humans are waiting for you heroes to return." The little black dragon said quietly. "They don't know me. Even if they did, they wouldn't welcome me."
+"All these humans are waiting for you heroes to return," the little black dragon said quietly. "They don't know me. Even if they did, they wouldn't welcome me."
 
 "If that's the standard you're judging by, then I should be the last person here, Needleflame." Jace looked at her. "Believe me, without you, our operation in Auchindoun would have been infinitely more troublesome. It might not have succeeded at all. For that alone, you should be riding here with us."
 
@@ -42,7 +42,7 @@ Jace said, "Atop the Throne of Kil'jaeden, I defeated Sabellian. He was exhauste
 
 "You're right."
 
-"And as for your father's love... you don't need to be exceptional to earn it." Jace said. "I can feel his feelings for you, little one. Ever since he came out of Dragonmaw Fortress, he's been watching me through various means, trying to determine if he could trust you to come back to Azeroth with me."
+"And as for your father's love... you don't need to be exceptional to earn it," Jace said. "I can feel his feelings for you, little one. Ever since he came out of Dragonmaw Fortress, he's been watching me through various means, trying to determine if he could trust you to come back to Azeroth with me."
 
 "If he didn't care about you, would he take this so seriously? He could have treated you as his private property from the start, refused to let me take you, or just handed you over casually like an object."
 
@@ -90,7 +90,7 @@ Khadgar squinted at Jace ahead. "Look at that. All the attention's on that kid."
 
 "Look." Alleria glanced at the archmage statue overhead. "The contrast is striking."
 
-"Damn it. Stop bringing up that statue." Khadgar said through gritted teeth.
+"Damn it. Stop bringing up that statue," Khadgar said through gritted teeth.
 
 "Watch your image, archmage." Kurdran Wildhammer called from behind. "Mind your language!"
 
@@ -120,22 +120,22 @@ She looked behind her. A blonde girl stepped forward shyly. "It's an honor to me
 
 "The honor is ours, Miss Proudmoore." Jace nodded. "Thank you for your help..."
 
-"I knew nothing about it, Master." Jaina said quickly. "So I can hardly claim to have helped. You're too kind."
+"I knew nothing about it, Master," Jaina said quickly. "So I can hardly claim to have helped. You're too kind."
 
 Though this princess of Kul Tiras was only fourteen or fifteen, she already carried herself with the poise of a true noble.
 
 "Of course, of course." Jace smiled, glancing at Amy behind her. Amy returned a mysterious smile.
 
-"The Midsummer Fire Festival is not far off, Master." Jaina said. "My father will come to Stormwind then. He very much wants to meet you and Lady Vereesa Windrunner."
+"The Midsummer Fire Festival is not far off, Master," Jaina said. "My father will come to Stormwind then. He very much wants to meet you and Lady Vereesa Windrunner."
 
 "Is that so?" Vereesa asked, slightly puzzled. "The Lord Admiral is coming to Stormwind for the Fire Festival?"
 
-"It's Prince Arthas's coming-of-age ceremony, Vereesa." Amy explained. "He'll become a true paladin of the Silver Hand at the Cathedral of Light in Stormwind. Archbishop Alonsus Faol will perform the ceremony himself."
+"It's Prince Arthas's coming-of-age ceremony, Vereesa," Amy explained. "He'll become a true paladin of the Silver Hand at the Cathedral of Light in Stormwind. Archbishop Alonsus Faol will perform the ceremony himself."
 
 Jaina nodded with a smile. The mages nearby looked at the young mage expectantly — they'd all heard the rumors in Dalaran about the courtship between Kul Tiras's princess and Prince Arthas.
 
 But Jace could clearly sense the turmoil and unease churning within the young woman. She wasn't as excited about this ceremony as she appeared. Maybe from nervousness. Maybe from something else.
 
-"We'll be there." Jace said. "We look forward to meeting Prince Arthas as well."
+"We'll be there," Jace said. "We look forward to meeting Prince Arthas as well."
 
 "That would be wonderful." Jaina nodded. "I'll tell my father the good news."

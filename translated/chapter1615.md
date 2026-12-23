@@ -72,13 +72,13 @@ Archbishop Alonsus Faol was likely in Lordaeron attending to King Terenas. The r
 
 "Don't mention it. Either way, we're both working to ensure this city never becomes a nest of dark magic again," Jace said.
 
-"Yes." The Bishop said quietly. "I remember, seven or eight years ago, Master Eden Malin brought you to the Cathedral. Wasn't that also because of the ghoul plague in Duskwood?"
+"Yes," the Bishop said quietly. "I remember, seven or eight years ago, Master Eden Malin brought you to the Cathedral. Wasn't that also because of the ghoul plague in Duskwood?"
 
 Jace chuckled. "No. That was because I passed out from magical exhaustion. I remember you took care of me."
 
 "You were like a child back then," the Bishop said. "And now you stand beside His Majesty Varian, helping him protect this city. In the blink of an eye, you've become a pillar of this kingdom. I may have had doubts before, but now I'm certain: the Holy Light would never reject someone with pure intentions just because their methods differ. You are living proof of that."
 
-"Thank you, Your Grace." Jace said. "I won't keep you from your work."
+"Thank you, Your Grace," Jace said. "I won't keep you from your work."
 
 "Please, go ahead." The Bishop inclined his head slightly. "May the Holy Light guide your path, Protector of Tyr."
 

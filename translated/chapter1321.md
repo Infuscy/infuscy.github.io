@@ -34,7 +34,7 @@ But when Sabellian strode into the meeting hall, the relaxation on Danath's face
 
 "I hope this time you're truly cooperating with the Sons of Lothar, Baron Sablemane," Danath Trollbane said coldly.
 
-"The last time I entered Honor Hold, it was on my father's orders. This time, I'm here for the survival of my kind. Entirely different." Sabellian said. "Besides, this time I've brought top-secret intelligence about the Scepter of Sargeras. The Burning Legion certainly doesn't want you to figure out how their sealing barrier works. Isn't that part of my good faith?"
+"The last time I entered Honor Hold, it was on my father's orders. This time, I'm here for the survival of my kind. Entirely different," Sabellian said. "Besides, this time I've brought top-secret intelligence about the Scepter of Sargeras. The Burning Legion certainly doesn't want you to figure out how their sealing barrier works. Isn't that part of my good faith?"
 
 "You dare mention the Scepter of Sargeras." Danath's voice was thick with fury. "Don't forget, you let the orcs steal it, and that's how all of this started!"
 
@@ -60,7 +60,7 @@ Hearing this, Jace sighed quietly. In the end, it seemed Danath hadn't managed t
 
 "Glad to hear Honor Hold is mostly okay. Any news that isn't bad news is precious right now." Turalyon looked toward Jace. "Have you contacted Khadgar these past two days, Jace?"
 
-"I have." Jace said. "Archmage Khadgar is discussing ways to break through the barrier with the Kirin Tor. They've established a teleportation point connecting to Dalaran at Stonewatch Keep near the Tower of Ilgalar to facilitate communication. I've told him about the Scepter of Sargeras. He also supports us and the mages in searching for the scepter's location."
+"I have," Jace said. "Archmage Khadgar is discussing ways to break through the barrier with the Kirin Tor. They've established a teleportation point connecting to Dalaran at Stonewatch Keep near the Tower of Ilgalar to facilitate communication. I've told him about the Scepter of Sargeras. He also supports us and the mages in searching for the scepter's location."
 
 The leaders in the hall murmured among themselves. Hearing that Khadgar was involved put everyone much more at ease.
 

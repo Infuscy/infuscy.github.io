@@ -98,7 +98,7 @@ So then what was this?
 
 Thinking of that, Jace's eyes fell on the pole leaning against the wall — the one he'd looted from that orc warlock.
 
-He still remembered that night: the moment Jace had shouted the incantation, everything had gone blurry. Only the evil glow this pole had given off when the spell released had left a deep impression. Thinking back on it now, it was almost like an illusion.
+He still remembered that night: the moment he had shouted the incantation, everything had gone blurry. Only the evil glow this pole had given off when the spell released had left a deep impression. Thinking back on it now, it was almost like an illusion.
 
 He tore back some of the cloth wrapping the pole. No arcane inscriptions that could emit an evil light, no gemstones or anything of the sort.
 

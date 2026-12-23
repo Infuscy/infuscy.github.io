@@ -4,7 +4,7 @@ Dalaran, floating on Lordamere Lake, still looked like a fairy-tale castle from 
 
 Jace handed his horse off to the local stable and looked around at the rows of cramped houses south of the bridge and the bustling crowds. He figured that right now, to most citizens of Dalaran and Lordaeron, *he* was probably the devil disguised as a good person.
 
-"Did you hide everything properly?" Vereesa asked. "Everything related to demons... to demon souls."
+"Did you all hide everything properly?" Vereesa asked. "Everything related to demons... to demon souls."
 
 "I think when you said 'you all,' you could've just used the singular," Grede said, glancing at Jace.
 

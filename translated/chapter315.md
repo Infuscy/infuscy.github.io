@@ -40,7 +40,7 @@ She grabbed Jace's shoulder, leaned in, and sniffed. "What the hell? What curse?
 
 Morophil grabbed one of the imp's horns and lifted him up in one motion. "Whenever he dies, scum, I guarantee you'll die before him. Aren't you afraid of your former master? Don't worry — I won't let your soul return to the Twisting Nether."
 
-"Ouch... ouch! I'm wrong!" The imp grabbed the succubus's arm, begging for mercy. "It hurts... it hurts! Morophil, what good would my sadness do? Can it dispel Master's curse?"
+"Ouch... ouch! I'm sorry!" The imp grabbed the succubus's arm, begging for mercy. "It hurts... it hurts! Morophil, what good would my sadness do? Can it dispel Master's curse?"
 
 "At least shut your wretched mouth," Morophil said, and slammed the imp hard into the wall.
 

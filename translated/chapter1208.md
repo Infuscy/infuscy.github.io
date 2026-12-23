@@ -104,7 +104,7 @@ Magtoor gripped his short staff tightly and nodded. Every Broken prepared to fig
 
 Jace looked at him. "You wouldn't mind if I hurt your kin, would you?"
 
-"Don't take such risks for us, human…" Noboru looked at him. "Leave. Go back to Draenor. Tell the draenei there our story. Tell them that until the very last moment, we never forgot the teachings of the Light."
+"Don't take such risks for us, human…" Noboru looked at him. "Leave. Go on to Draenor. Tell the draenei there our story. Tell them that until the very last moment, we never forgot the teachings of the Light."
 
 The Lost Ones pressed closer. Among them were even some holding light crossbows they'd gotten from who-knows-where, already aimed at Jace.
 

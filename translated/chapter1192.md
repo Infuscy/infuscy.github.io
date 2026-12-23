@@ -1,6 +1,6 @@
 ## Chapter 1192: The Name That Cannot Be Mentioned
 
-That Morophil's defeat had been that impressive was a pleasant surprise, but Jace hadn't forgotten to ask about those Dar'Khan scrolls.
+That Morophil's Defeat had been that impressive was a pleasant surprise, but Jace hadn't forgotten to ask about those Dar'Khan scrolls.
 
 As it turned out, though, just as Jace had expected, the Dagger Society hadn't managed to glean anything useful from what they'd deciphered from the Voidlord in less than two weeks.
 

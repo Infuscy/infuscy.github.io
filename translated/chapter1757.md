@@ -2,7 +2,7 @@
 
 A Warden had appeared at the doorway of the cell sometime earlier, pausing for a moment. Maiev Shadowsong looked over. The two exchanged glances. The other Warden then looked toward Priestess Tyrande in the distance. They nodded to each other, and the Warden turned and walked up the steps.
 
-Jace understood now why Maiev Shadowsong hadn't wanted too many people entering the depths of this prison. The Wardens, relying only on information from Astranaar, couldn't know the full background of Jace's group either — after all, who knew how many years it had been since they'd last met any outsiders. The blessings of Mount Hyjal and the World Tree, even with the severe weakening of demonic power, weren't enough to give these Wardens confidence in dealing with a group of outsiders connected to demons. Not to mention that the Wardens had Tyrande — a deeply powerful High Priestess of Elune — on their side. Maiev Shadowsong knew very well the bond between Tyrande, Malfurion, and Illidan. Who knew which side Tyrande Whisperwind would stand on if conflict broke out.
+Jace understood now why Maiev Shadowsong hadn't wanted too many people entering the depths of this prison. The Wardens, relying only on information from Astranaar, couldn't know the full background of Jace's group either — after all, who knew how many years it had been since they'd last met any outsiders. The blessings of Mount Hyjal and the World Tree, even with the severe weakening of demonic power, weren't enough to give these Wardens confidence in dealing with a group of outsiders connected to demons. Not to mention that these outsiders had Tyrande — a deeply powerful High Priestess of Elune — on their side. Maiev Shadowsong knew very well the bond between Tyrande, Malfurion, and Illidan. Who knew which side Tyrande Whisperwind would stand on if conflict broke out.
 
 All in all, by this point in the meeting — especially after demon summoning came up — the atmosphere had grown quite tense.
 
@@ -12,11 +12,11 @@ Once the Warden had left, the prisoner in the dark cell spoke again. "You need a
 
 "Would summoning a high-ranking observer lord require a specific incantation?" Jace asked.
 
-"I don't like those incantations, and I especially don't like reciting them, Jace Sesso." Illidan said. "Maybe you young mortals don't mind humbly intoning those grating prayers, begging the Twisting Nether for favors. But I have my preferences."
+"I don't like those incantations, and I especially don't like reciting them, Jace Sesso," Illidan said. "Maybe you young mortals don't mind humbly intoning those grating prayers, begging the Twisting Nether for favors. But I have my preferences."
 
 Jace nodded. Standing before a demonic knowledge master like Illidan, asking about how to learn the incantations for summoning low-level demons would indeed be a waste of time. Besides, even the goblins of Booty Bay could summon a tiny observer to help with ship security. Warlocks like Erlan Drudgemoor, who practically lived in the Cape of Stranglethorn, had probably obtained the relevant knowledge long ago. And that chattering little observer servant on the docks — Jace could hardly imagine its tiny eye becoming a weapon capable of rooting out a Nathrezim lord like Tichondrius.
 
-"Besides, the incantation is the least important part of summoning an observer." Illidan said quietly. "If you want to summon a powerful observer with sufficient insight, luring it with mere soul energy or magical power won't be nearly enough."
+"Besides, the incantation is the least important part of summoning an observer," Illidan said quietly. "If you want to summon a powerful observer with sufficient insight, luring it with mere soul energy or magical power won't be nearly enough."
 
 "You need something strange that it cannot refuse. An incantation no one knows. A trick even the demons have never heard of. Use these as bait. Bizarre, rare knowledge is the one thing these strange beings roaming the outermost edges of the dark void — and beyond — cannot resist."
 
@@ -76,4 +76,4 @@ Maiev Shadowsong whipped her head around to look at Priestess Tyrande. Tyrande n
 
 "It is sufficient." Illidan spoke in the Demonic tongue. "Then I wish you enough luck to keep living, Sesso."
 
-"Thank you." Jace replied in the same tongue. "And I hope I live to see the day you walk out of this prison in the light, with your people's understanding."
+"Thank you," Jace replied in the same tongue. "And I hope I live to see the day you walk out of this prison in the light, with your people's understanding."

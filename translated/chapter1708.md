@@ -2,7 +2,7 @@
 
 This desert ruin looked to be about the same size as Gadgetzan. Maybe centuries of wind and sand had buried most of the structures — all that was visible now were the taller tower tops and statues.
 
-But unlike the game model, this wasn't just a few mud-wall huts clustered together. It was a full mechanical siege-city at the heart of the desert, with crisscrossing streets, tall buildings, narrow alleys, and factories. The ruins were the same way — far larger than the scattered sand-ruins that would appear in the game. Searching the whole place wouldn't be easy.
+But unlike the game model, this wasn't just a few mud-wall huts clustered together. It was a full walled city at the heart of the desert, with crisscrossing streets, tall buildings, narrow alleys, and factories. The ruins were the same way — far larger than the scattered sand-ruins that would appear in the game. Searching the whole place wouldn't be easy.
 
 "We're looking for your temple, Windseeker."
 
@@ -28,7 +28,7 @@ Thunderaan replied, "Even a mortal's limbs can refuse their master's will in sic
 
 Thunderaan didn't answer. Needleflame tilted her head and asked, "What's he saying to you, Sesso?"
 
-"Doesn't matter. We can't count on him. Land and search." Jace said. "He doesn't even know where his own temple is?"
+"Doesn't matter. We can't count on him. Land and search," Jace said. "He doesn't even know where his own temple is?"
 
 Needleflame grumbled something unhappy but finally called out ahead in Draconic. Sola heard the sound cutting through the sand and dust, lowered her altitude, and the two dragons coordinated to find a clearing to land.
 
@@ -36,7 +36,7 @@ They touched down on a dune dotted with a few scattered low buildings of unfamil
 
 "I don't get it. A Prince of Air can't get information from the wind anymore?" Grede trudged over, his tightly wrapped Sulfuras hammer on his back, sinking halfway up his leg with every step.
 
-"No idea. Sounds like he's got some family drama with his dad." Jace said.
+"No idea. Sounds like he's got some family drama with his dad," Jace said.
 
 "At least he's got a dad." Grede coughed and spat out some sand.
 
@@ -68,9 +68,9 @@ Thunderaan was probably just pretending to have no connection to the Old Gods an
 
 But Jace was already prepared to have it out with this guy. He was sure Grede and the others wouldn't object either.
 
-Actually, this might be a good thing. During their duel, Ragnaros had devoured most of Thunderaan's power, sealing the remaining elemental spirit fragments into the Brass Prison.
+Actually, this might be a good thing. During their duel, Ragnaros had devoured most of Thunderaan's power, sealing the remaining elemental spirit fragments into the Bindings.
 
-In the game, for players to fully resurrect Thunderaan, they had to take the Essence of the Firelord from Ragnaros and combine it with the Brass Prison and the Vessel of Rebirth. They hadn't gotten that essence from the Firelord.
+In the game, for players to fully resurrect Thunderaan, they had to take the Essence of the Firelord from Ragnaros and combine it with the Bindings of the Windseeker and the Vessel of Rebirth. They hadn't gotten that essence from the Firelord.
 
 But Thunderaan had also mentioned that although the Vessel of Rebirth couldn't fully restore the power Ragnaros had devoured in a short time, as long as he spent time reabsorbing elemental wind energy, he could eventually recover his original state.
 

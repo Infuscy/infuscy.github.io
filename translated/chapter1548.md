@@ -32,29 +32,29 @@ Damn. She really knew how to win her "master's" favor. Jace expected Morophil to
 
 Still, Gerstahn didn't seem discouraged. She quickly steered the conversation back and asked Jace, "Are you here to see the vestments and identification insignia this time?"
 
-"Partly." Jace said. "But more importantly, there's a new mission, Gerstahn. Does Twilight's Hammer know about the battle between the Firelord and the Prince of Air Thunderaan?"
+"Partly," Jace said. "But more importantly, there's a new mission, Gerstahn. Does Twilight's Hammer know about the battle between the Firelord and the Prince of Air Thunderaan?"
 
-"Of course." Gerstahn said. "Legend says that Firelord Ragnaros fought a decisive battle with Prince Thunderaan on a vast, boundless plain. The wind prince wielded his Thunderfury, and the Firelord struck back with his Sulfuras. But in the end, the young wind prince was defeated by the world's most powerful elemental. Most of his power was drained, and the remains were sealed in two elemental ornaments."
+"Of course," Gerstahn said. "Legend says that Firelord Ragnaros fought a decisive battle with Prince Thunderaan on a vast, boundless plain. The wind prince wielded his Thunderfury, and the Firelord struck back with his Sulfuras. But in the end, the young wind prince was defeated by the world's most powerful elemental. Most of his power was drained, and the remains were sealed in two elemental ornaments."
 
 "An important goal of Twilight's Hammer is to recreate such a great battle... Elemental surges. World-shaking cataclysms. Repeated violent struggles like these will eventually reshape all of Azeroth, Mr. Slovakia."
 
 The Highlord Demitrian who was trying to summon the Prince of Air in Silithus probably had a similar goal. Maybe he'd already expressed something like this to Gerstahn before she came to Shadowforge City.
 
-"Then I think our goals happen to align this time." Jace said.
+"Then I think our goals happen to align this time," Jace said.
 
 "You mean..." Gerstahn asked.
 
-"You know the elemental ornaments are sealed with two of the Firelord's servants." Jace said.
+"You know the elemental ornaments are sealed with two of the Firelord's servants," Jace said.
 
-"The lava lord Garr and the fire lord Baron Geddon." The Twilight Lord said. "The pyromancers say they each guard the Firelord's precious trophies."
+"The lava lord Garr and the fire lord Baron Geddon," the Twilight Lord said. "The pyromancers say they each guard the Firelord's precious trophies."
 
-"I know the Firelord's servants are willing to let you into the Molten Core, Twilight Lord." Jace said. "We want you to help us borrow one of those ornaments. Like Twilight's Hammer, we want to hear the voices of the elements, to understand their power. As you said, a great wind prince has been locked in a miserable little cage for who knows how long. Isn't that a waste?"
+"I know the Firelord's servants are willing to let you into the Molten Core, Twilight Lord," Jace said. "We want you to help us borrow one of those ornaments. Like Twilight's Hammer, we want to hear the voices of the elements, to understand their power. As you said, a great wind prince has been locked in a miserable little cage for who knows how long. Isn't that a waste?"
 
 "It's not that simple." Gerstahn shook her head. "The Firelord and the Majordomo do respect Twilight's Hammer, but..."
 
-"We've already thought of the reason." Jace took the small vial from his potion pouch and held it up. Gerstahn frowned as she looked at it. "What is this?"
+"We've already thought of a reason." Jace took the small vial from his potion pouch and held it up. Gerstahn frowned as she looked at it. "What is this?"
 
-"Aqual Quintessence." Jace said. "Have you heard of it?"
+"Aqual Quintessence," Jace said. "Have you heard of it?"
 
 "The... what?!" Gerstahn said. "How is there a bottle of Aqual Quintessence here? You brought this into Shadowforge City? The Aqual Quintessence is something that could shake the entire Molten Core... You must be joking."
 
@@ -78,9 +78,9 @@ Gerstahn swallowed awkwardly, a sour ache rising in her chest. But she quickly c
 
 "Baron Geddon." Gerstahn wiped her tears. "He is more straightforward, a purer fire elemental. Compared to the lava lord Garr, he'll take the potential damage the Aqual Quintessence could do to the Molten Core more seriously."
 
-"Then Geddon it is." Jace said. Vereesa nodded.
+"Then Geddon it is," Jace said. Vereesa nodded.
 
-"Then I'll prepare to leave for the Molten Core immediately. I'll do everything I can to secure one of the Bindings for you, Lady Morophil. Please rest assured." Gerstahn said. "Come with me, all of you. I'll get you your robes and insignias."
+"Then I'll prepare to leave for the Molten Core immediately. I'll do everything I can to secure one of the Bindings for you, Lady Morophil. Please rest assured," Gerstahn said. "Come with me, all of you. I'll get you your robes and insignias."
 
 At the Twilight's Hammer quarters in the Shadowforge City prison, in the changing room, Jace and Vereesa were putting on their Twilight's Hammer vestments. Morophil watched them.
 
@@ -90,7 +90,7 @@ Vereesa draped the purple cloak over her shoulders and sat down, asking Jace qui
 
 "Good heavens, do you still think I'm using some dark magic to enslave your lover?" Morophil asked. "If he were even a tenth as good to me as he is to Lady Gerstahn — no, if he were a hundredth as good to me as he is to you — I'd be satisfied. But humans can never truly have feelings for demons, can they? Perhaps everything that's happened since I came to Azeroth has just been a beautiful illusion..."
 
-"Demons don't dream." Vereesa said.
+"Demons don't dream," Vereesa said.
 
 "You truly have no sense of romance, no flair at all. Were you really born in Quel'Thalas?"
 

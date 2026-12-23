@@ -20,19 +20,19 @@ Before long, Jace spotted Gargolmar returning from the other end of the wall wit
 
 When their conversation ended, Jace walked up. "We meet again, Watchkeeper Gargolmar."
 
-"Naigag." Gargolmar said. "I was just thinking that after you two finished with the Warchief, I could ask you a favor. About those new dragon breeds you mentioned... the ones Chieftain Zuluhed is cultivating. When there are actual results, I hope you'll pick me an obedient, battle-brave whelp as my mount. What do you say?"
+"Naigag," Gargolmar said. "I was just thinking that after you two finished with the Warchief, I could ask you a favor. About those new dragon breeds you mentioned... the ones Chieftain Zuluhed is cultivating. When there are actual results, I hope you'll pick me an obedient, battle-brave whelp as my mount. What do you say?"
 
-"Of course." Jace said. "The high taskmasters of Hellfire Citadel will be the first to become dragon riders. Even if you hadn't mentioned it, the Chieftain would remember."
+"Of course," Jace said. "The high taskmasters of Hellfire Citadel will be the first to become dragon riders. Even if you hadn't mentioned it, the Chieftain would remember."
 
 "Sounds good." Watchkeeper Gargolmar rumbled with laughter. "If you need anything in our fortress, come find me, Naigag. I can see you're a reliable orc. At least more reliable than that Naihogar."
 
 "Naihogar is still my friend, esteemed Watchkeeper." Jace gave a slight orcish salute. "Actually, I do have something I need your help with right now. About that... K'areshi."
 
-"You mean Kolez." Gargolmar said. "That void monster wrapped all over with cloth strips."
+"You mean Kolez," Gargolmar said. "That void monster wrapped all over with cloth strips."
 
-"Yes." Jace said. "His name is Kolez?"
+"Yes," Jace said. "His name is Kolez?"
 
-"Yes." Gargolmar said. "He calls himself a 'Hath'ur,' sent by someone who calls himself 'Nexus-Prince Haramad' to negotiate with Warchief Kargath."
+"Yes," Gargolmar said. "He calls himself a 'Hath'ur,' sent by someone who calls himself 'Nexus-Prince Haramad' to negotiate with Warchief Kargath."
 
 Nexus-Prince Haramad. Jace remembered the name. He was the leader of the Consortium. This one belonged to the Consortium, which meant he was one of the more reasonable ethereals. Lucky break.
 
@@ -48,7 +48,7 @@ Gargolmar chuckled. "You're Chieftain Zuluhed's confidant, wearing the red drago
 
 "What did they offer?" Jace asked.
 
-"That's not important." Gargolmar said. "What's important is that the Warchief understands perfectly well that these clever bugs are just as trapped here as the Alliance scum. So no matter what wealth and treasures they have, it'll all belong to the Horde in the end. We don't need to fight for them."
+"That's not important," Gargolmar said. "What's important is that the Warchief understands perfectly well that these clever bugs are just as trapped here as the Alliance scum. So no matter what wealth and treasures they have, it'll all belong to the Horde in the end. We don't need to fight for them."
 
 Gargolmar laughed loudly. "That one still doesn't get it. He insists on staying in the fortress, waiting for the Nexus-Prince's 'further instructions.'"
 

@@ -76,7 +76,7 @@ Sensing the problem, Eranikus, a prince of the Green Dragonflight, led the Green
 
 Previously, when mercenaries had wanted to go deep into the Black Morass, or even approach the vicinity of the Pool of Tears, to search for traces of demons, Jace had been apprehensive and reluctant — precisely because he feared encountering the dark powers left behind by Hakkar near the Pool of Tears, and the green dragon lost here. He hadn't expected that in the end, he still couldn't avoid it.
 
-Thinking of this, Jace realized that wasn't this temple itself a massive repository of souls?
+Thinking of this, Jace wondered: wasn't this temple itself a massive repository of souls?
 
 Setting aside the souls of the corrupted Atal'ai trolls, Hakkar's other title was "the Soulflayer." From ancient times until now, summoning Hakkar to this world required the sacrifice of countless souls.
 

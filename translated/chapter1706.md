@@ -18,7 +18,7 @@ Jace could also tell that while his smile had a business component, it was genui
 
 "And the black dragons have been laying low lately. Even the ogres who were running wild in that swamp under their protection have calmed down. Gazlowe and I are thinking about further developing that ugly-looking but untapped goldmine. Well, 'untapped' isn't quite right — the black dragons have been exploiting it for a thousand years. But as long as we clear out all the obstacles, I can just 'rediscover' the place, can't I?"
 
-"It's an honor that you'd share your plans with us, Mr. Noggenfogger." Jace said. "Though it doesn't really have much to do with us."
+"It's an honor that you'd share your plans with us, Mr. Noggenfogger," Jace said. "Though it doesn't really have much to do with us."
 
 "How not?" The goblin tycoon agilely turned his slightly paunchy body. "My employees said you're here to investigate the black dragons. And right now, the black dragons are standing right between us and prime development real estate..."
 
@@ -38,7 +38,7 @@ Onyxia and her offspring were not on Needleflame's side, but they were still blo
 
 Jace said, "You'd need a proper army to assault a black dragon's lair, not a small mercenary team. We're only here for preliminary reconnaissance — preparing for a possible future Alliance expedition. We're not planning to take any real risks and tip them off."
 
-"All I'm asking isn't for you distinguished guests to fight personally." Noggenfogger quickly said. "Truth is, we have the same problem. My previous scouts and the northern expedition teams couldn't pinpoint the black dragon lair's exact location. Aerial reconnaissance by zeppelin would be suicide. The cartels' insurance companies aren't stupid — they won't insure a zeppelin on black dragon reconnaissance duty, no matter the premium."
+"I'm not asking for you distinguished guests to fight personally," Noggenfogger quickly said. "Truth is, we have the same problem. My previous scouts and the northern expedition teams couldn't pinpoint the black dragon lair's exact location. Aerial reconnaissance by zeppelin would be suicide. The cartels' insurance companies aren't stupid — they won't insure a zeppelin on black dragon reconnaissance duty, no matter the premium."
 
 "All I'm asking for is the exact location of the black dragon lair. That's not too much, is it, Master Sesso?"
 
@@ -52,7 +52,7 @@ Jace said, "You'd need a proper army to assault a black dragon's lair, not a sma
 
 "Uh, if I remember correctly, 'High King' and 'Mountain King' are two different words in Dwarvish, Master Sesso. I think my Common is passable — they're two different words in Common too. The former is practically archaic. Nobody uses it anymore."
 
-"Your memory is fine. And so is mine." Jace said. "The dwarf in front of you is the shared sovereign of the Three Hammers — the acknowledged leader of Ironforge, Grim Batol, and Shadowforge City. The new High King."
+"Your memory is fine. And so is mine," Jace said. "The dwarf in front of you is the shared sovereign of the Three Hammers — the acknowledged leader of Ironforge, Grim Batol, and Shadowforge City. The new High King."
 
 The goblin froze. His gaze jumped across each face, then landed back on Jace. He swallowed. "So you're serious."
 
@@ -72,13 +72,13 @@ Jace wanted to point out that the ever-silent candidate Dream Guardian beside th
 
 "Everything the Steamwheedle Cartel and I can provide in Gadgetzan is on the table as compensation, ladies and gentlemen!" The goblin spread his arms wide, showing off his generosity. "Whatever you need, just ask!"
 
-"But we're not heading north to the swamp immediately, Mr. Noggenfogger." Jace said. "We have some business in the south first. Once that's handled, we'll come back to you."
+"But we're not heading north to the swamp immediately, Mr. Noggenfogger," Jace said. "We have some business in the south first. Once that's handled, we'll come back to you."
 
-"What business? Maybe Gadgetzan can help." Noggenfogger said. "And it won't count toward the 'compensation.'"
+"What business? Maybe Gadgetzan can help," Noggenfogger said. "And it won't count toward the 'compensation.'"
 
 "We're looking for a desert altar. Might be related to wind elemental worship," Jace said.
 
-"Ha! You mean the Temple of Thunderaan's Wrath?" The goblin said. "There've been quite a few people from the other continent looking for that place lately."
+"Ha! You mean the Temple of Thunderaan's Wrath?" the goblin said. "There've been quite a few people from the other continent looking for that place lately."
 
 Jace had never heard of the place — not even in his past life — but he could clearly feel the chill seeping from Prince Thunderaan's head in the Dalaran box intensify. And from the temple's name...
 

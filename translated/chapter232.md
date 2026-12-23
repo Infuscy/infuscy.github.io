@@ -108,7 +108,7 @@ A nearby soldier said, "No wonder he could take down Hogger... I said it before 
 
 Hearing the commotion from inside the watchtower, plenty of heads poked in to look. Jace stood there blank-faced, thinking: what royal-family heirloom sword? He'd gotten no such thing.
 
-"Really or not?" Grede looked at Jace in a low voice. "There really was a sword? Did you sell it yourself on the sly?"
+"Really or not?" Grede looked at Jace and asked in a low voice. "There really was a sword? Did you sell it yourself on the sly?"
 
 Jace glanced at the crowd and whispered, "You think I'd sell a sword given to me by Varian Wrynn? Don't talk nonsense."
 

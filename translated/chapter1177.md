@@ -98,7 +98,7 @@ This left Vereesa completely speechless. Jace explained, "The Broken are differe
 
 "You mean because of the black dragon," Vereesa said.
 
-"Yes," Jace said. "Onyxia caused too much chaos, so Varian is bent on attacking Blackrock Spire — partly to avenge the suffering inflicted on the Queen, and more importantly, to stabilize the kingdom's northern border, which would also draw a definitive end to the Orc Wars."
+"Yes," Jace said. "Onyxia caused too much chaos, so Varian is bent on attacking Blackrock Spire — partly to avenge the suffering inflicted on the Queen, and more importantly, to stabilize the kingdom's northern border, which would also bring a definitive end to the Orc Wars."
 
 He paused, then continued, "But relying on the army of the Kingdom of Stormwind alone probably isn't enough to launch a siege under the current circumstances. Aside from Ironforge, the other kingdoms aren't directly threatened by Blackrock Spire and don't have as strong an incentive to help. I'm not optimistic he'll get any promises at the Alliance of Lordaeron conference. So he might be even more eager than we are for the Sons of Lothar to return, because the Sons of Lothar would definitely be willing to help him attack the remaining orcs. And right now, if there's anyone in this kingdom best suited to go to Draenor to find them..."
 

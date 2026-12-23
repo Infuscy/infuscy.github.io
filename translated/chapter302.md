@@ -28,7 +28,7 @@ Jace fell silent for a moment. Just hearing the description, he couldn't imagine
 
 "Did we lose?" the soldier asked.
 
-"The whole war?" Vereesa said. "No, we won. But there are still many orcs scattered about. But we won. Soon our army will enter the Dark Portal, strike back at their homeland, and let these damned monsters know that some actions carry a price."
+"The whole war?" Vereesa said. "No, we won. But there are still many orcs scattered about. Soon our army will enter the Dark Portal, strike back at their homeland, and let these damned monsters know that some actions carry a price."
 
 "We won?" The wraith's form seemed to grow a little clearer, then dimmed again.
 
@@ -52,7 +52,7 @@ The battlefield before Blackrock Spire had been in such chaos that after the bat
 
 Could it be that the death knight had come to this area precisely to find Lothar's corpse? And the body in the Raven Hill cemetery had merely been a transitional vessel he'd sought after being injured…
 
-After coming to Blackrock Mountain, he had attempted to seek Blackhand's aid. Blackhand may have guessed his purpose, and in order not to let him obtain too great a power from Lothar's remains, had refused him.
+After coming to Blackrock Mountain, he had attempted to seek the Blackhand brothers' aid. They may have guessed his purpose, and in order not to let him obtain too great a power from Lothar's remains, had refused him.
 
 So that was why he had turned instead to the Shattered Hand clan in the Badlands?
 

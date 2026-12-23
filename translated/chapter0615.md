@@ -88,13 +88,13 @@ Honestly, even now, Jace was still hesitating over whether he should dig into an
 
 Grede, who'd been drawn in by the Ulthalesh story, immediately shifted his attention to Vereesa. "That's threat enough. Go on," Jace said.
 
-"If you really manage to summon that Burning Legion demon," Vereesa paused, swallowing hard, "remember to ask it for me — is Alleria Windrunner alive or dead. Is that too much to ask?"
+"If you really manage to summon that Burning Legion demon," Vereesa paused, swallowing hard, "remember to ask it for me — is Alleria Windrunner alive or dead? Is that too much to ask?"
 
 "It's not too much," Jace nodded. "I'll ask for you. But don't get your hopes up."
 
 "I know," Vereesa said.
 
-The next morning, before the merchant ship bound for Stormwind, Morophil and Sazeno had already boarded early and found a place to hide.
+The next morning, before the merchant ship bound for Stormwind set sail, Morophil and Sazeno had already boarded early and found a place to hide.
 
 Vereesa said, "After I get the bounty from the Reliquary, I'll have someone send the package by teleportation. Same address as last time, right?"
 

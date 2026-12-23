@@ -1,6 +1,6 @@
 ## Chapter 709: A Clear Lead
 
-Although the Sun King had announced the events at Grim Batol to all the elves present at the Farstrider Retreat, it was plain that the residents living in Silvermoon had not received the news in the first instance.
+Although the Sun King had announced the events at Grim Batol to all the elves present at the Farstrider Retreat, it was plain that the residents living in Silvermoon had not received the news right away.
 
 Walking the streets, Jace could feel that these high elves understood full well that the human and dwarf granted entry into Silvermoon were no ordinary figures, and so they did their best not to cast any strange glances this way and maintain a normal demeanor — but from time to time they still looked over curiously.
 
@@ -12,7 +12,7 @@ But before coming to Silvermoon, Jace had assumed a high elf city would be decor
 
 …After all, in the game, the Silver Covenant — the high elf organization that had left Quel'Thalas for Dalaran — was exactly like that.
 
-Still, the city was not lacking in blue and silver banners and decorations either. Plenty of people on the street wore blue or white robes — including Prince Kael'thas himself, who, after the Scourge invasion, had led the survivors in taking the name "Sin'dorei" and become the leader of the blood elves, seemed to appear in silver-white robes as well.
+Still, the city was not lacking in blue and silver banners and decorations either. Plenty of people on the street wore blue or white robes — including Prince Kael'thas himself, who, after the Scourge invasion, would lead the survivors in taking the name "Sin'dorei" and become the leader of the blood elves, seemed to appear in silver-white robes as well.
 
 Jace surmised that perhaps there had not been such a stark distinction between the high elves before the Scourge invasion and the blood elves who came after. After all, they worshipped the sun, and it was only natural that gold and red — representing sunlight and the Sunwell — were the dominant colors. It was likely that the high elves who later left Quel'Thalas had deliberately dressed in blue and white to set themselves apart from their blood elf kin, leaning closer to the Alliance's style.
 

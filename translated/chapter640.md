@@ -68,7 +68,7 @@ By the time he said this, he knew he had to face the trial of the black dragon s
 
 "If possible, rescue the Dragonqueen — that's what Master Krasus of the Kirin Tor hopes I can accomplish."
 
-How to make the truth sound like a lie — this was still an unfamiliar territory for him. But Jace was no stranger to the craft of lying, and he could feel the difference between when he was lying and when he was telling the truth. Otherwise he never could have fooled a succubus who could read the currents of a person's heart.
+How to make the truth sound like a lie — this was still unfamiliar territory for him. But Jace was no stranger to the craft of lying, and he could feel the difference between when he was lying and when he was telling the truth. Otherwise he never could have fooled a succubus who could read the currents of a person's heart.
 
 He only hoped Deathwing wouldn't take him too seriously — that he'd see Jace as nothing more than a warlock who wanted immortality and power above all else, a fool smitten by the promise of love, and wouldn't invest too much effort in digging into whether his words were true or false. That way Jace could be a little more at ease, instead of being crushed under extreme pressure from start to finish.
 

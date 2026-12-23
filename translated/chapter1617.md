@@ -20,23 +20,23 @@ Jace thought for a moment. "Partially. But it might also be related to a relic I
 
 "Like Nightmare Potion?" Ursula pointed at a pale green bottle nearby.
 
-"No." Jace said. "The nightmare that relic creates traps everyone affected together in the same space. More like... a nightmare realm. I nearly lost my life in there."
+"No," Jace said. "The nightmare that relic creates traps everyone affected together in the same space. More like... a nightmare realm. I nearly lost my life in there."
 
-"I can't imagine what you experienced in that nightmare." Ursula said quietly. "So it sounds like severe shadow corrosion caused you to lose control over your command of shadow energy? The Twilight's Hammer... is this connected to those wind stones Zardeth mentioned before?"
+"I can't imagine what you experienced in that nightmare," Ursula said quietly. "So it sounds like severe shadow corrosion caused you to lose control over your command of shadow energy? The Twilight's Hammer... is this connected to those wind stones Zardeth mentioned before?"
 
 "Yes," Jace said.
 
 "Damn it," Ursula whispered.
 
-"There's another major reason." Jace said slowly. "A good friend of mine nearly died in that battle. Grede Thunderfist. You know him. At the time, I thought he was really going to die."
+"There's another major reason," Jace said slowly. "A good friend of mine nearly died in that battle. Grede Thunderfist. You know him. At the time, I thought he was really going to die."
 
 "I know he came to Stormwind with you," Ursula said.
 
 "More than that." Jace pressed his thumb against his temple. "I met him in Southshore. At first I thought he was just a drunk dwarf who'd fallen into the sea. Then, when he heard I was coming to Stormwind, he suddenly decided to blow every copper in his pocket on a ship ticket with me. Truth is, without him, I wouldn't be alive today. I might not even have lived long enough to meet any of you."
 
-"I see that's the real reason, Jace." Ursula said. "How is he?"
+"I see that's the real reason, Jace," Ursula said. "How is he?"
 
-"Half dead. But at least alive." Jace said. "A friend of mine — a very skilled physician — said he just can't participate in the upcoming Blackrock Spire assault. I think that's a good thing for him, even if he isn't too happy about it."
+"Half dead. But at least alive," Jace said. "A friend of mine — a very skilled physician — said he just can't participate in the upcoming Blackrock Spire assault. I think that's a good thing for him, even if he isn't too happy about it."
 
 "Sounds like a decent outcome to me." The alchemist tilted her head.
 
@@ -56,7 +56,7 @@ She held a quill and flipped through yellowed pages, muttering, "First, a strong
 
 "How much?" Jace asked.
 
-"We can bundle it with the Restorative Potions." Ursula said. "Whatever the furbolgs' cure for the plague of undeath turns out to be, based on your description, it sounds more like a post-onset treatment — probably better for prevention and controlling the plague's spread. But it's limited against other necromantic and shadow magic. For the vanguard fighting on the front lines, the Restorative Potion is more suitable. Remember how Restorative Potions helped you fend off Teron Gorefiend's Shadow of Death curse for almost a month?"
+"We can bundle it with the Restorative Potions," Ursula said. "Whatever the furbolgs' cure for the plague of undeath turns out to be, based on your description, it sounds more like a post-onset treatment — probably better for prevention and controlling the plague's spread. But it's limited against other necromantic and shadow magic. For the vanguard fighting on the front lines, the Restorative Potion is more suitable. Remember how Restorative Potions helped you fend off Teron Gorefiend's Shadow of Death curse for almost a month?"
 
 "If the black dragon really is in league with the remnants of the death knights, or if the orcs have cooked up some new death knights, then the Restorative Potion is our most powerful weapon against them."
 
@@ -66,7 +66,7 @@ She held a quill and flipped through yellowed pages, muttering, "First, a strong
 
 "I know, I know, I know..." Jace sighed. "Suddenly I feel like my mood isn't so bad anymore."
 
-"The Restorative Potion is still necessary." Ursula said. "Don't forget your opponents are powerful orc priests, forest troll hunters, and ogre magi. Not to mention the black dragons who excel at shadow and necromantic magic. The Restorative Potion will do more for you in that situation than you can imagine."
+"The Restorative Potion is still necessary," Ursula said. "Don't forget your opponents are powerful orc priests, forest troll hunters, and ogre magi. Not to mention the black dragons who excel at shadow and necromantic magic. The Restorative Potion will do more for you in that situation than you can imagine."
 
 "If the Alliance had been able to get enough Elemental Earth from Ironforge during the Battle of Hillsbrad Foothills, the Silver Hand's fight against the death knights might not have been so brutal. Of course, the main problem in Hillsbrad was those red dragons. But that's a different story."
 

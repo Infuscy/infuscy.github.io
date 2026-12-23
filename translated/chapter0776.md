@@ -20,7 +20,7 @@ Though the dwarves' enthusiasm made him a little uncomfortable, that was his own
 
 Following the golden-bearded dwarf into the passage, they turned onto a flight of stairs at a fork. It was incredibly dark and damp, with only braziers at the corners for light.
 
-Narrow staircases crowded with dwarves going up and down. Every time they passed each other, they would smile and greet one another. Jace initially thought they all knew each other, but he slowly realized that whether they knew each other or not, these Bronzebeard dwarves would try to greet each other in all sorts of ways — and the greetings were all different, some long, some short, none of them simple things like "hello" or "good morning."
+Narrow staircases were crowded with dwarves going up and down. Every time they passed each other, they would smile and greet one another. Jace initially thought they all knew each other, but he slowly realized that whether they knew each other or not, these Bronzebeard dwarves would try to greet each other in all sorts of ways — and the greetings were all different, some long, some short, none of them simple things like "hello" or "good morning."
 
 After walking for who knows how long, during which Jace nearly lost track of the golden-bearded dwarf in the crowds several times, they finally emerged from the stairway passage at a corner. The scorched smell was gone here, replaced by the smell of bread and ale fermenting that filled the streets. Unlike the fifth level, the ceiling here wasn't high, and the houses on either side of the street weren't so towering. Dense little doorways and windows dotted the rock face, glowing with lamplight. The atmosphere of daily life was much richer.
 
@@ -58,6 +58,6 @@ Before he could finish, the golden-bearded dwarf immediately rushed up and slapp
 
 Hearing the golden-bearded dwarf's words, the drinking dwarves also turned to look toward the counter, then curiously looked over at Jace's side.
 
-"A real Dragonslayer gracing my inn?!" The innkeeper vaulted over the counter and ran up to Jace, grabbing Jace's cloak and looking up at him in Common. "And not just any dragon — a black dragon, the ancestor of all black dragons! By my beard! Why didn't some king or lord give me a heads-up and let me know this news?!"
+"A real Dragonslayer gracing my inn?!" The innkeeper vaulted over the counter and ran up to Jace, grabbing Jace's cloak and looking up at him and speaking in Common. "And not just any dragon — a black dragon, the ancestor of all black dragons! By my beard! Why didn't some king or lord give me a heads-up and let me know this news?!"
 
 "Your fame has drifted from Grim Batol to Ironforge, and then on to Aerie Peak — Franclorn Forgewright probably heard about it from that great fire pit he dug up! How could I possibly charge you money, mage? Forget what I just said — stay as long as you like…"

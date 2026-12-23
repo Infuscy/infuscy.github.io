@@ -48,7 +48,7 @@ He was the wall's guardian. Watchkeeper Gargolmar, a Shattered Hand taskmaster. 
 
 "For the Horde. For the Warchief. Give me your names and origins. Every warlock in Hellfire Citadel is recorded. But I don't recall you two being on the list."
 
-"Naihogar, Chieftain Zuluhed's most loyal servant." Sabellian said. "And this is Naigag. He may look hideous from Magtheridon's blood, but he enjoys our chieftain's trust as well."
+"Naihogar, Chieftain Zuluhed's most loyal servant," Sabellian said. "And this is Naigag. He may look hideous from Magtheridon's blood, but he enjoys our chieftain's trust as well."
 
 Gargolmar laughed loudly, then cut off abruptly. He cocked his head. "Wait. Zuluhed... You're Dragonmaw?"
 
@@ -80,7 +80,7 @@ Gul'dan had named the place after Kil'jaeden, building an altar there for commun
 
 The demon army that had invaded Azeroth through the Dark Portal years ago had likely been summoned through the altar at the Throne of Kil'jaeden. But with the Dark Portal destroyed by Khadgar and countless demons trapped in Azeroth to be eliminated, the demons at the Throne of Kil'jaeden should have receded considerably.
 
-"But Dragonmaw Fortress is right next to Karabor." Jace said. "Chieftain Zuluhed believes the Alliance has allied with those treacherous black dragons. They'll definitely try to rescue the black dragon leader first -- that cunning, vicious beast named Sabellian..."
+"But Dragonmaw Fortress is right next to Karabor," Jace said. "Chieftain Zuluhed believes the Alliance has allied with those treacherous black dragons. They'll definitely try to rescue the black dragon leader first -- that cunning, vicious beast named Sabellian..."
 
 Sabellian shot Jace a sideways glare. Gargolmar said, "Zuluhed thinks so?"
 
@@ -88,17 +88,17 @@ Sabellian shot Jace a sideways glare. Gargolmar said, "Zuluhed thinks so?"
 
 "He speaks truly." Jace picked up the thread. "The Chieftain is creating a new dragon legion... The breeding experiments are at their most crucial stage. We already have a good enough specimen -- a completely obedient experimental dragon with sufficient power. If the experiments are disrupted now, the Warchief's plan will never be realized."
 
-"So Chieftain Zuluhed urgently sent us to meet with Warchief Kargath." Sabellian said. "The Chieftain believes only he knows the key to saving our clan and the dragons. Only he knows how to foil those treacherous, shameless Alliance schemes."
+"So Chieftain Zuluhed urgently sent us to meet with Warchief Kargath," Sabellian said. "The Chieftain believes only he knows the key to saving our clan and the dragons. Only he knows how to foil those treacherous, shameless Alliance schemes."
 
 "But our fortress cannot reinforce Dragonmaw Fortress," Gargolmar said.
 
-"Because there are other means, Watchkeeper." Sabellian said. "But the Chieftain ordered us to speak only with Warchief Kargath."
+"But there are other means, Watchkeeper," Sabellian said. "But the Chieftain ordered us to speak only with Warchief Kargath."
 
 "We are Chieftain Zuluhed's most trusted servants." Jace stared into the taskmaster's blood-red eyes. "We used who knows how many dark magics just to slip past those gryphon riders and elven rangers. We patiently maneuvered around those flying black-scaled lizards in Terokkar Forest, all for a chance to meet Warchief Kargath. Please believe us. Any later and it'll be too late."
 
 Gargolmar nodded. "Chieftain Zuluhed's most trusted lieutenants all wear dragon's fang pendants. Let me see yours."
 
-"Look at my cloak, Watchkeeper." Jace said. "You know what this represents. That should be enough to prove I'm a confidant who returned from Grim Batol with Chieftain Zuluhed himself."
+"Look at my cloak, Watchkeeper," Jace said. "You know what this represents. That should be enough to prove I'm a confidant who returned from Grim Batol with Chieftain Zuluhed himself."
 
 "Fair enough." Gargolmar nodded, turning to Sabellian. "Yours."
 

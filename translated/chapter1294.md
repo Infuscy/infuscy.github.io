@@ -54,13 +54,13 @@ The green dragon's expression shifted slightly at the word "black dragon." She s
 
 "Right," Jace said. "Turalyon thinks I'm the best person for it."
 
-"That paladin is absolutely right." Sola said. "I'll go, Jace. If I weren't there and you went to meet them alone, I couldn't rest easy in the stronghold anyway."
+"That paladin is absolutely right," Sola said. "I'll go, Jace. If I weren't there and you went to meet them alone, I couldn't rest easy in the stronghold anyway."
 
 "Thanks a lot, Sola." Jace pressed his palms together.
 
 "So... do you have any more of that jerky?" The green dragon licked her fingers.
 
-"Uh." Jace said. "No."
+"Uh," Jace said. "No."
 
 "Then I'll just have to be a little mean to my purple-winged cousins," Sola said, feigning helplessness.
 
@@ -104,7 +104,7 @@ Grede nodded. "I figured. If we want to get the expedition back to Azeroth, kill
 
 Vereesa came running over from a distance, unable to hide her urgency. "How's Alleria?"
 
-"She's fine, little elf." Grede shouted. "That keep has two mage towers. One was badly damaged, the other can still hold up. Either way, neither got hit as bad as this tower of Khadgar's..."
+"She's fine, little elf," Grede shouted. "That keep has two mage towers. One was badly damaged, the other can still hold up. Either way, neither got hit as bad as this tower of Khadgar's..."
 
 "When I first landed, I thought Jace Sesso might have lost a leg at least. Never expected to see him still walking on his own."
 

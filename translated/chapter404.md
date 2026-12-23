@@ -68,7 +68,7 @@ He couldn't spare the time to find its heart and finish it off — he was about 
 
 Yet just when he thought he'd broken free of the felhound's pursuit and neared the surface, he saw a burning chain suddenly whip into the water. Wreathed in fel fire that still glowed even underwater, it slithered toward him like a living serpent!
 
-Jace had no choice but to clutch his staff and hold his breath underwater, casting his Shadow Shield. The moment the chain wrapped around him, a blast of energy snuffed out its flames. It trembled and flung to one side, as if robbed of its forward momentum. He swung his sword with all his might and struck it. The gleaming Azuresong sheared it clean in two. The bright-purple arcane fire at the severed cross-section still glittered with star-like sparks even underwater.
+Jace had no choice but to clutch his staff and hold his breath underwater, casting his Shadow Shield. The moment the chain wrapped around him, a blast of energy snuffed out its flames. It trembled and was flung to one side, as if robbed of its forward momentum. He swung his sword with all his might and struck it. The gleaming Azuresong sheared it clean in two. The bright-purple arcane fire at the severed cross-section still glittered with star-like sparks even underwater.
 
 Casting spell after spell while forcing his body to maneuver, on top of holding his breath to his absolute limit, made him lose focus — he forgot he was still underwater and involuntarily gulped a breath. Filthy pool water rushed into his nostrils and mouth, nearly drowning him on the spot.
 

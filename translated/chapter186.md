@@ -80,4 +80,4 @@ How to cheer himself up?
 
 Might as well take a look at those gold coins.
 
-He opened the bag. The gleaming big-foreheaded Terenas IIs shone brighter than one another. Now he was even less likely to sleep.
+He opened the bag. The gleaming big-foreheaded Terenas IIs shone, each brighter than the last. Now he was even less likely to sleep.

@@ -18,7 +18,7 @@ But because that night's battle had been so dark, Jace actually felt a little em
 
 Could courage stirred up by Shadow power really count as true courage?
 
-He returned to his window and flipped over his shoe soles — there were still scorch marks, traces of being seared by the Shadowflame from the corpses.
+He returned to his room and flipped over his shoe soles — there were still scorch marks, traces of being seared by the Shadowflame from the corpses.
 
 Those gnoll corpses… would the people disposing of them notice the Shadowflame?
 
@@ -74,7 +74,7 @@ Jace glanced down at Grede's boots. "Don't tell me you keep it in your shoes —
 
 Jace sat down beside him. Grede noticed the bandages on his hand and asked, "What, didn't behave yourself and got your palm smacked by a Stonewatch mage?"
 
-"How do you even come up with this stuff?" Jace shook his head. "The gnolls raided the fortress last night — walked right into it. Tell me that's not bad luck."
+"How do you even come up with this stuff?" Jace shook his head. "The gnolls raided the fortress the other night — walked right into it. Tell me that's not bad luck."
 
 "Did you use that sword technique I taught you?" Grede said. "I'm guessing you didn't at all. Without me there, you definitely went wild with dark magic and turned the whole place into a disaster!"
 
@@ -84,7 +84,7 @@ Grede stared into his eyes and licked his teeth. "Fair point."
 
 Jace clutched the warlock's pouch to his chest and said, "Anyway, I survived. The commander at Stonewatch thinks I defended the fortress, and he went and told the king about it!"
 
-"What?!" the dwarf roared. "The other day the king passed through Lakeshire on his way to Stonewatch — so it IS connected to the gnolls? What kind of attack was it that it got that young king rattled enough to come himself?"
+"What?!" the dwarf roared. "The other day the king passed through Lakeshire on his way to Stonewatch — so it IS connected to the gnolls? What kind of attack was it that got that young king rattled enough to come himself?"
 
 "What'd you think?" Jace said with a smug laugh. "He promised to get me into the Wizard's Sanctum when he gets back and make me a real mage."
 

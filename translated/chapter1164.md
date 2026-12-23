@@ -12,7 +12,7 @@ But right now he was staring grimly at the dim fire in the middle, clearly not i
 
 "What about Jalane?" Jace asked.
 
-"Mm, she's over at the Wizard's Sanctum." Erlan said.
+"Mm, she's over at the Wizard's Sanctum," Erlan said.
 
 "What?"
 
@@ -72,7 +72,7 @@ The female warlock was taken aback when she saw the pattern, then bellowed, "Erl
 
 After a moment, a few footsteps came from the passageway entrance. Erlan pushed the iron door open. "Why yell so loud? I haven't gone that far."
 
-"Look at this." Surena said. "Doesn't it look similar to the pattern on that scroll you got from Booty Bay the other day? The one Zardeth thought was some kind of Void passage circle."
+"Look at this," Surena said. "Doesn't it look similar to the pattern on that scroll you got from Booty Bay the other day? The one Zardeth thought was some kind of Void passage circle."
 
 Erlan took the scroll and looked it over carefully, frowning. "It does… it does look alike." He looked up at Jace and asked, "What kind of magic circle is this?"
 
@@ -92,7 +92,7 @@ Surena looked over too, her expression full of anticipation. Jace said, "I don't
 
 Jace nodded and asked, "Then at least we can ask him about this pattern."
 
-"Let's hope he knows." Surena said.
+"Let's hope he knows," Surena said.
 
 "Then let's head out now." Erlan glanced at the bolt of cloth Jace had set to the side. "This is…"
 

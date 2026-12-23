@@ -40,7 +40,7 @@ The doom lord's lifted leg came down in a violent stomp, and the entire altar sh
 
 The warlocks remaining on the edges all began hurling damaging incantations at the demon lord in the middle. The demon minions around them also obeyed their masters' orders and rushed to the middle to hack and stab at the demon lord's legs and lower back.
 
-The demon lord still couldn't move his lower body, but his upper half could barely move now. He swung a hand and shoved away a Mo'arg minion, then tried to turn his head to swat off the succubi trying to climb onto his back. But the more exaggerated his movements, the harder the binding circle yanked at his limbs.
+The demon lord still couldn't move his lower body, but by now his upper half could just about move. He swung a hand and shoved away a Mo'arg minion, then tried to turn his head to swat off the succubi trying to climb onto his back. But the more exaggerated his movements, the harder the binding circle yanked at his limbs.
 
 Ely picked up his staff and chanted a Curse of Agony at the demon. Mor'zul was channeling a Shadow Bolt. Jace's Shadow Bolt had already struck home, hitting the demon square in the shoulder — but the moment it touched the demon's skin it seemed to sink right in, having little effect. The others' spells were even more powerless.
 

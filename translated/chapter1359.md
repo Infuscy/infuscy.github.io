@@ -2,17 +2,17 @@
 
 The two fel orcs and Vorpil left the library together, emerging at the gate outside the passage. Sabellian looked at the old warlock. "After we return to the cult's palace, we'd like to see Murmur, Master Vorpil."
 
-"I must warn you — entering the Screaming Hall is extremely dangerous." Vorpil said.
+"I must warn you — entering the Screaming Hall is extremely dangerous," Vorpil said.
 
-"Your Broken and orc warlocks have been working in there for quite some time. I imagine we'll manage." Sabellian said.
+"Your Broken and orc warlocks have been working in there for quite some time. I imagine we'll manage," Sabellian said.
 
-"What you don't know, Master Naihogar, is that many talented warlocks and apprentices have died in there." Vorpil said.
+"What you don't know, Master Naihogar, is that many talented warlocks and apprentices have died in there," Vorpil said.
 
-"We'll study the Codex of Blood carefully." Sabellian said. "To make sure we understand everything we need to be aware of when facing Murmur. The rest is none of your concern."
+"We'll study the Codex of Blood carefully," Sabellian said. "To make sure we understand everything we need to be aware of when facing Murmur. The rest is none of your concern."
 
-"Yes, Master Naihogar." Vorpil said. "Once the remaining draenei priests in Auchindoun are completely purged, we'll return to the Arcane Sanctum. Then I will take you into the Screaming Hall."
+"Yes, Master Naihogar," Vorpil said. "Once the remaining draenei priests in Auchindoun are completely purged, we'll return to the Arcane Sanctum. Then I will take you into the Screaming Hall."
 
-"Excellent." Jace said. "I've been looking forward to this since we left Karabor — to see what kind of otherworldly monster even the traitor Gul'dan didn't know how to handle."
+"Excellent," Jace said. "I've been looking forward to this since we left Karabor — to see what kind of otherworldly monster even the traitor Gul'dan didn't know how to handle."
 
 Vorpil's face twitched. He was likely one of Gul'dan's students. He hadn't been there for Gul'dan's betrayal of the Horde and the Shadow Council in Azeroth, and probably still felt some gratitude toward Gul'dan. So hearing Jace describe Gul'dan that way sat poorly with him.
 
@@ -34,11 +34,11 @@ Ulthalesh kept urging Jace deeper into the Auchenai crypts. Jace was honestly cu
 
 "Where are you going, Naigag?" Sabellian asked.
 
-"I'm going to take a look inside." Jace said.
+"I'm going to take a look inside," Jace said.
 
-"Go ahead then. I want to see what good stuff the cult's found." Sabellian said. "Master Vorpil, take me to wherever your cult is collecting spoils."
+"Go ahead then. I want to see what good stuff the cult's found," Sabellian said. "Master Vorpil, take me to wherever your cult is collecting spoils."
 
-"Yes, Master Naihogar." Vorpil said respectfully.
+"Yes, Master Naihogar," Vorpil said respectfully.
 
 Jace nodded. The black dragon was already itching to see what treasures the draenei had kept, impatiently hurrying the old warlock along.
 
@@ -100,7 +100,7 @@ Maladaar's spirit continued. "I know — it was you who stopped the other me's p
 
 The Exarch replied, "The Light sees all. And your actions and will confirm the Light's judgment."
 
-"I understand." Jace said.
+"I understand," Jace said.
 
 Under the spirit's gaze, Jace turned and shouted to every orc still in the hall. "Leave this Auchenai Exarch's soul-shade here. When the Legion's lords descend, they will decide its fate. Everyone out now! Guard the gate!"
 

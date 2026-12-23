@@ -38,7 +38,7 @@ The dizzy, hypoglycemic feeling was swept away in an instant, and even his breat
 
 "I've been practicing that black meteor incantation again these past few days, Master Sesso," Demisette said. "I still haven't gotten it completely right, but I think I'm close this time. I'd like you to take a look at the results of my attempt."
 
-"Good." Jace put the rack of ribs aside and handed them to Morophil beside him, then pointed toward the clearing that had once been a gnoll camp. "Let's go over there."
+"Good." Jace handed the rack of ribs to Morophil beside him, then pointed toward the clearing that had once been a gnoll camp. "Let's go over there."
 
 This clearing had no trees to speak of — what few there were had been chopped down by gnolls — so it wouldn't easily start a forest fire. And this place was far from the Stonewatch River that flowed into Lake Everstill, so a single Shadow Meteor wouldn't pollute the water source the Stonewatch soldiers relied on or corrupt the food supply of Lakeshire's people.
 
@@ -122,7 +122,7 @@ Demisette sat down on the ground, unable to help but laugh happily twice. She lo
 
 "I mean the one you had on your back before — it looked like it had a fairly thick head, and the handle was a bit curved."
 
-"Ah, that wasn't a staff." Jace smiled. "That was the upper torso bones of a sayaad demon, not badly damaged, quite valuable. I'd been planning to sell it in Moonbrook, who knew that even the underground merchants who dealt in demon leather goods had all fled."
+"Ah, that wasn't a staff." Jace smiled. "That was the upper torso bones of a sayaad demon, not badly damaged, quite valuable. I'd been planning to sell it in Moonbrook, but who knew that even the underground merchants who dealt in demon leather goods would all have fled?"
 
 "So that's what it was." Demisette couldn't hide the disappointment on her face.
 

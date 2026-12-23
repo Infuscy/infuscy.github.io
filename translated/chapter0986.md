@@ -6,7 +6,7 @@ This wasn't Morgan's Vigil. As Windsor had said, this was just a makeshift camp.
 
 Roughly a hundred or so men were stationed in the camp. There were no Stormwind banners, no Lordaeron flags of the Alliance. Most of the soldiers wore simple thick cloth armor and leather armor that was hard to identify, carrying light weapons and shields. Windsor probably hadn't planned to rely on this force to take down any orc fortress or the like, but Jace fully believed that even if they ran into a hard fight, Windsor and his brothers were more than ready for it.
 
-The moment they returned to camp, the Major spread the news of meeting Jace Sesso throughout the entire encampment. The hero who had slain the demon lord at the Dark Portal, the dark wizard who had witnessed the disaster at Grim Batol — his arrival at the camp drew quite a few soldiers to come see the crowd, cheering Jace's name.
+The moment they returned to camp, the Major spread the news of meeting Jace Sesso throughout the entire encampment. The hero who had slain the demon lord at the Dark Portal, the dark wizard who had witnessed the disaster at Grim Batol — his arrival at the camp drew quite a crowd of soldiers, all cheering Jace's name.
 
 By dinnertime that night, quite a few soldiers had brought their waterskins and thin porridge to "toast" Jace, asking him to tell the story of Grim Batol in detail so they could go back and brag to their wives and children.
 
@@ -22,7 +22,7 @@ By late at night, quite a few soldiers, exhausted from a full day's work followe
 
 At this hour, Windsor was inspecting his sword and dagger. His war hammer sat to the side, already polished to a shine.
 
-Hearing footsteps behind him, he turned his head and said, "Ah, Archmage Sesso. I'd really like to have a bout with that dwarf warrior you mentioned — I mean it. You should know His Majesty is an excellent fighter. I'm not bragging, but His Majesty has been my defeated opponent more times than once. What do you think — do you reckon I have a chance against Lord Grede Thunderfist?"
+Hearing footsteps behind him, he turned his head and said, "Ah, Archmage Sesso. I'd really like to have a bout with that dwarf warrior you mentioned — I mean it. You should know His Majesty is an excellent fighter. I'm not bragging, but His Majesty has been my defeated opponent more than once. What do you think — do you reckon I have a chance against Lord Grede Thunderfist?"
 
 "Hard to say." Jace smiled. "There's no way to know without a fight, Major Windsor. But if he knew there was a hero from the Orc Wars who'd fought across the land under General Turalyon interested in having a bout with him, he'd be thrilled too."
 
@@ -50,7 +50,7 @@ Jace said, "So I can't be certain either. But I truly don't have the ability to 
 
 He observed the Major's expression and continued: "I'm considering taking it to Dalaran and having the archmages of the Kirin Tor confirm its purpose. You must have heard about the black dragon chaos that happened in Dalaran a few years ago — an important treasure was lost because of it. Since that lesson, Dalaran's research on black dragons has progressed extremely fast."
 
-Jace had originally intended to mention the Wizard's Sanctum, but remembering how Windsor had sounded disappointed with the Wizard's Sanctum in his words yesterday, he was afraid Andromath's name wouldn't carry enough weight, so he switched it up on the spot and brought out the Kirin Tor instead.
+Jace had originally intended to mention the Wizard's Sanctum, but remembering how Windsor had sounded disappointed with the Wizard's Sanctum in his words earlier, he was afraid Andromath's name wouldn't carry enough weight, so he switched it up on the spot and brought out the Kirin Tor instead.
 
 Sure enough, the moment Jace mentioned the Kirin Tor, Windsor's expression changed immediately. "Do you know people in the Kirin Tor, Archmage Sesso?" he asked.
 

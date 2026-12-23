@@ -72,7 +72,7 @@ He didn't know why the Wizard's Sanctum people weren't interested. Could it be t
 
 The man said, "If you can catch the demon for me, I'm willing to pay thirty silver."
 
-Jace drummed his fingers on the table in turn and said, "I can take a look first, uh…"
+Jace drummed his fingers on the table and said, "I can take a look first, uh…"
 
 "Philod Jonas."
 
@@ -182,7 +182,7 @@ The other one had just materialized when Morophil buried a flying knife in her f
 
 Once again Jace heard those chantings, accompanied by satisfied grunts and moans.
 
-"This… this is impossible." The incubus said blankly, his hands, which had been gripping the long-handled hammer ready to attack, loosening slightly.
+"This… this is impossible," the incubus said blankly, his hands, which had been gripping the long-handled hammer ready to attack, loosening slightly.
 
 "Who summoned you? Where are the rest of the warlocks hiding?" Jace asked.
 

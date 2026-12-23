@@ -94,7 +94,7 @@ Jace gulped it down in one go and set the mug down. Amy murmured an incantation,
 
 "I don't know if I should teach you…" Amy sighed. "Ah, well. It's not like anything terrible will happen."
 
-"Remember this incantation, Jace — *Vald, Tika, Kalt.* You're using the Arcane to condense the element of water out of the air, not conjuring them out of nothing. Stabilize the connection to the ley lines, and when you're still getting the hang of it, your gestures need to be precise."
+"Remember this incantation, Jace — *Vald, Tika, Kalt.* You're using the Arcane to condense the element of water out of the air, not conjuring it out of nothing. Stabilize the connection to the ley lines, and when you're still getting the hang of it, your gestures need to be precise."
 
 She finished the milk in her own mug, then chanted and cast again to fill her mug back up as a demonstration.
 

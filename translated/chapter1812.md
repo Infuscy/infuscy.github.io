@@ -64,7 +64,7 @@ Their footsteps sounded painfully loud now, whether they were stepping softly in
 
 "If I lose, do I get to live?" Khadgar countered.
 
-"Maybe we could hold out long enough for reinforcements to arrive and force her to retreat." Jace said quietly.
+"Maybe we could hold out long enough for reinforcements to arrive and force her to retreat," Jace said quietly.
 
 "So what's your proposal?" Khadgar asked.
 
@@ -78,7 +78,7 @@ Their footsteps sounded painfully loud now, whether they were stepping softly in
 
 "I've got plenty of time," Jace said.
 
-"Alright. That's true." Khadgar said. "But if I win..."
+"Alright. That's true," Khadgar said. "But if I win..."
 
 He stopped walking, hesitated for a moment, then turned around.
 
@@ -96,7 +96,7 @@ Jace breathed in the cold, pine-scented air, clearing the murky voices and chaot
 
 "I will."
 
-"Then it's settled." Khadgar said.
+"Then it's settled," Khadgar said.
 
 "Ah, damn it all." He looked up at the mountaintop. "I'm actually starting to hope Lady Aegwynn will unreasonably try to kill us now. That wager is certainly tempting."
 
@@ -114,7 +114,7 @@ Looking at all of this, the mage's face was as stiff as a corpse's.
 
 "She's really not here. You guessed right, Jace Sesso."
 
-"Empathy, Khadgar." Jace said. "Stay calm."
+"Empathy, Khadgar," Jace said. "Stay calm."
 
 "Yes, empathy. Yes." Khadgar wiped his face vigorously and chanted a spell, then immediately sighed. "No traces at all. I'm not surprised. Why would she leave..."
 
@@ -126,7 +126,7 @@ Jace looked around the cabin. "Do you feel it?"
 
 "Is it a Nathrezim?" Khadgar followed, scanning the surrounding forest as he did.
 
-"I can't say for sure. But I know who we should ask." Jace said.
+"I can't say for sure. But I know who we should ask," Jace said.
 
 "Who?" the mage asked.
 

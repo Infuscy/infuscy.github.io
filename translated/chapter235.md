@@ -44,7 +44,7 @@ Zardeth handed Jace a copy. "Take this back and study it carefully... If you hit
 
 She stared at Jace, holding her ale. "Come have a drink?"
 
-"No." Jace said coldly.
+"No," Jace said coldly.
 
 "What the hell is your problem, walking around looking like the world wronged you every single day? How many troubles could there possibly be? Jace, sometimes I really can't figure you out... Find ways to make yourself a little happier, a little more cheerful."
 

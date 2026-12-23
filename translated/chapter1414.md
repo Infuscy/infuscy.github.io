@@ -16,37 +16,37 @@ The Dagger Society members certainly knew the name Gul'dan. They handled the man
 
 "Soul Well," Zardeth spoke the name of the spell in Demonic.
 
-"Right." Jace said. "There are other things later on. All extremely troublesome spells. Even in Auchindoun, few warlocks fully mastered them. I was so focused on the portal during my time there that I only skimmed through it. Forget about learning anything from it. So don't expect me to teach you what's in here. It'll be more efficient for us to discuss it together."
+"Right," Jace said. "There are other things later on. All extremely troublesome spells. Even in Auchindoun, few warlocks fully mastered them. I was so focused on the portal during my time there that I only skimmed through it. Forget about learning anything from it. So don't expect me to teach you what's in here. It'll be more efficient for us to discuss it together."
 
 "In any case, I don't want anyone outside the Dagger Society knowing about this manuscript. We've known each other long enough to trust one another. But you all know about the lighthouse."
 
-"I understand, Jace." Zardeth said. "Once Erlan and Surena come back from Booty Bay with the demonic casting materials, we can all gather and discuss the contents of this manuscript. Meanwhile, the two of them and I can try making a copy for easier study."
+"I understand, Jace," Zardeth said. "Once Erlan and Surena come back from Booty Bay with the demonic casting materials, we can all gather and discuss the contents of this manuscript. Meanwhile, the two of them and I can try making a copy for easier study."
 
 Jalane shook her head and took a deep breath, forcing her eyes away from the manuscript. "I don't know why, but I feel uncomfortable."
 
 "Still not used to the void storms of the Telogrus Rift?" Jace asked.
 
-"No." Zardeth said. "This manuscript itself carries an incredibly twisted shadow aura. Just looking at it for this long is hard to bear. Your control over shadow is much stronger than ours, Jace. Reading this manuscript probably doesn't bother you."
+"No," Zardeth said. "This manuscript itself carries an incredibly twisted shadow aura. Just looking at it for this long is hard to bear. Your control over shadow is much stronger than ours, Jace. Reading this manuscript probably doesn't bother you."
 
 "It bothers me too." Jace shook his head. "That's actually one reason I haven't been able to read it properly."
 
 "Was this written by Gul'dan himself?" Ursula asked.
 
-"I can't say for certain it was Gul'dan's own hand." Jace said. "But the Shadow Council's warlocks treated it like a holy relic. They paid with their lives trying to move it out of harm's way."
+"I can't say for certain it was Gul'dan's own hand," Jace said. "But the Shadow Council's warlocks treated it like a holy relic. They paid with their lives trying to move it out of harm's way."
 
 Though thinking back, Sabellian had copied it pretty fast. Three or four days and he was done. The difference between a black dragon's constitution and a human's really couldn't be overstated.
 
 "This makes it even more important to wait for Erlan and Surena to help." Zardeth closed the manuscript and handed it back to Jace. "By the way, you mentioned the production of soul shards earlier?"
 
-"Yes." Jace said. "Drain Soul, essentially. Hold on. While I was waiting for the portal to be completed in Auchindoun, I wrote two detailed scrolls recording my study of how the Auchenai priests drain souls."
+"Yes," Jace said. "Drain Soul, essentially. Hold on. While I was waiting for the portal to be completed in Auchindoun, I wrote two detailed scrolls recording my study of how the Auchenai priests drain souls."
 
 "Because draining a soul isn't just about adjusting your own emotions — you also have to capture the soul's own emotions. If you've encountered the wandering spirits in Duskwood, you probably know how erratic a soul's emotions can be. That's the hardest part of soul draining."
 
 "Is that so? I always thought humans couldn't learn soul drain — that it had to rely on demons. Is that what the Dark Iron dwarves said too?" Ursula asked.
 
-"Seems more like they just didn't want to teach it." Zardeth said coldly. "That way they could sell soul shards at a premium."
+"Seems more like they just didn't want to teach it," Zardeth said coldly. "That way they could sell soul shards at a premium."
 
-"Exactly." Ursula said. "If we could learn soul drain, we could hunt the corrupted wild beasts in Duskwood and make soul shards ourselves."
+"Exactly," Ursula said. "If we could learn soul drain, we could hunt the corrupted wild beasts in Duskwood and make soul shards ourselves."
 
 Jalane smiled too. "Hopefully Erlan and Surena will remember to bring me some quality spider silk once they learn this spell. Especially the clean kind — not covered in dust and crushed leaves. Cleaning that stuff is a nightmare."
 
@@ -68,7 +68,7 @@ Jalane smiled too. "Hopefully Erlan and Surena will remember to bring me some qu
 
 Zardeth, who had been looking at the scrolls, looked up. "You wrote these yourself, Jace?"
 
-"Yeah." Jace said. "Like I said, during the time when the black dragon's magic helped me infiltrate the Shadow Council... I had some spare time and wrote them."
+"Yeah," Jace said. "Like I said, during the time when the black dragon's magic helped me infiltrate the Shadow Council... I had some spare time and wrote them."
 
 "Just like that manuscript," Zardeth said. "I can already feel some unsettling shadow power coming off your writing."
 

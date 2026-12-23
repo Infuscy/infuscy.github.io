@@ -96,9 +96,9 @@ Jace turned toward the voice and saw Ursula Deline dodging through the bustling 
 
 "I need to see Antonidas. Where is he now?" Jace asked.
 
-"At... the academy, I heard. That place seems less damaged." Ursula said.
+"At... the academy, I heard. That place seems less damaged," Ursula said.
 
-"Thank you, Ursula." Jace said. "Thank you. Let's go check it out."
+"Thank you, Ursula," Jace said. "Thank you. Let's go check it out."
 
 "Oh, Jace." The alchemist called out to the warlock just as he was about to leave.
 
@@ -106,7 +106,7 @@ Jace turned toward the voice and saw Ursula Deline dodging through the bustling 
 
 Jace took the potion. "He doesn't need it?"
 
-"He took one bottle. He said the ritual only needs one... If it fails, I'm to give the remaining one to you." Ursula said.
+"He took one bottle. He said the ritual only needs one... If it fails, I'm to give the remaining one to you," Ursula said.
 
 ---
 

@@ -52,7 +52,7 @@ When he was a kid, Jace had always felt like this ancient city with a thousand-y
 
 "I'll come back to visit as soon as I can. I won't wait another two years," Jace said. "I'm a little more comfortable financially now. If I've got the time, I'll come back."
 
-"No need to worry about us so much. Vic and I are still young — don't treat us like a couple of old folks who can barely move." Henny said.
+"No need to worry about us so much. Vic and I are still young — don't treat us like a couple of old folks who can barely move," Henny said.
 
 "You must have something important keeping you busy in Dalaran?"
 

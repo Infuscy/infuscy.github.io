@@ -1138,16 +1138,16 @@
     "gap_pp_2026": 46.53,
     "delta_gap_pp": 0.6300000000000026,
     "per_subject_gap_rep_minus_first_2025": {
-      "romana_final": -2.02,
+      "romana_final": -1.87,
       "materna_final": -1.25,
-      "profil_final": -2.43,
-      "alegere_final": -2.23
+      "profil_final": -2.17,
+      "alegere_final": -1.87
     },
     "per_subject_gap_rep_minus_first_2026": {
-      "romana_final": -2.07,
-      "materna_final": -1.39,
-      "profil_final": -2.65,
-      "alegere_final": -2.27
+      "romana_final": -1.86,
+      "materna_final": -1.36,
+      "profil_final": -2.23,
+      "alegere_final": -1.79
     },
     "welch_t_2025": -186.47,
     "welch_t_2026": -185.19
@@ -1649,17 +1649,6 @@
           "n_2026": 517
         },
         {
-          "variant": "INFORMATICA SN PASCAL",
-          "own_subject_avg_2025": 8.05,
-          "own_subject_avg_2026": null,
-          "delta_own_avg": null,
-          "pass_rate_2025": 100.0,
-          "pass_rate_2026": null,
-          "delta_pass_rate_pp": null,
-          "n_2025": 1,
-          "n_2026": null
-        },
-        {
           "variant": "LOGICA, ARGUMENTARE SI COMUNICARE",
           "own_subject_avg_2025": 8.41,
           "own_subject_avg_2026": 8.26,
@@ -1715,8 +1704,8 @@
       },
       {
         "key": "AR",
-        "rank_2025": 26,
-        "rank_2026": 24,
+        "rank_2025": 32,
+        "rank_2026": 34,
         "avg_media_2025": 7.02,
         "avg_media_2026": 6.95,
         "delta_avg_media": -0.0699999999999994
@@ -1779,32 +1768,32 @@
       },
       {
         "key": "CL",
-        "rank_2025": 22,
-        "rank_2026": 19,
+        "rank_2025": 36,
+        "rank_2026": 39,
         "avg_media_2025": 6.8,
         "avg_media_2026": 6.67,
         "delta_avg_media": -0.1299999999999999
       },
       {
         "key": "CS",
-        "rank_2025": 21,
-        "rank_2026": 22,
+        "rank_2025": 37,
+        "rank_2026": 36,
         "avg_media_2025": 6.79,
         "avg_media_2026": 6.89,
         "delta_avg_media": 0.09999999999999964
       },
       {
         "key": "DB",
-        "rank_2025": 27,
-        "rank_2026": 26,
+        "rank_2025": 31,
+        "rank_2026": 32,
         "avg_media_2025": 7.05,
         "avg_media_2026": 7.06,
         "delta_avg_media": 0.009999999999999787
       },
       {
         "key": "GJ",
-        "rank_2025": 18,
-        "rank_2026": 27,
+        "rank_2025": 40,
+        "rank_2026": 31,
         "avg_media_2025": 6.62,
         "avg_media_2026": 7.06,
         "delta_avg_media": 0.4399999999999995
@@ -1819,15 +1808,15 @@
       },
       {
         "key": "GR",
-        "rank_2025": 19,
-        "rank_2026": 18,
+        "rank_2025": 39,
+        "rank_2026": 40,
         "avg_media_2025": 6.68,
         "avg_media_2026": 6.67,
         "delta_avg_media": -0.009999999999999787
       },
       {
         "key": "HD",
-        "rank_2025": 28,
+        "rank_2025": 30,
         "rank_2026": null,
         "avg_media_2025": 7.08,
         "avg_media_2026": null,
@@ -1835,24 +1824,24 @@
       },
       {
         "key": "HR",
-        "rank_2025": 24,
-        "rank_2026": 28,
+        "rank_2025": 34,
+        "rank_2026": 30,
         "avg_media_2025": 6.95,
         "avg_media_2026": 7.07,
         "delta_avg_media": 0.1200000000000001
       },
       {
         "key": "IF",
-        "rank_2025": 16,
-        "rank_2026": 16,
+        "rank_2025": 42,
+        "rank_2026": 42,
         "avg_media_2025": 6.43,
         "avg_media_2026": 6.46,
         "delta_avg_media": 0.03000000000000025
       },
       {
         "key": "IL",
-        "rank_2025": 25,
-        "rank_2026": 23,
+        "rank_2025": 33,
+        "rank_2026": 35,
         "avg_media_2025": 7.0,
         "avg_media_2026": 6.93,
         "delta_avg_media": -0.07000000000000028
@@ -1867,8 +1856,8 @@
       },
       {
         "key": "MH",
-        "rank_2025": 17,
-        "rank_2026": 17,
+        "rank_2025": 41,
+        "rank_2026": 41,
         "avg_media_2025": 6.44,
         "avg_media_2026": 6.59,
         "delta_avg_media": 0.14999999999999947
@@ -1883,8 +1872,8 @@
       },
       {
         "key": "OT",
-        "rank_2025": 23,
-        "rank_2026": 21,
+        "rank_2025": 35,
+        "rank_2026": 37,
         "avg_media_2025": 6.91,
         "avg_media_2026": 6.88,
         "delta_avg_media": -0.03000000000000025
@@ -1932,23 +1921,23 @@
       {
         "key": "TL",
         "rank_2025": null,
-        "rank_2026": 25,
+        "rank_2026": 33,
         "avg_media_2025": null,
         "avg_media_2026": 7.02,
         "delta_avg_media": null
       },
       {
         "key": "TM",
-        "rank_2025": 30,
-        "rank_2026": 30,
+        "rank_2025": 28,
+        "rank_2026": 28,
         "avg_media_2025": 7.11,
         "avg_media_2026": 7.13,
         "delta_avg_media": 0.019999999999999574
       },
       {
         "key": "TR",
-        "rank_2025": 20,
-        "rank_2026": 20,
+        "rank_2025": 38,
+        "rank_2026": 38,
         "avg_media_2025": 6.74,
         "avg_media_2026": 6.8,
         "delta_avg_media": 0.05999999999999961

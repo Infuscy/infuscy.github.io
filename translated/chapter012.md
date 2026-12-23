@@ -56,7 +56,7 @@ Jace glanced toward the shouting. Two dwarves — probably from Ironforge. The I
 
 Just as Jace was worrying that Grede might lose and get hurt, Grede suddenly whirled around with a sweeping strike after his thrust was dodged. The man clearly hadn't expected the sweep — he barely dodged it, nearly losing his balance.
 
-The dwarf seized the press, attacking wildly while the man's footing was in chaos. He threw everything into a flurry of strikes from impossible angles, slashing and chopping with his absurd upper-body strength. The tide turned in an instant — the man was suddenly struggling to cope in a panic, retreating nonstop until his back hit the wall!
+The dwarf seized the opening, attacking wildly while the man's footing was in chaos. He threw everything into a flurry of strikes from impossible angles, slashing and chopping with his absurd upper-body strength. The tide turned in an instant — the man was suddenly struggling to cope in a panic, retreating nonstop until his back hit the wall!
 
 This guy didn't seem accustomed to a dwarf's strength. He lacked experience fighting dwarves?
 
@@ -84,7 +84,7 @@ Gritting his teeth at the crowd's jeers, Grede hauled himself up, spread his arm
 
 The man's face went white. Grede hurled him upward, slamming him straight into the ceiling.
 
-Grede closed the two steps in a rush, pinned the man's back to the nape of his neck with his knee, wrenched his arm tight, and bellowed: "Yield?!"
+Grede closed the two steps in a rush, drove a knee into the man's back below the nape of his neck, wrenched his arm tight, and bellowed: "Yield?!"
 
 The crowd erupted into a thunderous cheer. Ale and milk splashed everywhere. Even the humans who'd been chanting Banetroll's name thought this was magnificent.
 
@@ -146,7 +146,7 @@ Galen Trollbane's reputation was indeed nothing to write home about. As an outst
 
 Plenty of people suspected he was a coward who'd hidden behind his father and cousin, unwilling to lead from the front.
 
-As the king's only son, Thoras had spoiled him somewhat — unwilling to let him join the Expedition for seasoning, even reluctant to let him near Nethergarde Keep where the orcish forces guarding the Dark Portal were.
+Galen was the king's only son, and Thoras had spoiled him somewhat — unwilling to let him join the Expedition for seasoning, even reluctant to let him near Nethergarde Keep where the orcish forces guarding the Dark Portal were.
 
 Yet this controversial heir harbored ambitions that far outstripped his own abilities and his kingdom's strength. He was obsessed with the delusion of restoring the ancient Arathi empire and reuniting the Seven Kingdoms into a human empire.
 

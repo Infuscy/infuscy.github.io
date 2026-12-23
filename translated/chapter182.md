@@ -10,7 +10,7 @@ The air was a three-way brawl between the stench of blood, the foul reek of shad
 
 "This one building isn't nearly enough," Grede said. "They've got the students out of class anyway — they should clear out the academy rooms for the patients."
 
-Jace glanced at the dwarf. "The Mage Quarter streets aren't normally open to the public. You really think they'd let the wounded from here into the academy?"
+Jace glanced at the dwarf. "The streets around the academy aren't normally open to the public. You really think they'd let the wounded from here into the academy?"
 
 "Those Kirin Tor lot," the dwarf spat, staring out into the corridor.
 
@@ -62,7 +62,7 @@ While the two of them were still hesitating, an herbalist walked over and asked 
 
 "Let me take the bandage off and have a look," the herbalist said. "The fact that you can still stand here is lucky. A good number of the people wounded by death knights last night didn't make it to daybreak."
 
-Hearing that, Jace even less knew what to say.
+Hearing that, Jace knew even less what to say.
 
 He sat down to the side and watched the herbalist unwrap his bandage. He almost felt ashamed to show off a wound that had already started healing.
 

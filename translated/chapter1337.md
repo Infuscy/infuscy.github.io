@@ -50,7 +50,7 @@ His hair and beard were pure white, the thick long beard mingling with four stur
 
 But the magnificent purple crystal staff in his hand couldn't lie. This was the Prophet Velen.
 
-Of course, Jace habitually used his demon-detection sight to take a careful look. Kil'jaeden had disguised himself as an illusion to deceive people more than once.
+Of course, Jace habitually used his demon-detection sight to take a careful look. Kil'jaeden had disguised himself with illusions to deceive people more than once.
 
 But the light emanating from Velen made him blink slightly, reminding him of those glaring symbols in the Cathedral. At the same time, Velen seemed to sense something, looked up, and met his eyes.
 
@@ -64,7 +64,7 @@ Jace relaxed slightly. For a moment he'd thought Velen had foreseen even his nam
 
 "I'm Jace Sesso," Jace said. "An honor to meet you, Prophet."
 
-"Velen." The draenei leader said. "Likewise, Jace Sesso."
+"Velen," the draenei leader said. "Likewise, Jace Sesso."
 
 "We were discussing the situation with the Scepter of Sargeras, Jace," Turalyon said. "The draenei also know the scepter is on Draenor. And they've confirmed it's not in Terokkar or Blade's Edge..."
 
@@ -96,7 +96,7 @@ And not just him — even the raging storms that swept across all of Shadowmoon 
 
 "My apologies," Velen began in very gentle Eredun. "I had hoped to form an alliance with the Expedition long ago. But it took me a very long time to finally arrive here. The reason isn't just difficulty of travel, or the orc and demon hunts."
 
-"You've arrived in good time, Prophet. I was worried you might have run into trouble." Jace replied in the same Eredun.
+"You've arrived in good time, Prophet. I was worried you might have run into trouble," Jace replied in the same Eredun.
 
 He knew his Eredun had a distinctly demonic flavor, but since Velen had initiated the conversation in this language, he wouldn't worry about such details.
 
@@ -110,11 +110,11 @@ He knew his Eredun had a distinctly demonic flavor, but since Velen had initiate
 
 "You found a way out of here?" Jace looked up.
 
-"I'm sorry to say, I am powerless against his magic, Jace Sesso. You are the one who found the way." Velen said.
+"I'm sorry to say, I am powerless against his magic, Jace Sesso. You are the one who found the way," Velen said.
 
 "I?" Jace hesitated. "Forgive me, Prophet, but I'm not sure I understand. How do you... well, if you're referring to the Scepter of Sargeras. Once we take it, we can break Kil'jaeden's magic and bring everyone out of Draenor. Just as you and your people originally hoped. Archmage Khadgar thinks so too. You should know him. We've already discussed this."
 
-"But you don't agree with that plan." Velen said. "You know what taking up the Scepter of Sargeras means."
+"But you don't agree with that plan," Velen said. "You know what taking up the Scepter of Sargeras means."
 
 Jace looked at him in surprise. "Did General Turalyon tell you that too?"
 
@@ -148,4 +148,4 @@ Jace was completely stunned. This draenei had ridden here on an elekk, led by th
 
 From near the Zangar Sea, north of Shattrath City, the journey would take at least ten days. If he'd started from Blade's Edge, probably close to a month. But wasn't he describing what happened just this morning?
 
-"A dear friend once told me that perhaps we too could try to listen for voices from that world, like the wise ones of the tribal clans. Especially in the darkest of times." Velen said. "Go to the Tomb of Lights, Jace Sesso. Ask those spirits yourself. Seek your answer."
+"A dear friend once told me that perhaps we too could try to listen for voices from that world, like the wise ones of the tribal clans. Especially in the darkest of times," Velen said. "Go to the Tomb of Lights, Jace Sesso. Ask those spirits yourself. Seek your answer."

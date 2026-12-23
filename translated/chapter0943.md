@@ -136,7 +136,7 @@ He went on. "Gilneas has Prince Isiden. Kul Tiras's warships still sit off the c
 
 "Without Lordaeron's backing, can Daval Prestor still contest the succession against the two Perenolde princes?" Jace asked.
 
-"In any case, the Perenolde family name has been stained again and again by King Aiden," Varian said. "Whatever kind of man Aiden Perenolde is, at least both King Thoras and King Terenas have publicly questioned his competence. And Aliden… he's too young.
+"In any case, the Perenolde family name has been stained again and again by King Aiden," Varian said. "Whatever kind of man Isiden Perenolde is, at least both King Thoras and King Terenas have publicly questioned his competence. And Aliden… he's too young.
 
 "If Daval truly survived — a man who was replaced by a dark sorcerer as fearsome as Deathwing, who endured untold blood and fire and lived to rise again — just think about it… Even if he died, the story of his daughter traveling across the Seven Kingdoms to fight tirelessly against the black dragons for her father's sake would be told everywhere. That's a far nobler honor than betraying the Alliance in the face of the orcish threat, stealing Medivh's relics to aid the black dragons and the Horde."
 

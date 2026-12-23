@@ -36,7 +36,7 @@ Once these elites realized Vorpil had been consumed by lust for power, and with 
 
 "Master Naigag." Vorpil leaned in as the sound from the Screaming Hall's depths momentarily subsided. "Can you feel Murmur's incredibly powerful soul energy?"
 
-"Very clearly." Jace said as he walked.
+"Very clearly," Jace said as he walked.
 
 "So what I said before wasn't empty talk." Vorpil nodded. "Once that lord arrives and sees Murmur, he'll know how much effort and persistence I've put into ruling Draenor for the Burning Legion... Then I must ask you and Master Naihogar to testify before him, before Lord Magtheridon, and especially before Lord Kil'jaeden."
 

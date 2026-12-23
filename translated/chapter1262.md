@@ -84,7 +84,7 @@ Jace shook his head, and sound and sight returned to normal, going from blurry a
 
 Jorin was still standing in front of him. The Bleeding Hollow orcs' cheering had turned into another low "chorus." He turned back. Vereesa was looking at him anxiously, calling his name.
 
-"If there's something wrong with that bowl of blood, Jorin Deadeye," Vereesa said, staring at the orc in a low voice, "I will kill every single orc here."
+"If there's something wrong with that bowl of blood, Jorin Deadeye," Vereesa said in a low voice, staring at the orc, "I will kill every single orc here."
 
 "I swear it on my eyes, Farstrider." Jorin pointed to a small jar placed in the deep center of the blood cavern and said, "That bowl of blood won't harm Jace Sesso in any way."
 

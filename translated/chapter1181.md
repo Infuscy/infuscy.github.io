@@ -12,7 +12,7 @@ Back at the Slaughtered Lamb, everyone was leaning against the corridor outside 
 
 After sending Surena, who had been more seriously injured in the battle, to rest in a room in the tavern's back kitchen, and seeing the sun that was almost overhead outside the door, Jace had no mood for sleep either.
 
-This unexpected conflict had brought a considerable degree of shadow corruption to many parts of the basement. Even in the tavern — the room where the corridor entrance to the basement was located — had been affected. But the cleanup process went surprisingly smoothly, as if someone were helping them with the purification.
+This unexpected conflict had brought a considerable degree of shadow corruption to many parts of the basement. Even the tavern — the room where the corridor entrance to the basement was located — had been affected. But the cleanup process went surprisingly smoothly, as if someone were helping them with the purification.
 
 At first Zardeth found it somewhat strange, but he quickly realized that the one "purifying" for them was no one else — it was this Voidlord.
 
@@ -48,7 +48,7 @@ Jalane Ayrole, who had also been awake all night long, on the other hand, seemed
 
 "Countless different Void rifts fill the Twisting Nether, and countless of them have no names," Gaothoros answered. "Telogrus... hmm, haven't been there, haven't heard of it, don't know its master, don't know when it was born or destroyed — just like the thousands of rifts I don't know, Void..."
 
-"Ask him, Jace — if we find the exact location of a Void rift," Zardeth said, walking over in Eredun. "As a Void being possessing this kind of power, can he take all of us to that rift?"
+"Ask him, Jace — if we find the exact location of a Void rift," Zardeth said in Eredun as he walked over. "As a Void being possessing this kind of power, can he take all of us to that rift?"
 
 "Answer his question," Jace ordered.
 

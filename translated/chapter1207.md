@@ -106,7 +106,7 @@ Magtoor coughed, lowering his head. "Despite the careful cover, Jace Sesso, I ca
 
 Noboru raised his spear. "Demons are all liars, just like you."
 
-"Stand down," Magtoor said, laboriously leaning over to grab Noboru's arm. "Haven't there been enough killing and death, Noboru?"
+"Stand down," Magtoor said, laboriously leaning over to grab Noboru's arm. "Hasn't there been enough killing and death, Noboru?"
 
 "You're going to listen to this warlock?" Noboru asked in surprise.
 

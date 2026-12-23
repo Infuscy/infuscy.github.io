@@ -60,7 +60,7 @@ Jace glanced at his pocket watch. "How about one day from now? Around this time 
 
 "That means I'll have to participate in fighting against the Burning Legion, Jace Sesso? Don't use the contract to force me..." the demon said reluctantly.
 
-"What difference does it make? Do you think when the portal's energy breaks through, Kil'jaeden won't know it was you? Unless you're a nobody in the Burning Legion that no one remembers." Jace said coldly. "You've already betrayed Kil'jaeden. If you don't pledge yourself to me, to the Alliance... how are you going to survive in this dark void? I don't want to have to order you to do everything. I'd rather you understand the stakes yourself."
+"What difference does it make? Do you think when the portal's energy breaks through, Kil'jaeden won't know it was you? Unless you're a nobody in the Burning Legion that no one remembers," Jace said coldly. "You've already betrayed Kil'jaeden. If you don't pledge yourself to me, to the Alliance... how are you going to survive in this dark void? I don't want to have to order you to do everything. I'd rather you understand the stakes yourself."
 
 "Of course I'm no nobody." Though Kallrez forced himself to say this calmly, the fury inside him was hard to contain. Even the soul shard on Jace's circle flickered briefly, and Morophil allowed herself a slight smile.
 

@@ -54,7 +54,7 @@ He walked through the sparsely occupied common room, up the back stairs to the s
 
 "Then you should've checked the Violet Hold first, dwarf," Khadgar said.
 
-"Wouldn't have been any point," Grede coughed twice.
+"Wouldn't have been any point." Grede coughed twice.
 
 "Is the Kaldorei demon hunter's artifact finished? Let's see it," Needleflame said.
 

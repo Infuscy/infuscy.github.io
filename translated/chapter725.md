@@ -62,7 +62,7 @@ The doom lord let out a cold laugh from between his pressed-together teeth. The 
 
 Hearing Mor'zul's voice, Albert Fizzlebang reacted extremely quickly. He moved his lips, pointed his finger, and instantly turned Fezias into a black-furred sheep. He was actually a mage who had mastered a certain amount of arcane magic!
 
-But this sheep, once dropped, didn't stand still or wander in circles. Its whole body was trembling, its teeth chattering. As the doom lord's laughter grew more manic, the sheep suddenly charged straight toward the binding circle!
+But this sheep, once transformed, didn't stand still or wander in circles. Its whole body was trembling, its teeth chattering. As the doom lord's laughter grew more manic, the sheep suddenly charged straight toward the binding circle!
 
 The fel fire erupting from the sheep's eyes ignited its entire body in the blink of an eye. A sudden green flash startled the warlocks all around.
 

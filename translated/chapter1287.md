@@ -2,7 +2,7 @@
 
 Though Jace had gotten past Turalyon by cooking up the excuse of preparing a demon ritual circle, it was time to actually start making preparations.
 
-When communicating with Kallrez back in Auchindoun, the portal linking to the Tower of Ilgalar hadn't disappeared yet — meaning the distance barrier to the ritual circle had likely been weakened somewhat by the portal's existence. Much like how Sazeno had been able to use the elemental plane rift held open by Krasus to channel Kallrez into Onyxia's flame traversal passage.
+When he'd communicated with Kallrez back in Auchindoun, the portal linking to the Tower of Ilgalar hadn't disappeared yet — meaning the distance barrier to the ritual circle had likely been weakened somewhat by the portal's existence. Much like how Sazeno had been able to use the elemental plane rift held open by Krasus to channel Kallrez into Onyxia's flame traversal passage.
 
 In other words, here in Wildhammer Stronghold, the communication circle linking to Kallrez might require more soul shards as well as stronger demon blood.
 
@@ -76,7 +76,7 @@ As he'd expected, activating the circle this time consumed far more than the las
 
 Jace had never imagined that one day he'd feel a sense of relief upon hearing Kallrez's voice. But regardless, this was a voice from Azeroth — even if it was tinged with a trace of contempt and discontent.
 
-"Open the portal wide, Kallrez. Someone's going back. Thank you very much." Jace said in Demonic, eyes closed.
+"Open the portal wide, Kallrez. Someone's going back. Thank you very much," Jace said in Demonic, eyes closed.
 
 With every word he spoke, he distinctly felt the drain on his mana. Guiding this ritual was tremendously demanding — he couldn't afford to let his focus slip for even a moment. No wonder that in Dire Maul, Dasmora had to rely on a Highborne energy tower to sustain this demon communication ritual. God only knew which corner of the Twisting Nether Kallrez had been communicating with her from back then.
 

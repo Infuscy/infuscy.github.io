@@ -18,7 +18,7 @@ Vereesa stared inside for a moment, then waved the others forward. The group cro
 
 The rest of them all wore hesitant expressions, including Morophil.
 
-Because whether dwarf, demon, or elf, they all had far better night vision than he did, let alone a living green dragon who moved between the forests of dreams and reality.
+Because whether dwarf, demon, or elf, they all had far better night vision than he did, to say nothing of a living green dragon who moved between the forests of dreams and reality.
 
 At that moment, Vereesa conjured an orb of light in her palm and hurled it straight ahead. The orb drifted slowly forward, illuminating the black plants hanging from the ceiling — things that looked like seaweed and vines all at once — then a broad pool of water, then a wide doorway, before dissolving into a cloud of arcane mist against a wall covered in savage troll-face reliefs.
 

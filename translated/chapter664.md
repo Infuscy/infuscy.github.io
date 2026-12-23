@@ -16,7 +16,7 @@ Had it not been for the Dragonqueen's capture, which had imprisoned him in Grim 
 
 Following that dragonkin's footsteps to Tyranastrasz's head, up close Jace felt it was almost bigger than the house he'd bought not long ago — so stunning it stole the breath from his lungs.
 
-Circling around the great skull to the other side, a high elven woman in red was squatting before Tyranastrasz's now-closed eyes. Beneath her had spread a patch of land covered in bright green grass, golden and red flowers. Mixed with Tyranastrasz's dragon's blood, it nourished a vast stretch of the surrounding area back to what it had been before the shadow and lava tainted it — even more vibrant with life…
+Circling around the great skull to the other side, Jace found a high elven woman in red squatting before Tyranastrasz's now-closed eyes. Beneath her had spread a patch of land covered in bright green grass, golden and red flowers. Mixed with Tyranastrasz's dragon's blood, it nourished a vast stretch of the surrounding area back to what it had been before the shadow and lava tainted it — even more vibrant with life…
 
 Jace's group stopped at the edge of this green patch as they approached. He extended his shoeless, badly burned foot toward the green ground, a little hesitant to set it down directly.
 

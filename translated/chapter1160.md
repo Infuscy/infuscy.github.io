@@ -42,7 +42,7 @@ Jace took a small pouch of silver coins from his pocket and counted them, confir
 
 "Yeah, we only got back to Stormwind yesterday. They've already moved into the new house," Jace said with some pride.
 
-"I'm really happy for you, Jace." Sola said earnestly. "This has been your wish all along, hasn't it?"
+"I'm really happy for you, Jace," Sola said earnestly. "This has been your wish all along, hasn't it?"
 
 "Yeah, it really hasn't been easy." Jace let out a long breath. "Even now I still feel like all of this is too beautiful to be real."
 
@@ -82,7 +82,7 @@ But to him, another matter right now was more important than all these things th
 
 "I knew this was what you cared about most, Jace." Sola smiled, then said: "Father told me that if you want to use black dragon sinew as the bowstring, then the other parts of the bow must also be of matching quality… such as the branches of an Ancient of War."
 
-Jace knew that in the game, this ancient bow's body was made from the wood of an ancient tree — Lok'delar, Stave of the Ancient Keepers.
+Jace knew that in the game, this ancient bow's body was made from the wood of an ancient tree — Rhok'delar, Longbow of the Ancient Keepers.
 
 Sola continued: "After learning about Onyxia, he gave me his own staff — a wooden staff he'd been carrying since before the War of the Ancients. Is Vereesa in Stormwind? If she's willing, I can take you back south to the Twilight Grove at any time, and from there summon the Dream Guardians to craft this longbow personally."
 
@@ -96,7 +96,7 @@ Jace couldn't help pressing his lips together, but soon realized he'd overlooked
 
 Jace stopped what he was doing and asked: "Is something bothering him?"
 
-"You really know him well, Jace." Sola said. "Nothing too serious, actually. He met Mosa, and the two of them spent some time together in Moonglade. But we still had to leave Kalimdor."
+"You really know him well, Jace," Sola said. "Nothing too serious, actually. He met Mosa, and the two of them spent some time together in Moonglade. But we still had to leave Kalimdor."
 
 Jace said, "Let him find a place to blow off some steam for a while. Those kobolds who only dare harass miners couldn't threaten him even with his eyes closed. No need to worry."
 

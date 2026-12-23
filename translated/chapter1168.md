@@ -16,7 +16,7 @@ After shouting this, he tried drawing the bow, but no dream arcane light appeare
 
 Grede said, "That's not the same thing at all. We pledge loyalty to the great white mountain, but we ask absolutely nothing in return."
 
-"All right, all right — that comparison really wasn't appropriate." Jace said, nibbling on a pastry as he spoke. "But I was comparing them from the perspective of whether it's troublesome or not."
+"All right, all right — that comparison really wasn't appropriate," Jace said, nibbling on a pastry as he spoke. "But I was comparing them from the perspective of whether it's troublesome or not."
 
 Grede snorted, reached to his waist, and drew an arrow from the quiver he'd borrowed from Vereesa, nocking it on the bow.
 
@@ -72,7 +72,7 @@ Had he not charged headfirst into that fissure of flame at the critical moment, 
 
 Jace really didn't want to tell Grede about that dragon-blood pendant. After all, this Wildhammer warrior who could charge bare-chested into a fissure of flame clearly didn't look like the type who needed a fire-resistance amulet.
 
-And right now the dwarf was staring at him with a curious, greedy look. Although Jace knew he was hoping for some new job to do and a chance to earn some money off the Bronzebeard dwarves.
+And right now the dwarf was staring at him with a curious, greedy look. Jace knew he was hoping for some new job to do and a chance to earn some money off the Bronzebeard dwarves.
 
 "Sigh, fine." He finally took out the dragon-blood pendant hanging from its mithril chain. "He came to give me this."
 
@@ -100,6 +100,6 @@ Grede narrowed his eyes and shifted to sit off to the side. Sola beside them was
 
 "In a few weeks, May," Jace said. "We'll go find the Thorium Brotherhood first, then head to Grim Batol together."
 
-"Damn." Grede muttered. "I really don't want to deal with those Dark Iron dwarves. But if those Dark Iron dwarves want to crawl back into our Wildhammer homeland again, a proper Wildhammer needs to be there watching to keep them from pulling anything. Don't you think?"
+"Damn," Grede muttered. "I really don't want to deal with those Dark Iron dwarves. But if those Dark Iron dwarves want to crawl back into our Wildhammer homeland again, a proper Wildhammer needs to be there watching to keep them from pulling anything. Don't you think?"
 
 "Makes sense," Jace said.

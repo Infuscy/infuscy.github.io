@@ -42,7 +42,7 @@ The words had barely left his mouth when the giant bear plunged down from the hi
 
 The dwarf and the giant bear grappled. Not far off, the howls of wolves rang out. Gray wolf shadows came pouring out of the forest from every direction, blocking Vereesa, who was rushing over.
 
-Mosa, in the form of a brown lion, charged into the pack to break the encirclement for Vereesa. The wolves could only dodge the attacks of the two great cats and didn't dare press forward. Rexxar glanced that way too and felt the situation reversing fast.
+Mosa, in the form of a brown lion, charged into the pack to break the encirclement for Vereesa. The wolves could only dodge the attacks of the two of them and didn't dare press forward. Rexxar glanced that way too and felt the situation reversing fast.
 
 "Your friends care about you a great deal. We'll meet again, warlock," Rexxar spat out the words, then turned and ran toward the forest. He hadn't gone more than a few steps before he stopped dead, staring fixedly into the undergrowth — and backed up again.
 
@@ -72,7 +72,7 @@ Jace used Sense Demons and noticed that Morophil had already hidden herself away
 
 He warned her softly in the Demonic tongue. "Get out of here. As far as you can."
 
-"Stop, human." The sentinel behind him warned in Common. "Don't try to use any more evil spells."
+"Stop, human," the sentinel behind him warned in Common. "Don't try to use any more evil spells."
 
 Jace nodded. "We can prove this was all a mistake from the start, ma'am."
 

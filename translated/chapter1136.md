@@ -82,11 +82,11 @@ On the desk nearby were some scrolls and papers tied together. The papers were c
 
 From these messages, it was clear they'd been in quite close contact with the Violet Eye of the Kirin Tor, and had been keeping their focus firmly on Karazhan.
 
-Although it wasn't spelled out explicitly in these letters, between the lines one could tell that Dar'Khan had found some channel in Karazhan to cooperate with Medivh's Dark Riders in searching for Ulthalesh. By offering what they knew — primarily what they'd obtained from the Reliquary — in exchange for access to Karazhan's depths and Medivh's knowledge.
+Although it wasn't spelled out explicitly in these letters, between the lines one could tell that Dar'Khan had found some channel in Karazhan to cooperate with Medivh's Dark Riders in searching for Ulthalesh, by offering what they knew — primarily what they'd obtained from the Reliquary — in exchange for access to Karazhan's depths and Medivh's knowledge.
 
-Of course, that was only the agreement on the surface. Dar'Khan's ultimate goal had always been to stab these Dark Riders in the back — otherwise he wouldn't have left that powerful anti-evil ward on the ice bridge outside Frostwhisper Gorge, waiting for the Dark Riders to walk right into it.
+Of course, that was only the agreement on the surface. Dar'Khan's ultimate goal had always been to stab these Dark Riders in the back — otherwise he wouldn't have left that powerful anti-evil ward on the ice bridge outside Darkwhisper Gorge, waiting for the Dark Riders to walk right into it.
 
-In the end, though, not only did the Dark Riders fail to find Ulthalesh — they didn't even make it out of Frostwhisper Gorge alive. Dar'Khan had never anticipated that Jace's group would find it faster than they did. He'd probably been confident that Jace couldn't possibly translate that report of Dasmora's written in Ered'ruin.
+In the end, though, not only did the Dark Riders fail to find Ulthalesh — they didn't even make it out of Darkwhisper Gorge alive. Dar'Khan had never anticipated that Jace's group would find it faster than they did. He'd probably been confident that Jace couldn't possibly translate that report of Dasmora's written in Ered'ruin.
 
 Indeed, if not for summoning Kallrez at the Altar of Storms in the Burning Steppes, Dar'Khan very well might have beaten the Dark Riders to Ulthalesh.
 

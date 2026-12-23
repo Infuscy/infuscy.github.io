@@ -4,7 +4,7 @@ Two days later, Jace arrived at the basement at the time he'd arranged with Zard
 
 He'd been at the elves' residence that morning, so he came a bit early. There were no humans in the basement yet — only Jace's two minions and Ursula's dog.
 
-On one hand, he'd deliver the reply to Vereesa, and on the other, he'd inform the envoy Lam Flameheart that he intended to take the Kalimdor mission.
+On one hand, he'd delivered the reply to Vereesa, and on the other, he'd informed the envoy Lam Flameheart that he intended to take the Kalimdor mission.
 
 In the letter he'd made it clear that the companions he'd be traveling with might be hard to accept. Of course, he couldn't mention the word "succubus" in a letter that other elves might see — he shouldn't even openly mention "demon" — but since Vereesa had already hinted at warlock minions before, she should understand exactly what he meant.
 
@@ -68,7 +68,7 @@ Zardeth glanced nervously at the fire pit nearby, even a little worried the Esse
 
 Sazeno raised his hands high and began chanting an extremely long, hard-to-remember incantation. Jace noticed that the vials holding the two essences had started to tremble.
 
-He guided the fire and undeath essences into the demon skin to reactivate them, while simultaneously channeling them into the runes on the robe. The identical runes on both sides began to glow at the same time, linked by elemental power...
+The imp guided the fire and undeath essences into the demon skin to reactivate them, while simultaneously channeling them into the runes on the robe. The identical runes on both sides began to glow at the same time, linked by elemental power...
 
 Sazeno kept his eyes locked on the elemental energy on the robe's side. The other warlocks watched tensely too. Jace didn't know about the others, but he was a little worried the power of the Essence of Fire might burn the robe.
 

@@ -48,7 +48,7 @@ Jace said, "That black dragon… it hit me with some kind of dark magic. The Dal
 
 "Dalaran — can they verify this?" Malin asked.
 
-"Yes. Master Dushan knows too." Jace said.
+"Yes. Master Dushan knows too," Jace said.
 
 Malin nodded, clutching his chest. "Alright, Jace Sesso. I'll write to the Kirin Tor's Magical Defense Division and ask about this. I'll ask Caro as well. If they can both vouch for you… then I'll explain the situation clearly to High Sorcerer Andromath and inform him of your special circumstances, to prevent any further misunderstandings. But in the meantime, you attend your classes and behave yourself — and outside of class, don't cast a single spell anywhere in the Wizard's Sanctum."
 

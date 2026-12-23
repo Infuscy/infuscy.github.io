@@ -54,7 +54,7 @@ Jace poked his head out from a distance and roughly counted the gnolls. He whisp
 
 "So you want to set up an ambush here," the dwarf crawled over to Jace and asked. "Then why don't we follow the fleeing gnoll straight to Hogger's home base?"
 
-Jace whispered, "The sheriff told me the Riverpaw tribe has about forty or fifty on this side of the river. If there are ten here, then Hogger's 'main base' could have over twenty gnolls. Do you really want to storm a small stronghold with twenty defenders?"
+Jace whispered, "The sheriff told me the Riverpaw tribe has about thirty or forty on this side of the river. If there are ten here, then Hogger's 'main base' could have over twenty gnolls. Do you really want to storm a small stronghold with twenty defenders?"
 
 Grede stroked his beard and muttered, "That would be quite difficult."
 

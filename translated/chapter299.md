@@ -38,7 +38,7 @@ Vereesa shook her head.
 
 "Fire elements are practically everywhere here. Igniting them with the Arcane is effortless," Vereesa said.
 
-"Alright, alright, stop." Jace muttered, exasperated. "Effortless..."
+"Alright, alright, stop," Jace muttered, exasperated. "Effortless..."
 
 The half-dead old trees in the Burning Steppes burned surprisingly well — the stones got searing hot without needing to add more wood.
 

@@ -98,7 +98,7 @@ Jace said, "But there's no scent of another succubus here. If that succubus had 
 
 Jace looked at Sola and said, "Is there anything else you know that we don't?"
 
-"I don't know… but satyrs shouldn't have returned to the vicinity of Mount Hyjal." Sola said gloomily. "We guard this place together with the Kaldorei…"
+"I don't know… but satyrs shouldn't have returned to the vicinity of Mount Hyjal," Sola said gloomily. "We guard this place together with the Kaldorei…"
 
 "But clearly all of Kalimdor is riddled with holes, Miss Sola." Jace took the blue dragon sword Grede handed back to him and sheathed it. "Satyrs have been working to gather treasures from all across Kalimdor, and they're also trying to make contact with the Burning Legion. Even the goblins of Gadgetzan probably know this. Denying it doesn't make it go away. Look at this felguard — think about how powerful the satyr who could summon him here must be. The demon who fled is most likely the chief culprit corrupting these owlbeasts. Even the most sacred beasts around Mount Hyjal, the ones most devoted to nature and your beloved Elune, have gone mad. Draw the connection yourself — you should realize how serious things have become."
 

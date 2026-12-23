@@ -46,7 +46,7 @@ The lava surge below seemed to be weakening a bit too. Vereesa let out a long br
 
 Jace shook his head. "I don't know. I didn't see that hammer where I found Grede."
 
-"How is that possible? That guy treats that hammer like his own life," Needleflame said. "If he couldn't hide the Sulfuron Hammer himself and bring it before Executus, he'd never have let me touch it! He'd sooner lose his own life than lose that thing."
+"How is that possible? That guy treats that hammer like his own life," Needleflame said. "If he could have hidden the Sulfuron Hammer himself and brought it before Executus, he'd never have let me touch it! He'd sooner lose his own life than lose that thing."
 
 "You said a flamewaker assassin was trying to avenge Ragnaros, and caught Grede while he was wounded," Vereesa said as she climbed upward. "Could that flamewaker have had accomplices who stole the Sulfuron Hammer first?"
 
@@ -114,7 +114,7 @@ But then he remembered -- Ragnaros had roared his name across the whole Molten C
 
 The other Dark Iron dwarves lowered their weapons too -- until Vaelastrasz carried Grede Thunderfist forward.
 
-"That Mountain King. He's still alive?" A Anvilrage soldier recognized Grede. Murmurs spread through the hall of Dark Iron dwarves.
+"That Mountain King. He's still alive?" An Anvilrage soldier recognized Grede. Murmurs spread through the hall of Dark Iron dwarves.
 
 "Yes," Vaelastrasz said. "Now we need to find a place to focus on treating him."
 

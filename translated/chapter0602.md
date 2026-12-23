@@ -28,13 +28,13 @@ Seeing the corpse, Jace felt a wave of nausea. He drew a hard breath and leaned 
 
 Jace shook his head. "Just a bit of indigestion."
 
-Vereesa frowned and glanced at the corpse. "Why would an elf's corpse give off a smell like that."
+Vereesa frowned and glanced at the corpse. "Why would an elf's corpse give off a smell like that?"
 
 "She's not an elf, Quel'dorei," Morophil said.
 
 "Some casters can take on demonic forms. Haven't you heard of such beings?" Vereesa asked.
 
-"That's just borrowing demonic power," Morophil said. "She's a real demon. She just used an elf's appearance to live among Eldre'Thalas."
+"That's just borrowing demonic power," Morophil said. "She's a real demon. She just used an elf's appearance to live in Eldre'Thalas."
 
 "If she's a real demon, why didn't you recognize her at first?" Jace asked.
 

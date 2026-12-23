@@ -86,7 +86,9 @@ Morophil reached her hand into the hole, scooped out a lump of something — unc
 
 "Why would an owlbeast kill an owlbeast?" Grede asked.
 
-"Perhaps because it was too far gone with demonic corruption — beyond saving," Vereesa said. "Possible," Sola nodded.
+"Perhaps because it was too far gone with demonic corruption — beyond saving," Vereesa said.
+
+"Possible," Sola nodded.
 
 "Or maybe not severe enough. Not enough to fit in," Jace said.
 

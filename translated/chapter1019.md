@@ -2,11 +2,11 @@
 
 Coming onto the beach, Jace caught sight of Pokodiaz's sailboat from a distance. Sola looked around the sandy ground and said, "There shouldn't be any other defense robots around here, should there?"
 
-"This goblin is very rich." Jace said. "He shouldn't buy something that unreliable."
+"This goblin is very rich," Jace said. "He shouldn't buy something that unreliable."
 
 Jace gave Sola a brief introduction to this Pokodiaz fellow. Just then, a goblin walked over from not far away. He looked Jace over and said, "You look a little familiar."
 
-"Jack Slovakia." Jace said. "I'm a friend of your boss. I've come to visit him on business."
+"Jack Slovakia," Jace said. "I'm a friend of your boss. I've come to visit him on business."
 
 "Ah… Mr. Slovakia, yes, indeed. Mr. Pokodiaz mentions you often." The goblin nodded. "Please, follow me."
 
@@ -16,7 +16,7 @@ Following the goblin aboard the ship, it wasn't long before Pokodiaz came runnin
 
 "I've gotten my hands on a rather suspicious orcish journal. The contents aren't in Orcish — there's some Demonic, but the warlocks I've found can't read all of it. So I thought of you. It's just that I never had a good way to reach you, and then you came looking for me yourself. So this is perfect — could you come take a look for me?"
 
-"Of course, Mr. Pokodiaz." Jace said with a nod.
+"Of course, Mr. Pokodiaz," Jace said with a nod.
 
 "Wonderful." The collector glanced at Sola beside him. "Uh, and this lady is…"
 
@@ -26,7 +26,7 @@ Following the goblin aboard the ship, it wasn't long before Pokodiaz came runnin
 
 "Stormwind?" Pokodiaz asked. "That black dragon?"
 
-"Yes." Jace said.
+"Yes," Jace said.
 
 At the mention of the black dragon, a wave of discomfort clearly rippled through Pokodiaz's emotions.
 
@@ -34,9 +34,9 @@ But he didn't show anything on the surface. He led the two of them below deck, w
 
 "It does indeed." Jace admitted.
 
-"I'm truly sorry, you two." Pokodiaz said. "There are indeed many things related to demons on this ship, but black dragons… there isn't much. Probably can't help. You're not going to refuse to look at that journal for me because of this, are you?"
+"I'm truly sorry, you two," Pokodiaz said. "There are indeed many things related to demons on this ship, but black dragons… there isn't much. Probably can't help. You're not going to refuse to look at that journal for me because of this, are you?"
 
-"I wouldn't do that." Jace said.
+"I wouldn't do that," Jace said.
 
 "Ha, now that you say that, I actually feel a little guilty." The goblin gave a dry laugh and kept walking.
 
@@ -64,7 +64,7 @@ Watching the goblin put the journal back in its box, Jace could only ask in a ca
 
 Sola glanced at Jace. Pokodiaz noticed her gaze and said immediately, "I'm no outsider, am I? Tell me, Mr. Sesso — actually, I still find it more natural to call you Slovakia. Don't hide things from me! We're old friends!"
 
-"It's fine, Sola." Jace said. "Mr. Pokodiaz and I hide nothing from each other. Tell him what you know as a dragon researcher of the Wizard's Sanctum…"
+"It's fine, Sola," Jace said. "Mr. Pokodiaz and I hide nothing from each other. Tell him what you know as a dragon researcher of the Wizard's Sanctum…"
 
 Sola caught on to what Jace meant at once. She nodded and said, "I know many dragons."
 

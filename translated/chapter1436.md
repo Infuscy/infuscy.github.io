@@ -22,7 +22,7 @@ From Aegwynn single-handedly defeating the Dark Titan, to finding a way to seal 
 
 Not that it was surprising. "Aegwynn and the Dragon Hunt" had always been a story many people had read. It was just that before the Dark Portal opened, most people treated it as myth and legend.
 
-As for the Lordaeron prince, Jace mostly heard things like the "Golden Prince" living up to his reputation, Lordaeron's rising star finally taking up the Silver Hand... and some people worrying that King Arthas Menethil's Lordaeron might use the Alliance of Lordaeron as a pretext to effectively rebuild the Empire of Arathor. Either way, nobody was discussing what had actually gone wrong in the cathedral.
+As for the Lordaeron prince, Jace mostly heard things like the "Golden Prince" living up to his reputation, Lordaeron's rising star finally taking up the Silver Hand... and some people worrying that a future King Arthas Menethil's Lordaeron might use the Alliance of Lordaeron as a pretext to effectively rebuild the Empire of Arathor. Either way, nobody was discussing what had actually gone wrong in the cathedral.
 
 Better if no one brings it up again, Jace thought. Hopefully Arthas realizes nobody actually cares what the Holy Light thinks of him. Just be the Golden Prince, marry your island princess.
 
@@ -36,7 +36,7 @@ Jace took a deep breath and sat up straight. "The future of the Alliance. The fu
 
 "How responsible of you." Amy smiled and folded her arms. "Speaking of which, I have no idea what my father did to deserve such kindness from you — you actually handed him... that black dragon?"
 
-"In my homeland, there's an old saying." Jace said. "One good turn deserves another, ten times over. He taught me so many spells. Getting him a few dragons for research didn't seem like a big deal."
+"In my homeland, there's an old saying," Jace said. "One good turn deserves another, ten times over. He taught me so many spells. Getting him a few dragons for research didn't seem like a big deal."
 
 "Why don't you just summon a water elemental with arcane magic and give him that instead?" Amy said quietly.
 
@@ -50,11 +50,11 @@ Amy couldn't help but laugh. "Anyway, Amy," Jace said, "did you know the Wildham
 
 "I don't know." Amy kept her voice low. "Probably when I have to go back with the Book of Medivh and the Eye of Dalaran, as part of the escort mission. Within two weeks or so."
 
-"When we finally head to Shadowforge City, I'll need a mage who can summon water elementals, to help me negotiate with them about dealing with the fire elementals at Blackrock Mountain." Jace said.
+"When we finally head to Shadowforge City, I'll need a mage who can summon water elementals, to help me negotiate with them about dealing with the fire elementals at Blackrock Mountain," Jace said.
 
 "Right now?" Amy asked.
 
-"The hammer hasn't even been forged yet. There's no plan, and no one knows what the situation inside is like. No point wasting mana and time on a summon now." Jace said. "Besides, I invited you here to eat, not to ask for a favor."
+"The hammer hasn't even been forged yet. There's no plan, and no one knows what the situation inside is like. No point wasting mana and time on a summon now," Jace said. "Besides, I invited you here to eat, not to ask for a favor."
 
 Amy rolled her eyes at him. "That sounds so nice."
 
@@ -86,7 +86,7 @@ The female mage smiled, and Jace smiled along.
 
 "She's a clever girl. I have no doubt that even if she turned Archmage Antonidas into an old goat one day, she'd find an excuse to get away with it." Amy took a sip of her wine. "You don't need to worry about her."
 
-"The other night at the banquet, I saw her and Prince Arthas seemed to be having some kind of disagreement." Jace picked up a piece of cheese and popped it in his mouth.
+"The other night at the banquet, I saw she and Prince Arthas seemed to be having some kind of disagreement." Jace picked up a piece of cheese and popped it in his mouth.
 
 Amy looked up at him warily for a moment. "What, you're interested in celebrity gossip now?"
 
@@ -96,7 +96,7 @@ Amy looked up at him warily for a moment. "What, you're interested in celebrity 
 
 Jace looked at the female mage, tapping his fingers on the table. Amy set down her glass and watched him for a moment. "You look serious... We're just chatting, aren't we, Jace? And why are you suddenly so concerned about Jaina?"
 
-"It has nothing to do with that Proudmoore girl." Jace said. "It has everything to do with Prince Arthas. Like you said, he's the heir to Lordaeron now, and a full member of the Silver Hand. Turalyon has some... concerns about him. So I need to help him figure out what's going on, see if there's something those paladins haven't noticed. He's Vereesa's brother-in-law. I need to be useful."
+"It has nothing to do with that Proudmoore girl," Jace said. "It has everything to do with Prince Arthas. Like you said, he's the heir to Lordaeron now, and a full member of the Silver Hand. Turalyon has some... concerns about him. So I need to help him figure out what's going on, see if there's something those paladins haven't noticed. He's Vereesa's brother-in-law. I need to be useful."
 
 "General Turalyon?" Amy thought for a moment, then nodded. "Alright. I'll try to ask around a bit for you. But don't expect too much. I don't want to accidentally stumble into some mysterious political storm involving Kul Tiras and Lordaeron."
 
@@ -104,9 +104,9 @@ Jace looked at the female mage, tapping his fingers on the table. Amy set down h
 
 "You being this serious is kind of scaring me," Amy murmured.
 
-"Don't ask too obviously. Don't say I told you to ask. And don't sell out Turalyon." Jace warned quietly.
+"Don't ask too obviously. Don't say I told you to ask. And don't sell out Turalyon," Jace warned quietly.
 
-"I know, I know." Amy said. "I don't need some little squirt like you teaching me how to ask around."
+"I know, I know," Amy said. "I don't need some little squirt like you teaching me how to ask around."
 
 "Understood, understood." Jace smiled.
 
@@ -118,4 +118,4 @@ The young mages in the Blue Recluse might not immediately connect this elven wom
 
 Amy noticed Jace's suddenly strange expression and turned to look, also noting the somewhat unusual high elf. "Who is she?"
 
-"No idea." Jace said. "But I know she's here for Vereesa."
+"No idea," Jace said. "But I know she's here for Vereesa."

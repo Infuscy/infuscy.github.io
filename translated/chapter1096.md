@@ -126,7 +126,7 @@ Jace actually had a few ideas in mind. He planned to tell Grand Magister Belo'vi
 
 "What are your thoughts?" Jace asked.
 
-"I don't want you to think I'm using your misfortune to profit for myself," Varian said. "But if you could get that Grand Magister to make some commitments regarding Alliance relations on behalf of Quel'Thalas... nothing extra. Just a commitment to stand together when facing the Horde. After all, a magister assassinated an ally's court mage advisor under the pretense of helping the Alliance. They should make corresponding compensation."
+"I don't want you to think I'm using your misfortune to profit for myself," Varian said. "But if you could get that Grand Magister to make some commitments regarding Alliance relations on behalf of Quel'Thalas... nothing extra. Just a commitment to stand together when facing the Horde. After all, a magister tried to assassinate an ally's court mage advisor under the pretense of helping the Alliance. They should make corresponding compensation."
 
 "You mean getting Quel'Thalas to promise to help us attack Blackrock Spire," Jace said.
 

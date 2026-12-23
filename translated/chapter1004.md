@@ -18,7 +18,7 @@ Grede laughed heartily. Vereesa and Sola excitedly raised their glasses and clin
 
 "Prince Korialstrasz probably wouldn't enjoy this kind of rowdiness," Sola said.
 
-"Hmph." Grede said. "He'd better not show up here. That stiff old fool would only ruin our fun. After this meal, I'll bring him something to eat. As for those two, Miss Morophil and Mr. Sazeno… uh… and…"
+"Hmph," Grede said. "He'd better not show up here. That stiff old fool would only ruin our fun. After this meal, I'll bring him something to eat. As for those two, Miss Morophil and Mr. Sazeno… uh… and…"
 
 At that, the dwarf coughed. Vereesa looked at him. "And who else?"
 
@@ -48,7 +48,7 @@ Vereesa and Sola also looked over with curiosity.
 
 "But you and Grede escaped too," Vereesa said.
 
-"That was because of the Dragonqueen's necklace, Vere. I forgot to tell you." Grede said. "Jace, sometimes I really admire your dirty tricks — in that situation, you still came up with the idea of getting an earth elemental to help us leave…"
+"That was because of the Dragonqueen's necklace, Vere. I forgot to tell you," Grede said. "Jace, sometimes I really admire your dirty tricks — in that situation, you still came up with the idea of getting an earth elemental to help us leave…"
 
 "Because there was no other choice. We could only try our luck. And using the Black Dragon Aspect's treasure to break the Black Dragon Princess's magic — I think that's perfectly in line with common sense." Jace leaned back in his chair and let out a breath. "Besides, we finally found the stone tablets, finally lured Katrana Prestor into that little cottage only to come up empty-handed, and it rained the entire day — I figured after a whole day of bad luck, our luck had to turn sometime."
 
@@ -74,7 +74,7 @@ The group burst into laughter again. Then Jace said, "But I think that whether o
 
 "Now that I can believe," Grede nodded. "Those Dark Iron dwarves have no principles or bottom line whatsoever. If they can cozy up to evil elementals, they can certainly flirt with cunning humans…"
 
-Vereesa stole a glance at Jace's direction. Jace could only put on a helpless expression. Grede even wore a face that said "Am I wrong?"
+Vereesa stole a glance in Jace's direction. Jace could only put on a helpless expression. Grede even wore a face that said "Am I wrong?"
 
 Sola said, "But even if the black dragons and orcs entrenched in Blackrock Spire are truly routed, the Dark Iron dwarves would immediately become a new problem."
 

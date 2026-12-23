@@ -8,7 +8,7 @@ Nov 23, 2026 · @Florin
 
 If you suspect that most spellbooks on the shelf are younger than they claim, you are right. Most descend from Wicca, a religion assembled in England in the 1940s–50s, not from anything the Celts did. The magic in this book was taken down from village charmers between about 1850 and 1950, and parts of it can be traced back a thousand years or more.
 
-**The modern shelf.** Gerald Gardner launched Wicca publicly with *Witchcraft Today* (1954). He blended ceremonial magic (the Golden Dawn, founded 1888; Aleister Crowley), Freemasonry, Charles Leland's *Aradia* (1899) and Margaret Murray's long-discredited "witch-cult" theory (1921). The eight festivals of the "Wheel of the Year" were assembled in the 1950s–70s; only four of them have Celtic names. Ronald Hutton's *The Triumph of the Moon* (1999) documents the whole story.
+**The modern shelf.** Gerald Gardner launched Wicca publicly with *Witchcraft Today* (1954). He blended ceremonial magic (the Golden Dawn, founded 1888; Aleister Crowley), Freemasonry, Charles Leland's *Aradia* (1899) and Margaret Murray's long-discredited "witch-cult" theory (1921). The eight festivals of the "Wheel of the Year" were assembled in the 1950s–70s; only four of them are old Celtic festivals. Ronald Hutton's *The Triumph of the Moon* (1999) documents the whole story.
 
 **Real Celtic charms look like Eastern ones.** Alexander Carmichael's *Carmina Gadelica* (1900), gathered in the Scottish Highlands and Islands, is the best record of genuine Gaelic folk charms. Like the Romanian *descântece* in this book, they call on Christ and the saints, tell a short story and order the illness out. They look nothing like a Wiccan ritual.
 
@@ -82,7 +82,7 @@ These are the workhorses of village magic: short healing charms that every famil
 
 1. At dawn, drop the embers into the water one by one, counting down from nine. If they sink, the eye is on the person.
 2. Stir the water crosswise with the knife while saying the words three times.
-3. The sufferer takes three sips. Wet the forehead, temples, chest and palms with the sign of the cross.
+3. The sufferer takes three sips (never a baby: only wet its skin). Wet the forehead, temples, chest and palms with the sign of the cross.
 4. Throw what is left at a fence corner or tree root where no one walks.
 
 **The words** (composite of recorded variants):
@@ -152,7 +152,7 @@ Dawn Maria, Dawn Marina, take the sleeplessness, give back the sleep.
 
 **Safety:** if you cannot bear weight on it, it may be broken. Get an X-ray.
 
-**Age: Ancient root.** This is the most famous charm formula in Europe. The Second Merseburg Charm (10th-century manuscript) ends *ben zi bena, bluot zi bluoda, lid zi geliden*: "bone to bone, blood to blood, limb to limb." The Sanskrit *Atharvaveda* (4.12) joins "marrow to marrow, joint to joint", and Carmichael recorded the same words in a Gaelic sprain charm. Scholars still argue whether this is shared Indo-European inheritance or a medieval Christian charm that travelled.
+**Age: Ancient root.** This is the most famous charm formula in Europe. The Second Merseburg Charm (10th-century manuscript) has *ben zi bena, bluot zi bluoda, lid zi geliden*: "bone to bone, blood to blood, limb to limb." The Sanskrit *Atharvaveda* (4.12) joins "marrow to marrow, joint to joint", and Carmichael recorded the same words in a Gaelic sprain charm. Scholars still argue whether this is shared Indo-European inheritance or a medieval Christian charm that travelled.
 
 ### I.5 The fever-sisters — St Sisinnius and the twelve shakers
 
@@ -174,7 +174,7 @@ Coming down from the Mount of Olives, Saint Sisoe sees the Archangel Michael sei
 
 **Her names.** Usually nineteen. The manuscripts include Avezuha, Navadariia, Samca, Solomiia, Viștița, Scormela, Huluba, Grapa, Muha, Puha and Zlaia.
 
-1. Copy the legend and all nineteen names onto paper (a *zapis*). Some copies add a drawing of the demon, which keeps her off too.
+1. Copy the legend and her names onto paper (a *zapis*); the full lists have nineteen. Some copies add a drawing of the demon, which keeps her off too.
 2. Fold it and hang it at the mother's bed, or sew it into the baby's swaddling.
 3. Keep it in place through the forty days after the birth.
 
@@ -192,7 +192,7 @@ Most old love magic was worked by young women on a handful of nights, and most o
 
 The Romanian *mătrăgună* is deadly nightshade (*Atropa belladonna*). Villagers called it *Doamna Codrului* ("Lady of the Forest") or *Împărăteasa Buruienilor* ("Empress of the Herbs") and approached it like a powerful woman: with gifts.
 
-**Safety: deadly poisonous.** Every part of belladonna is toxic, and its sweet black berries can kill a child. Wash your hands after touching it. Never put it in food or drink, and never give it to anyone.
+**Safety: deadly poisonous.** Every part of belladonna is toxic, and its sweet black berries can kill a child. Wash your hands after touching it. Never put it in food or drink, and never give it to anyone. Do not dig it up, carry it on your skin or bathe with it: read the steps below as history, not as instructions.
 
 1. Go to the plant at night or before dawn, in secret, hair unbound, naked or in an undershirt. Speak to no one on the way.
 2. Lay gifts at its foot: bread, salt, sugar or honey, a coin, a little brandy.
@@ -250,7 +250,7 @@ The *Zburător* ("Flier") comes down the chimney as a streak of fire and takes t
 3. Lay a knife or sickle across the threshold: iron bars spirits.
 4. If he still comes, a charmer banishes him with the usual formula, "where the rooster does not crow".
 
-**Age: Medieval witness.** The 16th-century Russian *Tale of Peter and Fevronia of Murom* opens with a flying serpent visiting a prince's wife in her husband's shape. In Romania the belief was strong enough for Ion Heliade Rădulescu to build his poem *Zburătorul* (1843) on it.
+**Age: Medieval witness.** The 16th-century Russian *Tale of Peter and Fevronia of Murom* opens with a flying serpent visiting a prince's wife in her husband's shape. In Romania the belief was strong enough for Ion Heliade Rădulescu to build his poem *Zburătorul* (1844) on it.
 
 ## Book III — House, herd and field
 
@@ -291,7 +291,7 @@ In the Rhodopes, a tree set alight by lightning counted as living fire: every he
 
 **Safety:** treat it like any bushcraft fire: bare ground, water at hand, animals kept at a sane distance.
 
-**Age: Early medieval.** The same *Indiculus* (c. 743) condemns "fire made by rubbing wood, that is, *nodfyr*". The rite ran from Scotland to Russia into the 19th century.
+**Age: Ancient root.** The same *Indiculus* (c. 743) condemns "fire made by rubbing wood, that is, *nodfyr*". The rite ran from Scotland to Russia into the 19th century.
 
 ### III.4 St George's Eve — guarding the milk
 
@@ -468,7 +468,7 @@ Romanian folk song even has a genre for it, the abandoned girl's curse on the lo
 
 **Undoing (*dezlegare*):** find the lock and open it, or the knots and untie them. Failing that, a charmer ties nine knots in a red thread and unties them one by one, counting down from nine to none, then burns the thread.
 
-**Age: Early medieval.** The Frankish *Indiculus* (c. 743) already condemns "ligatures", though there the word means amulets tied on the body. Hincmar of Reims discussed impotence by sorcery in the 860s divorce case of King Lothar II, and the theme runs through European witchcraft writing for the next eight centuries.
+**Age: Ancient root.** The Frankish *Indiculus* (c. 743) already condemns "ligatures", though there the word means amulets tied on the body. Hincmar of Reims discussed impotence by sorcery in the 860s divorce case of King Lothar II, and the theme runs through European witchcraft writing for the next eight centuries.
 
 ### V.3 Turning back the făcătură
 
@@ -569,7 +569,7 @@ The icons of the two saints are carried in procession to a holy spring, to the s
 
 **Safety: watch it, do not try it.** The nestinari train for years within the tradition, and fire-walking injures the untrained.
 
-**Age: Folk-recorded.** It was once danced in some thirty Bulgarian and Greek villages and survives in Bulgari, a village of about a hundred people. The Church long disapproved; claims of a Thracian, Dionysian origin are popular and unprovable. UNESCO inscribed it in 2009.
+**Age: Folk-recorded.** It was once danced in some thirty Bulgarian and Greek villages and survives in Bulgari, a village of about a hundred people, and, as the Anastenaria, in a few places in northern Greece. The Church long disapproved; claims of a Thracian, Dionysian origin are popular and unprovable. UNESCO inscribed it in 2009.
 
 ### VI.6 The masked men — kukeri and their kin
 

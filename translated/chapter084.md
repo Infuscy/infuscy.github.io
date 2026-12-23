@@ -16,7 +16,7 @@ He had to secure that Orcish symposium spot. Otherwise the trip to Dalaran would
 
 Jace let out a deep sigh.
 
-Looking down, he spotted the rolled-up scroll under the bed — the tattered remnant with nothing left but a spine and a few ragged sheets.
+Looking down, he spotted the damaged book under the bed — the tattered remnant with nothing left but a spine and a few ragged sheets.
 
 Right — why had that orc warlock treasured this wrecked book so much? He already knew a fair number of Orcish words, and he had a Demonic-speaker right here. He ought to be able to make out roughly what the book said.
 

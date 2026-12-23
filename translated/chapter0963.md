@@ -18,11 +18,11 @@ Jace leaned back in his chair and raised his hand high, but the succubus on the 
 
 "What do you recommend to eat?" Jace asked.
 
-"Well." The goblin said, "You probably know the situation in Shadowforge City right now, sir. There definitely won't be any cherries in the signature cherry pie, and no bananas in the banana bread... With the complete fall of Blackrock Spire, the supply of smolderweb spider eggs has dried up too. If you really want some, come early in about two days and you might be able to snag a portion."
+"Well," the goblin said, "you probably know the situation in Shadowforge City right now, sir. There definitely won't be any cherries in the signature cherry pie, and no bananas in the banana bread... With the complete fall of Blackrock Spire, the supply of smolderweb spider eggs has dried up too. If you really want some, come early in about two days and you might be able to snag a portion."
 
 "Then bring us whatever you're not short on. We're all pretty hungry right now," Jace said.
 
-"Crawler meat, how about that?" The goblin said, bracing himself on the table. "Shadowforge City is actively opening new mining tunnels to deal with the crisis, so there's quite a lot of fresh crawler meat around... You absolutely cannot taste this delicacy anywhere else. A true Blackrock Mountain specialty! You don't even need any spices — just a pinch of salt lets you savor the unique flavor born of the Firelord's own power! Even an outsider who believes in the Holy Light shouldn't miss it."
+"Crawler meat, how about that?" the goblin said, bracing himself on the table. "Shadowforge City is actively opening new mining tunnels to deal with the crisis, so there's quite a lot of fresh crawler meat around... You absolutely cannot taste this delicacy anywhere else. A true Blackrock Mountain specialty! You don't even need any spices — just a pinch of salt lets you savor the unique flavor born of the Firelord's own power! Even an outsider who believes in the Holy Light shouldn't miss it."
 
 "We'll have the crawler meat then," Jace said. "Plus a portion of dried black mushrooms, a plate of cheese if you have it, and a Dark Iron ale for everyone here — including the demon."
 

@@ -88,6 +88,6 @@ He examined the two clearly enchanted scabbards carefully and began to wonder wh
 
 "Are you sure you want to give this to her?" Jace asked.
 
-"Give? I have a proper dragon-forged magic sword myself, Jace — not to mention you still owe me a bow." Vereesa said with an expression of utter disdain.
+"Give? I have a proper dragon-forged magic sword myself, Jace — not to mention you still owe me a bow," Vereesa said with an expression of utter disdain.
 
 "Then I'll pass along your kind intentions to her," Jace said with a smile.

@@ -24,7 +24,9 @@ Caro Dushan glanced up at Jace. "Oh, it's you — Jay… right, that name of you
 
 "Jace Sesso, Master," Jace said. "You've even forgotten my name, Master."
 
-"I didn't forget your name." Dushan pointed at the seat across the table. "Sit down, quick. I forgot that other name of yours — the Dwarvish one." Jace pulled out a chair. "That one doesn't matter anymore, Master."
+"I didn't forget your name." Dushan pointed at the seat across the table. "Sit down, quick. I forgot that other name of yours — the Dwarvish one."
+
+Jace pulled out a chair. "That one doesn't matter anymore, Master."
 
 "Haven't seen you in ages — you've changed a lot, Jace. Young people really are a different person from one day to the next." Dushan picked up a croissant. "Want some?"
 
@@ -76,7 +78,7 @@ If that was accurate, then he'd reached a hundred and eighty-five centimeters!
 
 Jace was stunned. No wonder Ursula looked him up and down every time she saw him. He'd grown more than ten centimeters in the past two years.
 
-Of course, this rate of growth wasn't that different from when he was twelve or thirteen and had first started shooting up. But after he'd first arrived in Stormwind, his growth had already become barely noticeable year by year. These past two years of height gain was clearly supernatural…
+Of course, this rate of growth wasn't that different from when he was twelve or thirteen and had first started shooting up. But after he'd first arrived in Stormwind, his growth had already become barely noticeable year by year. The height he had gained these past two years was clearly supernatural…
 
 Still, he'd realized one thing: that little bit of black drake's blood had made him shoot up five or six centimeters, while the Dragonqueen's essence had only made him grow another five centimeters. That drake's blood was absolutely nowhere near as powerful as a Dragon Aspect's essence.
 

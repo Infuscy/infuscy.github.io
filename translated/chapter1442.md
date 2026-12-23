@@ -1,6 +1,6 @@
 ## Chapter 1442: The Dark Tower Draws Closer
 
-"Stay away from the window, Morophil." Jace said as he checked his luggage and potion pouch. "Even if the folks in Darkshire have a higher tolerance for monsters and ghouls than anywhere else in the world, a demon lord wreathed in flame spreading her wings by the inn window to say goodnight might be pushing it a bit."
+"Stay away from the window, Morophil," Jace said as he checked his luggage and potion pouch. "Even if the folks in Darkshire have a higher tolerance for monsters and ghouls than anywhere else in the world, a demon lord wreathed in flame spreading her wings by the inn window to say goodnight might be pushing it a bit."
 
 He looked up and smiled. Morophil tilted her head, turned around, pulled the curtain shut, and said grumpily, "I thought after we came back from Draenor, you'd already revealed your identity and everything you have to everyone. As one of your 'possessions,' I'd be able to travel openly with you, dear."
 
@@ -22,7 +22,7 @@ The demon leaned against the table, deliberately arching her crimson rear and fl
 
 "A tower that once housed Sargeras's soul. Quite a challenge." Morophil placed her hand on her stomach.
 
-"I need to save up enough mana for it." Jace and Morophil said almost in unison. Jace shot her a look, and Morophil laughed lightly, bending over. Jace wagged his finger. "No, no. We're heading to Deadwind Pass tomorrow. I have to save my mana."
+"I need to save up enough mana for it," Jace and Morophil said almost in unison. Jace shot her a look, and Morophil laughed lightly, bending over. Jace wagged his finger. "No, no. We're heading to Deadwind Pass tomorrow. I have to save my mana."
 
 He pushed a mana potion toward the succubus. "Have this to tide you over."
 
@@ -50,23 +50,23 @@ The archmage turned back. "And you're at the same moment I was then — you've j
 
 "I just wanted my parents and the people I love to live, quietly." Jace hugged his staff and glanced at the black forest nearby, the knife-like ravines and streams. "I just never thought I'd go this far for that goal."
 
-"Because living quietly isn't easy in this world." Khadgar said.
+"Because living quietly isn't easy in this world," Khadgar said.
 
 "Yeah." Jace nodded.
 
-"You've been here before." Khadgar said as they walked.
+"You've been here before," Khadgar said as they walked.
 
 Jace's heart jolted. Did the Kirin Tor know he'd hidden a doom lord here before? Or had his trip with Grede to collect Essence of Undeath here for the goblins been exposed?
 
 Then he remembered. Right — back when he'd gone with his Orcish teacher, Master Dushan, to Dalaran for the Orcish symposium, he'd fabricated that he'd found Dar'Khan Drathir's letters here in Deadwind Pass.
 
-"I've been here. Just never went this deep." Jace said.
+"I've been here. Just never went this deep," Jace said.
 
-"Karazhan's dark energy has revived many corpses — both the recently dead and those from years past." Khadgar said. "The closer you get to Karazhan, the more powerful the reanimated dead might be. Dar'Khan Drathir, the one you defeated, was said to have connections with a group of undead mercenaries here. He was searching for that evil staff — Ulthalesh."
+"Karazhan's dark energy has revived many corpses — both the recently dead and those from years past," Khadgar said. "The closer you get to Karazhan, the more powerful the reanimated dead might be. Dar'Khan Drathir, the one you defeated, was said to have connections with a group of undead mercenaries here. He was searching for that evil staff — Ulthalesh."
 
 Jace's fingers unconsciously rubbed the tightly wrapped demon bone, nodding. At the same time, he felt through the Soul Link that the invisible Morophil behind him had tensed up too.
 
-"Recently, the Kirin Tor has detected signs of necrotic plague in Northrend." Khadgar continued. "Master Krasus gathered a group of elite mages in the Council and headed north. You should know Archmage Rhonin's name. He rescued a blue dragon trapped in a cave by nerubians using web-like strands. But the nerubians surrounding that blue dragon had all been transformed into undead by evil magic."
+"Recently, the Kirin Tor has detected signs of necrotic plague in Northrend," Khadgar continued. "Master Krasus gathered a group of elite mages in the Council and headed north. You should know Archmage Rhonin's name. He rescued a blue dragon trapped in a cave by nerubians using web-like strands. But the nerubians surrounding that blue dragon had all been transformed into undead by evil magic."
 
 "If Rhonin and the mages following him hadn't bravely broken through and rescued that dying blue dragon from that death-cave, what do you think the consequences would be?"
 
@@ -74,20 +74,20 @@ The archmage stepped over a deep crevice in the road and continued, "Karazhan's 
 
 "When news of this reached Dalaran, Archmage Antonidas had to start taking it seriously. The shadow of Gul'dan's death knights hasn't faded, and dark clouds are already gathering in the north. As far as I know, Master Krasus plans to head north to support the Kirin Tor members there."
 
-"The Deceiver, Kil'jaeden, is a master of necromancy." Jace said.
+"The Deceiver, Kil'jaeden, is a master of necromancy," Jace said.
 
 "Is he?" Khadgar turned back.
 
-"I saw descriptions of the Deceiver in the Shadow Council, written by high-ranking orc warlocks." Jace explained. "And during the Orc Wars, Gul'dan created death knights in a hurry to turn the Horde's fortunes around. Most of his magic was taught by the Deceiver. I mean, it's possible the death knights' necromancy originally came from Kil'jaeden."
+"I saw descriptions of the Deceiver in the Shadow Council, written by high-ranking orc warlocks," Jace explained. "And during the Orc Wars, Gul'dan created death knights in a hurry to turn the Horde's fortunes around. Most of his magic was taught by the Deceiver. I mean, it's possible the death knights' necromancy originally came from Kil'jaeden."
 
-"Many Kirin Tor mages think it came from Deathwing." Khadgar said. "But I agree with you more."
+"Many Kirin Tor mages think it came from Deathwing," Khadgar said. "But I agree with you more."
 
 "I was thinking." Jace stopped walking. "Is it possible the necromancy in Northrend was originally the work of Kil'jaeden, or other Burning Legion demons — the Nathrezim, for example? Could it be part of their plan to invade Azeroth?"
 
 Khadgar looked at Jace for a moment. "When you put it that way, I have to consider the possibility."
 
-"I'm just guessing." Jace said.
+"I'm just guessing," Jace said.
 
-"A reasonable guess." Khadgar said. "When we get back, I'll find the mages who returned from Northrend and organize the evidence."
+"A reasonable guess," Khadgar said. "When we get back, I'll find the mages who returned from Northrend and organize the evidence."
 
 The two of them talked as they walked. The blurry silhouette ahead was getting closer and closer. It was indeed a tower — a sharp shadow piercing the gloomy dark night.

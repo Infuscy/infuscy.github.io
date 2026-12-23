@@ -14,7 +14,7 @@ A few years ago, Orgrim Doomhammer's Horde army and the Alliance forces led by A
 
 Even though all that met the eyes was a blanket of white, dense fog, and the vast, empty Wetlands were as quiet as death — not a sound to be heard except for the squelching footsteps right beside him.
 
-Was that the voices of souls?
+Were those the voices of souls?
 
 Jace glanced at Grede and Vereesa beside him. They didn't seem to have any particular reaction to the depths of the swamp — just kept their heads down and pushed forward.
 

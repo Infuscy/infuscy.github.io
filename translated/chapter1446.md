@@ -20,7 +20,7 @@ Was it because of Khadgar's spell to reshape the broken floors? Or because of th
 
 Mad roars echoed through the mist. But soon it wasn't just the dragon's deep bellowing. More hoarse shouts — even cursing — came from the burning flames above and below the staircase.
 
-"Watch out. More coming. Undead." Morophil warned quietly.
+"Watch out. More coming. Undead," Morophil warned quietly.
 
 As she spoke, several burning figures appeared on the stairs above. Jace raised his hand and summoned Gorefiend's Grasp, yanking one of the emerging figures out of cover.
 
@@ -80,7 +80,7 @@ He realized the fire's power was wrong. He grabbed his red dragon hide cloak and
 
 On the stairs, Khadgar's beard was more than half burned off. His face was pale white — and he hadn't even been in the direct path of the breath.
 
-"God damn it. If that dragon isn't an illusion, then he's way too powerful. I could feel Medivh's own mana in that fire. What is he?" The mage said through gritted teeth. "We can't beat him on this staircase. There's no choice but to climb as high as we can."
+"God damn it. If that dragon isn't an illusion, then he's way too powerful. I could feel Medivh's own mana in that fire. What is he?" the mage said through gritted teeth. "We can't beat him on this staircase. There's no choice but to climb as high as we can."
 
 "Medivh's own mana?" Jace asked. "Why?"
 
@@ -112,17 +112,17 @@ From the mist came a sudden roar, followed by a rumbling Draconic mutter that so
 
 A great force drove the mist aside. A burning skeletal dragon appeared before them. He hovered in midair, beating wings of bare bone, like a crashed zeppelin.
 
-"Lies." The dragon said in a low voice. "Medivh's life still burns, here in this foul mist. I will destroy it forever and save the world from his grasp. You are merely illusions he created, like the countless demons and twisted beings hiding in this tower. You seek to deceive me."
+"Lies," the dragon said in a low voice. "Medivh's life still burns, here in this foul mist. I will destroy it forever and save the world from his grasp. You are merely illusions he created, like the countless demons and twisted beings hiding in this tower. You seek to deceive me."
 
 "Is this blade also an illusion?" Jace asked.
 
 The flames covering the skeletal dragon's body died down by half. He stared intently at the sword, silent for a long time, before saying, "But... I can feel..."
 
-"It was Medivh's life that ignited your soul, dragon." Jace said. "But he himself has long since perished."
+"It was Medivh's life that ignited your soul, dragon," Jace said. "But he himself has long since perished."
 
 "That vile wizard dared to use his life to ignite my soul..." The dragon murmured, lowering his head. "Yes. You're right. I remember now. That treacherous madman killed me with such vile magic. He used his own life essence to ignite my heart, my soul. Pain. Torment. Arcanagos... Malygos's most trusted servant... is dead."
 
-"I'm sorry, Lord Arcanagos." Jace said. "We're sorry."
+"I'm sorry, Lord Arcanagos," Jace said. "We're sorry."
 
 Arcanagos didn't respond to Jace. He just hung his head, muttering. But at the same time, his chest began to glow. Terrifying flames swelled rapidly. His wings, claws, even his skull began to tremble...
 
@@ -152,6 +152,6 @@ He leaned back against the wall. "There's good news and bad news. Which do you w
 
 "Do you like stage plays?" Khadgar asked.
 
-"No." Jace said.
+"No," Jace said.
 
 Morophil couldn't help but snicker. Khadgar pushed himself up with his staff, standing with difficulty. "Then that's two pieces of bad news. Let's go."

@@ -42,13 +42,13 @@ The trace of a smile on Amy's face vanished in an instant.
 
 "Didn't you tell me last time that you used that shadow magic to seriously wound Onyxia?" Amy asked.
 
-"Yes, but you know that magic isn't that easy to cast. It wasn't Grede who bought me time." Jace said. "It was…"
+"Yes, but you know that magic isn't that easy to cast. It wasn't Grede who bought me time," Jace said. "It was…"
 
-"This demon you mentioned." Amy said. "I see. Well, I suppose only a demon like a doom lord could go head-to-head with a powerful black dragon like Onyxia. Actually… I had my suspicions back then."
+"This demon you mentioned," Amy said. "I see. Well, I suppose only a demon like a doom lord could go head-to-head with a powerful black dragon like Onyxia. Actually… I had my suspicions back then."
 
 "That's exactly it," Jace said. "If we hadn't gotten lucky and successfully summoned that doom lord into the dragon's plane, Grede and I would probably both be dead in there, and Stormwind might have gone down with us. Very few people know about this — including the King, and your father."
 
-"Of course they can't know." Amy asked. "So besides the three of us, who else knows?"
+"Of course they can't know," Amy said. "So besides the three of us, who else knows?"
 
 "Grede Thunderfist — he witnessed the whole thing with his own eyes," Vereesa said.
 
@@ -60,7 +60,7 @@ The trace of a smile on Amy's face vanished in an instant.
 
 Amy supported her forehead with her hand. "I even told other people it was probably because he's getting older, doesn't have to teach so many classes or instruct so many apprentices, and has more time to do research — so he's been more productive."
 
-She was silent for a moment, as if struggling internally, then said: "Could it be put this way — that demon saved all your lives when Onyxia attacked Stormwind."
+She was silent for a moment, as if struggling internally, then said: "Could it be put this way — that demon saved all your lives when Onyxia attacked Stormwind?"
 
 "I wasn't in there," Vereesa said. "I mean, I was in Stormwind, but I didn't go into the elemental plane Onyxia used to escape. So that demon helped Grede and Jace."
 

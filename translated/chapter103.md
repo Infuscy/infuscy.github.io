@@ -80,7 +80,7 @@ Gakin touched his lip, confirmed he wasn't bleeding, and sat down heavily. "What
 
 "The fifteenth."
 
-"This Sunday, then. The twentieth." Gakin said. "We're holding a gathering this Sunday. Everyone needs to be there. I've already notified Ursula Deline and Zardeth, and now our good Erlan here knows too." He glanced at Erlan. "You can notify Surena for me."
+"This Sunday, then. The twentieth," Gakin said. "We're holding a gathering this Sunday. Everyone needs to be there. I've already notified Ursula Deline and Zardeth, and now our good Erlan here knows too." He glanced at Erlan. "You can notify Surena for me."
 
 Erlan said nothing. He looked at Jace, then at Gakin, then fixed his gaze back on Jace. "You heard us talking outside, didn't you? You came in here to save this liar."
 

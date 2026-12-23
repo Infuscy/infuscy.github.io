@@ -239,7 +239,7 @@ The link leads to the place where the book introduces the word.
 | **Kernel** | A small program that a GPU runs on many threads at once. | [19](../chapters/19-kernels.md#what-a-kernel-does) |
 | **KL divergence** | A measure of how far one list of probabilities is from another. | [23](../chapters/23-learning-from-rewards.md#learning-from-a-teacher) |
 | **KV cache** | The store of the entries that later tokens need. Without it, each new token would read the whole text again. | [4](../chapters/04-the-transformer.md#what-can-be-kept) |
-| **Layer** | A part of the network that all tokens pass through, one after the other. V4.1 has 40. | [4](../chapters/04-the-transformer.md#adding-not-replacing) |
+| **Layer** | A part of the network that tokens pass through, one layer after another. V4.1 has 40. | [4](../chapters/04-the-transformer.md#adding-not-replacing) |
 | **Learning rate** | The number that sets how long each training step is. | [2](../chapters/02-networks-that-learn.md#one-step-downhill) |
 | **Leash** | The part of the training goal that charges a model for moving away from its earlier version. | [23](../chapters/23-learning-from-rewards.md#ppo-small-steps) |
 | **Logit** | The score of a token before softmax turns all scores into probabilities. | [3](../chapters/03-predicting-the-next-token.md#from-a-vector-to-a-guess) |

@@ -20,7 +20,7 @@ By the light of Azuresong, the monster before him reared its huge lizard-like he
 
 A male naga. In their matriarchal world, they were born to be pure warriors and shock troops. Compared to the females, they were far more reckless, far more savage and bloodthirsty.
 
-The naga gripped a chopper and stared at the Jace before him, perhaps sensing that Jace's strength was no ordinary human's. It was starting to think twice.
+The naga gripped a chopper and stared at Jace before him, perhaps sensing that Jace's strength was no ordinary human's. It was starting to think twice.
 
 "That sword will be mine," the naga murmured with a grin. The Common forced between its heavy lips sounded like sawing wood — deeply unpleasant.
 
@@ -50,7 +50,7 @@ Jace raised Azuresong and climbed the steps to the high point of the deck, rain 
 
 The two men were stunned stiff by Jace's strength, but he knew the truth — it was just that Azuresong's magical damage was too savage.
 
-After cutting down another naga that had been skirmishing with two sailors while wielding a blade, Jace wiped the rain from his face — and suddenly felt a sharp streak of arcane power streak toward his head at nearly imperceptible speed. Having fought alongside Vereesa, he knew this feeling all too well — the arcing approach of an enchanted arrow!
+After cutting down another naga that had been skirmishing with two sailors while wielding a blade, Jace wiped the rain from his face — and suddenly felt a sharp streak of arcane power shoot toward his head at nearly imperceptible speed. Having fought alongside Vereesa, he knew this feeling all too well — the arcing approach of an enchanted arrow!
 
 He almost instinctively stepped aside. A razor-sharp arrow wreathed in arcane energy whistled past his hair and stuck in the deck beside his foot!
 

@@ -72,7 +72,7 @@ Modera glanced sideways at the Lord of Dalaran. Khadgar cleared his throat like 
 
 "In the past, I was unwilling to come to Dalaran, unwilling to confront you directly. But at this extremely dangerous juncture — especially with the Nathrezim appearing again in Lordaeron, possibly even entering the capital city, entering your Dalaran — it's time to clear the air between us and face the enemy together."
 
-"You can invoke the Kirin Tor Council's right of inquiry and hold a public hearing before the entire Alliance. And I — His Majesty Varian's magical advisor, the Royal Mage of the Kingdom of Stormwind, an Alliance member, and a cooperator of the Kirin Tor — will answer all your questions candidly there."
+"You can invoke the Kirin Tor Council's right of inquiry and hold a public hearing before the entire Alliance. And I — His Majesty Varian's magical advisor, the Court Mage of the Kingdom of Stormwind, an Alliance member, and a cooperator of the Kirin Tor — will answer all your questions candidly there."
 
 The old mage was slightly taken aback, then looked at Khadgar beside him. Khadgar wore an expression that said, "This was all my doing."
 

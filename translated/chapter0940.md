@@ -60,7 +60,7 @@ Demisette said, "You think I'm someone who'd do anything for power, huh? Let me 
 
 "That doesn't surprise me," Jace said. "Then do you know where Zubel might have learned his incantation for summoning specific demons?"
 
-"Before coming to the lighthouse, he'd been hanging around with dwarves all along," Demisette said. "The Dark Iron dwarves have been dealing with demon minions for far longer than the Dark Portal was even opened. I'm guessing he probably learned it from them too."
+"Before coming to the lighthouse, he'd been hanging around with dwarves all along," Demisette said. "The Dark Iron dwarves have been dealing with demon minions since long before the Dark Portal was even opened. I'm guessing he probably learned it from them too."
 
 Most of the incantations leaked by the Dark Iron dwarves had problems, and Zardeth had already suffered plenty on that account. If Zubel really had the ability to get his hands on genuinely important demon-related incantations from the Dark Iron dwarves, then however he'd managed it, it counted for something.
 

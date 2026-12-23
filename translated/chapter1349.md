@@ -18,13 +18,13 @@ Because as the imp had said, if they forced the other head to speak, the soul en
 
 But Jace couldn't cast. A spell of that magnitude would instantly shatter his disguise, and a human face would completely blow their cover.
 
-Sabellian couldn't conveniently act either. He was right next to Vorpil. Any magical manipulation would expose that he was up to something, which would let Blackheart eliminate them as an eyesore.
+Sabellian couldn't conveniently act either. He was right next to Vorpil. Any magical manipulation would expose that he was up to something, which would let Blackheart get rid of them as thorns in his side.
 
 The Black Dragon Prince kept saying they might as well fight their way out and kill everyone, but when it came down to sabotaging their own cover, he was reluctant.
 
 So the task fell naturally to the least conspicuous of the three — the female orc warlock.
 
-Jace looked at Sola, who was a head shorter and a frame thinner than him as a fel orc. He gave her a subtle signal.
+Jace looked at Sola, who was a head shorter and noticeably slighter than him as a fel orc. He gave her a subtle signal.
 
 On the dais, Blackheart had begun formally casting the communication array. Void flame burned in the three eyes of his two heads. Sola watched the scene, shot a quick look back at Jace, but he could feel her emotions churning — he couldn't tell if she'd understood or not.
 

@@ -4,7 +4,7 @@
 
 Under the lamplight, the streets of the town outside Dalaran were packed with cheering people. Everyone was drinking, singing, as if celebrating some grand festival.
 
-Jace and his companions raised their cups and clinked them happily together. The beer was a bit weak — drawing the occasional grumble from a cluster of Wildhammer dwarves nearby, which did not quite match the festive mood. But the war was not over. From Tirisfal to Southshore, people had lost their homes, their families, their friends. Being able to drink wine not yet tainted by demonic magic during this rare break — that was enough to ask for.
+Jace and his companions raised their cups and clinked them happily together. The beer was a bit weak — drawing the occasional grumble from a cluster of Wildhammer dwarves nearby, which did not quite match the festive mood. But the war was not over. From Tirisfal to Southshore, people had lost their homes, their families, their friends. Being able to drink anything not yet tainted by demonic magic during this rare break — that was enough to ask for.
 
 Vereesa looked back at the crowd. "In a few days, when we tell the whole Alliance that Jace is back, all the defenders gathered here — I think everyone will be even happier than this."
 
@@ -52,13 +52,13 @@ Everyone around the table burst out laughing. Sola sighed fondly and pulled the 
 
 But thinking back on everything that had happened in between, he realized it really had been just a moment.
 
-"Ten days was long enough for Ulthalesh to nearly erase your will." Khadgar said quietly. "From what they told me after returning, it was worse inside than I'd expected. We almost couldn't bring you back. If Ulthalesh had become what it was meant to be, everything would've returned to square one — except half of Lordaeron would've been destroyed by demons..."
+"Ten days was long enough for Ulthalesh to nearly erase your will," Khadgar said quietly. "From what they told me after returning, it was worse inside than I'd expected. We almost couldn't bring you back. If Ulthalesh had become what it was meant to be, everything would've returned to square one — except half of Lordaeron would've been destroyed by demons..."
 
 "Where's Aegwynn?" Vereesa asked. "Why hasn't she shown herself?"
 
 "A lot of gryphon riders saw a mage when they were bombing the portal," Grede said, holding his cup. "But after I threw that bomb, nobody saw her again. She's probably been crushed like a kitten by the Defiler. That overreaching witch — it's what she deserved."
 
-"I don't disagree with your opinion of her, Grede, but Aegwynn was never someone you could call 'overreaching.'" Vereesa said quietly.
+"I don't disagree with your opinion of her, Grede, but Aegwynn was never someone you could call 'overreaching,'" Vereesa said quietly.
 
 Jace glanced at Khadgar beside him. The archmage just drank in silence, offering no opinion at all on a topic that clearly had no shortage of connections to him.
 
@@ -76,13 +76,13 @@ Jace glanced toward Sola. She noticed his gaze and seemed to flinch away instinc
 
 "At them?" Grede raised a hand above his head. "That wall wasn't even as tall as him!"
 
-"I was following Queen Ysera's orders, evacuating the humans in the city." Sola said, her head low. "But that one spell... Even though I wasn't hit like my sisters were, I still couldn't withstand the force radiating from it. As I was falling, I caught hold of the tower wall and fell inside. There were flying demons everywhere outside, so I planned to take human form, use the tower for cover, and escape. But two or three demons found me and chased me in. I managed to drive them back, but I didn't have the strength to go any further. I'm sorry."
+"I was following Queen Ysera's orders, evacuating the humans in the city," Sola said, her head low. "But that one spell... Even though I wasn't hit like my sisters were, I still couldn't withstand the force radiating from it. As I was falling, I caught hold of the tower wall and fell inside. There were flying demons everywhere outside, so I planned to take human form, use the tower for cover, and escape. But two or three demons found me and chased me in. I managed to drive them back, but I didn't have the strength to go any further. I'm sorry."
 
-"It's not your fault, Sola." Jace said. "Even if I'd known the Defiler was waiting for me in there, I would've come for you."
+"It's not your fault, Sola," Jace said. "Even if I'd known the Defiler was waiting for me in there, I would've come for you."
 
 Sola's eyes widened slightly. Jace added, "Of course, in that case, I might've been a bit calmer. Maybe thought about tactics a little. Instead of just charging into the tower without thinking like I did that day."
 
-"So you're telling me you ran straight into a pile of demons without a second thought." Grede said.
+"So you're telling me you ran straight into a pile of demons without a second thought," Grede said.
 
 "Like you'd have had time for tactics in a situation like that, dwarf." Vereesa fixed her eyes on him. "You don't think about tactics even when there's no danger at all."
 
@@ -92,7 +92,7 @@ Just then, Jace noticed a figure at the edge of the square watching them. The ot
 
 "Hey, you haven't told us how you beat the Defiler yet." Grede called after him.
 
-"I'll finish when I get back." Jace said.
+"I'll finish when I get back," Jace said.
 
 "It's Prince Sabellian." Khadgar rested his chin on his hand, looking at the dwarf, and gestured vaguely in that direction. "Looks like he wants to talk to Jace."
 
@@ -104,19 +104,19 @@ The red-robed noble by the broken wall spoke. The yellow eyes glinting in the sh
 
 "I remember the Light was kind to you, but you could never keep it from burning you. That holy water doesn't hurt you anymore."
 
-"Honestly, I don't know why either." Jace said. "Did you need something?"
+"Honestly, I don't know why either," Jace said. "Did you need something?"
 
 "I have to leave Azeroth." Sabellian dropped his smile. "I don't like this place. And not just because of my father, or my other kin. You understand."
 
-"I understand." Jace said.
+"I understand," Jace said.
 
-"You've taken good care of Needleflame." Sabellian said. "I'm grateful."
+"You've taken good care of Needleflame," Sabellian said. "I'm grateful."
 
-"She goes by Phydygonia now." Jace reminded him.
+"She goes by Phydygonia now," Jace reminded him.
 
 "Mm?" The black dragon frowned. "Who gave her that name?"
 
-"Don't worry, it wasn't me." Jace said. "It was your sister, Lady Onyxia."
+"Don't worry, it wasn't me," Jace said. "It was your sister, Lady Onyxia."
 
 Jace expected Sabellian to explode at the mention of Onyxia. Instead, he just nodded calmly, muttered the new name a few times to himself. His emotions were mixed, but nowhere near as intense as Jace had anticipated.
 
@@ -124,23 +124,23 @@ Jace expected Sabellian to explode at the mention of Onyxia. Instead, he just no
 
 "It was nothing." The black dragon puffed out his chest. "A small favor. Your mana had already worn that staff down to a wreck. The rest of the work was not as difficult as Khadgar described. But — I suppose we're even now?"
 
-"I never blamed you for anything." Jace said.
+"I never blamed you for anything," Jace said.
 
 "Is that so?" the black dragon asked.
 
-"Like you said." Jace replied. "One day we all have to face the problems we can't solve. That's when we find out what we're really made of. And as it turns out — I'm no different."
+"Like you said," Jace replied. "One day we all have to face the problems we can't solve. That's when we find out what we're really made of. And as it turns out — I'm no different."
 
 "No, no. You are different." Sabellian smiled. "But I'm glad you see it that way."
 
-"There's one more thing I've always been curious about." Jace said.
+"There's one more thing I've always been curious about," Jace said.
 
 "What?" the black dragon asked.
 
-"That day, on top of the demon palace." Jace said. "Who did you really see?"
+"That day, on top of the demon palace," Jace said. "Who did you really see?"
 
 "The Deceiver, Kil'jaeden. Why?" Sabellian's eyes slanted toward him. "Are you saying I should have stayed and fought him to the death alongside a hot-headed fool like you? Ah, right — you did just kill Archimonde the Defiler with your own hands, so I suppose I have no right to mock your choices."
 
-"That's not what I meant." Jace said. "Kil'jaeden appeared to me as my mother. Was it my mother you saw too?"
+"That's not what I meant," Jace said. "Kil'jaeden appeared to me as my mother. Was it my mother you saw too?"
 
 At this, Sabellian hesitated for a moment.
 

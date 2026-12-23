@@ -57,7 +57,7 @@ Each attempt runs in its own **sandbox**, a closed-off computer that can be thro
 
 V4's training ran hundreds of thousands of sandboxes at a time. V4.1's needed millions ([V4.1 report, §5.1.3](https://arxiv.org/html/2609.19969v1#S5.SS1.SSS3)). Three ideas make that possible:
 
-- **Sandboxes share machines, because they mostly wait.** Between two commands, the model is writing. About 90% of the sandboxes use no more than 5% of the processor time that they asked for ([DSec, §4.3](https://arxiv.org/html/2609.22978v1#S4.SS3)). So a machine holds more than 2,500 containers at once, where it used to hold about 1,000.
+- **Sandboxes share machines, because they mostly wait.** Between two commands, the model is writing. About 90% of the sandboxes use no more than 5% of the processor time that they asked for ([DSec, §4.3](https://arxiv.org/html/2609.22978v1#S4.SS3)). Each virtual machine that runs them is also tied to one processor's own memory, and with that a machine holds more than 2,500 containers at once, where it used to hold about 1,000 ([V4.1 report, §5.1.3](https://arxiv.org/html/2609.19969v1#S5.SS1.SSS3)).
 - **No planner has to know everything.** Several planners work side by side, each with a slightly outdated picture of which machines are free. The machine has the last word, and refuses a new sandbox when it's too full. The machines are also divided into separate groups, so a task that goes wrong can harm only its own group.
 - **A sandbox starts before its files are there.** Its programs sit in a shared storage system, 3FS, which [chapter 27](27-keeping-the-cache-for-days.md) describes. Each part is fetched when it's first used ([V4 report, §5.2.5](https://arxiv.org/html/2606.19348v1#S5.SS2.SSS5)).
 

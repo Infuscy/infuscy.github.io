@@ -83,7 +83,7 @@ Actually, he'd already looked at the standard Shadow Protection Potion method. I
 
 As for gathering materials: Grave Moss, while it grew in most places with dead bodies, absolutely would not be found in graveyards near Stormwind — they'd have been picked clean by herbalists and mages long ago.
 
-And the graveyards inside Stormwind were regularly cleared by dedicated staff, because this medicine was toxic — its toxicity could even affect innocent mourners who didn't notice it.
+And the graveyards inside Stormwind were regularly cleared by dedicated staff, because the moss was toxic — its toxicity could even affect innocent mourners who didn't notice it.
 
 And to allow room for trial and error, all the materials had to be prepared in extra quantity, in case a failed brew meant starting over from scratch. So he needed a place where he could find Grave Moss in large quantities.
 
@@ -143,7 +143,7 @@ The moment he walked into the alchemy shop he was hit by a thick wave of herbal-
 
 "Of course." Ruth Lumere asked, "Are you an herbalist?"
 
-"I… yes." Jace said. "I'm from Lordaeron. I just got here and don't know the market rates yet, but I already have a team that can go out and gather herbs, so I came to see your buying prices."
+"I… yes," Jace said. "I'm from Lordaeron. I just got here and don't know the market rates yet, but I already have a team that can go out and gather herbs, so I came to see your buying prices."
 
 "For common herbs in the Elwynn region, the general buying rates per pound are: Peacebloom 2 silver, Silverleaf 2 silver 50 copper, Earthroot 1 silver each, Briarthorn 2 silver each."
 

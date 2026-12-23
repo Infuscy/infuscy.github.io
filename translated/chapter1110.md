@@ -28,7 +28,7 @@ At twilight, the sailboat reached a river mouth. Jace thought this was the mouth
 
 Grand Magister Belo'vir had just been communicating with a crew member about something and was now finally at leisure. Jace walked over and asked, "Isn't this the Elrendar River?"
 
-"No. This river is the Three Moons River, Master Sesso." Belo'vir explained. "The Elrendar River is further south. We should arrive there tonight. We'll rest for the night at Goldenmist Village, then set out east into the river channel tomorrow."
+"No. This river is the Three Moons River, Master Sesso," Belo'vir explained. "The Elrendar River is further south. We should arrive there tonight. We'll rest for the night at Goldenmist Village, then set out east into the river channel tomorrow."
 
 The Three Moons didn't refer to the third month of the year, but to the three Moon Temples — An'daroth, An'owyn, and An'telas.
 
@@ -52,7 +52,7 @@ Jace could sense a flicker of worry pass through the Grand Magister's heart, per
 
 Dar'Khan Drathir — this senior magister who had nearly destroyed the trust between Stormwind and Silvermoon out of greed for dark power — actually knew a vital secret that endangered all of Quel'Thalas. If Jace were in his position, he couldn't help but worry about it either.
 
-The sailboat slowly passed Sunsail Anchorage at the mouth of the Elrendar River in the afterglow, and both of their attention was drawn over.
+The sailboat slowly passed Sunsail Anchorage at the mouth of the Elrendar River in the afterglow, drawing both their gazes.
 
 The radiance of the Sunwell made this river mouth and the forest on the shore extraordinarily magnificent and beautiful. The harbor was also enormous, with layers upon layers of colorful, gorgeous sails stacked one on top of another. Compared to it, that little harbor on Sunstrider Isle seemed far too crude.
 

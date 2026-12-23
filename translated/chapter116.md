@@ -46,7 +46,7 @@ Dushan didn't catch two of the words and double-checked the pronunciation and me
 
 Once everything was cleared up, Dushan nodded and asked in Common, "What did you have for lunch today?"
 
-"Dry bread, an egg, and a glass of juice from the Blue Recluse, Master. I don't usually eat this well, but with the final exam coming up I wanted a little extra sugar." Jace answered offhandedly in Common.
+"Dry bread, an egg, and a glass of juice from the Blue Recluse, Master. I don't usually eat this well, but with the final exam coming up I wanted a little extra sugar," Jace answered offhandedly in Common.
 
 He'd thought the exam was over, so he'd relaxed on the spot.
 

@@ -20,7 +20,7 @@ The door opened then, but it wasn't Malin who walked in — it was Amy.
 
 "I'll be holding you to that." Amy smiled. "Off to class, then."
 
-Jace leaned against the table behind him, looking at this beat-up pocket watch with utter fondness — the more he looked, the more he liked it. Before, when things were free, he hadn't treasured them at all. Now this watch that hadn't cost him a single coin start to finish, he couldn't prize enough.
+Jace leaned against the table behind him, looking at this beat-up pocket watch with utter fondness — the more he looked, the more he liked it. Before, he had never treasured things that cost him nothing. Now this watch that hadn't cost him a single coin start to finish, he couldn't prize enough.
 
 Before long, Malin walked in and caught Jace wiping the watch in his hands. "You got that watch fixed?"
 

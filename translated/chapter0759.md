@@ -30,7 +30,7 @@ Then came a burst of Malin's voice that couldn't be made out clearly. After Mali
 
 After a while, the apprentice ran out, looking at Jace excitedly. "I'm so glad you're still alive, Master Jace Sesso! Many people slandered you, saying you used dark magic to kill the demon lord Azgoth. That's just a rumor made out of jealousy to attack you… I won't disturb your conversation with the archmage. Anyway, it's an honor to meet you, Master."
 
-Entering the room, Malin looked at him with a complicated expression. He also closed the door with a complicated mood.
+When Jace entered the room, Malin looked at him with a complicated expression. Jace closed the door, feeling just as conflicted.
 
 "Maybe I should have just told him directly that I killed that demon with dark magic," Jace said.
 

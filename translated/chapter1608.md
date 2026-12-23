@@ -14,7 +14,7 @@ Collecting corpses, spreading plague among the besieging army as an obstacle... 
 
 "I don't think someone holed up in Blackrock Spire as their last stand could launch a war against an entire spider kingdom," Jace said. "During your time in Blackrock Spire, did you notice Nefarian — or the Blackrock clan's chieftain — meeting with any suspicious outsiders?"
 
-"Like I said, Nefarian spends most of his time at the very top of the Spire. He rarely comes down." Vaelastrasz said. "Rend Blackhand, ever since his brother died, has been eating out of Nefarian's hand, obsessed with breeding powerful new dragon mounts. He can't even be bothered with orcs anymore. He's basically handed Blackrock Spire over to the dragonkin generals Drakkisath and Wyrmthalak. I'm more familiar with those two servants. As for these three, I can say for certain: no mysterious high-ranking dark magic teachers have visited them in recent years."
+"Like I said, Nefarian spends most of his time at the very top of the Spire. He rarely comes down," Vaelastrasz said. "Rend Blackhand, ever since his brother died, has been eating out of Nefarian's hand, obsessed with breeding powerful new dragon mounts. He can't even be bothered with orcs anymore. He's basically handed Blackrock Spire over to the dragonkin generals Drakkisath and Wyrmthalak. I'm more familiar with those two servants. As for these three, I can say for certain: no mysterious high-ranking dark magic teachers have visited them in recent years."
 
 The Lich King's necromancy came from the Helm of Domination and Kil'jaeden, and the Nathrezim dreadlords that Kil'jaeden had sent to Azeroth to assist — or rather, to monitor — the Lich King.
 
@@ -52,7 +52,7 @@ At the time, Jace had also considered that those potions might come in handy dur
 
 "Much appreciated, Vael," Jace said.
 
-"Nothing to appreciate." Vaelastrasz said. "Northrend is a nice place. The air is cool. Endless snowfields stretching beyond sight, unbroken mountain ranges and forests. More importantly... lend me your Azuresong when you get the chance, Sesso."
+"Nothing to appreciate," Vaelastrasz said. "Northrend is a nice place. The air is cool. Endless snowfields stretching beyond sight, unbroken mountain ranges and forests. More importantly... lend me your Azuresong when you get the chance, Sesso."
 
 "Why?" Jace asked.
 

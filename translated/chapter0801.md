@@ -26,7 +26,9 @@ Jace nodded at the man, but he wasn't too happy about someone butting into the c
 
 Fortunately, since there were so many people here, they hadn't been discussing anything dangerous — the people nearby wouldn't have learned anything worth hearing. "You hear that?" Jace said, looking at Grede. "Just as I guessed."
 
-"Hear what?" Grede asked. "This gentleman's explanation."
+"Hear what?" Grede asked.
+
+"This gentleman's explanation."
 
 Jace pointed to the side. Even though the man's voice was a bit low, it wasn't so quiet that you couldn't hear him from one table over, was it?
 
@@ -60,7 +62,7 @@ Jace pointed at the pouch. "He said there's a lot of dwarf hide for sale in Boot
 
 "It really is Dark Iron dwarf skin, Grede!" Jace reminded him. Grede didn't say anything more, just pushed through the people in front of him toward the door.
 
-Watching the shifting crowd, the grumbling and cursing all the way until it quieted down at the doorway.
+Jace watched the crowd shift as the grumbling and cursing followed Grede until it quieted at the doorway.
 
 "Really… damn it." Jace lifted the pouch. "When that witch doctor said this pouch was tough and wouldn't tear easily, I actually felt a bit lucky, considering how many crystal vials and glass bottles I've broken before."
 
@@ -80,7 +82,7 @@ Vereesa said, "I know Shadow of Death. That's one of Teron Gorefiend's vicious s
 
 Then she suddenly looked up. "You were hit by Shadow of Death? No… that's…"
 
-Jace rubbed his face. "More or less. When we were in Thaurissan, near the end Gorefiend seemed to have left me with that little gift. It was only many days after I returned to Stormwind that I realized this curse with the help of the cathedral."
+Jace rubbed his face. "More or less. When we were in Thaurissan, near the end Gorefiend seemed to have left me with that little gift. It was only many days after I returned to Stormwind that I discovered this curse with the help of the cathedral."
 
 Vereesa was stunned. A tremor passed through her brows. "I… I had no idea about this at all. I'm sorry, Jace. I never knew that time would cause you so much trouble. I thought when you came to Booty Bay before, it was purely for travel, or to earn some money."
 

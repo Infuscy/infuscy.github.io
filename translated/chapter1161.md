@@ -36,7 +36,7 @@ She'd already changed out of the pretty long dress and outer robe she'd worn for
 
 "Then I'll go change." Henny nodded happily, then shouted toward the inside, "Jace is waiting for you!"
 
-"Coming, coming." Vic answered from inside, then walked to the front door with confident strides.
+"Coming, coming," Vic answered from inside, then walked to the front door with confident strides.
 
 Today Vic was wearing a handsome brown vest, with tight-fitting breeches on his lower half paired with a pair of quite exquisite tall leather boots with carved patterns. If it were this time of year in Tirisfal, this outfit might be a bit cold, but in Stormwind it was just right.
 
@@ -60,7 +60,7 @@ Vic turned his head and tipped his cap. "Thank you for the compliment, my lady."
 
 Watching his reaction, Henny couldn't help bursting out laughing.
 
-If you entered the Trade District from beside the canal, cut through the new city to the Mage Quarter, then wound your way through the alleys near the Wizard's Sanctum all the way to the stables outside the wall, it actually wasn't as straightforward as simply exiting the city and following the wall all the way east to the seaside cliff.
+If you entered the Trade District from beside the canal, cut through the new city to the Mage Quarter, then wound your way through the alleys near the Wizard's Sanctum all the way to the stables outside the wall, it actually wasn't as straightforward as simply exiting the city and following the wall all the way west to the seaside cliff.
 
 So Jace planned to take his father and mother through the Trade District square straight to the Valley of Heroes, then exit the city gate — taking the more direct route to the stables. After all, his father would often be taking Arna to the training ground there to walk her around. Wandering back and forth in the Mage Quarter, where it was hard to find your way if you didn't know it, would only get them lost.
 
@@ -138,6 +138,6 @@ Every time he thought of that statue that wasn't yet fully completed, seeing him
 
 He pointed at the forest to the southeast. "So, you think I'd let you go there and run into a bunch of monsters crawling out of the Twisting Nether to see whose fangs are longer?"
 
-"All right, all right, don't worry, Jace." Vic said quickly. "We won't go. But once things are over, once the situation over there improves, you can't stop us from going to see our son."
+"All right, all right, don't worry, Jace," Vic said quickly. "We won't go. But once things are over, once the situation over there improves, you can't stop us from going to see our son."
 
 "Fine," Jace said reluctantly.

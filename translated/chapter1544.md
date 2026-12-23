@@ -34,25 +34,25 @@ Grede was about to answer when his face suddenly changed. He coughed violently s
 
 "Get it away from me!" Grede waved his arm. "Don't you know? This stuff kills more Dark Irons every year than lava worms eat!"
 
-"So I really don't understand where you got the courage to challenge a black dragon to a drinking contest with Sulfuron Slammers." Vereesa said quietly.
+"So I really don't understand where you got the courage to challenge a black dragon to a drinking contest with Sulfuron Slammers," Vereesa said quietly.
 
-"I thought Sulfuron fire and the molten lava those oversized black lizards spit were different things." Grede mumbled as he sat down, glancing at Needleflame. "That Twilight woman told me the human girl had been sacrificed to their great master... scared the hell out of me. If we didn't still need her to get us into the Molten Core ritual, I'd have punched her mean face in."
+"I thought Sulfuron fire and the molten lava those oversized black lizards spit were different things," Grede mumbled as he sat down, glancing at Needleflame. "That Twilight woman told me the human girl had been sacrificed to their great master... scared the hell out of me. If we didn't still need her to get us into the Molten Core ritual, I'd have punched her mean face in."
 
 "I don't understand. Why does she still call that dark thing her 'great master'?" Vereesa looked at the demon, asking quietly. "Hasn't she been..."
 
-"Charm magic isn't total mind control." Morophil said. "She sees me as the supreme being in her life, the master she must obey in all things. But that doesn't mean she abandons her entire former life and beliefs and turns into a rigid puppet. That would be too boring, wouldn't it?"
+"Charm magic isn't total mind control," Morophil said. "She sees me as the supreme being in her life, the master she must obey in all things. But that doesn't mean she abandons her entire former life and beliefs and turns into a rigid puppet. That would be too boring, wouldn't it?"
 
-"This way she can keep running the whole Twilight's Hammer organization in Shadowforge City too." Jace said. "But can you guarantee she'll obey your orders from now until the ritual?"
+"This way she can keep running the whole Twilight's Hammer organization in Shadowforge City too," Jace said. "But can you guarantee she'll obey your orders from now until the ritual?"
 
-"In the embassy, it would have been hard to guarantee. So I'll try to keep her at the prison." Morophil said. "When I sent her to rescue you earlier in the embassy, the emergency meant I overlooked the various anti-demon wards and runes the Dark Iron dwarves had set up there. The magical interference almost made me lose control of her, which is why I had to chase after her. Thankfully we didn't fail at the last hurdle."
+"In the embassy, it would have been hard to guarantee. So I'll try to keep her at the prison," Morophil said. "When I sent her to rescue you earlier in the embassy, the emergency meant I overlooked the various anti-demon wards and runes the Dark Iron dwarves had set up there. The magical interference almost made me lose control of her, which is why I had to chase after her. Thankfully we didn't fail at the last hurdle."
 
-"You made the right call." Vereesa said quietly. "If Gerstahn hadn't shown up to take control of the situation so quickly, and those Twilight's Hammer members had surrounded us and told the flame guard and the dwarven soldiers who were coming back, we'd have been finished."
+"You made the right call," Vereesa said quietly. "If Gerstahn hadn't shown up to take control of the situation so quickly, and those Twilight's Hammer members had surrounded us and told the flame guard and the dwarven soldiers who were coming back, we'd have been finished."
 
 "That was the effect I was going for." Morophil smiled slightly. "Don't worry. I may not be as good at charming and enslaving as the sayaad queens, but in countless years of experience torturing and breaking the spirits of countless mortals and demons, I've learned how to use someone's boundless adoration for me to achieve my goals. Lady Gerstahn is far from the most powerful target I've ever manipulated. She wouldn't even rank in the top fifty."
 
 "That vain, pleasure-seeking little wretch is much more fragile than she looks. Maybe that's why the Twilight's Hammer leader gave her an Old God's stalk-eye to help her establish her rule here... That ogre knows perfectly well that without that Old God's help, his so-called 'lords' couldn't last three rounds against these second-rate warlocks in Shadowforge City."
 
-"Sounds like you've learned quite a bit from Gerstahn." Jace said.
+"Sounds like you've learned quite a bit from Gerstahn," Jace said.
 
 "Naturally, dear." Morophil tilted her head. "Of course, Ranger, we have you to thank for breaking that dream, tearing apart the stalk-eye's power, and stripping Lady Gerstahn of her protection, making all this possible."
 
@@ -62,13 +62,13 @@ Grede was about to answer when his face suddenly changed. He coughed violently s
 
 Grede grabbed the ale in front of Jace and downed half of it. "Honestly, I didn't do much, demon."
 
-"I didn't do much either." Sola said.
+"I didn't do much either," Sola said.
 
 "Well, I think I made a big contribution, Lady Sola." The imp sat in front of a plate, saying, "I think that woman is already fascinated by my deep understanding of demons and demonic souls..."
 
 Needleflame ate her candy piece by piece, sneaking glances at the group, especially Jace and Vereesa. She hadn't said a word.
 
-"Our operation isn't completely over yet." Jace said quietly. "We need to thoroughly investigate what Twilight's Hammer has stored in that embassy, see if there's anything useful — whether about the Old Gods or the Firelord."
+"Our operation isn't completely over yet," Jace said quietly. "We need to thoroughly investigate what Twilight's Hammer has stored in that embassy, see if there's anything useful — whether about the Old Gods or the Firelord."
 
 "If you ask me, let's wait till tomorrow." Grede glanced at the young black dragon. "Everyone's tired today. And at least this counts as a milestone victory. We should have a good drink, eat some... normal stuff to celebrate."
 
@@ -86,7 +86,7 @@ Needleflame ate her candy piece by piece, sneaking glances at the group, especia
 
 "What are you laughing at? You're a dwarf too! Ha!" Grede laughed loudly. The ranger's face went cold, unsure how to argue with that.
 
-"Mm, I want to play too." Sola said.
+"Mm, I want to play too," Sola said.
 
 "Everyone's coming. You too, warlock. And you two demons!" Grede pounded the table excitedly. "And you, little one!"
 
@@ -112,10 +112,10 @@ Needleflame held her cup, looked at them, then at Jace as he picked up his cloak
 
 Needleflame's mouth twitched, but she quickly suppressed it. She looked up and asked, "So... was I important this time?"
 
-"It wouldn't have worked without you." Jace said seriously.
+"It wouldn't have worked without you," Jace said seriously.
 
 Finally, a hint of smugness crept onto Needleflame's face. "Mm. For me to make such a big contribution, I have you and Lady Vereesa to thank."
 
 "Then you can carry me back to Stormwind on your back as thanks." Jace teased.
 
-"No. Way." Needleflame muttered, taking off the Chain of Will and putting it over Jace's head, then turned and vanished into the crowd.
+"No. Way," Needleflame muttered, taking off the Chain of Will and putting it over Jace's head, then turned and vanished into the crowd.

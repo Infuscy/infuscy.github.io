@@ -8,7 +8,7 @@ Grede followed the Stormwind gryphon keeper's advice to the letter — once they
 
 Because Stranglethorn, including the coastal areas, was full of troll villages and cities, with bat riders patrolling from time to time.
 
-After entering southern Stranglethorn, the calls of wild animals and the sea birds sweeping across the sky grew more frequent. At the edge of vision, between the dense forest, a grand yellow troll building stood tall behind layers of overlapping treetops. Cheers rang out from afar, still clearly audible even from such a distance.
+After entering southern Stranglethorn, the calls of wild animals and the sea birds sweeping across the sky grew more frequent. At the edge of vision, amid the dense forest, a grand yellow troll building stood tall behind layers of overlapping treetops. Cheers rang out from afar, still clearly audible even from such a distance.
 
 If Jace wasn't mistaken, that was the rumored Gurubashi Arena — a place that threw its doors open to any creature willing to pay in money or blood.
 
@@ -38,7 +38,7 @@ Perhaps because his voice was too sudden, or the smaller gryphon's approach was 
 
 "Why not?" Grede asked. "We heard there's a gryphon roost here!"
 
-"Booty Bay's gryphon roost is built above the Salty Sailor Tavern, boy of Thunderfist!" the dwarf stared at Grede. "And your gryphon is clearly overweight. The Baron here won't allow an Alterac Gryphon to land. The one who told you there was a gryphon roost — didn't he warn you?"
+"Booty Bay's gryphon roost is built above the Salty Sailor Tavern, boy of Thunderfist!" The dwarf stared at Grede. "And your gryphon is clearly overweight. The Baron here won't allow an Alterac Gryphon to land. The one who told you there was a gryphon roost — didn't he warn you?"
 
 "He did not," Grede muttered.
 
@@ -86,7 +86,7 @@ The three of them walked and chatted all the way to the road. Vereesa glanced do
 
 Jace followed her gaze and saw three trolls — two males and a female — crouching on the steps by the roadside, staring tensely in their direction. Or, to be precise, staring at Vereesa.
 
-Their upper bodies were bare, including the female troll, painted all over with dense beast totems and symbols whose meaning was unclear. Though they carried no weapons in hand, they had daggers, meat cleavers, and even axes strapped to their waists and legs of varying lengths.
+Their upper bodies were bare, including the female troll, painted all over with dense beast totems and symbols whose meaning was unclear. Though they carried no weapons in hand, they had daggers, meat cleavers, and even axes of varying lengths strapped to their waists and legs.
 
 Still, they never dared reach for those weapons, especially with the ranger before them meeting their gaze without flinching. Finally, the female troll said something, and all three stepped down the stairs at once, leaving warily one step at a time.
 

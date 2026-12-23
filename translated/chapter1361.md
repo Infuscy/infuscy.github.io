@@ -24,7 +24,7 @@ Jace took the pouch and opened it. It was already full of faintly glowing draene
 
 "You stole this many at once? Won't they notice?"
 
-"I didn't take them all at once." Needleflame said proudly. "And Lady Sosala put them to sleep with sleep magic easy. Those orcs slept sounder than a clefthoof about to die of old age. They won't even know they were hit with magic!"
+"I didn't take them all at once," Needleflame said proudly. "And Lady Sosala put them to sleep with sleep magic easy. Those orcs slept sounder than a clefthoof about to die of old age. They won't even know they were hit with magic!"
 
 "Plus, when the cult attacked the Auchenai priests a few days ago, a lot of warlocks took soul shards from Blackheart's treasury — many of them made from draenei souls. A lot of those warlocks died in the Auchenai catacombs. Who knows how many soul shards got left behind with the bodies?"
 
@@ -46,7 +46,7 @@ She looked at the pouch of soul shards in Jace's hand. "I don't think I'll live 
 
 "That's a normal lifespan for your kind, isn't it?" Jace said. "And you're growing so fast. A few hundred years and you'll be grown."
 
-"But this is Draenor." Needleflame said. "My father says this world is dying. And we have to struggle on in this dying world, because other worlds are even scarier for us."
+"But this is Draenor," Needleflame said. "My father says this world is dying. And we have to struggle on in this dying world, because other worlds are even scarier for us."
 
 Jace pressed his lips together. "Have you ever thought about coming back to Azeroth with us?"
 
@@ -70,21 +70,21 @@ He thought for a moment, then said, "Azeroth is a scary place — just like your
 
 After a long pause, Needleflame asked carefully, "What does my father say..."
 
-"He doesn't want to let you go." Jace said. "But I think he does hold out hope that you could live peacefully on the other side. He didn't say it outright — but the fact that he agreed says enough."
+"He doesn't want to let you go," Jace said. "But I think he does hold out hope that you could live peacefully on the other side. He didn't say it outright — but the fact that he agreed says enough."
 
-"Because if I can survive, it means all our kind could go back." Needleflame said quietly.
+"Because if I can survive, it means all our kind could go back," Needleflame said quietly.
 
-"The Dragonqueen might think so." Jace said. "But I can promise you — your father isn't expecting you to shoulder that burden for the whole flight by yourself. You're different from other black dragons. He might think you'd have a better chance over there. An easier time surviving."
+"The Dragonqueen might think so," Jace said. "But I can promise you — your father isn't expecting you to shoulder that burden for the whole flight by yourself. You're different from other black dragons. He might think you'd have a better chance over there. An easier time surviving."
 
 Needleflame rubbed her eyes, then asked, "And if I go there — will you help me?"
 
-"My power means nothing in that world." Jace smiled. "But there will be beings far mightier than me who want to help you, protect you. Like the Dragonqueen Alexstrasza I mentioned... your father must have spoken of her. She'll take good care of you. And beyond her, there are many wise and powerful Dragon Aspects. Once they see you, they'll know how important you are."
+"My power means nothing in that world." Jace smiled. "But there will be beings far mightier than me who want to help you, protect you. Like the Dragonqueen Alexstrasza I mentioned... your father must have spoken of her. She'll take good care of you. And beyond her, there are the other wise and powerful Dragon Aspects. Once they see you, they'll know how important you are."
 
 "But I don't trust them." Needleflame looked up. "I've heard those names... but I've never seen them. Never heard them speak. I only trust Sister Sola. And you."
 
 Jace couldn't help a small laugh. More like an involuntary cover for the stir of emotion inside.
 
-"That's a problem, then." He said. "If you come with us, you'd need to stay in human form most of the time. Don't you look down on humans?"
+"That's a problem, then," he said. "If you come with us, you'd need to stay in human form most of the time. Don't you look down on humans?"
 
 "I don't care." Needleflame's eyes grew wider and wider.
 
@@ -92,13 +92,13 @@ Jace couldn't help a small laugh. More like an involuntary cover for the stir of
 
 "Think about what?" Needleflame pressed.
 
-"Well, about what our chances are of surviving this portal business." Jace said.
+"Well, about what our chances are of surviving this portal business," Jace said.
 
 "Then you're saying yes?" Needleflame grabbed Jace by the collar.
 
 "Let go!" Jace smacked her hand away, then checked his surroundings to make sure no other orcs had noticed. "You're just a servant, little one. Don't disrespect a Karabor emissary."
 
-"I know, I know." Needleflame said impatiently. "You said yes."
+"I know, I know," Needleflame said impatiently. "You said yes."
 
 "So, you're not afraid of the danger on the other side?" Jace asked.
 

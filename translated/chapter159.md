@@ -72,7 +72,7 @@ The two of them stared at each other for a few seconds. Then the guard's eyes we
 
 He stood up and punched Jace in the shoulder. "You little bastard, Jace — I almost didn't recognize you!"
 
-He ducked his head and shoved the rest of the apple into Jace's hand, who winced in pain. "Here, quick, eat this. Have you eaten?"
+He ducked his head and shoved the rest of the apple into Jace's hand. Jace winced in pain. "Here, quick, eat this. Have you eaten?"
 
 "Not yet… been on a boat all day. Why'd you hit so hard — trying to kill your own son?"
 

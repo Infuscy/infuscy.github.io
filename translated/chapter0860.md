@@ -26,7 +26,9 @@ They dodged the giant's raised arm as it lifted its fist, flew around its back, 
 
 That was when Jace saw the white furbolgs standing on the other side of the Frostmaul giant, holding various bows and spears. These furbolgs were all quite large, but no matter how you looked at it, their hand weapons and thrown weapons were no match for this behemoth.
 
-The Frostmaul giant seemed to notice the sudden appearance of the green dragon. Its aged, elder-like head turned to track the ascending Somaelir. "I'm going in!"
+The Frostmaul giant seemed to notice the sudden appearance of the green dragon. Its aged, elder-like head turned to track the ascending Somaelir.
+
+"I'm going in!"
 
 Grede let go. A coil of lightning descended from the sky, wrapping around the warhammer he raised high. As he struck the back of the giant's neck in a blinding white flash —
 
@@ -38,7 +40,9 @@ Jace chanted a Shadow Bolt in midair and hurled it downward. When the dark light
 
 Vereesa, who had landed on the giant's body along with Grede, danced around on the swaying boulder with an arrow nocked for a while but couldn't find a suitable "weak point" to attack. After all, the giant was made of stone from head to tail — equally hard all over.
 
-"Keep smashing, Grede!" Vereesa had no choice but to shout. "Yeah, yeah, I'm on it, smashing now!"
+"Keep smashing, Grede!" Vereesa had no choice but to shout.
+
+"Yeah, yeah, I'm on it, smashing now!"
 
 Grede steadied himself on the giant's shoulder, gripped his hammer, and brought it down hard on the giant's face. The crackling lightning hammer caved a crater into the giant's cheek, solid and true.
 
@@ -96,7 +100,9 @@ Sola explained, "They're very grateful to us. This giant has been trying to walk
 
 A savage roar came from behind. There seemed to be a problem among the furbolgs — immediately followed by several shouts in the furbolg tongue. The furbolgs in front turned their heads in alarm. Sola looked over immediately.
 
-"Someone's fallen ill..." she murmured. "What illness?" Grede asked.
+"Someone's fallen ill..." she murmured.
+
+"What illness?" Grede asked.
 
 "They... aren't very clear," Sola said.
 
@@ -118,7 +124,7 @@ Sola immediately translated Jace's words to the furbolgs. All the furbolgs looke
 
 Several furbolgs held down the sick furbolg and pried his mouth open. The smaller furbolg poured the medicine in. Sola said, "They haven't received medicine from Timbermaw in a long time. Those found to be sick... must be killed immediately."
 
-Vereesa said, "Think about the journey here — passing through Everlook, avoiding the hunters, then crossing these cliffs surrounded by giants to get here. It probably takes half a month. It's harder than hard."
+Vereesa said, "Think about the journey here — passing through Everlook, avoiding the hunters, then crossing these cliffs surrounded by giants to get here. It probably takes half a month. It couldn't be any harder."
 
 After drinking the medicine, the furbolg quickly closed his eyes and fell into a peaceful sleep. Several furbolgs kept their spears trained on him, as if ready to kill him at any moment.
 

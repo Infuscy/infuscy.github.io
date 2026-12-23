@@ -54,7 +54,7 @@ Gakres's voice was still remarkably steady. A demon was a demon, after all.
 
 Hubouri, who'd just gotten Volis to sleep, looked up with a dazed expression at the hunter. "I'd only heard the legends myself."
 
-"We have no supplies left at all. There's no time, and no conditions to wait for Volis to wake up," Obrik said. "We rest a moment, then we have to move immediately toward Stonard. And there's no telling whether that creature might come after us again at any moment..."
+"We have no supplies left at all. There's no time, and no way to wait for Volis to wake up," Obrik said. "We rest a moment, then we have to move immediately toward Stonard. And there's no telling whether that creature might come after us again at any moment..."
 
 With that, he drank a mana potion, clutched a cloth bag, and began incanting. A faint arcane glow gathered in his hands. As he cast, the bag swelled again and again.
 

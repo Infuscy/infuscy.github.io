@@ -106,7 +106,7 @@ Shit!
 
 Jace threw himself to the side and rolled across the ground. The arcane missile slammed right into the spot he'd been standing, setting off a violent flash and explosion!
 
-Dirt and sand sprayed up and rained across his back. Jace scrambled to his feet, about to run — and his vision was struck by another missile. The violent blast nearly knocked him flat. If he went down at a critical moment like this, he was done for! This was a mage… a powerful mage, quite possibly stronger by an order of magnitude than those posers he'd seen in the Mage Quarter. Jace could feel his own heartbeat pounding so hard he could sense it in his eardrums. He pumped his arms and ran for all he was worth, never mind what was behind him.
+Dirt and sand sprayed up and rained across his back. Jace scrambled to his feet, about to run — when another missile struck. The violent blast nearly knocked him flat. If he went down at a critical moment like this, he was done for! This was a mage… a powerful mage, quite possibly stronger by an order of magnitude than those posers he'd seen in the Mage Quarter. Jace could feel his own heartbeat pounding so hard he could sense it in his eardrums. He pumped his arms and ran for all he was worth, never mind what was behind him.
 
 He didn't stop until he'd sprinted between a few of the houses. When he finally looked back, the naga was gone.
 
@@ -122,7 +122,7 @@ Why was there a naga here, of all things?
 
 Or had these murlocs been driven here by the naga? Was their real objective to harass Stormwind?
 
-What the hell was going on.
+What the hell was going on?
 
 Jace did his best to throw all this wild speculation out of his head. Right now, killing this naga was priority number one. Everything else was secondary. Kill this naga…
 

@@ -54,11 +54,11 @@ Jace shook the rainwater off his cloak. "I heard Karazhan's tower top could conn
 
 "Something like that." Jace grabbed at his hair. "But if there's no passage to some strange place here, then what's this door for? There's nothing outside."
 
-"Well, in the past... it seems there was." Khadgar said. "But that was when Medivh was still alive. Besides, even if there was still a passage to the Twisting Nether here, do you think Aegwynn would have just left it alone after coming through?"
+"Well, in the past... it seems there was," Khadgar said. "But that was when Medivh was still alive. Besides, even if there was still a passage to the Twisting Nether here, do you think Aegwynn would have just left it alone after coming through?"
 
 Khadgar had a point. Jace thought so too. But he wouldn't have been comfortable without checking the tower top himself.
 
-"Still, that has nothing to do with this door." Khadgar explained. "In the past, this led to the Chess Room. Remember that sealed door in the Chess Room? There was an outer tower that connected up here. But it's the same tower that was destroyed by the arcane storm below — probably wrecked at the same time."
+"Still, that has nothing to do with this door," Khadgar explained. "In the past, this led to the Chess Room. Remember that sealed door in the Chess Room? There was an outer tower that connected up here. But it's the same tower that was destroyed by the arcane storm below — probably wrecked at the same time."
 
 "I see," Jace said.
 
@@ -84,7 +84,7 @@ The scene was so vivid that Jace felt he was on the verge of believing it. He im
 
 He studied Jace's expression and said, "I thought as a shadow magic user you'd be able to handle this grimoire's power, but it seems you're struggling too. Are you sure you still want to take it?"
 
-"Definitely. Feels good, actually." Jace said calmly.
+"Definitely. Feels good, actually," Jace said calmly.
 
 "Hmph. I doubt it. But come with me first to test the Curator's operation." Khadgar beckoned. "Ask him for help with some tests, like last time you talked to him."
 
@@ -114,7 +114,7 @@ Jace froze. Khadgar panicked.
 
 "You joked first, Mr. Jace Sesso," the Curator said. "This area is not accessible to visitors of any clearance level."
 
-"Just like this tower — old, boring jokes." Jace said. "What if I hadn't asked if you were joking?"
+"Just like this tower — old, boring jokes," Jace said. "What if I hadn't asked if you were joking?"
 
 "No comment." The Curator's voice turned cold.
 

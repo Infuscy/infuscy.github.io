@@ -104,7 +104,7 @@ At this moment, he suddenly felt the demon he was controlling with Asphyxiate be
 
 The effects of Cripple were fading…
 
-Seizing this opportunity, Morophil roared and shattered all of Jace's control magic in an instant. The fel runes all over her body — even her fel horns — blazed with flames. The short blade in her remaining hand also erupted in fire. The demonic power binding her had been completely thrown off. Jace could feel that the Shadow resistance granted by her fel runes was no weaker than that of the Satyr Lord Vyletongue in Maraudon!
+Seizing this opportunity, Morophil roared and shattered all of Jace's control magic in an instant. The fel runes all over her body — even her fel horns — blazed with flames. The blade in her remaining hand also erupted in fire. The demonic power binding her had been completely thrown off. Jace could feel that the Shadow resistance granted by her fel runes was no weaker than that of the Satyr Lord Vyletongue in Maraudon!
 
 After all, those had been copied directly from Vyletongue's hide…
 
@@ -126,7 +126,7 @@ Especially compared to the one Kallrez had cast personally, and that had been wh
 
 "It scared the hell out of me." At this point the imp poked his head out from behind a stone. "I thought you were done for, sayaad!"
 
-The succubus paid it no mind. Instead, she straddled Jace's legs, propped his shoulders, and said, "You tortured me with so many dreadful spells, Master. You're really not planning to compensate me a little?"
+The succubus paid it no mind. Instead, she straddled Jace's legs, propped herself on his shoulders, and said, "You tortured me with so many dreadful spells, Master. You're really not planning to compensate me a little?"
 
 Morophil's height was already nearly 1.7 meters at this point. When she leaned in this close, pressing down on Jace's shoulders and looking down at him, Jace suddenly felt… as if she'd become a different demon altogether.
 
@@ -142,7 +142,7 @@ The succubus slowly raised her body, then gradually lowered it bit by bit. She s
 
 "Has it been that long?" Jace asked.
 
-"I mean fighting," Morophil opened her eyes and stared at him. "Fighting a caster like you is a pleasure no lesser than physical ecstasy."
+"I mean fighting," Morophil opened her eyes and stared at him. "Fighting a caster like you is a pleasure no less than physical ecstasy."
 
 "Ah, so from now on we could use fighting practice to replace… this, how about it?" Jace asked.
 

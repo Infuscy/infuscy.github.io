@@ -10,7 +10,7 @@ Sabellian flapped his massive wings twice, leveling his flight speed slightly. "
 
 "So just how long did you stay in Honor Hold?" Jace asked.
 
-"Long enough for several of Lady Alleria Windrunner's subordinates to fall madly in love with me, Jace Sesso." Sabellian said with considerable pride. "I guarantee you, if they hadn't died in Draenor's destruction and were still alive today, they'd still be pining over the unforgettable dreams that the charming Baron Sablemane gave them."
+"Long enough for several of Lady Alleria Windrunner's subordinates to fall madly in love with me, Jace Sesso," Sabellian said with considerable pride. "I guarantee you, if they hadn't died in Draenor's destruction and were still alive today, they'd still be pining over the unforgettable dreams that the charming Baron Sablemane gave them."
 
 "Those dreams were far more exquisite than anything Queen Ysera could offer — what's the point of some flowers and grass you can barely make out even with your eyes wide open? I brought them pleasures they could never experience in centuries of dull existence..."
 
@@ -38,7 +38,7 @@ The further north they went, the more aggressive the rock "waves" thrown up by v
 
 Every time Sabellian swooped past one of those towering spikes, Jace felt his scalp prickle, always expecting that a slight acceleration would send him crashing into one and piercing straight through his body.
 
-After flying for just under two or three days, these blades and spikes filled the entire horizon. Sabellian climbed higher and higher, and they had reached Blade's Edge Mountains.
+After flying for two or three days, these blades and spikes filled the entire horizon. Sabellian climbed higher and higher, and they had reached Blade's Edge Mountains.
 
 Jace had always been a bit puzzled. Even now, many races on Draenor still liked to call this place "Gorgrond," especially some older orcs and ogres.
 
@@ -58,7 +58,7 @@ Jace hugged one of the thick, sturdy horns on Sabellian's neck tightly, glancing
 
 "I thought we'd built enough trust from the Hellfire Citadel trip!" Jace shouted forward.
 
-"Trust?" Sabellian slightly bared his iron-lock reptilian lips. "You want me to trust a cunning warlock who lies through his teeth and doesn't show a single flicker of emotion when deceiving orcs? Do you think I'm that little girl who ranks among the most naive dragons in the entire Emerald Dream?"
+"Trust?" Sabellian slightly curled his iron-hard reptilian lips. "You want me to trust a cunning warlock who lies through his teeth and doesn't show a single flicker of emotion when deceiving orcs? Do you think I'm that little girl who ranks among the most naive dragons in the entire Emerald Dream?"
 
 Jace smiled. "Right back at you, Prince Sabellian."
 

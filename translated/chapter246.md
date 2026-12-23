@@ -26,7 +26,7 @@ So, until when did he plan to keep pushing the blame onto the shadow?
 
 Amy patted the table lightly, displeased. "I finally get to treat you once, and you're pulling this? If you're like that, I'm not eating."
 
-"Then I'll have the crab cake. Something sweet — I've got a magic class this afternoon," Jace said.
+"Then I'll have the cream cake. Something sweet — I've got a magic class this afternoon," Jace said.
 
 The female mage smiled. "Good choice. Archmage Antonidas believes that food and drink, especially sweets, are the healthiest way to replenish mana."
 

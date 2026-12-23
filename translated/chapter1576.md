@@ -36,7 +36,7 @@ At that moment, Needleflame loosened her grip on Jace's hand. She'd held against
 
 Jace pulled his hand back. His fingers had nearly gone numb from her scorching grip.
 
-"The winter from the north grows more vicious by the day. This cold is not from Khaz Modan's snowy peaks, but from much farther away." Executus said, turning to look at the two Flamewaker priests behind him. He said something in a barely intelligible language, and the two priests gathered near the throne.
+"The winter from the north grows more vicious by the day. This cold is not from Khaz Modan's snowy peaks, but from much farther away," Executus said, turning to look at the two Flamewaker priests behind him. He said something in a barely intelligible language, and the two priests gathered near the throne.
 
 Farther north? That must be Northrend.
 
@@ -84,9 +84,9 @@ Amid the Flamewakers' deafening chant and the lava lake's roaring echo across th
 
 "What is it?" Sola asked.
 
-Jace mouthed a "F" sound. Sola's eyes widened slightly. She glanced at his staff and immediately understood his plan.
+Jace mouthed an "F" sound. Sola's eyes widened slightly. She glanced at his staff and immediately understood his plan.
 
-"After it hits, make sure to help dispel it for the others." Jace warned.
+"After it hits, make sure to help dispel it for the others," Jace warned.
 
 Sola nodded firmly and downed the potion in one go. Vereesa and Needleflame noticed their exchange, looked at each other, and more or less figured it out. It wasn't their first time enduring Jace's Fear spell.
 
@@ -104,4 +104,4 @@ Executus's enormous body -- so big it sent a chill down one's spine -- trembled 
 
 This was their best chance.
 
-"Go." Jace said quietly.
+"Go," Jace said quietly.

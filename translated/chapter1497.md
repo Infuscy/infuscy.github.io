@@ -44,7 +44,7 @@ Sola's eyes went wide as she whipped around to stare at Jace. Needleflame burst 
 
 "Yeah, yeah, I want to see the monsters in the Violet Hold, Jace Sesso... Come on, didn't the king of Dalaran give you a ring for access to anywhere in Dalaran? Didn't Sola say the Violet Hold held the most terrifying monsters in the world? Are the ones you mentioned that want to harm me in there?"
 
-"Uh." Jace mumbled. "Probably. Not. And that ring was for the library, not the prison, Needleflame."
+"Uh," Jace mumbled. "Probably. Not. And that ring was for the library, not the prison, Needleflame."
 
 "I want to see it," Needleflame said.
 
@@ -82,7 +82,7 @@ Amy took the string. She looked at Jace with something like reluctance in her ey
 
 "The gift I'm giving you has nothing to do with that 'task.'" Jace gave the bundle a meaningful glance. "Open it."
 
-Amy hummed softly, slowly opening the bundle and the box inside. A pair of blue sheepskin soft boots emerged.
+Amy hummed softly, slowly opening the bundle and the box inside. A pair of blue goatskin soft boots emerged.
 
 At first, she put on a surprised expression. But Jace could tell she was happier about the fact that he'd given her a gift than about the gift itself. The surprise didn't last long, though — her expression seemed to freeze on her face, and her inner mood quickly shifted.
 
@@ -94,7 +94,7 @@ The mage frowned, tilted her head uncertainly, looked at the side of the boots, 
 
 "No." She looked up, asking cautiously, "These boots are beautiful. I really like them... but do you know what they are?"
 
-"Blue sheepskin soft boots." Jace crossed his arms. Seeing Amy still staring at him, he added, "I heard they're favored by frost mages, so I got them for you."
+"Blue goatskin soft boots." Jace crossed his arms. Seeing Amy still staring at him, he added, "I heard they're favored by frost mages, so I got them for you."
 
 "True, mages would love these boots. But you really don't know what they are." Amy muttered a bit nervously, then said, "If someone else gave me these shoes, I wouldn't think much of it... but you, Jace, you..."
 

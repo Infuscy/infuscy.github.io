@@ -54,21 +54,21 @@ Of course, no one said anything. Until Needleflame seemed to realize Vereesa had
 
 "Aren't you afraid to meet your aunt?" Vereesa asked.
 
-"I'm... not afraid." Needleflame said quietly. "I have a lot of questions for her too."
+"I'm... not afraid," Needleflame said quietly. "I have a lot of questions for her too."
 
 "Did I hear that right?" Grede blinked. "You want to go to Kalimdor, to Onyxia's lair, and then... ask a lot of questions?"
 
-"Onyxia was gravely wounded in Stormwind, and then Nefarian hurt her too. She's probably still alive, but not far from death." Vaelastrasz said. "As an ancient dragon older and stronger than I am, she can't recover in just a few years, Lord Thunderfist. I think even if she's ready to fight to the death, she won't have much threat left. If she wants to save her remaining unborn offspring, she'd better be smart and choose to cooperate."
+"Onyxia was gravely wounded in Stormwind, and then Nefarian hurt her too. She's probably still alive, but not far from death," Vaelastrasz said. "As an ancient dragon older and stronger than I am, she can't recover in just a few years, Lord Thunderfist. I think even if she's ready to fight to the death, she won't have much threat left. If she wants to save her remaining unborn offspring, she'd better be smart and choose to cooperate."
 
 "That actually makes sense," Grede said.
 
 "You in, Grede?" Jace asked.
 
-"Of course." The dwarf said. "That Prince of Air's head promised me payment that hasn't arrived yet. How could I miss it? Besides, staying next to a green dragon saves a lot on healing potions. Even if there's nothing else, just saving that money is worth it."
+"Of course," the dwarf said. "That Prince of Air's head promised me payment that hasn't arrived yet. How could I miss it? Besides, staying next to a green dragon saves a lot on healing potions. Even if there's nothing else, just saving that money is worth it."
 
 "How is it your payment? I should get a share at least," the elf said.
 
-"What's a moneybags like you butting in for?" The dwarf shot back.
+"What's a moneybags like you butting in for?" the dwarf shot back.
 
 "What about me?" Jace asked.
 

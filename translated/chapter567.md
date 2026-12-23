@@ -50,7 +50,7 @@ As the dwarf spoke, Vereesa, chewing her dried meat, glanced sideways at him.
 
 With that, Grede's stomach growled loud and clear.
 
-Mosa pulled a spindle-shaped yellow fruit from the waterskin she'd tossed aside. She tore off a section of the rough peel, revealing bright red flesh, and handed it over. Grede took it with a smile, thanked her, and bit off half in one go. He handed the rest back to the tauren.
+Mosa pulled a spindle-shaped yellow fruit from the pouch she'd tossed aside. She tore off a section of the rough peel, revealing bright red flesh, and handed it over. Grede took it with a smile, thanked her, and bit off half in one go. He handed the rest back to the tauren.
 
 Mosa shook her head, indicating she wasn't hungry. Grede happily ate the rest, red juice all over his face. He licked his lips back and forth with his tongue and even sucked on each finger several times — clearly it was pretty tasty.
 
@@ -78,7 +78,7 @@ Mosa patted the stone wall beside her, then waved her hand. "Here. Terramok. Eve
 
 "Hah." Grede leaned against the wall. "Have you ever heard of the legendary hunter Nesingwary?"
 
-Jace looked at Grede and thought for a moment. Of course he knew Hemet Nesingwary — after all, that was the most famous hunter crew in the entire game, hunting from Stranglethorn Vale to Nagrand, then slaughtering their way up to Northrend, and even more dangerous places…
+Jace looked at Grede and thought for a moment. Of course he knew Hemet Nesingwary — after all, his was the most famous hunter crew in the entire game, hunting from Stranglethorn Vale to Nagrand, then slaughtering their way up to Northrend, and even more dangerous places…
 
 But he figured that if he said any more, there'd be no explaining how he'd learned it from library books. So he simply shook his head.
 

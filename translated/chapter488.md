@@ -42,7 +42,7 @@ He turned his head. A small mushroom was growing at a visible speed right behind
 
 "Mushroom..." he murmured.
 
-"What mushroom?" The nearest Hubouri glanced back. He flicked his eyes to the mushroom under Jace's foot — but then his gaze lifted.
+"What mushroom?" Hubouri, the nearest, glanced back. He flicked his eyes to the mushroom under Jace's foot — but then his gaze lifted.
 
 Jace caught the shift in his expression and looked where he was looking.
 

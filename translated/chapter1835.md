@@ -22,13 +22,13 @@ Sure enough, a group of Lordaeron soldiers in chainmail, armed with crossbows, r
 
 The human had black hair and a stern expression. The orc looked around warily at the group and said, in fairly fluent Common, "Are you planning to avenge the demon?"
 
-"That felguard wasn't summoned by your warlock." The paladin said.
+"That felguard wasn't summoned by your warlock," the paladin said.
 
-"No." The orc said. "Orgrim Doomhammer expelled and executed all demon worshippers long ago. I understand your suspicion. That demon had no wings — it couldn't have flown from the island. But that could also mean something else."
+"No," the orc said. "Orgrim Doomhammer expelled and executed all demon worshippers long ago. I understand your suspicion. That demon had no wings — it couldn't have flown from the island. But that could also mean something else."
 
-"The demons are performing summoning rituals in this forest too." The paladin said.
+"The demons are performing summoning rituals in this forest too," the paladin said.
 
-"It's more than a simple ritual." The orc said. "So, are you going to waste more time on me, or are you going to follow our scouts to find the portal that might already be built?"
+"It's more than a simple ritual," the orc said. "So, are you going to waste more time on me, or are you going to follow our scouts to find the portal that might already be built?"
 
 The paladin's brow furrowed. Then he raised his hand and shouted, "Lower your crossbows, soldiers. May the Holy Light protect us..."
 
@@ -40,11 +40,11 @@ High above, beneath the thick clouds, a magister riding a gryphon clutched at hi
 
 "This isn't our first mission, elf!" Grede stared at the shadows flickering between the trees, shouting back over his shoulder, "Unless you've got something new that can blow that portal sky-high, save your breath!"
 
-"The last time, the magister council didn't anticipate the portal having such a powerful protective barrier!" The magister shouted. "This time we need to fly higher. We have to chant the incantation early and detonate the arcane bombs midair to maximize their damage against the barrier!"
+"The last time, the magister council didn't anticipate the portal having such a powerful protective barrier!" the magister shouted. "This time we need to fly higher. We have to chant the incantation early and detonate the arcane bombs midair to maximize their damage against the barrier!"
 
 "I thought our target was the portal itself!" Grede bellowed.
 
-"We left in too much of a hurry. You still don't understand the Kirin Tor's intentions, High King!" The elven magister yelled. "Right now we're support. The arcane bombs are meant to put pressure on the portal, coordinating with the Kirin Tor!"
+"We left in too much of a hurry. You still don't understand the Kirin Tor's intentions, High King!" the elven magister yelled. "Right now we're support. The arcane bombs are meant to put pressure on the portal, coordinating with the Kirin Tor!"
 
 "They're fully prepared to use the ley line network on Lordamere Lake to strike back at the portal!"
 
@@ -56,7 +56,7 @@ High above, beneath the thick clouds, a magister riding a gryphon clutched at hi
 
 "What about Jace Sesso?" Grede whipped his head toward the magister and bellowed, "Did Jace Sesso make it back to Dalaran?!"
 
-"I don't know, High King." The magister shouted. "The messenger knights didn't mention Master Sesso's whereabouts."
+"I don't know, High King," the magister shouted. "The messenger knights didn't mention Master Sesso's whereabouts."
 
 "Damn it!" Grede gritted his teeth, then looked at the gryphon rider beside him. "Jace Sesso's fine, right? He's always been lucky — way luckier than Khadgar! And if things got really hairy, he'd drain that mage dry with dark magic before saving his own hide. If Khadgar's alive, that means..."
 
@@ -82,7 +82,7 @@ And today, all those former enemies and rivals were forced to stand together —
 
 "For Khaz Modan! For Grim Batol!" The gryphon riders roared back.
 
-"And one more thing, Wildhammers!" The magister shouted. "This time, do NOT try to summon lightning and hurl the bombs like they're warhammers. The arcane bombs are extremely unstable..."
+"And one more thing, Wildhammers!" the magister shouted. "This time, do NOT try to summon lightning and hurl the bombs like they're warhammers. The arcane bombs are extremely unstable..."
 
 "We know! We know!" Grede bellowed. "You've warned us a thousand times, elf!"
 

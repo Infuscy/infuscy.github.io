@@ -40,7 +40,7 @@ Jace didn't really mind that the people of Duskwood had no idea about their adve
 
 "How so?" Jace grew alert and set down his glass.
 
-"The Alliance found a way to bring the Sons of Lothar back through the Dark Portal — that's definitely a good deed worthy of the Light's attention." The bartender muttered while wiping a glass. "I figure the Light manifested and drove away the darkness here."
+"The Alliance found a way to bring the Sons of Lothar back through the Dark Portal — that's definitely a good deed worthy of the Light's attention," the bartender muttered while wiping a glass. "I figure the Light manifested and drove away the darkness here."
 
 Jace nodded slowly. The bartender watched his expression and said, "I know you mages won't believe it, but everything's connected. The most important lesson I've learned in all my years is that the things you overlook are often the most crucial, and the things you think are unrelated usually end up tangled together."
 
@@ -54,7 +54,7 @@ Jace nodded slowly. The bartender watched his expression and said, "I know you m
 
 "Hasn't the king's army gone to smash their hideouts?" Jace asked.
 
-"You're from Lordaeron, so you might not know — there are countless caves the jungle trolls dug in those southern mountains over the years, plus buildings carved with masks and monster motifs." The bartender said. "In the past, elven rangers and the Wizard's Sanctum organized searches... killed some ogres too, but more and more of them keep gathering from Khaz Modan and Stranglethorn, playing hide-and-seek with the Alliance in the mountains. And ogres can do magic too, mage. They just look dumb — might not be any worse at it than you."
+"You're from Lordaeron, so you might not know — there are countless caves the jungle trolls dug in those southern mountains over the years, plus buildings carved with masks and monster motifs," the bartender said. "In the past, elven rangers and the Wizard's Sanctum organized searches... killed some ogres too, but more and more of them keep gathering from Khaz Modan and Stranglethorn, playing hide-and-seek with the Alliance in the mountains. And ogres can do magic too, mage. They just look dumb — might not be any worse at it than you."
 
 "Provocation won't work either, sir." Jace rubbed the rim of his glass. "I'm heading to Stormwind. Not on the way."
 

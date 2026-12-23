@@ -48,7 +48,7 @@ Even if he hadn't personally slain Deathwing, the name Jace Sesso must have spre
 
 Then again, that last point was hard to say too. Maybe there was some wild green dragon that hadn't been in contact with Ysera or even the Emerald Dream in ages and was out of the loop.
 
-And even Neltharion's necklace — Grede needed to use earth magic to unleash the necklace's power before black dragons could detect it. The last time Vereesa had used that necklace was about a month ago. Besides, the earring was meant to conceal its wearer's aura in the first place — how could it release enough magical power to draw attention?
+And even Neltharion's necklace — Grede needed to use earth magic to unleash the necklace's power before black dragons could detect it. The last time Vereesa had used that earring was about a month ago. Besides, the earring was meant to conceal its wearer's aura in the first place — how could it release enough magical power to draw attention?
 
 His mind churned through all of this in a few seconds, but beyond raising more questions, it did no good. Better to ask a few more questions.
 

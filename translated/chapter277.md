@@ -64,7 +64,7 @@ Ursula swallowed. "Jace, you scared me half to death just now… I really didn't
 
 "Now that it's proven to work, I can try contacting people to buy it directly." Ursula caught her breath. "If this batch of potion can be sold to mages at a good price, Gakin might agree to connect me with the Dark Iron dwarves. Before I knew whether it would work, asking him to arrange something like that once — if it failed… it would be too much wasted effort."
 
-"Fine," Jace said. "I'll also need some Shadow Protection Potions, Ursula. This time I want the strong kind — the sort that can only eat half a shadow spell, I don't think that's enough anymore."
+"Fine," Jace said. "I'll also need some Shadow Protection Potions, Ursula. This time I want the strong kind — the sort that only eats half a shadow spell isn't enough anymore, I think."
 
 "How many do you want?"
 

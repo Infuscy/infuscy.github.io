@@ -20,7 +20,7 @@ Jace said quietly, "Maybe I'm just heading to Dalaran to sell potions."
 
 Ursula patted the coin pouch at her belt. "Then you'd be losing a hell of a money-making opportunity… Want me to take the rest of the money back? Otherwise I'm afraid you'll starve to death halfway through your smuggling trip."
 
-"I won't starve to death even if I do die." Jace pulled a scroll from the demon bag slung over his shoulder and handed it to Ursula. "Keep the money. Just hold onto this for me."
+"Even if I die, it won't be from starving." Jace pulled a scroll from the demon bag slung over his shoulder and handed it to Ursula. "Keep the money. Just hold onto this for me."
 
 "What is it?" Ursula asked.
 
@@ -28,7 +28,7 @@ Ursula patted the coin pouch at her belt. "Then you'd be losing a hell of a mone
 
 "Zardeth will be thrilled to see this. This really is a gift when it's needed most." Ursula took the scroll and unrolled it a little to glance at it. "My Demonic isn't quite up to snuff, but Erlan did mention before that Zardeth was planning to try summoning a more powerful demon servant. The reason he never went ahead with it was that he wasn't confident he could handle whatever he called over."
 
-"I promised Zardeth I'd bring the results of the Kalimdor trip back to him. Consider the promise kept." Jace said. The alchemist rolled the scroll back up, thought for a moment, then asked, "So how long are you actually going to be gone?"
+"I promised Zardeth I'd bring the results of the Kalimdor trip back to him. Consider the promise kept," Jace said. The alchemist rolled the scroll back up, thought for a moment, then asked, "So how long are you actually going to be gone?"
 
 "That's the thing," Jace said. "I don't know how long. So anything I can help with, I'll help with."
 

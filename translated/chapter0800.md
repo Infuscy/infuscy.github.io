@@ -4,7 +4,7 @@
 
 "Did you tell her my real identity?" Jace asked the goblin.
 
-Before Mixxelder could speak, Sylia said with a laugh, "News of Vereesa Windrunner's arrival in Booty Bay has reached every forest troll's ear here. And the human accompanying her is unquestionably Jace Sesso himself. You didn't think I'd be ignorant of the outside world just because I live alone in that cramped cave, did you?"
+Before Mithershield could speak, Sylia said with a laugh, "News of Vereesa Windrunner's arrival in Booty Bay has reached every forest troll's ear here. And the human accompanying her is unquestionably Jace Sesso himself. You didn't think I'd be ignorant of the outside world just because I live alone in that cramped cave, did you?"
 
 "All right. Good to see you again, Sylia," Jace said flatly.
 

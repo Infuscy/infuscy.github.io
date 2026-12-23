@@ -66,7 +66,7 @@ Jace looked up. Khadgar answered beside him. "She saw herself wielding Ulthalesh
 
 "On the contrary — the villains, the corrupted artifacts, Prince Nefarian, the Scepter of Sargeras — all have been destroyed by him! That proves he can control its power. That he can suppress this so-called curse."
 
-"Is Lady Aegwynn completely unaware of this?" She continued. "And just because she couldn't do something, does that mean no one else can? She doesn't believe she can resist Ulthalesh's curse, so she thinks Jace can't either?"
+"Is Lady Aegwynn completely unaware of this?" she continued. "And just because she couldn't do something, does that mean no one else can? She doesn't believe she can resist Ulthalesh's curse, so she thinks Jace can't either?"
 
 "But what if she has a way now?" Khadgar looked back at the green dragon. "What if she now knows a method to break out of this cycle for good? What if she's finally found an opportunity, an ultimate solution that her teacher — the former Guardian — couldn't find for over a hundred years? What if she knows how to prevent that prophecy from coming true?"
 

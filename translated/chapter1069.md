@@ -8,7 +8,7 @@ Jace looked up and noticed the catfish had vanished without a trace at some poin
 
 "Where'd it go?" Grede asked.
 
-"It fled." Vereesa said, a hint of uncertainty in her voice. "I think… there's something ahead it doesn't dare face."
+"It fled," Vereesa said, a hint of uncertainty in her voice. "I think… there's something ahead it doesn't dare face."
 
 "Coward." Grede asked, "What's up ahead?"
 

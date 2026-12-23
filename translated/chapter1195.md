@@ -42,7 +42,7 @@ Amy raised her eyes to the ceiling of the Tower of Ilgalar, then slowly nodded. 
 
 "Are you going to stop us, Amy?" Jace asked.
 
-"I am a member of the Kirin Tor, but first and foremost I'm a daughter of Elwynn, Jace," Amy said. "I may not miss her the way Vereesa misses her sister, but I want the Sons of Lothar to come home just as much. But in Dalaran, this is… fundamentally a matter that cannot be brought up. Some time ago, a few mages proposed to the Kirin Tor Council that they could use the teleportation coordinates brought back from Draenor to go back and search for surviving members of the Expedition. But now, most of those mages have either kept their mouths tightly shut or been expelled from the Kirin Tor. That's how seriously Archmage Antonidas takes this matter."
+"I am a member of the Kirin Tor, but first and foremost I'm a daughter of Elwynn, Jace," Amy said. "I may not miss them the way Vereesa misses her sister, but I want the Sons of Lothar to come home just as much. But in Dalaran, this is… fundamentally a matter that cannot be brought up. Some time ago, a few mages proposed to the Kirin Tor Council that they could use the teleportation coordinates brought back from Draenor to go back and search for surviving members of the Expedition. But now, most of those mages have either kept their mouths tightly shut or been expelled from the Kirin Tor. That's how seriously Archmage Antonidas takes this matter."
 
 Amy closed her eyes and agonized for a while before asking, "If I refuse to help, aren't you afraid I'll leak this to the Kirin Tor, Jace?"
 

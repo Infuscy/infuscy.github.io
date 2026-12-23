@@ -34,7 +34,7 @@ Jace bent down to check the array the succubus had redrawn. "I might need you to
 
 "Let Lord Sabellian give you a disguise spell!" The imp suggested.
 
-"Turning her into a new fel orc to enter the Shadow Labyrinth wouldn't be a problem." Jace said. "But a fel orc suddenly appearing? Vorpil would never let her into the most important Screaming Hall. We earned this trust by helping him defeat Exarch Maladaar and execute Blackheart. She'll just have to go invisible the old way."
+"Turning her into a new fel orc to enter the Shadow Labyrinth wouldn't be a problem," Jace said. "But a fel orc suddenly appearing? Vorpil would never let her into the most important Screaming Hall. We earned this trust by helping him defeat Exarch Maladaar and execute Blackheart. She'll just have to go invisible the old way."
 
 The succubus shook her head. "But the depths of that palace are full of Eyes of Kilrogg, master. I can barely avoid the outer ones. What about the most important Screaming Hall?"
 
@@ -44,25 +44,25 @@ Jace crossed his arms. "That's the interesting part. The Screaming Hall is packe
 
 Jace said, "The key now is, you've met Vorpil before. Do you think you can successfully control him with mental magic now?"
 
-"His will is strong, master. I can only try." Morophil said. "If you could find a way to drain his mana first, I think it'd be almost certain."
+"His will is strong, master. I can only try," Morophil said. "If you could find a way to drain his mana first, I think it'd be almost certain."
 
-"Mana burn." Jace said. "I can burn through it fast."
+"Mana burn," Jace said. "I can burn through it fast."
 
 The succubus switched which leg was crossed and asked, "Does that mean open combat with Vorpil in the Screaming Hall? In front of all those elite Shadow Council members? Aren't you worried all the orcs outside will panic?"
 
-"It won't be us fighting him openly. He'll come after us first." Jace said. "Don't worry. Sabellian and I have already worked out how to calm the Shadow Council."
+"It won't be us fighting him openly. He'll come after us first," Jace said. "Don't worry. Sabellian and I have already worked out how to calm the Shadow Council."
 
 "Actually, this time I'm not going after Vorpil. I'm waiting for Vorpil to come after me. Sabellian will pretend to scheme with Vorpil on an assassination — an assassination targeting me. He'll lure me into the depths of the Screaming Hall, use Murmur's sound energy to disrupt my casting, and kill me..."
 
 "He's after Ulthalesh?" Morophil smiled. "And you'll use that to frame him as a traitor who betrayed the Burning Legion for treasure..."
 
-"Exactly." Jace said.
+"Exactly," Jace said.
 
 "I wonder what you've all been cooking up in there. Sounds interesting." The succubus chuckled, looked up at the dark chamber, and asked, "What about this place?"
 
-"I'll do this after all the ethereal scrolls are transmitted. Then I'll burn this place down, or collapse it. Leave no trace." Jace said. "So I need to start the communication ritual now. But Needleflame isn't back yet, and I'm almost out of mana potions."
+"I'll do this after all the ethereal scrolls are transmitted. Then I'll burn this place down, or collapse it. Leave no trace," Jace said. "So I need to start the communication ritual now. But Needleflame isn't back yet, and I'm almost out of mana potions."
 
-"No need to rush. She hasn't been gone that long." Morophil said. "Give her some time to fly. She's just a little thing whose horns haven't even grown much."
+"No need to rush. She hasn't been gone that long," Morophil said. "Give her some time to fly. She's just a little thing whose horns haven't even grown much."
 
 "Sounds like you two get along well?" Jace asked.
 
@@ -72,15 +72,15 @@ The succubus switched which leg was crossed and asked, "Does that mean open comb
 
 "Don't flatter yourself." The succubus's face went cold as she glanced at him. "You're neither clever, nor wicked, nor a menace. You're just an irrelevant booger."
 
-"KAA!" The imp was so angry a ball of fel fire burst from under its feet, almost shooting to the ceiling before Jace caught it mid-air with a "ow" and threw it away.
+"KAA!" The imp was so angry a ball of fel fire burst from under its feet, almost shooting to the ceiling before Jace caught it mid-air with an "ow" and threw it away.
 
-"Don't burn my array, damn it." Jace yelled. "Go keep watch outside. Stay alert for any approaching orcs!"
+"Don't burn my array, damn it," Jace yelled. "Go keep watch outside. Stay alert for any approaching orcs!"
 
 "I know, I know, master. Actually... I was just flying out to do my job!" The imp's voice came from outside.
 
 "Sigh, master's favoritism is truly overwhelming." Morophil tilted her head.
 
-"One more useless word and you're out too." Jace said.
+"One more useless word and you're out too," Jace said.
 
 The succubus immediately put a finger to her lips and curled back onto the stone in a wounded pose. Though with her current body, curling up didn't make her look like a cat anymore. More like a coiled crimson viper, covered in demonic spikes.
 

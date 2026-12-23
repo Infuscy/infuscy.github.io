@@ -14,13 +14,13 @@ Arriving at the spot Kremhoud had written down, Jace saw a large gate with a pur
 
 Under the banner stood a human guard. He wore a yellowed white sailor's vest and a bizarre spiked iron mask showing only his eyes. His arms were covered in horrific scars. On his shoulder was a blood-red spiked eight-pointed star. It was hard to imagine what this guy had been doing before joining Twilight's Hammer.
 
-"You're the robe seller, Slovakia." The human doorman asked in broken Dwarvish, his voice hoarse.
+"You're the robe seller, Slovakia?" the human doorman asked in broken Dwarvish, his voice hoarse.
 
 "Yes, sir." Jace stood on his toes and patted the box Morophil was carrying. "I have an appointment with Lady Gerstahn today to show her the goods."
 
 The doorman glanced at Morophil. "The demon can't enter."
 
-"Think of her as a well-behaved, beautiful maid, sir. Just a bit red-skinned." Jace said. "And she helps me carry the merchandise..."
+"Think of her as a well-behaved, beautiful maid, sir. Just a bit red-skinned," Jace said. "And she helps me carry the merchandise..."
 
 "The demon can't enter," the doorman repeated.
 
@@ -46,27 +46,27 @@ She wore a pink-purple off-shoulder gown with a gold-and-black striped shoulder 
 
 It wasn't just the clothes. Jace could tell from her every move that she'd likely been well-off since childhood. Before joining Twilight's Hammer, she was probably a noble, maybe a student at some mage academy.
 
-"Lord Gerstahn." The doorman said in Common. "He's that Slovakia. The robe peddler Master Kremhoud introduced."
+"Lord Gerstahn," the doorman said in Common. "He's that Slovakia. The robe peddler Master Kremhoud introduced."
 
 "Does he speak Common?" the woman asked.
 
-"Of course." Jace said immediately. "I certainly speak Common, madam. Given our reputation around the world these days, I try to learn as many languages as possible, just in case someone takes my life before I can explain myself."
+"Of course," Jace said immediately. "I certainly speak Common, madam. Given our reputation around the world these days, I try to learn as many languages as possible, just in case someone takes my life before I can explain myself."
 
 "How fortunate." The woman smiled slightly and sat down on an ornate carved chair nearby. She crossed one leg in soft leather boots over the other, adjusted her dress a little, and asked, "Where did you learn Common, Mr. Slovakia?"
 
 "Hillsbrad, Tirisfal, Stratholme — many places. Learned by speaking." Jace smiled, placing the box on the table in front of her.
 
-"You speak it very well. I can barely detect a dwarven accent." Gerstahn said.
+"You speak it very well. I can barely detect a dwarven accent," Gerstahn said.
 
 "I was doing business in Lordaeron before the Dark Portal opened." Jace put his hand on the box lid. "I've probably spent more time north of the Thandol Span than in Shadowforge City. It's not strange that my Common is good. But spare me your compliments, and save your praise for the treasure I'm about to show you — because you'll soon find you've run out of good Common words!"
 
-"Then open it and let me see." Gerstahn said.
+"Then open it and let me see," Gerstahn said.
 
 Jace nodded, unlocked the box, and flipped open the lid. The shadowy light of the entire dark hall was instantly swallowed by a green-tinged demon-soul arcane glow. Gerstahn's expression shifted. The doorman beside her staggered back a step, leaning against the doorframe. The part of his face visible above the iron mask showed no eyelids — just eyeballs.
 
 Jace had expected Gerstahn to angrily throw him out, or ask why he was selling a robe with such powerful demonic energy to a Twilight's Hammer member. But the witch said nothing. Instead, she leaned forward slightly to examine the item in the box more closely.
 
-"Take it out, Mr. Slovakia." Gerstahn said quietly.
+"Take it out, Mr. Slovakia," Gerstahn said quietly.
 
 Jace nodded, lifted the robe from the box, and shook it open. The demonic face on the robe immediately let out a pained, deep, ethereal roar, rattling the chains attached to it with a jingling clatter. One of the two Shadowflame braziers at the door went out.
 
@@ -116,11 +116,11 @@ With that, Jace turned to leave. The witch's cold voice came from behind.
 
 Jace turned back. "I can't decide on that price. I'll need to discuss it with my backer, gracious lady."
 
-"Then I'll wait for your news, Mr. Slovakia." Gerstahn said.
+"Then I'll wait for your news, Mr. Slovakia," Gerstahn said.
 
 Leaving the prison area and walking back toward the Grim Guzzler, Jace found a less crowded passage and asked Morophil, "What happened in there? What was wrong?"
 
-"She doesn't look like a formidable shadow manipulator, master." Morophil said quietly. "But I couldn't exert any influence on her at all. Her mind felt like it was protected by something unreachable. So I didn't act rashly."
+"She doesn't look like a formidable shadow manipulator, master," Morophil said quietly. "But I couldn't exert any influence on her at all. Her mind felt like it was protected by something unreachable. So I didn't act rashly."
 
 Jace frowned and looked back toward the Ring of Law.
 

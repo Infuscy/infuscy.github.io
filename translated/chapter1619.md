@@ -50,7 +50,7 @@ But as Ursula said, a warlock dying in the pursuit of dark arts was all too comm
 
 "I can demonstrate first?" Jace offered.
 
-"You're not recovered enough for that, Jace." The alchemist said. "Let me try first. You guide me from the side. Remember how we first learned new spells? Just a single incantation, nothing else. And we still managed to build a thick spellbook. And my shadow control is much better now than it was a few years ago."
+"You're not recovered enough for that, Jace," the alchemist said. "Let me try first. You guide me from the side. Remember how we first learned new spells? Just a single incantation, nothing else. And we still managed to build a thick spellbook. And my shadow control is much better now than it was a few years ago."
 
 Jace nodded and raised his hands slightly. Ursula walked to the open space ahead.
 

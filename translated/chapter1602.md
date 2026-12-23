@@ -138,7 +138,7 @@ Vereesa shot him a cold glare and was about to retort when Needleflame suddenly 
 
 Vereesa couldn't help but snort. Morophil also suppressed a laugh, shifting her position against the wall.
 
-"That's more like it." Needleflame muttered quietly.
+"That's more like it," Needleflame muttered quietly.
 
 "Hmm." Jace stroked his chin. "The three of you roll dice."
 

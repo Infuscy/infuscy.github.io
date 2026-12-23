@@ -1,6 +1,6 @@
 ## Chapter 60: The Fisher and the Fish
 
-Early the next morning, Jace and Grede set out early into the mountains.
+Early the next morning, Jace and Grede set out into the mountains.
 
 Jace remembered that this road leading straight into the mountains — in twenty-plus years, the Blackrock orcs would gradually take over this area, setting up ambushes along the road to lie in wait for passing travelers. But for now it was still garrisoned by the Lakeshire militia.
 

@@ -22,7 +22,7 @@ Jace glanced at the empty dark corridor and couldn't resist a jab. "So is your b
 
 A flicker passed through Sabellian's eyes, and he tested in a low voice, "Something Ner'zhul, Gul'dan, or Kilrogg Deadeye left for the Shadow Council?"
 
-"Looks like you knew too." Jace said. "Why didn't you tell me?"
+"Looks like you knew too," Jace said. "Why didn't you tell me?"
 
 Sabellian shook his head. "I was just about to. And right now, I don't have many leads."
 
@@ -36,7 +36,7 @@ Sabellian licked his sharp fangs and snorted. "Being able to feel superior just 
 
 Jace's face cooled. He scanned the area and asked, "Then how did you find out?"
 
-"It was our little Karosha." The black dragon answered. "She noticed a few warlocks seemed to be hiding some sensitive stuff, then told me. How did you catch on?"
+"It was our little Karosha," the black dragon answered. "She noticed a few warlocks seemed to be hiding some sensitive stuff, then told me. How did you catch on?"
 
 "Just now, I sensed a warlock hiding information from me. He exposed himself trying to mask his emotions," Jace said.
 
@@ -46,7 +46,7 @@ Jace's face cooled. He scanned the area and asked, "Then how did you find out?"
 
 "Fair enough. Give me that warlock's name," Sabellian said.
 
-"I don't know his name." Jace said. "The one managing the storeroom with the arakkoa artifacts."
+"I don't know his name," Jace said. "The one managing the storeroom with the arakkoa artifacts."
 
 "Ah." The black dragon nodded. "Ormagak. I know that warlock. He keeps a low profile, doesn't say much at gatherings. I remember every warlock who keeps their head down. I'll have little Karosha keep an eye on him."
 
@@ -96,13 +96,13 @@ As he was about to leave, Sabellian called out again. "And while you're at it, g
 
 "While I'm at it?" Jace asked.
 
-"Fine." Sabellian nodded. "Without their ability to mess with people's dreams, the plan I've worked out would be a lot harder to pull off."
+"Yes." Sabellian nodded. "Without her ability to mess with people's dreams, the plan I've worked out would be a lot harder to pull off."
 
 "Why don't you ask her yourself?" Jace said.
 
-"But she only listens to you, not to me." Sabellian said. "Besides, this benefits you too. If you plant someone of yours on me, she can supervise and make sure I'm not holding out, right?"
+"But she only listens to you, not to me," Sabellian said. "Besides, this benefits you too. If you plant someone of yours on me, she can supervise and make sure I'm not holding out, right?"
 
-"Very persuasive." Jace said. "I'll go talk to her."
+"Very persuasive," Jace said. "I'll go talk to her."
 
 "Much appreciated," the black dragon said.
 

@@ -52,7 +52,7 @@ Jace looked at his expression and could more or less guess what he was thinking 
 
 "What if there's no problem — what effect would the spell have?" Varian asked.
 
-"No effect. This spell is specifically targeted at black dragons and won't affect ordinary people." Jace said.
+"No effect. This spell is specifically targeted at black dragons and won't affect ordinary people," Jace said.
 
 The king looked at a guard passing by in the corridor and asked quietly, "Then… when can we arrange it?"
 
@@ -76,7 +76,7 @@ Fortunately, this time he didn't sense any clear negative emotions — only a tr
 
 "Yes." Jace nodded.
 
-"A pleasure to meet you again, my lady." Varian said respectfully.
+"A pleasure to meet you again, my lady," Varian said respectfully.
 
 "The pleasure is mine, Your Majesty." Sola bowed slightly.
 

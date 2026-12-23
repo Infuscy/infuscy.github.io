@@ -2,11 +2,11 @@
 
 After bidding farewell to Windsor and his soldiers, Jace and Sola headed east. Once they'd left the soldiers' sight and entered a charred forest, Sola returned to her natural green dragon form and carried Jace flying northeast.
 
-Reaching Grim Batol required traveling north across the entire Blasted Lands and into Khaz Modan — an almost impossible task for an ordinary traveler, but for a green dragon like Somaelir, it counted for nothing.
+Reaching Grim Batol required traveling north across the entire Badlands and into Khaz Modan — an almost impossible task for an ordinary traveler, but for a green dragon like Somaelir, it counted for nothing.
 
 Flying along the eastern coast of the continent, although there was nothing but barren wasteland as far as the eye could see, at least there were directional references so they wouldn't get lost in the desert. After roughly two days' time, rivers and forests covered the ground once more.
 
-Although along the way they encountered not only no black dragons or orcs but hardly any living creatures at all, Somaelir remained tense the entire time, kept asking Jace what to pay attention to when meeting the Dragonqueen. "Is Queen Alexstrasza's temper good or bad?" was asked five times across two days.
+Although along the way they encountered not only no black dragons or orcs but hardly any living creatures at all, Somaelir remained tense the entire time and kept asking Jace what to pay attention to when meeting the Dragonqueen. "Is Queen Alexstrasza's temper good or bad?" was asked five times across two days.
 
 It was only as they approached the Batol Mountains that Jace, seeing the familiar landscape, felt his heart grow slightly tense too.
 
@@ -78,7 +78,7 @@ Krasus took the ring, closed his eyes, and sensed it for a while. His expression
 
 "The black dragons intended to combine the bloodlines of all dragonkind to create a new species of dragon — chromatic dragons," Jace said. "This is the blood of that new species."
 
-"So those orc rumors were true," Krasus recalled slightly. "Rhonin and I heard those orcs mention this kind of experiment in Blackrock Spire, but I've never seen this new breed of dragon with my own eyes."
+"So those orc rumors were true," Krasus said, recalling. "Rhonin and I heard those orcs mention this kind of experiment in Blackrock Spire, but I've never seen this new breed of dragon with my own eyes."
 
 Jace said, "The one who crafted this incantation participated in the experiment. According to him, the experiment hasn't been very successful."
 

@@ -76,7 +76,7 @@ Grede looked Jace in the eye, took a swig of wine, and swished it around his mou
 
 "Why bring that up all of a sudden?" Jace raised his eyes.
 
-"If they'd been terrible people, you wouldn't be like this. You'd be buzzing with the thrill of someone who just broke out of prison." Grede laughed another bout, then seeing the complicated look spreading across Jace's face, asked, "Or are you the type who thinks 'no matter how my parents treat me, they're the greatest people in the world'?"
+"If they'd been terrible people, you wouldn't be like this. You'd be buzzing with the thrill of someone who just broke out of prison." Grede laughed some more, then seeing the complicated look spreading across Jace's face, asked, "Or are you the type who thinks 'no matter how my parents treat me, they're the greatest people in the world'?"
 
 "No, you guessed right on the money," Jace said.
 
@@ -106,6 +106,6 @@ Grede said, "Don't go quiet on me. Cheer up!"
 
 "You sure you want to steer the conversation here, Jace?" Grede gave him a grin like he was settling in to watch a show. "You're not in a great mood either. You trying to make things even more awkward?"
 
-"You're the one who brought it up in the first place. And I rarely hear you mention your parents." Jace said. "Your dad was a raptor hunter, I know that. That's about it."
+"You're the one who brought it up in the first place. And I rarely hear you mention your parents," Jace said. "Your dad was a raptor hunter, I know that. That's about it."
 
 "Because they're all dead. There's no new story to tell," Grede said.

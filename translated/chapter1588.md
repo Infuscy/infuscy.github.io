@@ -84,7 +84,7 @@ Countless fire elementals and core hounds still blocked the way, but the dwarves
 
 "Well done, Grede Thunderfist! Without your help, we'd never have gotten this far!" Muradin shouted excitedly, his voice cracking after all the fighting.
 
-"The Incinerator is right ahead." Dagran Thaurissan said. "He's right there."
+"The Incinerator is right ahead," Dagran Thaurissan said. "He's right there."
 
 But then Jace heard a low murmur from the molten giant at the cave's deepest point, followed by the sound of flames surging behind them.
 

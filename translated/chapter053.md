@@ -72,7 +72,7 @@ He kicked the imp under the bed, then opened the door.
 
 "There's... nothing wrong, ma'am," Jace said. "I was rehearsing a play. I've got a performance tomorrow, and I was nervous I wouldn't pass. But I'm done now. I'm going straight to sleep!"
 
-"Good, good!" The old lady tottered back toward the upstairs. Jace slammed the door shut and sat on the bed, his heart pounding.
+"Good, good!" The old lady tottered back upstairs. Jace slammed the door shut and sat on the bed, his heart pounding.
 
 He glanced under the bed — the imp was fast asleep.
 

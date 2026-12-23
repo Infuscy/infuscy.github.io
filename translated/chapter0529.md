@@ -48,7 +48,7 @@ Right on cue, something whistled down from above with a whoosh and struck the ro
 
 Mosa felt around, seemingly searching for a rock of the right size. Vereesa patted Mosa's shoulder, signaling her to move aside, and drew her bow in one motion, drawing the string taut and aiming at the dark shape up ahead…
 
-The elf loosed. The arrow cut through the air with a faint, piercing hiss and vanished into the morning mist. The dark shape up high shuddered, then slowly toppled and plunged off the cliff.
+The elf loosed. The arrow cut through the air with a faint, piercing hiss and vanished into the mist. The dark shape up high shuddered, then slowly toppled and plunged off the cliff.
 
 Mosa looked at Vereesa with excitement and astonishment — clearly she hadn't expected the elf's archery to be that good. But then a piercing squeal echoed up from below, followed by a heavy thud.
 
@@ -64,7 +64,7 @@ They rounded a rocky spur, and sure enough, several quilboar were already on the
 
 These bristle-faced monsters had a pair of tusks curving high from their snouts. They were draped in leather armor and scraps of metal looted who-knew-where, and they carried weapons of every description — stone and metal alike.
 
-Hunched over, their bristling fur standing on end, arms thick and stubby but with grotesquely oversized hands, claws as deformed and massive as a demon's.
+They hunched over, their bristling fur standing on end, arms thick and stubby but with grotesquely oversized hands, claws as deformed and massive as a demon's.
 
 The lead quilboar came charging down from above and collided head-on with Mosa at the front. Mosa grabbed the creature's shield and grappled with it. Though the quilboar stood a full head shorter, it shrieked and heaved with all its might — and for the moment, it wasn't losing.
 

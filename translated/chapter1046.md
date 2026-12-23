@@ -14,7 +14,7 @@ Perhaps Itharius hadn't found the chance to escape the temple yet, or perhaps fo
 
 Staying the night at Stonard naturally meant lodging in the outpost's highly distinctive orc dens. You couldn't get this kind of authentic orc experience even in Grim Batol or Blackrock Spire.
 
-Vereesa and Grede had never stayed at Stonard before — they'd gone straight to Nethergarde Keep — so they found everything quite novel. Even though the corridors were uncomfortably cold in winter, the two of them still wandered about with considerable enthusiasm, critiquing orc architecture and discussing guesses about what the orcs' homeland on the other side of the Dark Portal might look like.
+Vereesa and Grede had never stayed at Stonard before — they'd gone straight to Nethergarde Keep — so they found everything quite novel. Even though the corridors were uncomfortably cold in winter, the two of them still wandered about with considerable enthusiasm, critiquing orc architecture and trading guesses about what the orcs' homeland on the other side of the Dark Portal might look like.
 
 Sola walked beside them, but her mind was clearly elsewhere.
 

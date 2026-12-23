@@ -94,7 +94,7 @@ Unusually, Gorjet was remarkably quiet today. The dwarves who usually watched hi
 
 He glanced toward the corner of the wall. Morophil was hiding there, watching the silent gryphon — and the gryphon was staring right at where she seemed to be, as if he could keenly sense the demon's presence.
 
-Not only could Gorjet detect her, he seemed to be able to foresee that he'd soon be carrying this demon. He kept making a displeased, slightly frightened "boo-boo" sound — less like a gryphon and more like an oversized cuckoo bird.
+Not only could Gorjet detect her, he seemed to be able to foresee that he'd soon be carrying this demon. He kept making a displeased, slightly frightened "coo-coo" sound — less like a gryphon and more like an oversized cuckoo bird.
 
 "He doesn't want to carry Morophil, does he?" Jace asked quietly, testing the waters beside Grede.
 
@@ -114,7 +114,7 @@ Amy walked up to Jace. "I'd really love to come with you to Kalimdor for the adv
 
 "That day at the Blue Recluse, I said a lot of stupid things I shouldn't have." Amy lowered her head. "I'm glad you were willing to listen. Other than you, I don't know who else I could talk to."
 
-"Trust me, Amy." Jace said. "I know that feeling of having nowhere to turn. I know it all too well." Amy nodded in silence.
+"Trust me, Amy," Jace said. "I know that feeling of having nowhere to turn. I know it all too well." Amy nodded in silence.
 
 "Well then. Hope everything goes well for you in Dalaran," Jace said with a smile. "And even outside of Dalaran."
 

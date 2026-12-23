@@ -46,7 +46,7 @@ Jace was so focused on the conversation under the Farstrider tent, pouring every
 
 "Don't make me sound so important, Jace." Sola lowered her head, wiping her eyes. "Before we entered the portal, Vereesa absolutely didn't want to leave Auchindoun. I barely managed to drag her away. But I didn't want to leave either. I didn't want to give up on you."
 
-"Giving up on me was the right call, Sola. We couldn't gamble with thousands of Expedition lives." Jace said. "Vereesa and Grede — they both lose their heads when they're worried. Not to mention, even if they'd gotten past Magtheridon's legion and reached the Throne of Kil'jaeden, there's no way they'd have gotten the rest of us out alive from that demon encirclement. If you need to blame someone, blame the black dragon."
+"Giving up on me was the right call, Sola. We couldn't gamble with thousands of Expedition lives," Jace said. "Vereesa and Grede — they both lose their heads when they're worried. Not to mention, even if they'd gotten past Magtheridon's legion and reached the Throne of Kil'jaeden, there's no way they'd have gotten the rest of us out alive from that demon encirclement. If you need to blame someone, blame the black dragon."
 
 "You shouldn't have trusted Prince Sabellian so much," Sola said quietly.
 
@@ -60,7 +60,7 @@ She stopped as she noticed Vereesa walking over with herbs in her hand. She paus
 
 "All right." Sola nodded meaningfully, then suddenly noticed Jace's hand. She narrowed her eyes. "What's this? Your hand is burned. You were burned by fire? That black dragon actually attacked you?!"
 
-"It wasn't him." Jace said. "But it's complicated. Lucky you're here. At the Throne of Kil'jaeden, I was seriously injured. But I still need to use my blood to summon Morophil back. She's probably still on that mountain."
+"It wasn't him," Jace said. "But it's complicated. Lucky you're here. At the Throne of Kil'jaeden, I was seriously injured. But I still need to use my blood to summon Morophil back. She's probably still on that mountain."
 
 "But in my current state, even if I manage to bleed enough, I won't have much mana left. So I'll need your help."
 
@@ -90,7 +90,7 @@ Jace paused. He'd never liked these kinds of occasions. Even being a supporting 
 
 Sola noticed his expression and said softly, "That young king knows you won't like it. But he thinks it's necessary."
 
-"It is necessary. It means a lot to the Alliance and Stormwind." Jace said. "Speaking of which — once Morophil is back, we should find some time. Get Grede, Vereesa, and that little one together at the Pig and Whistle. Have our own celebration. And let her start getting used to our way of life."
+"It is necessary. It means a lot to the Alliance and Stormwind," Jace said. "Speaking of which — once Morophil is back, we should find some time. Get Grede, Vereesa, and that little one together at the Pig and Whistle. Have our own celebration. And let her start getting used to our way of life."
 
 "So she's going to become another Grede?" Sola asked.
 

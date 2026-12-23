@@ -26,7 +26,7 @@ Before they knew it, snow-covered pines and vast snowy cliffs had replaced the g
 
 "Those bronze dragons who died in the Tanaris Desert..." Needleflame said.
 
-"They died in the War of the Shifting Sands against the Old Gods. May they find the same peace." Sola said.
+"They died in the War of the Shifting Sands against the Old Gods. May they find the same peace," Sola said.
 
 The black dragon flew on, staring into the distance where white made it impossible to tell where the earth ended and the sky began. Her voice was low. "Maybe that's why I — even though I'm a black dragon — love these snowfields so much. Because many of my elders and kin sleep here."
 
@@ -38,11 +38,11 @@ The black dragon flew on, staring into the distance where white made it impossib
 
 On the other side, even Vereesa on Sola's back couldn't help but snicker. Sola didn't show much expression in her natural form, but Jace could tell — even if she wanted to laugh, she couldn't muster much joy. This was Dragonblight.
 
-"Hard to imagine Prince Sabellian being so decisive." Sola said. "Completely refusing to tell his most cherished descendants about our past."
+"Hard to imagine Prince Sabellian being so decisive," Sola said. "Completely refusing to tell his most cherished descendants about our past."
 
-"Probably because he wants to be a new Aspect." Jace said. "Completely cut ties with Deathwing. Rule the black dragons and whatever other dragons might appear on Draenor — like the nether dragons, which you've all seen on the other side. To do that, he has to cut ties with 'old era' things."
+"Probably because he wants to be a new Aspect," Jace said. "Completely cut ties with Deathwing. Rule the black dragons and whatever other dragons might appear on Draenor — like the nether dragons, which you've all seen on the other side. To do that, he has to cut ties with 'old era' things."
 
-"But Wyrmrest Temple has nothing to do with Deathwing." Sola said. "The Black Father abandoned us all long ago."
+"But Wyrmrest Temple has nothing to do with Deathwing," Sola said. "The Black Father abandoned us all long ago."
 
 Jace thought about the other timeline... no, about a timeline that never truly happened even in another timeline. The Hour of Twilight. The future where the Old Gods and their servants finally succeeded.
 
@@ -52,7 +52,7 @@ In a way, he was lucky. Like Sola said. Jace didn't know why he found himself en
 
 "As a special descendant born on Draenor." Sola's tone carried a hint of provocation. "Lady Phydygonia, when your time comes... will you return to this sacred land, like the rest of us born in Azeroth's dragon nests?"
 
-"Maybe." The black dragon said. "If you could all come with me. Accompany me back here."
+"Maybe," the black dragon said. "If you could all come with me. Accompany me back here."
 
 "Wait for you to die of old age?" Jace raised an eyebrow. "I think helping Sabellian save Draenor would be easier, Miss Black Dragon."
 

@@ -26,37 +26,39 @@ So he decided to head back to Stormwind. That morning, he came to the exhibition
 
 "Yes, I'm not interested in learning Nathrezim right now anyway." Khadgar put his hands on his hips. "You're leaving Karazhan?"
 
-"In the next couple of days. I don't want to cause more trouble for you and the tower." Jace said. "Also, I need to head to Shadowforge City soon to meet with Master Lokhtos Darkbargainer. I don't know how the Wildhammer knights' raid went, so I need to prepare on my end too."
+"In the next couple of days. I don't want to cause more trouble for you and the tower," Jace said. "Also, I need to head to Shadowforge City soon to meet with Master Lokhtos Darkbargainer. I don't know how the Wildhammer knights' raid went, so I need to prepare on my end too."
 
 "Dark Iron dwarves." Khadgar bowed his head in thought for a moment. "Good luck. I hope that hammer can do enough. After I finish giving the Curator his next instructions, I'll have to leave here temporarily too and return to Lordaeron. When good news comes from Shadowforge City, I believe at least the Kirin Tor and Stromgarde will respond positively. Six years later, the Sons of Lothar will gather beneath Blackrock Spire again. This time we'll finish what we couldn't before. The enemy has the black dragons now, but we're stronger too."
 
-"But I can't send you off right now. A lot of things still need finishing — a week or two more." The mage said. "You know... the books you want to take are very heavy, right? You can't possibly have Miss Morophil carry them for you, can you?"
+"But I can't send you off right now. A lot of things still need finishing — a week or two more," the mage said. "You know... the books you want to take are very heavy, right? You can't possibly have Miss Morophil carry them for you, can you?"
 
 "She could defeat a demon lord. I think her strength should..." Jace glanced at the passage to the storeroom. "Okay, she might hold a grudge for years. Not because of the manual labor, but because it'd let Sazeno watch her struggle."
 
-Khadgar chuckled. "You can't use some teleportation spell to send us away? Mass Teleport or something?"
+Khadgar chuckled.
 
-"Don't risk being thrown into the Twisting Nether just to save some effort." The mage said. "It's not that far from here to Stormwind."
+"You can't use some teleportation spell to send us away? Mass Teleport or something?"
 
-"I'm planning to go to Stonard first." Jace said.
+"Don't risk being thrown into the Twisting Nether just to save some effort," the mage said. "It's not that far from here to Stormwind."
 
-"To see the draenei?" The mage asked.
+"I'm planning to go to Stonard first," Jace said.
 
-"Yes." The warlock said.
+"To see the draenei?" the mage asked.
 
-"So you're still hung up on that prophecy." The mage said. "Do you think that prophet can give you answers?"
+"Yes," the warlock said.
 
-"If I knew, I'd be the prophet." The warlock said. "Anyway, I have other business with him too."
+"So you're still hung up on that prophecy," the mage said. "Do you think that prophet can give you answers?"
 
-"Alright then." The mage said. "That's even closer. You're not worried about the swamp crocolisks and venom spiders, are you?"
+"If I knew, I'd be the prophet," the warlock said. "Anyway, I have other business with him too."
 
-"Those aren't the problem, but at least give me a handcart or something for the books." The warlock said. "I'm sure a tower this big has something like that."
+"Alright then," the mage said. "That's even closer. You're not worried about the swamp crocolisks and venom spiders, are you?"
+
+"Those aren't the problem, but at least give me a handcart or something for the books," the warlock said. "I'm sure a tower this big has something like that."
 
 Khadgar leaned against the Curator's foot and looked at Jace for a long, silent moment before finally beckoning. "Come with me, Jace. I know something that can help you."
 
 "Something?" Jace asked.
 
-"You'll see when you get there." Khadgar said. "You've helped me a lot. I can't very well let you walk back."
+"You'll see when you get there," Khadgar said. "You've helped me a lot. I can't very well let you walk back."
 
 Jace brought Morophil and Sazeno, following Khadgar out of the Great Library and into the spiral staircase. They passed through the ever-noisy theater, descended a few flights, and arrived at the Banquet Hall.
 
@@ -66,7 +68,7 @@ But these smiling young ghosts didn't treat the passing group as anything strang
 
 "What about Karazhan's steward?" Jace asked.
 
-"You mean Mr. Moroes." Khadgar said. "He's dead too, Jace."
+"You mean Mr. Moroes," Khadgar said. "He's dead too, Jace."
 
 "I... could guess he was dead." Jace glanced around at the ghosts. "They're dead too."
 
@@ -76,7 +78,7 @@ Jace also remembered that even in the game, Moroes didn't exist in Karazhan as a
 
 "Where's his body?"
 
-"Buried outside, right next to Medivh." Khadgar said. "Aegwynn hoped he could take care of Medivh. He did his best, but in the end, he couldn't save anything. Of course, it was an impossible task to begin with. I had honestly hoped he could escape all this madness. But his fate seemed tied to this tower. For Karazhan's residents, dying peacefully was already a decent ending. Rest in peace."
+"Buried outside, right next to Medivh," Khadgar said. "Aegwynn hoped he could take care of Medivh. He did his best, but in the end, he couldn't save anything. Of course, it was an impossible task to begin with. I had honestly hoped he could escape all this madness. But his fate seemed tied to this tower. For Karazhan's residents, dying peacefully was already a decent ending. Rest in peace."
 
 Considering everything that came after, Jace didn't know what to say. Hopefully, after Khadgar repaired the whole tower, Moroes could find true rest.
 
@@ -102,7 +104,7 @@ Midnight. Of course. Attumen the Huntsman's horse.
 
 "How did he survive Karazhan's explosion and endure these dozen years?" Jace asked.
 
-"Well, there were all those servants to take care of him." Khadgar joked, then said seriously, "More likely, he wasn't alive either. I think he might have died long before I came here as an apprentice... His keeper, Medivh's huntsman Attumen, absolutely refused to let me near this horse. Even back then, I thought something was off."
+"Well, there were all those servants to take care of him," Khadgar joked, then said seriously, "More likely, he wasn't alive either. I think he might have died long before I came here as an apprentice... His keeper, Medivh's huntsman Attumen, absolutely refused to let me near this horse. Even back then, I thought something was off."
 
 "Where did this Attumen go?" Jace asked.
 
@@ -126,5 +128,5 @@ Jace looked into the shadows, steadied his emotions, and asked, "Are you willing
 
 The name "Midnight" had barely landed when the gaunt black horse turned his head this way. The evil green demonic flame in his eyes ignited instantly, like two floating will-o'-wisps in the dark stable.
 
-"Remember to get him a blindfold, Jace." Khadgar said. "Best to use gray mageweave cloth enchanted with fel fire resistance."
+"Remember to get him a blindfold, Jace," Khadgar said. "Best to use gray mageweave cloth enchanted with fel fire resistance."
 

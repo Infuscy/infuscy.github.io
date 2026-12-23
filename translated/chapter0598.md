@@ -10,7 +10,7 @@ Jace couldn't sense much powerful mana radiating off her, but anyone who could t
 
 "Who are you?" Jace asked.
 
-"I am Reyhidian," the elf woman answered. "I was sent by Tortheldrin's orders to cleanse the demon infestation here, but I underestimated the demons' strength and was badly wounded. The situation here has long since spiraled out of control..."
+"I am Reyhidian," the elf woman answered. "I was sent on Tortheldrin's orders to cleanse the demon infestation here, but I underestimated the demons' strength and was badly wounded. The situation here has long since spiraled out of control..."
 
 "If you're not the demons' accomplices, then take me out of here. Prove your good faith, outsiders, and perhaps I can put in a word for you with the Shen'dralar and lessen your crime of invasion."
 

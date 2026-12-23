@@ -112,7 +112,7 @@ It was easy to tell the hall had been exceedingly beautiful and elegant once, bu
 
 In the middle of the hall was a shallow pool. The moment Jace saw the pool, it jogged his memory of the time he'd come here in the game to solo the water-elemental boss on his alt warlock...
 
-Even the damaged steps along the edges and the stones that had smashed into the pool and lay exposed on the ceiling above were in remarkably similar positions.
+Even the damaged steps along the edges and the stones that had smashed into the pool from the ceiling above and lay exposed were in remarkably similar positions.
 
 That water elemental had been provoked into manifesting because the satyrs, on their arrival, had tried to enslave all the elemental power in Eldre'Thalas. Now the pool was perfectly calm, without a ripple — which confirmed that the satyrs had never entered this city.
 

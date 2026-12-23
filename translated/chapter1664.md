@@ -14,9 +14,9 @@ But from his steady composure, firm gaze, and the way he still gripped his sword
 
 "This orc broke his promise." Danath Trollbane looked down at Rend Blackhand's fallen body and wiped the orc blood from his blade. "Where did they hide Anduin Lothar's body?"
 
-"Bait, Trollbane." Khadgar said. "Bait is always placed in the most obvious spot, right? I think he meant that if we keep going, we'll find it easily enough."
+"Bait, Trollbane," Khadgar said. "Bait is always placed in the most obvious spot, right? I think he meant that if we keep going, we'll find it easily enough."
 
-"But he doesn't want us to continue." Varian said quietly. "He called it 'advice.'"
+"But he doesn't want us to continue," Varian said quietly. "He called it 'advice.'"
 
 "Advice from an orc?" Taelan Fordring said. "These orcs are full of lies, King Varian. They probably know Blackrock Spire can't hold out much longer, and they're trying to confuse us, make us hesitate."
 
@@ -34,11 +34,11 @@ The Dark Iron dwarves, who normally cursed the Blackrock orcs the loudest, were 
 
 "So, what bait?" Muradin asked. "The black dragon has known we're attacking Blackrock Spire for a long time. He doesn't need to put Anduin Lothar's body here to lure or provoke us."
 
-"He clearly has another purpose." Tirion Fordring said.
+"He clearly has another purpose," Tirion Fordring said.
 
 "Like how the trolls use their outriders' corpses to lure us into pre-laid traps and poisoned spikes?" a ranger asked.
 
-"I don't think it's that simple." Nathanos said quietly. "That's Lord Lothar's body we're talking about."
+"I don't think it's that simple," Nathanos said quietly. "That's Lord Lothar's body we're talking about."
 
 Khadgar stared at the rune-bladed sword in the orc's hand for a long time without speaking. Jace didn't say anything either. Rend Blackhand's situation reminded him of something from his past life in the game -- the assault on Icecrown Citadel.
 
@@ -66,9 +66,9 @@ Turalyon nodded as well, though it was hard to tell if he and Alleria actually a
 
 "You're so tiresome, mage." Morophil shot Khadgar a glare.
 
-"I want to know too, Morophil." Jace said.
+"I want to know too, Morophil," Jace said.
 
-"Fine. I don't sense any signs of mind control, master." Morophil said quietly. "After everything at Lakeshire, Stormwind, Princess Onyxia, and Prince Sabellian's performance at Auchindoun, I think I have a solid enough understanding of black dragon mental magic. Unless Prince Nefarian has come up with something new..."
+"Fine. I don't sense any signs of mind control, master," Morophil said quietly. "After everything at Lakeshire, Stormwind, Princess Onyxia, and Prince Sabellian's performance at Auchindoun, I think I have a solid enough understanding of black dragon mental magic. Unless Prince Nefarian has come up with something new..."
 
 "And," she raised her head, "the Prince is fully focused on channeling the dark curse that blankets all of Blackrock Spire. I doubt he has the energy to maintain a flawless mind control spell... Of course, with an Ata'mal crystal shard -- especially the Spirit's Song -- who knows what he's truly capable of."
 
@@ -76,8 +76,8 @@ Turalyon nodded as well, though it was hard to tell if he and Alleria actually a
 
 "Make sure you have that tablet ready, Jace. Master Krasus explained to me what it's for. The moment we see Nefarian, don't waste words -- kill him. As for Anduin Lothar... don't dwell on it. The Sons of Lothar aren't fools. If the black dragon has resurrected him as a puppet death knight with Shadowflame, then he'll face a full purification. Turalyon won't hesitate."
 
-"I've never forgotten." Jace said.
+"I've never forgotten," Jace said.
 
-"I'm worried that tablet is no longer a secret to Nefarian either, archmage." Vereesa said from beside them.
+"I'm worried that tablet is no longer a secret to Nefarian either, archmage," Vereesa said from beside them.
 
-"That changes nothing, Ranger Lord." Khadgar said. "That tablet was designed to kill Nefarian. It wasn't even made for his sister. Whether he knows about it or not, if he intends to hold this tower, he won't escape it."
+"That changes nothing, Ranger Lord," Khadgar said. "That tablet was designed to kill Nefarian. It wasn't even made for his sister. Whether he knows about it or not, if he intends to hold this tower, he won't escape it."

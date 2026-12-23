@@ -1,12 +1,12 @@
 ## Chapter 1858: Liberation
 
-The Lord of Souls turned back. On that pale, humanoid face, there was barely any distinguishing the specifics of its features. Beneath those eyes that glowed with balefire, the countenance was not the sort of face one might find on a Nathrezim or a human or elven hero — it was also the face of a calm demon, a frenzied eredar...
+The Lord of Souls turned back. On that pale, humanoid face, there was barely any distinguishing the specifics of its features. Beneath those eyes that glowed with balefire, the countenance was not only the sort of face one might find on a Nathrezim or a human or elven hero — it was also the face of a calm demon, a frenzied eredar...
 
 Its gray death-rune cloak was thrown open by the storm of souls. Beneath it, the exposed skin bore even more indistinct faces, as if thousands of trapped, miserable souls were screaming to break free from this body — and all of those souls had long forgotten their original forms.
 
 "We've been tormenting each other like this for a long time, Jace Sesso."
 
-Ulthalesh watched him from across the hall. "But this is my world. This is my domain. No matter how much souls that enter here struggle, it's futile — whether you, or anyone. And I can feel it clearly: when you took me up, you already foresaw this day. You knew it all along."
+Ulthalesh watched him from across the hall. "But this is my world. This is my domain. No matter how much the souls that enter here struggle, it's futile — whether you, or anyone. And I can feel it clearly: when you took me up, you already foresaw this day. You knew it all along."
 
 Jace looked up, observing the soul-storm swirling beyond the hall's dark cyan pillars. "Now," he asked, "is this still your domain?"
 

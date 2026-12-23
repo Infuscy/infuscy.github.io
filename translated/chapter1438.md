@@ -8,11 +8,11 @@ Of course, Jace wasn't just thinking about finding Medivh's Void research or bri
 
 After saying goodbye to Amy, Jace walked to the canal bridge at the entrance to the Mage Quarter. Emeriss was waiting there for him to head to the embassy district together.
 
-"I saw the black dragon, Jace Sesso." Emeriss said. "Needleflame. That is the name Prince Sabellian gave to the first black dragon born in ten thousand years without the shadow's corruption."
+"I saw the black dragon, Jace Sesso," Emeriss said. "Needleflame. That is the name Prince Sabellian gave to the first black dragon born in ten thousand years without the shadow's corruption."
 
-"Needleflame isn't the only one from that clutch of eggs." Jace said. "But she's the only one willing to come back with us."
+"Needleflame isn't the only one from that clutch of eggs," Jace said. "But she's the only one willing to come back with us."
 
-"Then she is the purest one — the one most worthy of attention." Emeriss said. "Brave, responsible, different from the others... No matter how unfamiliar Azeroth is to her, a black dragon with the most traditional will will always find a way to return here, to protect this place. That is the mission bestowed upon the bloodline of the Earth-Warder by the greatest of beings."
+"Then she is the purest one — the one most worthy of attention," Emeriss said. "Brave, responsible, different from the others... No matter how unfamiliar Azeroth is to her, a black dragon with the most traditional will will always find a way to return here, to protect this place. That is the mission bestowed upon the bloodline of the Earth-Warder by the greatest of beings."
 
 It was an angle Jace had never considered. But thinking back to Draenor, Needleflame had never been to Azeroth, yet whenever Jace told stories about it, she'd show curiosity and longing. Even when Jace deliberately described the darkness and horror of the Old Gods, she was cautious but not scared off.
 
@@ -48,7 +48,7 @@ Could studying in the Emerald Dream have a "Hyperbolic Time Chamber" effect?
 
 "Lady Emeriss — could someone spend months learning in the Emerald Dream, only to find only days had passed in the real world?" Jace asked.
 
-"Perhaps. But it is far from that simple." Emeriss said. "Sometimes you feel like you've spent years in the Dream, only to wake and find a single night has passed. Other times, you feel like only an instant in the Dream, then wake to find a whole long night has gone by. Somaelir was born during the War of the Shifting Sands. By your reckoning, she is undoubtedly over a thousand years old. But she certainly wouldn't agree — to her, it's probably only been a few decades... I think only the bronze dragons could explain the rules behind it."
+"Perhaps. But it is far from that simple," Emeriss said. "Sometimes you feel like you've spent years in the Dream, only to wake and find a single night has passed. Other times, you feel like only an instant in the Dream, then wake to find a whole long night has gone by. Somaelir was born during the War of the Shifting Sands. By your reckoning, she is undoubtedly over a thousand years old. But she certainly wouldn't agree — to her, it's probably only been a few decades... I think only the bronze dragons could explain the rules behind it."
 
 Jace knew "only the bronze dragons could explain the rules" was an idiom among dragonkind, basically a classier way of saying "gods only know."
 
@@ -56,13 +56,13 @@ Jace knew "only the bronze dragons could explain the rules" was an idiom among d
 
 Vereesa looked at Jace and said apologetically, "Give me one night to prepare... I'm sorry, Lady Emeriss. I honestly didn't expect Queen Ysera to respond so quickly."
 
-"That's alright. I will be waiting at the Gilded Rose Inn." The green dragon said. "I will come find you in the Trade District tomorrow morning, Lady."
+"That's alright. I will be waiting at the Gilded Rose Inn," the green dragon said. "I will come find you in the Trade District tomorrow morning, Lady."
 
 After the green dragon left, Vereesa bounced on her toes, flexing her legs. "However long I get to study in the Dream, I'll give it everything I've got."
 
 "Just don't stay so long you forget my name," Jace murmured.
 
-"Your name has already corroded an indelible scar into my heart, warlock." Vereesa whispered back. "It would take the power of the Red Dragonqueen to purify it."
+"Your name has already corroded an indelible scar into my heart, warlock," Vereesa whispered back. "It would take the power of the Red Dragonqueen to purify it."
 
 "Then you're overestimating my mana," Jace said with a smile.
 
@@ -72,7 +72,7 @@ Sylvanas came over, looked at Jace, then at Vereesa, and whispered in Thalassian
 
 "What?" Vereesa shot her a glare.
 
-"Don't think I don't know what you're planning, little moon." Sylvanas said smugly. "Back in Windrunner Village, you two couldn't even wait through a single morning — you had to go to the river—"
+"Don't think I don't know what you're planning, little moon," Sylvanas said smugly. "Back in Windrunner Village, you two couldn't even wait through a single morning — you had to go to the river—"
 
 "Hey!" Vereesa's eyes went wide. "Keep your voice down!"
 

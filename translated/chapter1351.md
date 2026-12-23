@@ -10,7 +10,7 @@ Looking at the gloomy end of the distant passage, the Black Dragon Prince contin
 
 "What do you think the reason is?" Jace asked.
 
-"Don't tell me you haven't considered why." Sabellian said. "The specific reason is impossible to know now. But my guess isn't complicated."
+"Don't tell me you haven't considered why," Sabellian said. "The specific reason is impossible to know now. But my guess isn't complicated."
 
 He adjusted his breathing, speaking slowly. "Either Draenor, like Azeroth, has some ancient evil buried where we can't reach, and they're looking for followers on the surface to help them see the light of day again. Or — they haven't arrived here yet, and are seeking a summoner capable enough to guide their summoning to this land."
 
@@ -66,13 +66,13 @@ Needleflame grinned, walking in and slamming the bag holding Sazeno into Jace's 
 
 "Soul shards?"
 
-"Of course." Needleflame said. "While you were making all that noise in the Arcane Sanctum, I snagged quite a few from that ogre's storage room. I didn't get too greedy — there are seven shards here. Three of them are made from draenei souls, or so your imp servant says. You'd better use them up as soon as possible. Don't store too many soul shards here, or the orcs might notice..."
+"Of course," Needleflame said. "While you were making all that noise in the Arcane Sanctum, I snagged quite a few from that ogre's storage room. I didn't get too greedy — there are seven shards here. Three of them are made from draenei souls, or so your imp servant says. You'd better use them up as soon as possible. Don't store too many soul shards here, or the orcs might notice..."
 
 "Nobody followed you?" Jace asked.
 
 "You're insulting me? Don't forget whose daughter I am!" Needleflame said indignantly. "You asked me to find soul shards, so I found them. Why so many annoying questions!"
 
-"Alright, alright. Sorry." Jace said, thinking to himself how different this little one was when her father was around versus when he wasn't.
+"Alright, alright. Sorry," Jace said, thinking to himself how different this little one was when her father was around versus when he wasn't.
 
 But he hadn't heard any following footsteps either. He opened the bag. Inside, Sazeno was hugging a richly charged soul shard, rubbing it with his claws as if trying to polish it.
 

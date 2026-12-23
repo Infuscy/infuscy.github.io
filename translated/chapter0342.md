@@ -90,7 +90,7 @@ Jace said, "If that hadn't worked, my brains would have been splattered."
 
 "I know." Jace nodded.
 
-"But this is a flying hammer we're talking about." Grede said. "If it were a sword instead, you still wouldn't make it in time. And I think you ought to figure out how to cast that protection spell while holding the pretty toy Vereesa gave you."
+"But this is a flying hammer we're talking about," Grede said. "If it were a sword instead, you still wouldn't make it in time. And I think you ought to figure out how to cast that protection spell while holding the pretty toy Vereesa gave you."
 
 "I still need to practice. One step at a time." Jace glanced at Azuresong. The sword flew straight back into his hand and settled firmly into his grip. He slid it back into its sheath without thinking.
 

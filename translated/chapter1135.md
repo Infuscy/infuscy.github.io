@@ -54,7 +54,7 @@ Vereesa seemed to have found a rhythm for dealing with the statue. The creature,
 
 At this rate, this monster was going to pound all three of them into paste sooner or later. It could afford to miss a thousand times; Jace and his companions only needed to be caught once. Aeridania made a decisive call and launched an Arcane Barrage that spun into the statue's chest, interrupting its pace and halting its charge.
 
-Jace cast Mana Burn once more. Another thunderous boom, and the shadowy blue fire that followed completely replaced the eerie green glow in the statue's eyes. The Obsidian Destroyer could hold out no longer and collapsed entirely, turning into a heap of scorched rubble amid the burning blue flames — all except the arm still holding the scepter aloft.
+Jace cast Mana Burn. A thunderous boom, and the shadowy blue fire that followed completely replaced the eerie green glow in the statue's eyes. The Obsidian Destroyer could hold out no longer and collapsed entirely, turning into a heap of scorched rubble amid the burning blue flames — all except the arm still holding the scepter aloft.
 
 Soon, the runes flickering on the scepter dimmed and died in the Shadowflame, turning into a blackened stone. Only after confirming the thing wasn't going to twitch again did Jace hesitantly lower his staff.
 

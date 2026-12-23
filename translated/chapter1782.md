@@ -20,11 +20,11 @@ He spun his head around to see the much-paler black-haired girl grinning wickedl
 
 "Got a weird sweet taste." Needleflame glanced sideways at the brilliantly lit Dalaran in the distance. "I heard what happened inside this morning... It had to be you guys. If you're still standing here, that means it worked?"
 
-"It worked." Jace said. "In the end, Archmage Antonidas couldn't just ignore the black dragon threat. Even if it was just a pitiful little drake."
+"It worked," Jace said. "In the end, Archmage Antonidas couldn't just ignore the black dragon threat. Even if it was just a pitiful little drake."
 
 "Hmph. That's no ordinary drake." Needleflame jabbed her thumb toward the brightly lit inn entrance behind her. "Everyone's inside?"
 
-"Waiting for you." Jace said.
+"Waiting for you," Jace said.
 
 The inn was packed to the brim. With the inner city closed to outsiders, tons of people waiting to get in had taken up residence in the outer districts. On top of that, it was raining, so pretty much everyone had crammed into the inns, taverns, and merchant houses.
 
@@ -44,7 +44,7 @@ He leaned in, scanning the other tables where customers were buzzing with their 
 
 "Why would it be him?" Needleflame frowned. "What kind of normal name could he come up with? Of course it's my new mother!"
 
-"Princess Onyxia." Khadgar said quietly. "So that's it. That's why you said she was your mother before."
+"Princess Onyxia," Khadgar said quietly. "So that's it. That's why you said she was your mother before."
 
 "Go on then. What's your full name?"
 
@@ -52,7 +52,7 @@ He leaned in, scanning the other tables where customers were buzzing with their 
 
 "Hmm." Khadgar's brow furrowed slightly. "Not a bad name, Princess Phydygonia."
 
-"You know what it means." Jace said.
+"You know what it means," Jace said.
 
 "Did your 'new mother' not tell you?" Khadgar asked.
 
@@ -60,21 +60,21 @@ Needleflame shook her head. Khadgar looked slightly embarrassed and said quietly
 
 "I don't really know either..." Sola said quietly.
 
-"Alright." Khadgar said. "I remember reading something in Draconic texts back in that tower. When the black dragons' father — Deathwing, or Neltharion — named his daughters, he used the names of the rarest, most precious, most beautiful gems in the black dragon's palace. For example, blazing fire-opal wrapped in flames..."
+"Alright," Khadgar said. "I remember reading something in Draconic texts back in that tower. When the black dragons' father — Deathwing, or Neltharion — named his daughters, he used the names of the rarest, most precious, most beautiful gems in the black dragon's palace. For example, blazing fire-opal wrapped in flames..."
 
-"Onyx." Sola said.
+"Onyx," Sola said.
 
-"Yes." Khadgar said. "And the deep, night-like purple orb, Princess Nyxondra."
+"Yes," Khadgar said. "And the deep, night-like purple orb, Princess Nyxondra."
 
 He put his cup down, rested his hand on the table, thought for a moment, and said: "Phydygonia. If I'd heard this ancient Draconic word on its own, I might not have placed it. But with these clues... I'd guess it refers to a type of radiant golden amber that grows like blades in the black dragon palace. Incredibly pure and beautiful. Some ancient trolls used to call it 'Phaedegonix,' imitating the black dragons' speech."
 
-"She knows you're a young black dragon untouched by corruption, Phydygonia." Sola said softly. "She must have chosen this name to tell you... who you really are, and where you should go."
+"She knows you're a young black dragon untouched by corruption, Phydygonia," Sola said softly. "She must have chosen this name to tell you... who you really are, and where you should go."
 
-"I think so too, young lady." Khadgar said.
+"I think so too, young lady," Khadgar said.
 
 Needleflame nodded. "Thank you for telling me this, mage."
 
-"No need to thank me. I should be thanking you for giving me a chance to show off my obscure knowledge." Khadgar said. "When I was young and reading all those odd books in the corners, I never imagined they'd actually come in handy someday."
+"No need to thank me. I should be thanking you for giving me a chance to show off my obscure knowledge," Khadgar said. "When I was young and reading all those odd books in the corners, I never imagined they'd actually come in handy someday."
 
 Everyone at the table laughed. They chatted about what had happened in Dustwallow Marsh over the past few days — from the Grimtotems to Onyxia's lair, and the great dragon's barely concealed injuries.
 
@@ -88,9 +88,9 @@ Khadgar shook his head. Grede shook his head too. Jace said: "Hard to say. Those
 
 "We could..." Jace paused, then lightly slapped his forehead. "Damn. I forgot. We were thinking of going to the Violet Hold to find that dreadlord, Kathra'natir, and test the Kaldorei artifact on him, but..."
 
-"But I'm not available anymore." Khadgar said. "Right?"
+"But I'm not available anymore," Khadgar said. "Right?"
 
-"I'm not blaming you." Jace said.
+"I'm not blaming you," Jace said.
 
 "Should we go directly to..." Vereesa lowered her voice further. "Archmage Vargoth?"
 
@@ -100,6 +100,6 @@ Khadgar looked at Sola. "Didn't Onyxia give you any other clues? About the demon
 
 "By the way." Jace looked at the mage. "Who was it that recommended the furbolg potion to cure the king's strange illness he caught in the Wetlands?"
 
-"High Priest Fairbanks of the Great Monastery." Khadgar said.
+"High Priest Fairbanks of the Great Monastery," Khadgar said.
 
-"Let's start with him." Jace said.
+"Let's start with him," Jace said.

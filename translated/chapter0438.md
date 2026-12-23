@@ -26,7 +26,7 @@ Jace said, "Then when you get back to Stormwind, remember to find me. I'll proba
 
 "What kind of joke is that?" Grede glared and pounded his chest. "Who in this rotten land could still lay a finger on me?! Who?!"
 
-After finally extricating himself from Grede's drunken, endless rambling and making it back home, Jace didn't sleep as soundly that night as he had the previous few days.
+After finally extricating himself from Grede's drunken, endless rambling and making it back to his room, Jace didn't sleep as soundly that night as he had the previous few days.
 
 The past few days, when his injuries had been so agonizing, Jace hadn't had the means to leave Nethergarde Keep even if he'd wanted to. But now that the gem had helped him recover considerably, he could no longer stay put in the Blasted Lands with a peaceful mind. All he could think about was finding a chance to get moving as soon as possible.
 

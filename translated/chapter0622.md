@@ -56,7 +56,7 @@ Jace nodded and didn't pursue the topic further. He fiddled with the Blade of Et
 
 "Give me more soul shards, master, and I'll wield mana even more freely! I've told you this before!" the imp said.
 
-"You did well this time. When we get back, I'll reward you with a centaur hero's soul shard." Jace said.
+"You did well this time. When we get back, I'll reward you with a centaur hero's soul shard," Jace said.
 
 "Wonderful! Then when do we carve the rest of the sigils on her?"
 
@@ -68,4 +68,6 @@ Jace nodded and didn't pursue the topic further. He fiddled with the Blade of Et
 
 As he spoke, Jace stood up and looked at Morophil. "Does this count as me keeping my promise?"
 
-"Of course, master." Morophil vanished into a swirl of shadow, then reappeared at the doorway, leaning over to pull the door open for Jace. "Then I'll take you at your word." Jace reached the door and held it. "Thanks, Morophil."
+"Of course, master." Morophil vanished into a swirl of shadow, then reappeared at the doorway, leaning over to pull the door open for Jace.
+
+"Then I'll take you at your word." Jace reached the door and held it. "Thanks, Morophil."

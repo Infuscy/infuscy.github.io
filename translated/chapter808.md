@@ -102,7 +102,7 @@ Compared to the dangers in the swamp, what were a few thunder lizards?
 
 "Nothing that flies?" Jace asked skeptically.
 
-"The airship's been flying that route for years. There's no lethal danger, though sometimes the wind serpents chase us from the Shimmering Flats all the way to the edge of the marsh." Noggenfogger said helplessly.
+"The airship's been flying that route for years. There's no lethal danger, though sometimes the wind serpents chase us from the Shimmering Flats all the way to the edge of the marsh," Noggenfogger said helplessly.
 
 Jace mulled it over. Onyxia's lair should be in the southern part of the marsh — perhaps that was why the airship had never encountered any black dragons.
 

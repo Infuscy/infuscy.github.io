@@ -46,7 +46,7 @@ Grede stared at him, twitching his beard, and bit out: "You bastard… noon or e
 
 This trip to Booty Bay had left Jace, who hadn't fully recovered yet, somewhat worn out too. Letting Grede help deliver the blood to Krasus gave him a chance to get a proper night of sleep.
 
-Time quickly came to the next evening. Winter had arrived, and the Pig and Whistle Tavern was packed with customers coming in to warm themselves, making it even more lively.
+Soon it was the next evening. Winter had arrived, and the Pig and Whistle Tavern was packed with customers coming in to warm themselves, making it even more lively.
 
 Jace and Grede had already seated themselves, waiting. Listening to the drinkers nearby gossiping about nobles being arrested, Jace quietly asked the dwarf, "Any news on the queen?"
 

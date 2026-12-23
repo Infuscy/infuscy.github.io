@@ -58,7 +58,7 @@ Of course he wasn't afraid of an ordinary beast. If it wanted to pick a fight, h
 
 A giant bear?
 
-No sooner had a rather uneasy thought surfaced in Jace's mind and he was about to shout for the others than an explosive splash of water sounded behind him, and he felt as if he'd been slammed by a cart straight into the river!
+No sooner had a rather uneasy thought surfaced in Jace's mind than, just as he was about to shout for the others, an explosive splash of water sounded behind him, and he felt as if he'd been slammed by a cart straight into the river!
 
 Dizzy and disoriented, he felt something grab his leg and drag him underwater. He didn't even get an Unending Breath incantation out. His arms and back slammed against the rocks on the riverbed several times.
 
@@ -72,7 +72,7 @@ The water here was clearly much deeper than before. Jace tried to surface and sw
 
 "Fektar!"
 
-Jace spun around and pointed his finger at the black shadow shrouded in the dense treetops ahead, casting Fear once more. The shadow roared and clenched its fists, its form stalling for a moment. Seizing the opportunity, Jace immediately scrambled to his feet and backed away — only to see the shadow pull an axe from its belt and hurl it without hesitation. Jace reacted extremely fast, twisting his body to the side to dodge, but the still high-speed spinning axe grazed his shoulder and opened a cut.
+Jace spun around and pointed his finger at the black shadow shrouded in the dense treetops ahead, casting Fear once more. The shadow roared and clenched its fists, its form stalling for a moment. Seizing the opportunity, Jace immediately scrambled to his feet and backed away — only to see the shadow pull an axe from its belt and hurl it without hesitation. Jace reacted extremely fast, twisting his body to the side to dodge, but the axe, still spinning at high speed, grazed his shoulder and opened a cut.
 
 The Soul Link was clearly sharing the blade's damage — but where was Morophil?
 

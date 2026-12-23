@@ -6,7 +6,7 @@ At Allerian Stronghold, Jace had felt the expeditionary force endured on Draenor
 
 But the moment he saw dishes this lavish — dishes that had absolutely nothing to do with "the apocalypse" — he understood.
 
-Beyond the assorted fruits and fungi from the Zangarmarsh, Nagrand, and Terokkar Forest regions, there were kaliri roasted to the size of super-turkeys, clefthoof steaks laid out on the table as neatly as Dark Iron dwarven armor, and plenty more strange meats and offal that Turalyon and Khadgar hadn't gotten around to introducing.
+Beyond the assorted fruits and fungi from the Zangarmarsh, Nagrand, and Terokkar Forest regions, there were roast kaliri the size of super-turkeys, clefthoof steaks laid out on the table as neatly as Dark Iron dwarven armor, and plenty more strange meats and offal that Turalyon and Khadgar hadn't gotten around to introducing.
 
 Jace only truly felt the urgency of surviving in an alien world when he considered what these food varieties revealed about the regions the expeditionary force's soldiers could now safely reach.
 
@@ -22,7 +22,7 @@ What Khadgar had said before, that he'd consider himself lucky to be living alon
 
 As the banquet wound down, quite a few soldiers who hadn't drunk much the whole time quietly left the hall clutching fruit and meat, reluctant to go. The rest were either passed out drunk or already too far gone to sing straight. Jace knew it was time to head out.
 
-None of them had drunk much, because even the dwarves understood that the ale would taste better after the mission succeeded — so even Grede had stuck to low-strength fruit wine and buttermilk the whole time, and Vereesa even less so.
+None of them had drunk much, because even the dwarves understood that the ale would taste better after the mission succeeded — so even Grede had stuck to low-strength fruit wine and buttermilk the whole time, and Vereesa had drunk even less.
 
 After feasting their fill, the group got dressed, gathered their gear, and made their way to the wall top under the escort of several Sons of Lothar leaders. Kurdran Wildhammer covered his mouth and coughed. "If we were at Aerie Peak, I could have sent you off with each of you riding a pair of gryphons. But given the state of the Wildhammer Stronghold right now, I don't even dare send gryphon riders on scouting missions to the east. Maintaining close communication with Honor Hold and Allerian Stronghold depends entirely on the gryphon riders' efforts, my tall brothers. So I can only spare the two strongest gryphons to carry you to Nagrand."
 

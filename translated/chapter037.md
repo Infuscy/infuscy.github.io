@@ -132,7 +132,7 @@ Dalaran was the biggest coffee-consuming region on the entire continent. Its bro
 
 But most herbs were species born from tens of thousands of years of Azeroth's natural magical energy — they couldn't be conjured up by simple magic, so there'd never been a real breakthrough on that front. And tea without special properties wasn't considered true tea, so its price stayed sky-high.
 
-Didn't expect the drink I couldn't quite afford in my past life would become the thing I was forced to drink here in a more backward place.
+He hadn't expected that the drink he couldn't quite afford in his past life would become the thing he was forced to drink here, in a more backward place.
 
 He set down the little cup and, out of habit, glanced toward the corner of the tavern — and actually spotted Grede. He thought his eyes were playing tricks on him.
 

@@ -22,7 +22,9 @@ Jace still remembered the last time he'd seen a Northrend native — it was at S
 
 The succubus handed it over. Jace carefully felt the surface and sniffed the traces of demon blood left on it. "How long ago do you think the writing on this was done?"
 
-"Exactly how long is hard to say, master," Morophil admitted. "Approximately?"
+"Exactly how long is hard to say, master," Morophil admitted.
+
+"Approximately?"
 
 "Approximately... five hundred to a thousand years," the succubus answered.
 
@@ -58,7 +60,7 @@ The succubus shook her head. "These two are both written in Ered'ruin, master. T
 
 "He's never mentioned he speaks doomguard language," Jace said, a bit distracted. "Forget it, let me look at this first."
 
-"If you don't need me for anything, help me dig out this demon heart, succubus," Vereesa said, looking at the succubus beside her. "This demon's ribs are a lot sturdier than I expected. They even seem to have arcane residue in them..."
+"If you're not needed for anything else, help me dig out this demon heart, succubus," Vereesa said, looking at the succubus beside her. "This demon's ribs are a lot sturdier than I expected. They even seem to have arcane residue in them..."
 
 "This demon's mana has already been drained dry by me," Morophil said, pulling out the Nathrezim black blade and spinning it in her hand. "You're just running out of strength, that's all."
 
@@ -100,7 +102,7 @@ Vereesa had just wrapped up the demon heart she'd cut out. Hearing the succubus'
 
 "I've heard a bit, after all the demons and warlocks I know," Jace said. "Though it might also be me reading too much into it." Morophil narrowed her eyes as if she'd caught onto something, but Jace stared her down for a moment and she didn't dare say anything more.
 
-Because Jace hadn't been reading too much into it. That eredar warlock was the one the Dark Titan had sent to Azeroth, wielding Ulthalesh to carry out destruction.
+Because Jace hadn't been reading too much into it. That eredar necromancer was the one the Dark Titan had sent to Azeroth, wielding Ulthalesh to carry out destruction.
 
 He looked at the scroll again. It was still covered in all those bizarre, alien words he couldn't read at all. Could it be connected to Ulthalesh?
 

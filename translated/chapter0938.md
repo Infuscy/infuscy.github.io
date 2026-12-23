@@ -16,7 +16,7 @@ He hadn't eaten well this evening, and then been drained three rounds by Morophi
 
 And now it was already about four in the morning by his pocket watch — dawn hadn't broken yet. He was hungry, exhausted, and his head was spinning.
 
-"I wasn't trying to ripen you in one night," Jace said, lying over to the side.
+"I wasn't trying to restore you in a single night," Jace said, lying over to the side.
 
 Morophil rolled over, extended her long, purple-red demonic tongue, and licked the sweat off his chest from bottom to top. She smiled and pressed close to his cheek. "You can try as much as you like…"
 

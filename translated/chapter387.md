@@ -56,7 +56,7 @@ Naturally, Jace also knew he shouldn't get his expectations up about this incant
 
 "Of course, I'm not disparaging your power…" At this, the succubus blinked and smiled.
 
-Jace knew exactly what she meant. After all, he'd only just returned from Moonbrook a few days ago, after hearing what Mor'zul had to say. And he believed that an incantation that had left such a deep impression on Teron Gorefiend surely wasn't something for summoning a mere voidwalker, felhound, or Gan'arg servant — some weak demon like that.
+Jace knew exactly what she meant. After all, he'd only just returned from Moonbrook, after hearing what Mor'zul had to say. And he believed that an incantation that had left such a deep impression on Teron Gorefiend surely wasn't something for summoning a mere voidwalker, felhound, or Gan'arg servant — some weak demon like that.
 
 "I need to find a place to test this incantation," Jace said. "Prepare potions in advance… Shadow Protection Potions and the like. You're both coming with me to help, in case something gets out of control."
 

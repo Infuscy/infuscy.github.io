@@ -24,7 +24,7 @@ Vereesa said quietly, "Twilight's Hammer got hold of some unspeakably evil artif
 
 "Needleflame's nightmare?" Jace asked.
 
-"Yes." Vereesa said. "Do you remember what was in that dream? Black dragon eggs. A valley full of dust and thorns. Mountain peaks like blades along a thunder lizard's spine. That was the Blade's Edge Mountains, Jace. That was... where Needleflame was born."
+"Yes," Vereesa said. "Do you remember what was in that dream? Black dragon eggs. A valley full of dust and thorns. Mountain peaks like blades along a thunder lizard's spine. That was the Blade's Edge Mountains, Jace. That was... where Needleflame was born."
 
 "Right." Jace nodded.
 
@@ -34,25 +34,25 @@ Because he could feel it. The moment he took in his surroundings, he started to 
 
 So he could only lock onto his goal — find Needleflame.
 
-"But you destroyed the whole dream, Vereesa." Jace said. "How did you do it?"
+"But you destroyed the whole dream, Vereesa," Jace said. "How did you do it?"
 
-"Queen Ysera told me that the master of any dream is the foundation of all light and shadow, chaos and order." Vereesa said. "She thinks that she and the dream's guardians have been walking the wrong path for too long. For a long time she thought the dream was protected by the Green Dragonflight using blessed power, but the long centuries of guardianship made them forget that the dream was also protecting and guiding the green dragons... So the key to fighting nightmares is to find the real protector and guide — the dreamer."
+"Queen Ysera told me that the master of any dream is the foundation of all light and shadow, chaos and order," Vereesa said. "She thinks that she and the dream's guardians have been walking the wrong path for too long. For a long time she thought the dream was protected by the Green Dragonflight using blessed power, but the long centuries of guardianship made them forget that the dream was also protecting and guiding the green dragons... So the key to fighting nightmares is to find the real protector and guide — the dreamer."
 
-"The mistakes her father made, the threat of nightmares, and other crises made her realize this." Sola said quietly. "I shouldn't criticize my queen, I know, but like many Kaldorei druids think — the Emerald Dream survived and recovered after the Sundering... and that made her lose herself in an illusory sense of peace."
+"The mistakes her father made, the threat of nightmares, and other crises made her realize this," Sola said quietly. "I shouldn't criticize my queen, I know, but like many Kaldorei druids think — the Emerald Dream survived and recovered after the Sundering... and that made her lose herself in an illusory sense of peace."
 
-"But Needleflame was already controlled by the nightmare." Jace said.
+"But Needleflame was already controlled by the nightmare," Jace said.
 
-"No. That stalk-eye's nightmare didn't fully control her." Vereesa said. "You found her. You woke her up. So you know better than me whether she was controlled or not. If you hadn't given her confidence, I could never have gotten help from either of you."
+"No. That stalk-eye's nightmare didn't fully control her," Vereesa said. "You found her. You woke her up. So you know better than me whether she was controlled or not. If you hadn't given her confidence, I could never have gotten help from either of you."
 
 Jace sighed. He had to force himself to recall those images. The foul-smelling pus. The broken eggshells. The girl sobbing amidst flesh and limbs.
 
 She was calling his name. She was apologizing. She still remembered what Jace had told her to remember — don't touch that gem.
 
-"You gave her the Chain of Will, Jace." Vereesa said.
+"You gave her the Chain of Will, Jace," Vereesa said.
 
 Jace touched his neck, remembering that Needleflame had put the chain around her own neck before entering the embassy.
 
-"I was in the middle of talking to Gerstahn when Morophil's expression suddenly changed." Sola said. "I've rarely seen her that anxious. Even in the face of the most terrifying danger, whether in Highmaul or the Screaming Hall of Auchindoun... I knew she could feel through her soul that something was wrong with her master, so I knew you two might be in trouble."
+"I was in the middle of talking to Gerstahn when Morophil's expression suddenly changed," Sola said. "I've rarely seen her that anxious. Even in the face of the most terrifying danger, whether in Highmaul or the Screaming Hall of Auchindoun... I knew she could feel through her soul that something was wrong with her master, so I knew you two might be in trouble."
 
 "But soon the Twilight Lord was acting strange too. The cultist guards she'd brought with her were very sensitive — they immediately thought we were up to something. Grede almost got into a fight with them."
 
@@ -60,25 +60,25 @@ Jace touched his neck, remembering that Needleflame had put the chain around her
 
 "I should have come with you, Sola." Vereesa shook her head. "If I had to do it over again, I have no idea if I could have... in that dream..."
 
-"But you did." Sola said. "Don't think that just because I'm Ysera's offspring I could have done any better. Often, the person in the thick of it can't see clearly... and don't forget, you rescued me from nightmares too."
+"But you did," Sola said. "Don't think that just because I'm Ysera's offspring I could have done any better. Often, the person in the thick of it can't see clearly... and don't forget, you rescued me from nightmares too."
 
 "You're stronger than you think, Vereesa." Jace looked at her.
 
-"Don't say that, Jace." Vereesa said. "I'm not the one who faced those eyes bare-handed inside that dragon egg."
+"Don't say that, Jace," Vereesa said. "I'm not the one who faced those eyes bare-handed inside that dragon egg."
 
-"It wasn't entirely bare-handed. At least I had plenty of eggshells." Jace said.
+"It wasn't entirely bare-handed. At least I had plenty of eggshells," Jace said.
 
 Weariness written all over her face, Vereesa managed a rare smile. But Jace could tell — even though she had been the one to break the nightmare, it had terrified her just as much.
 
 "Where's Grede?" Jace asked.
 
-"He went to the embassy with Morophil." Sola said. "Morophil said she needed to make sure her charm spell was stable. I told Grede to go with the imp and follow her — a demon moving around Shadowforge City alone would look suspicious."
+"He went to the embassy with Morophil," Sola said. "Morophil said she needed to make sure her charm spell was stable. I told Grede to go with the imp and follow her — a demon moving around Shadowforge City alone would look suspicious."
 
-"Sounds like you're already pretty familiar with this city." Jace said.
+"Sounds like you're already pretty familiar with this city," Jace said.
 
-"It's not my first time here." Sola said. "So, Jace — did we succeed?"
+"It's not my first time here," Sola said. "So, Jace — did we succeed?"
 
-"Yeah." Jace said.
+"Yeah," Jace said.
 
 He just didn't know yet what that nightmare meant. Especially those whispers.
 
@@ -104,4 +104,4 @@ The young black dragon's messy hair was soaked with sweat. She looked terrible, 
 
 But even this weak, she still wouldn't let go.
 
-"Jace Sesso." She murmured.
+"Jace Sesso," she murmured.

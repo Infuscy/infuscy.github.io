@@ -8,7 +8,7 @@ Hearing Jace rattle off all those names, the shopkeeper looked a little nervous.
 
 Morses said, "I do know Master Andromath, but I can't exactly summon a senior magister down here just to verify your identity. So if you want to clear this up fast, cooperate. Tell me — what do the two letters on this ring stand for?"
 
-"Jace Sesso." Jace said. "The initials of my name."
+"Jace Sesso," Jace said. "The initials of my name."
 
 "You're Jace Sesso?!" Morses's eyes went wide.
 
@@ -116,7 +116,7 @@ Amy glanced at the string first, then examined the watch. "This pearl string is 
 
 Amy said, "Give it to me. I know a gnome mage who loves tinkering with little gadgets like this. I'll have him take a look."
 
-Jace's eyes lit up at the word "free." "Really? That would be great!"
+Jace's eyes lit up. "Really? That would be great!"
 
 "No promises he can fix it."
 

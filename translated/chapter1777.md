@@ -106,7 +106,7 @@ Jace, Vereesa, and Khadgar retreated to the second floor. Jace asked the mage's 
 
 "I didn't bring that dragonhide cloak. Can't fly up." Jace shrugged helplessly. "But if I'd worn it, I'd have been caught ages ago. When is Sola going to show up..."
 
-"She's going to the fifth floor invisible, Jace. Don't forget—nobody can see her, and neither can we." Vereesa said. "Don't count on her. We're running out of time. If she makes it into position on her own, that'll be enough."
+"She's going to the fifth floor invisible, Jace. Don't forget—nobody can see her, and neither can we," Vereesa said. "Don't count on her. We're running out of time. If she makes it into position on her own, that'll be enough."
 
 "The problem now is that we can't get into position either... Don't you have that flight spell?" Khadgar looked at the ranger. "The one you learned from the Emerald Dream—I remember it well. You could take us up."
 

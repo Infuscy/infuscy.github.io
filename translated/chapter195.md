@@ -14,7 +14,7 @@ At night the two of them rested in low-lying caves screened off by dense tangles
 
 Because time was tight and this forest looked plenty dangerous, Grede decided to push through the night and reach the foot of Aerie Peak as quickly as possible before resting. Jace agreed.
 
-Dwarves weren't built for all-nighters, but the thought of getting ambushed and caved in by trolls was enough to snap him wide awake.
+Dwarves weren't built for all-nighters, but the thought of getting ambushed and having his skull caved in by trolls was enough to snap him wide awake.
 
 The two of them made it through the night without incident, and by the early hours before dawn, Jace felt the air getting more and more humid.
 

@@ -20,7 +20,7 @@ He glanced up and down the passage. Over an hour had passed now. He couldn't was
 
 He rummaged through his bag and pulled out a few bottles of Draenor Invisibility Potion that Vorpil had given him months ago. He'd stashed them in his potion pouch for backup when he was planning to infiltrate Highmaul. Never thought he'd circle all the way back to needing them here.
 
-Of course, invisibility potions weren't enough to evade felhounds. He'd need to put as much distance as he could.
+Of course, invisibility potions weren't enough to evade felhounds. He'd need to put as much distance between himself and the felhounds as he could.
 
 He studied the rubble pile on the other side of the corridor. The warlock occasionally took his felhounds on a patrol loop over that way, and the two cult guards sometimes did a round too. The moment the felhounds moved farther off, Jace downed an invisibility potion and bolted.
 
@@ -74,7 +74,7 @@ The tall sayaad stepped into the cave, her silhouette resembling a demonic skele
 
 "You actually brought that booger out of there? Is it really that important?" the succubus said crossly.
 
-"Pretty important." Jace said. "I didn't expect you'd get here so fast, Morophil."
+"Pretty important," Jace said. "I didn't expect you'd get here so fast, Morophil."
 
 "Fast?" Morophil said. "Don't forget, you walked all the way to Auchindoun with those three dragons."
 

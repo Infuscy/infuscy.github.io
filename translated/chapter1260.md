@@ -2,7 +2,7 @@
 
 Jace Shadowstepped across a rift in the ground, with Morophil's help clearing the cliff edge, which had already begun to crumble and give way.
 
-The gronn ahead was striding forward in pursuit, his swollen eye sweeping left and right between the gorge. Only now did Jace get a full view of the giant. The red-brown monster's hide was covered in tumor-like clumps and rocky horns, and his spine and elbows were sheathed in layer after layer of armor-like earthen skin.
+The gronn ahead was striding forward in pursuit, his swollen eye sweeping left and right across the gorge. Only now did Jace get a full view of the giant. The red-brown monster's hide was covered in tumor-like clumps and rocky horns, and his spine and elbows were sheathed in layer after layer of armor-like earthen skin.
 
 Durn panted furiously like a one-eyed brown gorilla, the countless ogre skulls strung up as ornamentation on his body clattering and swaying in the wind.
 
@@ -82,9 +82,9 @@ She managed a faint smile and looked at Vereesa. "Thank you, Vereesa. I very nea
 
 Jace nodded. "If this creature hadn't had such a thing about dragons, we'd never have lured him out of that cave."
 
-"Your magic helped too, Jace." Sola said, brow lowered. "That gronn was no simple fool. I believe now that he really could hunt those weaker black dragons."
+"Your magic helped too, Jace," Sola said, brow lowered. "That gronn was no simple fool. I believe now that he really could hunt those weaker black dragons."
 
-"I'd say it's not just black dragons he can hunt." Grede patted the corner of the gronn's mouth and said in a low voice. "Good thing we didn't charge in there to fight him. Think about what would've happened going toe-to-toe with him in that cramped cave — I might not necessarily have bought it, but you few with your slender arms and legs…"
+"I'd say it's not just black dragons he can hunt." Grede patted the corner of the gronn's mouth and said in a low voice, "Good thing we didn't charge in there to fight him. Think about what would've happened going toe-to-toe with him in that cramped cave — I might not necessarily have bought it, but you few with your slender arms and legs…"
 
 This time Vereesa raised no objection. After all, Durn had smashed through those cliff faces and trees as effortlessly as toppling toys and building blocks. It was hard to say what getting hit by those fists and boulders would feel like.
 

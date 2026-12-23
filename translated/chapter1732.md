@@ -34,7 +34,7 @@ Nathra looked at Needleflame, took a deep breath, and lowered her head, staring 
 
 "How can you tell?" Mosa asked.
 
-"Characteristics of shadow magic, Mosa." Vereesa whispered. "We'll explain later."
+"Characteristics of shadow magic, Mosa," Vereesa whispered. "We'll explain later."
 
 "True or false doesn't matter right now." Jace looked at the Grimtotem woman. "What matters is that I can make your aunt believe. As long as she's really met Princess Onyxia and understands the power of the black dragons."
 
@@ -100,7 +100,7 @@ But Nathra never seemed to doubt her direction. Her aunt knew the way to Onyxia'
 
 Vereesa watched the Grimtotem's back, partially obscured by the thin fog, and moved closer to the "Dark Iron dwarf woman." "I never thought you'd be friends with a real Grimtotem, Mosa. How did you meet?"
 
-"A few years ago, in the ruins south of Eldre'Thalas. I rescued her from a cage guarded by some ogres. When I found out she was Magatha Grimtotem's niece, I admit I regretted it a bit." Mosa said. "But over the following years, she passed me a lot of important information... preventing several conflicts between our tribes and the Grimtotem."
+"A few years ago, in the ruins south of Eldre'Thalas. I rescued her from a cage guarded by some ogres. When I found out she was Magatha Grimtotem's niece, I admit I regretted it a bit," Mosa said. "But over the following years, she passed me a lot of important information... preventing several conflicts between our tribes and the Grimtotem."
 
 "I haven't forgotten the blood debt. I hope one day those Grimtotem who participated in killing my family die by my hand. But I don't want the centaur to gain the upper hand because of it."
 

@@ -108,11 +108,11 @@ Jace coughed, raised Ulthalesh, and stood. Needleflame landed nearby. But deep i
 
 "We can't all go together. We'd never make it to Magmadar's cave alive." He looked at Vereesa and Grede, and Sola, who was picking herself up.
 
-"Vereesa, guide Sola to help the Wildhammers find Magmadar's cave -- if it's still there. Destroy the last rune." Jace said. "Take the imp. Let it keep us connected."
+"Vereesa, guide Sola to help the Wildhammers find Magmadar's cave -- if it's still there. Destroy the last rune," Jace said. "Take the imp. Let it keep us connected."
 
 "Understood, master! Understood!" the imp said excitedly.
 
-"Grede, you and me, Morophil, and Needleflame." Jace said. "We'll go meet this Firelord, buy them some time. We're the ones who can take the heat, relatively speaking."
+"Grede, you and me, Morophil, and Needleflame," Jace said. "We'll go meet this Firelord, buy them some time. We're the ones who can take the heat, relatively speaking."
 
 Morophil stared expressionlessly toward the heart of Molten Core. Grede took a breath, hefted the Sulfuron Hammer, and said, "I damn well knew it'd come to this. I knew it back in that troll temple!"
 

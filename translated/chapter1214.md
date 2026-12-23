@@ -20,7 +20,7 @@ The eredar demons were cruel, bloodthirsty butchers — but that didn't mean the
 
 The doom of Auchindoun and the catastrophe that engulfed all of Draenor had struck one after another, profoundly affecting the last surviving draenei garrison trapped deep within.
 
-Hatred of the orcs, the grief and despair of watching their kin die one by one had driven them. Irreversible negative energies, combined with the power of the Twisting Nether pouring into this world, had brewed a shadow that gripped them — causing these guardians of a sacred site to begin exploiting the souls of their own kind and the honored ancestors entombed in the holy mausoleum to strengthen themselves... not only to exact vengeance on the orcs, but to purge every unclean outsider.
+Hatred of the orcs, the grief and despair of watching their kin die one by one had driven them mad. Irreversible negative energies, combined with the power of the Twisting Nether pouring into this world, had brewed a shadow that gripped them — causing these guardians of a sacred site to begin exploiting the souls of their own kind and the honored ancestors entombed in the holy mausoleum to strengthen themselves... not only to exact vengeance on the orcs, but to purge every unclean outsider.
 
 After rounding several corridors and walkways, Jace could even smell a change in the air. The previous chill, slightly damp-rot scent had gradually given way to the smell of ash and cinders. Drifting in from outside, perhaps?
 

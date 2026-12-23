@@ -20,7 +20,7 @@ Sola did not answer. She just turned her head away, as if unwilling to look insi
 
 "Could the knights' bodies be in there, masters?" another priest asked. "We intend to search more thoroughly..."
 
-"I don't think that's worth the effort, brother." Jace said. "The Horde went to great lengths to bring the Alliance heroes' bodies from the Burning Steppes into Blackrock Spire before we attacked. They certainly didn't bring them here to rot with ordinary corpses. Nefarian has other plans for them."
+"I don't think that's worth the effort, brother," Jace said. "The Horde went to great lengths to bring the Alliance heroes' bodies from the Burning Steppes into Blackrock Spire before we attacked. They certainly didn't bring them here to rot with ordinary corpses. Nefarian has other plans for them."
 
 "Master Sesso, Master Vaelan!" a Stormwind soldier ran over from another passage. "We found a dragon lair over there full of eggs, and similar... corpse piles. All dragons. Black dragons. Just like here."
 
@@ -76,7 +76,7 @@ Needleflame had been eager to go too — she had even drawn her short sword and 
 
 "These black dragon descendants' fire is not so easily breached," Khadgar said. "Perhaps the Kirin Tor could try using Fire Protection barriers and Blink to break in first... buy a window of time for the follow-up assault."
 
-"Your plan reminds me of the Battle of the Sacred Bastion sixteen hundred years ago, Master Khadgar." Danath said. "You know how well the mages of Stromgarde fared under the trolls' arrow rain."
+"Your plan reminds me of the Battle of the Sacred Bastion sixteen hundred years ago, Master Khadgar," Danath said. "You know how well the mages of Stromgarde fared under the trolls' arrow rain."
 
 "But Stromgarde still took the Sacred Bastion, thanks to the mages' sacrifice," Khadgar said.
 

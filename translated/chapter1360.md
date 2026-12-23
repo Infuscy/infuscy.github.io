@@ -14,7 +14,7 @@ Two fel orcs stood on the edge of a broken balcony at a higher vantage point, lo
 
 Jace studied him for a moment, then finally nodded. "Alright. So what did you find in the Auchenai place? I mean with the cult's collected spoils."
 
-"A lot of soul jars and soul shards." The black dragon said. "But most of the rest are Light relics that have lost their power. Turalyon might be more interested in those. All in all — disappointing."
+"A lot of soul jars and soul shards," the black dragon said. "But most of the rest are Light relics that have lost their power. Turalyon might be more interested in those. All in all — disappointing."
 
 Seeing the thoughtful look on Jace's face, he asked, "Not feeling confident about our final plan?"
 
@@ -22,7 +22,7 @@ Seeing the thoughtful look on Jace's face, he asked, "Not feeling confident abou
 
 "Your staff can devour souls without limit — that much is certain. Even its creator, the Dark Titan himself, doesn't know its upper limit." Sabellian looked at him. "But you also need to consider your own upper limit — what you can control. I believe you genuinely want more power now to cut through that scepter. But don't forget..."
 
-"Every fall begins with a problem that seems unsolvable." Jace said quietly.
+"Every fall begins with a problem that seems unsolvable," Jace said quietly.
 
 The black dragon stared at him for a long moment. "Yes."
 

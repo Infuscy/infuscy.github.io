@@ -32,11 +32,11 @@ He came to Sola's door and knocked. Sola opened the door, looked him over, and a
 
 "Krasus got his green dragon blood from you?" Jace sighed. "It's not a problem with your blood. The problem now is that even if we used Queen Ysera's blood, it wouldn't do much good. I'm planning a trip to Booty Bay to ask the merchants there if they have any chromatic dragon blood for sale."
 
-Seeing Sola still looking a little unconvinced, Jace sat in the chair beside them and said, half-joking, "Don't overthink it, Sola. Even if the replication really did fail because your blood isn't as powerful as theirs, that's not your fault. Who made your birth mother have you several thousand years too late?"
+Seeing Sola still looking a little unconvinced, Jace sat in the chair beside her and said, half-joking, "Don't overthink it, Sola. Even if the replication really did fail because your blood isn't as powerful as theirs, that's not your fault. Who made your birth mother have you several thousand years too late?"
 
 This finally coaxed a smile out of Sola. "Don't talk about the mother who bore me like that, even though I have no idea who she is."
 
-"All right, sorry." Jace said. "By the way, could you take me to Booty Bay?"
+"All right, sorry," Jace said. "By the way, could you take me to Booty Bay?"
 
 "How do we get to Booty Bay?" Sola asked.
 
@@ -48,19 +48,19 @@ This finally coaxed a smile out of Sola. "Don't talk about the mother who bore m
 
 "Then give me some time to rest a little," Sola said.
 
-"No problem." Jace said. "One more thing — do you know where Vereesa went? Did she return to Quel'Thalas?"
+"No problem," Jace said. "One more thing — do you know where Vereesa went? Did she return to Quel'Thalas?"
 
 "She didn't say anything about returning to Quel'Thalas." Sola thought about it. "But she did move out of the Mage Quarter. I remember she had Grede help her find a new place in Old Town, near the Pig and Whistle Tavern."
 
 "What." Jace frowned slightly. "What's she doing over there?"
 
-"She didn't tell me either." Sola said helplessly.
+"She didn't tell me either," Sola said helplessly.
 
-"All right." Jace said. "I'll go take a look over there. I won't disturb you. Rest well, Sola — I'm counting on you next."
+"All right," Jace said. "I'll go take a look over there. I won't disturb you. Rest well, Sola — I'm counting on you next."
 
 Sola hesitated for a moment. "Before we set off, could you take me to get something to eat, Jace?"
 
-"Sure." Jace said. "Where do you want to go? You name it."
+"Sure," Jace said. "Where do you want to go? You name it."
 
 "Take advantage of the rain and go to Elwynn Forest?"
 
@@ -82,7 +82,7 @@ It seemed the weather was the cause. Most of the gryphons had returned to their 
 
 "This isn't a market, I—" The dwarf, having been stopped, was a little impatient, but the moment he caught sight of that ring, his eyes widened. "You can go find one directly below the wall, Archmage!"
 
-"No problem, thank you, sir." Jace said.
+"No problem, thank you, sir," Jace said.
 
 After thanking the dwarf, Jace brought Sola to the animal pens below the Valley of Heroes. Gorjet was resting in the great gryphon roost here. He seemed to have heard Jace's footsteps — the moment Jace greeted him, the beast lifted his head at once and craned his neck over excitedly.
 
@@ -106,7 +106,7 @@ Jace looked at the sheep, then sized up Sola's mouth, and nodded. "Fine, that on
 
 Leading the sheep, the two of them left the wall and came to a quiet patch of forest outside the city.
 
-"This should be about right here." Jace said. "I'll keep watch for you. If anyone comes close, I'll let you know."
+"This should be about right here," Jace said. "I'll keep watch for you. If anyone comes close, I'll let you know."
 
 "It won't take long," Sola said.
 
@@ -114,7 +114,7 @@ Jace nodded. The golden-haired woman beside him walked to the clearing ahead, an
 
 The sheep, witnessing this, let out a stifled bleat. Having been docile the whole way, it suddenly wrenched itself free from Jace's hand and bolted deep into the forest.
 
-This was food for Sola — how dare Jace block it with shadow magic?
+This was food for Sola — how could Jace not stop it with shadow magic?
 
 He was just about to run after it when a green shadow suddenly darted past his ear. A massive snake-like snout bit into the sheep's hind leg.
 

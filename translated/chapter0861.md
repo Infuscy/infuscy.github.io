@@ -48,7 +48,7 @@ Sola explained, "The furbolgs say the south is a mountain no one has ever gone i
 
 Following the furbolgs, they picked their way through scattered ancient broken pillars and walls, climbed a slope, and arrived at a dense forest of snow pines.
 
-Looking at these towering trees, Jace figured this must be Darkwhisper Gorge forest that SI:7 had described. Except he hadn't heard any "dark whispers" yet.
+Looking at these towering trees, Jace figured this must be the Darkwhisper Gorge forest that SI:7 had described. Except he hadn't heard any "dark whispers" yet.
 
 According to SI:7's description, just getting close here you'd hear the gloomy murmuring of ghosts, which was why they warned all agents not to approach the area.
 

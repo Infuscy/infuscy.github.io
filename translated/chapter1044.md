@@ -82,7 +82,7 @@ Jace suddenly felt as if he'd plummeted from midair and slammed into the ground 
 
 A purple shadow flame ignited before his eyes, accompanied by a burst of mad, hysterical laughter. Sylia hurled the ball of flame to the ground and stomped it out again and again with her big feet.
 
-When the noise died down, the troll braced her waist and straightened up, laughing twice. "You really are a human with terrifying willpower. You were practically turning into the doll and you still remembered the potion… But with you like this, I seriously doubt you could even feel whether my medicine worked. Maybe you should call a friend over to check."
+When the noise died down, the troll braced her back and straightened up, laughing twice. "You really are a human with terrifying willpower. You were practically turning into the doll and you still remembered the potion… But with you like this, I seriously doubt you could even feel whether my medicine worked. Maybe you should call a friend over to check."
 
 "I felt it, clearly and without a doubt," Jace said with a nod. "So this is the Atal'ai witch doctors' mind-control magic?"
 

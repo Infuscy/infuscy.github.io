@@ -28,9 +28,9 @@ The murmur of conversation inside the house stopped abruptly. A moment later the
 
 "Jace... they let you come back?"
 
-Jace nodded. Henny came out and threw her arms around him. "I thought I didn't know how much longer I'd have to wait to see you again..."
+Jace nodded. Henny came out and threw her arms around him. "I didn't know how much longer I'd have to wait to see you again..."
 
-"...Jace, and I, your father, well..."
+"...Jace, your father and I, well..."
 
 Only now did his mother notice Vereesa standing to the side. "This is... this is a lady elf?"
 
@@ -40,7 +40,9 @@ Jace cleared his throat awkwardly. "Her name is Vereesa Windrunner."
 
 At that, Vic also poked his head out from inside. "Vereesa? So this is the Lady Vereesa Windrunner?"
 
-"There should only be one Vereesa among the Windrunners of Quel'Thalas, Mr. Sesso," Vereesa said with a smile. "You two..." Henny looked back and forth between them, as if at a loss for words all of a sudden.
+"There should only be one Vereesa among the Windrunners of Quel'Thalas, Mr. Sesso," Vereesa said with a smile.
+
+"You two..." Henny looked back and forth between them, as if at a loss for words all of a sudden.
 
 "We're together now, Mom," Jace said.
 

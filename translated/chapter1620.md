@@ -34,7 +34,7 @@ The nearest canopy of leaves — already yellowed and sparse from winter — was
 
 "Good thing I have plenty of mana potions." Ursula smirked, pulling a bottle from her bag. Then, as if something occurred to her, she asked, "By the way, Demisette Cloyce — how long did it take her?"
 
-"A lot of tries, with some gap in between." Jace said. "In the end, she only succeeded by borrowing some shadow energy I summoned. And even then, she didn't fully succeed."
+"A lot of tries, with some gap in between," Jace said. "In the end, she only succeeded by borrowing some shadow energy I summoned. And even then, she didn't fully succeed."
 
 "Also, if you're running low on energy, want me to help gather the shadow force? It'll save you some of the mana needed to lay the groundwork for the spell. That way you can successfully cast it once. Then when you practice on your own, you'll know what it feels like, and subsequent tries will be much easier."
 
@@ -46,7 +46,7 @@ The nearest canopy of leaves — already yellowed and sparse from winter — was
 
 "So you never planned to succeed tonight." Jace smiled. "Morophil is standing watch for us. If she sees anyone approaching, she'll let me know through the Soul Link. Don't worry."
 
-"In that case, I have nothing to worry about. Let's do it. Let's complete this spell together." Ursula said.
+"In that case, I have nothing to worry about. Let's do it. Let's complete this spell together," Ursula said.
 
 "Honestly, based on your emotional control just now, I think you'd be able to ignite Shadowflame pretty easily." Jace lifted Ulthalesh and walked to the alchemist's side. "Just try not to rely on shadow oil for casting next time. I believe you're an absolutely talented shadow caster. You're just lacking confidence."
 
@@ -72,7 +72,7 @@ But...
 
 Jace regretted using Ulthalesh. But it was too late for regret now.
 
-Ursula shouted the final words of the incantation. The black-purple dark star roared violently toward a distant abandoned murloc village ruin. Though this dark star couldn't match the one Jace had used to block the Sulfuron Hammer in the Molten Core, this was Elwynn Forest. And this was an experimental spell. Moreover, it carried roars within it that Jace had never heard before.
+Ursula shouted the final words of the incantation. The black-purple dark star roared violently toward a distant abandoned murloc village ruin. Though this dark star couldn't match the one Jace had used to block Sulfuras in the Molten Core, this was Elwynn Forest. And this was an experimental spell. Moreover, it carried roars within it that Jace had never heard before.
 
 The dark star exploded on the shore, flinging up wet earth and splintered wood from murloc structures. Purple-red demonic light illuminated a wide stretch of the lake. Ursula staggered back several steps, nearly falling. Jace could barely keep his footing as he took deep breaths to steady his emotions.
 

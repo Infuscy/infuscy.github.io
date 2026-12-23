@@ -4,7 +4,7 @@ Just like in the game, entering the great monastery wasn't through the main gate
 
 Jace could see a wider road beside it leading to the higher walls — from the monastery's overall layout it seemed more like the actual main approach — but that road was overgrown with trees and grass, the end of it completely ruined, apparently long abandoned. For some reason, the monastery's main gate had been left to rot. Both pilgrims and priests used this side entrance to go up.
 
-Squeezing through this passage felt less like stepping into a sacred sanctuary and more like a cramped, oppressive tomb. No matter how cleanly the steps and walls were scrubbed, a musty, decaying smell hung in the air that wouldn't disperse. It was like descending into a terrifying dungeon from underground, and the higher they climbed, the stronger the feeling got.
+Squeezing through this passage felt less like stepping into a sacred sanctuary and more like a cramped, oppressive tomb. No matter how cleanly the steps and walls were scrubbed, a musty, decaying smell hung in the air that wouldn't disperse. It was like climbing up through a terrifying dungeon from underground, and the higher they climbed, the stronger the feeling got.
 
 Still, at least compared to the Scarlet Monastery in the game, this place was refreshing and plain. Though Jace couldn't quite articulate where the difference was — maybe it was the absence of those scarlet Lordaeron banners. Just that alone made the whole place feel far more peaceful.
 
@@ -86,7 +86,7 @@ But Jace's group didn't have all night to rest. Khadgar was worried the observer
 
 "His Excellency has only just returned to the library area, sir," the priest said. "May I ask who you are?"
 
-"We're from the town of Vandermar, brother." Jace said. "There have been rumors of orc warlocks haunting the town. The rangers and the priests and mages in Andorhal couldn't help, so we came to the monastery to seek High Priest Fairbanks' aid. We were worried it might be related to the plague."
+"We're from the town of Vandermar, brother," Jace said. "There have been rumors of orc warlocks haunting the town. The rangers and the priests and mages in Andorhal couldn't help, so we came to the monastery to seek High Priest Fairbanks' aid. We were worried it might be related to the plague."
 
 "I see. It's a long journey from Vandermar to here, you must be exhausted," the priest said. "I'll go inform High Priest Fairbanks immediately."
 

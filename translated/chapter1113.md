@@ -26,7 +26,7 @@ But these knights in silver armor and lances carried themselves with clear arrog
 
 "Who are they?" Jace asked, eyeing the knights' dark-gold cloaks.
 
-"The Sunfury Corps," Vereesa said coldly. "Those fellows just now are Sunstriker knights. A bunch of bastards who don't even know what their own fathers look like."
+"The Sunfury Corps," Vereesa said coldly. "Those fellows just now are Sunstrider knights. A bunch of bastards who don't even know what their own fathers look like."
 
 That was a lot to take in. Jace needed a moment to process it, but in the end he didn't have the nerve to ask where their fathers had gone. Given the tangled love lives of Quel'Thalas nobility, it probably wouldn't have mattered even if he asked.
 

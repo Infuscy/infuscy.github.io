@@ -52,7 +52,7 @@ One of Turalyon's adjutants said, "Don't forget why we came to this world... to 
 
 Kurdran sighed. "I can fight here until I die... I don't want to plunder those giants' souls like the Shadow Council."
 
-"Let's think of another way together, Jace." Alleria said with concern. "We're not at the last step yet. The ethereals haven't arrived."
+"Let's think of another way together, Jace," Alleria said with concern. "We're not at the last step yet. The ethereals haven't arrived."
 
 Jace understood why Khadgar had been silent when he proposed the Auchindoun plan. Khadgar hadn't found a flaw in the plan — he was hesitating too.
 

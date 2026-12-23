@@ -10,7 +10,7 @@ After all, the fact that Teron Gorefiend knew his name was just too bizarre. Oth
 
 Maybe it really was some kind of reminder — now that everything had settled, Kel'Thuzad wanted Jace to know he still had influence over the Wizard's Sanctum, telling him not to get any wild ideas, not to make trouble, to just keep his head down and get on with things.
 
-But compared to Kel'Thuzad's murky suspicions from across Baradin Bay, Jace was actually more concerned about Gakin's situation.
+But compared to his murky suspicions about Kel'Thuzad across Baradin Bay, Jace was actually more concerned about Gakin's situation.
 
 He didn't know how Erlan had disposed of that succubus's corpse, but word was that during the orc invasion of Stormwind he'd spent years hiding in the forest with a band of refugees. Chances were they'd grown accustomed to the demons that orc warlocks summoned and had their own ways of dealing with them.
 
@@ -18,7 +18,7 @@ That day, after class, Jace had just stepped out of the Wizard's Sanctum when he
 
 Jace walked quickly into the garden and asked, "How did it go? You're not hurt or anything, right? Everything go smoothly?"
 
-"Almost, but no," Vereesa said. "As for results, I gathered some things that I think should be Fadeleaf... both the smell and the appearance match. I left them at the apartment."
+"Pretty much, and no," Vereesa said. "As for results, I gathered some things that I think should be Fadeleaf... both the smell and the appearance match. I left them at the apartment."
 
 "You work fast. Not even two weeks, wasn't it? How was Stranglethorn Vale?" Jace asked.
 
@@ -68,7 +68,7 @@ Jace nodded. "Then I'll take these herbs to the alchemist."
 
 "Um..." the elf hesitated.
 
-"You really don't want to exchange a few more words with our kind... What difference does it make from me? Fine — let's go together. I was planning to buy a new shirt anyway, and I can turn the old torn one into a scarf while I'm at it."
+"You really don't want to exchange a few more words with our kind... How are they any different from me? Fine — let's go together. I was planning to buy a new shirt anyway, and I can turn the old torn one into a scarf while I'm at it."
 
 "A scarf?"
 
@@ -102,7 +102,7 @@ If he didn't start eating more meat, in a few years he'd stop growing altogether
 
 "This one fits quite well," Vereesa said.
 
-"Thirty-one silver total, sir, including those two shirts."
+"Thirty-one silver total, sir, including that shirt."
 
 Those words yanked Jace out of his ruminations about his parents' heights.
 

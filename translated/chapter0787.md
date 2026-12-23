@@ -40,7 +40,7 @@ The moment the words left his mouth, he felt as if he'd heard the churning of la
 
 Was that the fire elementals speaking?
 
-Jace felt as if these sounds had some kind of pattern. He seemed to be able to make it out, but he couldn't understand it — after all, he was still basically familiar with the pronunciation of the elemental tongue and was nowhere near the stage of memorizing large amounts of vocabulary.
+Jace felt as if these sounds had some kind of pattern. He seemed to be able to make it out, but he couldn't understand it — after all, he was still only basically familiar with the pronunciation of the elemental tongue and was nowhere near the stage of memorizing large amounts of vocabulary.
 
 So he could only vaguely write down these sounds, one by one, in the elemental pronunciation he was familiar with, then take the elemental language tome, open it up, and look them up and compare, bit by bit.
 
@@ -56,7 +56,7 @@ So he just took the Dwarvish dictionary and the elemental language dictionary an
 
 "I can master shadow, not be mastered by it. I can earn your trust." He tried shouting this sentence out, then waited for the elementals' response.
 
-A long time passed — long enough that Jace started to suspect he'd said something wrong. But slowly, the sound of the lava still began to boil.
+A long time passed — long enough that Jace started to suspect he'd said something wrong. But slowly, the sound of the lava began to boil.
 
 Although it was faint, Jace could already tell, based on his earlier experience hearing the elementals' voices, that this wasn't some meaningless fire noise. It was a voice carrying real information.
 
@@ -74,7 +74,7 @@ Although it was hard to translate, the elementals' meaning wasn't hard to grasp.
 
 The fire elementals were willing to draw near because of the red dragon's blood, and equally hesitant because of the dark power.
 
-Now that they had Jace's response and understood his attitude, they were willing to give him a chance. If he was controlled by shadow in return, they would leave.
+Now that they had Jace's response and understood his attitude, they were willing to give him a chance. If instead he was controlled by shadow, they would leave.
 
 That sounded fair.
 
@@ -146,7 +146,7 @@ Jace did a final check of his luggage, his accessories, and so on, and checked a
 
 Jace said, "Getting yourself thrown in a jail cell for causing trouble is one thing. Dragging me into it would ruin everything."
 
-"Fine, fine." Ruige said impatiently.
+"Fine, fine," Ruige said impatiently.
 
 "Still, these past few days have been good. Whatever you plan to do next, I wish you the best of luck, Mr. Sesso."
 

@@ -26,7 +26,7 @@ He returned to Stormwind at noon two days later. The weather was getting colder,
 
 Inside the city walls, it was as if this were a completely different world from Moonbrook. Whatever had happened at the lighthouse had absolutely no impact here. The pedestrians on the street carried on as usual, and the patrolling guards strolled leisurely through the market on horseback.
 
-He got home, set things down, told Morophil to keep an eye on their stuff and stay put, and Jace set off to see the king.
+He got home, set things down, told Morophil to keep an eye on their stuff and stay put, and set off to see the king.
 
 He was the king's court mage and dark magic advisor, and Wrynn had originally entrusted him with handling this matter in the first place. Since Maginor Dumas had returned to the Wizard's Sanctum to report to Andromath, the king deserved a debriefing from him.
 
@@ -68,7 +68,7 @@ Jace nodded. He knew that King Wrynn still had reservations about cooperating wi
 
 "I don't know how the Wizard's Sanctum is rewarding you for helping them patch up this massive hole, but I have my own thanks to give." Wrynn said this, then turned to an attendant: "Bring me that thing — the one I told you about yesterday."
 
-"Yes, Your Majesty." The attendants nodded and headed deeper into the garden.
+"Yes, Your Majesty." The attendant nodded and headed deeper into the garden.
 
 After a while, the attendant came out holding a box wrapped in silk.
 

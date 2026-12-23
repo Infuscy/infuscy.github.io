@@ -26,7 +26,7 @@ Ursula shook her head. "No, go ask your Miss Morophil to help. I'm sure the saya
 
 "A succubus can't harm her own master," Jace said.
 
-"Doesn't work that way." Ursula said. "From what I know, the warlocks who've mastered Health Funnel all draw their blood this way."
+"Doesn't work that way," Ursula said. "From what I know, the warlocks who've mastered Health Funnel all draw their blood this way."
 
 Jace stared at Ursula, turning her words over in his mind, his tongue rolling around his mouth. He couldn't help but recall that tall dwarf's succubus back in Shadowforge City, and the faintly mocking glance she'd thrown Morophil's way.
 

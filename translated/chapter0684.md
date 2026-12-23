@@ -76,7 +76,7 @@ Jace asked, "If the mountain goats here die, will the Bronzebeard dwarves be ups
 
 "What mountain goats?" Grede looked around, then said, "I don't see any mountain goats. We'll just eat our own bread. Don't tell me you're craving Bronzebeard mountain goat? I've got to say, Jace, you're a greedy bastard."
 
-The ship would have taken about twenty days' sailing. Gorjet covered it in less than six — and that counting the time spent resting, eating, and everything else.
+The ship would have taken about twenty days' sailing. Gorjet covered it in less than six — and that's counting the time spent resting, eating, and everything else.
 
 When they passed Southshore, Jace and Grede had plotted the whole way, planning to have Gorjet swoop down and give everyone a little bit of a... but when they caught sight of Southshore's watchtowers, both of them unanimously decided: forget it. No point in causing more trouble for this town that had finally found some peace and quiet.
 
@@ -108,7 +108,9 @@ Grede turned his head and said something, but the cries of the gryphons, the bea
 
 The keeper muttered as he wrote it down. The two of them dismounted the gryphon. He glanced at Jace's hand and saw that ring. "Are you a court mage of King Varian Wrynn? I received no notice of a royal mage's visit..."
 
-Jace said, "I'm a member of the Stormwind court mage's office, but I'm only going back to Lordaeron to visit family." The keeper asked again. "It says here Jace Sesso. Are you Jace Sesso?"
+Jace said, "I'm a member of the Stormwind court mage's office, but I'm only going back to Lordaeron to visit family."
+
+The keeper asked again. "It says here Jace Sesso. Are you Jace Sesso?"
 
 "Of course," Jace said. "This is my ring."
 

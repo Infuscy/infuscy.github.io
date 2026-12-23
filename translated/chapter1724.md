@@ -34,7 +34,7 @@ Grede laughed awkwardly. Jace said, "We came to see you, Mosa. You might think t
 
 "The Grimtotem village?" Mosa asked. "Darkcloud Pinnacle?"
 
-"No," Jace said. "Southeast of what Darkcloud Pinnacle is on our map. A bit further."
+"No," Jace said. "Southeast of the spot marked Darkcloud Pinnacle on our map. A bit further."
 
 "Freewind Post, yes," Mosa said. "Some tribes lived there to escape the centaur threat. Then a band of Grimtotem raiders took it over and drove the original residents away."
 

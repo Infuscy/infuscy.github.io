@@ -10,7 +10,7 @@ Grede was still snoring away. Vereesa was asleep too. The succubus was leaning a
 
 Jace nodded. It was just an ordinary nightmare — no Deathwing, no self-important, twisted ranting from that damned lunatic.
 
-Another day got through. He was almost grateful for it.
+Another day survived. He was almost grateful for it.
 
 He stepped outside. The sky hadn't brightened yet. Jace took his soaked shirt and bedsheet out to hang them up to dry. Looking at the soldiers patrolling the fortress corridors and the grounds outside, he could confirm that this wasn't another dream woven by Deathwing either. He was truly awake.
 
@@ -42,7 +42,7 @@ In the evening, after eating some dried black mushrooms they'd brought from the 
 
 Jace turned the orb back and forth in the firelight as he spoke. "I'm planning to use it now, so you two can memorize what I look like — don't accidentally kill me thinking I'm a Dragonmaw orc once a fight breaks out."
 
-"That's going to be way too hard," Vereesa asked. "Don't all orcs look the same?"
+"That's going to be way too hard," Vereesa said. "Don't all orcs look the same?"
 
 "Some aren't exactly the same. Some are yellowish, some green, some black," Grede said.
 
@@ -70,7 +70,7 @@ Vereesa's hand instinctively went to the long knife at her hip. Jace looked at h
 
 The moment the words left his mouth, even Jace himself was startled — that earth-shaking chest resonance, that raw power in his voice was the real deal.
 
-"N… nothing." Vereesa let go of the handle. "But that really is too convincing." Who the hell made this thing?
+"N… nothing." Vereesa let go of the handle. "But that really is too convincing. Who the hell made this thing?"
 
 Krasus, good friend of a red dragon, orc transformation… Jace suddenly remembered Vaelastrasz, that red dragon who'd infiltrated the Blackrock orcs as a spy in Blackrock Spire, waiting for the players. Was this his handiwork?
 

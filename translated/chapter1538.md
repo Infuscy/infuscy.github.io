@@ -22,7 +22,7 @@ He pushed aside his earlier memories and followed the route Lokhtos had written 
 
 "I told you, succubus! I win!" The little imp grabbed Jace's cloak collar and laughed. "You memory-addled thing, I don't know how you ever hunt Nathrezim in the Twisting Nether!"
 
-"By sensing the real plane's scenes... something you could never do to catch a Nathrezim, imp." Morophil said calmly. "You don't actually think that laughably ignorant insult would make me angry, do you?"
+"By sensing the real plane's scenes... something you could never do to catch a Nathrezim, imp," Morophil said calmly. "You don't actually think that laughably ignorant insult would make me angry, do you?"
 
 "All talk and no bite!" The imp wouldn't let it go.
 
@@ -46,7 +46,7 @@ The dwarf finally noticed the demon's shadow behind Jace. His fierce expression 
 
 "His succubus didn't have wings!"
 
-"She does now." Jace said.
+"She does now," Jace said.
 
 "Uh... then what did I serve Slovakia last time he came? Answer me that!"
 
@@ -78,7 +78,7 @@ Thinking about it now, if it weren't for the grinning dwarf in front of him, who
 
 "If anyone else said that, I'd think they were bragging. But you, powerful Master Slovakia, master of Lady Morophil..." The Dark Iron dwarf rubbed his hands vigorously. "Name your price. What do you want this time? Spells, gold, spell materials..."
 
-"I want to ask you about something." Jace said. "About the source of a new shadow spell."
+"I want to ask you about something," Jace said. "About the source of a new shadow spell."
 
 Molus's red eyes darted between the warlock and the succubus in front of him. His tongue rolled around in his mouth. "I know what you're referring to, Master Slovakia."
 
@@ -116,9 +116,9 @@ Molus froze for a moment, then gave an awkward smile. "You caught me. You're sha
 
 "Why did it fail?" Jace asked.
 
-"That Twilight Lord has a treasure — a magic gem set in a short scepter." Molus said quietly. "From our investigations over the past year, she's likely bound part of her soul to that gem. It uses the gem's magic to disrupt a succubus's charm."
+"That Twilight Lord has a treasure — a magic gem set in a short scepter," Molus said quietly. "From our investigations over the past year, she's likely bound part of her soul to that gem. It uses the gem's magic to disrupt a succubus's charm."
 
 "A magic gem? Do you know where it is?" Jace asked.
 
-"No." Molus said. "But where else could it be? The Twilight's Hammer embassy, established just last year. A place surrounded by Thaurissan's personal guards and powerful fire elementals. With those elementals around, our demons can't get close enough to sneak a look even invisible. She came prepared, Master Slovakia. But we're not surprised. If you're going to enter a city like Shadowforge City, full of demons and warlocks, and make enemies of all of them, you need something special."
+"No," Molus said. "But where else could it be? The Twilight's Hammer embassy, established just last year. A place surrounded by Thaurissan's personal guards and powerful fire elementals. With those elementals around, our demons can't get close enough to sneak a look even invisible. She came prepared, Master Slovakia. But we're not surprised. If you're going to enter a city like Shadowforge City, full of demons and warlocks, and make enemies of all of them, you need something special."
 

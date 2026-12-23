@@ -70,7 +70,7 @@ With the second crash, the sunlight at the top of the sinkhole peeked in a littl
 
 That beam of light pierced in. Jace squinted and looked up again — and this time he saw emerald-green gems twinkling in the shadow atop the canyon.
 
-The shadow swayed. More light poured in. The whole pit grew brighter, and the giant shape that had been blocking the shadow revealed its true form.
+The shadow swayed. More light poured in. The whole pit grew brighter, and the giant shape that had been blocking the light revealed its true form.
 
 Jace beheld a face.
 

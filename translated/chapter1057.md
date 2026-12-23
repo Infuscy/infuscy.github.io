@@ -12,7 +12,7 @@ Morophil had been using her twin shadow-flame blades to help Jace fight the surr
 
 Under Ulthalesh's suppression, even the spirits that the Vilebranch priests feared had nearly lost their ability to resist. After the last wisp of phantom shadow vanished between Ulthalesh's fangs, the entire corridor was empty — no shadow, and no souls. There wasn't even a trace of necromantic residue left behind, as there would be after spirits were violently destroyed.
 
-Sola summoned a wind of nature around Vereesa and Grede, healing the wounds they'd just been corroded by shadow and cold necrotic energy. It had all happened very fast. The two of them didn't seem to have suffered serious magical corrosion, so Sola looked over toward Jace and Morophil, raising her Staff of Dominance as well — but hesitated as she was about to chant.
+Sola summoned a wind of nature around Vereesa and Grede, healing the wounds where shadow and cold necrotic energy had just corroded them. It had all happened very fast. The two of them didn't seem to have suffered serious magical corrosion, so Sola looked over toward Jace and Morophil, raising her Staff of Dominance as well — but hesitated as she was about to chant.
 
 After all, she had just witnessed everything with her own eyes, watching the spirits be eaten clean, down to the last crumb, by the unassuming curved bone in the hands of this black-cloaked warlock.
 
@@ -108,7 +108,7 @@ Jace tossed Sola the Flask of Distilled Wisdom. "This is the stuff that let the 
 
 Sola nodded and drank the potion. Sure enough, her whole complexion improved considerably.
 
-The group continued forward. After passing an upward stairway, Jace suddenly called a halt to Vereesa up ahead.
+The group continued forward. After passing an upward stairway, Jace suddenly called to Vereesa up ahead to stop.
 
 Although this temple did have differences from the game — far too many forks in the road, corridors, and small stone halls — through Eranikus's relative position, and the commands probably coming from the Prophet Jammal'an in the distance, Jace could almost determine the positions of the terraces where the priestesses weaving the dream barriers stood.
 

@@ -32,7 +32,7 @@ The dwarf stared at the guest — someone who definitely shouldn't be in Dalaran
 
 "None of that matters now, damn it." Grede let go. "So this time it's the other way around, yeah? On Draenor, Jace and the others built a portal in secret, and we protected it from the demons. Now the demons built one in secret, and it's our turn to attack."
 
-"Indeed..." Vargoth nodded helplessly. "And just like last time, time is short. The portal is nearly complete. Its final purpose is to summon the Defiler. These demon legions are only here ahead of time thanks to his power, buying them time. So, High King, we must gather every fast-strike force we can and destroy that portal before it's too late."
+"Indeed..." Vargoth nodded helplessly. "And just like last time, time is short. The portal is nearly complete. Its final purpose is to summon the Defiler. These demon legions are only here ahead of time thanks to his power, to buy him time. So, High King, we must gather every fast-strike force we can and destroy that portal before it's too late."
 
 "Is Jace Sesso in Dalaran?" Grede interrupted.
 
@@ -40,11 +40,11 @@ The mage shook his head. "Actually, Master Sesso was the one who alerted us. He 
 
 "It was too late." Grede lowered his head, gritting his teeth. "I have to find him. I have to find him. Damn it. What about the elves? The dragonhawk riders? Vereesa? The magisters..."
 
-"Quel'Thalas's forces are already mobilizing — Farstriders, Sunfury, magisters... but all that still takes time." Vargoth said. "Right now only a handful of dragonhawk riders are helping us relay messages and intercept the doomguard legions. Everything happened too suddenly."
+"Quel'Thalas's forces are already mobilizing — Farstriders, Sunfury, magisters... but all that still takes time," Vargoth said. "Right now only a handful of dragonhawk riders are helping us relay messages and intercept the doomguard legions. Everything happened too suddenly."
 
 "What about teleportation spells?" Grede stepped closer. "Portal magic? All those fancy runic circles? Don't tell me you lot could rig up a dozen portals to shuttle nobles and priests around for those boring hearings, but now that Azeroth's about to be torn apart, everyone's supposed to get around on wings or on foot!"
 
-"The ley line network has been warped by that portal, High King." Vargoth shouted. "From what Lordaeron's told us, teleportation still worked the night before the portal appeared. But afterward, mages who tried to teleport to deliver messages either went missing or couldn't complete the spell. The Violet Citadel's portal array is also down or scrambled. Ironforge, Stromgarde, and Stormwind probably still don't know what all this means. Our messengers are still flying over Khaz Modan."
+"The ley line network has been warped by that portal, High King," Vargoth shouted. "From what Lordaeron's told us, teleportation still worked the night before the portal appeared. But afterward, mages who tried to teleport to deliver messages either went missing or couldn't complete the spell. The Violet Citadel's portal array is also down or scrambled. Ironforge, Stromgarde, and Stormwind probably still don't know what all this means. Our messengers are still flying over Khaz Modan."
 
 "At least the Kaldorei druids can use the Emerald Dream to contact the powerful dragonflights." The mage looked east. "The Red Dragonflight could arrive any time. Flying here from Grim Batol would only take a few days, and this time they're on our side."
 

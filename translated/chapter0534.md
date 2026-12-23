@@ -16,7 +16,7 @@ The thirst he'd been managing to endure became nearly unbearable the moment he l
 
 There was an oasis right ahead, after all.
 
-The deeper they went into the Barrens, the worse Jace's water conjuring became — and he had the Flowing Ice Crystal to fall back on for mana.
+The deeper they went into the Barrens, the worse Jace's water conjuring became — even with the Flowing Ice Crystal to fall back on for mana.
 
 After all, casting the spell was really just summoning water elements and condensing them in front of him into a stream. And across the entire enormous expanse of the Barrens, there were hardly any water elements to be found. So the efficiency of Conjure Water kept dropping.
 

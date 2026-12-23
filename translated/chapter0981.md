@@ -42,7 +42,7 @@ But these mountains… they were truly a wasteland. Forget living people—there
 
 "If there's still some wild creature hiding in here—giant scorpion or fire lizard alike—I'm killing it for meat," he muttered impatiently.
 
-"Save me some. I'm a bit hungry too." Sola said in a husky orcish voice. Combined with the charred iron axe she'd picked up from one of the earlier caves, which she carried as a prop for her disguise, she looked like a rather brainless brute.
+"Save me some. I'm a bit hungry too," Sola said in a husky orcish voice. Combined with the charred iron axe she'd picked up from one of the earlier caves, which she carried as a prop for her disguise, she looked like a rather brainless brute.
 
 Truth be told, that axe had given Jace a false rush of excitement not long ago. He'd really thought they'd found the rebels' hidden "Slither Rock cave"—at the very least a cave connected to orcs or orcish affairs, something to push the trail forward. Who would have thought it was yet another fire lizard's lair—and when they'd reached the deepest part, he'd nearly had a face-full of molten spit from a giant fire lizard.
 

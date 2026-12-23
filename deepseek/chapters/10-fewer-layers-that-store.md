@@ -106,7 +106,7 @@ After sharing, 8 indexers are left. The 3 in the encoder each score their own st
 
 A paper from March 2026, **HISA**, attacked the cost of scoring within one layer. Its indexer searches in two stages. It first scores each block of positions through a single key, the average of the block's index keys, and keeps the best blocks. Then it scores single positions, but only inside those blocks ([§4.1](https://arxiv.org/html/2603.28458v5#S4.SS1)). It needs no training, and it raised V3.2's throughput 1.65 times on prompts of 128K tokens ([§5.2](https://arxiv.org/html/2603.28458v5#S5.SS2)).
 
-V4.1's **Hierarchical Sparse Indexer** makes sure of that, by working across layers ([§2.3.2](https://arxiv.org/html/2609.19969v1#S2.SS3.SSS2)). Layer 20, the decoder's Full layer, scores every entry of its store as usual and takes its own 512 from all of them. Then it uses the same scores once more:
+V4.1's **Hierarchical Sparse Indexer** works across layers instead ([§2.3.2](https://arxiv.org/html/2609.19969v1#S2.SS3.SSS2)). Layer 20, the decoder's Full layer, scores every entry of its store as usual and takes its own 512 from all of them. Then it uses the same scores once more:
 
 1. It cuts the positions into blocks of 8.
 2. It gives each block the score of its best position.

@@ -6,7 +6,7 @@ By the time they got home it was already afternoon. To Jace's surprise, his fath
 
 "Sorry, got held up along the way," Jace said.
 
-His mother pressed her cheek against his father's, took the things from his hands, and said, "You should hear our son out about what happened in Alterac, Victor. The orcs wandering around there."
+His mother pressed her cheek against his father's, took the things from his hands, and said, "You should hear our son out about what happened in Alterac, Victor. The orcs were wandering around there."
 
 "It's not that I'm not interested in your trip, Jace." Vic raised his eyebrows and drew a breath. "It's just that I've been in no mood to hear anything about orcs lately. Nothing good ever comes of anything involving orcs. By the way, did you tell him about Wade, Henny?"
 
@@ -88,7 +88,7 @@ After laying all this out, the atmosphere at the table seemed to loosen up quite
 
 The family discussed plenty about Stormwind's climate and scenery. Vic even wanted to visit Lake Everstill, the scenic spot famous across all seven kingdoms.
 
-But Jace specifically warned him about the gnolls roaming Redridge, telling him not to treat places where gnolls showed up like his own backyard just because he was an old cavalryman.
+But Jace specifically warned him about the gnolls roaming Redridge, telling him not to treat places where gnolls showed up like his own backyard just because he was an old soldier.
 
 When Redridge came up, Jace thought of another thing: the Tower of Ilgalar.
 

@@ -2,7 +2,7 @@
 
 The next morning, the three of them set out heading further north, preparing to ascend the mountain.
 
-Timbermaw Hold sat partway up the mountainside. According to the furbolgs, it was an extremely ancient complex of underground caves, excavated over hundreds — perhaps thousands — of years by countless furbolgs.
+Timbermaw Hold sat partway up the mountainside. According to the furbolgs, it was an extremely ancient complex of underground caves, expanded over hundreds — perhaps thousands — of years by countless furbolgs.
 
 Long before the furbolgs had arrived here, the caverns of Timbermaw Hold had already existed for an age.
 
@@ -30,7 +30,7 @@ A black furbolg holding a long staff was waiting at the entrance. Seeing the thr
 
 The furbolg turned and walked into the tunnel. Jace looked at the various ornaments hanging from his body — black strings of beads, white strings of bone, a shoulder-piece-like accessory woven of branches — and could tell his status was quite high.
 
-"Really or not — is it really this big in there?" Grede glanced at the two beside him.
+"For real? Is it really that big in there?" Grede glanced at the two beside him.
 
 Jace and Vereesa both shook their heads and followed the furbolg into the cave.
 
@@ -108,7 +108,7 @@ Putting on a padded jacket and throwing a cloak over it, shouldering the luggage
 
 "At least not me," Morophil called from behind.
 
-"Me too!"
+"Me neither!"
 
 Sazeno poked his head out of the bundle on the dwarf's back. A blast of cold wind blew over and actually snuffed out the flames in his eyes in one go.
 

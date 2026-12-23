@@ -74,7 +74,7 @@ Jace lifted his staff and walked to Sola's side. The female orc was clutching Qu
 
 When he tried to help her up, Jace noticed his hands. At some point, they'd turned back to a fel orc's.
 
-On the other side, Sabellian sat against a corner wall, clutching his chest. When Jace looked over, he spat out a mouthful of black blood and moved his lips with a belly full of anger. From here, Jace could still barely make out what he was mouthing: "You're welcome."
+On the other side, Sabellian sat against a corner wall, clutching his chest. When Jace looked over, he spat out a mouthful of black blood and moved his lips, visibly seething. From here, Jace could still barely make out what he was mouthing: "You're welcome."
 
 Jace looked down at the female orc and called softly, "Sola?"
 

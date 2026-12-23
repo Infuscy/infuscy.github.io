@@ -36,7 +36,7 @@ Then again, Jace still remembered when he'd taken Azuresong out of its silk wrap
 
 What's more, these goblin merchants in front of him hadn't noticed anything either.
 
-"So, interested?" The goblin asked, a little too eagerly. "In that dagger?"
+"So, interested?" the goblin asked, a little too eagerly. "In that dagger?"
 
 "A little interested," Jace said. "I'll come take a look next month."
 

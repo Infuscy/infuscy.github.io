@@ -18,7 +18,7 @@ The guard said a few more things to Nathra. She turned back. "You can enter. Mat
 
 Jace smiled and was about to follow Nathra through the gate when a spear suddenly barred his way.
 
-The tall tauren glared at him through his nostrils, then looked at the sword at Jace's waist in its sheath — Azuresong. He spat out two Common words. "Weapons. Leave them."
+The tall tauren glared at him, nostrils flaring, then looked at the sword at Jace's waist in its sheath — Azuresong. He spat out two Common words. "Weapons. Leave them."
 
 Vereesa and Grede immediately dropped their easygoing attitudes. Needleflame frowned, her hand already moving toward the dagger hilt at her lower back.
 

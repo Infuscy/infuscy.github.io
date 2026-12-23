@@ -46,7 +46,7 @@ Many of the degenerated, mutated Lost Ones... still believed themselves to be dr
 
 With that, following the address Jarel had given him, Jace carried his luggage and headed north along the street toward the Mage Quarter.
 
-On the way, he passed the apartment building where he'd lived as an apprentice. He wondered if the name on it had been changed by now. Thinking about how he'd never actually lived in that lovely little room, he felt a bit of regret.
+On the way, he passed the apartment building where he'd lived as an apprentice. He wondered if the name on it had been changed by now. Thinking about how he'd barely lived in that lovely little room, he felt a bit of regret.
 
 Exiting from the north side of the Mage Quarter and crossing the canal, within a few minutes he arrived at the city gate leading to the Park.
 

@@ -34,7 +34,7 @@ Morophil spat the left half of the cage into her hand and held it out to Vereesa
 
 "What — what —" Vereesa stared wide-eyed at her hand for a long moment. When Morophil had spat out the Book of Fel Names in Nagrand, Vereesa hadn't been there. Clearly, this scene was a bit much for her.
 
-Grede quickly shoved his half of the bindings into Jace's hands. "This was your idea. You got the Eternal Quintessence. Jace Sesso. So you get to finish it."
+Grede quickly shoved his half of the bindings into Jace's hands. "This was your idea. You got the Eternal Quintessence, Jace Sesso. So you get to finish it."
 
 Jace took a deep breath and steadied himself.
 

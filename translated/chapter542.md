@@ -74,7 +74,7 @@ She said something to the elf. Whatever it was, it had dispelled quite a bit of 
 
 Actually, back in Tanaris he'd been ready to spend some money to have a goblin put him on a kodo's back for a stretch of the journey, just for the experience.
 
-But at the time, that money would've been wasted for no good reason — especially in front of Vereesa and Grede. Back then, money was truly spent a little less with every passing day, and they had no idea what situation they'd find in Gadgetzan. Every bit of money was precious.
+But at the time, that money would've been wasted for no good reason — especially in front of Vereesa and Grede. Back then, their money truly dwindled with every passing day, and they had no idea what situation they'd find in Gadgetzan. Every bit of money was precious.
 
 But after leaving Gadgetzan, Jace had assumed he'd never get to ride a kodo.
 

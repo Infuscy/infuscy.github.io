@@ -16,7 +16,7 @@ At this, he leaned over and conferred in low tones with the Kul Tiras mage besid
 
 Jace looked around. The other mages and apprentices he'd noticed were doing nothing.
 
-He scratched his neck impatiently, thinking why every time he took a ship to Lordaeron he had to run into some goddamn trouble. After all, even sailing to a shithole like Booty Bay had been smooth sailing.
+He scratched his neck impatiently, wondering why every time he took a ship to Lordaeron he had to run into some goddamn trouble. After all, even sailing to a shithole like Booty Bay had been smooth sailing.
 
 The mage, seeing no one willing to own up, frowned and spoke to the captain again. The captain's expression seemed complicated, but in the end he nodded.
 
@@ -50,7 +50,7 @@ Beautiful as it was, the bead radiated a thread of arcane energy that felt disti
 
 "It should be returned to the sea," the mage said abruptly. "Throw this pearl into the sea yourself, dwarf."
 
-The dwarf's face darkened. "Throw it down?! Is that your settled course of action?! Do you have any idea how valuable this thing is?"
+The dwarf's face darkened. "Throw it down?! That's your way of dealing with it?! Do you have any idea how valuable this thing is?"
 
 "Valuable? Is it worth two lives?" the mage snapped. "Throw it down now! Don't waste any more time! Don't force us to take action. If this drags on until evening, the whole ship will be risking death for your greed!"
 

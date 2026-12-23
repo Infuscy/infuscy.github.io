@@ -2,11 +2,11 @@
 
 Prophet Velen looked even more imposing when he was alone — without other draenei nearby. Especially now that he'd left Draenor for Azeroth, he inspired a certain primal fear of large things.
 
-"I'll head back to Stonewatch to tend to the wounded, Jace. See you later." Sola said softly. She could tell the Prophet probably had things to discuss with Jace.
+"I'll head back to Stonewatch to tend to the wounded, Jace. See you later," Sola said softly. She could tell the Prophet probably had things to discuss with Jace.
 
 Jace nodded. After Sola nodded a farewell to Velen from a distance and disappeared into the forest, he approached the draenei leader.
 
-"I came specifically to thank you, Jace Sesso." Velen said. "Without you and the Expedition's help, I and those who follow me would never have escaped the demons' final frenzy. And you managed to destroy Sargeras's scepter, as well as the Burning Legion's passage for further invading Azeroth. This is undoubtedly a great victory."
+"I came specifically to thank you, Jace Sesso," Velen said. "Without you and the Expedition's help, I and those who follow me would never have escaped the demons' final frenzy. And you managed to destroy Sargeras's scepter, as well as the Burning Legion's passage for further invading Azeroth. This is undoubtedly a great victory."
 
 "I should be the one thanking you, Prophet." Jace gave a slight bow. "If you hadn't appeared at Wildhammer Stronghold that day to guide me, I truly don't know where all of this would have ended up."
 
@@ -20,9 +20,9 @@ Velen said, "I am about to depart for Lordaeron to discuss matters with King Ter
 
 "I hope so," Velen said.
 
-"When I passed through Shattrath City, I saw some Aldor priests and draenei survivors living under their protection." Jace said. "Did they come to Azeroth with you too?"
+"When I passed through Shattrath City, I saw some Aldor priests and draenei survivors living under their protection," Jace said. "Did they come to Azeroth with you too?"
 
-"On the way to Wildhammer Stronghold, I visited Shattrath City to meet with them." Velen said. "But the Aldor no longer recognize me as their leader. They believe it was my hesitation and cowardice that incurred the Light's rejection, causing the naaru to lose faith in us."
+"On the way to Wildhammer Stronghold, I visited Shattrath City to meet with them," Velen said. "But the Aldor no longer recognize me as their leader. They believe it was my hesitation and cowardice that incurred the Light's rejection, causing the naaru to lose faith in us."
 
 "I suppose their judgment is not without basis. But Kil'jaeden's target was not them — it was Azeroth. At the same time, he hoped to find me soon, to find an opportunity to prove how right his choices were. Now that I have left Draenor, it should bring them some relief as well."
 
@@ -42,11 +42,11 @@ Jace looked at the Prophet. "I imagine when Sargeras first appeared before you, 
 
 "No." Velen shook his head. "At that time, I did not see any more clearly than Kil'jaeden or Archimonde."
 
-"I know. Without the vision the naaru revealed to me, I too would have been overjoyed by the future Sargeras promised — infinite knowledge, the deepest secrets of the void. The terms the Dark Titan offered were exactly what the inhabitants of Argus had spent nearly their eternal lives pursuing. I could not have resisted that temptation either."
+"Without the vision the naaru revealed to me, I too would have been overjoyed by the future Sargeras promised — infinite knowledge, the deepest secrets of the void. The terms the Dark Titan offered were exactly what the inhabitants of Argus had spent nearly their eternal lives pursuing. I could not have resisted that temptation either."
 
 Jace understood perfectly. The only reason he'd been able to do all of this — to resist the urge to take up Sargeras's scepter, to refuse Kil'jaeden's offer — was because of what he'd known from his past life. He'd known exactly what lay behind those things.
 
-"You have defeated him this time, but Kil'jaeden does not give up easily." Velen said. "Sooner or later, he will find you again. And that day may come very soon."
+"You have defeated him this time, but Kil'jaeden does not give up easily," Velen said. "Sooner or later, he will find you again. And that day may come very soon."
 
 Jace looked up into the ancient giant's gaze. He knew a cautious man like Velen wouldn't offer this kind of warning lightly.
 
@@ -58,7 +58,7 @@ Velen gave a slight bow. Just as he was about to leave, Jace called out, "Oh, Pr
 
 "Maladaar?" Velen turned back in surprise.
 
-"Yes." Jace said. "He wanted me to tell you he feels guilty that he couldn't protect Auchindoun. He asked me to convey his apologies to you and your people."
+"Yes," Jace said. "He wanted me to tell you he feels guilty that he couldn't protect Auchindoun. He asked me to convey his apologies to you and your people."
 
 Velen stared at Jace for a long time. Finally, he nodded his thanks and slowly walked into the forest.
 
@@ -78,7 +78,7 @@ Vereesa let out a soft laugh, hopping down from the window and padding over to t
 
 "I could tell that alchemist has... complicated feelings about you. What's going on between you two? I sensed there was something unusual back in Kalimdor."
 
-"Fine, fine, I'll talk." Jace raised both hands. "We met a long time ago. Around the seventh year after the Dark Portal. Back then, our group of warlocks had no idea how to study spells or delve into shadow magic... I was more of a hunter than a warlock at that point, always going out with Grede. I'd help her find herbs, and she'd brew potions for me in return. We got familiar over time."
+"Fine, fine, I'll talk." Jace raised both hands. "We met a long time ago. Around the seventh year after the Dark Portal. Back then, our group of warlocks had no idea how to study spells or delve into shadow magic... I was more of a hunter than a warlock at that point, always going out with Grede. I'd help Ursula find herbs, and she'd brew potions for me in return. We got familiar over time."
 
 "So those herb samples Gribby gave you are just a continuation of that arrangement?" Vereesa asked.
 
@@ -100,7 +100,7 @@ He instinctively glanced at Azuresong hanging nearby. The ranger threw a dagger,
 
 Vereesa clicked her tongue in annoyance. Jace looked around. "Where are you keeping all those knives?"
 
-"I prepared them all for you. I thought you were too tired and asleep, so I was going to wait until you woke up to deal with you." The ranger said quietly. "If you say the wrong thing, I'll make you suffer."
+"I prepared them all for you. I thought you were too tired and asleep, so I was going to wait until you woke up to deal with you," the ranger said quietly. "If you say the wrong thing, I'll make you suffer."
 
 "Did I say something wrong?" Jace asked.
 
@@ -108,9 +108,9 @@ Vereesa clicked her tongue in annoyance. Jace looked around. "Where are you keep
 
 "You're not upset?" Jace asked.
 
-"Back then, it had nothing to do with me." Vereesa said.
+"Back then, it had nothing to do with me," Vereesa said.
 
-"It was my fault. Don't hold it against her, Vereesa." Jace said. "She's helped us so many times."
+"It was my fault. Don't hold it against her, Vereesa," Jace said. "She's helped us so many times."
 
 "I know." Vereesa lay down beside Jace. "And you're Jace Sesso. If I had opinions about every woman who took a liking to you, think about how many opinions I'd have."
 
@@ -124,6 +124,6 @@ Jace pulled out the flower from his robe. "Look."
 
 "What is this?" The ranger took the flower and examined it. First she froze. Then tears suddenly spilled from her eyes.
 
-"I'm still the same Jace Sesso." Jace said. "I've never changed."
+"I'm still the same Jace Sesso," Jace said. "I've never changed."
 
 "I know." Vereesa hugged him tightly. "I know..."

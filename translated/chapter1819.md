@@ -8,9 +8,9 @@ Ari crossed her arms and settled herself on the bed, looking every bit like a te
 
 "A summoning ritual." Ari's eyes widened slightly. "A summoning portal?"
 
-"A portal doesn't necessarily mean summoning something, Ari." Khadgar added. "It might have been inspired by a cross-planar transportation operation we conducted involving thousands of people... Proudmoore — possibly the most talented mage Dalaran has seen in decades, a genius in the school of transmutation — wants to explore a more convenient, faster, more mana-efficient method of long-distance transportation. Not just point-to-point within Azeroth, but across planes. Across the boundary between the physical and the void."
+"A portal doesn't necessarily mean summoning something, Ari," Khadgar added. "It might have been inspired by a cross-planar transportation operation we conducted involving thousands of people... Proudmoore — possibly the most talented mage Dalaran has seen in decades, a genius in the school of transmutation — wants to explore a more convenient, faster, more mana-efficient method of long-distance transportation. Not just point-to-point within Azeroth, but across planes. Across the boundary between the physical and the void."
 
-"That would be almost impossible to hide." Ari declared. "You'd need a powerful mana source, like the Sunwell. And when the energy fluctuates, the whole world would feel it. Like seventeen years ago..."
+"That would be almost impossible to hide," Ari declared. "You'd need a powerful mana source, like the Sunwell. And when the energy fluctuates, the whole world would feel it. Like seventeen years ago..."
 
 "Hypothetically." Khadgar quickly stopped the elf from drawing further connections to the Dark Portal. He lowered his voice. "Hypothetically, what if we carried our own energy source with us? Something like the Eye of Dalaran."
 
@@ -32,7 +32,7 @@ She lowered her head, breathing heavily. The color had clearly drained from her 
 
 "The Lord of Fenris?" Khadgar asked urgently. "Do you mean the lord of Fenris Keep, or the Lord of Fenris?"
 
-"Don't ask, Khadgar." Jace said. "She's exhausted."
+"Don't ask, Khadgar," Jace said. "She's exhausted."
 
 It was clear that even without mentioning keywords related to the Guardians, Ari couldn't help recalling associated elements as she searched her memories. And it was putting enormous strain on her.
 
@@ -60,7 +60,7 @@ Ari didn't respond. She just curled up at the head of the bed, like a child who'
 
 "Back to the point. Who is the Lord of Fenris?" Jace asked.
 
-"A lord of the kingdom of Gilneas." Khadgar said. "He rules a small island off the southeastern coast of the peninsula. Are you saying there's a secret sanctuary of the Order of Tirisfal there? I really don't know. Did the Order's reach extend that far?"
+"A lord of the kingdom of Gilneas," Khadgar said. "He rules a small island off the southeastern coast of the peninsula. Are you saying there's a secret sanctuary of the Order of Tirisfal there? I really don't know. Did the Order's reach extend that far?"
 
 "What about Fenris Keep, then?" Jace asked.
 
@@ -68,7 +68,7 @@ Ari didn't respond. She just curled up at the head of the bed, like a child who'
 
 "I'm from Brill, so I know it's nowhere near that close. There's half of Lordamere Lake in between," Jace said.
 
-"With Arcane-enchanted ammunition, it might be possible." Khadgar muttered as he climbed the steps. "And with Arcane enchantment, you could probably hit Stromgarde too."
+"With Arcane-enchanted ammunition, it might be possible," Khadgar muttered as he climbed the steps. "And with Arcane enchantment, you could probably hit Stromgarde too."
 
 "Should we check Fenris Keep first? Then head to the Gilnean peninsula to meet this Gilnean Lord of Fenris," Jace said.
 
@@ -76,11 +76,11 @@ Khadgar exhaled and glanced back at the deep corridor of the Hall of the Guardia
 
 "To go to Fenris Keep, do we need to see the king?" Jace asked.
 
-"We're visiting as guests, not conducting a Kirin Tor search." Khadgar said. "Besides, the Kirin Tor has always cooperated with Fenris Keep. We regularly send our finest members to serve as magical advisors to Fenris Keep's marshal. So Fenris Isle has always welcomed Kirin Tor visitors."
+"We're visiting as guests, not conducting a Kirin Tor search," Khadgar said. "Besides, the Kirin Tor has always cooperated with Fenris Keep. We regularly send our finest members to serve as magical advisors to Fenris Keep's marshal. So Fenris Isle has always welcomed Kirin Tor visitors."
 
 "And who is the current marshal of Fenris Keep?" Jace asked.
 
-"Othmar." Khadgar answered. "Marshal Othmar Garithos."
+"Othmar," Khadgar answered. "Marshal Othmar Garithos."
 
 Hearing that name — that surname especially — Jace felt his heart drop.
 
@@ -94,10 +94,10 @@ Thinking about all this, the more Jace turned it over, the more something felt w
 
 "Who's his magical advisor?"
 
-"Archmage Thule." Khadgar said. "He was Kel'Thuzad's student. He was investigated for a while over the Kel'Thuzad affair, but he himself was fine. Why do you ask?"
+"Archmage Thule," Khadgar said. "He was Kel'Thuzad's student. He was investigated for a while over the Kel'Thuzad affair, but he himself was fine. Why do you ask?"
 
 "I plan to bring Morophil along," Jace said quietly.
 
 Khadgar rubbed his forehead. "Fenris Keep doesn't have a magical barrier sustained by the Eye of Dalaran. It should be fine. I don't think that mage would be able to detect Lady Morophil... But are you suspecting a Nathrezim has possessed Marshal Garithos?"
 
-"Prepare for every possibility." Jace said. "After all, the leader of the most troublesome Nathrezim still hasn't shown himself yet, Khadgar."
+"Prepare for every possibility," Jace said. "After all, the leader of the most troublesome Nathrezim still hasn't shown himself yet, Khadgar."

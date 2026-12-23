@@ -64,7 +64,7 @@ Still, this face looked familiar to Jace — he just couldn't place who it was.
 
 "You're that old soldier who sold used weapons, right?"
 
-"That's right. Name's Egmont. Egmont Chambers." The old soldier said. "Looks like I didn't get your face wrong. I just didn't expect you to be a mage."
+"That's right. Name's Egmont. Egmont Chambers," the old soldier said. "Looks like I didn't get your face wrong. I just didn't expect you to be a mage."
 
 Jace said helplessly, "I'm sorry, Mr. Chambers. I never did find out where your wife was. That fishing village was empty. It's not that I didn't want to come back and tell you — your comrades didn't want me bothering you about it again."
 

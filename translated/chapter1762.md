@@ -6,11 +6,11 @@ Along the way, Vereesa kept an eye on the mercenaries and travelers passing by �
 
 But most of the humans, dwarves, and even elves who made it to Everlook were long-term Kalimdor residents. Their closest connection to the other side was Booty Bay. Forget Dalaran — they didn't even have topics related to the other continent. Not surprising.
 
-"Hearing about the troubles you're facing on the other side, I really wish I could cross the Great Sea with you, Jace." Mosa said as they walked. "If the Prince of Air has promised to stop answering the centaurs' summons, that means the Kolkar and Galak raiders will have a harder time hunting our scouts and wardens with elemental help. So right now, my people need me less than you do, Jace. And if the plague the dreadlords created is similar to what the Winterspring furbolgs caught, I can help too."
+"Hearing about the troubles you're facing on the other side, I really wish I could cross the Great Sea with you, Jace," Mosa said as they walked. "If the Prince of Air has promised to stop answering the centaurs' summons, that means the Kolkar and Galak raiders will have a harder time hunting our scouts and wardens with elemental help. So right now, my people need me less than you do, Jace. And if the plague the dreadlords created is similar to what the Winterspring furbolgs caught, I can help too."
 
-"Whether it's a tauren or a lioness, either one would be way too conspicuous in Dalaran, Mosa." Jace said. "Besides, you can still help us from here. Go back to Ashenvale and tell High Priestess Tyrande Whisperwind about the situation we might face on the other continent."
+"Whether it's a tauren or a lioness, either one would be way too conspicuous in Dalaran, Mosa," Jace said. "Besides, you can still help us from here. Go back to Ashenvale and tell High Priestess Tyrande Whisperwind about the situation we might face on the other continent."
 
-"I will." Mosa said.
+"I will," Mosa said.
 
 "And," Jace smiled, "help me find a village suitable for humans to live in, just in case."
 
@@ -20,11 +20,11 @@ But most of the humans, dwarves, and even elves who made it to Everlook were lon
 
 He looked around at the group. "Honestly, everyone, when I came to Kalimdor this time, I wasn't planning on going back."
 
-"But look at the situation now. Demons, plague, a Kirin Tor that's lost its mind. I can't just let it go without teaching them a lesson — showing them who's been looking out for them all these years. Maybe I don't deserve the 'High King' crown. At least not compared to the legacy Anvilmars left behind. But I sure as hell don't want to end up labeled as a demon's accomplice or the source of a plague outbreak."
+"But look at the situation now. Demons, plague, a Kirin Tor that's lost its mind. I can't just let it go without teaching them a lesson — showing them who's been looking out for them all these years. Maybe I don't deserve the 'High King' crown. At least not compared to the legacy the Anvilmars left behind. But I sure as hell don't want to end up labeled as a demon's accomplice or the source of a plague outbreak."
 
 "At least I agree with Grede on this." Vereesa looked at the tauren. "And I swear this in the name of the Farstrider Ranger Lord of Quel'Thalas, and as a member of the Windrunner family — my wedding to Jace Sesso will not be canceled for any reason. When the time comes, I'll ask the magisters to send an invitation to your chieftain."
 
-"And we will certainly attend, Vereesa." Mosa said.
+"And we will certainly attend, Vereesa," Mosa said.
 
 "Will you be able to invite Chieftain Cairne Bloodhoof?" Jace asked.
 

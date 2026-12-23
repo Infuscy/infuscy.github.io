@@ -1,6 +1,6 @@
 ## Chapter 1283: A Step Toward the Past
 
-The Book of Fel Names, freshly drained by Jace, still radiated waves of pain and confusion, as if trying to infect everyone in the room with the same shadows.
+The Book of Fel Names, freshly probed by Jace, still radiated waves of pain and confusion, as if trying to infect everyone in the room with the same shadows.
 
 Hearing Jace's command, Morophil walked up to the dark grimoire and asked again, "Are you sure, Master?"
 
@@ -32,7 +32,7 @@ Khadgar drew a deep breath and re-channeled the ritual to strengthen the runes a
 
 Morophil had grown taller still. Her appearance now had almost entirely broken free of Jace's mental image of a classic succubus from the game.
 
-More and more soul force poured out from the demonic tome, and Morophil's expression grew ever more savage. The sharp fangs clenched between her lips were already bared past her taut lips.
+More and more soul force poured out from the demonic tome, and Morophil's expression grew ever more savage. The sharp fangs clenched in her mouth were already bared past her taut lips.
 
 Watching her like that, Jace even began to wonder if she was about to betray him.
 
@@ -114,7 +114,7 @@ Her voice hadn't changed much, but it now carried an otherworldly echo from the 
 
 Jace knew she'd taken a big step toward her former self.
 
-Now, in appearance, she resembled less a shivarra or succubus of the Burning Legion and more the Diablo franchise's Andariel… Of course, swap that mane of blazing red hair for Morophil's purple-tinged black hair cascading over her shoulders, and it lost that venomous, savage essence. Add the long, thick demon tail curling behind her, and setting those aside, there was indeed some resemblance.
+Now, in appearance, she resembled less a shivarra or succubus of the Burning Legion and more the Diablo franchise's Andariel… Of course, swap that mane of blazing red hair for Morophil's purple-tinged black hair cascading over her shoulders, and it lost that venomous, savage essence. Setting aside those differences and the long, thick demon tail curling behind her, there was indeed some resemblance.
 
 Actually, Jace had been a little worried her back wings would fully grow out — they'd look more like two insectoid limbs than demon wings. After all, no one here knew what Mollesphilissaritor, the demoness who'd once served Brutallus, had actually looked like.
 

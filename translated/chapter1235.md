@@ -4,11 +4,11 @@ Back in the barracks, the soldiers who had wrapped up the celebration trickled b
 
 Alleria had arranged quarters for the group in a rather out-of-the-way spot, basically avoiding any overlap with the coming and going soldiers. Jace suspected that if it wasn't to give them a quiet enough space to rest properly, it was probably because of the demon Morophil.
 
-Housing space in the fortress was fairly tight—perhaps because wounded soldiers were sent here from Shadowmoon Valley from time to time—so Jace and the others could barely get a single large room for everyone to stay in together.
+Housing space in the fortress was fairly tight—perhaps because wounded soldiers were sent here from Shadowmoon Valley from time to time—so Jace and the others had only managed to get a single large room for everyone to stay in together.
 
 But for a group of companions who'd often been forced to sleep in a dirt pit out in the wild, having a big room with beds and a roof to sleep in already counted as extremely luxurious conditions.
 
-After exchanging news about Azeroth and Draenor with Alleria, Jace came back to find Grede already snoring away. Sola was curled up peacefully on the bed by the window, fast asleep. Morophil sat invisible by the window watching outside. Vereesa sat across from Sola's side, and when she saw Jace come in, she looked over.
+After exchanging news about Azeroth and Draenor with Alleria, Jace came back to find Grede already snoring away. Sola was curled up peacefully on the bed by the window, fast asleep. Morophil sat invisible by the window watching outside. Vereesa sat across from Sola, and when she saw Jace come in, she looked over.
 
 Jace glanced at the two sleeping figures and said softly, "We're heading into Shadowmoon Valley tomorrow, Vere. It might get dangerous out there. You should try to get some sleep too."
 

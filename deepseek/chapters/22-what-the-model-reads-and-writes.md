@@ -70,7 +70,7 @@ The line's place has a price. It stands at the very start, so changing the effor
 
 ### Calling a tool
 
-The app describes its tools, the model writes a **tool call**, the app runs it and sends back the result. DeepSeek's program puts the descriptions after the app's instructions. First comes a fixed text that explains how to write a call, which takes 211 tokens ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L617-L642), counted here). Then comes one line of JSON for each tool, with its name, what it does and what it needs. JSON is a common way to write data as text.
+The app describes its tools, the model writes a **tool call**, the app runs it and sends back the result. DeepSeek's program puts the descriptions after the app's instructions. They sit inside a fixed text that explains how to write a call. That text takes 211 tokens ([code](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/encoding/encoding.py#L617-L642), counted here). Each tool is one line of JSON, with its name, what it does and what it needs. JSON is a common way to write data as text.
 
 This is a call for the weather in Oslo:
 

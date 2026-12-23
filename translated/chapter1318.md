@@ -36,7 +36,7 @@ Needleflame folded her wings, shrinking into the corner like an oversized, snake
 
 "I came to thank you." Her voice was low. "For saving my father. You really kept your word."
 
-"That's a... unique way of saying thanks." Jace said. "Most people give money. Buy me a meal. Send a gift. Not that I expected you to be that practical, little one, but you shouldn't—"
+"That's a... unique way of saying thanks," Jace said. "Most people give money. Buy me a meal. Send a gift. Not that I expected you to be that practical, little one, but you shouldn't—"
 
 He touched his cheek, checking for any bleeding.
 

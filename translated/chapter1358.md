@@ -24,9 +24,9 @@ The Shadow Council orcs who'd drunk Mannoroth's blood weren't fazed by a little 
 
 But Jace's respiratory system hadn't been transformed by the Dragonqueen's blood into something alien. Though the smoke didn't hurt him, it kept making him want to cough. He had to stay as far from the other orcs as possible, to avoid raising suspicion about why a fel orc from Shadowmoon Valley would be bothered by smoke.
 
-"Looks like you don't even need to learn Shadow Bolt Volley, Naigag." Sabellian said as they walked. "Your little show earlier was impressive enough."
+"Looks like you don't even need to learn Shadow Bolt Volley, Naigag," Sabellian said as they walked. "Your little show earlier was impressive enough."
 
-"A 'show' forced by circumstance. I still need to learn it." Jace said.
+"A 'show' forced by circumstance. I still need to learn it," Jace said.
 
 The two reached a bridge and stepped aside to avoid the orcs hauling loot past. Thanks to the ritual that had drained the souls of countless dying Auchenai moments ago, none of the orcs dared get close to the two Karabor emissaries by the bridge.
 
@@ -60,9 +60,9 @@ But he didn't dare answer the warlock's suggestion right away. Instead, he glanc
 
 "Lord Magtheridon will be very pleased with this place, Master Vorpil." Sabellian looked up at the tall, heavy bookshelves. "Karabor was another draenei soul-sanctuary... though suitable as a Legion stronghold, it also has countless hard-to-control souls that harass the Legion's soldiers from time to time."
 
-"Once the portal is established, the Legion's emissaries will have these books transported to Karabor. You will receive appropriate rewards, Master Vorpil." Jace said.
+"Once the portal is established, the Legion's emissaries will have these books transported to Karabor. You will receive appropriate rewards, Master Vorpil," Jace said.
 
-"The portal won't take long to build." Vorpil said. "Many of us participated in the construction of the Dark Portal. We're familiar with this kind of work. Even building to the specifications of the great Twilight Ridge portal, it won't take more than a month. But a month... is absolutely not enough for me to study these materials. Maybe not even enough for one or two books."
+"The portal won't take long to build," Vorpil said. "Many of us participated in the construction of the Dark Portal. We're familiar with this kind of work. Even building to the specifications of the great Twilight Ridge portal, it won't take more than a month. But a month... is absolutely not enough for me to study these materials. Maybe not even enough for one or two books."
 
 The old warlock's voice trembled. His tone carried some anger, but more than anything — fear and tension. In front of these two fel orcs, he could no longer hide his emotions. And Jace knew why.
 
@@ -80,10 +80,10 @@ Even so, this smaller-scale "reenactment" was enough to stir up the shadows lurk
 
 "What do you think, Naigag?" The black dragon looked his way.
 
-"I suppose... not every book has to go to Karabor." Jace said. "We can allow you to keep some grimoires for study. But before the portal opens, don't waste a single soul on your necromantic experiments. Since you claim the portal can be completed within a month, you won't have to wait long."
+"I suppose... not every book has to go to Karabor," Jace said. "We can allow you to keep some grimoires for study. But before the portal opens, don't waste a single soul on your necromantic experiments. Since you claim the portal can be completed within a month, you won't have to wait long."
 
 "During that time, the souls in the Auchenai crypts will be watched by us, the Karabor emissaries. Don't let me catch you or your subordinates secretly wasting fuel meant for the Legion's portal. Otherwise, I don't think Lord Magtheridon would want to hear the story of Blackheart and his 'Dark Master' again."
 
-"Also, don't rush the portal at the expense of quality." Sabellian added. "Build it as fast as you can, but do it properly. Now that the Auchenai are beaten, the Alliance might set their sights on us next."
+"Also, don't rush the portal at the expense of quality," Sabellian added. "Build it as fast as you can, but do it properly. Now that the Auchenai are beaten, the Alliance might set their sights on us next."
 
 "I have taken it all to heart." Vorpil bowed, his back hunched. "My gratitude to the Lord of Karabor. My gratitude to the two emissaries."

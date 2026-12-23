@@ -14,7 +14,7 @@ Just then, a squad of Stormwind cavalry passed by from the side. After the clatt
 
 The ranger nodded in his arms. "Then I'm off. Eat more, Jace. You've lost a lot of weight recently." Jace thought, the best thing I ate at the Altar of Storms was that bizarre roasted scorpion crap — how could I not lose weight?
 
-Still, he nodded, watching Vereesa leap onto her horse's back and take the reins toward the city gates, finally disappearing between several fluttering blue lion banners. He felt that hollow feeling in his chest again.
+Still, he nodded, watching Vereesa leap onto her horse's back and steer it toward the city gates, finally disappearing between several fluttering blue lion banners. He felt that hollow feeling in his chest again.
 
 Just then, a patrolling Stormwind soldier came up beside him. He seemed to recognize Jace, or perhaps the ring on his hand. He immediately stood at attention and placed a hand to his chest. "Master Jace Sesso."
 
@@ -72,15 +72,17 @@ Jace said, "That house hasn't been renovated yet, so I'll still be living in tha
 
 Jace thought that although he didn't want to entrust the renovation of his newly bought house to Erlan, having the Stonemasons' guild help out with the newly acquired mage tower should be fine.
 
-If he saved up enough money before hiring people for the renovation, and didn't default on wages, there shouldn't be a problem… right? "Is he around, at that house in Goldshire?"
+If he saved up enough money before hiring people for the renovation, and didn't default on wages, there shouldn't be a problem… right?
+
+"Is he around, at that house in Goldshire?"
 
 Jarel tossed his thick braid behind him. "Anyway, he's been staying put recently, Jace. He should either be at Surena Caledon's place or in Goldshire."
 
-Back at the rented room, Jace glanced at Morophil, who was sitting in a chair reading a scroll. Right now she was leaning an arm on the chair back, looking sideways at him. Bathed in the sunlight from outside, the fel markings all over her body were as dim as dried bloodstains, and the horns on her head were somewhat dry too. Under the clear contrast of light and shadow, she looked less real than a demon from the Twisting Nether.
+Back at the rented room, Jace glanced at Morophil, who was sitting in a chair reading a scroll. Right now she was leaning an arm on the chair back, looking sideways at him. Bathed in the sunlight from outside, the fel markings all over her body were as dim as dried bloodstains, and the horns on her head were somewhat dry too. Under the clear contrast of light and shadow, she looked less like a real demon from the Twisting Nether.
 
 "Master's planning to go to Kalimdor?" Morophil asked.
 
-"Maybe. I still need to verify my guesses," Jace changed into a low-key shirt and jacket, swapped Azuresong for an unobtrusive scabbard and hung it at his hip. He was about to visit Zardeth.
+"Maybe. I still need to verify my guesses." Jace changed into a low-key shirt and jacket, swapped Azuresong for an unobtrusive scabbard and hung it at his hip. He was about to visit Zardeth.
 
 He looked up at the succubus. "What is it?"
 

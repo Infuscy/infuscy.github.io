@@ -70,7 +70,7 @@ Noticing that Jace kept staring at the imp, he added, "Ah, don't worry about tha
 
 Jace nodded. "Then I'll take some food, and a dark beer."
 
-"All right." The goblin responded, hopped up, and slapped a small wooden board on the counter. "Take your time looking at the food."
+"All right," the goblin responded, hopped up, and slapped a small wooden board on the counter. "Take your time looking at the food."
 
 "Hammerhead… hammerhead shark, Blackwater Cove hammerhead shark raw slices, spicy, this one." Jace pointed at a line of crooked text.
 

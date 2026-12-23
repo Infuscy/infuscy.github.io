@@ -66,7 +66,7 @@ He muttered to himself as he ran along the road from the city center, diverging 
 
 "Please leave the streets! Return to the buildings!"
 
-Jace passed by these mages and guards. Above the sky, the peak of the Violet Citadel occasionally flashed with lightning-like radiance. After each flash, the light rapidly rolled outward toward the southern city gate. Every time its flash illuminated the sky, Jace could make out vague shadows passing through the clouds.
+Jace passed by these mages and guards. High above, the peak of the Violet Citadel occasionally flashed with lightning-like radiance. After each flash, the light rapidly rolled outward toward the southern city gate. Every time its flash illuminated the sky, Jace could make out vague shadows passing through the clouds.
 
 Was this the power of the Eye of Dalaran?
 
@@ -102,7 +102,7 @@ He was holding a black short blade or a long dagger. This probably wasn't Teron 
 
 The death knights crafted by Gul'dan were far from being as skilled at warfare as the later Scourge death knights — they were merely necromancer souls occupying the bodies of human warriors, so they didn't always seek out heavy, powerful weapons.
 
-The death knights must have infiltrated Dalaran before the black dragon assault began. Once the black dragons launched their attack, they appeared inside Dalaran to draw the attention of anyone still in the city and assist him in stealing the Eye of Dalaran…
+The death knights must have infiltrated Dalaran before the black dragon assault began. Once the black dragons launched their attack, they appeared inside Dalaran to draw the attention of anyone still in the city and assist Teron in stealing the Eye of Dalaran…
 
 Jace cursed under his breath. Realizing this now was genuinely too late.
 
@@ -110,13 +110,13 @@ The sound of metal boots striking the flagstones behind him grew more and more u
 
 Suddenly, the footsteps vanished. Jace stopped in the corridor and looked back and forth, confirming that the death knight hadn't used some strange magic to close in on him, and only then relaxed slightly.
 
-But where had the other one gone?
+But where had his pursuer gone?
 
 Perhaps he was chasing other mages. After all, the mission of these death knights was probably to cause chaos, not to single-mindedly hunt down any one person.
 
 Having settled on that, Jace continued running south. The exit wasn't far now.
 
-A dark shadow suddenly flashed out, blocking the exit right in front of him. Jace watched as that sickly, blackened, rigid human face slowly curled the corners of its mouth, its eyes glowing with a nauseating necromantic light staring at himself like a cat's eyes in the dark.
+A dark shadow suddenly flashed out, blocking the exit right in front of him. Jace watched as that sickly, blackened, rigid human face slowly curled the corners of its mouth, its eyes glowing with a nauseating necromantic light staring at him like a cat's eyes in the dark.
 
 "Fekt!"
 

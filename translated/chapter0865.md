@@ -16,7 +16,9 @@ As a warlock skilled in manipulating shadow, someone who dealt with emotions all
 
 "Grede," he asked the dwarf walking ahead of him. "Are you scared?"
 
-"Scared?" Grede turned his head. "I don't even know how to write the word scared." Jace asked, "Remember the first time we went to the Raven Hill graveyard?"
+"Scared?" Grede turned his head. "I don't even know how to write the word scared."
+
+Jace asked, "Remember the first time we went to the Raven Hill graveyard?"
 
 Grede choked on his own saliva. He quickly defended himself. "My eyes weren't working properly back then! So what if I didn't want to die? Is it a crime not to want to die?"
 
@@ -80,7 +82,7 @@ On the other side of the Great Sea, at the foot of Mount Hyjal, in the desolate 
 
 She was right. The style of this wall was very similar to Dalaran's architecture. So it was like finding a Disney-flavored fairy-tale cottage in a gloomy valley of the primeval forest.
 
-Sola asked Kenluk up ahead in furbolg tongue. Kenluk scraped the wall with his sharp claws and said something in furbolg language.
+Sola asked Kenluk up ahead in the furbolg tongue. Kenluk scraped the wall with his sharp claws and said something in furbolg language.
 
 Sola explained, "He's certain this is the temple we're looking for. But he's never actually gone inside. Many hunters who went in came back dead. He wants us to go as fast as possible — he wants to get back to drink the Timbermaw furbolgs' medicine while he can still be saved."
 

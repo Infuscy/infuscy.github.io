@@ -80,15 +80,17 @@ Vereesa's eyes widened. "There are maybe twenty people on this airship right now
 
 "I'm just guessing," Jace said. He tucked a strand of silver hair that the wind had blown across her forehead to the side and smiled. "Let's hope so."
 
-Vereesa gently took Jace's hand and pressed it against her face, looking at him a moment longer. There wasn't the slightest trace of satisfaction on her face of having convinced someone — she probably couldn't even convince herself.
+Vereesa gently took Jace's hand and pressed it against her face, looking at him a moment longer. There wasn't the slightest trace of satisfaction on her face at having convinced him — she probably couldn't even convince herself.
 
-"By the way, how did Grede do it?" she asked. "You mean that boulder last night," Jace said.
+"By the way, how did Grede do it?" she asked.
+
+"You mean that boulder last night," Jace said.
 
 Vereesa said, "I always thought he could only call down lightning, like those gryphon riders. I had no idea the earth would answer his call too."
 
 "Neltharion was once the Earth-Warder," Jace said. "I'm not surprised at all that the treasure he gifted the Dragonqueen can command earth and stone. Grede already knows a good deal of the Kalimdor tongue. I bet when he went back to Aerie Peak that time, he must have found the sages there to teach him how to awaken the power contained in that necklace. That guy's been secretly studying and training without telling the two of us. I'd bet he was pretty damn satisfied showing off in front of us last night..."
 
-Vereesa smiled and nodded. She released Jace's hand and picked up the emerald-green necklace on her chest. "When the Dragonqueen gave me this necklace, I never tried to awaken the power within it. I was too busy showing it off to my sister and other kinfolk. I heard Grede say you went to the Dark Iron dwarves to learn how to speak with fire elementals, right?"
+Vereesa smiled and nodded. She released Jace's hand and touched the emerald-green earring at her ear. "When the Dragonqueen gave me this earring, I never tried to awaken the power within it. I was too busy showing it off to my sister and other kinfolk. I heard Grede say you went to the Dark Iron dwarves to learn how to speak with fire elementals, right?"
 
 "A relatively kind group of Dark Iron dwarves," Jace tried to clarify.
 
@@ -118,4 +120,4 @@ Hearing Jace mention that death knight, Vereesa's brow relaxed slightly. She nod
 
 Vereesa smiled and embraced the warlock in front of her. Jace held the rope with one hand and wrapped the other around her, pulling her into his arms.
 
-Her tousled brown hair and her silver hair tangled together. He looked toward the gradually brightening horizon ahead and genuinely wished time could linger a little longer.
+His tousled brown hair and her silver hair tangled together. He looked toward the gradually brightening horizon ahead and genuinely wished time could linger a little longer.

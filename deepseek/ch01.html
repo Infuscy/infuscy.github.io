@@ -69,7 +69,7 @@
 <ul>
 <li><strong>Smaller entries.</strong> From V2 to V3.2, a layer stores only a short summary of each token, and rebuilds the rest from it (<a href="ch07.html">chapter 7</a>).</li>
 <li><strong>Fewer entries.</strong> V4 merges neighbouring tokens, up to 128 of them, into one entry (<a href="ch08.html">chapter 8</a>).</li>
-<li><strong>Fewer layers that store.</strong> In V4.1, only 4 of the 40 layers make entries. The others read theirs (<a href="ch09.html">chapter 9</a>, <a href="ch10.html">chapter 10</a>).</li>
+<li><strong>Fewer layers that store.</strong> In V4.1, only 4 of the 40 layers make long-range entries, and 34 others read them (<a href="ch09.html">chapter 9</a>, <a href="ch10.html">chapter 10</a>).</li>
 <li><strong>Fewer bits.</strong> V4 used 8 bits for most numbers in the cache, and V4.1 uses 4 (<a href="ch11.html">chapter 11</a>).</li>
 </ul>
 <p>None of these is free. Each loses something, and the chapters show what it is and how the model makes up for it. One thing keeps the losses small. Every layer also stores the last 128 tokens in full, in a window that moves along with the text. That takes another 2.7 MB for a session, however long it gets.</p>

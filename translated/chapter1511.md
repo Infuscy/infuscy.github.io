@@ -40,7 +40,7 @@ Grede punched Jace in the leg, sending him stumbling back a few steps before he 
 
 "You damn bastard — you were already tall, and now you're even taller, huh?" The dwarf grabbed Jace's shirt and yanked hard. "Your embarrassing acting... makes that mute fool doing his daily mime show by the fountain in Stromgarde look talented. But I'm genuinely glad to see you, you pretentious little bastard, standing in front of me in one piece."
 
-"I heard about the Searing Gorge, Grede. I'm relieved to see you're okay too." Jace said.
+"I heard about the Searing Gorge, Grede. I'm relieved to see you're okay too," Jace said.
 
 The two hugged hard. From behind came a black dragon's shout.
 
@@ -50,7 +50,7 @@ Needleflame ran over. "I never thought I'd actually miss you!"
 
 "How's it going, little one? Getting used to Stormwind life?" The dwarf held out his hand.
 
-Needleflame and Grede smacked hands a few times, running through a practiced set of very Wildhammer-style "secret signals," then raised an eyebrow. "Let's just say it's not as boring as I thought it'd be."
+Needleflame and Grede smacked hands a few times, running through a practiced set of very Wildhammer-style "secret signals," then she raised an eyebrow. "Let's just say it's not as boring as I thought it'd be."
 
 "Now that's a huge improvement!" Grede's eyes flicked between Jace and Needleflame. He lowered his voice. "And I saw you let Jace ride you. That's quite a change..."
 
@@ -74,7 +74,7 @@ The elf gripped his thick hand firmly. "You'll soon find I've grown in more ways
 
 "Same here." The dwarf nodded. "Out there in that Dark Iron mine, I kept thinking if you were around, those sentries on the towers wouldn't have been any threat."
 
-"Is that dwarven for 'can't do without you'?" The elf asked.
+"Is that dwarven for 'can't do without you'?" the elf asked.
 
 "Hah!" Grede laughed. "That's at most dwarven for 'better with you, but it works without you just fine.'"
 
@@ -84,7 +84,7 @@ Vereesa narrowed her eyes and folded her arms. The dwarf suddenly turned his hea
 
 "Uh..." Sola, who'd just walked up, was caught off guard.
 
-"No cook keeps count of how many slices of bread they've sneaked." Jace muttered.
+"No cook keeps count of how many slices of bread they've sneaked," Jace muttered.
 
 "What?!" Grede blinked.
 
@@ -96,7 +96,7 @@ Amy clasped her hands together, looking a bit nervous as she stepped forward. "I
 
 "Don't give me that, Lady Malin." Grede's gaze swept over everyone, and he let out a long breath. "I don't know about the Dark Irons or the Bronzebeards, but at least as far as High Thane Kurdran and I are concerned, it's our honor to have you here."
 
-"More importantly, Grede." Jace asked. "How's the warhammer?"
+"More importantly, Grede," Jace asked. "How's the warhammer?"
 
 "You can hear the clanging underground even from the surface." Grede's expression grew serious. "The warhammer's finished. We just need to go in and witness its unveiling."
 

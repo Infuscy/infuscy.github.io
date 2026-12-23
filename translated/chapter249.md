@@ -18,7 +18,7 @@ Would he have a harder time advancing to journeyman mage and full mage than Amy?
 
 Wasn't drinking half a bottle of Sunwell water supposed to help?
 
-Considering that the Sunwell water had helped him heal his necrotic wounds, the puncture wound on his shoulder, and raised his mana bar a bit, he really couldn't expect much more from it.
+Considering that the Sunwell water had helped him heal his necrotic wounds and the puncture wound on his shoulder, and had raised his mana bar a bit, he really couldn't expect much more from it.
 
 He'd arranged a few days ago to get a letter from Malin today. After class, Jace picked up the bag from Ursula and hurried to Malin's study — by now he should have finished teaching the afternoon apprentices.
 
@@ -28,7 +28,7 @@ After going in, Malin was sitting inside writing something. He glanced at Jace a
 
 Malin said coldly, "What do you think? Do you need me to lie on the ground and scream a couple of times before you believe I'm sick? I'm not like those lazy, stupid bastards who stay in bed at home because they can't be bothered to attend class. I still have so many students to teach and so many things to do. And that idiot just now inflicted far worse trauma on me than your poison-tinged Scorch."
 
-Jace listened to Malin curse up a breath and secretly felt relieved — at least it had nothing to do with him.
+Jace listened to Malin curse up a storm and secretly felt relieved — at least it had nothing to do with him.
 
 "Alright, enough small talk. I have things to do later." Malin picked up his glasses, holding the record paper in his hand. "The person you're looking for is named Henbury Ronmeis. The name is here. He's a mountain warden from Lakeshire. But he generally doesn't live in town — he lives in a hunting lodge up in the mountains. The exact location isn't very clear here, but there's a stone path leading up to it. You can ask around in Lakeshire. This Mr. Ronmeis has family living in Lakeshire."
 

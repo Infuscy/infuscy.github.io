@@ -72,7 +72,7 @@ The tauren exhaled, then leaned in and sniffed at Jace. He rumbled to himself fo
 
 "It's probably not what you think—" Vereesa began.
 
-"An evil Quel'dorei," the tauren's small eyes swiveled to Vereesa. "You're no better."
+"An evil Quel'dorei." The tauren's small eyes swiveled to Vereesa. "You're no better."
 
 Vereesa, hit with that right out of the gate, didn't know what to say. Grede immediately stepped forward, jabbing a finger at him. "Hey, what's all this 'evil, evil' crap!"
 

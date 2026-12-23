@@ -6,7 +6,7 @@ By now, everyone in the Sons of Lothar knew what had happened at the Throne of K
 
 The Sons of Lothar might owe their return to Azeroth to Jace's planning and personal effort, but if the final link hadn't been a sayaad who understood Brutallus better than anyone in the Twisting Nether, the Scepter of Sargeras's power might truly have torn Auchindoun's portal apart under the eredar's magical manipulation, cutting off the escape route for everyone left behind.
 
-Even setting that aside, Morophil had fought alongside Khadgar in Karazhan -- the three of them had faced the scorched blue dragon Arcanagos, the chaotic theater, and Aegwynn's three "Mana Embers" together. She had long been considered one of their own by the archmage.
+Even setting that aside, Morophil had fought alongside Jace and Khadgar in Karazhan -- the three of them had faced the scorched blue dragon Arcanagos, the chaotic theater, and Aegwynn's three "Mana Embers" together. She had long been considered one of their own by the archmage.
 
 As Khadgar muttered over his drink, the fact that a succubus could be accepted by a member of the Kirin Tor like him probably meant -- as Maginor Dumas had subtly jabbed -- that Dalaran had long forgotten the demonic catastrophe of nearly two thousand years ago.
 
@@ -20,25 +20,25 @@ With the people so passionate, the royal family couldn't ignore it. King Terenas
 
 Hearing that Turalyon had recently met the King of Lordaeron, Jace asked, "How did he seem? The King, I mean."
 
-"At least he looked fine." Turalyon said. "But this trip to Stormwind really aged him another twenty years in the blink of an eye. Or maybe my impression of him was still frozen over a decade ago, so the contrast felt sharper."
+"At least he looked fine," Turalyon said. "But this trip to Stormwind really aged him another twenty years in the blink of an eye. Or maybe my impression of him was still frozen over a decade ago, so the contrast felt sharper."
 
-"Human aging comes so suddenly." Alleria said quietly. "And with him coming south specifically for the Prince's coming-of-age ceremony, it's hard not to feel something about it."
+"Human aging comes so suddenly," Alleria said quietly. "And with him coming south specifically for the Prince's coming-of-age ceremony, it's hard not to feel something about it."
 
 Even a paladin like Turalyon couldn't detect anything unusual. That put Jace somewhat at ease. Maybe his vigilance about the Scourge apocalypse from his past life was just making him overly cautious.
 
 "And the Prince? How is he?"
 
-"The rumors from the north reached your ears too, didn't they." Turalyon said. "Let me answer the question you're most concerned about outright. Prince Arthas... at least officially, he has denied everything related to you. He's separated the King's illness from the so-called necromantic magic and the plague rumors about the Dark Rider."
+"The rumors from the north reached your ears too, didn't they," Turalyon said. "Let me answer the question you're most concerned about outright. Prince Arthas... at least officially, he has denied everything related to you. He's separated the King's illness from the so-called necromantic magic and the plague rumors about the Dark Rider."
 
 "Officially?" Jace said.
 
 "Privately, he asked me some questions." Turalyon admitted. "He really was worried those things involved you. Of course, I put his doubts to rest. But I'm not trying to defend Prince Arthas. If you stood in his shoes, you'd naturally suspect every possibility. After all, that was his own father."
 
-"I know, Turalyon." Jace said.
+"I know, Turalyon," Jace said.
 
-"Don't tell Vereesa about this, Jace." Alleria said softly. "If she knew about Prince Arthas's attitude, she'd probably ride a dragonhawk straight into the Lordaeron royal palace after the campaign. She's the Ranger Lord now -- technically my superior. There's no way I could stop that little girl when she loses her temper."
+"Don't tell Vereesa about this, Jace," Alleria said softly. "If she knew about Prince Arthas's attitude, she'd probably ride a dragonhawk straight into the Lordaeron royal palace after the campaign. She's the Ranger Lord now -- technically my superior. There's no way I could stop that little girl when she loses her temper."
 
-"I'll try to stop her." Jace said with a smile.
+"I'll try to stop her," Jace said with a smile.
 
 "That's what worries me most." The Ranger-Captain looked at the paladin.
 
@@ -56,9 +56,9 @@ Jace drew in a breath. Alleria leaned closer and whispered, "Don't play dumb wit
 
 "What else is there for me to think?" Alleria let out a soft sigh. "If back in Terokkar Forest I still had some... I don't know how to describe it, reservations about her loving a demon summoner. I know it was you who helped her move past the shadow of Lirath's tragic death and find her fire again. I know it was you who let me see her one more time. But... regardless, after everything that happened on Draenor, Turalyon and I have truly come to know the kind of person you are. And I genuinely want to entrust Vereesa to you."
 
-"Thank you, Alleria." Jace said.
+"Thank you, Alleria," Jace said.
 
-"I should be the one thanking you, in every respect." Alleria said.
+"I should be the one thanking you, in every respect," Alleria said.
 
 "So what about the wedding?" Jace asked.
 
@@ -80,12 +80,12 @@ Nathanos Marris landed lightly, draped in a brown cloak. He was tall and lean, h
 
 "Captain Nathanos." Jace nodded.
 
-"Speak freely." Alleria said.
+"Speak freely," Alleria said.
 
 Nathanos nodded. "The Farstriders, along with Prince Galen and Stromgarde's knights, chased down a group of Spirestone ogres that didn't make it back to Blackrock Spire in time. We interrogated the survivors. One of the prisoners let slip the location of a hidden burial ground that hasn't been pulled back to the Spire yet. Apparently the orcs have preserved the bodies of several Lordaeron knights there. But the Farstriders couldn't get the exact location out of him."
 
 "I've already sent a Farstrider to Scarshield Fortress to inform Lord Tirion Fordring. I think we should move ahead and search the area before the orcs can transport the bodies back to Blackrock Spire. Even if Marshal Lothar's remains aren't among them, there may be other war heroes."
 
-"You're right." Alleria said. "But Turalyon just left. I'll go tell Khadgar --"
+"You're right," Alleria said. "But Turalyon just left. I'll go tell Khadgar --"
 
 "I'll join the search too." Jace looked at the demon not far behind him. "Set up a circle for me to contact Kallrez, Morophil."

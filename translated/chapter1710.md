@@ -4,25 +4,25 @@
 
 "I'm NOT the Earth Warder!" Needleflame spat out a mouthful of sand, then spit a couple more times. "They came so fast, I couldn't react!"
 
-"You can't blame Needleflame. The wind elementals control all power here, Grede." Sola said. "They say the entrance to Skywall — the realm of the wind lords — lies deep in the southernmost desert of Kalimdor. Even the servants of the Stonemother, Therazane, are enslaved here, forced to build their magnificent Wind Temple."
+"You can't blame Needleflame. The wind elementals control all power here, Grede," Sola said. "They say the entrance to Skywall — the realm of the wind lords — lies deep in the southernmost desert of Kalimdor. Even the servants of the Stonemother, Therazane, are enslaved here, forced to build their magnificent Wind Temple."
 
 "Sister Sola is the oldest and most knowledgeable," Needleflame said, brushing sand off herself. "Unlike some people who just like making digs at others, Thunderfist. Think about how long I've been flying Jace Sesso around! All the shape-shifting just to travel with you lot! It's impressive I've still got any energy at all."
 
-"Your hard work on the journey is definitely appreciated." Vereesa said with a smile.
+"Your hard work on the journey is definitely appreciated," Vereesa said with a smile.
 
-"But right now I don't see any Skywall or any Thunderfury Temple." Grede said, hands on his hips. "Speaking of which, why was that wind elemental lord waiting for us here? Did that prince in the Brass Prison secretly tip off his dad?"
+"But right now I don't see any Skywall or any Temple of Thunderaan's Wrath," Grede said, hands on his hips. "Speaking of which, why was that wind elemental lord waiting for us here? Did that prince in the Bindings secretly tip off his dad?"
 
-"That elemental came for him specifically. At first he didn't know who we were — thought we were a bunch of stowaway warlocks coming to join Twilight's Hammer. We weren't his target." Jace said.
+"That elemental came for him specifically. At first he didn't know who we were — thought we were a bunch of stowaway warlocks coming to join Twilight's Hammer. We weren't his target," Jace said.
 
 "Then how did he know Thunderaan the Windseeker was in these ruins? Could that Noggenfogger guy have tipped off the elemental lord?" Vereesa asked.
 
-"He needs machines to cool things down in the desert, Vereesa." Sola said. "Hard to imagine a faithful servant of a wind elemental lord would be that hard up."
+"He needs machines to cool things down in the desert, Vereesa," Sola said. "Hard to imagine a faithful servant of a wind elemental lord would be that hard up."
 
-"The goblin's clean." Jace said. "Maybe this Sarsalun was here for the same thing we were — looking for the Vessel of Rebirth — and just happened to run into us."
+"The goblin's clean," Jace said. "Maybe this Sarsalun was here for the same thing we were — looking for the Vessel of Rebirth — and just happened to run into us."
 
 "Well, now this city's a complete mess." Vereesa spread her hands and looked into the distance. "How do we search now? That temple might be completely buried in sand now..."
 
-"Let Needleflame look." Grede said, trying not to laugh. "This little one's best at digging through sand."
+"Let Needleflame look," Grede said, trying not to laugh. "This little one's best at digging through sand."
 
 "You bastard dwarf." The black dragon kicked Grede hard in the side, and soon the two of them were tangled up wrestling again.
 
@@ -44,13 +44,13 @@ As Thunderaan muttered, Jace saw inside the box: the unclear, two-part head wrap
 
 "Found it." Jace pointed. "Over there!"
 
-Grede and Needleflame stopped their scuffle and looked over. Vereesa, who had climbed to a high point, turned back too. Jace showed them the Thunderaan symbol from the Brass Prison, and everyone got excited.
+Grede and Needleflame stopped their scuffle and looked over. Vereesa, who had climbed to a high point, turned back too. Jace showed them the Thunderaan symbol from the Bindings, and everyone got excited.
 
 But when they all ran into the pit and reached the carving, they realized the pillar the carving sat on extended deep into the sand. Had the temple really been buried under the desert?
 
 "What now?" Grede said. "Go borrow some shovels from Gadgetzan and dig it out?"
 
-"You might as well say there's a gold mine in there." Jace said. "I guarantee those goblins would have an excavation site set up within days."
+"You might as well say there's a gold mine in there," Jace said. "I guarantee those goblins would have an excavation site set up within days."
 
 "And then they'd get their hands on that bottle we're looking for?" Grede said. "If they find it first, we can't exactly rob them, can we?"
 
@@ -60,11 +60,11 @@ But when they all ran into the pit and reached the carving, they realized the pi
 
 "Ha! I can help break up the rocks, make your digging easier!" Grede said.
 
-"I can keep watch." Vereesa said. "If there's any movement in the desert, or more wind elementals threatening this place, I'll come warn you."
+"I can keep watch," Vereesa said. "If there's any movement in the desert, or more wind elementals threatening this place, I'll come warn you."
 
 "Good thinking." Grede nodded, then pointed at Jace. "So what's this warlock good for?"
 
-"Just because I study magic doesn't mean I don't have muscles." Jace said.
+"Just because I study magic doesn't mean I don't have muscles," Jace said.
 
 "Oh, go sit this one out!" Grede laughed, tossing two strong mana potions to Needleflame and Sola. "Let's work overtime and dig down to see if this is really the place. Before that wind elemental lord calls for more help, let's find that thing!"
 

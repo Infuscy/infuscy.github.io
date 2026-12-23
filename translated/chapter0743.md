@@ -60,7 +60,7 @@ The moment he produced this sound, he immediately felt it was far too thin by co
 
 The orc beside him had been listening the whole time. Jace looked at him and asked, "Can you pronounce this incantation, relying on your race's voice?"
 
-"Make me pronounce this kind of demonic incantation... impossible," the orc said. "This is the voice of fel magic, Master Sesso. If we wanted to imitate it, we'd probably need to rely on Curse of Tongues."
+"Me, pronounce this kind of demonic incantation? Impossible," the orc said. "This is the voice of fel magic, Master Sesso. If we wanted to imitate it, we'd probably need to rely on Curse of Tongues."
 
 "Do you know Curse of Tongues?" Jace asked.
 
@@ -70,7 +70,7 @@ Kallrez immediately burst out laughing upon hearing this.
 
 "Cast it on me and let's give it a try," Jace said in Orcish. "Kagel Shadowfist."
 
-"Make me cast Curse of Tongues on you?" the orc said with great surprise, also speaking in his native tongue. "Yes," Jace said.
+"You want me to cast Curse of Tongues on you?" the orc said with great surprise, also speaking in his native tongue. "Yes," Jace said.
 
 The orc nodded, drew the short staff at his belt, and recited a brief incantation at Jace. Jace immediately felt as though his entire head and neck had been sealed by an intense burning sensation.
 

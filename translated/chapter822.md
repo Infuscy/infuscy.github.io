@@ -20,7 +20,7 @@ Curious, the group followed her for a while until they reached a patch of tall r
 
 The tauren lying there was quite large — a male, or rather, a man. The river grass around him had been pressed flat in a wide circle. Half his body was on land and half was in the water, making him look like a broken ship run aground on the riverbank.
 
-His body still rose and fell slightly, just not very obviously — probably because of the tauren breathing rate. At a glance he'd looked dead, but for now it seemed he'd merely passed out.
+His body still rose and fell slightly, just not very obviously — probably because of the slow tauren breathing rate. At a glance he'd looked dead, but for now it seemed he'd merely passed out.
 
 Jace had assumed Morophil had captured Mosa, but then he thought — Mosa would definitely recognize a succubus. It shouldn't have come to blows at first sight, should it?
 
@@ -28,7 +28,7 @@ Jace had assumed Morophil had captured Mosa, but then he thought — Mosa would 
 
 Jace sighed and said, "He is, but knocking him out with dark magic like this — I'm afraid he's going to be furious when he wakes up."
 
-Just then, the tauren on the ground coughed. Jace immediately waved at Morophil to signal her to hide. Morophil looked helpless as she melted into the shadows, her whole face radiating a "I'm the one who caught him, so why should I have to back off?" sort of displeasure.
+Just then, the tauren on the ground coughed. Jace immediately waved at Morophil to signal her to hide. Morophil looked helpless as she melted into the shadows, her whole face radiating an "I'm the one who caught him, so why should I have to back off?" sort of displeasure.
 
 "Any of you speak the tauren tongue?" Jace asked.
 
@@ -78,7 +78,7 @@ An especially tall tauren walked out of the tent. His fur was yellow tinged with
 
 This tauren could actually speak Common. Though he wasn't very fluent, it was already enough to surprise Jace. Grede had even gotten his notebook ready to translate, and now he'd come up empty.
 
-"I am Baine. You may call me Baine." The tall tauren said. "If you say you are Mosa's friends, then please state your names."
+"I am Baine. You may call me Baine," the tall tauren said. "If you say you are Mosa's friends, then please state your names."
 
 Baine?
 
@@ -94,11 +94,11 @@ He gave his own name in reply, and after the other two had done the same, this s
 
 "Gone?" Grede's eyes widened. "What do you mean, she's dead?!"
 
-"No." Baine said. "Perhaps the Common I learned from the goblins isn't fluent enough. I only mean to say that a month ago, Mosa Woodmane left us and headed north. She said she had a way to find powerful allies — from another world. Those allies could help us fight the centaur."
+"No," Baine said. "Perhaps the Common I learned from the goblins isn't fluent enough. I only mean to say that a month ago, Mosa Woodmane left us and headed north. She said she had a way to find powerful allies — from another world. Those allies could help us fight the centaur."
 
 "A month ago." Grede frowned. "So when we set out from over there, Mosa was still here?"
 
-"No." Baine said slowly. "Mosa rarely returns to camp. She spends most of her time outside making contact with people from every tribe, searching for possibilities to fight the centaur. My father and I are both grateful for her efforts. It's only that the last time she came back, she mentioned this, then set out on the road again. She hasn't returned since. And she mentioned you specifically, Jace — I know your full name, Jace Sesso. She mentioned the guidance you gave her. Without you, she never could have found this way."
+"No," Baine said slowly. "Mosa rarely returns to camp. She spends most of her time outside making contact with people from every tribe, searching for possibilities to fight the centaur. My father and I are both grateful for her efforts. It's only that the last time she came back, she mentioned this, then set out on the road again. She hasn't returned since. And she mentioned you specifically, Jace — I know your full name, Jace Sesso. She mentioned the guidance you gave her. Without you, she never could have found this way."
 
 Grede and Vereesa looked at Jace in surprise. Jace thought: Mosa Woodmane, you damn woman, aren't you selling me out?
 

@@ -24,7 +24,7 @@ Jace said, "At least this time it's not. I brought it over before I even had a c
 
 He paused, watching Zardeth's reaction. The other party seemed a bit pleased that Jace had noticed his tremendous progress.
 
-Jace continued, "Remember the Dagger Society's mission you told me? Sharing. So don't try to get past me on this. I know there are quite a few warlocks in other places who are picking up demonic knowledge very quickly. It's been ten years since the Dark Portal. If we keep advancing at this slow pace… we might not be able to keep up with the progress of warlocks elsewhere in the world. Don't forget, the warlocks of Quel'Thalas and Shadowforge City were studying dark magic who knows how long before the Dark Portal, never mind Dalaran."
+Jace continued, "Remember the Dagger Society's mission you told me? Sharing. So don't try to hold out on me on this. I know there are quite a few warlocks in other places who are picking up demonic knowledge very quickly. It's been ten years since the Dark Portal. If we keep advancing at this slow pace… we might not be able to keep up with the progress of warlocks elsewhere in the world. Don't forget, the warlocks of Quel'Thalas and Shadowforge City were studying dark magic who knows how long before the Dark Portal, never mind Dalaran."
 
 "I didn't expect you to be this eager to pursue progress," Zardeth said.
 

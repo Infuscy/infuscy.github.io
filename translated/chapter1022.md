@@ -40,7 +40,7 @@ Beside him, Pokodiaz had frozen in place, his pupils darting frantically across 
 
 Then a rush of wind came from behind them, and bushes, twigs, and dead leaves went flying. The goblin spun around, and there she was—a massive young dragon in shimmering green, slowly beating her enormous wings as she came to a stop in front of them.
 
-The goblin, who'd already been scared stiff, let out a roar right in his face as she landed, making him bite down and stumble back two steps, nearly falling over.
+The goblin, who'd already been scared stiff, got a roar right in his face as she landed, which made him bite down and stumble back two steps, nearly falling over.
 
 "No, no… no, this, uh…" It was a long while before a few broken, unintelligible sounds tumbled out of his mouth.
 

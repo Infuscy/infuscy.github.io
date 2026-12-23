@@ -12,7 +12,7 @@ Before long, Celebras suddenly opened his eyes and turned his head toward Jace. 
 
 "I can sense that the great Zaetar has given his answer! It must be because I have understood his intent — he truly does not wish to leave, because he wants to save this dead land and redeem the mistakes that were committed. I can feel it. He did not wish for me to rashly enter Maraudon unprepared, and so he refused to answer before..."
 
-"Thank you, human. Cenarius taught us that balance always exists between all things, and there are example after example demonstrating that demonic power does not always bring pure madness and evil."
+"Thank you, human. Cenarius taught us that balance always exists between all things, and there is example after example demonstrating that demonic power does not always bring pure madness and evil."
 
 "Example after example?" Jace suddenly grew curious. Where exactly had Celebras seen other examples of demonic power bringing benefits?
 

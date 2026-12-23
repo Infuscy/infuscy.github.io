@@ -40,7 +40,7 @@ Jace looked over and saw a huge mess of scattered bone fragments.
 
 "Rabbit," she said. "I caught a rabbit too."
 
-"How'd you manage to catch so many animals so fast — and ones that run so quick, like rabbits and foxes?" Jace said half-jokingly. "You didn't use your gift for talking to animals to lure them to you, did you, and then roasted them?"
+"How'd you manage to catch so many animals so fast — and ones that run so quick, like rabbits and foxes?" Jace said half-jokingly. "You didn't use your gift for talking to animals to lure them to you, did you, and then roast them?"
 
 "What else would I do?" Vereesa said, chin lifted slightly. "I've got plenty of arrows with me, but I can't just waste them. If we run into a real handful, I don't want to be caught shooting and realize I'm out of arrows."
 

@@ -46,7 +46,7 @@ After Vereesa finished conferring with the Farstriders, the two of them left the
 
 "Mr. Sesso, I have here a few soul shards that Archmage Khadgar recovered from the Shadow Council. They've been sitting in the alchemy lab for a long time with no use. I'm not sure if they can help you."
 
-When Jace opened the bundle, he noticed the five soul shards inside were of surprisingly excellent quality. These were likely made from the souls of draenei by the demons during the initial orc invasion of Azeroth.
+When Jace opened the bundle, he noticed the five soul shards inside were of surprisingly excellent quality. These were likely made from the souls of draenei by the demons during the orcs' initial war on the draenei.
 
 "These shards are very powerful. Thank you," Jace said, and the wizard gave a slight bow before leaving.
 

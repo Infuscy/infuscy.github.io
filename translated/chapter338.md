@@ -66,7 +66,7 @@ Jace smiled. "Compared to what I've been through these past months, a change in 
 
 "I heard a little something," Grede said, squeezing into the packed tavern. "A young mage in Stormwind killed Teron Gorefiend. Even the Bronzebeard king knows about it. I'll tell you — I didn't even have to guess to know it was you. I knew that business in Dalaran wasn't finished."
 
-"Especially when I heard there was a Windrunner involved — that much I'm even more sure of. You still couldn't escape that elf's clutches in the end, could you?"
+"Especially when I heard there was a Windrunner involved — that made me even surer. You still couldn't escape that elf's clutches in the end, could you?"
 
 Jace followed him to a corner. "The elf paid well. Why would I run?"
 

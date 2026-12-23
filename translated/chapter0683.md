@@ -30,7 +30,9 @@ Jalane, sitting to the side coughing, said, "It's because this spell causes too 
 
 Zardeth shook his head and said quietly, "It's really nothing. Only when everyone in our Dagger Society can contribute their strength can we uncover the potential of shadow magic and demons faster."
 
-Jace nodded. He could see that the resentment the others had been carrying on their faces had mostly smoothed over. "What's your name?" Zardeth asked in Demonic of the voidwalker lingering in the corridor.
+Jace nodded. He could see that the resentment the others had been carrying on their faces had mostly smoothed over.
+
+"What's your name?" Zardeth asked in Demonic of the voidwalker lingering in the corridor.
 
 "Kumosh," the voidwalker answered in a hollow voice.
 

@@ -106,7 +106,7 @@ As the sailboat approached this mage tower, Belo'vir cast again to activate it. 
 
 Could this be the one?
 
-"The Vatiazkia Crystal — the Deep Shadow." Belo'vir asked as if reciting poetry. "Perhaps you're hoping to rely on this crystal to control the balance between shadow and arcane, Master Jace Sesso? This mage tower can help mages purify land corrupted by dark magic, cleanse tainted mana, and keep the ley lines and the Sunwell unaffected by the dark magic of trolls and orcs."
+"The Vatiazkia Crystal — the Deep Shadow," Belo'vir asked as if reciting poetry. "Perhaps you're hoping to rely on this crystal to control the balance between shadow and arcane, Master Jace Sesso? This mage tower can help mages purify land corrupted by dark magic, cleanse tainted mana, and keep the ley lines and the Sunwell unaffected by the dark magic of trolls and orcs."
 
 So this was the Deep Shadow crystal, Jace thought to himself.
 

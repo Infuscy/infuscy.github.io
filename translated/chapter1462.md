@@ -34,7 +34,7 @@ Not to mention that Khadgar had been by her side the whole time. If Kil'jaeden h
 
 "No." Khadgar looked at the book in his hands and thought for a moment before saying, "Or rather, we did run into a few."
 
-"But Lady Aegwynn took me through hidden magic and her familiarity with the tower to avoid them. No conflict at all. She seemed unwilling to waste even a bit of mana on those demons."
+"But Lady Aegwynn used hidden magic and her familiarity with the tower to get us past them. No conflict at all. She seemed unwilling to waste even a bit of mana on those demons."
 
 After saying this, he quickly added, "Of course, I'm not saying that by comparison, the two of us are far dumber. I'm very glad I brought you along, Jace. I'm grateful. I don't know what's happened to Karazhan. I expected some trouble, but I didn't expect it to have changed so completely from the last time I was here. If I'd come alone, I would have ended up in a very bad state."
 
@@ -64,7 +64,7 @@ Before Khadgar could finish, Jace added, "Whether she's still in this tower or n
 
 Khadgar was right. That was the second question. Why hadn't Aegwynn simply come and dealt with him?
 
-If Little Red Riding Hood was Aegwynn in disguise, why hadn't she just said everything clearly — like she did outside the Pig and Whistle — instead of putting on this elaborate performance? And why use magic to dress up Morophil's demonic eye to look like Kil'jaeden?
+If Little Red Riding Hood was Aegwynn in disguise, why hadn't she just said everything clearly — like she did outside the Pig and Whistle — instead of putting on this elaborate performance? And why use magic to dress up Morophil's demonic eyes to look like Kil'jaeden?
 
 Karazhan was indeed a strange and mysterious place. But was it really this chaotic? After mulling it over for a while, Jace ventured, "Do me a favor, Khadgar."
 

@@ -26,7 +26,7 @@ This wasn't a dream. She was really back... or rather, the dream had ended — f
 
 "What did they look like?" Jace asked curiously.
 
-"I feel like I should remember clearly, but the only one I can still really picture is Aviana." Vereesa said. "She was a tall goddess, with ivory skin and eyes like pools of silver-blue. Her hands and feet were the talons of a bird of prey, but she could walk as gracefully as any elegant princess."
+"I feel like I should remember clearly, but the only one I can still really picture is Aviana," Vereesa said. "She was a tall goddess, with ivory skin and eyes like pools of silver-blue. Her hands and feet were the talons of a bird of prey, but she could walk as gracefully as any elegant princess."
 
 "I thought she was always flying," Jace said. "Like a harpy."
 
@@ -36,13 +36,13 @@ This wasn't a dream. She was really back... or rather, the dream had ended — f
 
 "Could you feel these things before you entered the dream?" Jace asked.
 
-"My pride wants to say yes, but my gut tells me there's a difference." Vereesa said. "Aviana taught me a lot, but nothing that specific. In the Dream, it felt like she was taking me traveling — showing me the Dream's lands and scenery, introducing me to the beings who lived there..."
+"My pride wants to say yes, but my gut tells me there's a difference," Vereesa said. "Aviana taught me a lot, but nothing that specific. In the Dream, it felt like she was taking me traveling — showing me the Dream's lands and scenery, introducing me to the beings who lived there..."
 
 "I'd guess that in the Dream, 'feeling' matters more than 'seeing.'" Jace said. "Most harpies are cruel and vicious, but Aviana is a goddess who protects life. So when you were in the Dream, it was hard to connect the two."
 
-"You're right. Feelings, emotions — they matter more than what I saw. Queen Ysera said something similar to me." Vereesa said quietly. "But Aviana isn't a simple benevolent nature spirit. She's beautiful and terrible, protective and piercing, loving and cold. There are struggles in the Emerald Dream too — even hunts. I think that's what they mean by balance. Like the sun and the moon."
+"You're right. Feelings, emotions — they matter more than what I saw. Queen Ysera said something similar to me," Vereesa said quietly. "But Aviana isn't a simple benevolent nature spirit. She's beautiful and terrible, protective and piercing, loving and cold. There are struggles in the Emerald Dream too — even hunts. I think that's what they mean by balance. Like the sun and the moon."
 
-"Speaking of the moon — Aviana introduced me to the goddess she reveres: Elune." The elf continued. "I don't usually care about faith — the Holy Light, other priests, whatever — but I know Elune exists. I can even sing that song."
+"Speaking of the moon — Aviana introduced me to the goddess she reveres: Elune," the elf continued. "I don't usually care about faith — the Holy Light, other priests, whatever — but I know Elune exists. I can even sing that song."
 
 "Listen —"
 
@@ -54,7 +54,7 @@ Quel'Thalas's haughty bearing made it hard to get close, and Stormwind's gray wa
 
 Halfway through, Vereesa ducked her head and laughed sheepishly. "As a Farstrider, singing isn't exactly part of my daily training."
 
-"Not every human gets to hear an elf sing in their lifetime, Vereesa." Jace said. "I don't think I'll forget tonight for the rest of my life."
+"Not every human gets to hear an elf sing in their lifetime, Vereesa," Jace said. "I don't think I'll forget tonight for the rest of my life."
 
 The elf's lips curled up slightly. She didn't mind being called an elf here — after all, "elf singing" in Common was basically a positive version of a siren's song. A pure compliment.
 
@@ -64,7 +64,7 @@ Vereesa seemed to notice his hesitation. She smiled. "You were thinking about Li
 
 "Yes." Jace nodded.
 
-"I don't know if it has anything to do with those spirits I met in the Emerald Dream." Vereesa said. "But I'm starting to feel like Lirath exists in another world too."
+"I don't know if it has anything to do with those spirits I met in the Emerald Dream," Vereesa said. "But I'm starting to feel like Lirath exists in another world too."
 
 "Look — if demons go to the Twisting Nether when they die, and elementals return to their elemental planes, and wild gods go back to the Emerald Dream... then I think mortals must have a destination too."
 
@@ -86,7 +86,7 @@ Vereesa explained, "In Quel'Thalas, we see Elune — or what you humans call the
 
 "Balance," Jace said.
 
-"Yes." Vereesa said softly. "Just like you."
+"Yes," Vereesa said softly. "Just like you."
 
 "Me?"
 

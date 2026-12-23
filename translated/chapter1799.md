@@ -128,6 +128,6 @@ Gunther pressed his finger on a line in the ledger. "Master Khadgar's mirror ima
 
 Jace and Grede's eyes widened slightly. Needleflame stood leaning against the wall, swinging one foot, apparently not yet understanding the situation as she watched their reactions.
 
-"Say no more, Master Arcanus." Vereesa said expressionlessly. "When you're done tallying everything, send the compensation list to Windrunner Spire in Quel'Thalas."
+"Say no more, Master Arcanus," Vereesa said expressionlessly. "When you're done tallying everything, send the compensation list to Windrunner Spire in Quel'Thalas."
 
 The warlock, the dwarf, and the black dragon all stared at the ranger. The Kirin Tor mage looked at her for a moment, then wrote as he spoke, "I understand. I'll report this truthfully to the Kirin Tor, Ranger Lord."

@@ -22,9 +22,9 @@ His hair was still wet, but he didn't care anymore. He headed upstairs to Androm
 
 Andromath set down what he was working on, pulled a small purple box from a shelf behind him, and handed it to Jace. He glanced at Jace's dripping hair. "Is it raining outside?"
 
-"Yes, Master." Jace said. "Not long after I set out."
+"Yes, Master," Jace said. "Not long after I set out."
 
-"I was about to remind you to go check on Arna." Andromath said. "With rain this heavy, that mare probably isn't keen on going out for a walk with you."
+"I was about to remind you to go check on Arna," Andromath said. "With rain this heavy, that mare probably isn't keen on going out for a walk with you."
 
 "I doubt she'd want to even if it wasn't raining at all," Jace joked.
 
@@ -46,7 +46,7 @@ Carefully picking his way down the rain-slicked stone steps that ran along the w
 
 The stablemaster asked, "Are you planning to ride out? Let me see your credentials, mage."
 
-"There's a horse in the stables that's mine." Jace said. "I'd like to see how she's doing."
+"There's a horse in the stables that's mine," Jace said. "I'd like to see how she's doing."
 
 The stablemaster gave Jace a once-over. "We've met before, I think, but I don't remember you boarding a horse here. I know the owners of every horse here by face. When did you put your horse here?"
 

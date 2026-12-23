@@ -20,7 +20,7 @@ Sazeno put on a smug expression, staring at the succubus for a moment before rea
 
 "I'm a *real* demon, you featherless bat!"
 
-"Ah, I never thought a praise from an imp could be so... gratifying."
+"Ah, I never thought praise from an imp could be so... gratifying."
 
 "What praise?! What praise?!"
 
@@ -28,7 +28,7 @@ Sazeno put on a smug expression, staring at the succubus for a moment before rea
 
 "Huh? What would I like doing, master?" The imp turned around.
 
-"Translating this *Chronicle of Dark Secrets*." Jace said. "And help me compile a dictionary while you're at it. Once I bring you the reference books you need..."
+"Translating this *Chronicle of Dark Secrets*," Jace said. "And help me compile a dictionary while you're at it. Once I bring you the reference books you need..."
 
 "Ahhh—" Sazeno let out a string of demonic curses.
 
@@ -76,7 +76,7 @@ So Medivh read stuff like this for fun too? And he'd stuffed it into such a secr
 
 But the imp's focus wasn't on the passage itself — it was on a handwritten note scrawled on the page after it.
 
-"Mother's close friend, Arcanagos the arcane dragon once told young me about the various superb shadow magics possessed by black dragons — far more than just spewing lava or releasing black arcane flame."
+"Mother's close friend, Arcanagos the arcane dragon, once told young me about the various superb shadow magics possessed by black dragons — far more than just spewing lava or releasing black arcane flame."
 
 Was this written by Medivh himself?
 

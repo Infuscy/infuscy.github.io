@@ -72,7 +72,7 @@ The moment he opened the door, Morophil's brow furrowed.
 
 The imp froze on the table, then slowly walked over, staring at Jace's face. "Does that count as a job, Master? Isn't that just pure entertainment?"
 
-"Hah!" Morophil grabbed Sazeno by the horns and lifted him off the ground. "How about that now — who's Master's real favorite? Face it, you're nothing but a hairless quill… I'd suggest you know your place!"
+"Hah!" Morophil grabbed Sazeno by the horns and lifted him off the ground. "How about that now — who's Master's real favorite? Face it, you're nothing but a bald little runt… I'd suggest you know your place!"
 
 "It's not fair! It's not fair!" the imp roared, thrashing in her grip.
 

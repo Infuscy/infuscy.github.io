@@ -90,7 +90,7 @@ Reaching the entrance to the hollow, Jace tried to poke his head out and look to
 
 "All right!"
 
-Jace nearly mouthed the command, but Morophil heard him clearly all the same. She turned invisible and slipped toward the depths of the hollow.
+Jace barely mouthed the command, but Morophil heard him clearly all the same. She turned invisible and slipped toward the depths of the hollow.
 
 "Master… I hear it. Do you hear it? There's a human voice," the imp whispered.
 

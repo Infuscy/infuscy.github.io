@@ -68,7 +68,7 @@ As she spoke, she yanked hard on the incubus's horn. The latter let out a resent
 
 Morophil drove her sword into the incubus's chest, then slashed upward with force, splitting his muscular torso straight down the middle.
 
-The demon convulsed and collapsed to the ground. The torn demon-heart leaped out of his body, pulsing. His body mumbled a few things and curled up, like a worm that had just been stomped flat on one side.
+The demon convulsed and collapsed to the ground. The torn demon-heart leaped out of his body, pulsing. He mumbled a few things and curled up, like a worm that had just been stomped flat on one side.
 
 "We need to deal with this demon's corpse," Jace said. "This place may be remote even by Old Town standards, but if we just leave it here, it'll definitely draw attention within a few days."
 

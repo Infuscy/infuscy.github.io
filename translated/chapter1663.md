@@ -78,16 +78,16 @@ But at least they had won. It felt like the air and time had started flowing aga
 
 He was not the only one. After a long silence in the arena, the Alliance soldiers erupted in cheers. Rend Blackhand coughed heavily. "How did you see through it, human?"
 
-"Those afterimages lacked your killing intent, Warchief." Varian said quietly. "My adviser once told me that even a disguised black dragon cannot hide their emotions."
+"Those afterimages lacked your killing intent, Warchief," Varian said quietly. "My adviser once told me that even a disguised black dragon cannot hide their emotions."
 
 Rend chuckled twice and nodded. Khadgar leaned in and whispered to Jace, "When did you teach him shadow magic, Jace?"
 
 "Don't talk nonsense," Jace said immediately.
 
-"Now answer my question." Varian said. "Where is Marshal Anduin Lothar?"
+"Now answer my question," Varian said. "Where is Marshal Anduin Lothar?"
 
-"A word of advice. Don't bother trying to recover Lothar's body." Rend said. "He's the black dragon's bait."
+"A word of advice. Don't bother trying to recover Lothar's body," Rend said. "He's the black dragon's bait."
 
-"The Alliance would have come to Blackrock Spire to destroy your legion regardless, orc." Varian said coldly. "You went through all that trouble for nothing."
+"The Alliance would have come to Blackrock Spire to destroy your legion regardless, orc," Varian said coldly. "You went through all that trouble for nothing."
 
 "You'll understand, little king. Remember — don't try to recover him." Rend's last words were cut short as he coughed up blood and his head drooped.

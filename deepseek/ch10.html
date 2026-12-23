@@ -173,7 +173,7 @@
 <h3 id="a-smaller-pool-for-later-searches">A smaller pool for later searches</h3>
 <p>After sharing, 8 indexers are left. The 3 in the encoder each score their own store. The 5 in the decoder all score layer 20's store, which has an entry for every token. At a million tokens, each of the 5 scores more than a million entries for every new token. The entries are the same each time, and only the queries differ. Couldn't the later indexers search less?</p>
 <p>A paper from March 2026, <strong>HISA</strong>, attacked the cost of scoring within one layer. Its indexer searches in two stages. It first scores each block of positions through a single key, the average of the block's index keys, and keeps the best blocks. Then it scores single positions, but only inside those blocks (<a href="https://arxiv.org/html/2603.28458v5#S4.SS1">§4.1</a>). It needs no training, and it raised V3.2's throughput 1.65 times on prompts of 128K tokens (<a href="https://arxiv.org/html/2603.28458v5#S5.SS2">§5.2</a>).</p>
-<p>V4.1's <strong>Hierarchical Sparse Indexer</strong> makes sure of that, by working across layers (<a href="https://arxiv.org/html/2609.19969v1#S2.SS3.SSS2">§2.3.2</a>). Layer 20, the decoder's Full layer, scores every entry of its store as usual and takes its own 512 from all of them. Then it uses the same scores once more:</p>
+<p>V4.1's <strong>Hierarchical Sparse Indexer</strong> works across layers instead (<a href="https://arxiv.org/html/2609.19969v1#S2.SS3.SSS2">§2.3.2</a>). Layer 20, the decoder's Full layer, scores every entry of its store as usual and takes its own 512 from all of them. Then it uses the same scores once more:</p>
 <ol>
 <li>It cuts the positions into blocks of 8.</li>
 <li>It gives each block the score of its best position.</li>

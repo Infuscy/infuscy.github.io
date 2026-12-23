@@ -8,7 +8,7 @@ Inside Ursula's alchemy lab, Jace was hit by a sharp, fishy shadow-stench the mo
 
 Jace laughed. "Stop dwelling on that. Tell me what happened here."
 
-"You're taking this way too lightly." Ursula said. "Look at the burn scars on your wrist. I know your mastery of the Drain Life spell — there are few in the entire human world who can match it. And you have the Dragonqueen's blessing, plus you prepared thoroughly against fire damage. Yet you still got burned this badly, and it still hasn't healed. I can sense that your aura is much weaker than before you left."
+"You're taking this way too lightly," Ursula said. "Look at the burn scars on your wrist. I know your mastery of the Drain Life spell — there are few in the entire human world who can match it. And you have the Dragonqueen's blessing, plus you prepared thoroughly against fire damage. Yet you still got burned this badly, and it still hasn't healed. I can sense that your aura is much weaker than before you left."
 
 "Is Vereesa in Stormwind? If she doesn't mind, I'd like you to stay with me for a few days before you leave again, Jace. Let me take a good look at what kind of injuries you've suffered."
 
@@ -90,7 +90,7 @@ Ursula pulled out a flask of pale yellow potion and drank it down. Then she star
 
 "Keep trying. I only succeeded after repeated practice myself," Jace said. "You could try brewing the Destruction Potion in Telogrus. The shadow energy there might help you kindle shadowflame more effectively."
 
-"I know." Ursula said excitedly. "That's what I was thinking too. But... to get the Destruction Potion brewed faster, I think the first batch needs your help. I still need to examine that orc finger, and I might not have enough time to learn this slowly."
+"I know," Ursula said excitedly. "That's what I was thinking too. But... to get the Destruction Potion brewed faster, I think the first batch needs your help. I still need to examine that orc finger, and I might not have enough time to learn this slowly."
 
 "Of course," Jace said. "I just agreed to stay here a few days to recover, didn't I? Tomorrow I'll visit my parents, then come stay here for a few days."
 

@@ -34,7 +34,7 @@ At this moment, the demon sorcerer tore apart the Asphyxiate binding his own nec
 
 "Elamun, Silondor!"
 
-A searing Drain Life seized Jace's mind straight on. While his own strength was still intact, Jace immediately drove Shadowstep. Although this Shadowstep hadn't carried him more than a few steps, it could rely on the shadow force it had gathered to tear apart the fel fire's bonds!
+A searing Drain Life seized Jace's mind straight on. While his own strength was still intact, Jace immediately triggered Shadowstep. Although this Shadowstep carried him no more than a few steps, the shadow force it gathered was enough to tear apart the fel fire's bonds!
 
 The blood magic gem on his chest emitted a sinister light amid the billowing of the black dragon cloak. Under the dual resistance of "Morophil's Defeat" and the anti-evil Mage Armor, the fel chains' effect on Jace was far less than their effect on Jorin. And under the Shadowstep empowered by Ulthalesh, they shattered at a single touch…
 
@@ -50,13 +50,13 @@ On the opposite side, Batas stared into the hollow eyes of the ancient Nathrezim
 
 "No… this can't be Ultha—"
 
-"Batas, you have seen the fate of your own soul!" Jace laughed wildly as he drained the eredar's life and mana, while feeling his own power had grown almost even stronger than before entering the Chamber of Nullification. Even if every demon in all of Highmaul came to besiege you next, Jace Sesso, no one could be your opponent. Soon you would devour all their demonic souls and the power of the Book of Fel Names to truly become the "Lord of Outland"!
+"Batas, you have seen the fate of your own soul!" Jace laughed wildly as he drained the eredar's life and mana, while feeling his own power had grown even stronger than before entering the Chamber of Nullification. Even if every demon in all of Highmaul came to besiege you next, Jace Sesso, no one could be your opponent. Soon you would devour all their demonic souls and the power of the Book of Fel Names to truly become the "Lord of Outland"!
 
 Dark energy swirled about his body. Shadow power had completely torn apart his orcish form. Jace's eyes were already burning with a terrifying purple flame. His deathly pale face was practically a skeleton.
 
 Although Batas was tall and large, his spirit had been thoroughly broken. His magic could barely hold. He retreated two steps, glanced at the fel crystal beside him, now covered in cracks under bombardment of arcane energy, and suddenly released his channeling of Drain Life.
 
-Jace felt the abrupt change in the growth of power, but was also made considerably more calm by the other party's sudden, bizarre move. Batas used his robust eredar body to drag Jace's Drain Life spell, raised his right arm toward the crystal, and murmured something.
+Jace felt the abrupt change in the growth of power, but was also made considerably more calm by the other party's sudden, bizarre move. Batas used his robust eredar body to withstand Jace's Drain Life spell, raised his right arm toward the crystal, and murmured something.
 
 The doomguards fighting with Morophil almost simultaneously looked toward the crystal. Morophil also followed their gazes to look over. The ley line…
 
@@ -80,7 +80,7 @@ Jace shouted. The orc, his face deathly white from the arcane light, glanced ove
 
 "Come here, quick, take it and go!" The orc's other hand held up the demonic tome. "The hall is done for. I have to stay here, or everyone will die with it!"
 
-With that, he hurled the Book of Fel Names over with all his might. Seeing the tome land and nearly fly high into the air, Jace immediately pounced and grabbed it tightly. The book seemed possessed, struggling several more times before it was finally brought under control.
+With that, he hurled the Book of Fel Names over with all his might. Seeing the tome land and nearly bounce high into the air, Jace immediately pounced and grabbed it tightly. The book seemed possessed, struggling several more times before it was finally brought under control.
 
 "What about you?!"
 

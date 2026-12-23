@@ -46,7 +46,7 @@ Right — was this an expedition camp?
 
 Would there be a mine or a settlement ruin somewhere nearby?
 
-The sky gradually brightened. Jace looked off toward Lake Everstill, and without realizing it he could no longer see the lake's surface from here. Even looking in the direction of Stonewatch, he couldn't see the tips of those watchtowers anymore.
+The sky gradually brightened. Jace looked off toward Lake Everstill, only to find that he could no longer see the lake's surface from here. Even looking in the direction of Stonewatch, he couldn't see the tips of those watchtowers anymore.
 
 They'd come pretty far east already. Stonewatch had vanished from sight. Jace stuffed a piece of dry bread into his mouth and glanced down the northern slope from the mountain.
 
@@ -70,7 +70,7 @@ He cast Light, but the succubus grabbed his wrist. "Master, let me go first? I c
 
 "You two are so big, and I'm so weak — isn't protecting me just what you should be doing?"
 
-"And you just said that out loud, so naturally…"
+"And you say that as if it were only natural…"
 
 "Quiet!" The succubus took two steps in, then turned back to look at Jace with wide eyes. "Not you, dear, of course…"
 

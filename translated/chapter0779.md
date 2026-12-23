@@ -32,7 +32,7 @@ Jace gripped his wrist and said, "Because strictly speaking I didn't kill him, I
 
 "Let go… let go!" The dwarf's voice dropped from a roar to a low groan. "You don't look all that solid, you little whelp, so why are you this strong? Let go — my wrist is going to shatter!"
 
-"Then I'm letting go — you're not allowed to attack again." Jace said.
+"Then I'm letting go — you're not allowed to attack again," Jace said.
 
 "I can't even beat you!" the dwarf shouted.
 
@@ -72,7 +72,7 @@ Jace shook his head. Ruige glared and said, "Then you want to become a pyromance
 
 "I'm a Dark Iron dwarf, but I'm not a member of the Dark Iron clan. Watch your words, human," Ruige said, pointing at him. "No point making excuses. I don't want to waste any more time with you. Thirty gold — and that settles everything."
 
-"Thirty?!" Jace nearly had his eyeballs scared out of his head. "I can't come up with that much money."
+"Thirty?!" Jace's eyes nearly popped out of his head. "I can't come up with that much money."
 
 "That much?" the dwarf said angrily. "You're a Court Mage of Stormwind — don't think I don't know how rich your kind are. Look at the black dragon hide cloak you're wearing. That single piece alone is worth I don't know how many gold — a hundred, several hundred? What kind of person walks the streets wearing something that expensive?!"
 

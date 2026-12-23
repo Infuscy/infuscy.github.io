@@ -2,7 +2,7 @@
 
 In the game, there was an extremely powerful longbow known as Rhok'delar, Longbow of the Ancient Keepers, whose bowstring was made from mature black dragon sinew that was nearly impossible to destroy.
 
-He'd been adventuring with Vereesa for so long that she'd broken quite a few bows. Although she rarely complained about the weapons Grede-style, making do with whatever was available as much as possible, Jace still wanted to properly prepare a gift for her.
+He'd been adventuring with Vereesa for so long that she'd broken quite a few bows. Although she rarely complained about weapons the way Grede did, making do with whatever was available as much as possible, Jace still wanted to properly prepare a gift for her.
 
 After all, ever since she'd truly become a Ranger Lord, he hadn't properly given her anything.
 

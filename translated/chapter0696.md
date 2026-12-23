@@ -72,6 +72,6 @@ Then again, Jace had zero interest in that saintly young lady anyway. He only li
 
 Vereesa turned her head. Her lips were still smeared with cream. She picked up some unidentifiable pastry and said, "Want a try? This one's pretty good."
 
-Jace took her hand and kissed her on the mouth, tasting the sweetness between her tongue and teeth, until Vereesa couldn't help but close her eyes, tossed the pastry neatly back onto the tray behind her, and wrapped her arms tightly around his waist.
+Jace took her hand and kissed her on the mouth, tasting the sweetness between her tongue and teeth, until Vereesa couldn't help but close her eyes, toss the pastry neatly back onto the tray behind her, and wrap her arms tightly around his waist.
 
 A wave of applause and gasps rose from the nobles around them. Someone even shouted, "Long live the friendship between Quel'Thalas and Lordaeron!" Jace thought, These guys really know how to find the right words.

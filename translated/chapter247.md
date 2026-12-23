@@ -32,7 +32,7 @@ From beginning to end, the one who'd erred was himself.
 
 Morophil was nothing more than the target he wanted to shift the blame onto, the excuse for all that madness last night.
 
-Even that Goretusk boar had been his order to the succubus to capture — simply because the burns had made him uncomfortable and he needed some life energy to ease the pain.
+Even capturing that Goretusk boar had been his order to the succubus — simply because the burns had made him uncomfortable and he needed some life energy to ease the pain.
 
 The demon, half-dead from his berserk magic and barely able to walk straight, had still gotten gored by the boar — a beast driven mad by shadow torment — while capturing it alive, yet she'd still smiled and stroked the black blood overflowing from the corners of his eyes.
 

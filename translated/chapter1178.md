@@ -68,7 +68,7 @@ Jace cleared his throat and said, "How was the quality of that cloth?"
 
 Jace pressed his lips together. Zardeth glanced over and said to Jalane, "Forget the agreement between us all? Don't go digging into each other's channels, Jalane. If Jace could tell you, he would."
 
-"Ah, right, right. Forgive my ill-timed curiosity, Jace," Jalane lowered her head apologetically.
+"Ah, right, right. Forgive my ill-timed curiosity, Jace." Jalane lowered her head apologetically.
 
 "It's all right, I understand," Jace said with a smile. "So, can you start making that dream robe of yours now?"
 

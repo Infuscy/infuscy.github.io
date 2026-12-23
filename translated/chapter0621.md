@@ -54,7 +54,7 @@ As he spoke, Jace stood up and downed a mana potion in one gulp. He did a few wa
 
 "We can flip her over," the imp said. "Turn around yourself, sayaad. Don't waste the master's precious energy." Jace twirled his finger, and the succubus nodded and turned around, lying flat on the table.
 
-He tried not to look at the two broken bones, pressing down on the succubus's shoulders. "All right, I'm starting."
+He tried not to look at the two broken bones on her back as he pressed down on the succubus's shoulders. "All right, I'm starting."
 
 "I can't wait any longer, master," Morophil whispered.
 

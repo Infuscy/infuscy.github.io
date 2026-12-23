@@ -128,7 +128,7 @@ After the fire dissipated, Kongge said with a somewhat panicked tone, "The snowy
 
 The group gathered pine branches and rotten leaves piled at the cave entrance and set them alight. After warmth replaced the cold and the firelight in the chamber flickered and stabilized, the lingering whispers were driven out too, leaving only the crackle of burning wood.
 
-"Someone is calling on the power of the Ice Lord to stop you from going deeper, Jace Sesso. The ice told them of your existence, just as I told you their voices," the flame said.
+"Someone is calling on the power of the Ice Lord to stop you from going deeper, Jace Sesso. The ice told them of your existence, just as I relayed their voices to you," the flame said.
 
 "Where are they?" Jace asked in the elemental tongue.
 

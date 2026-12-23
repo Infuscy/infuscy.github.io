@@ -30,7 +30,7 @@ He didn't know how long the torment lasted. By the time the gryphon touched down
 
 He slid off the gryphon, and when his hands touched the ground it didn't feel like landing — it felt like being scooped up by a giant flatboard, swaying this way and that, unable to steady himself no matter what. He drifted in a daze for a long while before finally finding the feeling of solid ground beneath his feet.
 
-Once his senses returned to normal, the very first thing he did was vomit. Jace collapsed onto the dirt road and heaved wildly, couldn't care less about the crowd of onlookers and gasping bystanders. Just. Vomiting.
+Once his senses returned to normal, the very first thing he did was vomit. Jace collapsed onto the dirt road and heaved wildly, not caring in the least about the crowd of onlookers and gasping bystanders. Just. Vomiting.
 
 He heaved until his belly felt like it was being scooped out from the inside. When there was truly nothing left to throw up, he leaned against the nearby wall and stared blankly ahead — at the passersby pointing their way, the children gasping at the gryphon, the soldiers stopping to stare. The bizarre noises they made should have been deafening, but to Jace they sounded eerily muffled, like voices underwater.
 
@@ -54,9 +54,7 @@ Jace nodded, watching the waves of nausea roll over the dwarf. "Aren't you a gry
 
 "She hasn't had a lick of training, Jace Sesso." Grede cleanly caught the gryphon's tail. "You've ridden a horse — even an old pack horse isn't exactly a joyride, let alone a wild one. And we're riding a gryphon, one of the worst-tempered mounts in the world, not just wild but without a saddle… I'm not… doing that again. I've never ridden a wild gryphon that far — in the past I only ever tried it for fun over a short stretch. I thought I could just fly her straight to Southshore. I admit it now — that's not happening. One more time and I'm dead. This is a one-time deal. We're never doing this again."
 
-"You're a trained dwarf riding an untrained gryphon," Jace said, then tried to poke his own chest for emphasis and poked himself in the lip instead.
-
-"And I'm an untrained human riding an untrained gryphon."
+"You're a trained dwarf riding an untrained gryphon," Jace said, then tried to poke his own chest for emphasis and poked himself in the lip instead. "And I'm an untrained human riding an untrained gryphon."
 
 "At least you get to hug its neck," Grede said, the gryphon rubbing its head against his face while he tried to grab its neck and could only be bounced up and down. "While I just get to swing back and forth. Count yourself lucky…"
 

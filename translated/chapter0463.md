@@ -12,7 +12,7 @@ But then again, that was Jace Sesso. What did that have to do with Yurk...
 
 If he actually got a full mage ring, it might draw more attention. And more trouble.
 
-Thinking it that way, he let it go.
+Looking at it that way, he let it go.
 
 After getting the ring, Jace brought the robe-making manual Jalane Ayrole had found and headed into the Wizard's Sanctum.
 

@@ -94,7 +94,7 @@ Both of Blackheart's heads turned to the warlock at once. He murmured an incanta
 
 The orc howled in pain, and soon collapsed powerless to his knees. Both of Blackheart's heads roared at his charred corpse: "No one can enslave an observer, you fool!"
 
-Furious as he was, every warlock in the hall still watched his hysteria with deeply suspicious eyes.
+For all his fury, every warlock in the hall still watched his hysteria with deeply suspicious eyes.
 
 Every member of the cult knew that Blackheart the Inciter was the Shadow Council's most skilled practitioner of mental control. His dark rituals with Cho'gall and the ogres of Nagrand had always been murky, and no one knew who the "dark master" he kept muttering about really was.
 

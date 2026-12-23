@@ -54,7 +54,7 @@ Garadar at night was ablaze with light. Torches were lit everywhere. The bonfire
 
 Dranosh Saurfang led a group of brown-skinned orc warriors dancing beside the bonfire with neat, measured steps, waving ceremonial war-axes and wooden spears, performing a dance that was like a display of martial prowess.
 
-Not far off came the sharp bleating of talbuk being slaughtered. The fresh meat, still twitching even after the blood had been drained, was immediately seasoned and set over the fire to roast. Quite a few orc children excitedly chased the hunters carrying meat back and forth. But when they saw Jace and his group of outlanders, they couldn't help but bare their tiny teeth that hadn't grown in yet, mustering their courage to show off their barely concealed fear to this pale-skinned warlock.
+Not far off came the sharp bleating of talbuk being slaughtered. The fresh meat, still twitching even after the blood had been drained, was immediately seasoned and set over the fire to roast. Quite a few orc children excitedly chased the hunters carrying meat back and forth. But when they saw Jace and his group of outlanders, they couldn't help but bare their tiny, half-grown teeth at this pale-skinned warlock, mustering their courage despite their barely concealed fear.
 
 Sola had long since been unable to resist joining those orc hunters. Jace believed that if she didn't have to put on airs as a dragon in front of these "lesser beings," she would've already started snatching raw meat.
 
@@ -100,7 +100,7 @@ Jace nodded. The emotions in Garrosh churned for a moment, as if he didn't want 
 
 "The opposite," Jace said. "What, you tired?"
 
-"Uh, not yet," Vereesa glanced at the Hellscream's retreating back. "You?"
+"Uh, not yet." Vereesa glanced at the Hellscream's retreating back. "You?"
 
 Jace stretched his back a little and brushed the elf's shoulder. "I've still got it in me."
 

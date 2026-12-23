@@ -72,7 +72,7 @@ The moment a rare recipe was mentioned, the alchemist's eyes lit up. She took th
 
 Back in the little alchemy lab, Jace pointed to the herbs fed on demon's blood mentioned on it and said, "Do you know what this thing is?"
 
-"Herbs that can be fed on demon's blood — I've heard of them, but this kind of…" Ursula searched for the words before reading, "Ursoc… right? As for Ursoc being a demon that was killed, I wouldn't know."
+"Herbs that can be fed on demon's blood — I've heard of them, but this kind of…" Ursula searched for the words before reading, "Ursoc… right? As for the demon Ursoc is said to have killed, I wouldn't know."
 
 "The bear god the furbolgs worship is called Ursoc. I think they just linked the powerful effect this potion provides to the bear god," Jace said.
 

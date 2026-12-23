@@ -32,7 +32,7 @@ Morganth opened the letter, read through it, and said, "It seems Master Malin ha
 
 "Could it be Grim Batol?" the female mage asked.
 
-"Do you really believe orcs could find that cursed dwarven city?" Morganth said. "And no living soul has come out of Grim Batol in the two hundred years since the Wildhammer dwarves vanished."
+"Do you really believe orcs could find that cursed dwarven city?" Morganth said. "And no living soul has come out of Grim Batol in the two hundred years since the Wildhammer dwarves left."
 
 "I've heard there are dragons living there," Martin said.
 
@@ -62,7 +62,7 @@ He climbed up onto the wall and looked out toward the eastern woods, wanting to 
 
 It was already quite dark. The sun had sunk behind the Redridge Mountains, leaving only a sliver of red afterglow struggling to keep the sky from going fully black.
 
-Even so — even with Jace's sensitivity to dark magic — he could still feel a faint, sinister aura drifting from those woods.
+Even so — thanks to Jace's sensitivity to dark magic — he could still feel a faint, sinister aura drifting from those woods.
 
 Back in the courtyard below, the sound of hoofbeats was already rising. Soldiers shouted, and the colonel's voice rang out above the rest.
 

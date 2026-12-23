@@ -32,7 +32,7 @@ Hearing this, Jace asked in surprise, "Don't tell me you never even considered m
 
 "Does your hammer fly faster than a bullet?" Jace asked.
 
-Grede leaned back in his chair, looking this way, and sighed. "Then what am I supposed to do? Bring a rifle too? One shot draws a few dozen men. One rifle trading fire with a few dozen rifles?"
+Grede leaned back in his chair, looking at him, and sighed. "Then what am I supposed to do? Bring a rifle too? One shot draws a few dozen men. One rifle trading fire with a few dozen rifles?"
 
 "I've still got some invisibility potions," Jace said. "Used them in the Burning Steppes. Aside from not being able to see a thing, they worked pretty well."
 

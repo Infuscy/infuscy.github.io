@@ -54,7 +54,7 @@ He parted his lips, wanting to share his suspicions with Mathias, but swallowed 
 
 Mathias was a smart man. The possibility that the black dragons were stirring up trouble had surely occurred to him too. Saying it out loud would most likely just be stating the obvious.
 
-And considering his current position — publicly the foremost warlock in the Kingdom of Stormwind, or at the very least the chief "culprit" — if he now shifted the blame onto the black dragons, wouldn't it look like he was trying to absolve himself, and all the warlocks along with him? More importantly, if this really was the work of the black dragons, were the black dragonkin behind it?
+And considering his current position — publicly the foremost warlock in the Kingdom of Stormwind, or at the very least the chief "culprit" — if he now shifted the blame onto the black dragons, wouldn't it look like he was trying to absolve himself, and all the warlocks along with him? More importantly, if this really was the work of the black dragons, which black dragon was pulling the strings?
 
 Was there a possibility it was Onyxia?
 

@@ -2,7 +2,7 @@
 
 "Summoning a demon servant isn't a new spell, Master Slovakia."
 
-The Dark Iron warlock led the three (four) guests into the corridor behind the stone hall, explaining as he walked. "This spell was known to the dwarves before I was born... but back then the success rate wasn't high. The demon researchers of earlier generations found it in a tome recorded by a mysterious female warlock — that warlock might have been a fugitive from Dalaran, or a descendant of the Highborne, or a lucky soul who'd received pointers from a great demon..."
+The Dark Iron warlock led his guests into the corridor behind the stone hall, explaining as he walked. "This spell was known to the dwarves before I was born... but back then the success rate wasn't high. The demon researchers of earlier generations found it in a tome recorded by a mysterious female warlock — that warlock might have been a fugitive from Dalaran, or a descendant of the Highborne, or a lucky soul who'd received pointers from a great demon..."
 
 "Dasmora," Jace said.
 

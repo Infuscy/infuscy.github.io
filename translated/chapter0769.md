@@ -72,7 +72,7 @@ Zardeth said, "In exchange, SI:7 is willing to turn a blind eye to us — that i
 
 Jalane said, "I have no objections."
 
-"Then don't take what I said seriously," Surena said, glancing at Jalane with a resigned expression. "But I can't help with this matter, and then I'll get to enjoy the benefits you've fought for — just don't blame me for freeloading."
+"Then don't take what I said seriously," Surena said, glancing at Jalane with a resigned expression. "But I can't help with this matter, so if I still get to enjoy the benefits you've fought for — just don't blame me for freeloading."
 
 "It's fine, Surena," Zardeth said. "I've always hoped that we wouldn't have to hide away beneath the Slaughtered Lamb all the time, and that we could start showing ourselves a little, letting the kingdom slowly accept us. I think the opportunity Jace has fought for us this time… is an important step forward."
 

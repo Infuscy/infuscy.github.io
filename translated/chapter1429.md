@@ -2,7 +2,7 @@
 
 The doomguard Zardeth summoned wasn't as strong as Kallrez or his lieutenant Dasmora, but it was still one of the more powerful doomguards Jace had seen.
 
-From his estimate, it could probably match those flying demons that had served as vanguards against the gryphon riders during the Battle of the Dark Portal.
+By his estimate, it could probably match those flying demons that had served as vanguards against the gryphon riders during the Battle of the Dark Portal.
 
 While Jace had been in Draenor, the Dagger Society warlocks hadn't been idle. They'd kept trying to control stronger demons while improving their casting ability using Jace's notes on shadow mastery.
 
@@ -30,7 +30,7 @@ Or thanks to Aegwynn and Karazhan. But he certainly wasn't going to say that.
 
 Surena nodded, taking a sip of red wine. "Exactly. At the time, we saw no hope of entering Telogrus at all. So, under the guidance of that demon — Zakrelok, our honest Ered'ruin gentleman next door — we tried looking for other accessible locations in the Twisting Nether."
 
-"We knew it was dangerous, and Maginor Dumas and his dogs had their eyes on us. Mathias wouldn't be willing to vouch for us on this matter either." Zardeth said. "So after a few attempts with no results, we stopped. But at least we gained some experience opening void portals."
+"We knew it was dangerous, and Maginor Dumas and his dogs had their eyes on us. Mathias wouldn't be willing to vouch for us on this matter either," Zardeth said. "So after a few attempts with no results, we stopped. But at least we gained some experience opening void portals."
 
 Erlan sat to the side, reading Jace's expression. "I know you want us to be careful. But compared to other warlocks, the Dagger Society is practically conservative."
 
@@ -42,13 +42,13 @@ He counted on his fingers. "As far as I know, there's a group of warlocks in Str
 
 "Even the warlocks in Stratholme know what those orcs are 'researching.'" Ursula said. "Last time, the rock Zardeth brought back from Ironforge wasn't enough to wake you up?"
 
-"I've always been on the conservative side, Ursula." Erlan said. "And besides, now we have the Telogrus Rift. We have Jace Sesso. Our conditions are far better than theirs. I just..."
+"I've always been on the conservative side, Ursula," Erlan said. "And besides, now we have the Telogrus Rift. We have Jace Sesso. Our conditions are far better than theirs. I just..."
 
 "You're just warning me," Zardeth said. "I understand what you're saying, Erlan."
 
 "Good." Erlan checked his pocket watch. "I'm a bit tired from fixing that fence tonight. Jace, will you have free time in the coming days?"
 
-"I'm free until Midsummer Fire Festival," Jace said.
+"I'm free until the Midsummer Fire Festival," Jace said.
 
 "Then I'll find you when I get back to Stormwind. I have some questions about making soul shards." Erlan stood up. "I still need to pick something up in town tonight. Let's call it here, everyone."
 
@@ -84,11 +84,11 @@ Even though he could now withstand a black dragon's flame fairly comfortably, th
 
 He put on a smile. Ursula turned around and stared at him with a frown.
 
-"I'll pay. I'm not expecting to take another Flask of Distilled Wisdom for free." Jace said. "I know I've already caused you enough trouble."
+"I'll pay. I'm not expecting to take another Flask of Distilled Wisdom for free," Jace said. "I know I've already caused you enough trouble."
 
-"What are you planning to do now?" the alchemist asked. "Didn't you say you were free until Midsummer Fire Festival? That's less than two weeks away. You want to kill another black dragon in that time?"
+"What are you planning to do now?" the alchemist asked. "Didn't you say you were free until the Midsummer Fire Festival? That's less than two weeks away. You want to kill another black dragon in that time?"
 
-"Confidential." Jace said. "All I can say is it's at the Kirin Tor's request."
+"Confidential," Jace said. "All I can say is it's at the Kirin Tor's request."
 
 Ursula squinted. "Like when you went to Draenor?"
 

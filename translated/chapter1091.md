@@ -1,6 +1,6 @@
 ## Chapter 1091: The Last Chance
 
-"Thank you for your cooperation, Mr. Sesso." Dar'Khan nodded firmly. "The last time we met was in Winterspring — to be more precise, in Frostwhisper Gorge. Have you remembered anything?"
+"Thank you for your cooperation, Mr. Sesso." Dar'Khan nodded firmly. "The last time we met was in Winterspring — to be more precise, in Darkwhisper Gorge. Have you remembered anything?"
 
 "I have some recollection," Jace said.
 
@@ -10,11 +10,11 @@ Jace realized that Dar'Khan didn't know that Ulthalesh, which he was currently c
 
 Of course, this wasn't necessarily thanks to the cloth wrapping the staff. Because even Jace, who'd seen Ulthalesh in his past life, hadn't immediately realized it was Ulthalesh the first time he'd laid eyes on the staff's true form. And Dar'Khan, an elven mage who'd only heard of this thing in legends, was even less likely to.
 
-"The undead wearing rings," he said. "Why not just tell me what kind of things they were? Do they have something to do with the furbolgs plagued by the necrotic plague in Frostwhisper Gorge?"
+"The undead wearing rings," he said. "Why not just tell me what kind of things they were? Do they have something to do with the furbolgs plagued by the necrotic plague in Darkwhisper Gorge?"
 
 "Don't talk to me about furbolgs," Dar'Khan said coldly. "You killed those Dark Riders, Jace Sesso — you and Ranger Lord Vereesa Windrunner killed Ariden! Only you could have done it, no one else could possibly have. Are you trying to make me believe that some amateur mercenaries from Winterspring defeated Medivh's hunters?!"
 
-Jace shook his head. "Medivh's hunters, Dark Riders... honestly, Dar'Khan, you know far more than I do. I went to Frostwhisper Gorge to help a group of furbolgs transport medicine to treat the plague."
+Jace shook his head. "Medivh's hunters, Dark Riders... honestly, Dar'Khan, you know far more than I do. I went to Darkwhisper Gorge to help a group of furbolgs transport medicine to treat the plague."
 
 Dar'Khan stared at Jace for a while, then gave a dry laugh. "Are you trying to convince me that the Court Mage advisor to Varian Wrynn, a Ranger Lord of Quel'Thalas, a lord of Aerie Peak — a group of heroes who fought at the Battle of Grim Batol — trekked all the way into the heart of the snowy mountains of northern Kalimdor just to help a bunch of brainless beasts transport a load of medicine brewed from savage witchcraft and crude weeds and animal hides?"
 

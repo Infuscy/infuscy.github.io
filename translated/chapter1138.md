@@ -66,7 +66,7 @@ Voren'thal said, "It's hard to say whether Theraldri happened to buy a villa bui
 
 "How so?" Dathrohan asked.
 
-"This villa has no normal basement." Jace said. "For a villa of this not-inconsiderable size with a courtyard, that seems rather strange. And that underground entrance wasn't in a warehouse, wasn't in the courtyard — it was inside a small bedroom. I think the original owner intended to keep things hidden from the start."
+"This villa has no normal basement," Jace said. "For a villa of this not-inconsiderable size with a courtyard, that seems rather strange. And that underground entrance wasn't in a warehouse, wasn't in the courtyard — it was inside a small bedroom. I think the original owner intended to keep things hidden from the start."
 
 "It sounds less like a spur-of-the-moment decision and more like activities that have been going on under our noses for many years." The paladin nodded. "The various troubles that followed the orc war caused the Church to neglect more than a few matters within the city. Although this crime was committed by elves, the Silver Hand also bears an inescapable responsibility."
 
@@ -74,7 +74,7 @@ Voren'thal said, "It's hard to say whether Theraldri happened to buy a villa bui
 
 The three of them discussed the details of the cellar a while longer, as well as that strange black statue.
 
-By the time the Magisters was preparing to set out on their return to Quel'Thalas, Dathrohan still hadn't brought up King Terenas's intention to have Jace "further his studies" with the Silver Hand, and Jace was perfectly cooperative in not opening his mouth about it either.
+By the time the Magisters were preparing to set out on their return to Quel'Thalas, Dathrohan still hadn't brought up King Terenas's intention to have Jace "further his studies" with the Silver Hand, and Jace was perfectly cooperative in not opening his mouth about it either.
 
 Sending a dark mage famous throughout the entire Alliance to the Silver Hand was, more or less, a joke. Perhaps King Terenas saw it as some kind of "redemption" or "prodigal son returns," but the paladins and priests were unwilling to let a sorcerer wear the Silver Hand's sigil, and Jace himself had no desire to stride into an abbey or cathedral and chant scriptures alongside them.
 

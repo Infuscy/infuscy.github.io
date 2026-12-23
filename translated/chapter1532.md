@@ -36,7 +36,7 @@ The other three watched the pair go back and forth... their own faces twisting i
 
 The people around watched in alarm as Grede's already thinning hair suddenly erupted in flames with a *whoosh*, then his beard, and even his clothes began to burn.
 
-Grede leaped up from his seat in terror, madly slapping at the flames, but it was useless. In the blink of an eye, he became a human torch, rolling around on the ground.
+Grede leaped up from his seat in terror, madly slapping at the flames, but it was useless. In the blink of an eye, he became a living torch, rolling around on the ground.
 
 "What the hell?!" Jace immediately tore off his cloak and started beating at Grede, trying to whisper Elemental-speak to dispel the flames. But the fire on Grede seemed utterly insane — Jace heard only mindless, maniacal laughter. Convincing them to leave was completely impossible.
 
@@ -88,33 +88,33 @@ Grede coughed a couple of times, dusted off his head and clothes, picked up a fe
 
 "Looks like you're having a good time, Lady Sola!" Grede gritted out.
 
-"Not bad." Sola said, deadpan.
+"Not bad," Sola said, deadpan.
 
 "Fine!" Grede waved his hand around vaguely. "Did you guys book rooms? I need a nap. Haven't slept all night... plays hell with my tolerance!"
 
-"I'll take you guys." Vereesa said, suppressing a laugh.
+"I'll take you guys," Vereesa said, suppressing a laugh.
 
 The corridor of the guest rooms at the Grim Guzzler was much quieter. Grede rushed into the room across the hall, slammed the door, and ignored everyone.
 
 The group sorted out their things, especially the wrapped Sulfuron Hammer. Jace waited for Morophil, who had just materialized in the hallway, to confirm no Dark Iron dwarves were following or eavesdropping, then closed the door.
 
-"You've really pissed off Grede this time, Needleflame." Sola said with a smile.
+"You've really pissed off Grede this time, Needleflame," Sola said with a smile.
 
 "If losing a game makes him mad, then he's no real Wildhammer." Needleflame pouted.
 
-"Get some rest at the bar for now, especially you, Needleflame. Keep an eye out for any side effects from that weird stout." Jace said. "This afternoon, I'll go see the old smith's friend, that Shadowforge City councilman. See if he can tell us which specific nobles can attend."
+"Get some rest at the bar for now, especially you, Needleflame. Keep an eye out for any side effects from that weird stout," Jace said. "This afternoon, I'll go see the old smith's friend, that Shadowforge City councilman. See if he can tell us which specific nobles can attend."
 
 "What's your plan?" Vereesa asked. "Get Vaelastrasz's help?"
 
-"Great minds think alike." Jace said. "We've got forty days. I think with his mastery of illusion magic, that's enough to prepare the right transformations. Once we find suitable targets to impersonate, show their appearances to Vaelastrasz, have him make the corresponding transformation magic, then make them disappear, and finally we use the magic to replace them at the ceremony."
+"Great minds think alike," Jace said. "We've got forty days. I think with his mastery of illusion magic, that's enough to prepare the right transformations. Once we find suitable targets to impersonate, show their appearances to Vaelastrasz, have him make the corresponding transformation magic, then make them disappear, and finally we use the magic to replace them at the ceremony."
 
 Vereesa thought for a moment, then shook her head. "Shadowforge City's nobles are notoriously cunning and paranoid. Even if we complete the whole process without getting caught, when the ceremony actually comes, there'll be five of us pretending to be nobles. The margin for error is high when playing itinerant mercenaries from outside, but Shadowforge City nobles... appearance, accent, behavior, the information they know, their knowledge — every single one of those will be tested. If any one of us slips up on anything, it could expose the rest. In the end, we might have to fight our way out before we even get to the black hill the smith mentioned, whether it's toward the throne or out."
 
-"I agree with you, Vereesa." Sola said. "Actually, it was already a bit dangerous at the city gate. When you were talking about the fire protection potion, that enchanter kept looking suspicious. I think he'd already sensed something off from the way you talk."
+"I agree with you, Vereesa," Sola said. "Actually, it was already a bit dangerous at the city gate. When you were talking about the fire protection potion, that enchanter kept looking suspicious. I think he'd already sensed something off from the way you talk."
 
-"That enchanter stared at my helmet for a while too." Needleflame added. "I thought he'd really figured it out. Lucky we got through without having to carry that hammer on my back the whole time."
+"That enchanter stared at my helmet for a while too," Needleflame added. "I thought he'd really figured it out. Lucky we got through without having to carry that hammer on my back the whole time."
 
 "I felt it too." Vereesa scratched at the thick dwarf eyebrows she found extremely uncomfortable. "I was so nervous. If one of those Anvilrage soldiers had been a Jace Sesso, I'd have been done for."
 
-"I get it, everyone. This is just a preliminary idea." Jace said. "It's been less than an hour since we left Lokhtos Darkbargainer, and then there was that whole commotion with Grede catching fire. I haven't really thought it through... Let me talk to that wizard first, ask around, and then figure it out."
+"I get it, everyone. This is just a preliminary idea," Jace said. "It's been less than an hour since we left Lokhtos Darkbargainer, and then there was that whole commotion with Grede catching fire. I haven't really thought it through... Let me talk to that wizard first, ask around, and then figure it out."
 

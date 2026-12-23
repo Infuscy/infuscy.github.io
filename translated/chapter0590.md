@@ -88,7 +88,7 @@ In the game, Dire Maul West was home to many Highborne and elven spirits; Dire M
 
 Grede was amused by that line — until he turned and saw a towering ogre soldier passing by outside, and immediately stopped laughing.
 
-This ogre was easily over three meters tall. Even next to Mosa he looked positively gaunt by comparison. He was draped in scraps of battered armor, some of them even bearing Orcish markings — clearly refitted from orc armor. The wooden-hafted giant blade he carried was longer than Jace's entire body.
+This ogre was easily over three meters tall. Next to him, even Mosa looked positively gaunt. He was draped in scraps of battered armor, some of them even bearing Orcish markings — clearly refitted from orc armor. The wooden-hafted giant blade he carried was longer than Jace's entire body.
 
 Jace knew the Gordunni ogres were a clan that revered martial challenge. Their king was unquestionably the strongest fighter in the whole clan — at least considerably stronger than this guard.
 

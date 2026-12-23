@@ -48,11 +48,11 @@ Jace nodded. "Well then, see you next time."
 
 He glanced at the female mage's departing back, steadied his breathing, and headed north.
 
-Arriving at the Cathedral, it wasn't dark yet. By now the Cathedral wasn't as crowded as it had been a few weeks ago. Most of the wounded still here were soldiers who'd been nearest the palace when Onyxia revealed her true form.
+When he arrived at the Cathedral, it wasn't dark yet. By now the Cathedral wasn't as crowded as it had been a few weeks ago. Most of the wounded still here were soldiers who'd been nearest the palace when Onyxia revealed her true form.
 
 Entering the main hall, Jace saw Krasus using his middle-aged balding-man guise, explaining patient care to the wife of an injured soldier.
 
-Jace waited off to the side for their conversation to end. Krasus seemed to notice the extra person looking over from here.
+Jace waited off to the side for their conversation to end. Krasus seemed to notice the extra person looking over at them.
 
 "Jace." The red dragon mage waved. "I've been waiting for you. How's the recovery?"
 
@@ -64,7 +64,7 @@ Jace hesitated. "I thought you said that once this spell was cast…"
 
 "The whole point of this spell's power is that it doesn't waste its force—it only strikes a designated target. You forget?" Krasus took out a heavy cloth bundle from his bag and said in a low voice. "But you and I have both experienced activating it without finding a precise target. You can assist me in trying to sense the difference from a shadow magic perspective."
 
-Jace took the cloth bundle and opened it, finding an enchanted metal plate inside. With Jace's geography and mining knowledge, he couldn't quite identify what it was.
+Jace took the cloth bundle and opened it, finding an enchanted metal plate inside. With Jace's knowledge of geology and mining, he couldn't quite identify what it was.
 
 But the densely packed characters on it were very familiar—they were exactly the ancient Draconic characters that the alchemist had inscribed on those broken tablets.
 
@@ -110,7 +110,7 @@ With no black dragons nearby and no black dragon magic either, the spell natural
 
 "Those goblins can do things for money that exceed your and my imagination," Jace said. "And now that Deathwing is dead, I imagine the goblin technicians in Blackrock Spire might get a bit bolder—whereas the goblin merchants in Booty Bay all talk about black dragons like they're terrified out of their wits."
 
-"Truly unimaginable boldness," Krasus said, looking over. "Jace, there are goblins trying to infiltrate Grim Batol to get close to Deathwing's corpse. This is what the drakes I sent to Kalimdor told me. Some mercenaries, hired by goblins, broke into Grim Batol without authorization. Of course, they were burned by the drakes patrolling nearby before they could get close. But I think even if they could get near Deathwing, they'd be corrupted by the dark power still clinging to that corpse into a pile of raving rotten meat."
+"Truly unimaginable boldness," Krasus said, looking over. "Jace, there are goblins trying to infiltrate Grim Batol to get close to Deathwing's corpse. This is what the drakes patrolling Grim Batol told me. Some mercenaries, hired by goblins, broke into Grim Batol without authorization. Of course, they were burned by the drakes patrolling nearby before they could get close. But I think even if they could get near Deathwing, they'd be corrupted by the dark power still clinging to that corpse into a pile of raving rotten meat."
 
 "What do they want?" Jace asked. "Something from Deathwing? Scales? Teeth?"
 

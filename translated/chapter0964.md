@@ -12,7 +12,7 @@ Ever since arriving at the Dark Iron arena over an hour ago, he'd been scanning 
 
 But searching this way in Shadowforge City was several degrees harder than searching in Stormwind or the surrounding towns. Under the rule of the Firelord Ragnaros, Shadowforge City was entirely a city woven from shadow and flame. The Dark Iron dwarves steeped in it for generations were the same — even their dark skin and glowing red eyes were the product of this curse.
 
-Of course, there were no shortage of humans and gnomes among the spectators, but the Dark Iron dwarves held an absolute majority, enough to muddy everything beyond recognition.
+Of course, there was no shortage of humans and gnomes among the spectators, but the Dark Iron dwarves held an absolute majority, enough to muddy everything beyond recognition.
 
 "Begin already, High Justice!"
 

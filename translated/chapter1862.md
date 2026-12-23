@@ -10,9 +10,9 @@ Jace did not want to draw too much attention tonight, so he had left the dragon-
 
 "This district has been a bit chaotic since the Defiler's arrival. The exact address might be hard to find, but I'm sure any priest from Stormwind can point you in the right direction. I won't tag along."
 
-"Thank you, Khadgar. We'll go ask around." Vereesa said, heading that way. The archmage nodded. Jace looked at him. "So, this is where we part."
+"Thank you, Khadgar. We'll go ask around," Vereesa said, heading that way. The archmage nodded. Jace looked at him. "So, this is where we part."
 
-"It's about time." Khadgar said.
+"It's about time," Khadgar said.
 
 "What are your plans next?" Jace asked.
 
@@ -22,29 +22,29 @@ Jace watched Vereesa's retreating figure and could not help asking quietly, "Whe
 
 The mage's hand around his staff tightened unconsciously. "Do you really want to know?"
 
-"If you don't think I need to know, I won't press." Jace said.
+"If you don't think I need to know, I won't press," Jace said.
 
 "Fine." The mage pulled his hood down. "She's dead, Jace."
 
 Jace's eyes widened slightly. "You killed her?"
 
-"It wasn't a choice I had." Khadgar said. "And if I hadn't, I doubt I could have brought you back. So either way, I had to try. It's just..."
+"It wasn't a choice I had," Khadgar said. "And if I hadn't, I doubt I could have brought you back. So either way, I had to try. It's just..."
 
 The mage sighed and did not continue.
 
-"The way you resurrected me — it was the method she was going to use to resurrect Medivh." Jace said.
+"The way you resurrected me — it was the method she was going to use to resurrect Medivh," Jace said.
 
 "Exactly." Khadgar was not surprised that Jace had figured it out. "You noticed some clues too, didn't you? In Kalimdor."
 
 Jace neither confirmed nor denied it. Khadgar continued. "Aegwynn believed that after I killed my master in Karazhan, Sargeras's soul was driven back to the Twisting Nether. That meant she could use the last of her Guardian power to perform the resurrection spell — to bring her son back. Her real son, not the Burning Legion's master who had possessed him. But when she learned Ulthalesh had surfaced, she put the plan on hold."
 
-"You believed her judgment? About Sargeras's soul, I mean." Jace said.
+"You believed her judgment? About Sargeras's soul, I mean," Jace said.
 
 "Regardless, the method she recorded really can bring a person back to this world." Khadgar spread his hands toward Jace. "She believed the Finger of Death would destroy Ulthalesh. It didn't fully succeed in the end, but I can guarantee you, Jace — if Ulthalesh hadn't been wielded by you, the result would have been much 'smoother.'"
 
 "So why wouldn't I trust her judgment on this? Maybe the Guardian Medivh's soul is still wandering somewhere. His mother had already touched his soul when she reached that conclusion. Maybe she was just one step away. I..."
 
-"You're planning to find a way. To finish that step." Jace said.
+"You're planning to find a way. To finish that step," Jace said.
 
 "I don't know." Khadgar watched the mages passing by through the rain in the distance. "It's nearly impossible. But... I've succeeded once."
 
@@ -52,7 +52,7 @@ He frowned and stepped closer, lowering his voice to barely a whisper. "The key 
 
 "I haven't decided anything yet. Haven't even settled on any idea. Everything we've discussed tonight must stay confidential. You can't tell anyone — not High King Grede Thunderfist, not Ranger Lord Vereesa Windrunner, not Lady Somaelir or Lady Phydygonia, not the tauren druid from Mulgore, Mosa Woodmane... anyone. Or any demon. Anything."
 
-"I'll keep it secret." Jace said.
+"I'll keep it secret," Jace said.
 
 "Doesn't matter. If you dare tell anyone, I'll tell the Kirin Tor that Aegwynn resurrected you." Khadgar leaned in. "Then neither of us gets off easy."
 
@@ -104,17 +104,17 @@ By the time nearby mages noticed the arcane disturbance and looked over, there w
 
 "Khadgar? He left already?" The ranger looked around.
 
-"He had urgent business." Jace said.
+"He had urgent business," Jace said.
 
-"Rare to see a mage more impatient than I am." The ranger said. "But I suppose only someone like him could have brought you back to us in time."
+"Rare to see a mage more impatient than I am," the ranger said. "But I suppose only someone like him could have brought you back to us in time."
 
-She rose on her toes. Jace wrapped his arms around her belt, leaned down, and kissed her gently. He breathed in the faint floral scent mixed with a hint of metal in her hair. For a moment, neither of them wanted to pull away. The souls that had been so bitterly cold and dark not long ago trembled at this fiery touch.
+She rose on her toes. Jace wrapped his arms around her waist, leaned down, and kissed her gently. He breathed in the faint floral scent mixed with a hint of metal in her hair. For a moment, neither of them wanted to pull away. The souls that had been so bitterly cold and dark not long ago trembled at this fiery touch.
 
 This feeling — he had once thought he would never experience again in a hundred lifetimes.
 
 "What spell is this?" The ranger looked into his eyes, her voice soft. "Even in Quel'Thalas, no one's ever mentioned a resurrection ritual like this. Does the great library in Karazhan really contain every scrap of knowledge from every dark corner of the Twisting Nether? Including the dark magic you used to defeat Archimonde?"
 
-"I only spent a few days in there. He studied for years. With the Guardian Medivh as his personal tutor." Jace said quietly. "Who knows what he learned in there. I don't understand how he did it either."
+"I only spent a few days in there. He studied for years. With the Guardian Medivh as his personal tutor," Jace said quietly. "Who knows what he learned in there. I don't understand how he did it either."
 
 "Speaking of which..." Vereesa cleared her throat and lowered her voice. "You, uh, do you still have... well, Khadgar did promise he'd resurrect a complete you."
 
@@ -132,7 +132,7 @@ This feeling — he had once thought he would never experience again in a hundre
 
 "Soon." Jace nodded.
 
-"Without that demon lurking nearby, it might go a lot smoother this time." Vereesa said dryly. "I've suspected for a while... never mind."
+"Without that demon lurking nearby, it might go a lot smoother this time," Vereesa said dryly. "I've suspected for a while... never mind."
 
 Jace laughed. "I'm surprised you agreed to let me summon Morophil back, Vereesa. I was worried her soul might get captured by Kil'jaeden again. She knows us too well. It'd be a massive threat."
 
@@ -142,7 +142,7 @@ She walked on, then let out a long sigh. "Fine. Your concern is valid. But even 
 
 "I can't deny what we've all been through together. She didn't have to protect me. She didn't have to help me. But she did. Even if she was hesitant sometimes, even if she was sarcastic now and then. Anyway — she taught me that not all demons are as mindless as the Burning Legion's killers. Like your little imp."
 
-"Sazeno's probably run off somewhere. When I find him, I'm going to give him a piece of my mind." Jace said.
+"Sazeno's probably run off somewhere. When I find him, I'm going to give him a piece of my mind," Jace said.
 
 "Don't change the subject." Vereesa raised a finger. "More importantly — I am Vereesa Windrunner. I'm not just anyone. I remember telling you before: I can accept that countless exceptional, powerful women — Quel'dorei, human, dwarf, gnome, demon, even dragon — might admire you, might love you. Because you're Jace Sesso."
 

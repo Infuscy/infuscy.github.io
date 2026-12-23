@@ -32,7 +32,7 @@ The succubus snapped out of it. The flames in her eyes reignited, and the calm, 
 
 "No need to feel guilty, dear." Morophil leaned in and gave Jace a light kiss on the cheek. "Using memories from the soul to provoke emotions, capturing them, then Fear to turn those emotions, then anchoring the Drain Soul on their fear... you're getting more and more like a powerful eredar soul-twister."
 
-"Special praise from a succubus. That can't be good." Jace said. "Actually, I'm curious — what did you see? I mean in the Fear spell..."
+"Special praise from a succubus. That can't be good," Jace said. "Actually, I'm curious — what did you see? I mean in the Fear spell..."
 
 Morophil's expression dimmed a little. "What else? What I fear most is... losing my wings again."
 
@@ -42,7 +42,9 @@ Just then, a tabby cat jumped down from a nearby shelf.
 
 "The library was upside down!" it said in Common. Jace wasn't startled, though — this was Karazhan after all.
 
-"Careful. The upside-down hall." It lifted its head and looked at Jace, repeating. "What?" Jace thought he'd misheard.
+"Careful. The upside-down hall." It lifted its head and looked at Jace, repeating.
+
+"What?" Jace thought he'd misheard.
 
 "Careful." The cat's pupils dilated as it stared at Jace seriously. "The library was flipped."
 
@@ -86,7 +88,7 @@ Khadgar cleared his throat. "Alright, maybe a little late. But regardless — wh
 
 "You think we'll make it back?" Jace asked.
 
-"Trust me." Khadgar said. "We're about to see the Curator. You heard what Master Aran said — it's still running things here. Even he had to show it respect. Because the Curator can restore order to this tower."
+"Trust me," Khadgar said. "We're about to see the Curator. You heard what Master Aran said — it's still running things here. Even he had to show it respect. Because the Curator can restore order to this tower."
 
 "I hope so." Jace didn't sound convinced.
 
@@ -100,14 +102,16 @@ Khadgar nodded. They stood in silence for a moment. Then the mage pointed to a c
 
 "Master Aran mentioned something," Jace said. "Aegwynn wanted him to help find... a demon's magic. Sounded like some kind of critical clue."
 
-"Any more detail?" Khadgar asked. Jace shook his head. "He's not talking to me anymore."
+"Any more detail?" Khadgar asked.
+
+Jace shook his head. "He's not talking to me anymore."
 
 "They were both masters of demonic research." Khadgar frowned, thinking. "Maybe it's a fragment left in his memory — when he was alive, Aegwynn asked him to help look up some information. Guardians have to know all kinds of demon magic inside out. Hard to give you a specific answer."
 
 "Did you see Master Aran when you came here with Aegwynn last time?" Jace asked.
 
-"Of course not." Khadgar said. "We didn't go nearly this high — we were just tapping into Karazhan's ley line nexus... and she built this tower, so with her around, there was no trouble at all. But if you're really bothered by this, once the Curator restores order and is willing to talk, I'll ask around and see if I can find some leads for you."
+"Of course not," Khadgar said. "We didn't go nearly this high — we were just tapping into Karazhan's ley line nexus... and she built this tower, so with her around, there was no trouble at all. But if you're really bothered by this, once the Curator restores order and is willing to talk, I'll ask around and see if I can find some leads for you."
 
-"Thanks. I'd appreciate that." Jace said.
+"Thanks. I'd appreciate that," Jace said.
 
 "Don't mention it, Jace." Khadgar's gaze fixed on the door at the end of the corridor.

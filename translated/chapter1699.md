@@ -40,7 +40,7 @@ Jace unscrewed the ink bottle cap. "Exactly."
 
 "Then I'll let the ink slide." Ursula barely suppressed a grin. "Make sure you get a copy to Master Khadgar too."
 
-"No problem." Jace said. "After he drank your Destruction Potion, he used a single teleportation spell to move hundreds of people out of danger at once. It's a shame you didn't see it."
+"No problem," Jace said. "After he drank your Destruction Potion, he used a single teleportation spell to move hundreds of people out of danger at once. It's a shame you didn't see it."
 
 "A Kirin Tor mage can teleport hundreds of people at once with arcane magic?!" Ursula's face went pale. "But what kind of dangerous magic could threaten that many elite Alliance soldiers? Was it the black dragon prince's shadow magic?"
 
@@ -66,11 +66,11 @@ Jace looked up at her. "From what we saw at Blackrock Spire, Onyxia was badly wo
 
 "Which means the most troublesome task ahead of me is probably that mass wedding in Quel'Thalas."
 
-"I honestly never thought there was an elf that devoted in this world — and a high noble at that." Ursula said. "Though I suppose when the object of that devotion is someone like you, it's less surprising."
+"I honestly never thought there was an elf that devoted in this world — and a high noble at that," Ursula said. "Though I suppose when the object of that devotion is someone like you, it's less surprising."
 
 "Will you live in Quel'Thalas? In that garden-like place, bathed in the endless radiance of the Sunwell?" By the end she was practically reciting poetry, with undisguised sarcasm.
 
-"No. Stormwind." Jace said. "I've got enough money to buy another house now. I'm thinking about the Mage Quarter or Trade District. My parents don't really like elves. Even if Vereesa is... well, an elf. They wouldn't want to live in Quel'Thalas, and I'd rather live close to them."
+"No. Stormwind," Jace said. "I've got enough money to buy another house now. I'm thinking about the Mage Quarter or Trade District. My parents don't really like elves. Even if Vereesa is... well, an elf. They wouldn't want to live in Quel'Thalas, and I'd rather live close to them."
 
 The alchemist's whole body seemed to relax a little at that, but she immediately crossed her arms and said grumpily, "You city folk. Never change."
 
@@ -82,7 +82,7 @@ The alchemist's whole body seemed to relax a little at that, but she immediately
 
 "Can't think of anything urgent." Ursula tapped her lip with her finger. "I always need herbs, sure, but I can buy them. No need for you and your friends to go out of your way."
 
-"Only if it's on the way." Jace said. "We've got a black dragon helping this time, so cargo space is generous."
+"Only if it's on the way," Jace said. "We've got a black dragon helping this time, so cargo space is generous."
 
 "A black dragon..." Ursula sighed. "But really, I can't think of anything. If there were something I needed..." she paused. "I'd want a bottle of blood from that horse of yours."
 

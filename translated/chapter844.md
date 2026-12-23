@@ -24,7 +24,7 @@ Soon the scraping of claws and hooks against earth and stone, and the furious ro
 
 Grede cleaved one felhound in half with his axe, only to be knocked to the ground by another. Just as he struggled to grab the felhound's neck and tentacles and shove it away, a black dagger spun through the air and pierced straight through the felhound's head. Demon blood splattered. The felhound shuddered and toppled, and the newly risen Grede shoved it aside with his shield.
 
-The dwarf pulled out the dagger and tossed it back. Morophil had just stabbed a felhound the size of a lioness, turned to catch the dagger he'd thrown back, when a dark shadow suddenly surged up from behind and lunged at her — only to be pierced through the back by a sharp arrow fired from its gaping maw, weakly slamming into the earth wall beside them.
+The dwarf pulled out the dagger and tossed it back. Morophil had just stabbed a felhound the size of a lioness, turned to catch the dagger he'd thrown back, when a dark shadow suddenly surged up from behind and lunged at her — only for a sharp arrow to pierce its gaping maw and come out its back, sending it slumping weakly into the earth wall beside them.
 
 Morophil glanced back at Vereesa, who had already nocked another arrow, and said to Grede beside her, "You think I wouldn't want to see the whole cave clearly from out here?"
 
@@ -36,7 +36,7 @@ Vereesa nodded, snapped her bow with a fierce swing to whip a lunging felhound h
 
 Grede up front bashed one away with his shield, stepped forward, and collided head-on with a charging felhound. Surrounded by several felhounds, he carved out enough space to swing his arms and brought his lightning-arcing warhammer down, directly shattering the front half of a felhound lunging from the side.
 
-Morophil guarded the dwarf's flank, but in the pitch-black tunnel, felhounds packed in swarms, chasing and jostling each other as they pressed forward. Some corpses that had been blown apart by Grede's lightning hammer ahead of time even became cover for the charging companions behind them. All that met the eye was a mass of demonic flesh surging forward, then tangling into a chaotic melee with Morophil and Grede.
+Morophil guarded the dwarf's flank, but in the pitch-black tunnel, felhounds packed in swarms, chasing and jostling each other as they pressed forward. Some corpses that had been blown apart by Grede's lightning hammer earlier even became cover for the charging companions behind them. All that met the eye was a mass of demonic flesh surging forward, then tangling into a chaotic melee with Morophil and Grede.
 
 Against felhounds, which excelled at devouring magic and disrupting the mind, Jace's magic was naturally of no use at all. He could only draw Azuresong, call upon fire to ignite the blade, and hack and burn every felhound that slipped through.
 

@@ -2,7 +2,7 @@
 
 With Sazeno and Morophil's help, setting up the summoning circle went smoothly. Jace didn't even need to do much himself — the two demons had practiced it so many times back at Wildhammer Stronghold that they could do it in their sleep. Jace watched Morophil carefully tracing the rune-lines and asked, "How's the Expedition doing?"
 
-"You mean how's Vereesa doing?" Morophil tilted her head and smiled. "She's near Auchindoun, attacking the soul-towers the draenei built alongside the Farstriders. If anything goes wrong for you here, she'll charge in to save you without a second thought."
+"You mean how's Vereesa doing?" Morophil tilted her head and smiled. "She's near Auchindoun, attacking, alongside the Farstriders, the soul-towers the draenei built. If anything goes wrong for you here, she'll charge in to save you without a second thought."
 
 "Oh, and before I forget — Vereesa's been learning nature magic from our dear Sola. Want to guess which spell she's been studying the most diligently?"
 
@@ -16,25 +16,25 @@ With Sazeno and Morophil's help, setting up the summoning circle went smoothly. 
 
 "Vereesa, though... we'll see."
 
-"I think you're underestimating her talent for this." Jace said. "What about Kirin'Var Village?"
+"I think you're underestimating her talent for this," Jace said. "What about Kirin'Var Village?"
 
-"Gorlorio has already led a group of black and red dragons north." Morophil replied. "They'll return in about ten days, bringing the mages and the language potions they prepared for you."
+"Gorlorio has already led a group of black and red dragons north," Morophil replied. "They'll return in about ten days, bringing the mages and the language potions they prepared for you."
 
 Jace let out a deep breath, looking at the nearly completed ritual circle. "And the evacuations elsewhere?"
 
-"Honor Hold's already evacuating some people toward Allerian Stronghold." Morophil replied. "According to the rangers, they're moving from the southern armory, using the thorn-covered mountains as cover to avoid orc scouts."
+"Honor Hold's already evacuating some people toward Allerian Stronghold," Morophil replied. "According to the rangers, they're moving from the southern armory, using the thorn-covered mountains as cover to avoid orc scouts."
 
 "The ethereals in Hellfire Citadel said that, at least when I left Allerian Stronghold, the fel orcs hadn't noticed Honor Hold's movements yet. What about inside Auchindoun, master?"
 
-"Proceeding according to plan." Jace said. "After this, tell Vereesa and her sister to keep pressuring the Auchenai priests... Vorpil's already taken the bait. He's planning to attack those necromancers. We need to give him an opportunity he can't pass up."
+"Proceeding according to plan," Jace said. "After this, tell Vereesa and her sister to keep pressuring the Auchenai priests... Vorpil's already taken the bait. He's planning to attack those necromancers. We need to give him an opportunity he can't pass up."
 
 "So, does your loyal servant get to help?" Morophil asked.
 
-"Not unless you've learned Polymorph." Jace said. "Last time you came in with me, you left quite an impression on those demons and orc warlocks."
+"Not unless you've learned Polymorph," Jace said. "Last time you came in with me, you left quite an impression on those demons and orc warlocks."
 
 "I'm not the same as last time, am I?" Morophil placed a hand on her chest. "In power, or in figure."
 
-"Too bad you didn't see that Vorpil master's face when he mentioned you. Ha!" The imp said. "Nobody's going to forget a succubus with a high-ranking Burning Legion brand..."
+"Too bad you didn't see Master Vorpil's face when he mentioned you. Ha!" the imp said. "Nobody's going to forget a succubus with a high-ranking Burning Legion brand..."
 
 Hearing that, Morophil smirked with pride. The imp added, "Especially one without wings!"
 
@@ -58,7 +58,7 @@ Jace said, "Tell him and Dalaran to be patient a little longer. I've entered Auc
 
 After a moment, Kallrez said, "Khadgar says he's already contacted Zardeth of the Black Claw, and his Dagger Society. Also, the Council of Six in the Kirin Tor has been informed about the Telogrus Rift. Kael'thas Sunstrider in Quel'Thalas has already ordered Sylvanas Windrunner to bring in the shadow mages arrested in the Dar'Khan case, to squeeze every detail out of them about the Telogrus Rift. Khadgar is optimistic about the progress."
 
-"Ask Khadgar how Archmage Antonidas views the conditions I proposed earlier." Jace said. "Has he brought it up to the Council of Six?"
+"Ask Khadgar how Archmage Antonidas views the conditions I proposed earlier," Jace said. "Has he brought it up to the Council of Six?"
 
 Kallrez was silent for a while before saying, "Khadgar only told him that after the entire Expedition arrives at Telogrus, the portal will be destroyed to cut off any further danger entering Azeroth through that passage. He didn't tell him about your conditions or the Dagger Society's."
 
@@ -82,11 +82,11 @@ Khadgar was right. And nothing was finished yet. It wasn't the time to be making
 
 Just thinking about it gave Jace a headache. He wasn't good at this kind of thing.
 
-"Tell Khadgar I understand his concerns." Jace said. "Let's set this aside for now. I don't want disagreements over this to mess up the entire Expedition's escape plan."
+"Tell Khadgar I understand his concerns," Jace said. "Let's set this aside for now. I don't want disagreements over this to mess up the entire Expedition's escape plan."
 
 "Archmage Vargoth's language potions haven't arrived yet. It'll take about two more weeks. Tell the Kirin Tor mages to wait patiently. Once the potions arrive, I'll start transmitting the ethereal incantations immediately."
 
-"He understands, master." Kallrez said.
+"He understands, master," Kallrez said.
 
 Jace nodded. "There's one more thing I'm worried about. Murmur."
 
@@ -98,17 +98,17 @@ Kallrez said, "Khadgar believes the Shadow Council summoned Murmur in Auchindoun
 
 Kallrez replied, "Khadgar isn't sure about a 'banishment' method, but he knows Teron Gorefiend used a grimoire related to Murmur to conduct the summoning ritual. That book is now in Vorpil's hands. The records are detailed — the Shadow Council used that book to keep Murmur bound. He says you should try to get a look at it if you can."
 
-"I understand." Jace said. "Thank Khadgar for me. I have nothing else to say."
+"I understand," Jace said. "Thank Khadgar for me. I have nothing else to say."
 
-"Khadgar wishes you good fortune." The demon lord said.
+"Khadgar wishes you good fortune," the demon lord said.
 
 "The same to you."
 
 Jace ended the ritual. The circle erupted with black flame. Morophil sighed. "So I still need to go fetch more demon blood..."
 
-"Sorry for the trouble." Jace said.
+"Sorry for the trouble," Jace said.
 
-"That's all you have to say?" The succubus said crossly. "I came all this way!"
+"That's all you have to say?" the succubus said crossly. "I came all this way!"
 
 Jace swallowed. Before he could speak, Morophil stepped closer and said, "I know, master — you can't cast spells while in disguise. So from the moment you entered Auchindoun until now, you haven't spent a single drop of mana, have you?"
 

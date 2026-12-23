@@ -24,13 +24,13 @@ Compared to the outside of the Great Library, this district was not only darker 
 
 Jace casually looked through several bookshelves and cabinets, scanning the books on them, and realized that most of what was recorded here was knowledge and records the Order of Tirisfal had gathered from all over the world — even from the Twisting Nether — concerning demons, the Burning Legion, or shadow creatures. There was no dark magic, including spells... methods of casting, and so on.
 
-Of course there couldn't be such things. If the contents here weren't good for being open to the outside, then these spells and magic would basically count as absolute taboos.
+Of course there couldn't be such things. If even the contents here weren't fit to be opened to outsiders, then those spells and magic would basically count as absolute taboos.
 
 It was also possible that the Order of Tirisfal simply hadn't been able to preserve these things properly.
 
 Jace walked back and forth and found the bookcase on demon languages. The records of demon languages here were far more detailed than those in the Wizard's Sanctum. Perhaps he could really dig up something valuable.
 
-However, after searching through the records related to the Ered'ruin, much of his initial optimism was dampened. In the end, he only found a few books describing the linguistic characteristics of doomguard. There were no specific dictionary translations or such content at all — only a few fragments, even far fewer records than the ancient Nathrezim language.
+However, after searching through the records related to the Ered'ruin, much of his initial optimism was dampened. In the end, he only found a few books describing the linguistic characteristics of doomguard. There were no specific dictionary translations or such content at all — only a few fragments, far fewer records even than for the ancient Nathrezim language.
 
 In other words, even the Order of Tirisfal... knew very little about the language of the Ered'ruin race.
 

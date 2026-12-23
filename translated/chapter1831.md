@@ -32,7 +32,7 @@ Ulthalesh still lay there, its hollow eye sockets seeming to stare up at the cei
 
 After devouring the power of the Eye of Sargeras, the bone seemed even more vicious and arrogant than before. Or maybe that was just his imagination. Maybe the staff had never changed at all.
 
-"You stole part of the Eye of Sargeras's power, Jace. Aegwynn definitely wants you to walk right back into her trap so she can use you as fuel for the portal." Khadgar said. "She won't kill you — but that doesn't mean she won't capture you. Grabbing you to power the portal, then finding a way to destroy Ulthalesh before finishing you off — that's probably her ideal plan."
+"You stole part of the Eye of Sargeras's power, Jace. Aegwynn definitely wants you to walk right back into her trap so she can use you as fuel for the portal," Khadgar said. "She won't kill you — but that doesn't mean she won't capture you. Grabbing you to power the portal, then finding a way to destroy Ulthalesh before finishing you off — that's probably her ideal plan."
 
 "So we do the opposite. Avoid her scouts and every demon too. You staying hidden here is already a huge help to everyone out there."
 
@@ -42,7 +42,7 @@ After devouring the power of the Eye of Sargeras, the bone seemed even more vici
 
 "Then what's my real motive?" Khadgar asked. "You think Tichondrius's soul possessed me?"
 
-"You've lost trust in me, just like Aegwynn." Jace said. "You're afraid that once I'm out of your sight, I'll lose control and become an even bigger problem than the Burning Legion. You think the Eye of Sargeras's power has twisted my will. You want to be my jailer, my warden — seal me in this mine forever until you find a way to destroy Ulthalesh, or kill me..."
+"You've lost trust in me, just like Aegwynn," Jace said. "You're afraid that once I'm out of your sight, I'll lose control and become an even bigger problem than the Burning Legion. You think the Eye of Sargeras's power has twisted my will. You want to be my jailer, my warden — seal me in this mine forever until you find a way to destroy Ulthalesh, or kill me..."
 
 "What the hell are you talking about? Jailer? Warden?" Khadgar cut him off sharply. "I'll let you leave. Just not yet."
 
@@ -72,20 +72,21 @@ The moment she saw the warlock sitting there, tears started streaming uncontroll
 
 Sola rushed over and embraced the warlock, completely ignoring the fel corruption on the ground and walls.
 
-"You're badly hurt..." 
+"You're badly hurt..."
+
 "I'll be fine."
 
 Jace wanted to tell her to stay back, that the fel was dangerous, but when her hands touched his shoulder and the back of his neck, the rage burning in his chest — the wild urge to destroy that portal — seemed to calm, carried away by a faint, cool breeze.
 
 The fierce heat still churned inside him, but at least it wasn't surging into every wound on his face, neck, and head every second.
 
-"Be careful... this demonic power, Sola." He warned quietly.
+"Be careful... this demonic power, Sola," he warned quietly.
 
-"I'll heal it, Jace. I'll heal you." Sola said. "I'll do everything I can."
+"I'll heal it, Jace. I'll heal you," Sola said. "I'll do everything I can."
 
-"I know, Sola." Jace said. "Thank you."
+"I know, Sola," Jace said. "Thank you."
 
-"I'm so glad you found him, Lady Sola." The mage said. "I was starting to think I couldn't convince him anymore. He's badly hurt — nearly died, you can see that — but he insisted on leaving here to fight the demons, convinced I was imprisoning him."
+"I'm so glad you found him, Lady Sola," the mage said. "I was starting to think I couldn't convince him anymore. He's badly hurt — nearly died, you can see that — but he insisted on leaving here to fight the demons, convinced I was imprisoning him."
 
 "But you're right about one thing, Jace. That portal is nearly complete. The Alliance doesn't have much time. And I don't think the Kirin Tor or Quel'Thalas can break Aegwynn's magic and destroy the portal quickly enough. While the demons are busy fighting the Alliance, I have to take on the role of that sharp spear and help them land the final blow. After all, my fight with her isn't over yet."
 
@@ -93,18 +94,18 @@ The fierce heat still churned inside him, but at least it wasn't surging into ev
 
 "Not alone — I'll have the whole Alliance backing me. But..." Khadgar paused and smiled. "Anyway, I've dealt with a Guardian before. I even put a sword through his heart. This time I've got something better than a sword. Jace and I took a beating in that dimensional barrier before, but that was because we weren't prepared. This time, I'll be much more ready."
 
-"Atiesh." Jace said.
+"Atiesh," Jace said.
 
-"I guess I do mention it too much." The mage muttered.
+"I guess I do mention it too much," the mage muttered.
 
 "But Atiesh is sealed in Dalaran's vault. Will they let you take it?" Jace asked.
 
 "Dalaran is a weapon. It exists to fight the Burning Legion, Jace." Khadgar's tone turned deadly serious. "Given the situation, what they allow or forbid doesn't matter anymore."
 
-"I can take you to Dalaran, Khadgar." Sola said. "All teleportation magic has failed. Flying from here to Dalaran would take at least half a day. If you can't find a gryphon or dragonhawk rider..."
+"I can take you to Dalaran, Khadgar," Sola said. "All teleportation magic has failed. Flying from here to Dalaran would take at least half a day. If you can't find a gryphon or dragonhawk rider..."
 
-"Don't worry about that, Sola." Jace said. "He's already left."
+"Don't worry about that, Sola," Jace said. "He's already left."
 
 "Well, you caught me." Khadgar sighed. Looking at the green dragon, he said, "Watch this insane lunatic for me, Sola. Don't let him do anything stupid. This projection won't last much longer."
 
-"I promise you, mage." Sola said.
+"I promise you, mage," Sola said.

@@ -22,7 +22,7 @@ Jace nodded and was just reaching for the food when a hand like a chunk of stone
 
 He turned to find a dwarf glaring at him with pure venom.
 
-The dwarf's other finger jabbed toward Jace, teeth grinding audibly, lips working — but no words came out for a long moment.
+The dwarf jabbed a finger of his free hand at Jace, teeth grinding audibly, lips working — but no words came out for a long moment.
 
 Jace tried to twist his head around to get Grede's help, but the dwarf grabbed his face and wrenched it back. If Jace hadn't quickly turned his head along with the motion, his neck might've been twisted clean off.
 
@@ -40,7 +40,7 @@ The dwarf kept pressing him. Finally, Grede seemed to catch on and leaned over.
 
 Jace looked down at Grede, who'd poked his head close — the dwarf seemed a little drunk himself.
 
-What were these Wildhammer drinking, that they got wasted this fast? He glanced at the cups on the table. At some point, a full cup and a half-full cup had appeared right in front of him.
+What were these Wildhammers drinking, that they got wasted this fast? He glanced at the cups on the table. At some point, a full cup and a half-full cup had appeared right in front of him.
 
 The dwarf in front of him flicked Jace right on the forehead — a proper *thwack* — nearly sending Jace to his grave on the spot. Then he unleashed another torrent of Dwarvish. Grede burped and translated: "He's asking if you've been stealing the gryphons' rations."
 

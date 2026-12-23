@@ -72,7 +72,7 @@ Vereesa said in a low voice, "The Violet Eye — isn't that the organization in 
 
 The moment Vereesa said it, Jace's first reaction was to dismiss the possibility in his mind. Medivh's treasure hunters were controlled by Medivh's magic — how could they possibly collude with outsiders?
 
-But the moment his mind turned to it, he suddenly remembered another artifact's scythe story — the Scythe of Elune.
+But the moment his mind turned to it, he suddenly remembered the story of another artifact, a scythe: the Scythe of Elune.
 
 In the game, the Scythe of Elune was a balance druid artifact. It had originally been a staff forged by the night elves thousands of years ago to fight demons, using the power of nature and the moon. It had been missing for a very long time.
 

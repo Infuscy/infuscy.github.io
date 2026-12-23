@@ -54,7 +54,7 @@ Just as Vereesa had predicted, this valley was essentially a centaur city, tight
 
 Jace had to wonder how those goblin explorers had ever gotten in. Some strange alchemy potion or cloaking device, maybe.
 
-In any case, Vereesa's centaur had gotten the message across.
+In any case, Vereesa's attempt at the centaur tongue had gotten the message across.
 
 At the valley entrance, a centaur in a headscarf came out.
 

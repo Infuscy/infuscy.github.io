@@ -44,7 +44,7 @@ If this continued, it wouldn't be long before the destruction started spreading 
 
 Malin's gaze shifted to Jace, and then he nodded. "You're absolutely right, Mr. Sesso. Just an old man's sentimentality. So there's no way I'm lying here peacefully — I'll just remember to bring a few more mana potions next time."
 
-After that, the mood lightened considerably. The two of them chatted a bit about the mines. It was plain to see that old Malin was clearly unhappy about his daughter fighting an opponent like a shivarra — he kept putting her in danger — but between the words, a barely concealed pride and satisfaction still shone through.
+After that, the mood lightened considerably. The two of them chatted a bit about the mines. It was plain to see that old Malin was clearly unhappy about his daughter fighting an opponent like a shivarra — it kept putting her in danger — but between the words, a barely concealed pride and satisfaction still shone through.
 
 Leaving the mage tower, Jace went to get some extra bread when he saw a company of ram riders leading columns of dwarf warriors into the square. The dwarves stood in the middle of the plaza, visibly a head shorter than the humans watching around them — but broader, sturdier.
 
@@ -74,7 +74,7 @@ Grede said urgently, "You're a celebrity now, Jace Sesso. When I went to the mag
 
 "You already know Avatar. Just transform in the middle of the Ironforge hall and you're set," Jace said.
 
-"Hah." Grede said, "I only recently mastered that power — I still need practice. The Mountain Kings in Ironforge aren't just the Bronzebeards. If I put on a show there for no good reason, and a transformation two heads taller than me shows up, then what? That's not the kind of fame I'm after."
+"Hah." Grede said, "I only recently mastered that power — I still need practice. The Mountain Kings in Ironforge aren't just the Bronzebeards. If I put on a show there for no good reason, and a transformation two heads taller than mine shows up, then what? That's not the kind of fame I'm after."
 
 Jace laughed. "So why didn't you come with the Ironforge contingent?"
 
@@ -88,7 +88,7 @@ Grede slapped Jace's arm. "I'm a gryphon rider — how could I walk here with th
 
 "Ha, my apologies… So you really have fought demons?" Grede asked.
 
-"Of course." Jace said. "And I've already killed quite a few demons. At least… seven or eight."
+"Of course," Jace said. "And I've already killed quite a few demons. At least… seven or eight."
 
 "Bullshit," Grede said immediately. "There aren't that many demons for you to kill."
 

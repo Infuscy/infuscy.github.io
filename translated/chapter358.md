@@ -18,7 +18,7 @@ When daylight came, they packed up and set out. Following behind the dwarf, Jace
 
 "What is it?" Jace called ahead.
 
-"Something smells off." Grede said. "Move — get across. A little further down we'll hit the stone road."
+"Something smells off," Grede said. "Move — get across. A little further down we'll hit the stone road."
 
 Jace nodded and quickened his pace toward the far side of the bridge. Off to the side came a gurgling from the water.
 
@@ -70,7 +70,7 @@ A moment later, Grede burst up beside him, struggling and flopping his way onto 
 
 He opened the pack on his back and took a look, laying out dried mushrooms and other rations. "The ones that were wrapped tight are fine, but these biscuits soaked through."
 
-"Then forget them. Who knows what kind of poison's in this swamp water." Jace said, opening his own pack. His clothes were soaked through, but the elven pack was impressively waterproof — the papers inside were only slightly damp, and the scroll Vereesa had given him, inscribed with magical runes, was completely unaffected.
+"Then forget them. Who knows what kind of poison's in this swamp water," Jace said, opening his own pack. His clothes were soaked through, but the elven pack was impressively waterproof — the papers inside were only slightly damp, and the scroll Vereesa had given him, inscribed with magical runes, was completely unaffected.
 
 The bottles and vials in Ursula's potion pouch were totally undamaged. Reliable gear.
 
@@ -84,6 +84,6 @@ Grede asked, "You still planning to find that organ? The one you mentioned befor
 
 "What's there to find now." Jace stared at the chaos in the pool and scratched his head. "You expect me to dive in and fish around? I can't tell this mess apart from… anything…"
 
-"Might take an anatomy expert to make sense of this thing's body structure." Grede said.
+"Might take an anatomy expert to make sense of this thing's body structure," Grede said.
 
-"Or an herbalism expert." Jace added, wringing out his shirt.
+"Or an herbalism expert," Jace added, wringing out his shirt.

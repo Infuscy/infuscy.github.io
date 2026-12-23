@@ -26,7 +26,7 @@ The horned head's anger vanished as it looked at Erlan, replacing fury with mock
 
 "Easy, everyone." Mathias Shaw gripped his sword hilt, assessing the warlock on the throne and the ogre guards pressing in behind them. He said in Orcish, "We're just here to make money, not to die. Let's not jump to conclusions."
 
-"For a little king's spy or a Lakeshire ranger, Zak'ur's fortress would indeed be a hidden place." Jace said calmly. "But for us... well, if we didn't have the ability to find you, we'd have nothing to trade with you, wise Orguril."
+"For a little king's spy or a Lakeshire ranger, Zak'ur's fortress would indeed be a hidden place," Jace said calmly. "But for us... well, if we didn't have the ability to find you, we'd have nothing to trade with you, wise Orguril."
 
 "Oh?" One of Orguril's heads bulged its yellow eye nearly out of its socket. "The mighty Zak'ur would be very interested to know how you found our fortress..."
 
@@ -76,13 +76,13 @@ Orguril's two heads burst out laughing simultaneously. The ogre brutes behind th
 
 The horned head sneered in Common, dripping with mockery. "Who do you think you are... Even back in the Highmaul Coliseum, I never trusted those so-called soothsayers. And you finding this place with your magic — that's just luck. Don't think I'm desperate for your Alterac magic. If Perenolde's court mages were really that powerful, they should have foreseen what surrendering to Orgrim Doomhammer would cost. I just wanted to see a parlor trick... You think that's enough to trade for Cho'gall's powerful spells?"
 
-"And Gul'dan's spells." Jace said. "The Alliance Expedition brought back many of Gul'dan's spells from Auchindoun and Karabor. We have some of them. Interested?"
+"And Gul'dan's spells," Jace said. "The Alliance Expedition brought back many of Gul'dan's spells from Auchindoun and Karabor. We have some of them. Interested?"
 
 At the mention of Gul'dan, both heads of the ogre warlock stopped laughing. The other ogres seemed to have their throats suddenly gripped. The stinking cave fell instantly silent, leaving only the crackling of the fire.
 
 "How did you get them from the Expedition?" Orguril asked.
 
-"Learn to respect other people's secrets, ogre." Surena warned softly. "You and your warlord have been hiding in these mountains for over a decade. You should understand some basic rules of survival. At least, that's our rule of survival — and the principle this group lives by when dealing with each other."
+"Learn to respect other people's secrets, ogre," Surena warned softly. "You and your warlord have been hiding in these mountains for over a decade. You should understand some basic rules of survival. At least, that's our rule of survival — and the principle this group lives by when dealing with each other."
 
 Realizing the warlocks before him possessed Gul'dan's magic, even this ogre warlock who prided himself on having lived in Highmaul calmed down considerably. He stopped pressing.
 

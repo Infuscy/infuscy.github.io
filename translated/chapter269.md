@@ -160,7 +160,7 @@ Even in death, the creature was terrifying enough. Standing before it, Jace felt
 
 Then again, ogres weren't native to Azeroth to begin with — it was no wonder they felt so alien.
 
-If there really was only one warlock here, then it meant he'd just cast a shadow magic without speaking an incantation.
+If there really was only one warlock here, then it meant he'd just cast shadow magic without speaking an incantation.
 
 It reminded him of that wild night, when he'd apparently set fire to and blown up that boar's corpse without uttering a word of the spell.
 

@@ -46,15 +46,15 @@ Returning to Sola and Needleflame's area, Grede was muttering in the corner of t
 
 "Memorizing this cult's dialogue." Grede glanced at the pamphlet in his hand. "As a Twilight's Hammer cultist, you have to use all kinds of honorifics in the ceremony oaths. It's so annoying. And you also have to remember to add 'Praise the Old Gods, praise the Twilight's Hammer, praise the servants of the Old Gods' at the end... what's the difference between the last two?"
 
-"The Old Gods' servants aren't just the Twilight's Hammer." Jace said.
+"The Old Gods' servants aren't just the Twilight's Hammer," Jace said.
 
-"Yes. And the black dragons too." Grede muttered. "Damn it."
+"Yes. And the black dragons too," Grede muttered. "Damn it."
 
 "Why?" Needleflame went to the door, looked outside to make sure no Twilight's Hammer guards were in the corridor, and turned back. "I don't really get it, Jace Sesso. You all say the black dragons born into this world... are all influenced by the Old Gods' power. My father, his siblings, and the highest Dragonfather too. So if the Firelord also serves the Old Gods, why are they fighting each other here? Shouldn't they be cooperating under the same leader?"
 
 "Maybe there's more than one Old God in the world... or rather, under the world." Grede flicked the cover of his book. "Look at all these words — 'boundless abyss,' 'bottom of the temple' — it's like these guys don't like sunlight."
 
-"But all the Old Gods mentioned in these books are singular." Needleflame said. "If my Common is correct..."
+"But all the Old Gods mentioned in these books are singular," Needleflame said. "If my Common is correct..."
 
 "Well, that just proves it, doesn't it?" Grede said. "This Twilight's Hammer lot worships one Old God, and the black dragons worship another."
 
@@ -68,9 +68,9 @@ Hearing Sola's description of the black dragons, Needleflame was clearly holding
 
 Grede glanced at Jace beside him and muttered quietly, "When I was a kid, hearing the sages recite the names of sky and storm, I never thought I'd actually meet one of those names one day. That night, when my father first told me the story of the fire demons of Blackrock Mountain, I never thought I'd face them for real, either."
 
-"You've said that many times already, Grede." Jace said impatiently.
+"You've said that many times already, Grede," Jace said impatiently.
 
-"There's only a few days left before I have to duel him." The dwarf said. "Is that the same thing?"
+"There's only a few days left before I have to duel him," the dwarf said. "Is that the same thing?"
 
 "Duel?" Jace shook his head. "Better not call it a duel. We'll need to destroy the fire runes as quickly as possible and cut him off before the other lava wyrms, fire elementals, and lava find a way to summon the Firelord in."
 
@@ -80,8 +80,8 @@ Hearing the word "cut off," Grede couldn't help but laugh.
 
 "Do you know what Ragnaros's manifestation means?" Jace asked.
 
-"It means the entire Shadowforge City could be shaken. It means Dagran Thaurissan would immediately betray the other two clans, betray us, and pledge allegiance to that living god." Grede answered.
+"It means the entire Shadowforge City could be shaken. It means Dagran Thaurissan would immediately betray the other two clans, betray us, and pledge allegiance to that living god," Grede answered.
 
-"Yes." Jace said. "So we'd better hope you're the worst student those sages ever had — that you didn't inherit any premonition at all."
+"Yes," Jace said. "So we'd better hope you're the worst student those sages ever had — that you didn't inherit any premonition at all."
 
-"I hope so." Grede said.
+"I hope so," Grede said.

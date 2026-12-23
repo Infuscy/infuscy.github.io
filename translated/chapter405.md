@@ -38,7 +38,7 @@ Jace took a bite of the biscuit and said: "After all, this concerns the Expediti
 
 "Of course," the elf said. "Alleria Windrunner is her older sister — how could she ignore the crisis here? Though I'm not too familiar with the current troll situation in Quel'Thalas, I imagine after the Orc Wars, Zul'jin and his tribe were badly hit and won't be making any moves anytime soon."
 
-I wonder if Vereesa Windrunner is coming too.
+He wondered if Vereesa Windrunner was coming too.
 
 Jace thought about it and gripped the sword at his hip. Ever since receiving this sword, he'd been wanting to find a chance to thank Vereesa in person — after all, if not for this sword, he'd probably have died in the vaults of Uldaman already.
 

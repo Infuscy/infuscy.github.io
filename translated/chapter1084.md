@@ -46,7 +46,7 @@ Jace explained, "At the very least, be careful of those priests' lightning magic
 
 "You really want an evil warlock praying for you in a church?" Jace asked.
 
-"If it's you, why not?" Grede pointed at the sky. "Unless what a wise man like Alonsus Faol firmly believes in is an idiot, then it definitely knows good from bad."
+"If it's you, why not?" Grede pointed at the sky. "Unless what a wise man like Alonsus Faol firmly believes in is an idiot, it definitely knows good from bad."
 
 Saying this, the dwarf walked over and hugged Jace, patting him lightly on the waist a couple of times. Sola looked at Jace, took a deep breath, and nodded. Jace nodded too.
 
@@ -84,7 +84,7 @@ And Sola went without saying. Although she looked delicate and frail, once she w
 
 Unless it was a horrifying troll like Atal'alarion, one of the most powerful the entire continent would ever see, there really weren't many enemies who could go toe-to-toe with a nearly adult young green dragon in a straight fistfight.
 
-The red dragon blood in his own body, while it gave him greater resilience and resistance to blows than ordinary people, when faced against a massive abomination like Hakkar's avatar, the protection of the red dragon blood was, at best, better than nothing.
+The red dragon blood in his own body, while it gave him greater resilience and resistance to blows than ordinary people, but against a massive abomination like Hakkar's avatar, that protection was, at best, better than nothing.
 
 Add to that the fact that he was always looking for openings to cast spells, and the shadow incantations he unleashed were extremely attention-grabbing — so naturally he frequently became the primary target for most opponents.
 

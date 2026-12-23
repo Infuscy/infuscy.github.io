@@ -10,9 +10,9 @@ Garrosh looked up. "Ah, you can't understand the plains dialect. What clan are y
 
 "That figures," Garrosh said. "But the way you talk, you sound like a Blackrock. Not just your speech — the way you walk, too."
 
-"I've spent the last few years under Warchief Blackhand, actually had little contact with Gul'dan." Jace sat on a stone bench across from him, adjusted his cloak, leaned back against the wall, and caught his breath. "After that I stayed with them, serving his two sons in a place called the Burning Steppes. That's where I got fluent in Horde Orcish."
+"I've spent the last few years under Warchief Blackhand, and actually had little contact with Gul'dan." Jace sat on a stone bench across from him, adjusted his cloak, leaned back against the wall, and caught his breath. "After that I stayed with them, serving his two sons in a place called the Burning Steppes. That's where I got fluent in Horde Orcish."
 
-"But the Blackhand brothers killed many Shadow Council members. After Gul'dan's betrayal they stopped trusting warlocks." Garrosh said. "They were willing to let you off?"
+"But the Blackhand brothers killed many Shadow Council members. After Gul'dan's betrayal they stopped trusting warlocks," Garrosh said. "They were willing to let you off?"
 
 Jace glanced sideways. "You know a great deal about the other side of the Dark Portal, Garrosh Hellscream."
 
@@ -44,7 +44,7 @@ Garrosh said coldly, "You've no right to call her that."
 
 "As far as I know, she's not your grandmother either," Jace said.
 
-"No, she's not. But she and Chieftain Garad saved my life — saved everyone in this village." Garrosh said. "When I was sick, Greatmother Geyah cared for me with tireless devotion, just as she does for every ill person in the village. To us, her kindness is no less than a birth mother's. And you — you're just someone who drank demon blood for a lie and dragged the entire race into hell…"
+"No, she's not. But she and Chieftain Garad saved my life — saved everyone in this village," Garrosh said. "When I was sick, Greatmother Geyah cared for me with tireless devotion, just as she does for every ill person in the village. To us, her kindness is no less than a birth mother's. And you — you're just someone who drank demon blood for a lie and dragged the entire race into hell…"
 
 "Like your father?" Jace asked.
 

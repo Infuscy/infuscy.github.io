@@ -46,13 +46,13 @@ Vereesa took out the Windrunner family crest. "Vereesa Windrunner of Quel'Thalas
 
 "I can take you there, Master Sesso," the purple-clad guard said. "That area isn't easy to find."
 
-"I appreciate it, sir." Jace said.
+"I appreciate it, sir," Jace said.
 
 "Happy to be of service," the guard said.
 
 Following the purple-clad guard into the Great Library, stepping on the purple carpet, Jace felt as though he had entered a fortress built out of books used as bricks.
 
-Even Vereesa looked up in astonishment at those impossibly tall bookshelves, which mages telekinetically retrieved or returned books with arcane spells. The entire hall was therefore filled with a metallic scent emanating from the arcane energy, overpowering even the fragrance of the books.
+Even Vereesa looked up in astonishment at those impossibly tall bookshelves, from which mages telekinetically retrieved books, or to which they returned them, with arcane spells. The entire hall was therefore filled with a metallic scent emanating from the arcane energy, overpowering even the fragrance of the books.
 
 "The mages of Dalaran clearly exempt themselves from the tenet of curbing magical abuse," Vereesa said softly.
 

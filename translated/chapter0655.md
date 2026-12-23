@@ -84,7 +84,7 @@ Jace blinked, staring at the hair. "What the hell are you… where'd you get tha
 
 "Damn it…"
 
-The three of them had slept in cramped spaces huddled together for warmth more times than he could count. The great swamp nearly froze them to death before it could freeze Deathwing. Jace hadn't washed his clothes this whole journey — it must have gotten stuck on there who-knows-when.
+The three of them had slept in cramped spaces huddled together for warmth more times than he could count. The great swamp had nearly frozen them to death. Jace hadn't washed his clothes this whole journey — it must have gotten stuck on there who-knows-when.
 
 Jace snatched the two strands of hair back, but an idea struck him in the same moment.
 
@@ -94,7 +94,7 @@ Jace snatched the two strands of hair back, but an idea struck him in the same m
 
 "That's right." Jace pinched the hair. "I — a member of the Shadow Council, a student of Gul'dan, wielder of Gorefiend's staff, a Blackrock Spire warlock skilled at tracking magic — will find every trace of the elves that all the Dragonmaw orcs couldn't. That'll be enough to prove that Quel'Thalas's most elite Farstriders are ready to dismantle Grim Batol's defenses, and that the Alliance's assault on Grim Batol is about to begin in full force… Of course, there's no need to make Nekros actually believe it. I just need this bastard to be a little less confident. Concentrate and watch his state, Morophil. Look for your opening and seize it, just like you said. Don't forget our ultimate goal: making him decide to take me to see the Dragonqueen personally."
 
-"If we take care of the orcs, have Sazeno shout my name — one strong, one weak. Remember, strong first, then weak… twice. I hope his mana's enough. If it's not, have him drink a potion! Tell them sooner rather than later, and come back as early as you can. Don't let them notice the demon at my side has suddenly vanished."
+"Once you've taken care of the orcs, have Sazeno shout my name — one strong, one weak. Remember, strong first, then weak… twice. I hope his mana's enough. If it's not, have him drink a potion! Tell them sooner rather than later, and come back as early as you can. Don't let them notice the demon at my side has suddenly vanished."
 
 "And tell them where the Dragonqueen is. If they need to get in, they might have to use the Invisibility Potions."
 

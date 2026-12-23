@@ -6,13 +6,13 @@ The moment he put it into any container, the container's surface would quickly t
 
 Incendius was willing to temporarily drop the matter of the cage because he still believed, for now, that their communication with it served the Old Gods and considered Molten Core's safety.
 
-The moment Jace showed any intention of taking the Cranial Prison out of the embassy's altar, that fire elemental would absolutely not keep trusting this bunch of people.
+The moment Jace showed any intention of taking the Bindings out of the embassy's altar, that fire elemental would absolutely not keep trusting this bunch of people.
 
 So there was no choice. Jace had to record the Neptulon incantation the Windseeker taught him right there in the embassy, then return to the Grim Guzzler with his companions to figure out the next move.
 
-Though Jace and the others didn't dare leave something as important as the Aqual Quintessence with the Twilight's Hammer members, leaving the Cranial Prison in their care was fine for now.
+Though Jace and the others didn't dare leave something as important as the Aqual Quintessence with the Twilight's Hammer members, leaving the Bindings in their care was fine for now.
 
-After all, whether it was the flame guards outside, the dwarves of Shadowforge City, or the Twilight's Hammer — they were all still loyal to the fire elementals. The Cranial Prison was safest in the embassy for the time being.
+After all, whether it was the flame guards outside, the dwarves of Shadowforge City, or the Twilight's Hammer — they were all still loyal to the fire elementals. The Bindings were safest in the embassy for the time being.
 
 By the time they got back to their quarters at the Grim Guzzler, Gerstahn had already been re-charmed by Morophil and returned to the Dark Iron prison cells.
 
@@ -34,7 +34,7 @@ When he tried reciting it, he could sense some connection between the incantatio
 
 "As far as Thunderaan is concerned, dragons are also counted among 'mortals,'" Sola shook her head.
 
-"Now you know how I feel, Sola." Vereesa said with an involuntary smile. Sola coughed awkwardly.
+"Now you know how I feel, Sola," Vereesa said with an involuntary smile. Sola coughed awkwardly.
 
 Jace understood. Vereesa had always been annoyed by how casually Sola lumped high elves in with other short-lived races as "mortals." Now the Prince of Air had finally put her in her place.
 
@@ -66,17 +66,17 @@ Jace glanced up furtively at everyone, then asked Grede, "You've never heard any
 
 "We still don't know how to use this incantation. Isn't it too early to discuss rewards?" Vereesa said. "If we end up relying on the Prince of Air to cast the spell himself, do we really need to trick out the half held by the Molten Lord?"
 
-"I don't think that's likely." Jace shook his head. "Gerstahn said that Molten Lord is much harder to persuade than Geddon. Plus, by now he definitely knows that the half of the Cranial Prison Geddon held is in the Twilight's Hammer's hands. If this half falls into their hands too, that means the Twilight's Hammer has the foundation to extract its power."
+"I don't think that's likely." Jace shook his head. "Gerstahn said that Molten Lord is much harder to persuade than Geddon. Plus, by now he definitely knows that the half of the Bindings Geddon held is in the Twilight's Hammer's hands. If this half falls into their hands too, that means the Twilight's Hammer has the foundation to extract its power."
 
-"Neither Geddon, Garr, Incendius, nor Shazzrah — that fire lizard lord who's been draining the Prince of Air's power — would ever allow that. The only reason we can hold this half of the Cranial Prison without stirring up discontent inside Molten Core is that just one half can't cause much trouble."
+"Neither Geddon, Garr, Incendius, nor Shazzrah — that fire lizard lord who's been draining the Prince of Air's power — would ever allow that. The only reason we can hold this half of the Bindings without stirring up discontent inside Molten Core is that just one half can't cause much trouble."
 
 "Then we'll have to do it the hard way," Grede said.
 
-"That's what I'm thinking too," Jace said. "Either way, when we strike down Majordomo Executus during the rune ritual, we're fully tipping our hand against all the fire elementals. Vereesa has already seen where Garr is positioned. When the time comes, we can go straight for the fire rune he's guarding, defeat him in force, seize the Cranial Prison, and let the Prince of Air regain the power to drive the Aqual Quintessence as quickly as possible. Now that we've confirmed from the Prince of Air how to use the Aqual Quintessence and that it's enough to shake Molten Core to its foundations, it'll be a race against time with Ragnaros."
+"That's what I'm thinking too," Jace said. "Either way, when we strike down Majordomo Executus during the rune ritual, we're fully tipping our hand against all the fire elementals. Vereesa has already seen where Garr is positioned. When the time comes, we can go straight for the fire rune he's guarding, defeat him in force, seize the Bindings, and let the Prince of Air regain the power to drive the Aqual Quintessence as quickly as possible. Now that we've confirmed from the Prince of Air how to use the Aqual Quintessence and that it's enough to shake Molten Core to its foundations, it'll be a race against time with Ragnaros."
 
 "And... what about Geddon?" Sola asked.
 
-"You didn't think I was actually going to return that Cranial Prison half to Incendius, did you?" Jace asked with a smile.
+"You didn't think I was actually going to return that half of the Bindings to Incendius, did you?" Jace asked with a smile.
 
 "There are still three weeks, Jace Sesso. You think that fire elemental will let you drag this out that long?" the little black dragon said. "In that embassy, he looked like he was about to punch you in the face!"
 

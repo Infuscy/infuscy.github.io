@@ -42,9 +42,9 @@ Of course, Jace hadn't just kept things from Amy. In the beginning, aside from h
 
 "You know his name?" Emeriss asked.
 
-"In Winterspring, the satyrs who tried to use Highborne artifacts to infiltrate the Dream mentioned that name. It sounded like he was a 'Satyr King.'" Jace explained.
+"In Winterspring, the satyrs who tried to use Highborne artifacts to infiltrate the Dream mentioned that name. It sounded like he was a 'Satyr King,'" Jace explained.
 
-"Satyr King... a fitting title." Emeriss said quietly. "Or rather, he has died again. We don't know how he survived the destruction of the War of the Ancients. Archdruid Malfurion Stormrage and the Kaldorei seemed to destroy his physical form, but couldn't extinguish his soul."
+"Satyr King... a fitting title," Emeriss said quietly. "Or rather, he has died again. We don't know how he survived the destruction of the War of the Ancients. Archdruid Malfurion Stormrage and the Kaldorei seemed to destroy his physical form, but couldn't extinguish his soul."
 
 "This demon hid his soul between the Dream and reality, trying to secretly corrupt the Dream's most hidden corners. Unlike other Burning Legion leaders, his plan was to silently undermine Azeroth's foundations. He nearly succeeded. The nightmare was blurring the lines between reality and dream, drowning all the druids and us in confusion, unable to distinguish between the two... Fortunately, Queen Alexstrasza's fury burned him and all his work to ash before that could happen. Time in the Emerald Dream is difficult to measure against the mortal plane. But to me, that great victory feels like it happened only yesterday. Even now, I can hardly contain my joy."
 
@@ -52,7 +52,7 @@ This green dragon said all this so calmly that Jace couldn't detect any "barely 
 
 "But since this demon Xavius died once before, how can you be sure he's really dead this time?" Jace asked.
 
-"Queen Alexstrasza confirmed his death. But I'm not capable of answering your question, Jace Sesso." Emeriss said.
+"Queen Alexstrasza confirmed his death. But I'm not capable of answering your question, Jace Sesso," Emeriss said.
 
 "Besides," Jace said, "it's very difficult for demons to be destroyed outside the Twisting Nether. Even if he's been purged from the Emerald Dream, he'll come back eventually."
 
@@ -72,11 +72,11 @@ The green dragon listened seriously to Jace's words, then lowered her head in th
 
 "Thank you very much for your kindness, Jace Sesso." Emeriss looked at the snacks on the table. "But before meeting Lady Vereesa Windrunner, I would like to visit Somaelir in person. I apologize for interrupting your meal."
 
-"Then... alright. We won't see you out, Lady." Jace said respectfully.
+"Then... alright. We won't see you out, Lady," Jace said respectfully.
 
 The green dragon bowed politely, then rose and left the Blue Recluse. Amy blinked, took a deep breath, and looked around. "She was dressed like a forest fairy from a fairy tale book. I'm surprised none of the mages here paid any attention."
 
-"As far as I know, Emeriss is one of the most powerful green dragons." Jace said. "Maybe besides you and me, nobody in this tavern even remembers she was here... And at least she didn't walk into Stormwind looking like a Kaldorei, which is what they like most. That's already careful disguise."
+"As far as I know, Emeriss is one of the most powerful green dragons," Jace said. "Maybe besides you and me, nobody in this tavern even remembers she was here... And at least she didn't walk into Stormwind looking like a Kaldorei, which is what they like most. That's already careful disguise."
 
 "You mean some kind of dream magic." Amy glanced warily at the door. "Now that you mention it, my eyelids do feel heavy... Thinking back on her face now, it's as hard as trying to remember something from a dream."
 

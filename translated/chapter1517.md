@@ -70,7 +70,7 @@ The sky grew darker. Jace instinctively picked up Ulthalesh, which was lying nea
 
 Suddenly, the lake water in front of them erupted. Bubbles the size of a house surged up from below, then burst, spraying water everywhere. The wind whipped the spray wildly, and when it hit their faces, it stung -- more like ice crystals than water.
 
-Jace noticed that late September in the Batol Mountains should have been cool but with lingering summer warmth. Yet now the air was bitingly cold.
+Jace knew that late September in the Batol Mountains should have been cool but with lingering summer warmth. Yet now the air was bitingly cold.
 
 "Who summons Hydraxis? I feel this ancient magic is familiar."
 
@@ -96,7 +96,7 @@ When they looked back, the tornado had dissipated. The lake had calmed considera
 
 "What's that?" Amy pointed into the distance.
 
-Where the mage pointed, a crystal bottle glowing with a deep blue light lay on the pebbles of the shore. She wouldn't have noticed it if she hadn't pointed.
+Where the mage pointed, a crystal bottle glowing with a deep blue light lay on the pebbles of the shore. He wouldn't have noticed it if she hadn't pointed.
 
 Jace walked over and picked up the bottle. Was this the Aqual Quintessence? The key item for extinguishing the runes in the game.
 

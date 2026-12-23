@@ -18,7 +18,7 @@ But this house cost eighty-two gold, and with renovation expenses on top, who kn
 
 The figure made Jace dizzy. The man was still talking — recounting the history of the house, how this area had miraculously escaped the orcs' rampage when they stormed Stormwind — while climbing the tall stone steps, but Jace couldn't focus on any of it.
 
-He pointed to the right. "The stables are over there, quite lovely. I'll show you in a bit. For now, let's go inside first."
+Mr. Blaze pointed to the right. "The stables are over there, quite lovely. I'll show you in a bit. For now, let's go inside first."
 
 "Hey, you look a little dizzy," Grede asked from the side. "You think he's telling the truth? About this house being spared by the Holy Light during the orc sack — are the Lescovars really that pious?"
 

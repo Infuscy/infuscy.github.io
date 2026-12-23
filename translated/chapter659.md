@@ -82,13 +82,15 @@ When everything finally settled, Nekros stood with his eyes wide, gasping for br
 
 "I'm frightened too. I need a potion to steady myself," Jace said.
 
-Though suspicion lingered on Nekros's face, he didn't appear to be well-versed in Azeroth's alchemical ingredients. He could only watch the magic swirling within the elixir and found it hard to accept Jace's explanation at once.
+Though suspicion lingered on Nekros's face, he didn't appear to be well-versed in Azeroth's alchemical ingredients. He could only watch the magic swirling within the elixir finding it hard to accept Jace's explanation at once.
 
 But Jace had sounded so convincing…
 
 Then he watched, dumbfounded, as Jace produced another flask and took a sip of the pale green liquid inside. "And what's that?"
 
-"Restorative Potion," Jace said, stoppering the flask. "And you're drinking this because…?"
+"Restorative Potion," Jace said, stoppering the flask.
+
+"And you're drinking this because…?"
 
 "Because I am."
 

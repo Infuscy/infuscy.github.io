@@ -26,7 +26,7 @@ Vereesa and Jace were both silent for a while. Needleflame looked at them and di
 
 "But nobody knows what your staff really is either," Sola said. "Why would they connect the demon's chaos here to you?"
 
-"Kil'jaeden knows, green lady." Morophil said. "The Nathrezim he sent to this world know too. Even Nefarian knew."
+"Kil'jaeden knows, green lady," Morophil said. "The Nathrezim he sent to this world know too. Even Nefarian knew."
 
 "Yes. Nefarian said before he died that he'd be waiting for me in Ulthalesh. He knew I'd use the staff to devour his soul. He knew what the outcome of losing to me would be. There's no way the orcs told him that," Jace said.
 
@@ -46,7 +46,7 @@ Vereesa and Jace were both silent for a while. Needleflame looked at them and di
 
 "So did the demon king miscalculate?" Vereesa looked at the soul shard in Jace's hand. "The necrotic plague is contained within Blackrock Spire. Instead, he lost an Ata'mal Crystal that was already in the Burning Legion's hands, and one Nathrezim died at Jace's hands."
 
-"But he did show the entire Alliance elite Ulthalesh's power." Jace said quietly. "I had to use it to raise the Soul Well, to seize the souls Nefarian was using to resurrect the entire tower's corpses... Many of Quel'Thalas and Dalaran's magisters and archmages know that Dar'Khan Drathir tried to kill me at Raven Hill before because he thought I had leads on Ulthalesh. I'm actually, step by step, proving Dar'Khan's suspicions right."
+"But he did show the entire Alliance elite Ulthalesh's power," Jace said quietly. "I had to use it to raise the Soul Well, to seize the souls Nefarian was using to resurrect the entire tower's corpses... Many of Quel'Thalas and Dalaran's magisters and archmages know that Dar'Khan Drathir tried to kill me at Raven Hill before because he thought I had leads on Ulthalesh. I'm actually, step by step, proving Dar'Khan's suspicions right."
 
 He looked up. "The souls protected by the Spirit's Song — by Marshal Anduin Lothar's lingering will — even Khadgar couldn't touch. Even Ulthalesh's soul drain couldn't overpower them. Only by raising the Soul Well — such a powerful spell — could it tear through that will. And in doing so, it showed the whole Alliance what I really am... Maybe that was part of the plan from the start."
 

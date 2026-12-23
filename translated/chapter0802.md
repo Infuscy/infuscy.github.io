@@ -46,7 +46,7 @@ Vereesa lowered her head and fell silent for a moment. "I don't know, Jace. Even
 
 "Of course I remember," Jace said.
 
-"She caught me, and we tumbled down that high slope together." Vereesa said in a low voice. "She was badly wounded, bled a lot — I mean, demon blood. But at the time, frenzied earth elementals and fire elementals were everywhere. I wanted to pull her up and leave together, but she shook me off, saying she didn't need my pity. But when those elementals charged over, she rushed to protect me without hesitation."
+"She caught me, and we tumbled down that high slope together," Vereesa said in a low voice. "She was badly wounded, bled a lot — I mean, demon blood. But at the time, frenzied earth elementals and fire elementals were everywhere. I wanted to pull her up and leave together, but she shook me off, saying she didn't need my pity. But when those elementals charged over, she rushed to protect me without hesitation."
 
 Jace was about to say something, but Vereesa stopped him. "I know it's your orders, I know… you've said many times that you ordered her to protect me, but…"
 

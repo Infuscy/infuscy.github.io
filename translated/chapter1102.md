@@ -44,7 +44,7 @@ She didn't try to block the thrust. Instead, she suddenly clenched her fist. Jac
 
 The force of it reached all the way to where Jace stood, shoving him back a step. A harsh tinnitus followed, and every other sound in the space seemed to be smothered.
 
-Arcane Torrent... but far more powerful than the one Maela had hit him with. The demon's body was wreathed in flame, and that single burst of magic had sent it scattering and snuffed out.
+Arcane Torrent... but far more powerful than the one Maela had hit him with. The demon's body was wreathed in flame, and that single burst of magic had scattered the flames and snuffed them out.
 
 As sound quickly began to echo again, the succubus's cry just now seemed to drift in from a distance.
 

@@ -102,13 +102,13 @@ At this moment, the several ogre soldiers following behind him also walked out. 
 
 Hearing his own retainer say this, the powerfully built ogre seemed to hesitate for a moment. Jace asked, "Are you the Cursed One Mashvol?"
 
-"No." The ogre said. "We are loyal to the Cursed One Mashvol. If you can summon back the High King, King Mashvol will definitely be willing to see you. Before the magician Nagiva died, the King was helping him try to bring back the High King. He built altars and magic circles according to the orc methods, because as long as the High King returns, he can destroy those traitors."
+"No," the ogre said. "We are loyal to the Cursed One Mashvol. If you can summon back the High King, King Mashvol will definitely be willing to see you. Before the magician Nagiva died, the King was helping him try to bring back the High King. He built altars and magic circles according to the orc methods, because as long as the High King returns, he can destroy those traitors."
 
 "The Headwind clan?" Jace asked.
 
 "Yes." The ogre raised the club in his hand high. "They betrayed us who wanted to bring back the High King. They believed the magician Nagiva was performing rituals to use the Black Tower's power to contact the Burning Legion — how foolish! But many ogres believed their claims. They call themselves the Headwind clan, hiding in the forest to the southeast…"
 
-"Looks like we don't need to find a suitable place to perform the summoning after all, Master." Morophil said softly. "These ogres aren't complete idiots either."
+"Looks like we don't need to find a suitable place to perform the summoning after all, Master," Morophil said softly. "These ogres aren't complete idiots either."
 
 "But do you think their magic is reliable, Morophil?" Vereesa asked.
 

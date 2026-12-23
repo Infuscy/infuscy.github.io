@@ -2,11 +2,11 @@
 
 "Jace, can you feel it?" Khadgar stared into the dark passage where the orcs had retreated. "The master of this tower is channeling magic. All that dark power behind the seal came from this source."
 
-"I can feel it. So can the paladins and priests." Jace said. "This dark power is slowing us down."
+"I can feel it. So can the paladins and priests," Jace said. "This dark power is slowing us down."
 
 "I think that's exactly his intention," Khadgar said. "So you need to stay near the front, helping the Alliance soldiers fighting the orcs by redirecting the shadow energy. The Kirin Tor mages and I can't twist the curse enveloping this tower as easily as you can."
 
-"I can try to weaken the shadow in a certain area, but I can't reverse the energy of half the tower." Jace said. "As we climb higher and our supply line stretches longer, I'll either have to focus on the front-line fighters and neglect the wounded, priests, and supply carriers behind, or the opposite."
+"I can try to weaken the shadow in a certain area, but I can't reverse the energy of half the tower," Jace said. "As we climb higher and our supply line stretches longer, I'll either have to focus on the front-line fighters and neglect the wounded, priests, and supply carriers behind, or the opposite."
 
 "Focus on the front." Khadgar pointed at the paladins ahead. "Don't put too much pressure on yourself, Jace. The Kirin Tor and the Wizard's Sanctum have sent plenty of black dragon researchers. They may not manipulate shadow as freely as you, but they can alleviate the problem. For instance, your teacher Master Malin — in these cramped passages, even his best Fireball is hard to cast. But on the front line, the soldiers will struggle far more without your help."
 

@@ -24,7 +24,7 @@ Except now that imp had gone god-knows-where. Maybe he'd been so terrified by th
 
 "Did you just call for me, master?"
 
-Sazeno suddenly appeared right under his ribs. Jace jumped out of his skin, snatched him up in one motion, bolted up the stairs, and back to his room's doorway.
+Sazeno suddenly popped up right at his side. Jace jumped out of his skin, snatched him up in one motion, and hurried to his room's doorway.
 
 "Why'd you pop out all of a sudden? Why didn't you come out earlier?"
 
@@ -56,7 +56,7 @@ Grede was unquestionably the real dragon-slayer. Whereas when he himself had fac
 
 "We're in Dalaran now. This city is home to the most powerful human mages, and those mages hate demons." Jace looked at Sazeno. "So for the sake of your own hide, you need to hide in that bag for the time being."
 
-"Understood!" The imp said, and hopped back in.
+"Understood!" the imp said, and hopped back in.
 
 Jace was about to seal the bag shut when he noticed the letter he'd brought along — the one he'd planned to sell to some Orcish-language noble. Teron Gorefiend's secret command.
 

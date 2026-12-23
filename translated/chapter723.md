@@ -6,11 +6,11 @@ Jace didn't meet much opposition to his proposed modifications to the incantatio
 
 Realizing this, Jace felt a bit of relief that he hadn't told Mor'zul at his house that Dasmora had already been killed by him. Otherwise, wouldn't these warlocks chase him to the ends of the earth?
 
-That evening, resting in a cave within the ruin in preparation for departure the next morning, Mor'zul came over to Jace and handed him a scroll.
+That evening, as Jace rested in a cave within the ruin in preparation for departure the next morning, Mor'zul came over to Jace and handed him a scroll.
 
 "What's this?" Jace asked.
 
-Mor'zul replied, "This is the incantation to activate the power of that altar. Once we reach the altar, you, I, and Master Ely — the one who summoned you to this camp — the three of us will be responsible for summoning the demon. Master Ely is an expert in summoning magic I found. His teacher was a member of the former Order of Tirisfal. You saw the summoning magic he just led, Jace."
+Mor'zul replied, "This is the incantation to activate the power of that altar. Once we reach the altar, you, I, and Master Ely — the one who summoned you to this camp — the three of us will be responsible for summoning the demon. Master Ely is an expert in summoning magic whom I found. His teacher was a member of the former Order of Tirisfal. You saw the summoning magic he just led, Jace."
 
 "I saw it," Jace nodded.
 

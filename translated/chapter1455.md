@@ -8,7 +8,7 @@
 
 "But it failed," Jace said.
 
-"It failed, as everyone knows." Khadgar said. "No matter how beautiful the memories, no matter how strong the will, an ordinary person who's never touched shadow magic can't resist the spiritual invasion of a succubus or a Nathrezim. Medivh was no ordinary person, of course — but he was up against Sargeras himself. His failure was nearly inevitable."
+"It failed, as everyone knows," Khadgar said. "No matter how beautiful the memories, no matter how strong the will, an ordinary person who's never touched shadow magic can't resist the spiritual invasion of a succubus or a Nathrezim. Medivh was no ordinary person, of course — but he was up against Sargeras himself. His failure was nearly inevitable."
 
 "Back in Karazhan, there was a legend that Nielas Aran's ghost wandered the library late at night. Many servants thought his soul had come back to take revenge on his son. But Medivh always avoided the subject. I should have realized it wasn't so simple. I should have understood it was a sign that the tower's master was gradually losing ground in his struggle against Sargeras... I think Sargeras, to completely suppress Medivh's will, peeled away that part of his longing for his father, forming this wandering shade in the tower."
 
@@ -84,7 +84,7 @@ When the shelves stopped and silence returned, the layout of this book section h
 
 "Learn to respect others, you noisy young people. This is the greatest library in the Seven Kingdoms, recording endless knowledge from Kalimdor to the Twisting Nether. You struggled through countless hardships to reach this place only to disturb its peace. How disappointing..." The voice came from deeper in the library again, but this time it carried a note of triumphant smugness.
 
-"Find Nielas Aran. Well then, time to go a bit bigger." Jace repeated Khadgar's last words, calmly drank his Flask of Distilled Wisdom.
+"Find Nielas Aran. Well then, time to go a bit bigger." Jace repeated Khadgar's last words, calmly drinking his Flask of Distilled Wisdom.
 
 Then he channeled himself into shadowform, steadied his breathing, and began chanting the summoning spell again.
 

@@ -14,17 +14,17 @@ A priest led Varian, Jace, and the others to a dark iron room that the Bloodaxe 
 
 "It doesn't look like the problem is under control." Varian glanced at the increasingly urgent calls in the distance.
 
-"It really isn't, Your Majesty." The priest said. "We haven't found the source yet. Highlords Grayson Shadowbreaker and Tirion Fordring have led several paladins in sweeping all the corpse piles in Hordemar City, destroying all the flame skeletons reanimated by the black dragon's magic. And as you can see, we've gathered and quarantined every infected person we've found. All medical personnel in contact with them must carry restorative potions — and they're senior priests who fought in the Hillsbrad campaign. Still, new patients keep appearing."
+"It really isn't, Your Majesty," the priest said. "We haven't found the source yet. Highlords Grayson Shadowbreaker and Tirion Fordring have led several paladins in sweeping all the corpse piles in Hordemar City, destroying all the flame skeletons reanimated by the black dragon's magic. And as you can see, we've gathered and quarantined every infected person we've found. All medical personnel in contact with them must carry restorative potions — and they're senior priests who fought in the Hillsbrad campaign. Still, new patients keep appearing."
 
 "Based on what we encountered in the valley outside Northshire, this is probably demon magic," Jace said.
 
-"Nathrezim." Vaelastrasz said. "A type of demon skilled at creating chaos with corpses. We suspect Nefarian's necromantic scheme at Blackrock Spire was devised with Nathrezim help. They clearly didn't want us to enjoy this hard-won victory. Even in failure, they wanted to leave as much trouble as possible."
+"Nathrezim," Vaelastrasz said. "A type of demon skilled at creating chaos with corpses. We suspect Nefarian's necromantic scheme at Blackrock Spire was devised with Nathrezim help. They clearly didn't want us to enjoy this hard-won victory. Even in failure, they wanted to leave as much trouble as possible."
 
 "You're talking about Nathrezim, Master Vaelan?" A Kirin Tor mage frowned. "Those demons have come to Azeroth again."
 
 "We didn't even really encounter them in Draenor," Kurdran said.
 
-"There were some." Alleria said. "But... only rumors. Those demons almost never reveal themselves."
+"There were some," Alleria said. "But... only rumors. Those demons almost never reveal themselves."
 
 The group discussed the Nathrezim and their foul magic. While thinking through countermeasures with the priests, Jace suddenly felt a dull ache in his chest. It was like all his shadow energy had clenched tight. The sword wound that the death-dragon's soul had barely healed seemed to pull at the same spot.
 
@@ -62,7 +62,7 @@ But Jace could tell — the necrotic curse from the bug's bite wasn't strong. Fo
 
 Varian said, "Could we do an orderly, controlled retreat and find somewhere else for quarantine and treatment?"
 
-"Your Majesty." Jace said. "The danger isn't just infection at the gate. From the camps outside to Morgan's Vigil, to Lakeshire — everywhere has workers, priests, and supply escorts who came from the north and the coast."
+"Your Majesty," Jace said. "The danger isn't just infection at the gate. From the camps outside to Morgan's Vigil, to Lakeshire — everywhere has workers, priests, and supply escorts who came from the north and the coast."
 
 "If we retreat, those thousands of people here will inevitably spread the plague to Stormwind, even the entire Seven Kingdoms. If we stay in Blackrock Spire, we can at least control movement across the Blackrock Mountain bridge. Gryphons are also easier to manage than horses."
 
@@ -76,9 +76,9 @@ Vereesa said, "As far as I know, the Kirin Tor is already following the recipe w
 
 "It's developed by the Frostmaul furbolgs," Vereesa replied. "They—"
 
-She hesitated. Jace knew why — mentioning it risked dragging in the necrotic plague Ulthalesh had created in the remote Frostwhisper Gorge.
+She hesitated. Jace knew why — mentioning it risked dragging in the necrotic plague Ulthalesh had created in the remote Darkwhisper Gorge.
 
-Vereesa organized her words and continued, "That ancient race used the recipe to treat epidemic diseases left behind by demons since the War of the Ancients. The furbolgs living in Frostwhisper Gorge relied on these potions from their allies outside to hold their home against the ravages of necrotic power for decades without being wiped out."
+Vereesa organized her words and continued, "That ancient race used the recipe to treat epidemic diseases left behind by demons since the War of the Ancients. The furbolgs living in Darkwhisper Gorge relied on these potions from their allies outside to hold their home against the ravages of necrotic power for decades without being wiped out."
 
 "That potion is reliable, but it takes several days or even weeks to take effect..." the Kirin Tor mage said. "We planned to use it for the soldiers and priests clearing orc corpse pits outside. Most of the soldiers in the tower are using restorative potions."
 

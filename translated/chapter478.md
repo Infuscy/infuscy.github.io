@@ -34,7 +34,7 @@ Jace sat to the side. The middle-aged man — Dunn — seemed to notice him for 
 
 "Yurk." Jace nodded.
 
-"Mm." Volis said. "Pleased to meet you, Yurk. Are you a warlock too?"
+"Mm," Volis said. "Pleased to meet you, Yurk. Are you a warlock too?"
 
 Hearing this female dwarf casually say "warlock" right out of the gate, Jace glanced around a bit unsettled. But in the noisy tavern, nobody seemed to be paying attention to what their group was talking about.
 
@@ -58,7 +58,7 @@ Jace hadn't expected this broad-shouldered man with iron pauldrons to be a pries
 
 The "Monastery of the Holy Light" he mentioned was, in fact, the grand cathedral that, after the Kingdom of Lordaeron's destruction, had been seized by the Scarlet Crusade — founded jointly by Lordaeron's remnants and the surviving members of the Order of the Silver Hand — and renamed the Scarlet Monastery.
 
-"Dunn Felimon." The bearded man in black shook Jace's hand. "I'm from Gilneas — or I will be, for not much longer. I'm from Pyrewood Village, outside the wall the king built. You might not have heard of the place."
+"Dunn Felimon." The bearded man in black shook Jace's hand. "I'm from Gilneas — at least for not much longer. I'm from Pyrewood Village, outside the wall the king built. You might not have heard of the place."
 
 "Baron Silverlaine's lands," Jace said.
 
@@ -92,7 +92,7 @@ She smiled. "Jace, order whatever you like — dinner's on me this time. Conside
 
 "You'd better not put your faith in us, Hubouri," Erlan said. "What if you trust us shadow-dabbling types too much and your Light stops answering? We need your help! Finding a priest willing to tag along on these little adventures isn't easy, you know."
 
-"So long as the Light has never abandoned me," Hubouri said, picking his hammer up off the floor and setting it on the table. "But even if that day comes, as long as it answers now, that's enough."
+"The Light has never abandoned me yet," Hubouri said, picking his hammer up off the floor and setting it on the table. "But even if that day comes, as long as it answers now, that's enough."
 
 "I think Drudgemoor means healing wounds and curing ailments, my priestly brother," Dunn said, taking a swig of ale.
 

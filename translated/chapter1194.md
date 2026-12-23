@@ -26,7 +26,7 @@ Actually, Jace had been waiting for Amy to say something like "compared to gnoll
 
 Amy's response caught him off guard, and for a moment he didn't know what to say. But at the same time, Jace felt as though he'd finally let go of that last shred of reservation about her Kirin Tor identity.
 
-The last traces of the crimson sunset had vanished from the sky, and before the Blue Child and the White Lady had yet to show their faces through the treetops, Jace and Amy finally caught sight of the mage tower's silhouette up ahead, and the lights beneath it.
+The last traces of the crimson sunset had vanished from the sky, and before the Blue Child and the White Lady had shown their faces through the treetops, Jace and Amy finally caught sight of the mage tower's silhouette up ahead, and the lights beneath it.
 
 Below the tower, the craftsmen's temporary camp had replaced the gnoll camp that had been in disarray before. Right now, two militiamen in simple thick coats and holding spears stood guard outside.
 
@@ -54,7 +54,7 @@ The two shook hands, and he turned his gaze to Amy. "Lady Amy Malin. By the way,
 
 Amy was clearly already brimming with anticipation too, immediately quickening her steps to follow. After all, one of the two most powerful mage towers in Stormwind was right in front of her, and she'd have free access to it in the future. Even for a Kirin Tor mage, that was an enormous draw.
 
-Though there was no difference to the outside, the interior of the Tower of Ilgalar had been transformed beyond recognition.
+Though there was no difference on the outside, the interior of the Tower of Ilgalar had been transformed beyond recognition.
 
 Just as he'd instructed, the rickety wooden staircase in the center of the Tower of Ilgalar had been completely torn out and replaced with brand-new stairs installed along both tower walls, running all the way up to the reinforced library and tower-top section.
 

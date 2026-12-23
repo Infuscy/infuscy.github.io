@@ -76,7 +76,7 @@ But Dazarm finally buckled under the dual torment of the warlock's magic and the
 
 The voidwalker before him flickered its flame-like eyes, then turned to Jace and reached out a thick, shadow-wreathed arm. Jace swung his sword and severed the shadow power cleanly. The magic of Azuresong made the voidwalker's entire shadow shudder.
 
-Very soon, this tower would no longer be yours — and neither would this voidwalker.
+Very soon, this tower will no longer be yours — and neither will this voidwalker.
 
 Thinking this in his heart, Jace spoke the Enslave Demon incantation. Though the voidwalker thrashed wildly and tried to unleash yet more shadow power to engulf the human before it, it felt its mana being rapidly forced back by a stronger force of will. The shadow energy it had shaped quickly lost its structure and dissipated, flowing away in all directions.
 

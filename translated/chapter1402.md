@@ -68,7 +68,7 @@ Malin hesitated, then nodded. But Jace could clearly sense his emotions beginnin
 
 "Wait, Master. I really am Jace Sesso." Jace raised his hands. "I was teleported. Summoned back, I think."
 
-Truth be told, even now Jace could barely believe whether any of what he'd witnessed at the end was real or not.
+Truth be told, even now Jace could barely tell whether any of what he'd witnessed at the end was real or not.
 
 The novice mage's insignia. Ursula Deline...
 
@@ -88,7 +88,7 @@ After acquiring Azuresong, Jace had almost never cast Light again, so the spell 
 
 "Khadgar summoned me?" Jace asked.
 
-"That seems to be the case." Malin explained slowly. "This has been classified as a secret by the Wizard's Sanctum and the Kirin Tor. Of course, considering you're a member of the Court Mages, and most importantly, you're the one who was being summoned, I thought it wouldn't hurt to tell you."
+"That seems to be the case," Malin explained slowly. "This has been classified as a secret by the Wizard's Sanctum and the Kirin Tor. Of course, considering you're a member of the Court Mages, and most importantly, you're the one who was being summoned, I thought it wouldn't hurt to tell you."
 
 "How long ago was this, Master?" Jace asked.
 
@@ -106,7 +106,7 @@ Jace nodded and followed Malin onto the garden's cobblestone path leading to the
 
 "What are they doing there?" Jace asked worriedly. "Isn't that too close to the Telogrus Rift?"
 
-"You should be glad they didn't step straight into the Telogrus Rift. The Kirin Tor mages barely managed to convince them to stay at Stonewatch." Malin said. "In fact, King Varian promised Archmage Khadgar that he'd have someone specifically watch them, to keep them from doing anything rash once they learned about you. But I suppose a former Lordaeron guard captain is still hard to contain — they snuck out of Stormwind anyway. Luckily, the guards at Lakeshire noticed them, so we managed to intercept them near Stonewatch."
+"You should be glad they didn't step straight into the Telogrus Rift. The Kirin Tor mages barely managed to convince them to stay at Stonewatch," Malin said. "In fact, King Varian promised Archmage Khadgar that he'd have someone specifically watch them, to keep them from doing anything rash once they learned about you. But I suppose a former Lordaeron guard captain is still hard to contain — they snuck out of Stormwind anyway. Luckily, the guards at Lakeshire noticed them, so we managed to intercept them near Stonewatch."
 
 Jace listened in silence as Malin narrated, thinking to himself that this was probably Henny's idea. He'd never doubted that if Henny hadn't married Vic and had him, she might have become some zealous assassin of the Scarlet Crusade someday.
 
@@ -132,7 +132,7 @@ The great doors slowly swung open, and voices raised in argument spilled out.
 
 "Archmage Khadgar."
 
-"Master Malin." Khadgar responded respectfully, glancing back at the door that had just opened. He was about to draw another breath to continue his argument when he suddenly noticed the person beside Malin.
+"Master Malin," Khadgar responded respectfully, glancing back at the door that had just opened. He was about to draw another breath to continue his argument when he suddenly noticed the person beside Malin.
 
 "Jace... Sesso?"
 

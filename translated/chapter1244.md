@@ -4,7 +4,7 @@ Somaelir was a green dragon who could fly on the power of the Dream. Other young
 
 When she'd followed the gryphons to Shadowmoon Valley before, she'd clearly slowed down to leisurely tag along.
 
-After setting out from the Wildhammer Stronghold, Somaelir took less than half a day to bring Jace and the others back to the dead-end remnants of the Terokkar Forest stretching this way. By then Grede was still on her back checking over the traveling rations, arrows, and emergency healing and mana potions the Wildhammer Stronghold had packed for them.
+After setting out from the Wildhammer Stronghold, Somaelir took less than half a day to bring Jace and the others back to the withered fringes of the Terokkar Forest that stretched toward them. By then Grede was still on her back checking over the traveling rations, arrows, and emergency healing and mana potions the Wildhammer Stronghold had packed for them.
 
 "They only gave us a few waterskins — that definitely won't be enough to drink." Grede looked up. "I remember a few of the Wildhammer brothers mentioning that the water in some of the Terokkar Forest rivers isn't safe to drink anymore, especially up north. Are they that confident we'll easily find water?"
 

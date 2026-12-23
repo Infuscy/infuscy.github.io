@@ -50,7 +50,7 @@ As he spoke, the Dark Iron dwarf caught sight of a dwarven woman appearing behin
 
 "The only reason you're allowed to set foot in Dun Morogh is because Magni Bronzebeard showed you special lenience!" a Bronzebeard dwarf reminded him.
 
-All at once, Jace hadn't even figured out what had happened. He'd originally thought the Bronzebeard dwarves were angry because Ruige had implied the dwarves of Ironforge were rams or something. Then he realized — it was because a Dark Iron dwarf had mentioned Dun Morogh.
+For a moment, Jace hadn't even figured out what had happened. He'd originally thought the Bronzebeard dwarves were angry because Ruige had implied the dwarves of Ironforge were rams or something. Then he realized — it was because a Dark Iron dwarf had mentioned Dun Morogh.
 
 Then another dwarf said in Dwarvish, "Behave yourself, black chestnut!"
 

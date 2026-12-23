@@ -46,7 +46,7 @@ Jace said, "Last time I traveled to Kalimdor, I encountered some black dragons a
 
 "I'd like to see the King, Master," Jace said. "Where is he?"
 
-"He was just inside, discussing relief efforts with the bishop." Krasus said. "Many of the soldiers weren't just burned — they were struck by the black dragons' shadow magic as well."
+"He was just inside, discussing relief efforts with the bishop," Krasus said. "Many of the soldiers weren't just burned — they were struck by the black dragons' shadow magic as well."
 
 "I see," Jace said.
 
@@ -64,9 +64,9 @@ Looking at the man's build, his solid muscles, and that kind, friendly smile —
 
 "Uh, bad luck," Jace said. "But what are you doing in Stormwind?"
 
-"There's hardly anyone left in Raven Hill," Morgan said. "That demon business in Moonbrook a few months ago… it scared off all the remaining residents for good. Those demons only had to cross a river and walk a short distance to reach the great cemetery. They all left, and there was no one left for me to protect. After that, I brought them back to Grand Hamlet, but things weren't much better there either. People were causing trouble, and I heard some strange strangers had come to town. I couldn't rest easy with them there either. So I figured I might as well move straight to Stormwind."
+"There's hardly anyone left in Raven Hill," Morgan said. "That demon business in Moonbrook a few months ago… it scared off all the remaining residents for good. Those demons only had to cross a river and walk a short distance to reach the great cemetery. They all left, and there was no one left for me to protect. After that, I brought them back to Grand Hamlet, but things weren't much better there either. People were causing trouble, and I heard some suspicious strangers had come to town. I couldn't rest easy with them there either. So I figured I might as well move straight to Stormwind."
 
-Strange strangers — wouldn't happen to be that Dagger Society crowd, would it? Jace looked him over but didn't find any Silver Hand insignia. "Did you join the Silver Hand?"
+Suspicious strangers — wouldn't happen to be that Dagger Society crowd, would it? Jace looked him over but didn't find any Silver Hand insignia. "Did you join the Silver Hand?"
 
 "Not yet." Morgan smiled. "The Church was quite willing to take me on as a priest because of my experience fighting the undead in Raven Hill. At least it's let me and my family settle down in Stormwind. I do want to join the Silver Hand, but I'm still far from proving myself."
 
@@ -100,7 +100,7 @@ Jace knew what he was going to say. The Queen.
 
 "I know. Can I see the King?"
 
-"Of course, of course." The guard said. "The King said that if you woke up, I was to inform him immediately. And, Master, thank you…"
+"Of course, of course," the guard said. "The King said that if you woke up, I was to inform him immediately. And, Master, thank you…"
 
 "…You could have resolved things with us in a much easier way."
 
@@ -124,7 +124,7 @@ Jace sighed softly and said, "Right now, the important thing — have there been
 
 "No." Varian was silent for a moment before he spoke. "But I can accept the worst outcome, Jace."
 
-"You really think I'm counting on her father still being alive, like Katrana Prestor? A person replaced by a dragon like that won't meet a good end. I just hope… I just hope that if it really came to that, she didn't suffer before she was freed. No matter what, I'll make those black dragons remember all of this, sooner or later…"
+"Do you really think I'm still hoping she's alive, the way Katrana Prestor hopes her father is? A person replaced by a dragon like that won't meet a good end. I just hope… I just hope that if it really came to that, she didn't suffer before she was freed. No matter what, I'll make those black dragons remember all of this, sooner or later…"
 
 "Your Majesty…"
 

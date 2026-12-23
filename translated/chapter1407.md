@@ -20,7 +20,7 @@ The rangers and Turalyon couldn't help but laugh. Varian smiled too, but then he
 
 "Yes, Your Majesty," Jace said.
 
-"I heard that scepter was brought into this world by Sargeras himself nearly a thousand years ago. Some senior Kirin Tor mages have confirmed that story for me." Varian said. "The Guardian tried to destroy it, but couldn't, so she sealed it away instead. Eventually, those orc death knights stole it."
+"I heard that scepter was brought into this world by Sargeras himself nearly a thousand years ago. Some senior Kirin Tor mages have confirmed that story for me," Varian said. "The Guardian tried to destroy it, but couldn't, so she sealed it away instead. Eventually, those orc death knights stole it."
 
 "So how did you do it?"
 
@@ -54,9 +54,9 @@ Ursula had saved him again.
 
 The void rift to the portal was in the same spot as the fissure they'd used to enter Auchindoun. That made sense — it was directly beneath the Taralfsin crystal, the location of Stonewatch's ley line nexus. Opening a sustained portal channel here was the most stable option.
 
-"I probably don't need to explain portal safety to you, Archmage Sesso." A Wizard's Sanctum mage nearby said.
+"I probably don't need to explain portal safety to you, Archmage Sesso," a Wizard's Sanctum mage nearby said.
 
-"No, you don't. Thank you." Jace said.
+"No, you don't. Thank you," Jace said.
 
 He looked back at Vereesa and Grede. Grede scratched his head. "I'm not going in either."
 
@@ -104,7 +104,7 @@ She pulled the novice mage's ring from inside her robe and held it out to him. "
 
 Ursula stood frozen. She looked at Vereesa beside him, then back at him. "No, but you didn't appear in—"
 
-"Your summoning ritual broke through Kil'jaeden the Deceiver's magical barrier." Jace said. "I don't know how you did it, but—"
+"Your summoning ritual broke through Kil'jaeden the Deceiver's magical barrier," Jace said. "I don't know how you did it, but—"
 
 "I kept thinking about the basement, Jace. About before you left the Slaughtered Lamb." The alchemist was barely holding herself together. She rubbed her eyes hard before continuing. "You were sitting in that chair. That chair... damn it, I've had nightmares about that chair several times these past two days."
 
@@ -118,13 +118,13 @@ Ursula stood frozen. She looked at Vereesa beside him, then back at him. "No, bu
 
 "Yeah." Jace admitted honestly. "Oh, about those Draenor herb samples I promised you — damn, are they still with the gnome?"
 
-"I have them, Jace." Vereesa said. "They're in my tent at the Farstrider camp, north of the mage tower. I didn't know those were for Ursula. I'll take you to find them later."
+"I have them, Jace," Vereesa said. "They're in my tent at the Farstrider camp, north of the mage tower. I didn't know those were for Ursula. I'll take you to find them later."
 
 "Thank you very much, Lady Vereesa Windrunner. I was planning to head back anyway." Ursula glanced at the ranger. "Wait for me while I get my things, Jace."
 
 The alchemist hurried off. Vereesa leaned in close. "I'll help compensate Lady Ursula Deline for her losses, Jace. Don't worry."
 
-"Thank you so much, Vereesa." Jace said earnestly. "I'm lucky to have you."
+"Thank you so much, Vereesa," Jace said earnestly. "I'm lucky to have you."
 
 "Then when we get back, you can tell me the full story about that chair." The ranger flashed a quick smile.
 

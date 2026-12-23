@@ -42,7 +42,7 @@ Then he heard someone calling his name.
 
 Jace turned toward the source of the sound and saw what seemed to be a blurry figure in the tangled weeds not far away on the farm.
 
-Wait — that name wasn't the name of this lifetime of his!
+Wait — that wasn't his name in this life!
 
 This was wrong. This wasn't real at all.
 
@@ -56,7 +56,7 @@ Looking over there again, suddenly a familiar face was right up against his, so 
 
 This… was a girl's face. He couldn't tell who it was, but felt he'd seen her somewhere.
 
-But this face was tightly shut, lifeless, purple-red blood streaming from the corners of her eyes, her lips trembling incessantly. This distortion made it impossible for him to connect it to anyone he'd ever known.
+But its eyes were shut tight, the face lifeless, purple-red blood streaming from the corners of her eyes, her lips trembling incessantly. This distortion made it impossible for him to connect it to anyone he'd ever known.
 
 Behind her face was a giant serpent's body. Unlike the dead-like cheeks, this snake's body constantly writhed and twisted, its scales rubbing together in a death-like warning, its tail tip shaking frantically — as if mocking Jace's fear.
 
@@ -66,7 +66,7 @@ Jace roared and swung his knife, slashing that eerie cheek. The serpent let out 
 
 "Then what do you expect?"
 
-Hearing those words, Jace looked behind the source of the sound. The girl was lying there, her lower half still a snake, but her upper half had become human — lying there completely exposed.
+Hearing those words, Jace looked toward the source of the sound. The girl was lying there, her lower half still a snake, but her upper half had become human — lying there completely exposed.
 
 Jace swallowed to wet his dry throat. Had to say, that was quite a shock.
 

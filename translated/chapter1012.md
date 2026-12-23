@@ -24,7 +24,7 @@ Although Grede had flatly rejected Lokhtos Darkbargainer's proposal, Jace had to
 
 Right now he was unwilling, of course. For one thing, the idea of going up against the Firelord really did sound too far-fetched. For another, Grede hadn't read the spoilers — of course he'd find it hard to believe some smith could replicate the Firelord's warhammer from the material plane. Even a Thorium Brotherhood smith would struggle to swallow that.
 
-If he truly believed someone could forge the Sulfuron Hammer, Jace could practically picture the guy practically vibrating with temptation, gritting his teeth and itching to make a move — all for that legendary weapon, for the chance to redeem the Dark Iron dwarves' name, for the title of the greatest Mountain King in history.
+If he truly believed someone could forge the Sulfuron Hammer, Jace could practically picture the guy vibrating with temptation, gritting his teeth and itching to make a move — all for that legendary weapon, for the chance to redeem the Dark Iron dwarves' name, for the title of the greatest Mountain King in history.
 
 But just as Ruige had said, forging a weapon to use against Ragnaros right under the Firelord's nose was genuinely dangerous. Maybe that was exactly why the Firelord kept such a tight grip on the Black Anvil.
 

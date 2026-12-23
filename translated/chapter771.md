@@ -1,6 +1,6 @@
 ## Chapter 771: Time to Start Saving Again
 
-"Ailumenar, Mar, Alan." Jace murmured the Thalassian blessing Vereesa had written beneath her signature.
+"Ailumenar, Mar, Alan," Jace murmured the Thalassian blessing Vereesa had written beneath her signature.
 
 The breeze off Lake Everstill had turned warm. He sat on the railing of the great bridge, letter in hand, gazing across the water toward Stonewatch perched on the far mountain. The sky was clear — not a wisp of mist on the lake. On an overcast day, you wouldn't make out the fort's silhouette at all. Today was the day he was supposed to meet Edwin VanCleef, leader of the Stonemasons, arranged through Erlan's connections.
 
@@ -14,7 +14,7 @@ When the breeze died down, he unfolded the letter again.
 
 After learning about Darkwhisper Gorge from SI:7, he'd written to Quel'Thalas immediately, sending the letter with an elven mage from the Wizard's Sanctum. He hadn't named the place outright — just told her the Kalimdor expedition was confirmed and that he'd found solid leads.
 
-The "Sorrow" was its Thalassian name. In Common, the flower had a far more blunt, well-known name: Plaguebloom.
+"Sorrow" was the flower's Thalassian name. In Common, the flower had a far more blunt, well-known name: Plaguebloom.
 
 Before the Scourge destroyed Lordaeron, the flower was rare. It grew from necrotic plague — a terrible bloom, even more extreme than Grave Moss. No surprise you only ever found it around the cursed burial pits of the trolls.
 

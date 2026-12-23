@@ -38,7 +38,7 @@ As they passed Sentinel Hill, he noticed the place had changed enormously since 
 
 Despite the sheer number of soldiers, their expressions were distinctly unfriendly.
 
-And they were checking everyone who passed through with excruciating thoroughness, clogging up every road near Sentinel Hill. Judging by their tense attitudes, the situation was clearly not as rosy as the Wizard's Sanctum had it sound.
+And they were checking everyone who passed through with excruciating thoroughness, clogging up every road near Sentinel Hill. Judging by their tense attitudes, the situation was clearly not as rosy as the Wizard's Sanctum made it sound.
 
 That was when he noticed the passengers in the cart ahead of him having a bundle of tools on their back torn apart and inspected by two soldiers. So what about the thing on his own back — Ulthalesh?
 

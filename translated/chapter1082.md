@@ -74,7 +74,7 @@ Jace said, "Yes, I just got back to Stormwind yesterday. I'm going to rest for t
 
 "I can leave anytime," Morgan said. "Really, thank you, Jace."
 
-"No need to thank me. Next Monday, then." Jace said. "I don't know if anyone's still living in Raven Hill right now. I was thinking — should we fly by gryphon and make Raven Hill our first stop?"
+"No need to thank me. Next Monday, then," Jace said. "I don't know if anyone's still living in Raven Hill right now. I was thinking — should we fly by gryphon and make Raven Hill our first stop?"
 
 "Can you even rent a gryphon from the wall?" Morgan said, then seemed to think of something after a moment. "Ah, I forgot — you're a Court Mage."
 
@@ -150,6 +150,6 @@ Sola said nothing, just smiled at Grede.
 
 "Remember the coordinates, Vere," Jace reminded her.
 
-"As if I could forget." Vereesa murmured, gently kissed Jace's lips, and walked quickly to the edge of the wall, leaping onto the back of a descending dragonhawk.
+"As if I could forget," Vereesa murmured, gently kissed Jace's lips, and walked quickly to the edge of the wall, leaping onto the back of a descending dragonhawk.
 
 Watching the blue silhouette fade into the distance until it vanished at the edge of the sky, Jace took a deep breath. He didn't feel like he was about to open a Dark Portal — it was more like that Dark Portal was walking toward him, step by step.

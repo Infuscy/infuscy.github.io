@@ -24,7 +24,7 @@ Hearing that, Jace couldn't help but smile. But he could also tell that Ursula w
 
 Ursula nodded, not entirely willingly.
 
-"By the way, I delivered your letter to Ambermill for you. That alchemy lab — I completely forgot the name." Jace said.
+"By the way, I delivered your letter to Ambermill for you. That alchemy lab — I completely forgot the name," Jace said.
 
 "Ouldric," Ursula said.
 
@@ -64,7 +64,7 @@ Ursula said, "Those few days, every time I saw Surena, she looked like she had o
 
 Jace laughed. "Erlan must have been furious."
 
-"Of course. So he's eager to summon his own succubus too, Jace." Ursula said coldly. "It's foreseeable that this basement of ours is going to turn into a full-blown den of debauchery. And I mean even more of a den of debauchery than it already is."
+"Of course. So he's eager to summon his own succubus too, Jace," Ursula said coldly. "It's foreseeable that this basement of ours is going to turn into a full-blown den of debauchery. And I mean even more of a den of debauchery than it already is."
 
 "You're part of it too, Jace Sesso. Don't look at me with that innocent face, you ringleader... Surena's always trying to get me to summon one too. Damn it, I'd rather find some giant demon to swallow me whole than have a demon's cock waving in front of me every day, never mind letting it inside me... Absolutely not. That incubus's ever-smiling face makes me sick. I've already warned Surena not to bring him into the alchemy lab anymore. I should prepare a big pair of shears to keep here, damn it... the ones I use for cutting herbs are clearly not big enough."
 

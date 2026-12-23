@@ -227,7 +227,7 @@ One by one I broke their wings.
 
 ### The headache cord
 
-**Source.** *Sag-gig* (Akkadian *muruṣ qaqqadi*, "head sickness"), a nine-tablet bilingual series against the demon of head disease, known from Neo-Assyrian copies; the cuneiform is copied in CT 17, pls. 4–8 and 25–26. First translated by R. Campbell Thompson, *The Devils and Evil Spirits of Babylonia*, vol. 2 (1904), pp. 44–97.
+**Source.** *Sag-gig* (Akkadian *muruṣ qaqqadi*, "head sickness"), a nine-tablet bilingual series against the demon of head disease, known from Neo-Assyrian copies; the cuneiform is copied in CT 17, pls. 12–26. First translated by R. Campbell Thompson, *The Devils and Evil Spirits of Babylonia*, vol. 2 (1904), pp. 44–97.
 
 **Use.** Against headache and the fevers that came with it.
 
@@ -235,7 +235,7 @@ One by one I broke their wings.
 
 **Words (gist).** Headache roams the steppe like the wind and flashes like lightning; it cuts down the man who does not fear his god like a reed. Asalluḫi reports the case to Ea, and Ea gives the cure.
 
-**Ritual.** Take hair from a young she-goat that has never mated and have a girl spin it into a cord. Tie seven knots and seven knots again, reciting the spell of Eridu over each. Bind the cord around the sufferer's head, neck and limbs, and sprinkle him with the water of the incantation. Morris Jastrow (1915) describes these knotted kid-hair threads tied to the head, neck, hands or limbs of the sick.
+**Ritual.** Take hair from a young she-goat that has never mated and have a wise woman spin it into a cord. Tie seven knots and seven knots again, reciting the spell of Eridu over each. Bind the cord around the sufferer's head, neck and limbs, and sprinkle him with the water of the incantation. Morris Jastrow (1915) describes these knotted kid-hair threads tied to the head, neck, hands or limbs of the sick.
 
 **A second rite: the kid.** Another incantation of the series is recited over a kid, a substitute (*pūḫu*) that takes the patient's place: the evil passes into the animal.
 
@@ -299,7 +299,7 @@ May the date palm, which stands against every wind, release me.\
 May the soapwort, which fills the earth, cleanse me.\
 May the cone, full of seed, release me.\
 Before you I have become pure like grass, clean and bright like nard.\
-As for the spell of the evil witch: her word is turned back into her mouth, her tongue is cut short.\
+As for the spell of the evil witch: her word is turned back into her mouth, her tongue is tied.\
 Because of her witchcraft, may the gods of the night strike her;\
 may the three watches of the night undo her evil magic.
 
@@ -370,7 +370,7 @@ She has taken the vigour of the handsome young man;\
 she has carried off the charm of the lovely young woman;\
 with one glance she has stolen her beauty.\
 She saw me and came after me;\
-with her spittle she has blocked my road;\
+with her spittle she has cut off my trade;\
 she has driven my god and my goddess from my body.
 
 **Akkadian (III 1–10, 13, 15–16, after Tzvi Abusch's edition in the electronic Babylonian Library).** ÉN *kaššāptu muttalliktu ša sūqāti*\
@@ -525,7 +525,7 @@ A Babylonian could be cursed without any enemy at all: a broken oath, a forgotte
 *17* He kept repeating and inflating his claims.\
 *18* He oppressed a helpless woman.\
 *19* He drove \[…\] from her city.\
-*20–28* He estranged son from father and father from son, daughter from mother and mother from daughter, daughter-in-law from mother-in-law and mother-in-law from daughter-in-law, brother from brother, friend from friend.\
+*20–28* He estranged son from father and father from son, daughter from mother and mother from daughter, daughter-in-law from mother-in-law and mother-in-law from daughter-in-law, brother from brother, friend from friend, companion from companion.\
 *29* He did not free a captive; he did not release a man in chains.\
 *30* He kept a prisoner from seeing the daylight.\
 *31* He ordered captives held and chains tightened.\
@@ -593,7 +593,7 @@ A Babylonian could be cursed without any enemy at all: a broken oath, a forgotte
 *127* in the temple,\
 *128* on the road.
 
-*129–186* Then the gods who can release him are called by name: Šamaš the judge, lord of the upper and lower worlds; Marduk, exorcist of the gods; the god of the master of the house; Nergal; Šuqamuna and Šimaliya; the Lord and the Lady; Anu and Antu; Enlil and Ninlil, with the Ekur; Enki and Ninki; Enšar and Ninšar; Ea, king of the Apsû, with the Apsû, Eridu and the Ešabzu; Marduk, king of the Igigi, and Ṣarpānītu, with Esagil and Babylon; Nabû and Nanâ; Tašmētu; DI.KUD; Iqbidumqi; Dēr and Edimgalkalama; GAL and Dēritu; Inšušinak; Laḫuratil; Iabru, Ḫumban and Naprušu; Ištar, Nineanna and Anunītu, with Agade and the Eulmaš; Išḫara; Šiduri; Irra, Irra-gal and Irra-KAL.KAL; Laz, Ḫaya and Luḫušû; Lugaledina and Latarak; Šarraḫu; Šamaš the warrior; TI.BAL, SAG.KUD and Kayamānu; Immeriya; the Bow Star, the Pleiades, Sirius, Mars and Sibzianna; Narudu; Ḫendursanga; and every god and goddess whose name is invoked.
+*129–186* Then the gods who can release him are called by name: Šamaš the judge, lord of the upper and lower worlds; Marduk, exorcist of the gods; the god of the master of the house; the god of the sinner; Nergal; Šuqamuna and Šimaliya; the Brazier, son of Ea; the Lord and the Lady; Anu and Antu; Enlil and Ninlil, with the Ekur; Enki and Ninki; Enšar and Ninšar; Ea, king of the Apsû, with the Apsû, Eridu and the Ešabzu; Marduk, king of the Igigi, and Ṣarpānītu, with Esagil and Babylon; Nabû and Nanâ; Tašmētu; DI.KUD; Iqbidumqi; Dēr and Edimgalkalama; GAL and Dēritu; Inšušinak; Laḫuratil; Iabru, Ḫumban and Naprušu; the four winds and the seven winds; Ištar, Nineanna and Anunītu, with Agade and the Eulmaš; Išḫara; Šiduri; Irra, Irra-gal and Irra-KAL.KAL; Laz, Ḫaya and Luḫušû; Lugaledina and Latarak; Šarraḫu; Šamaš the warrior; TI.BAL, SAG.KUD and Kayamānu; Immeriya; the Bow Star, the Pleiades, Sirius, Mars and Sibzianna; Narudu; Ḫendursanga; and every god and goddess whose name is invoked.
 
 *187–192* May the sins, errors, offences, transgressions and oaths of N, son of N, be torn out, wiped away and undone. May they carry his oath away!
 
@@ -1187,17 +1187,18 @@ Harmful private magic counted as witchcraft, a capital crime under Assyrian law,
 **Words.**
 
 *210–213* Sîn, Enki, Inana, Ninurta, Iškur, Utu, Nuska and Nisaba, the great gods,\
-cooled Enlil's heart with water and cursed Agade:\
-"City, you who dared to attack the Ekur, who defied Enlil,\
-Agade, may what you did to Nippur be done to you!\
-*214–221* May your wells be filled with severed heads.\
-May friend not know friend, nor brother brother.\
-May your young women be cruelly struck down;\
-may your old men weep for their dead wives.\
-May your doves moan on their ledges,\
-your small birds be struck down in their nests.\
-May you live in fear, like a frightened dove!\
-*222–244* Because you attacked the Ekur as though you were attacking Enlil,\
+cooled Enlil's heart with water and prayed to him:\
+"Enlil, may the city that destroyed your city be treated as your city was treated!\
+May the one that defiled your giguna be treated as Nippur!\
+*214–221* May the wells in that city be filled with severed heads.\
+May friend not know friend there, nor brother brother.\
+May its young women be cruelly struck down;\
+may its old men weep for their dead wives.\
+May its doves moan on their ledges,\
+its small birds be struck down in their nests.\
+May it live in fear, like a frightened dove!"\
+*222–244* Again the great gods turned to the city and cursed Agade:\
+"Because you attacked the Ekur as though you were attacking Enlil,\
 may your walls ring with lament;\
 may your giguna become a heap of dust;\
 may the lahama figures of your pilasters topple like drunken young men.\
@@ -1316,7 +1317,7 @@ so that he bathes in blood and pus as in water.
 **Words.**
 
 May Ninurta, first among the gods, strike you down with his fierce arrow,\
-fill the plain with your corpses and give your flesh to eagles and vultures.\
+fill the plain with your blood and give your flesh to eagles and vultures.\
 Just as this ewe has been cut open and the flesh of her young put in her mouth,\
 so may they make you eat, in your hunger, the flesh of your brothers, your sons and your daughters.\
 Just as a honeycomb is pierced through and through with holes,\
@@ -1647,7 +1648,7 @@ For the whole field in one volume of translations: B. R. Foster, *Before the Mus
 - [The toothache worm (CT 17, 50)](https://etana.org/node/567).
 - [British Museum: the Nineveh dog figurines](https://www.britishmuseum.org/collection/object/W_1856-0903-1505).
 - [The Metropolitan Museum: the substitute king](https://www.metmuseum.org/articles/solar-eclipse-substitute-king).
-- [Campbell Thompson, *The Devils and Evil Spirits of Babylonia*, vol. 1 (1903)](https://ia802702.us.archive.org/20/items/devilsevilspirit01thomuoft/devilsevilspirit01thomuoft.pdf).
+- [Campbell Thompson, *The Devils and Evil Spirits of Babylonia*, vol. 1 (1903)](https://archive.org/download/devilsevilspirit01thomuoft/devilsevilspirit01thomuoft.pdf).
 - [The Book of Overthrowing Apep, in Faulkner's translation](https://www.attalus.org/egypt/apep.html).
 - [The Sefire steles](https://en.wikipedia.org/wiki/Sefire_steles).
 - [SOAS: Babylonian and Assyrian poetry read aloud](https://www.soas.ac.uk/baplar/recordings/tooth-worm-incantation-read-alex-barker), to hear the tooth-worm spell and others in Akkadian.

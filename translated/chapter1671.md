@@ -30,7 +30,7 @@ Was this... the Blackwing Descent?
 
 Blackwing Lair wasn't the very top of Blackrock Spire. The Blackwing Descent was actually the highest part. In the game, both the Dark Iron dwarves and the Blackwing forces had been conquered by the Alliance and Horde, leaving no one with the strength to occupy Blackrock Spire. This place had been left abandoned.
 
-It wasn't until Deathwing brought the Cataclysm that a resurrected Nefarian reclaimed the place. He'd regained control of some hidden servants, picked up parts of his old research, and even turned his dead sister Onyxia into an experimental subject -- fully cooperating with his father's plan, becoming even more evil and insane than during Blackwing Lair era.
+It wasn't until Deathwing brought the Cataclysm that a resurrected Nefarian reclaimed the place. He'd regained control of some hidden servants, picked up parts of his old research, and even turned his dead sister Onyxia into an experimental subject -- fully cooperating with his father's plan, becoming even more evil and insane than during the Blackwing Lair era.
 
 Jace had no doubt the designers wanted to reskin old content and make everyone kill it again, but this part of Blackrock Spire was indeed real.
 
@@ -46,9 +46,9 @@ Alleria gasped. Her voice echoed in the empty hall, growing into something like 
 
 At her voice, everyone looked up and fixed their eyes on the shadow at the center of the chains. As the lava glow surged below, sometimes bright, sometimes dim, Jace couldn't see clearly.
 
-"That's definitely a human corpse, Jace." Vereesa said, looking up. "And he's wearing Stormwind armor."
+"That's definitely a human corpse, Jace," Vereesa said, looking up. "And he's wearing Stormwind armor."
 
-"Then your sister's right." Grede said. "I've seen Lord Anduin Lothar. Back in the Hillsbrad Foothills, he always wore that lion armor. Very similar to King Varian Wrynn's!"
+"Then your sister's right," Grede said. "I've seen Lord Anduin Lothar. Back in the Hillsbrad Foothills, he always wore that lion armor. Very similar to King Varian Wrynn's!"
 
 "Damnit!" Kurdran Wildhammer roared. Turalyon clenched his jaw in fury.
 
@@ -58,7 +58,7 @@ The allied soldiers boiled with rage. In an instant, their fury twisted together
 
 Khadgar quickly pushed to the front of the allied formation, high on the steps. He raised his staff at the chained figure and chanted. A bolt of arcane energy shot toward it. He was trying to use arcane power to snatch Lord Lothar's body from this distance. But halfway there, the arcane energy was swallowed by a swirling vortex of shadow. Only a spine-tingling shriek echoed back.
 
-"Ghosts... endless ghosts." Sola said, looking up. "He's being guarded by countless spirits!"
+"Ghosts... endless ghosts," Sola said, looking up. "He's being guarded by countless spirits!"
 
 "Yes. And they're the dead of all Blackrock Mountain..." Khadgar said in dismay. He looked down at Jace. "Sesso."
 

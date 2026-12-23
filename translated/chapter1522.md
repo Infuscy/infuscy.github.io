@@ -16,11 +16,11 @@ Looking closely, the whole coat seemed almost full of holes from all these addit
 
 "You've been going on about it for months, Jalane, but this is the first time I've seen the whole robe complete." Erlan stared at it. "Is this still mooncloth? It doesn't look anything like the mooncloth I know. At least not like Zardeth's."
 
-"It's not pure mooncloth." Jalane said. "Pure mooncloth can't handle pit lord hide, so I made some magical modifications after consulting a friend who's a demonologist in Dalaran."
+"It's not pure mooncloth," Jalane said. "Pure mooncloth can't handle pit lord hide, so I made some magical modifications after consulting a friend who's a demonologist in Dalaran."
 
 "You mean..." Jace asked. "Those trimmed demon hides are Azgoth's skin?"
 
-"I considered Azgoth at first." Jalane said. "But that demon lord's corpse was completely taken by the Kirin Tor. These days, forget getting his skin -- even getting his blood is nearly impossible. Communicating with the Kirin Tor supplies management people is harder than trading incantations with the Dark Iron dwarves."
+"I considered Azgoth at first," Jalane said. "But that demon lord's corpse was completely taken by the Kirin Tor. These days, forget getting his skin -- even getting his blood is nearly impossible. Communicating with the Kirin Tor supplies management people is harder than trading incantations with the Dark Iron dwarves."
 
 "Later I heard the expedition had something similar, so I went to your beloved Lady Vereesa Windrunner. When I said it was for your robe, she agreed without hesitation."
 
@@ -28,11 +28,11 @@ Looking closely, the whole coat seemed almost full of holes from all these addit
 
 "What's that pit lord's name? It's not Magtheridon, is it?" Jace asked.
 
-"It's definitely not Brutallus." Morophil said. "His corpse collapsed into the Twisting Nether along with the Throne of Kil'jaeden. I don't believe the Farstriders could have fished out any pieces from that abyss."
+"It's definitely not Brutallus," Morophil said. "His corpse collapsed into the Twisting Nether along with the Throne of Kil'jaeden. I don't believe the Farstriders could have fished out any pieces from that abyss."
 
-"Draenor had more than those two pit lords." Jace said.
+"Draenor had more than those two pit lords," Jace said.
 
-"A Farstrider told me the demons called that pit lord Aggonar." Jalane said. "The Alliance Expedition and the draenei defeated that demon lord together. But they couldn't recover the entire body -- they only took part of it as proof of the kill and as a sample for the mages in Kirin'Var Village to study. This skin is part of the Farstriders' 'spoils of war.'"
+"A Farstrider told me the demons called that pit lord Aggonar," Jalane said. "The Alliance Expedition and the draenei defeated that demon lord together. But they couldn't recover the entire body -- they only took part of it as proof of the kill and as a sample for the mages in Kirin'Var Village to study. This skin is part of the Farstriders' 'spoils of war.'"
 
 Aggonar. A greater demon that died in a fel fire valley north of Hellfire Citadel. By the time players got there, only a giant skeleton remained of his corpse.
 

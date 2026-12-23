@@ -44,7 +44,7 @@ She stood there in the mud and held him for a long while, saying nothing. Until 
 
 "Don't you talk!" she snapped. Then, lowering her voice: "You haven't written me in months, Jace Sesso."
 
-"Paper's too expensive, Mom." Jace said, helpless. "If I wrote you every time nothing was wrong, I couldn't even make rent."
+"Paper's too expensive, Mom," Jace said, helpless. "If I wrote you every time nothing was wrong, I couldn't even make rent."
 
 "You could've had someone pass along a word."
 

@@ -28,7 +28,7 @@ They climbed the stairs all the way to the top of the tower without a single gre
 
 Here, several thick stone pillars still bearing faded troll totems supported the stone beams high above, covered in foul-smelling plants both dry and damp, of indeterminate species.
 
-Beneath these stone pillars was the entrance to the temple — steps leading straight down toward a stone gate that looked like the entrance to an ancient tomb, making a person feel as if walking down was like voluntarily stepping into the gaping maw of some monster at the heart of the lake.
+Beneath these stone pillars was the entrance to the temple — steps leading straight down toward a stone gate that looked like the entrance to an ancient tomb, making a person feel that walking down was like voluntarily stepping into the gaping maw of some monster at the heart of the lake.
 
 It was clear that hundreds or even thousands of years ago, this place had once been magnificent and solemn — the stone carvings and runes must have been exquisite. But by now, it had probably been a very, very long time since anyone had come to maintain it.
 

@@ -12,7 +12,7 @@ He climbed the steps and knocked, asking softly, "Zardeth?"
 
 Before long the door was pulled open. It was Zardeth himself. Seeing Jace, he immediately looked up and said, "Jace... you've finally come to see me. Jarel told you, didn't he? Last time you came back, why didn't you say anything and just leave?"
 
-"I was in a hurry to get back to Lordaeron, Zardeth. I'm sorry," Jace said. "And at the time I didn't know where to find you. I'd forgotten that Jarel knew where we live."
+"I was in a hurry to get back to Lordaeron, Zardeth. I'm sorry," Jace said. "And at the time I didn't know where to find you. I'd forgotten that Jarel knew where you lived."
 
 Zardeth nodded. "That's on me too. I haven't been going to the Slaughtered Lamb much lately either. After all, Basadim — who doesn't talk much — is helping us watch over the basement there now. I feel a lot more at ease than before."
 
@@ -68,7 +68,7 @@ Jace said, "I studied some Orcish at the Wizard's Sanctum, Zardeth. My vocabular
 
 At this, he frowned. His ring had been confiscated — he probably couldn't get into the library anymore.
 
-Right — Malin had said he could have a new ring made under a new name. He didn't need some apprentice mage's ring; just an assistant's or apprentice's badge would do, and he could consult the Orcish materials in the library.
+Right — Malin had said he could have a new ring made under a new name. He didn't need a proper mage's ring; just an assistant's or apprentice's badge would do, and he could consult the Orcish materials in the library.
 
 "You really can?" Zardeth sighed. "When are you going to tell me everything you know, Jace?"
 

@@ -2,7 +2,7 @@
 
 Jace had dinner at his parents' house, told them about his trip to Dalaran, slept overnight, and headed to the Mage Quarter the next morning.
 
-Archmage Vargoth in Dalaran had said the soul shards might take two weeks to arrive in Stormwind. Only about ten days had passed. But now Grede and Vereesa were already preparing meticulously for the trip to Shadowforge City, and Jace wanted to pick up his new robe from Jalane Ayrole before they set out. According to the tailor, the only thing left was a surge of powerful soul energy to integrate the various enchantments on the robe. So this should be the finishing touch.
+Archmage Vargoth in Dalaran had said the soul shards might take twenty days to arrive in Stormwind. Only about ten days had passed. But now Grede and Vereesa were already preparing meticulously for the trip to Shadowforge City, and Jace wanted to pick up his new robe from Jalane Ayrole before they set out. According to the tailor, the only thing left was a surge of powerful soul energy to integrate the various enchantments on the robe. So this should be the finishing touch.
 
 Malin wasn't in his study -- probably teaching. Jace went straight up the Wizard's Sanctum's tower to find someone to ask.
 
@@ -22,7 +22,7 @@ Jace smiled awkwardly. The dozens or hundreds of mages who'd survived Kirin'Var 
 
 Antonidas's changed attitude toward him was probably due not just to Khadgar's advocacy, but also to the influence of these elites.
 
-"I heard from Master Vargoth that you and your friends are trying to brew the Destruction Potion here in Azeroth." Naberius said. "Though my knowledge of herbalism is very limited, I did participate in the research of the Destruction Potion's formula with some draenei scholars and alchemy masters in Kirin'Var Village. I was also the first to drink it. If Netherbloom can truly be reproduced in Azeroth, I might be able to help with the next steps."
+"I heard from Master Vargoth that you and your friends are trying to brew the Destruction Potion here in Azeroth," Naberius said. "Though my knowledge of herbalism is very limited, I did participate in the research of the Destruction Potion's formula with some draenei scholars and alchemy masters in Kirin'Var Village. I was also the first to drink it. If Netherbloom can truly be reproduced in Azeroth, I might be able to help with the next steps."
 
 "The first to drink the Destruction Potion?" Jace frowned. "I feel like I've heard about you somewhere. Are you that apprentice of Vargoth who, after drinking the potion, reanimated some corpses and used them to repel the orc attack?"
 
@@ -60,9 +60,9 @@ Before long, Naberius came out carrying a chest decorated with the Violet Eye an
 
 Naberius added, "Master Vargoth also asked me to pass on a message. He's very grateful that you informed Archmage Antonidas about the soul shards in advance, and he thanks you for the letter you left him."
 
-"About that." Jace said. "Tell him there's no need to thank me. It was the least I could do. If there's nothing else, I'll take my leave."
+"About that," Jace said. "Tell him there's no need to thank me. It was the least I could do. If there's nothing else, I'll take my leave."
 
-"Go ahead, Master Sesso." Naberius said. "If you need my help with the Destruction Potion later, feel free to write to me anytime."
+"Go ahead, Master Sesso," Naberius said. "If you need my help with the Destruction Potion later, feel free to write to me anytime."
 
 "Thank you. I'll remember." Jace nodded.
 
@@ -74,7 +74,7 @@ Either way, Jace felt pretty good about having helped most of Kirin'Var Village'
 
 Box in hand, Jace hurried to the Slaughtered Lamb's basement. He'd originally come to find a spot to count the soul shards and check their quality, not expecting to see Jalane Ayrole. But the tailor was sitting in the main hall when he burst in, and they locked eyes immediately.
 
-"Jace, you really are back from Dalaran." Jalane rose. "Ursula said you should be back around these few days. She really does know you well."
+"Jace, you really are back from Dalaran." Jalane rose. "Ursula said you should be back any day now. She really does know you well."
 
 "You've been waiting here for me?" Jace asked in surprise.
 
@@ -84,7 +84,7 @@ Box in hand, Jace hurried to the Slaughtered Lamb's basement. He'd originally co
 
 Jalane's eyes widened. "How much did you pay?"
 
-"An Alterac goat." Jace said.
+"An Alterac goat," Jace said.
 
 "What?" The tailor was stunned.
 
@@ -96,6 +96,6 @@ Jalane muttered a quick incantation, and the box popped open with a bang, reveal
 
 "Basic unlocking spell. For an apprentice who's finished three years of magic schooling at any of the Seven Kingdoms' academies and reached the apprentice stage, it's about as hard as an unlocked door."
 
-"I studied the Abjuration curriculum at the Wizard's Sanctum." Jace said.
+"I studied the Abjuration curriculum at the Wizard's Sanctum," Jace said.
 
 Jalane narrowed her eyes. Jace added, "And I didn't finish three years."

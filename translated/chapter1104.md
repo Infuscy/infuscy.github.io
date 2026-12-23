@@ -8,7 +8,7 @@ Even though he'd almost never fought a living person before, even though his pow
 
 A paladin favored by the Holy Light could possess unimaginable power.
 
-But after arriving at the church, Jace saw his wife Lys bringing their daughter to bring him food. So he hid behind a not-too-distant pillar, thinking he'd wait until they were finished before going over. He wasn't busy with anything right now anyway.
+But after arriving at the church, Jace saw Morgan's wife Lys bringing their daughter to bring him food. So he hid behind a not-too-distant pillar, thinking he'd wait until they were finished before going over. He wasn't busy with anything right now anyway.
 
 The assassination attempt at the great graveyard wasn't known to many people in Stormwind, but the Church clearly hadn't overlooked Morgan's contribution in this "battle against a rogue dark warlock." They'd promoted his rank, and the new necklace he wore around his neck — bearing an unfamiliar Holy Light insignia — was one Jace didn't recognize.
 
@@ -94,7 +94,7 @@ But that gem was a different matter entirely. A fearsome artifact that truly con
 
 "Not that kind of magic stone," Jace said. "The ones on mage towers. Connected to the ley lines, energy storage, mana stabilization, power discharge — that sort of thing."
 
-"Ah... you mean that." Oren said with a touch of pride. "I graduated from Duskwither Spire and participated in the mana-stone tending work there, Master, so I know a thing or two."
+"Ah... you mean that," Oren said with a touch of pride. "I graduated from Duskwither Spire and participated in the mana-stone tending work there, Master, so I know a thing or two."
 
 "Is there one that can help stabilize shadow, arcane, and fel forces?" Jace asked point-blank.
 

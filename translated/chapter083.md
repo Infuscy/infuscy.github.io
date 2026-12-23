@@ -44,7 +44,7 @@ Malin said, "Well, there's no need to ask for leave — after noon today you won
 
 "I more or less understand," Jace said. "By the way, Master — there's one more thing. At year's end, during Winter Veil, I'm planning to head back to Lordaeron to see my parents. Is there any chance…"
 
-"They'll send you on a work trip to Dalaran, right?" Malin looked up, wearing the expression of someone who'd seen this coming.
+"Of them sending you on a work trip to Dalaran, right?" Malin looked up, wearing the expression of someone who'd seen this coming.
 
 Jace smiled. Malin said, "Honestly, there really isn't any business requiring a trip to Dalaran at year's end right now. I don't know if the Wizard's Sanctum will suddenly have some task come up down the line. But what I do know is that your Orcish teacher, Master Dushan, has an opportunity for an Orcish language study exchange in Dalaran at year's end. If you can secure that spot, he'll cover your travel expenses to Dalaran."
 

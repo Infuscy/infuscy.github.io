@@ -26,7 +26,7 @@ He looked into Sola's eyes. "When Eranikus was corrupted, you didn't blindly fol
 
 "I don't know…" Sola said softly.
 
-"At least the magic that let you into the Emerald Vault speaks for itself." Jace said. "If you don't believe a demon warlock like me, then the seal Eranikus himself created while sane — the one that blocks corrupted green dragons from the vault — should at least be more credible, right? You weren't wearing the Chain of Will then. You're not the same as you were before, Sola. You just lack confidence."
+"At least the magic that let you into the Emerald Vault speaks for itself," Jace said. "If you don't believe a demon warlock like me, then the seal Eranikus himself created while sane — the one that blocks corrupted green dragons from the vault — should at least be more credible, right? You weren't wearing the Chain of Will then. You're not the same as you were before, Sola. You just lack confidence."
 
 Sola crouched against the nearby wall and nodded. "I've always remembered what you told me, Jace — about emotions. Let go of the burden, and do whatever makes you happy and relaxed. As long as you do that, sooner or later you'll break free of the Nightmare's corruption…"
 
@@ -38,7 +38,7 @@ Sola gave a small laugh. "But since I've recovered, yet I'm not planning to retu
 
 "Maybe it is irresponsible, especially considering a green dragon's duties." Jace looked down at her as he spoke. "But I think Queen Ysera would rather you stay as you are than return to the Emerald Dream to fulfill your responsibilities. Nightmare corruption affects the whole web — a single corrupted green dragon is far worse than one slacking off and wandering around out here."
 
-"Don't make excuses for me, Jace." Sola said softly.
+"Don't make excuses for me, Jace," Sola said softly.
 
 "I'm not making excuses." Jace leaned against the side of the wall. "Don't you think that traveling with us, you've done more for the Dream than most green dragons do holed up inside it? In Winterspring, you ran off on your own to find mercenaries, rescue a druid, and destroy the satyrs' attempt to spread corruption into the corners of the Dream — and you stopped yourself from falling deeper. After that, you got in touch with Krasus with us and warned Queen Alexstrasza about the crisis in the Dream. If she hadn't gotten involved, the Emerald Dream would be far more dangerous than it is now. And now you've rescued your father with us."
 
@@ -62,13 +62,13 @@ Not a single one of those four green dragons had escaped falling in the subseque
 
 Given all this mess, naturally Jace had no desire to set Sola on this path that hadn't even happened yet — but if this really was Sola's wish, he couldn't very well say anything.
 
-"It's the dream of every young dragon — to become one of Queen Ysera's personal guard, to accompany her in the golden temple, as beautiful and flourishing as eternal divine emissaries." Sola said softly. "But somehow, ever since I met all of you, I've increasingly felt that this dream is so pale… even when it's right in front of me, it feels as unreachable and empty as something beyond my touch."
+"It's the dream of every young dragon — to become one of Queen Ysera's personal guard, to accompany her in the golden temple, as beautiful and flourishing as eternal divine emissaries," Sola said softly. "But somehow, ever since I met all of you, I've increasingly felt that this dream is so pale… even when it's right in front of me, it feels as unreachable and empty as something beyond my touch."
 
 The rain outside the stone ledge beat against the cold outer walls of the Temple of Atal'Hakkar. The green dragon's voice was impossibly clear and ethereal, yet it cut through the curtain of rain so easily it felt almost unreal.
 
 "I like traveling around with you all, Jace," Sola said. "Meeting different people outside the Dream, seeing different places and scenes, living in different cities. Stormwind, Booty Bay, Dalaran… if my father or the Queen heard me say this, they'd fly into a rage. Of course, I'll still fulfill the responsibilities I should — guarding the forests, protecting nature, using my power to shield this world from corruption and decay."
 
-"I think you're underestimating their vision and breadth of mind." Jace stretched. "It's almost dawn, Sola. How have you rested? I really don't want to swim across the Pool of Tears again…"
+"I think you're underestimating their vision and breadth of mind." Jace stretched. "It's almost dawn, Sola. Are you rested? I really don't want to swim across the Pool of Tears again…"
 
 "Of course, I can set out anytime — it just depends on when those two wake up." Sola said this as she stood and straightened her dress.
 

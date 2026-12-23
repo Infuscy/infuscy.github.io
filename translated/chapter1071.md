@@ -18,7 +18,7 @@ For a moment, Jace doubted whether the thing they'd been chasing was really this
 
 It was hard to even call him a troll anymore. His neck had stretched long like a serpent's. His body, too, was taller than an ordinary troll's — especially that waist, thin to a degree that made your skin crawl. Two frames of bloody bone had burst from his back, draped with scraps of feather, making the whole of him look like a half-boiled chicken that had leapt straight back out of the pot.
 
-"So close." The creature murmured. "I, almost… was about to accomplish a great feat no Atal'ai had ever achieved. I am the true…"
+"So close," the creature murmured. "I, almost… was about to accomplish a great feat no Atal'ai had ever achieved. I am the true…"
 
 As it spoke, those rotting wings actually began to vibrate — though there was no hint of it ever getting off the ground, only a series of feeble, whimpering sounds.
 
@@ -28,11 +28,11 @@ He raised a strange scepter in his hand and strained to howl the Atal'ai's praye
 
 Skyshatter, hurled by Grede, smashed straight into his back. Blood and rotten flesh spattered across the entire staircase and the ancient stone seat high above.
 
-"He wanted to become a god." Vereesa said. "History has lost count of how many Amani priests tried to steal the power of the deities they worshipped and take their place. Their endings weren't much better than his."
+"He wanted to become a god," Vereesa said. "History has lost count of how many Amani priests tried to steal the power of the deities they worshipped and take their place. Their endings weren't much better than his."
 
 "So he was just using the entire Atal'ai to serve his path to godhood," Grede said.
 
-"Each side took what it needed." Vereesa said. "The Atal'ai looked to Hakkar's arrival to grant them immortality — and they'd already seen hope in this high priest. If he really is Jammal'an, then he's at least lived several hundred years. I've seen that name on ancient troll stone tablets I collected in Quel'Danil myself."
+"Each side took what it needed," Vereesa said. "The Atal'ai looked to Hakkar's arrival to grant them immortality — and they'd already seen hope in this high priest. If he really is Jammal'an, then he's at least lived several hundred years. I've seen that name on ancient troll stone tablets I collected in Quel'Danil myself."
 
 "I can't sense Jammal'an's power anymore." The gem Sola held emitted a voice. "Is he dead?"
 
@@ -40,7 +40,7 @@ Skyshatter, hurled by Grede, smashed straight into his back. Blood and rotten fl
 
 "At last…" Eranikus's voice seemed to deflate all at once. "I thought his death would make me wild with joy, let me savor the pleasure of revenge to the fullest — but all I feel now is… cold. My children, my companions — they all died in this temple. At first, Domoreil fled this temple out of fear of Hakkar's power, and I raged at her as a traitor, a deserter. But looking at it now, our stubbornness was just another kind of foolishness."
 
-"Domoreil is dead outside the temple, Father." Sola said softly. "She never made it back to the Emerald Dream, so none of us knew what had happened at Atal'Hakkar."
+"Domoreil is dead outside the temple, Father," Sola said softly. "She never made it back to the Emerald Dream, so none of us knew what had happened at Atal'Hakkar."
 
 "That corrupted adult green dragon outside?" Grede asked.
 
@@ -66,13 +66,13 @@ Sola said with some hesitation, "Queen Ysera doesn't want me interfering in the 
 
 "I know," Sola said.
 
-"But you and your friends saved my life in this evil god's fallen temple. That alone proves the strength of your power and the purity of your heart — proves you're equipped to face every threat the Emerald Dream holds." Eranikus continued. "When I tell Queen Ysera of this, she will certainly allow you to return to the dream once more. And I believe you've earned the right to become one of her guardians, young as you are."
+"But you and your friends saved my life in this evil god's fallen temple. That alone proves the strength of your power and the purity of your heart — proves you're equipped to face every threat the Emerald Dream holds," Eranikus continued. "When I tell Queen Ysera of this, she will certainly allow you to return to the dream once more. And I believe you've earned the right to become one of her guardians, young as you are."
 
 "Dream Guardian?" Vereesa said in surprise. "I remember Lady Ysondre — the one who's always looked after you — is a Dream Guardian, Sola…"
 
 Hearing Eranikus's words, Sola was so startled she immediately said, "I wouldn't dare…"
 
-"I trust I have enough authority to make that judgment, Somaelir." Eranikus said in a low voice.
+"I trust I have enough authority to make that judgment, Somaelir," Eranikus said in a low voice.
 
 Jace could feel that Sola wasn't exactly overflowing with joy. She touched the Chain of Will around her neck with a hint of guilt, then glanced at Jace — and he immediately knew what she was thinking.
 

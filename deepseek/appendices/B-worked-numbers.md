@@ -84,7 +84,7 @@ The total is the number that Hugging Face shows for the files ([1214](https://hu
 | Tokens by Chinchilla's rule, for the whole main network | 20 × 552 billion | 11 trillion | [6](../chapters/06-training-on-many-machines.md#the-readers-check) |
 | Tokens by the same rule, for the weights at work | 20 × 16 billion | 0.3 trillion | [6](../chapters/06-training-on-many-machines.md#the-readers-check) |
 
-The number of steps is less exact than it looks. The report gives the batch as 88.0 and 12.6 million tokens, so rounding alone could move the result by a few hundred steps.
+The number of steps is less exact than it looks. The report gives the batch as 100.6 million tokens, a rounded figure, so rounding alone could move the result by a few hundred steps.
 
 ## Chances and errors
 

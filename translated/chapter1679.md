@@ -30,7 +30,7 @@ The other red dragons echoed their agreement, discussing the matter further. The
 
 She was right. The dream's owner's disposition mattered. They had to find the demon's disguise in one shot. But Jace couldn't see anything off about these red dragons. The shadow in his demon sight spread across the entire hall. He could be sure the Nathrezim was nearby — maybe among these whelps and adult dragons. But which one?
 
-Then Jace remembered what he'd said to the disguised demon back in that cave — *"This is the premise of everything I've done since I was born. Even you must obey."*
+Then Jace remembered what Vaelastrasz had said to the disguised demon back in that cave — *"This is the premise of everything I've done since I was born. Even you must obey."*
 
 "Krasus. It's Korialstrasz."
 
@@ -48,7 +48,7 @@ The red dragons were discussing the distant darkness, the terrible curses beneat
 
 "You've convinced me," Vereesa said.
 
-"Nefarian is draining Vaelastrasz's life force every moment. Let's decide quickly. It's him." Jace said.
+"Nefarian is draining Vaelastrasz's life force every moment. Let's decide quickly. It's him," Jace said.
 
 Vereesa nodded. Jace stepped past a few dragon eggs and called out, "I have a question for you, Master Krasus!"
 

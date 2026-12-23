@@ -8,7 +8,7 @@ Using Mount Hyjal's position on the map as a reference, the three of them shuffl
 
 Through all of it, Grede had been carrying that horn around, muttering about getting a good price for it.
 
-The horn was strapped to Grede's back like a crudely forged giant scimitar. When they'd watched the chimaera's head shatter and the horn break off from the sky, none of them had expected the thing to be this massive once it hit the ground.
+The horn was strapped to Grede's back like a crudely forged giant scimitar. When they'd watched the chimaera's head shatter and the horn break off up in the sky, none of them had expected the thing to be this massive once it hit the ground.
 
 They'd figured they'd need to search for a while, but it wasn't long before they spotted it — the horn and several chunks of rubble sticking straight up out of the snow.
 
@@ -82,7 +82,7 @@ Jace remembered that in the game, there were members of the Thorium Brotherhood 
 
 A goblin guard eyed their luggage and said, "Looks like you've had quite the haul, hunters. Pick up anything interesting?"
 
-"Oh, quite the haul," Grede said, looking at him. "Got anything like a auction house around here?"
+"Oh, quite the haul," Grede said, looking at him. "Got anything like an auction house around here?"
 
 "You mean like the kind in Gadgetzan? Of course not," the goblin guard said, shaking off the dwarf's hand. "You've come to the wrong place if you're looking to rob someone, you black-bearded old bastard."
 
@@ -92,7 +92,7 @@ A goblin guard eyed their luggage and said, "Looks like you've had quite the hau
 
 With that, the dwarf unslung the chimaera horn from his back and showed it to the goblin. The goblin guard straightened his helmet and glanced at it. "Oh, my — that's huge… The place you want is the Pelt Acquisition Station!"
 
-He pointed to a cabin up ahead with a crowd of people and goods crammed around its door. "That's your trading post for your lot. Hurry on over. That thing's worth a lot of money — I haven't seen a chimaera horn that big in years!"
+He pointed to a cabin up ahead with a crowd of people and goods crammed around its door. "That's the trading post for your lot. Hurry on over. That thing's worth a lot of money — I haven't seen a chimaera horn that big in years!"
 
 "You hear that, Jace?" Grede turned back to look at the others behind him. "I told you it was a legendary chimaera. How could an ordinary beast have laid a hand on us? Come on, follow me!"
 
@@ -126,7 +126,7 @@ A goblin behind the counter set the broken chimaera horn on the table and ran hi
 
 "A great chimaera can summon storms!" the dwarf hunter said. "Even a Shardtooth bear wouldn't survive that kind of cold, let alone you lot. How is that possible? Look at the clothes you're wearing — I'd say you'd have trouble just crossing Winterspring. Don't think flying here in an airship is the same thing as trekking through a Winterspring blizzard! I'll bet that horn was broken off in a fight."
 
-"You and Daval Cedar have been running around Winterspring all these years, and you've ever seen an adult chimaera horn lying on the ground? That doesn't even sound like something a seasoned hunter would say," a nearby hunter muttered.
+"You and Daval Cedar have been running around Winterspring all these years, and have you ever seen an adult chimaera horn lying on the ground? That doesn't even sound like something a seasoned hunter would say," a nearby hunter muttered.
 
 "So you'd rather believe these rookies survived an attack from a great chimaera?"
 

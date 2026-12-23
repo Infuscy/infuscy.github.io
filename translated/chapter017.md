@@ -16,7 +16,7 @@ Judging by how run-down that place looked, no one had set foot inside it in a ve
 
 In the game, this was the final target of a quest chain — a skeleton warrior named Mor'Ladim who could cast Holy Light spells, and he was no joke.
 
-Back in the early versions, the players leveling here were lowbies in their twenties. Mor'Ladim patrolled as a level 35 elite, and it was all too easy for some low-level quest-runner to accidentally pull his aggro.
+Back in the early versions, the players leveling here were lowbies in the level-20 range. Mor'Ladim patrolled as a level 35 elite, and it was all too easy for some low-level quest-runner to accidentally pull his aggro.
 
 Once he was aggro'd, he'd charge into the crowd and cut down players two at a time with every swing, leaving corpses scattered everywhere in no time.
 
@@ -42,7 +42,7 @@ Thinking about this story, Jace suddenly felt something was off.
 
 Yes — that boy his own age was the future Mor'Ladim.
 
-Jace's memory of the fearsome undead warrior was of a man who already had three children, all long dead, whose wife had turned into a headstone ages ago, whose only remaining daughter had grown into a graceful young woman.
+Jace's memory of the fearsome undead warrior was of a man who had had three children, long dead, whose wife had turned into a headstone ages ago, whose only remaining daughter had grown into a graceful young woman.
 
 Logically, he should've been a middle-aged fellow. Jace had never connected him to an eighteen- or nineteen-year-old lad.
 
@@ -72,7 +72,7 @@ Jace asked, "Won't the wolves smell your scent and abandon the resting spot?"
 
 He climbed up and dusted the filth off his clothes. "We're done here. Let's go find herbs somewhere else — we can check back tomorrow. Found anything?"
 
-"No." Jace leaned on the handle of his Woodcutter's Axe against a jutting rock and caught his breath. "This is still too close to Raven Hill. Between the townsfolk and passing travelers, any herbs around here probably got picked clean long ago. And most amateurs don't know to leave the roots — they yank the whole thing out, roots and all. Year after year, even if there were herbs here, there wouldn't be any left. Our odds aren't great. We should try somewhere more remote."
+"No." Jace leaned the handle of his Woodcutter's Axe against a jutting rock and caught his breath. "This is still too close to Raven Hill. Between the townsfolk and passing travelers, any herbs around here probably got picked clean long ago. And most amateurs don't know to leave the roots — they yank the whole thing out, roots and all. Year after year, even if there were herbs here, there wouldn't be any left. Our odds aren't great. We should try somewhere more remote."
 
 Grede glanced toward the cemetery railing half-hidden in the shadows and said, "What about Grave Moss?"
 

@@ -38,7 +38,7 @@ He remembered how, back on Stonewatch, when he'd hacked at those gnolls several 
 
 Having something to compare it against, Jace finally had a tangible sense of just how much his strength had increased.
 
-Down the slope, the dwarf raised his lightning-wreathed war hammer against two gnolls fleeing southwest, slapping out the flames on their heads.
+Down the slope, the dwarf raised his lightning-wreathed war hammer against two gnolls who were fleeing southwest and slapping out the flames on their heads.
 
 "Grede! Grede!"
 
@@ -68,7 +68,7 @@ Jace laughed twice and said, "Gotta admit, it's still pretty useful."
 
 Grede nodded, looking at the gnoll on the ground still clutching its throat and writhing. "So now, we wait for their reinforcements? You think we should leave one alive here to yell and attract their attention? Otherwise if they're all dead here, those gnolls won't have any reason to come, right?"
 
-"Kill them all," Jace said. "Don't forget — they can talk. If they come over and one of them suddenly yells 'ambush!' to warn the others, what then? So they all die. There's meat and weapons in this camp — just these things alone, they'd never give them up. Surviving in this forest, forty or fifty gnolls — food wouldn't be exactly plentiful."
+"Kill them all," Jace said. "Don't forget — they can talk. If they come over and one of them suddenly yells 'ambush!' to warn the others, what then? So they all die. There's meat and weapons in this camp — just these things alone, they'd never give them up. Surviving in this forest, thirty or forty gnolls — food wouldn't be exactly plentiful."
 
 "Will Hogger get scared off?" Grede asked. "I don't think that guy's the timid type."
 

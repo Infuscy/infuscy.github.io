@@ -34,7 +34,7 @@ When Morophil said the word "Master," she put particular emphasis on it.
 
 Jace had almost never seen Morophil say anything with this much seriousness. She'd shed nearly all of her joking tone.
 
-She didn't look like a succubus at all right now. She was more like a demon instructor delivering an important rule at some cult gathering. Especially paired with her tall, slender frame, the demon tattoos exposed between her undergarment, and those beautiful, forked long horns on her head — she looked utterly solemn.
+She didn't look like a succubus at all right now. She was more like a demon instructor delivering an important rule at some cult gathering. Especially paired with her tall, slender frame, the demon tattoos exposed between her undergarments, and those beautiful, forked long horns on her head — she looked utterly solemn.
 
 In the past, when Jace came back from the basement, Morophil would often catch the scent of succubus on him and tease him — saying he must have secretly been with Senlora, or maybe let Gakres have his way with him. Jace would just tell her impatiently to shut up, or go cool off somewhere by herself.
 
@@ -56,7 +56,7 @@ As he spoke, he pulled the Dwarvish dictionary and the elemental language tome o
 
 "Absolutely not," Jace said.
 
-She moved closer, pressed her hand to Jace's chest, and slowly lifted it with her index and middle fingers, step by step, up to his neck, his chin, his lips.
+She moved closer, pressed her hand to Jace's chest, and slowly walked her index and middle fingers, step by step, up to his neck, his chin, his lips.
 
 This demon hand, skinny enough to be all skin and bone, moved like an extreme ballet dancer. Her whole body's skin was flushed red, threaded with sickly blue veins. Ever since Morophil had gradually grown into this form, Jace had never carefully observed what her hands had become.
 
@@ -64,9 +64,9 @@ This demon hand, skinny enough to be all skin and bone, moved like an extreme ba
 
 Morophil whispered in his ear, slowly pressing his lower lip with her index finger and carefully probing into his mouth.
 
-Jace didn't resist. He let her slide her finger into his mouth past his teeth and press it to his tongue. If this was a way to make him convince her, then so be it.
+Jace didn't resist. He let her slide her finger into his mouth past his teeth and press it to his tongue. If this was a way for him to convince her, then so be it.
 
-With her finger in his mouth, catching her scent, Morophil had already gotten very good at concealing her presence. By now it rarely leaked out for Jace to sense. But Jace didn't find it unpleasant at all.
+Even with her finger in his mouth, her scent was faint; Morophil had already gotten very good at concealing her presence. By now it rarely leaked out for Jace to sense. But Jace didn't find it unpleasant at all.
 
 Although he could tell it was a sickly kind of heavy fragrance that could easily make people feel cloyed.
 

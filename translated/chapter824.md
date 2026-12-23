@@ -70,13 +70,13 @@ The reason they were so crazy was that they'd definitely set their eyes on the m
 
 Though most of the good stuff was hidden away, Grede's shield and weapons were already flashy enough. Who knew what other treasures might be hidden in the bag on his back?
 
-Jace forced himself to look ahead. At the lower end of the canyon's end he could already make out a blurry green — meaning that once they crossed these mountains, they'd reach Ashenvale, or at least not be far from it. These quilboar definitely wouldn't dare trespass on night elf territory. Once there, they'd have escaped with their lives.
+Jace forced himself to look ahead. At the lower end of the canyon he could already make out a blurry green — meaning that once they crossed these mountains, they'd reach Ashenvale, or at least not be far from it. These quilboar definitely wouldn't dare trespass on night elf territory. Once there, they'd have escaped with their lives.
 
 But as they ran, Vereesa suddenly stumbled ahead with a grunt, nearly tumbling off the cliff. It was the ground beneath them — vines were growing wildly, trying to entangle the three of them.
 
 "Up there! That way!" Grede swept aside the vines trying to surround him with his axe and pointed up high. "There's a quilboar shaman up there."
 
-"It barely qualifies as a shaman, Grede." Vereesa angrily nocked an arrow, drew and loosed in one fluid motion. Before Jace could even make out the quilboar priest's clothing and movements, the arrow had punched through its heavy skull and pinned it to the earthen wall behind.
+"It barely qualifies as a shaman, Grede." Vereesa angrily nocked an arrow, drew and loosed in one fluid motion. Before Jace could even make out the quilboar shaman's clothing and movements, the arrow had punched through its heavy skull and pinned it to the earthen wall behind.
 
 With the shaman's sudden death, the vines still writhing on the ground all wilted as if half-dead. But Vereesa looked ahead and cursed again. "The road ahead is covered in freshly grown vines… the path's blocked. What do we do?"
 
@@ -92,4 +92,6 @@ But in moments thick smoke billowed up, obscuring the road ahead until it couldn
 
 Grede stared blankly ahead and said, "Hard to say whether this road is harder to walk now or easier." Jace tightened his hood. "All right, I didn't really think that through just now…"
 
-"At least this kind of road is a bit more familiar to us, isn't it, dwarf?" Morophil smiled. "Though I hate to admit it, she's right," Vereesa shrugged, then turned and plunged into the smoke.
+"At least this kind of road is a bit more familiar to us, isn't it, dwarf?" Morophil smiled.
+
+"Though I hate to admit it, she's right." Vereesa shrugged, then turned and plunged into the smoke.

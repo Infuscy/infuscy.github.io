@@ -50,7 +50,7 @@ So this was why, every time he asked Khadgar or other mages to teleport him some
 
 Passing through the Kirin Tor's portal was smoother than dipping your face through a film of water — a far cry from what that mage had warned him about.
 
-Leaving the dim room, Jace stepped onto a marble platform. Nearby were battle mages holding crystal staves and wearing enchanted longswords. Before him rose a staircase, completely suspended below, commanding a view that encompassed nearly half of Lordamere Lake and the distant Alterac Mountains.
+Leaving the dim room, Jace stepped onto a marble platform. Nearby were battle mages holding crystal staves and wearing enchanted longswords. Before him rose a staircase, with nothing at all beneath it, commanding a view that encompassed nearly half of Lordamere Lake and the distant Alterac Mountains.
 
 Wind howled past. High above, amidst several floating colossal stone pillars, sat the Chamber of Air — an ancient and ornate circular platform.
 

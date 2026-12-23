@@ -84,7 +84,7 @@ She pointed into the distance. "It's coming, Jace."
 
 "A carriage," Jace said. "Looks like this is where we part."
 
-"We'll have the chance to meet again," Morgan said, raising his eyebrows in a low voice. "Put some effort in, Jace."
+"We'll have the chance to meet again," Morgan said, raising his eyebrows and lowering his voice. "Put some effort in, Jace."
 
 "What?" Jace turned his head, puzzled.
 

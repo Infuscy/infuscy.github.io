@@ -2,7 +2,7 @@
 
 The Thorium Brotherhood — of course Jace knew about the Thorium Brotherhood!
 
-The most high-level blacksmithing recipes of the level-60 era, even the forging of the legendary weapons, were all tied to the Thorium Brotherhood. No player leveling a crafting profession could get around these Dark Iron dwarves.
+The highest-level blacksmithing recipes of the level-60 era, even the forging of the legendary weapons, were all tied to the Thorium Brotherhood. No player leveling a crafting profession could get around these Dark Iron dwarves.
 
 Still, they weren't much of a power — just a small band of Dark Iron defectors. So despite their masterful craftsmanship and wealth of unique knowledge and techniques, they were chronically short-handed and still needed outside mercenaries to help them source materials and solve problems.
 
@@ -22,7 +22,7 @@ He cleared his throat and continued, "All that said — the Thorium Brotherhood�
 
 "Then let's leave it for now," Jace said. "My mentor only just reminded me about the fire elementals. If I decide to make contact with the Thorium Brotherhood, I'll let you know."
 
-"Don't tell me," Grede waved a hand. "I've got nothing to say to those Dark Iron dwarves. Go find them yourselves — you're all so fond of dark magic, you'll have plenty to talk about."
+"Don't bother." Grede waved a hand. "I've got nothing to say to those Dark Iron dwarves. Go find them yourselves — you're all so fond of dark magic, you'll have plenty to talk about."
 
 The dwarf took a swig of ale, bit into a blood sausage, and muttered under his breath, "I'll say this — the Gilded Rose's blood sausage seems to have improved. They're actually trying for the Loch Modan style. I knew the people of Stormwind would eventually get tired of these so-called 'improved-for-local-taste' fakes and crave the real original flavor… It's still a bit off, but at least it's a breakthrough. Don't you think, Jace?"
 

@@ -74,7 +74,7 @@ Vereesa explained: "A large, dragon-like flying creature, but far more savage. T
 
 "Then that's settled," Grede said.
 
-Despite the sound of a journey that would be extremely dangerous and unknown, it didn't dampen the three of their spirits in the slightest.
+Though it sounded like an extremely dangerous journey into the unknown, that didn't dampen the three of their spirits in the slightest.
 
 For Jace, the last trip to Kalimdor had been a rather good memory. The same went for Grede, of course. As for Vereesa, he couldn't be a hundred percent sure, but at least it was plain to see that she was looking forward to the coming adventure too, and eager to get back to Kalimdor as soon as possible.
 
@@ -82,7 +82,7 @@ By the end of the conversation, Grede had drunk more than the other two combined
 
 It was late by then. Jace glanced at his pocket watch — past midnight. He stepped outside the tavern and looked up at Grede, who was staring at the moon. "Want me to walk you back?"
 
-"Absolutely no need." Grede waved a hand, head tilted back. "The moon is still two. I'm fine."
+"Absolutely no need." Grede waved a hand, head tilted back. "There are still two moons. I'm fine."
 
 "There's only the Blue Child here. The White Lady is behind the wall, Grede," Vereesa reminded him.
 
@@ -100,6 +100,6 @@ Vereesa flicked one of her long ears and tilted her head. "That won't do. It's t
 
 Vereesa pointed at the inn door behind her. "Right here. I booked my own room this time." With that, she lifted the corner of her mouth slightly and asked, "What are you thinking?"
 
-"You tell me." Jace bumped her lightly. "Came all the way from Quel'Thalas to study Thalassian with a teacher, of course."
+"You tell me." Jace bumped her lightly. "When a teacher's come all the way from Quel'Thalas? Studying Thalassian, of course."
 
 The elf bit her lower lip, took his hand, and pulled him back. "Then hurry up. Miss Vereesa Windrunner, who's come all this way, is going to teach you a few words nobody else would."

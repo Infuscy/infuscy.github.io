@@ -1,6 +1,6 @@
 ## Chapter 210: Between Monsters
 
-Jace looked at the gryphon, set down his pack and cloak — damage to either of them would be a financial loss he couldn't afford.
+Jace looked at the gryphon and set down his pack and cloak — damage to either of them would be a financial loss he couldn't afford.
 
 He strode up to the beast with a swagger. Seeing his manner, the gryphon stopped barking too, slowly folding its wings and letting out a low, rumbling *oooh-oooh, oooh-oooh* — like the engine of a sports car starting up.
 
@@ -38,7 +38,7 @@ But it quickly adjusted its posture and swatted the staff aside with a claw, its
 
 The gryphon's momentum was too great. In the blink of an eye it was already upon him, its back wide open. Jace prepared to land another hit on its hind legs — but before he could, the gryphon's long tail, from God-knows-where, whipped across his neck!
 
-This blow was even harsher than a lash on a sheep. It made his head swim and his vision blur, his whole neck to chest burning with pain.
+This blow was even harsher than a lash on a sheep. It made his head swim and his vision blur, everything from his neck to his chest burning with pain.
 
 The gryphon sprang up, whirled around, and savagely snapped a bite — barely blocked by Jace's staff.
 
@@ -96,7 +96,7 @@ Grede folded his arms and explained. "If I'd told you earlier, would you have fo
 
 "Honestly, it's the first time I've ever seen a human match a gryphon in raw strength, Jace. Of course, I have no doubt that great warriors like Danath Trollbane or Anduin Lothar could take this gryphon down bare-handed — but you're far too young, and you definitely haven't undergone any rigorous strength training either. Or is it that Lordaeron men can tap into that kind of potential in a moment of crisis? Some thousands-of-years-old Alterac warrior bloodline, that sort of thing…"
 
-"I suspect it has something to do with that black dragon," Jace said, propping himself on his knees. "That time in the tower, when I drained energy from that dragon to save you — it may have had an effect on me too, not all of it coming back up."
+"I suspect it has something to do with that black dragon," Jace said, propping himself on his knees. "That time in the tower, when I drained energy from that dragon to save you — it may have had an effect on me too, if not all of it passed on to you."
 
 "Black dragon's blood?" Grede asked in surprise. "Why didn't you mention this at all before?"
 

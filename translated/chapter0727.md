@@ -26,7 +26,7 @@ The demon stepped forward furiously and brought his massive hoof stomping down. 
 
 Kallrez's enormous wing swept sideways in a wide arc, covering a huge range. This time no matter how agile Jace was, there was absolutely no dodging it — but Jace Shadowstepped again, appearing behind a distant demon and slipping past the sweep.
 
-The demon turned and locked his eyes on Jace in the distance. He clearly realized this warlock was completely off compared to the others. He immediately conjured a powerful Shadow Bolt, preparing to single out and annihilate this maggot who had deflected his attacks one after another.
+The demon turned and locked his eyes on Jace in the distance. He clearly realized this warlock was completely unlike the others. He immediately conjured a powerful Shadow Bolt, preparing to single out and annihilate this maggot who had deflected his attacks one after another.
 
 But while the demon lord was busy chasing Jace, the warlocks who had been hiding behind the stone pillars rushed out again, chanting curses to keep pressing the demon. Kallrez's Shadow Bolt had only been halfway conjured before the magic of the remaining ten warlocks staggered him a step and interrupted his casting.
 

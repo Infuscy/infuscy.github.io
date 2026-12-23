@@ -40,7 +40,7 @@ At the tunnel's end, passing through a doorway, he entered an enormous, dimly li
 
 The grand, draenei-style hall was draped with tattered purple Shadow Council banners. Leather tents and battered wooden crates were scattered everywhere.
 
-Jace looked at the members of the "Secret Cult" lying or standing about and couldn't help frowning. Whether it was the Shadow Council, the Blackrock clan, or the Dragonmaw orcs, they all seemed to be cut from the same cloth.
+Jace looked at the members of the "Cabal" lying or standing about and couldn't help frowning. Whether it was the Shadow Council, the Blackrock clan, or the Dragonmaw orcs, they all seemed to be cut from the same cloth.
 
 Whether they occupied a dwarf stronghold, a human city, or a draenei sanctum, they always ended up propping up shacks inside these grand buildings and forcing themselves through a miserable semi-nomadic existence.
 

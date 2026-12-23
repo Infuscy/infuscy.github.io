@@ -10,9 +10,9 @@ Doom'rel's Fear was nowhere near the intensity of Deathwing's nightmares. Jace r
 
 "Is everyone okay?" Jace asked.
 
-"You're the one who just got out of Thaurissan's prison." Vereesa said quietly. "All we did was sit in the tavern waiting for Morophil's news."
+"You're the one who just got out of Thaurissan's prison," Vereesa said quietly. "All we did was sit in the tavern waiting for Morophil's news."
 
-"None of us expected Thaurissan to have an artifact that tracks dragon blood. And it happened to track red dragon blood. If that thing on me was just a copy of the tablet, I wouldn't have been this unlucky." Jace said.
+"None of us expected Thaurissan to have an artifact that tracks dragon blood. And it happened to track red dragon blood. If that thing on me was just a copy of the tablet, I wouldn't have been this unlucky," Jace said.
 
 "Speaking of dragon blood." Vereesa tilted her head toward the tavern. "You should go comfort that little black dragon. I think she was even more worried about you than I was."
 
@@ -28,15 +28,15 @@ Behind them, Needleflame spotted the warlock at the entrance and immediately pou
 
 Jace glanced over her shoulder to make sure no Dark Iron dwarves were nearby, then hugged her head and asked, "Why 'again'?"
 
-"Because of that eye before." The little black dragon mumbled.
+"Because of that eye before," the little black dragon mumbled.
 
 "Remember what we agreed on, Needleflame?" Jace held her little black face, looking into her slightly yellowish pupils. "If anyone's to blame, it's me — the one who sent you on this dangerous mission. And we don't dwell on it."
 
-"We don't dwell on whether it was wrong or whose fault it was." Needleflame added quietly.
+"We don't dwell on whether it was wrong or whose fault it was," Needleflame added quietly.
 
-"Exactly." Jace said.
+"Exactly," Jace said.
 
-"It's not just today. It's always been like this for our group, Needleflame." Vereesa said from the side. "No matter how many times that gryphon rider nearly got us all killed because he's too thick-skulled to think twice, we don't hold a grudge."
+"It's not just today. It's always been like this for our group, Needleflame," Vereesa said from the side. "No matter how many times that gryphon rider nearly got us all killed because he's too thick-skulled to think twice, we don't hold a grudge."
 
 "Just like no matter how many times this ranger thinks she can get us out of danger and instead gets us surrounded in a pit with arrows and spears pointed at us, we don't blame her." Grede snorted.
 
@@ -50,7 +50,7 @@ Needleflame finally burst out laughing. Jace ruffled her black hair. "You're an 
 
 "You mean that dwarf emperor agreed?" The black dragon grabbed Jace's hand, looking up excitedly.
 
-"He agreed." Jace said.
+"He agreed," Jace said.
 
 "I've been wanting to take down those flame guards for a long time!" Needleflame clenched her little fist and shook it. "I, Needleflame, on behalf of the Blackwing Legion, will show those flames what real fire looks like! I'll show that damn lava what real lava looks like!"
 
@@ -60,17 +60,17 @@ Needleflame finally burst out laughing. Jace ruffled her black hair. "You're an 
 
 Jace said, "He agreed that once Executus is defeated, he'll take control of the soldiers he commands in Shadowforge City — including the Anvilrage Legion — to restrain the pyromancers and Ragnaros's other loyal servants, buying us time to destroy the fire runes."
 
-"So the Thaurissan family isn't as crazy as the stories from Aerie Peak say." Grede said.
+"So the Thaurissan family isn't as crazy as the stories from Aerie Peak say," Grede said.
 
-"His ancestors aren't the same as him." Jace said. "But when he talked about his position, he said he's willing to help the Alliance — not join it. Which means even if we cut the connection between the Firelands and Blackrock Mountain for him and help him retake Blackrock Spire, he still might not reconcile with the other two dwarf clans. But all of this depends on our plan going smoothly. If we fail to kill the Majordomo, he'll help the fire elementals hunt us down. So we need to be prepared to face the entire Shadowforge City if we have to."
+"His ancestors aren't the same as him," Jace said. "But when he talked about his position, he said he's willing to help the Alliance — not join it. Which means even if we cut the connection between the Firelands and Blackrock Mountain for him and help him retake Blackrock Spire, he still might not reconcile with the other two dwarf clans. But all of this depends on our plan going smoothly. If we fail to kill the Majordomo, he'll help the fire elementals hunt us down. So we need to be prepared to face the entire Shadowforge City if we have to."
 
-"Somehow that actually makes me feel better." Grede said. "If he hadn't said that, I'd have thought this emperor was some Bronzebeard in disguise."
+"Somehow that actually makes me feel better," Grede said. "If he hadn't said that, I'd have thought this emperor was some Bronzebeard in disguise."
 
 Vereesa said, "According to the books I've read about Shadowforge City, the earliest Dark Iron clan were skilled smiths, but their skin wasn't as dark as it is today. When they were in Ironforge, they liked studying magic, but they weren't as irritable and volatile as they are now. I think Ragnaros's blessing changed them into what they are. Once they're truly free from the flames' control, things might gradually improve."
 
-"Only a fool would believe what elf books say about dwarves." Grede said. "I don't buy that these black dwarves here would drop their bad habits just because they shake off their chains. Even if you dumped them in the ice and snow of Northrend, the ground under their feet would melt into a puddle!"
+"Only a fool would believe what elf books say about dwarves," Grede said. "I don't buy that these black dwarves here would drop their bad habits just because they shake off their chains. Even if you dumped them in the ice and snow of Northrend, the ground under their feet would melt into a puddle!"
 
-"Being a dwarf doesn't mean you know your cousins." Vereesa said. "The author of that book — Magister Lothos Riftwaker — has been to Shadowforge City more times than I can count. And if I'm not mistaken, this is your first time here."
+"Being a dwarf doesn't mean you know your cousins," Vereesa said. "The author of that book — Magister Lothos Riftwaker — has been to Shadowforge City more times than I can count. And if I'm not mistaken, this is your first time here."
 
 Jace didn't really remember the name Lothos, but the surname Riftwaker rang a bell. The author of the book Vereesa mentioned seemed to be that blood elf mage who stood at the bottom of Blackrock Mountain in the game, asking players to explore Molten Core — the one who could then teleport players inside.
 

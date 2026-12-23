@@ -2,7 +2,7 @@
 
 By the time they made it back to Stormwind, it was already the middle of the next night. Jace and Grede had followed the patrol back to Eastvale, then pushed on without rest the whole way — they didn't even stop in Goldshire, because if they'd paused any longer, they'd have been late for work the next day.
 
-That evening Jace had the imp keep copying books, and come morning he'd overslept again.
+That night Jace had the imp keep copying books, and come morning he'd overslept again.
 
 He didn't even bother with a bath, just rushed straight into the Mage Quarter. The moment he threw open the door to Malin's study, he found Master Malin and his daughter Amy Malin already inside.
 
@@ -18,7 +18,7 @@ Amy laughed. "You're some assistant... you haven't even collected your first pay
 
 "Numbered? You don't have to fire him, Father," Amy said. "After all, a trip to Stonewatch is genuinely dangerous right now. I was only joking just now."
 
-Malin held up the letter. "A message from Master Andromath, sent by His Majesty from Stonewatch."
+Malin held up the letter. "A message to Master Andromath, sent by His Majesty from Stonewatch."
 
 Amy took the letter from Malin, glanced at it, and said in disbelief, "Stonewatch was attacked by gnolls? How come we haven't heard a word of this down here... Jace Sesso is the hero of the Stonewatch crisis? Is that how your hand got injured? The gnolls..."
 
@@ -34,7 +34,7 @@ Jace looked at her and said in a joking tone, "I figure even if I've got no magi
 
 Amy paused for a moment. "A direct command from the King?"
 
-Malin said, "Strictly speaking, it's a personal request — but in practice, both the Wizard's Sanctum and the Royal Mages serve the Crown, so the King could easily have phrased it as a command. He's only just returned to his throne and wants to leave a good impression on everyone. That was probably Lord Bolvar Fordragon's advice. As a matter of fact, I'd been hoping Mr. Jace Sesso would get a chance to study magic — it's just that the academy has certain regulations, and if he became an apprentice, it would be of greater assistance to my research."
+Malin said, "Strictly speaking, it's a personal request — but in practice, both the Wizard's Sanctum and the Court Mages serve the Crown, so the King could easily have phrased it as a command. He's only just returned to his throne and wants to leave a good impression on everyone. That was probably Lord Bolvar Fordragon's advice. As a matter of fact, I'd been hoping Mr. Jace Sesso would get a chance to study magic — it's just that the academy has certain regulations, and if he became an apprentice, it would be of greater assistance to my research."
 
 "Whether you study under Master Andromath or myself — that decision ultimately rests with you." He looked at Jace and continued, "Master Andromath specializes in Arcane evocation, with a focus on frost magic. His path is more offensive in nature. I, on the other hand, am more skilled in transmutation and protective wards, with some research into fire magic as well. Mr. Jace Sesso, if you truly intend to walk this road, this choice is very important. Don't consider the relationship between us — think it through carefully."
 

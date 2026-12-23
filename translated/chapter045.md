@@ -12,7 +12,7 @@ The words had barely left him before he leaned back in the chair beside him. "Th
 
 Jace let out a grunt of a laugh that made every bitten spot on his body throb.
 
-After eating at Lakeview Farm — it had been a long time since he'd had a meal with this much meat — he'd figured the wolf meat would be tough and gamey, like the worg meat in Duskwood. But it wasn't that strange, actually. More like donkey meat he'd had before, and pretty tasty at that.
+Before eating at Lakeview Farm — it had been a long time since he'd had a meal with this much meat — he'd figured the wolf meat would be tough and gamey, like the worg meat in Duskwood. But it wasn't that strange, actually. More like donkey meat he'd had before, and pretty tasty at that.
 
 Then again, when he thought about it, wasn't this basically dog meat?
 

@@ -1,6 +1,6 @@
 ## Chapter 1575: Executus
 
-The Twilight's Hammer column left the Dark Iron dwarves behind and continued up the mountain path. This was a carved trail winding around the hill -- not only steep but shrouded in ash. The air seared the lungs with every breath, thick with the choking stench of cinders. No mortal could survive here even for a moment.
+The Twilight's Hammer column left the Dark Iron dwarves behind and continued up the mountain path. This was a carved trail winding around the hill -- not only steep but shrouded in ash. The air seared the lungs with every breath, thick with the choking stench of cinders. No unprotected mortal could survive here for long.
 
 As the switchback brought them to the other side, the dwarves' prayers faded into indistinct noise. Vereesa tapped Jace's shoulder from behind and pointed down into the ash haze.
 
@@ -32,7 +32,7 @@ Under the watchful gaze of two Flamewaker guards holding fire tridents by the en
 
 "We are late, Your Majesty." Gerstahn bowed.
 
-"The Majordomo Executus will soon descend upon the throne. The ritual is about to begin, Lord Gerstahn. You have arrived just in time." Thaurissan said respectfully. "In the name of the Firelord, may this ritual proceed smoothly."
+"The Majordomo Executus will soon descend upon the throne. The ritual is about to begin, Lord Gerstahn. You have arrived just in time," Thaurissan said respectfully. "In the name of the Firelord, may this ritual proceed smoothly."
 
 "In the name of the Firelord." Gerstahn echoed.
 
@@ -90,7 +90,7 @@ Jace looked around. Good. None of the Flamewakers present had sensed the Sulfuro
 
 Partly that was because this was Molten Core itself, overflowing with Sulfuron flames, which would mask the hammer's magic to some degree. But it also showed how hard Needleflame was working to keep the magic from leaking. She was bearing too much.
 
-Under the pain, the hammer problem was at least shared now. The issue was: how were they supposed to deal with this unexpected Flamewaker lord?
+At least, through the pain, the burden of the hammer was shared now. The issue was: how were they supposed to deal with this unexpected Flamewaker lord?
 
 The Sulfuron Harbinger was a pure fighter. No fancy magic. But as the Firelord's and Executus's most trusted lieutenant, his strength couldn't be underestimated. This complicated things considerably.
 

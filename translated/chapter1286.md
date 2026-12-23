@@ -4,7 +4,7 @@
 
 The demon's voice called softly by his ear. Jace opened his eyes wearily — last night's chaos had blurred to the point where he could barely tell dream from reality.
 
-Morophil was reclining beside him, her faintly flickering demonic eyes fixed on him. Her pale-pink skin was fully exposed from above, dark-purple evil veins showing through. Jace's heart gave a throb, but below the waist it was already starting to ache.
+Morophil was reclining beside him, her faintly flickering demonic eyes fixed on him. Her pale-pink upper body was fully exposed, dark-purple evil veins showing through. Jace's heart gave a throb, but below the waist it was already starting to ache.
 
 It was already morning. Beyond the narrow window, the lightning churning in the black clouds in the distance was a bit too glaring.
 
@@ -16,7 +16,7 @@ The Morophil of today was no longer an opponent he could easily subdue. Or had s
 
 "What is it?" Jace rubbed his eyes and muttered.
 
-The demon said, "A dwarven soldier came by earlier and told me that General Turalyon arrived at Wildhammer Stronghold this morning…"
+The demon said, "A dwarven soldier came by earlier and told me that General Turalyon is arriving at Wildhammer Stronghold this morning…"
 
 "This morning?!"
 

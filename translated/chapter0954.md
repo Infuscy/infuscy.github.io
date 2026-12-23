@@ -74,7 +74,7 @@ The orc moved his lips but didn't dare speak. Inside the cage, Denton Het coughe
 
 "That would be me." Morophil had crept up behind the orc at some point and spoke softly. "I specialize in extracting the souls of pitiful mortals for my master."
 
-"Think about it — you drag this filthy human all the way up to Blackrock Spire, right in front of Lord Nefarius. Now think about what he'll do with you." Jace said.
+"Think about it — you drag this filthy human all the way up to Blackrock Spire, right in front of Lord Nefarius. Now think about what he'll do with you," Jace said.
 
 The orc stared blankly at Jace, then at the human. Morophil smiled and sidled up to Jace, leaning against his broad shoulder and swishing her long tail back and forth.
 
@@ -100,7 +100,7 @@ Morophil gave a soft laugh in Demonic: "These orc soldiers have weaker wills tha
 
 "I won't tell you anything. Kill me!" Het roared.
 
-Jace grabbed the chain binding the man's ankles and dragged him. Het screamed curses behind him but was just as powerless as he was hauled all the way to an abandoned dwarf ruin off the path.
+Jace grabbed the chain binding the man's ankles and dragged him. Het screamed curses behind him but was powerless to resist as he was hauled all the way to an abandoned dwarf ruin off the path.
 
 "I love your fighting spirit." Jace tossed him forward. "Now run. Let me feel the tenacity in your soul — that'll make the soul shard I extract all the more potent."
 

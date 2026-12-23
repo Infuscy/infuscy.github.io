@@ -2,7 +2,7 @@
 
 Humans and Dark Iron dwarves hadn't reached the point of mortal enmity, but relations were generally cold to hostile. If someone found out he was hiding Dark Iron dwarf belongings, it wouldn't look good.
 
-Arriving at the Slaughtered Lamb, Gakin was sitting at a table rifling through something. He'd grown quite a bit of beard lately and looked a decade older.
+When Jace arrived at the Slaughtered Lamb, Gakin was sitting at a table rifling through something. He'd grown quite a bit of beard lately and looked a decade older.
 
 The table was piled with all sorts of books, and even some strange objects Jace had never seen before — branches, bird claws, and so on. Probably ritual implements and casting materials scavenged from who-knows-where.
 
@@ -22,7 +22,7 @@ Jace planned to tell him about the spell part, but hold back on the matter of sa
 
 If he laid everything out too clearly and had this much success in such a short time, it might draw suspicion.
 
-Arriving in front of the alchemy lab, Ursula was busy organizing books. The lab was rarely this tidy and bright.
+When he reached the alchemy lab, Ursula was busy organizing books. The lab was rarely this tidy and bright.
 
 Jace coughed from the doorway. She looked up, and the moment she saw Jace's face her eyes lit up.
 
@@ -56,7 +56,7 @@ Ursula shot him a glare, then pulled out two minor mana potions and a healing po
 
 Ursula asked again, "By the way, when are you planning to come learn potion-making?"
 
-"This afternoon?" Jace said. "Weekend or Monday should work."
+"Afternoons?" Jace said. "Weekend or Monday should work."
 
 "Evenings," Ursula said. "I'm usually here in the evenings. I prefer catching up on sleep in the afternoon."
 

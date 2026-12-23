@@ -10,13 +10,15 @@ Vic laughed. "How's the Orcish?"
 
 "Golkosh!" the orc growled.
 
-The smile on Vic's face vanished in an instant. His eyes went wide with shock. Jace said. "Believe me now?"
+The smile on Vic's face vanished in an instant. His eyes went wide with shock. Jace said, "Believe me now?"
 
 Vic nodded. "Now I truly believe you, Jace."
 
 Jace chanted the incantation again and returned to his original form. He took a sip of wine, set down his glass, and said, "That's how I got into Grim Batol. Every last one of those orcs was completely taken in by me, just like you were."
 
-"If I put on that cloak and chant the spell, would I turn into a female orc?" Henny asked curiously. "Er... you'd better not..." Jace hesitated. Vic looked over in surprise too.
+"If I put on that cloak and chant the spell, would I turn into a female orc?" Henny asked curiously.
+
+"Er... you'd better not..." Jace hesitated. Vic looked over in surprise too.
 
 Henny immediately laughed. "I'm only joking..."
 

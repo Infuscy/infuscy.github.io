@@ -4,9 +4,9 @@ Before dawn, the sky was still ink-blue. The streets of Dalaran were empty, but 
 
 Antonidas led a group of Kirin Tor mages — including Khadgar and Jace's group — hurrying through the corridors toward the descending staircase that led to the Arcane Vault.
 
-"During the hearing, we received no alarms from the Arcane Vault... Jace Sesso." Antonidas asked as they walked. "What made you think it could be Ansirem?"
+"During the hearing, we received no alarms from the Arcane Vault... Jace Sesso," Antonidas asked as they walked. "What made you think it could be Ansirem?"
 
-"It's difficult to explain the source of my intelligence in such a short time, Master Antonidas." Jace said. "But if there has been a misunderstanding, I will apologize to Master Runeweaver in person."
+"It's difficult to explain the source of my intelligence in such a short time, Master Antonidas," Jace said. "But if there has been a misunderstanding, I will apologize to Master Runeweaver in person."
 
 "The situation is tense now. Demons lurk across Lordaeron. Everyone's nerves are on edge. Some misunderstandings are only natural."
 
@@ -66,23 +66,23 @@ Watching Modera leave the vault gates with several Kirin Tor mages, Jace suddenl
 
 "Is the magical power source of this vault the Eye of Dalaran, Master Antonidas?" Vereesa asked. "Could you forcibly remove this vault's magical seal by turning off the Eye of Dalaran?"
 
-"No." Antonidas said. "Ever since the Eye of Dalaran was stolen by Deathwing and Kel'Thuzad and taken to Draenor, the vault's power source has been replaced. What it is now... is classified information that can only be disclosed after authorization by the Council of Six."
+"No," Antonidas said. "Ever since the Eye of Dalaran was stolen by Deathwing and Kel'Thuzad and taken to Draenor, the vault's power source has been replaced. What it is now... is classified information that can only be disclosed after authorization by the Council of Six."
 
 "But I can reveal this much, Ranger Lord — while I do have the ability to forcibly strip all the seal runes from this vault, it would still take at least a week to complete the casting. Because after that theft of the Eye of Dalaran, this vault's defenses were reinforced at least twice — to prevent any single member of the Council of Six from entering or exiting alone within a short time."
 
 "And the second reinforcement was designed and led by Master Runeweaver himself, around Winter Veil," Archmage Alturus added.
 
-"So if the Book of Medivh has been stolen, it could have been over half a year?" Jace asked. "But there was no inspection in that time?"
+"So if the Book of Medivh has been stolen, it could have been gone for over half a year?" Jace asked. "But there was no inspection in that time?"
 
-"The vault has not yet been opened, Master Jace Sesso. Nothing is certain yet." Alturus said.
+"The vault has not yet been opened, Master Jace Sesso. Nothing is certain yet," Alturus said.
 
-"Then start today." Antonidas declared. "Prepare for an emergency magical disconnection. Since Archmage Ansirem Runeweaver has been placed on the wanted list, the defensive measures he designed and led can no longer be trusted."
+"Then start today," Antonidas declared. "Prepare for an emergency magical disconnection. Since Archmage Ansirem Runeweaver has been placed on the wanted list, the defensive measures he designed and led can no longer be trusted."
 
 "Yes, Master Antonidas." The battle mages guarding the vault replied in unison.
 
 "But we can't just wait seven more days." Jace looked at the people behind him. "Runeweaver was already the head of the team escorting this grimoire back from Stormwind a year ago. He could have tampered with it during that process."
 
-"I'll go back to the Quel'Thalas embassy immediately and have the Farstriders join the pursuit." Vereesa said. "A Nathrezim can't shake off a possessed mage easily. It wouldn't be silent. Either we find a dying Runeweaver, or we find a demon on the run."
+"I'll go back to the Quel'Thalas embassy immediately and have the Farstriders join the pursuit," Vereesa said. "A Nathrezim can't shake off a possessed mage easily. It wouldn't be silent. Either we find a dying Runeweaver, or we find a demon on the run."
 
 "I think, Jace..." Khadgar pointed at the black magical vault. "Even if the Book of Medivh really isn't inside anymore, they don't have the room to perform a summoning ritual anytime soon."
 
@@ -98,7 +98,7 @@ Antonidas took a ring from among his many insignias and handed it to Jace. "Show
 
 "Thank you, Master." Jace took the ring.
 
-"Don't thank me. This is the Kirin Tor's promise." Antonidas said. "Full cooperation in investigating the demonic infiltration within the Alliance."
+"Don't thank me. This is the Kirin Tor's promise," Antonidas said. "Full cooperation in investigating the demonic infiltration within the Alliance."
 
 Jace nodded. Khadgar immediately said, "I'm coming with you, Jace."
 
@@ -116,7 +116,7 @@ Jace's lips moved. But looking at the smile on Kel'Thuzad's face, he said nothin
 
 "Thank you very much for your assistance, Master Kassan."
 
-"Just doing my duty, Master Sesso." Kassan replied.
+"Just doing my duty, Master Sesso," Kassan replied.
 
 "You didn't ask him anything, Jace?" Khadgar asked, bewildered, but ultimately had to bow to Archmage Kassan and quickly follow.
 

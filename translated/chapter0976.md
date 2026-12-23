@@ -58,13 +58,13 @@ Hearing "Yulda," Jace felt his heart skip—because in Dwarvish, that name was t
 
 Roccor continued, "Without an effective means of dealing with Victor Nefarius's pets, your situation will only grow more precarious. This is no time to be picky—the Firelord and the Majordomo are most displeased with the stalemate."
 
-Judging from the ugly look on the female dwarf's face, Roccor's attitude toward the Firelord was no idle boast.
+Judging from the ugly look on the female dwarf's face, Roccor's mention of the Firelord was no empty threat.
 
 "Rest assured, lady, this has nothing to do with demons," Jace said. "My apprentice Suomola and I have both studied Draconic, and I have extensive experience fighting black dragons myself—so much so that I've become a target for their hunts. For us, cracking this incantation is an absolute win-win. You needn't worry I'll leak anything to the black dragons."
 
 "In that case." The female dwarf spoke in Draconic with a thick dwarven accent. "I will take you to the Rune Vault."
 
-"My thanks." Jace replied in Draconic.
+"My thanks," Jace replied in Draconic.
 
 He glanced at Sola, his eyes saying they were finally in—but Sola was silent beside him.
 
@@ -72,4 +72,4 @@ A wave of barely suppressible disgust was already rippling through her. If this 
 
 Sola shot Jace a helpless look. Jace could only lift his eyebrows to say there was nothing to be done about it.
 
-She had no idea how much more the Dark Iron dwarves would "profane" their language before this was over—what kind of torment would that be for her? Still, you could call it a form of "worldly" cultivation, couldn't you?
+He had no idea how much more the Dark Iron dwarves would "profane" their language before this was over—what kind of torment would that be for her? Still, you could call it a form of "worldly" cultivation, couldn't you?

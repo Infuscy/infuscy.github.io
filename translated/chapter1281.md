@@ -24,7 +24,7 @@ A patrolling gryphon rider outside the window seemed to glance this way, but did
 
 "Guesswork," Jace said offhandedly, feeling a little guilty. "Guesswork based on the Shadow Council orcs' descriptions and the rumors. It's just that I don't know Drain Soul magic myself and wasn't familiar with this area at all, so I didn't think to look in this direction at first."
 
-"That's normal," Khadgar said. "Besides demons, there are very few mortals who have truly mastered Drain Soul magic. To this day, the ones with clear evidence of having cast this spell are Gul'dan and Ner'zhul, the leader of the guardian spirits of Auchindoun — the deceased former Auchenai exarch and his deputies."
+"That's normal," Khadgar said. "Besides demons, there are very few mortals who have truly mastered Drain Soul magic. To this day, the ones with clear evidence of having cast this spell are Gul'dan and Ner'zhul, as well as the leader of the guardian spirits of Auchindoun — the deceased former Auchenai exarch and his deputies."
 
 "Because the eredar were already extremely skilled at controlling souls before they joined the Burning Legion," Morophil said, staring at Kil'jaeden's grimoire. "And the draenei... are eredar."
 
@@ -38,7 +38,7 @@ Following Khadgar down the stairs, Jace asked, "You didn't try to learn that inc
 
 "Learn Drain Soul?" Khadgar couldn't help but laugh twice. "Are you trying to get me thrown in the Violet Hold, Jace? I may not be that fond of the Kirin Tor, but I'm not that detached. I'd like to keep wearing this ring a few more days."
 
-"Don't forget, Council member Kel'Thuzad has already been warned just for showing a slight interest in soul magic, because it touched on the field of necromancy. Now the Order of Tirisfal is already a name without substance. No one dares to touch the bad luck from that demon disaster in Dalaran two thousand years ago anymore. I'm certainly no different. Even though I learned a lot about what demons, the Shadow Council and the Auchenai can achieve with the power of souls through that book, I never actually tried to do it."
+"Don't forget, Council member Kel'Thuzad has already been warned just for showing a slight interest in soul magic, because it touched on the field of necromancy. Now the Order of Tirisfal is already a name without substance. No one dares to court a repeat of that demon disaster in Dalaran two thousand years ago anymore. I'm certainly no different. Even though I learned a lot about what demons, the Shadow Council and the Auchenai can achieve with the power of souls through that book, I never actually tried to do it."
 
 "Kel'Thuzad has already been thrown into the Violet Hold for cooperating with the black dragon, Archmage," Jace said.
 
@@ -68,7 +68,7 @@ Waking up in a monastery, not knowing which farmstead or military camp it was, f
 
 But that game world full of curiosity and joy had already left him. What he faced now were cold dwarven stone walls, dazzling black stairways, anxious air reeking of fel energy, countless demons buried among the abyss and the spikes — and he had already walked a road with no turning back.
 
-"This is the one," Khadgar pulled a book off a shelf and handed it to Jace. Jace could still feel the residual draenei crystal mana on it.
+"This is the one." Khadgar pulled a book off a shelf and handed it to Jace. Jace could still feel the residual draenei crystal mana on it.
 
 The archmage flipped through the book to the page recording the incantations, glanced at the silver Kirin Tor Ring of Trust on Jace's finger, and said: "When you take this book to the Kirin Tor in the future, don't tell them I studied the contents inside carefully. I really don't want to save the world only to spend the rest of my life adrift in an endless sea of reports and investigations."
 
@@ -76,4 +76,4 @@ Jace smiled and nodded. "I'll study this book carefully tonight, Archmage."
 
 "You should get a good night's sleep tonight. There's plenty of time to study it tomorrow. If you plan to summon a demon to help you try Drain Soul, you can use the basement — there's no anti-summoning circle down there," Khadgar said, pointing up. "Up there, you can't summon a demon out, unless you blow up that magic crystal I brought from Dalaran with Shadowflame."
 
-Jace looked at Khadgar's eyes, squeezed narrow by wrinkles, with a hint of suspicion. Even though this guy claimed he didn't know anything, he was an old hand at the various tricks warlocks used to test magic. It really wasn't a loss for the Burning Legion and the Shadow Council to have been defeated by him.
+Jace looked at Khadgar's eyes, squeezed narrow by wrinkles, with a hint of suspicion. Even though this guy claimed he didn't know anything, he was an old hand at the various tricks warlocks used to test magic. It was really no wonder the Burning Legion and the Shadow Council had been defeated by him.

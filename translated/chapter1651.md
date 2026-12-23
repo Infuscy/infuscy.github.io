@@ -32,7 +32,7 @@ Behind the banner, past a burning brazier, was a doorway that had not fully coll
 
 "What door?" Vaelastrasz asked.
 
-"The one the dragonkin are guarding." The ranger said. "That's a magical door. Can't you see it? A barrier made of shadow energy."
+"The one the dragonkin are guarding," the ranger said. "That's a magical door. Can't you see it? A barrier made of shadow energy."
 
 They crouched lower and found a better angle. Sure enough, Jace could now spot part of a shadow barrier through the gaps in the fallen rocks.
 
@@ -48,7 +48,7 @@ Was this the power of the corrupted egg laid by Sinestra, Deathwing's queen? No 
 
 Jace checked his potion pouch. "If I use a Destruction Potion, I should be able to manage."
 
-"Are you sure you want to use a Destruction Potion? We haven't even seen a real black dragon yet." Vereesa whispered. "Damn it. One problem after another."
+"Are you sure you want to use a Destruction Potion? We haven't even seen a real black dragon yet," Vereesa whispered. "Damn it. One problem after another."
 
 Vaelastrasz scratched his brow. "Wyrmthalak must have set up the barrier to guard against assassins and thieves like us."
 
@@ -60,9 +60,9 @@ Vaelastrasz lowered his voice. "You killed the Spirelord's father and wounded hi
 
 "I'm not trying to doubt you. I just want to know what they know, so we can find a way..." Jace said.
 
-"Don't forget we have a black dragon here, everyone. A genuine black dragon!" The imp whispered. "Dragonkin obey their masters. Just have her go down and order them to open the door!"
+"Don't forget we have a black dragon here, everyone. A genuine black dragon!" the imp whispered. "Dragonkin obey their masters. Just have her go down and order them to open the door!"
 
-"No." Vaelastrasz said. "If she were a black dragon from the Spire, that would be fine. But Needleflame doesn't have a trace of shadow essence. The difference is too obvious. Even I can sense it immediately, let alone a commander like Wyrmthalak."
+"No," Vaelastrasz said. "If she were a black dragon from the Spire, that would be fine. But Needleflame doesn't have a trace of shadow essence. The difference is too obvious. Even I can sense it immediately, let alone a commander like Wyrmthalak."
 
 "Then can we add some shadow essence?" Vereesa looked at Jace. "Do you have any shadow artifact on you? Perhaps Needleflame could wear it to fool them."
 
@@ -96,7 +96,7 @@ Another boom echoed from above, shaking the entire Spire. This time it did not s
 
 "Just like when you commanded the dragonkin back in the Blade's Edge Mountains. No different," the red dragon said.
 
-"I've... never done that." Needleflame mumbled. This black dragon... Vaelastrasz sighed softly.
+"I've... never done that," Needleflame mumbled. This black dragon... Vaelastrasz sighed softly.
 
 "Just command them like you threatened those orcs back in Auchindoun," Jace said. "Tell them you have important news for Wyrmthalak directly — something about the demon summoner outside. The key is not to make them suspicious. Put on that confidence befitting the Blackwing Prince's daughter. And we're doing this for speed, Needleflame. If they don't fall for it, I still have two Destruction Potions to back us up."
 

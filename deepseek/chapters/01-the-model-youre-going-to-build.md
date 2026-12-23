@@ -42,7 +42,7 @@ From V1 to V4.1, the cache became 437 times smaller. Four ideas did it, one afte
 
 - **Smaller entries.** From V2 to V3.2, a layer stores only a short summary of each token, and rebuilds the rest from it ([chapter 7](07-smaller-entries.md)).
 - **Fewer entries.** V4 merges neighbouring tokens, up to 128 of them, into one entry ([chapter 8](08-fewer-entries.md)).
-- **Fewer layers that store.** In V4.1, only 4 of the 40 layers make entries. The others read theirs ([chapter 9](09-reading-with-half-the-network.md), [chapter 10](10-fewer-layers-that-store.md)).
+- **Fewer layers that store.** In V4.1, only 4 of the 40 layers make long-range entries, and 34 others read them ([chapter 9](09-reading-with-half-the-network.md), [chapter 10](10-fewer-layers-that-store.md)).
 - **Fewer bits.** V4 used 8 bits for most numbers in the cache, and V4.1 uses 4 ([chapter 11](11-fewer-bits.md)).
 
 None of these is free. Each loses something, and the chapters show what it is and how the model makes up for it. One thing keeps the losses small. Every layer also stores the last 128 tokens in full, in a window that moves along with the text. That takes another 2.7 MB for a session, however long it gets.

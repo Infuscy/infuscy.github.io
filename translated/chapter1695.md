@@ -10,15 +10,15 @@ The dwarf was leaning against the wall, looking out over the Stormwind City dist
 
 "What about yours?" Jace asked.
 
-"In Shadowforge City." Grede replied. "A godforsaken place where no one who knows me can see it, and the people who can see it don't know me. And Dagran Thaurissan is probably looking for an excuse to tear it down every day. How could a Wildhammer statue be allowed in the Dark Iron Empire?"
+"In Shadowforge City," Grede replied. "A godforsaken place where no one who knows me can see it, and the people who can see it don't know me. And Dagran Thaurissan is probably looking for an excuse to tear it down every day. How could a Wildhammer statue be allowed in the Dark Iron Empire?"
 
 Jace chuckled. "How's your wound?"
 
-"Good enough to punch a thunder lizard to death." Grede said. "Don't worry about me. I'm fully prepared for the upcoming trip to Kalimdor. In fact... maybe a little too prepared."
+"Good enough to punch a thunder lizard to death," Grede said. "Don't worry about me. I'm fully prepared for the upcoming trip to Kalimdor. In fact... maybe a little too prepared."
 
 "Oh?" Jace asked. "What do you mean?"
 
-"Tell me." The dwarf asked. "Is there any point in me coming back here?"
+"Tell me," the dwarf asked. "Is there any point in me coming back here?"
 
 Jace didn't know what to say for a moment. He just leaned against the wall, stunned. Finally, he coughed into his hand and said, "Weren't you just saying you'd break into Dalaran's prison to rescue me, and then we'd escape together?"
 
@@ -40,7 +40,7 @@ Jace didn't know what to say for a moment. He just leaned against the wall, stun
 
 Grede said, "Grim Batol is already on the right track. You and I brought High Thane Kurdran back. We met the Dragonqueen. Now even the Anvil of Khardros is back in operation. And don't make it sound like I'm walking off to the edge of the world never to return. If you get into trouble over here, you can send word through the wind or fire elementals, and I'll come right back. Don't underestimate me -- I can hear the elementals too. And they'd be happy to do you that favor."
 
-"You've really thought this through." Jace said. "So you're sure you want to stay in Kalimdor?"
+"You've really thought this through," Jace said. "So you're sure you want to stay in Kalimdor?"
 
 Grede hemmed and hawed for a while, then flailed his arms. "Don't say 'sure' or 'not sure,' dammit."
 
@@ -56,13 +56,13 @@ Grede hemmed and hawed for a while, then flailed his arms. "Don't say 'sure' or 
 
 "You lost to Needleflame again?" Jace asked.
 
-"Hmph, you son of a..." The dwarf muttered. "I'm not drunk. Just a bit confused. My brain's having trouble turning. Maybe this means this bizarre, long journey is finally coming to an end. Subtitle -- 'The Legendary Adventures of Jace Sesso the Warlock and Former gryphon rider Grede Thunderfist.'"
+"Hmph, you son of a..." The dwarf muttered. "I'm not drunk. Just a bit confused. My brain's having trouble turning. Maybe this means this bizarre, long journey is finally coming to an end. Subtitle -- 'The Legendary Adventures of Jace Sesso the Warlock and Former Gryphon Rider Grede Thunderfist.'"
 
 He stared blankly at a painting on the wall for a moment. "I'm getting sleepy. I'll just crash here tonight. Tell me a story."
 
 "What story?" Jace asked.
 
-"A bedtime story. Like the one I just described." Grede said. "My dad used to tell me stories like that. Amazing ones. Like the green dragon deep in the Hinterlands forest... Dammit, I should ask Sola if she knows that dragon. I can't believe I never thought to ask all these years. Hurry up and tell me something interesting."
+"A bedtime story. Like the one I just described," Grede said. "My dad used to tell me stories like that. Amazing ones. Like the green dragon deep in the Hinterlands forest... Dammit, I should ask Sola if she knows that dragon. I can't believe I never thought to ask all these years. Hurry up and tell me something interesting."
 
 Jace thought for a moment, then sat down beside him. "Once upon a time, there was a druid."
 
@@ -102,11 +102,11 @@ Jace just let the dwarf's enormous head rest on his shoulder, until he stopped h
 
 "I should have guessed. I just came from the Farstriders and wondered why Needleflame looked so happy." Vereesa chuckled softly. She raised her eyes. "What about you? I felt like you had something on your mind today, Jace. I barely saw you at the banquet."
 
-"I'm fine, Vereesa. I just want to see my parents as soon as possible." Jace said.
+"I'm fine, Vereesa. I just want to see my parents as soon as possible," Jace said.
 
 Vereesa looked at him doubtfully for a moment. "I'll come with you."
 
-"Of course. But first, let's find a room for this guy." Jace said.
+"Of course. But first, let's find a room for this guy," Jace said.
 
 The elf nodded. The two of them tried lifting the dwarf -- one grabbing an arm, one grabbing a leg -- but couldn't budge him. Even dragging him by one leg didn't work. Finally, they both collapsed from exhaustion. Jace couldn't help muttering, "How is he so heavy?"
 

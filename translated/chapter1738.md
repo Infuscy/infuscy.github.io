@@ -92,7 +92,7 @@ None could say how long she pondered. In that bottomless dark, before such an an
 
 "Name it," Jace said.
 
-"I know you and your friends wield considerable influence on the other continent." Onyxia said. "Keep the Alliance's spies and the Kirin Tor's mages from stepping into these swamps or searching for this lair. Convince Varian Wrynn to abandon any designs on attacking this place. At the very least, promise me you will protect the eggs I have laid."
+"I know you and your friends wield considerable influence on the other continent," Onyxia said. "Keep the Alliance's spies and the Kirin Tor's mages from stepping into these swamps or searching for this lair. Convince Varian Wrynn to abandon any designs on attacking this place. At the very least, promise me you will protect the eggs I have laid."
 
 "If you promise me this, I will tell you what I know about those demons."
 
@@ -146,7 +146,7 @@ The black dragon seemed about to say more, but ultimately lowered her voice: "Wo
 
 "Five?" Jace asked. "Who are the other two?"
 
-"One of them is named Detheroc." Onyxia said. "I tricked Pithaseron into revealing a secret -- that his superior, a demon called Detheroc, is guarding an artifact on Azeroth capable of controlling undead beings."
+"One of them is named Detheroc," Onyxia said. "I tricked Pithaseron into revealing a secret -- that his superior, a demon called Detheroc, is guarding an artifact on Azeroth capable of controlling undead beings."
 
 "I wanted Nefarian to believe the dreadlords' real plan was to turn everything alive into undead, then control them with an artifact. But he thought his psychic magic was strong enough to resist any controlling spell. He believed that once he built his own undead empire, he could use his superior power to dominate the Burning Legion in turn. As long as he could master Spirit's Song, as long as he could escape the Old Gods' control, as long as..."
 
@@ -166,7 +166,7 @@ With two undead dragons driving countless resurrected dead from Blackrock Mounta
 
 "The last one?" Jace asked.
 
-"The last one -- I don't know his name. I never met him face to face." The black dragon said. "He wasn't assigned to Blackrock Spire. He infiltrated the Kirin Tor a long time ago. If nothing went wrong, he should already have a seat on the Council of Six."
+"The last one -- I don't know his name. I never met him face to face," the black dragon said. "He wasn't assigned to Blackrock Spire. He infiltrated the Kirin Tor a long time ago. If nothing went wrong, he should already have a seat on the Council of Six."
 
 The Kirin Tor... Varian had mentioned this before. SI:7 had determined that the death knight rumors seemed to originate from within the Kirin Tor.
 
@@ -196,7 +196,7 @@ Jace looked at the black dragon and asked: "Are you saying that when you knew of
 
 "Then we need to tell Archmage Khadgar about this as soon as possible, right?" Sola asked.
 
-"Yes. Along with the other demon information." Jace said. "He was planning to return to the Kirin Tor to discuss with the Council how to root out the disguised demon. If there's already a Nathrezim on the Council itself..."
+"Yes. Along with the other demon information," Jace said. "He was planning to return to the Kirin Tor to discuss with the Council how to root out the disguised demon. If there's already a Nathrezim on the Council itself..."
 
 "Then we'd be going around in circles, getting played by the demons," Grede said.
 

@@ -1411,9 +1411,10 @@ code {
     body .articol:not(.civic) figure img {
         border-color: var(--line);
     }
-    body .articol:not(.civic) th {
+    body .articol:not(.civic) thead th {
         background: var(--surface-2);
     }
+    body .articol:not(.civic) tbody tr:nth-child(even) th,
     body .articol:not(.civic) tbody tr:nth-child(even) td {
         background: #111a2e;
     }

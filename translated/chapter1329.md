@@ -28,9 +28,9 @@ Jace could feel the image studying him for a moment. Then it exploded in fury ag
 
 "My apologies for the misunderstanding, warlock. A minor mix-up." The image spoke in fairly standard Orcish. "I am Haramad. The Haramad you're looking for. I hear you want to cooperate with the Consortium. Is that right? You're interested in our communicator? This thing I'm standing on?"
 
-"I am Naigag." Jace said. "Yes, I'm very interested in your communicator."
+"I am Naigag," Jace said. "Yes, I'm very interested in your communicator."
 
-"We don't normally trade in such items, warlock." Haramad's image said. "But in the current special situation, certain things can be negotiated. Can you make decisions on behalf of your Warchief?"
+"We don't normally trade in such items, warlock," Haramad's image said. "But in the current special situation, certain things can be negotiated. Can you make decisions on behalf of your Warchief?"
 
 "What do you mean by 'special situation'?" Jace asked.
 
@@ -46,11 +46,11 @@ Haramad cut him off bluntly, then started shouting at Kolez again. The image its
 
 Kolez turned to look at him. Haramad stopped shouting.
 
-"I'm guessing you haven't figured out the source of the problem in these past days." Jace said. "I'll give you clues. Help you find a solution. You give my clan the technology to replicate this communicator -- including how to use it, how to power it..."
+"I'm guessing you haven't figured out the source of the problem in these past days," Jace said. "I'll give you clues. Help you find a solution. You give my clan the technology to replicate this communicator -- including how to use it, how to power it..."
 
 He glanced at the mana crystal lattice beside him. "What do you say, Nexus-Prince Haramad?"
 
-"Perhaps you don't know enough about us, Naigag." Haramad said. "The time we've spent traveling between dimensions is beyond the imagination of you flesh-beings. The difficulties we've overcome, the limits we've broken -- they're more varied than you can count. The problems facing this planet are trivial to us. And they have nothing to do with the 'special situation' I mentioned."
+"Perhaps you don't know enough about us, Naigag," Haramad said. "The time we've spent traveling between dimensions is beyond the imagination of you flesh-beings. The difficulties we've overcome, the limits we've broken -- they're more varied than you can count. The problems facing this planet are trivial to us. And they have nothing to do with the 'special situation' I mentioned."
 
 "But I am quite interested in the magical lockdown affecting this world. Why don't you tell me what you know..."
 

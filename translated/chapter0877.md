@@ -48,7 +48,7 @@ Even the sky seemed to grow higher and deeper — a dark blue with few clouds. T
 
 "Say, Sola, what blessing did you give those furbolgs?" Grede asked, lying on his arm. "Let me guess — 'may you have sweet dreams tonight'?"
 
-"Pretty much." Sola answered in her raspy voice. "I gave them the blessing of dreams… This kind of blessing helps druids maintain a calm state of mind, keeps them from being startled awake out of the Emerald Dream, and that tranquility also helps with recovery from illness and the healing of wounds. I hope their hunters who were injured on the hunt will appreciate it. I think my blessing should last a few weeks."
+"Pretty much," Sola answered in her raspy voice. "I gave them the blessing of dreams… This kind of blessing helps druids maintain a calm state of mind, keeps them from being startled awake out of the Emerald Dream, and that tranquility also helps with recovery from illness and the healing of wounds. I hope their hunters who were injured on the hunt will appreciate it. I think my blessing should last a few weeks."
 
 "Why don't you bless us like that, then?" the dwarf asked curiously.
 
@@ -80,7 +80,7 @@ Even the sky seemed to grow higher and deeper — a dark blue with few clouds. T
 
 "Indeed, that's one of the theories within the Reliquary — the etymological connection between this 'Vol-da' and 'Vor-drassil.'" Vereesa smiled and glanced at Jace. "You really do have a gift for languages, Jace. As for the latter part, 'dalar' — maybe it means soul, maybe truth, maybe… I don't know."
 
-"'Broken soul.' Sounds interesting." Grede muttered, lying on his side propped up on his elbow.
+"'Broken soul.' Sounds interesting," Grede muttered, lying on his side propped up on his elbow.
 
 "Look over there." Vereesa suddenly sat up and pointed.
 

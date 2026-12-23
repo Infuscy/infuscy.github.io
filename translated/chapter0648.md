@@ -2,7 +2,7 @@
 
 When Jace opened his eyes the next morning, Vereesa had already gathered some unfamiliar yellow fruits and laid them out. Grede was holding one and gnawing on it — judging by his face, the taste didn't seem to be anything to write home about.
 
-He took a bite himself. Sour and astringent, but with a hint of sweetness — compared to nothing but dried meat and mushroom all the time, this was satisfying beyond measure.
+Jace took a bite himself. Sour and astringent, but with a hint of sweetness — compared to nothing but dried meat and mushroom all the time, this was satisfying beyond measure.
 
 "This is all I could manage." Vereesa looked at Jace, who was blinking against the sourness. "There are gnolls roaming around here. I was worried that lighting a fire to cook meat would draw their attention."
 
@@ -32,7 +32,7 @@ Vereesa nodded. "The scent of a red dragon. That's definitely an orc dragon-ride
 
 "You can smell a red dragon?" Grede looked at the sky. "I can't smell a damn thing. It passed too fast."
 
-"I've dealt with more than just black dragons, Grede. Don't forget what the red dragons did to my homeland." Vereesa said, and walked out from under the roots, continuing upward.
+"I've dealt with more than just black dragons, Grede. Don't forget what the red dragons did to my homeland," Vereesa said, and walked out from under the roots, continuing upward.
 
 Grede screwed up his big nose and said, a little sheepishly, "Sorry, little elf."
 

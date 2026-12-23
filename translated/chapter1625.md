@@ -14,7 +14,7 @@ Was it Khadgar?
 
 Jace looked up at the archmage, who was still discussing death knight sightings with the two paladins. Their voices suddenly felt distant and strange.
 
-But he hadn't been riding Midnight for just a couple of days. News that Jace Sesso possessed a tall black strange horse had probably already reached the Wizard's Sanctum and the Kirin Tor. That alone proved nothing.
+But he hadn't been riding Midnight for just a couple of days. News that Jace Sesso possessed a strange, tall black horse had probably already reached the Wizard's Sanctum and the Kirin Tor. That alone proved nothing.
 
 He realized his thoughts were spiraling out of control and gave his head a slight shake.
 

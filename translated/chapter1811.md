@@ -16,7 +16,7 @@ At the mention of Medivh's name, Khadgar couldn't help but glance at the warlock
 
 "So to face a mage like that... what should we prepare? Arcane protection potions?" Grede looked at the group. "I've fought orc warlocks, demon witches, and a few second-rate Kirin Tor mages, but I've never gone up against a Guardian of Tirisfal."
 
-"There aren't many people in the world who have that experience, Grede." Vereesa said. "And I think the hard part isn't even how we'd beat her. It's that... we don't even have the right to choose the battlefield, or even whether to fight."
+"There aren't many people in the world who have that experience, Grede," Vereesa said. "And I think the hard part isn't even how we'd beat her. It's that... we don't even have the right to choose the battlefield, or even whether to fight."
 
 She looked at Jace. "If Aegwynn doesn't want to engage with us, she can simply leave. We have no way to stop her. The whole of Azeroth is like her own bedroom to a Guardian of Tirisfal. Even the blue dragons couldn't stop her from abusing the ley lines' power."
 
@@ -36,7 +36,7 @@ Of course, even if the Nathrezim were the most adept possessors among demons, th
 
 "Do you already have an idea for how to meet Aegwynn?" Jace asked.
 
-"I do." Khadgar said. "Whatever she's thinking now, whatever she's doing, at least one thing is certain: she can't kill you, Jace Sesso."
+"I do," Khadgar said. "Whatever she's thinking now, whatever she's doing, at least one thing is certain: she can't kill you, Jace Sesso."
 
 "At least we know that no matter how much she hates that staff in your hand, she's seen you, she knows where you are, and she hasn't chosen to make a move against you. If your guesses are right, it means she doesn't have the confidence to do a better job than her teacher, Guardian Scavell, at cleaning up the aftermath after killing Ulthalesh's owner. After all, strictly speaking, she no longer has the full Guardian's power."
 
@@ -44,7 +44,7 @@ Of course, even if the Nathrezim were the most adept possessors among demons, th
 
 "Yes," Jace said.
 
-"So I think it's best if just the two of us go see her." Khadgar said. "I'll take you."
+"So I think it's best if just the two of us go see her," Khadgar said. "I'll take you."
 
 "You're even crazier than Aegwynn, Khadgar!" Grede said, leaping to his feet.
 
@@ -54,15 +54,15 @@ Of course, even if the Nathrezim were the most adept possessors among demons, th
 
 "Yes. Even Queen Ysera's earring can't fool her. I really can't think of a way to get close without her noticing." Vereesa shook her head.
 
-"So we'll treat this as an ordinary visit. We have no ill associations with any of the strange phenomena in Karazhan." Khadgar said. "The rest of you can wait at the foot of the mountain. Or hide, ready to support as needed..."
+"So we'll treat this as an ordinary visit. We won't be connecting her with any of the strange phenomena in Karazhan," Khadgar said. "The rest of you can wait at the foot of the mountain. Or hide, ready to support as needed..."
 
 "Foot of the mountain?" Grede squinted.
 
-"There are many, many mountains in this world." Khadgar said. "I won't reveal her exact location until we've settled on a proper plan."
+"There are many, many mountains in this world," Khadgar said. "I won't reveal her exact location until we've settled on a proper plan."
 
 "Go on, then." The dwarf gestured with his palm.
 
-"That mountain isn't a strong enough ley line nexus, and it's not that far from the Kirin Tor's monitoring posts." Khadgar said. "I believe that if someone wanted to summon a demon lord, that wouldn't be a safe, concealed, or efficient place to perform the ritual."
+"That mountain isn't a strong enough ley line nexus, and it's not that far from the Kirin Tor's monitoring posts," Khadgar said. "I believe that if someone wanted to summon a demon lord, that wouldn't be a safe, concealed, or efficient place to perform the ritual."
 
 "In other words, if Lady Aegwynn is already conducting a summoning ritual, she would have left that place. If that's the case, the two of us won't face any danger, and it would mean everything is exactly as Jace suspects — that she has indeed..."
 
@@ -72,7 +72,7 @@ Khadgar sighed softly. "If she's still there, then there must be some misunderst
 
 "We could say the Book of Medivh has been stolen and the world is facing disaster again, and ask for her help," Jace added. "After all, if the summoner really isn't her, then we genuinely don't have many other options."
 
-"That's a good idea." Khadgar said. "But I'm not sure if she'd actually help again."
+"That's a good idea," Khadgar said. "But I'm not sure if she'd actually help again."
 
 "Not cooperating with Kil'jaeden would already be the biggest help she could give us," Vereesa said.
 
@@ -82,11 +82,11 @@ Grede paced back and forth, gripping his chair, as if he still wasn't satisfied 
 
 "So." He looked at the mage. "Can you tell us now where she actually lives?"
 
-"The source of several tributaries of the Arias River in the northern Tirisfal Mountains. An unnamed peak." Khadgar said. "She's there."
+"The source of several tributaries of the Arias River in the northern Tirisfal Mountains. An unnamed peak," Khadgar said. "She's there."
 
 "You mean the top of the mountain behind the town of Deathknell?" Jace asked. "She's hiding within the borders of Lordaeron?"
 
-"When we came back from Northrend, we flew right over that place." Vereesa said. "I never would have imagined Lady Aegwynn living there."
+"When we came back from Northrend, we flew right over that place," Vereesa said. "I never would have imagined Lady Aegwynn living there."
 
 "Maybe that's one of the reasons she chose it," Khadgar said.
 

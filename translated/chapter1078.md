@@ -40,7 +40,7 @@ So she finally brought it up — the Ancient Egg. Jace knew this was the thing s
 
 Sylia spread her somewhat clumsy-looking hands. "Because the rulers of the Amani Empire don't want to be replaced by an uncontrollable evil spirit. It's that simple. Even when we were losing battle after battle in the war against the Kaldorei Empire and their successors, the Quel'dorei…"
 
-"But Zul'Aman never considered destroying that Hakkar's egg, did it?" Sola said. "Otherwise it wouldn't have been preserved to this day."
+"But Zul'Aman never considered destroying that egg of Hakkar's, did it?" Sola said. "Otherwise it wouldn't have been preserved to this day."
 
 Sylia stared at the green dragon. "Even an empire as powerful as the Amani has been on the verge of destruction more than once, green dragon. The most conservative Amani ruler knows he must keep an ace up his sleeve, holding onto the potential power that could shake the magical barrier Ban'dinoriel — even if that power could tear us apart too."
 

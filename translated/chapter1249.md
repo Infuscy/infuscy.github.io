@@ -6,7 +6,7 @@ The last time Jace had felt this way was climbing from the barren sands of Thous
 
 Looking back, the forest they'd left behind stood atop a towering cliff, which stretched on and on to a point beyond sight — like a high wall separating Terokkar from Nagrand. Perhaps it was this very wall that completely blocked the dark malice coming from Shadowmoon Valley, protecting this last patch of surviving Draenor and making the two regions look so strikingly different.
 
-Only the Farahlon Plains, Gorgrond, and Shadowmoon Valley weren't any closer to Nagrand, and the mountains and obstacles between them were just as varied. Yet one had been torn apart by the void, and the other had collided and twisted against the towering Frostfire Ridge — while Nagrand had almost entirely preserved its original appearance.
+Yet the Farahlon Plains and Gorgrond were no closer to Shadowmoon Valley than Nagrand was, and the mountains and obstacles in between were just as varied. Still, one had been torn apart by the void, and the other had collided and twisted against the towering Frostfire Ridge — while Nagrand had almost entirely preserved its original appearance.
 
 It might have been the power of the elements, or perhaps luck. Some even speculated it might have been the peculiar Red Pox disease, originally from Highmaul, exerting some indescribable influence on this land. In any case, Nagrand had barely managed to survive.
 

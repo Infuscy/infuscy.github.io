@@ -12,7 +12,7 @@ Just as he was starting to think something had gone wrong with the communication
 
 "What's going on?" Jace asked.
 
-"The phenomenon at Karazhan has reached as far as Redridge." The doomguard answered. "The Kirin Tor is investigating the cause, but you must know what happened. In Stonewatch and at the Tower of Ilgalar, only you, Khadgar, and I know what happened there."
+"The phenomenon at Karazhan has reached as far as Redridge," the doomguard answered. "The Kirin Tor is investigating the cause, but you must know what happened. In Stonewatch and at the Tower of Ilgalar, only you, Khadgar, and I know what happened there."
 
 "Is everything going well?" Jace asked.
 
@@ -36,7 +36,7 @@ Sensing the lack of response on this end, the demon said, "Khadgar hopes you won
 
 "Not all of them?" Jace complained. "He's really good at comforting people. But he's right — let's get back to business."
 
-"The teleportation coordinates for Telogrus have been locked in. The rest is just minor details." The demon said. "Khadgar wants to know the current situation on the Draenor side."
+"The teleportation coordinates for Telogrus have been locked in. The rest is just minor details," the demon said. "Khadgar wants to know the current situation on the Draenor side."
 
 "The expeditionary force is gathering near Allerian Stronghold," Jace said. "As far as I know, only the essential combat personnel remain at Honor Hold and Wildhammer Stronghold now... Hellfire Citadel and the Black Temple probably haven't noticed their movements yet — at least they haven't confirmed them. The remaining fighters can be evacuated quickly with the black dragons' help."
 
@@ -60,7 +60,7 @@ After a moment, Kallrez said, "Khadgar says the ethereal texts you transmitted f
 
 Jace started to wonder what exactly he'd expended so much effort — and so many soul shards — to transmit over.
 
-But if the ethereals judged that Telogrus Rift didn't have anything powerful on it, then how had the elven magisters been so easily captured?
+But if the ethereals judged that the Telogrus Rift didn't have anything powerful on it, then how had the elven magisters been so easily captured?
 
 He strained to recall his past-life memories. He hadn't played much of the void elf storyline, so his knowledge of this area was shallow.
 
@@ -74,7 +74,7 @@ He took a breath, stabilized the circle's guidance, and said in Demonic, "Sorry,
 
 The other end was quiet for a while. The demon asked, "Are you sure you want me to tell this human mage what you just said, Jace Sesso?"
 
-"Go ahead." Jace continued. "Tell him I actually discovered this from Dar'Khan's secret research. The reason I tried to con..."
+"Go ahead," Jace continued. "Tell him I actually discovered this from Dar'Khan's secret research. The reason I tried to con..."
 
 "Wait, don't tell him why I was hiding it. Just say this — Dar'Khan wanted to go to the Telogrus Rift partly to find an alternative to the Sunwell for the elven kingdom, just like his partner Malicia said. But he might also have had his own agenda — to find a very special artifact. The artifact he wrote about might be dangerous, Master Khadgar. If that thing is really on that fragment, like Dar'Khan said."
 

@@ -26,7 +26,7 @@ Jace nodded. "I see."
 
 "That name sounds familiar," Jace said.
 
-"You don't know her name? Well, she passed away before our generation was born." Garrosh said. "But you certainly know Drek'Thar — the Frostwolf warrior and shaman who later followed Gul'dan and Ner'zhul into the embrace of demon magic. Back when he still walked the path of spirits and elements, Kashur was his teacher."
+"You don't know her name? Well, she passed away before our generation was born," Garrosh said. "But you certainly know Drek'Thar — the Frostwolf warrior and shaman who later followed Gul'dan and Ner'zhul into the embrace of demon magic. Back when he still walked the path of spirits and elements, Kashur was his teacher."
 
 At that, Jace remembered exactly who Kashur was.
 
@@ -34,7 +34,7 @@ Many years ago, Kashur had been a shaman of extraordinarily high standing in the
 
 "I remember now — Mother Kashur… but I don't understand," Jace said. "Why would the Greatmother give me such a precious relic?"
 
-"I don't understand either. She said you should take this to a farm at the foot of the cliff." Garrosh shielded his hand against the sun and pointed toward a cluster of squat houses crowded together on the bank of a river below. "Right there. Go find a man named Jorin Deadeye."
+"I don't understand either. She said you should take this to a farm at the foot of the cliff." Garrosh shielded his eyes against the sun with his hand and pointed toward a cluster of squat houses crowded together on the bank of a river below. "Right there. Go find a man named Jorin Deadeye."
 
 "The son of the Bleeding Hollow chieftain?" Jace asked.
 
@@ -62,7 +62,7 @@ He'd picked up his staff and taken two steps when Garrosh called out again. "The
 
 "What?" Jace asked.
 
-"My father drank demon blood. He listened to the demons' lies and invaded another world. You witnessed all of that with your own eyes." Garrosh said. "Do you really think he can try to make amends for his mistakes, like you?"
+"My father drank demon blood. He listened to the demons' lies and invaded another world. You witnessed all of that with your own eyes," Garrosh said. "Do you really think he can try to make amends for his mistakes, like you?"
 
 "You care about this a great deal," Jace said.
 

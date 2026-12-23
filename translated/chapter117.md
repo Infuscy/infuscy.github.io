@@ -20,11 +20,11 @@ Just say yes, won't you? Are you really going to throw away the money for the sa
 
 Dushan nodded, glanced at his notebook, and said, "But your level is unquestionably the best in this class, Jace Sesso. I think sending you to Dalaran would certainly demonstrate our Kingdom of Stormwind's Orcish-language research… You don't want to go?"
 
-"I do." Jace said. "Of course I want to go, Master."
+"I do," Jace said. "Of course I want to go, Master."
 
 The best in the class? Jace snickered to himself. Could've just told me I was this good from the start.
 
-"Then I'll put your name forward, then," Dushan said. "When are you planning to head back to Lordaeron? The symposium is being held before Winter Veil — the news I received says around the tenth or eleventh of December. You know how long it takes from Stormwind Harbor to Southshore, don't you?"
+"Then I'll put your name forward," Dushan said. "When are you planning to head back to Lordaeron? The symposium is being held before Winter Veil — the news I received says around the tenth or eleventh of December. You know how long it takes from Stormwind Harbor to Southshore, don't you?"
 
 "About half a month," Jace said.
 
@@ -70,7 +70,7 @@ He dropped into the seat and slapped the table. "Hey, guess what, Grede."
 
 "Hey!" Grede vaulted over the table and threw his arms around Jace. "Don't leave… my wise seventeen-year-old big brother, I need it, I really need this free boat ticket! I'm so grateful."
 
-"That's more like it." Jace said. "Buy me a jug of wine! Let's talk over when we're setting out."
+"That's more like it," Jace said. "Buy me a jug of wine! Let's talk over when we're setting out."
 
 Grede called over the barmaid, then leaned in close and asked in a low voice, "So you passed that Orcish exam of yours?"
 

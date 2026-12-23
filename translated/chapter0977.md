@@ -98,7 +98,7 @@ But that didn't matter anymore. What Yulda's words revealed was that Molten Core
 
 If one entered Molten Core without destroying those runes, it would be like trying to attack Quel'Thalas without being able to breach Ban'dinoriel—a complete waste of effort. Dealing with the Firelord would be even more out of the question.
 
-At that moment, Sorgaden walked out carrying a scroll and spread it flat on the stone platform before them. Jace glanced at the runes on the scroll. "Is this copied from those stone tablets?"
+At that moment, Sorgaden walked out carrying a scroll and spread it flat on the stone platform before them. Jace glanced at the runes on the scroll. "Is this copied from that stone tablet?"
 
 "Those stone tablets," Sorgaden corrected Jace with the plural, then explained, "The tablets have shattered into several pieces—inconvenient to examine."
 

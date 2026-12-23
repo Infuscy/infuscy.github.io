@@ -104,7 +104,7 @@ Gusts of wind swept in. The already severely depleted flames were quickly reduce
 
 Jace quickly glanced back. By now Vereesa had only a single-digit number of arrows left in her quiver. She considered each shot for a long time. The drake also seemed to realize this ranger's arrows were running out. It could only use distance to drain her arrows, while spewing fire in hopes of destroying the envelope and burning her as much as possible.
 
-At this distance, Jace had almost no magic that could harm it either. Even his longest-range Shadow Bolt was hard to land because its flight speed was simply too fast and its movements too agile.
+At this distance, Jace had almost no magic that could harm it either. Even his longest-range Shadow Bolt was hard to land because the drake's flight speed was simply too fast and its movements too agile.
 
 The black drake banked back and forth, slowly gaining altitude, seemingly also looking for an opening to attack.
 
@@ -128,7 +128,7 @@ The drake's line of sight lowered toward the envelope below. Though he didn't kn
 
 On the violently shaking envelope, she was almost as steady as if she were on flat ground. Jace, on the other hand, was barely managing.
 
-As the black dragon gradually flew closer, carrying a massive ball of spewed fire and bombing down, and as he hurled flames and tried to break away to fly off in another direction, Jace stood as firm as he could and roared the incantation of Cripple once more, charging straight into the flames!
+As the black dragon gradually flew closer, carrying a massive ball of spewed fire and bombing down, and as it hurled flames and tried to break away to fly off in another direction, Jace stood as firm as he could and roared the incantation of Cripple once more, charging straight into the flames!
 
 The black dragon, struggling to climb upward, was bound all over by fel-green magic. Its movements grew slower and slower, barely able to maintain flight. Then a sharp arcane arrow pierced through its back and burst out from its chest!
 
@@ -180,7 +180,7 @@ Although this dragon was restrained by Cripple, tormented by the Curse of Agony,
 
 Moreover, fighting up to this point, Jace could also feel that his mana had been severely depleted. He couldn't support many more spells. And under the black dragon's gaze, he had no chance to pull out a mana potion.
 
-"No mortal can stop the power of Teremus the Devourer, Jace Sesso." The black dragon murmured in a hoarse Common. "Today I'd like to see for myself what kind of person conspired with that queen to murder our father."
+"No mortal can stop the power of Teremus the Devourer, Jace Sesso," the black dragon murmured in a hoarse Common. "Today I'd like to see for myself what kind of person conspired with that queen to murder our father."
 
 So he was Teremus the Devourer?
 

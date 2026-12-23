@@ -66,7 +66,7 @@ Grede pinched the Earth-Force gem at his neck. A faint golden light flickered wi
 
 Jace glanced sidelong at the gem. Honestly, he wasn't the least bit worried about the Earth-Force gem losing its power. After all, even in the shattered Draenor, elemental forces still played an enormous role.
 
-"This really is Auchindoun… we're home." Noboru said excitedly to his Broken companions in Eredun. "I can't believe it. We actually made it back."
+"This really is Auchindoun… we're home," Noboru said excitedly to his Broken companions in Eredun. "I can't believe it. We actually made it back."
 
 "Can you confirm where we are, Sage?" he asked Magtoor, who was leaning against a nearby stone pillar, panting. The latter seemed to have yet to recover from the struggle of passing through the portal.
 
@@ -96,7 +96,7 @@ Jace took a sip of potion, then asked Noboru, "Do you need any?"
 
 Jace glared at the dwarf, warning him to watch his words. Only then did Grede realize the problem and gave a guilty cough. Unexpectedly, Noboru nodded frankly and said, "Indeed, just like demons, Lord Thunderfist."
 
-Jace stuffed the half-drunk potion pouch back in his pack. He noticed Sola beside him with her eyes closed, her complexion not looking too good. "What's wrong?"
+Jace stuffed the half-drunk potion back in his pack. He noticed Sola beside him with her eyes closed, her complexion not looking too good. "What's wrong?"
 
 "I can no longer call upon the Dream's power, Jace," Sola opened her eyes and said. "I feel as though I've lost contact with all my kin, lost my connection to the entire Emerald Dream…"
 
@@ -112,7 +112,7 @@ Only then did Sola nod. She pinched the earring and closed her eyes again. The t
 
 "Comforting," Jace said.
 
-"Yes." Sola said with a smile. "Comforting…"
+"Yes," Sola said with a smile. "Comforting…"
 
 Ooooh—
 

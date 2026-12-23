@@ -82,7 +82,7 @@ Before he could finish, a deafening blast knocked him flat on his ass. The Maste
 
 That sound wasn't the Sulfuron warhammer's fire. It was Grede's roar.
 
-Jace didn't know if he'd heard Jace's words, but the dwarf was growing taller in coils of lightning, now looking a head taller than a sturdy orc.
+Jace didn't know if Grede had heard his words, but the dwarf was growing taller in coils of lightning, now looking a head taller than a sturdy orc.
 
 Of course, his proportions were still those of a dwarf, so he was as solid and stocky as that statue Jace had seen outside the exhibition hall in Karazhan.
 

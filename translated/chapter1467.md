@@ -96,7 +96,7 @@ Jace lowered his hands and turned to the sword-wielder, still pinned under layer
 
 She gathered her breath and shouted, breaking free of the shadow magic Jace had been neglecting to maintain while focusing on the Death Coil.
 
-The tall female mage figure raised her blade, about to launch some kind of blink-charge for a killing blow on Jace — when suddenly needles of arcane energy locked her entire body. She froze mid-charge in that awkward pose.
+The tall female warrior figure raised her blade, about to launch some kind of blink-charge for a killing blow on Jace — when suddenly needles of arcane energy locked her entire body. She froze mid-charge in that awkward pose.
 
 With the priest figure gone, the mage figure had been overwhelmed by Khadgar and Morophil, vanishing without a trace. That freed Khadgar to channel far more powerful magic undisturbed, pinning the warrior figure completely.
 
@@ -120,7 +120,7 @@ Jace drank the healing potion, his whole body tingling with intense itching, but
 
 He took a few breaths and said, "Sorry, Khadgar. I never came clean with you."
 
-"I can't say I never suspected... the possibility." Khadgar said. "Maybe my reverence for the ancient Guardians made me think there was no way you could have gotten something Scavell had so carefully hidden. But you found it."
+"I can't say I never suspected... the possibility," Khadgar said. "Maybe my reverence for the ancient Guardians made me think there was no way you could have gotten something Scavell had so carefully hidden. But you found it."
 
 "By the way, you've really never been to the Gurubashi Arena?"
 

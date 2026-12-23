@@ -14,7 +14,7 @@ Jace knew Kremhoud's view of Emperor Dagran Thaurissan wasn't baseless. In anoth
 
 At the time, many had guessed that Thaurissan had long been dissatisfied with the Firelord's rule and had been plotting to use the other two hammers, even the Alliance and Horde's power, to destroy Molten Core and take full control of Shadowforge City. That was why Princess Moira, seeing Thaurissan's ambition and resolve, finally let go of her prejudice against the Dark Iron clan.
 
-"Does Thaurissan feel that way — do the fire elementals know?" Jace asked.
+"Does Thaurissan feel that way — and do the fire elementals know?" Jace asked.
 
 The agitated wizard Kremhoud finally cooled down. He sat back down and said, "The Firelord isn't stupid. We know that he and Executus have already begun to suspect Thaurissan and his family. At first the signs weren't so obvious, but in recent years, Thaurissan has finally come to accept this reality."
 
@@ -40,7 +40,7 @@ The wizard was silent for a moment. "Give me a few days to think about it."
 
 "Shadowforge City nobles — did you want to put an orc in there?" the wizard asked.
 
-"No." Jace said. "Don't any of those Twilight's Hammer cultists qualify for the ceremony?"
+"No," Jace said. "Don't any of those Twilight's Hammer cultists qualify for the ceremony?"
 
 "They certainly do. Every member can go to the highest point." Kremhoud raised both hands and drew a circle in the air. "Last year's ceremony, Majordomo Executus already did that. He wanted to create an atmosphere where the Twilight's Hammer people were above the citizens of Shadowforge City, even above the lords of Shadowforge City. They stand closer than the Dark Irons! So no question, it'll be the same this year."
 
@@ -48,7 +48,7 @@ The wizard was silent for a moment. "Give me a few days to think about it."
 
 "How many Twilight's Hammer members are in the city total?" Jace asked.
 
-"Probably a few dozen. I know very little about these people. In the last few months, new members have been arriving from outside from time to time, through newly excavated secret passages." Kremhoud answered. "But they haven't started recruiting Shadowforge City residents on a large scale yet. See? This is what I mean. Both the Twilight's Hammer and the fire elementals are gradually starting to lose trust in the Dark Irons."
+"Probably a few dozen. I know very little about these people. In the last few months, new members have been arriving from outside from time to time, through newly excavated secret passages," Kremhoud answered. "But they haven't started recruiting Shadowforge City residents on a large scale yet. See? This is what I mean. Both the Twilight's Hammer and the fire elementals are gradually starting to lose trust in the Dark Irons."
 
 So, could they disguise themselves as Twilight's Hammer members?
 
@@ -58,7 +58,7 @@ The biggest problem was how to blend into those few dozen people.
 
 "Do you know who their leader is?" Jace asked.
 
-"Twilight Lord Gerstahn." Kremhoud said. "A human female warlock."
+"Twilight Lord Gerstahn," Kremhoud said. "A human female warlock."
 
 Jace nodded. The name sounded familiar. The Twilight's Hammer leader in Blackrock Depths from the game seemed to be this interrogator who questioned prisoners in the Dark Iron jail.
 
@@ -70,5 +70,5 @@ Jace rolled up the scroll and stood. "Thank you very much for the information, M
 
 Kremhoud only nodded and didn't speak for a moment. Just as Jace reached the tower door, he quickly glanced at Morophil's back and asked, "Are you... Jace Sesso?"
 
-"If I have further questions, I'll come discuss them with you, Master Kremhoud." Jace said. "See you next time."
+"If I have further questions, I'll come discuss them with you, Master Kremhoud," Jace said. "See you next time."
 

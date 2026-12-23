@@ -122,7 +122,7 @@ Morgan suddenly spoke from behind in the distance. "Maybe we should leave soon, 
 
 "Please, Master Sesso. Lady Vereesa is my superior and my role model, and General Sylvanas Windrunner goes without saying. I already know my mistake and my hopeless stupidity... I'm willing to accept punishment."
 
-"All right, all right." Jace said. "Do you know what Dar'Khan's staff was?"
+"All right, all right," Jace said. "Do you know what Dar'Khan's staff was?"
 
 Maela seemed to grab a lifeline again. "Yes, yes. The Staff of the Torrent — the staff of the magisters' leader, the Grand Magister, Master Sesso. Dar'Khan borrowed it from Grand Magister Belo'vir, under the pretense of helping the Kingdom of Stormwind clear out remnant demons and the dark influence in this area... If I hadn't seen him carrying that staff, I never would have believed him so easily."
 

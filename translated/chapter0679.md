@@ -16,7 +16,7 @@ Following the palace promenade upward, every time they passed a Stormwind royal 
 
 "Didn't those old men at the Wizard's Sanctum tell you?" Grede asked.
 
-"They said I might be admitted into the Royal Mages," Jace said. "And other things — the King has a gift prepared for you too, but I think you should ask for something yourself."
+"They said I might be admitted into the Court Mages," Jace said. "And other things — the King has a gift prepared for you too, but I think you should ask for something yourself."
 
 "That's what I was thinking too," Grede nodded. "And I've already got something in mind."
 
@@ -86,7 +86,7 @@ After the ceremony honoring the heroes concluded, the palace held a lavish banqu
 
 Grede, for his part, threw himself right in — grabbing and eating whatever he pleased, telling the children around him stories of their adventures and making them laugh one moment and cry the next.
 
-Honestly, he felt like he wasn't cut out for occasions like this. Standing in a crowd of people made him a little ill at ease. In the end, all he could do was turn the Court Mage ring over in his fingers and sit to the side, listening to Grede blow his own horn.
+Honestly, Jace felt like he wasn't cut out for occasions like this. Standing in a crowd of people made him a little ill at ease. In the end, all he could do was turn the Court Mage ring over in his fingers and sit to the side, listening to Grede blow his own horn.
 
 "Jace." King Varian appeared from behind him and said softly, "There's something I'd like to discuss with you. About a mage tower."
 

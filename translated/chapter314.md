@@ -14,7 +14,7 @@ The alchemist put out the fire, blew away the smoke, and sat down to the side. A
 
 "Jace, I'm such a damn fool." Ursula sighed. "Last time you came to me and asked about poisoning, I never thought about this curse at all. I also thought it was just ordinary corpse poison."
 
-Jace said, "Nobody thought of it. If I hadn't met a priest today who'd encountered death knights during the war, I'd still be in the dark. You don't have a way either, do you?"
+Jace said, "Nobody thought of it. If I hadn't met a priest yesterday who'd encountered death knights during the war, I'd still be in the dark. You don't have a way either, do you?"
 
 Ursula didn't answer at first, just stared at the still-bubbling cauldron in silence.
 

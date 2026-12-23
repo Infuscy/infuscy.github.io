@@ -4,7 +4,7 @@ Vereesa wiped the raindrops from her face, looked at Jace, then at his hands. "W
 
 "Didn't catch any," Jace said.
 
-Vereesa, with a hint of complaint in her voice: "Then why aren't you fishing properly? What are you walking back for? Where's the fishing rod and the worms you caught — did they fall in the water?"
+Vereesa said, with a hint of complaint in her voice, "Then why aren't you fishing properly? What are you walking back for? Where's the fishing rod and the worms you caught — did they fall in the water?"
 
 Why was she in such a weird mood?
 
@@ -26,7 +26,9 @@ Jace hadn't finished before Vereesa shoved him forward, making him stumble sever
 
 "Grede Thunderfist," Vereesa said. "He definitely told you he likes Mosa."
 
-"Ah, sort of. Wait, hold on—" Jace stopped and turned back. "So he's with Mosa right now?" Vereesa's tongue moved unnaturally in her mouth as she stared at Jace and asked softly, "What else could it be?"
+"Ah, sort of. Wait, hold on—" Jace stopped and turned back. "So he's with Mosa right now?"
+
+Vereesa's tongue moved unnaturally in her mouth as she stared at Jace and asked softly, "What else could it be?"
 
 "Impressive," Jace said. "I didn't think he'd actually say it."
 
@@ -34,11 +36,11 @@ He pushed through the bushes. Vereesa asked from behind: "Did you tell him to do
 
 "Why would it be me?" Jace said. "I did tell him to be honest with Mosa, but I never told him to just jump straight into action."
 
-"Hmph." Vereesa said gloomily. "You warlocks… Don't think I'll believe anything you say."
+"Hmph," Vereesa said gloomily. "You warlocks… Don't think I'll believe anything you say."
 
 "At least Mosa definitely didn't refuse. If she'd been unwilling, Grede absolutely couldn't have—" Jace swallowed the second half of the sentence, then asked: "But I really didn't expect things to move this fast. Is Mosa's body fully recovered?"
 
-"I think so. She picked Grede up like it was nothing, as easily as lifting a little rabbit." Vereesa said, barely containing her laughter. "Grede shouted at me not to tell you, but I never agreed to that."
+"I think so. She picked Grede up like it was nothing, as easily as lifting a little rabbit," Vereesa said, barely containing her laughter. "Grede shouted at me not to tell you, but I never agreed to that."
 
 Jace heard this and turned back: "Was Mosa the one who initiated it?"
 
@@ -48,7 +50,9 @@ Jace heard this and turned back: "Was Mosa the one who initiated it?"
 
 Vereesa couldn't help but burst out laughing, but only for a moment, then sighed deeply. "Mosa still can't come back with us."
 
-Jace nodded. "I'm not surprised. Even if she wanted to come with us, Grede wouldn't agree." Vereesa: "You really know that dwarf well."
+Jace nodded. "I'm not surprised. Even if she wanted to come with us, Grede wouldn't agree."
+
+"You really know that dwarf well," Vereesa said.
 
 The two arrived at the pond. Jace picked up the fishing rod; the worm was already gone.
 
@@ -70,7 +74,7 @@ Vereesa seemed to realize how strange that sounded, quickly added: "After all, d
 
 "I've considered it," Jace said. "But the Kaldorei definitely wouldn't want to expose themselves in front of outsiders, let alone an entire sailing ship."
 
-Vereesa: "I've looked at the map. In the end we just need to stop at the coast of the Tanaris Desert. We'll head north ourselves to find Steamwheedle Port — no need for them to appear in front of the goblins."
+Vereesa said, "I've looked at the map. In the end we just need to stop at the coast of the Tanaris Desert. We'll head north ourselves to find Steamwheedle Port — no need for them to appear in front of the goblins."
 
 "That might actually work," Jace said. "It depends on how much they value the infiltration of those silithids into this jungle. I hope they agree — otherwise I really don't want to cross the Stonetalon Mountains again and deal with those harpies."
 
@@ -78,7 +82,7 @@ Vereesa: "I've looked at the map. In the end we just need to stop at the coast o
 
 "Right — would finding Dasmora get you promoted to Ranger Lord?" Jace asked.
 
-"I think… I don't know." Vereesa answered. "Ranger Lords mostly earned their promotions through merit in battles against the Amani trolls, but there's an exception — Nathanos Marris, that human. After Sylvanas became Ranger-General, she directly appointed him as Ranger Lord."
+"I think… I don't know," Vereesa answered. "Ranger Lords mostly earned their promotions through merit in battles against the Amani trolls, but there's an exception — Nathanos Marris, that human. After Sylvanas became Ranger-General, she directly appointed him as Ranger Lord."
 
 "Why didn't your sister just appoint you too while she was at it?" Jace asked.
 

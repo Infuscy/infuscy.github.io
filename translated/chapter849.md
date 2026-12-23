@@ -78,7 +78,7 @@ Jace looked at Sola beside him, wanting to ask what was going on — but Sola ha
 
 "Sola…" Vereesa's voice made Sola flinch.
 
-"We're leaving… I need to leave." She murmured.
+"We're leaving… I need to leave," she murmured.
 
 "Why?" Grede pointed at the Kaldorei figures among the spirits. "Aren't we going over to ask?"
 
@@ -144,7 +144,7 @@ Demon.
 
 Jace suddenly remembered what Xandivious was.
 
-He was the chief culprit behind the corruption of the Winterspring furbolgs — a quest boss, a satyr lord. He was the maker of Winterspring Firewater, the source of the furbolgs' fall!
+He was the chief culprit behind the corruption of the Winterspring furbolgs — a quest boss, a satyr lord. He was the maker of Winterfall Firewater, the source of the furbolgs' fall!
 
 Killing him would give furbolg reputation… In his Classic days, he'd killed this boss many times farming for the Winterspring Frostsaber! "FEKT!"
 

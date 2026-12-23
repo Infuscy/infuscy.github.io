@@ -76,11 +76,11 @@ His hair was already gray-white, possibly a bit older than Malin, but far more v
 
 This wasn't Antonidas. He was much younger — but the biggest difference was that his face was clean-shaven, so his real age was probably considerably older than he looked. After all, Jace was already used to seeing bearded mages.
 
-In magical academia, age tended to mean authority, especially among elven mages who lived for hundreds or thousands of years. Many older mages liked to use their beards to overawe them in presence.
+In magical academia, age tended to mean authority, especially among elven mages who lived for hundreds or thousands of years. Many older mages liked to use their beards to overawe others with their presence.
 
 Antonidas, for instance, was probably around eighty, but facing Kael'thas — over two thousand years old yet looking about thirty by human standards — without that magnificent long white beard to anchor him, he'd look awfully lacking in presence just standing there.
 
-Even Dushan beside him had a mouthful of stubble.
+Even Dushan beside him had a faceful of stubble.
 
 So someone clean-shaven like the man up there was practically a breed apart.
 

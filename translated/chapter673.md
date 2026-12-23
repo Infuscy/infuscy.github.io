@@ -70,7 +70,9 @@ There wasn't a single trace of Shadow mixed into that fire. Jace had deliberatel
 
 He stared at that lump of cinders for a while. Ursula suddenly let out a shriek and began frantically swatting Jace's shoulder, and only then did Jace realize that his clothes had caught fire.
 
-The two of them fussed for a while and managed to pat out the flames on Jace's hair and clothes. Ursula caught her breath. "You're not burned, are you?" Jace touched his neck and scalp. "Seems like I'm all right. Lucky."
+The two of them fussed for a while and managed to pat out the flames on Jace's hair and clothes. Ursula caught her breath. "You're not burned, are you?"
+
+Jace touched his neck and scalp. "Seems like I'm all right. Lucky."
 
 "Good thing you didn't drink that potion," Ursula said. "That fire was terrifying, Jace. Your magical power really is immense, but…"
 

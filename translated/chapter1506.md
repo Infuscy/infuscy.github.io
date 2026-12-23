@@ -20,7 +20,7 @@ To the west, Dalaran had shrunk into a little purple fairy-tale castle floating 
 
 "Just as the Wildhammers bond with gryphons in the Hinterlands, the Stormpikes see Alterac rams as comrades rather than mounts. In Dun Morogh, the Bronzebeard dwarves have a completely different relationship with their rams. The kingdom of Alterac also has many legends of brave old warriors dueling with rams. Try flying deeper into the northern valleys."
 
-"So they must taste good." Sola said.
+"So they must taste good," Sola said.
 
 Jace laughed. Sola folded her wings slightly and dove toward the valley behind the cliff. Needleflame hurried to keep up.
 
@@ -46,7 +46,7 @@ Of course, no matter how brave and strong the local legends made these rams out 
 
 Just as Jace thought the herd was about to accept their fate, an enormous old ram stepped forward, shielding the young and the very young behind him.
 
-He let out a rough bellow — nothing like a sheep or ram. More like a bull.
+He let out a rough bellow — nothing like a sheep's bleat. More like a bull's.
 
 Then he lowered his head, presenting his thick, coiled horns, and released a wave of fury and pride.
 

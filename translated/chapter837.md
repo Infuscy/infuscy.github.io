@@ -98,4 +98,6 @@ The strange elf hesitated, then said, "A tauren."
 
 "Mosa Woodmane?!" Grede exclaimed.
 
-"How could you possibly know her name?" the strange elf's expression changed in an instant. "We'll take the job," Jace said decisively.
+"How could you possibly know her name?" the strange elf's expression changed in an instant.
+
+"We'll take the job," Jace said decisively.

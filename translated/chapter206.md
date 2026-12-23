@@ -58,7 +58,7 @@ He recalled that night when he'd used Life Tap — something far more terrifying
 
 At the time he'd been desperate to loose a spell at Teron Gorefiend, focusing all his attention on gripping his staff lest it be snatched away from him again. After that he'd been busy for days on end, no time to properly recall what had happened, and he'd almost forgotten the look of shock in her eyes.
 
-Had she been horrified by the evil of that sudden burst of shadow energy, or worried that the shadow would torment him to death — or perhaps both.
+Had she been horrified by the evil of that sudden burst of shadow energy, or worried that the shadow would torment him to death — or perhaps both?
 
 At that moment, Jace remembered what Grede had told him back in the ancient troll ruins, and felt he shouldn't keep hiding everything anymore.
 
@@ -74,9 +74,9 @@ Jace lowered his voice. "There's another spell I know. On top of Fear, Curse of 
 
 Grede fell silent for a moment, murmuring, "Trading life for shadow power… and even a demon finds it evil. Your description is giving me a bad feeling, Jace Sesso…"
 
-"I know it's not good. But that was Teron Gorefiend, Grede." Jace said. "To make me take on a being like that, I was prepared to pay a massive price. Otherwise, I wouldn't be standing here."
+"I know it's not good. But that was Teron Gorefiend, Grede," Jace said. "To make me take on a being like that, I was prepared to pay a massive price. Otherwise, I wouldn't be standing here."
 
-"All right. So long as you survived." Grede said. "I've never faced Teron Gorefiend head-on, but I've heard his evil name enough times. If it were me, I'd have fought dirty and struggled for my life too. And since Vereesa was willing to help you, she must understand what you gave up. Not a bad little girl — knows how to repay a kindness. I'd thought that quality had long since gone extinct in Quel'Thalas."
+"All right. So long as you survived," Grede said. "I've never faced Teron Gorefiend head-on, but I've heard his evil name enough times. If it were me, I'd have fought dirty and struggled for my life too. And since Vereesa was willing to help you, she must understand what you gave up. Not a bad little girl — knows how to repay a kindness. I'd thought that quality had long since gone extinct in Quel'Thalas."
 
 Following the elf, before long they left the forest and came upon a finely-crafted path of laid stones.
 

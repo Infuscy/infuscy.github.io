@@ -22,7 +22,7 @@ Second, it had been two or three weeks since the fall of Highmaul. Kil'jaeden ha
 
 But this still didn't explain why, ever since Jace first arrived in Draenor, he'd had the faint feeling that this world had already been cut off.
 
-Even if A'dal and Tempest Keep fleet might not have arrived in Draenor at this point in another timeline, the Army of the Light should have taken Alleria and Turalyon — the husband-and-wife pair — away at the moment of Draenor's shattering, to join the "Thousand-Year War."
+Even if A'dal and the Tempest Keep fleet might not have arrived in Draenor at this point in another timeline, the Army of the Light should have taken Alleria and Turalyon — the husband-and-wife pair — away at the moment of Draenor's shattering, to join the "Thousand-Year War."
 
 Coupled with the terrifying magical blockade Draenor was facing at this very moment… Jace was very clear that the oppressive pressure from the night sky he'd felt that evening at Allerian Stronghold was no illusion, and no fear of the unknown — it was real.
 
@@ -44,7 +44,7 @@ Most importantly, Kallrez, a high-ranking demon of considerable power, was still
 
 Jace believed it was possible that, through some accidentally acquired aid or power, he might suddenly break free of control — but no matter how you looked at it, control was still in place. That demon couldn't forcibly defy orders and pledge allegiance to another "master" while the contract magic still existed.
 
-Demons were just like that — otherwise Jace wouldn't have had zero interest in the rather terrifying demonic transformation of Dragonmaw Warlord Nekros.
+Demons were just like that — which was why Jace had zero interest in the rather terrifying demonic transformation of Dragonmaw Warlord Nekros.
 
 In any case, these events seemed to contradict each other, yet also seemed to be faintly connected. Jace couldn't sort out an explanation that made everything clear for the time being, and the more he thought about it, the more muddled his thoughts became.
 

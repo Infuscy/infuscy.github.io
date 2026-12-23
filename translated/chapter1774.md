@@ -56,7 +56,7 @@ The nominal High King coughed irritably. "So we gotta wait for him to come out f
 
 "That probably won't work," Jace said quietly. "Because we don't know when Antonidas will decide to perform the ritual. Which means the starting signal isn't up to us — it's up to the Violet Citadel. By then, Drenden could be in that magic room Khadgar mentioned, or he could be elsewhere. So the best approach is to find a reason to lure him out after the ritual starts."
 
-"Master Drenden is a very senior dwarven researcher and antiquities appraisal expert," Vereesa said. "We could prepare a relic — say, an artifact unearthed from the ancient Kaldorei Empire or a Titan ruin — and ask him to appraise it. He shouldn't refuse."
+"Master Drenden is a very senior researcher and antiquities appraisal expert," Vereesa said. "We could prepare a relic — say, an artifact unearthed from the ancient Kaldorei Empire or a Titan ruin — and ask him to appraise it. He shouldn't refuse."
 
 "So do we have something like that?" Jace asked.
 

@@ -12,7 +12,7 @@ Vereesa picked up the sword and examined it closely. "This looks like a demon's 
 
 "What do you mean, a demon's work?" Jace tested.
 
-"A sword used by demons." Vereesa said. "Death knights consort with warlocks and demons alike. It wouldn't be strange for demons to forge weapons for them, don't you think?"
+"A sword used by demons," Vereesa said. "Death knights consort with warlocks and demons alike. It wouldn't be strange for demons to forge weapons for them, don't you think?"
 
 Jace nodded. It seemed she hadn't detected the succubus's presence.
 
@@ -26,11 +26,11 @@ Vereesa continued, "So it's possible he was defeated in the Raven Hill Cemetery 
 
 "Very similar," Jace said. "Is there a big difference between a death knight killed outright and a husk left behind by a fleeing soul?"
 
-"There is some difference." Vereesa said. "A death knight killed on the spot would rapidly blacken and decay from the energy collapse. A husk that's been abandoned won't — the soul seizes most of the necrotic energy that sustained the body, leaving only a bit of residue that couldn't be taken in time. So the body looks as though it's been consumed into an empty shell. Without outside force destroying it, it won't change shape for a long time."
+"There is some difference," Vereesa said. "A death knight killed on the spot would rapidly blacken and decay from the energy collapse. A husk that's been abandoned won't — the soul seizes most of the necrotic energy that sustained the body, leaving only a bit of residue that couldn't be taken in time. So the body looks as though it's been consumed into an empty shell. Without outside force destroying it, it won't change shape for a long time."
 
 "Then I think it's more like the latter. But if it's just a husk... the residual energy still created a lot of gnoll zombies," Jace said.
 
-"That means he's powerful — not some randomly resurrected orc warlock." Vereesa said. "The good news is that fits our profile of him even better — a lieutenant Teron Gorefiend trusted. Perhaps the owner of this sword is the one we've been looking for all along."
+"That means he's powerful — not some randomly resurrected orc warlock," Vereesa said. "The good news is that fits our profile of him even better — a lieutenant Teron Gorefiend trusted. Perhaps the owner of this sword is the one we've been looking for all along."
 
 "But if it's a husk, that means his soul has already escaped, and tracking him becomes even harder. I don't know if bringing these things back to Quel'Thalas will be enough to convince Sylvanas."
 
@@ -38,7 +38,7 @@ Jace said, "I don't think he was defeated. I think he switched bodies voluntaril
 
 "The Raven Hill Cemetery is the resting place of many war heroes — from the Troll Wars, the Gnoll War, and even some who died during the two Orc Wars. When the wars first ended, Raven Hill wasn't as run-down as it is today. Some of the corpses there, especially those from the Orc Wars, still haven't fully decayed due to the dark energy influence of Duskwood. Aren't these exactly the kind of vessels a death knight would be looking for?"
 
-"But a death knight needs a warlock to perform the ritual to enter a new body, Jace." Vereesa said. "Without someone else guiding his soul into a new vessel... he can't complete the body switch on his own."
+"But a death knight needs a warlock to perform the ritual to enter a new body, Jace," Vereesa said. "Without someone else guiding his soul into a new vessel... he can't complete the body switch on his own."
 
 Hearing Vereesa say this, Jace recalled the level-70 Shadowmoon Valley questline — how after Teron Gorefiend was slain by Turalyon, his soul had hidden away until the player found him, and in the end he'd tricked the player into completing a series of ritual preparations before he could be reborn.
 
@@ -62,7 +62,7 @@ If there was anyone in Duskwood who might know something about the death knight 
 
 Jace said, "He seems to know a thing or two about necromancy, and he lived in Raven Hill too. We should go ask him."
 
-"Is he still in Raven Hill? When I went before, I'd never heard of such a person in town." Vereesa said. "Well, I didn't meet many people willing to share information with me either."
+"Is he still in Raven Hill? When I went before, I'd never heard of such a person in town," Vereesa said. "Well, I didn't meet many people willing to share information with me either."
 
 Given the decade-plus gap from the game's timeline, Jace didn't even know if Abercrombie had become a necromancer yet, or whether he'd moved next to the Raven Hill Cemetery.
 
@@ -82,7 +82,7 @@ Jace let out a soft sigh. "All right... I know it's asking too much."
 
 "Here's what I'll do." The elf leaned against the table. "I can't prove you're not a warlock, but at the very least I can prove you're harmless, right? I'll write that I saw you struck by Teron Gorefiend's dark magic and tainted by shadow energy, but that you have no intention of using the Shadow that plagues you to harm innocents. How's that?"
 
-"That works." Jace said immediately. "Thank you so much!"
+"That works," Jace said immediately. "Thank you so much!"
 
 Vereesa nodded. "I'm helping you. If one day you do go down that path and hurt someone... it'll drag me down too, even in Quel'Thalas. It'll bring trouble. So I don't want you to treat this as something a casual letter can fix."
 

@@ -28,7 +28,7 @@ Jace shook his head. "No idea what this mage survived on while hiding here."
 
 "I'm coming too," Grede said.
 
-"Then I'll stay behind and look after Mosa. You two go ahead." Vereesa said.
+"Then I'll stay behind and look after Mosa. You two go ahead," Vereesa said.
 
 "We could eat that," Morophil said, pointing at the Kaldorei corpse nearby.
 
@@ -38,7 +38,9 @@ Morophil said, "Just a suggestion."
 
 "Disgusting," Vereesa muttered under her breath.
 
-"You haven't seen what's truly disgusting about a succubus, Quel'dorei!" Sazeno chirped from the side. "Back in the pack," Jace glared at him. "You won't be getting a single soul shard before we're back in Stormwind."
+"You haven't seen what's truly disgusting about a succubus, Quel'dorei!" Sazeno chirped from the side.
+
+"Back in the pack," Jace glared at him. "You won't be getting a single soul shard before we're back in Stormwind."
 
 The imp's face went cold. "No, no, master, that's not what I meant, I meant the one in the basement..."
 
@@ -52,7 +54,7 @@ Mosa coughed and shook her head. Grede only then noticed she was awake. "Mosa? H
 
 "Good," Mosa said. "A few days... and I can cast spells to heal myself."
 
-"Brilliant," Grede said, helping Mosa's shoulder. "I want to get the hell out of this place too. It's truly no place for people."
+"Brilliant," Grede said, patting Mosa's shoulder. "I want to get the hell out of this place too. It's truly no place for people."
 
 "Don't push Mosa too hard, Grede," Vereesa said. "We're not in any rush. Even if there's nothing on the upper level, there's still a garden outside. I refuse to believe there's nothing edible in there — there ought to be bugs and small creatures living in it at least."
 
@@ -154,7 +156,9 @@ Grede took several deep breaths. "Love, all right? So what?"
 
 "Tell her," Jace said. "Like she did — when we first met she straight-up told you she liked you. You want to take that regret back to Stormwind?"
 
-"She could meet one of her own kind, have a better life, instead of always thinking about me," the dwarf said. "The problem is there isn't one of her kind around right now," Jace said.
+"She could meet one of her own kind, have a better life, instead of always thinking about me," the dwarf said.
+
+"The problem is there isn't one of her kind around right now," Jace said.
 
 Grede thought for a while, then suddenly seemed to remember something and stared at Jace. "You haven't even figured out your own problem, and you're lecturing me?"
 

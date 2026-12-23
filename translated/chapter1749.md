@@ -2,7 +2,7 @@
 
 Needleflame seemed completely surprised that Priestess Tyrande would be so open-minded about her. She just stared blankly, letting the nightsaber's gait bob her head back and forth. But Jace wasn't all that surprised.
 
-Ten thousand years ago, during the War of the Ancients, the betrayal of the Black Dragonflight had shocked not only the dragons but also the night elves of that era. Neltharion had been the leader of the Dragonflights back then, supposed to be the strongest reinforcement against Archimonde and the thousands of elite demons under his command. In the ten thousand years since, the dragons and these ancient races had almost given up trying to bring Neltharion back to reason, even starting to call him "Deathwing" instead.
+Ten thousand years ago, during the War of the Ancients, the betrayal of the Black Dragonflight had shocked not only the dragons but also the night elves of that era. Neltharion had been one of the leaders of the Dragonflights back then, supposed to be the strongest reinforcement against Archimonde and the thousands of elite demons under his command. In the ten thousand years since, the dragons and these ancient races had almost given up trying to bring Neltharion back to reason, even starting to call him "Deathwing" instead.
 
 Now, suddenly seeing a young one who reminded them of what the black dragons once were — even Queen Alexstrasza would be moved, let alone the night elves.
 

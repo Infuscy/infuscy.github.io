@@ -80,7 +80,7 @@ But seeing how scared the whelp was, Sola seemed puzzled. She studied the young 
 
 Sola was cut off mid-sentence. Jace interrupted. "It's fine. There are plenty of black dragons around."
 
-"Alright." Sola answered quietly, lowering herself to turn away.
+"Alright," Sola answered quietly, lowering herself to turn away.
 
 "No, wait!" The black whelp shrieked in panic. "Fine. Get me down. Get me down, you two, and I'll tell you!"
 

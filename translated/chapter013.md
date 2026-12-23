@@ -120,7 +120,7 @@ But every one of them was armed, and the other customers — however annoyed —
 
 "So you're saying there's no gnoll leader at all?" a woman with a hunting bow across her back said coldly.
 
-Her voice was so rough that her gender was hard to place. Combined with her already-blonde hair cropped extremely short, you could easily mistake her for a man if you weren't looking closely.
+Her voice was so rough that her gender was hard to place. Combined with her very pale blonde hair cropped extremely short, you could easily mistake her for a man if you weren't looking closely.
 
 If it weren't for the fact that she was both powerfully built and amply fleshed, with her chest straining against her leather jacket where the bowstring pressed tight, Jace might not have recognized her as a woman at first glance.
 
@@ -146,7 +146,7 @@ Jace slowly raised his tankard, taking a small sip to hide his face. It looked l
 
 "By the Light!" The man in the white shirt stood up, appealing to the crowd. "For the sake of our common faith, everyone calm down. My friend here had a run-in with some miners before, but it was a group of dwarven miners who provoked him — he wasn't referring to you…"
 
-Grede, hearing this, choked on his ale in quick succession and whipped around to glare at the man. Only then did the nearby customers realize that the stocky, broad fellow sitting here was actually a tall dwarf!
+Grede, hearing this, spluttered into his ale again and again and whipped around to glare at the man. Only then did the nearby customers realize that the stocky, broad fellow sitting here was actually a tall dwarf!
 
 Jace whispered to Grede, "Haven't the Aerie Peak dwarves found a mine yet? He's either talking about the Dark Iron, or some Bronzebeards from Loch Modan…"
 

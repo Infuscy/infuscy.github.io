@@ -96,7 +96,7 @@ Kurdran chuckled awkwardly. Muradin also came over to greet Varian. But soon, ev
 
 "Varian Wrynn." Dagran Thaurissan walked over, his heavy staff stained with orc blood. "I believe this is our first meeting."
 
-"It is indeed, Your Majesty Dagran." Varian said. "Though it's our first, we've proven that the Alliance and Shadowforge City can coexist and cooperate."
+"It is indeed, Your Majesty Dagran," Varian said. "Though it's our first, we've proven that the Alliance and Shadowforge City can coexist and cooperate."
 
 "I never thought I'd fight alongside Dark Iron dwarves. I imagine my cousin and father would feel the same," Galen Trollbane said. "But I'll remember this day, Thaurissan."
 

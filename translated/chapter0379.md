@@ -48,7 +48,7 @@ This time at the Pig and Whistle, he couldn't resist ordering a plate of Thelsam
 
 Jace cut off a piece of blood sausage with his drake-fang dagger, speared it, and chewed. "I'm not going. My master's got a job for me — delivering something to Moonbrook. What made you suddenly want to go after kobolds?"
 
-"The point is they're in the mine, Jace." Grede said. "The legends say that to temper your ancestral bloodline... you have to get as close to the earth as possible. Fighting those little bastards in the mine should be great training for me, right?"
+"The point is they're in the mine, Jace," Grede said. "The legends say that to temper your ancestral bloodline... you have to get as close to the earth as possible. Fighting those little bastards in the mine should be great training for me, right?"
 
 Jace said, "I seriously doubt there's much training value in bullying kobolds that barely come up to your waist."
 

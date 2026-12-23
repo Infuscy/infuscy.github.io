@@ -56,7 +56,7 @@ Jace thought for a moment and asked, "Demonic magic?"
 
 "I knew I should come to you with this, Jace," Zardeth said. "The Ered'ruin are powerful planar demons. Those doomguards can easily tear open a rift in the Void, but clearly, the doomguard serving Kel'Thuzad is no ordinary character… every warlock I know who can summon a felguard—their minions can't create a stable void gate leading to a defined space."
 
-"My god," Jace said. "You're not also trying to get yourself a 'void warehouse' too?"
+"My god," Jace said. "You're not trying to get yourself a 'void warehouse' too?"
 
 "I'm thinking even further," Zardeth said. "If one day we could carve out a hiding spot for ourselves in the Twisting Nether, wouldn't that be incomparably stronger than this basement, or that place in Darkshire? I know it sounds like a pipe dream to you—after all, we haven't even successfully summoned a doomguard yet, but… at least it offers a possibility, doesn't it? I have to admit, those mad black dragons and mages really have ideas. We warlocks, dealing with leftover orc junk all day, are still far too timid."
 

@@ -78,7 +78,7 @@ Jace no longer recognized the terrain. The final explosion had destroyed the spa
 
 No sooner had Sola finished speaking than Needleflame's shout came from behind them.
 
-Morophil appeared with Needleflame. While Morophil looked significantly weaker in terms of mana, as a demon, having her legs cut off would be one thing -- a simple reduction in mana wouldn't seriously impair her mobility.
+Morophil appeared with Needleflame. While Morophil looked significantly weaker in terms of mana, as a demon, unlike having her legs cut off, a simple reduction in mana wouldn't seriously impair her mobility.
 
 But Needleflame could barely hold her humanoid form together. Scales were shattered all over her body. The dark yellow of black dragon eyes was showing through.
 

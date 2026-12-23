@@ -8,7 +8,7 @@ Thelsamar. This dwarven town's reputation in the Alliance was probably second on
 
 Not just because of the Battle of Thelsamar that had happened here a few years ago — but even more because of the famous Thelsamar Blood Sausage, made from the intestines of a black bear!
 
-"We're finally here." Grede said. "I really wish this trip was just a simple vacation, instead of heading south to the desert to hunt for the ruins of the gods. Then we could eat and drink to our heart's content for a few days and I could properly walk you through all the Bronzebeard dwarven delicacies!"
+"We're finally here," Grede said. "I really wish this trip was just a simple vacation, instead of heading south to the desert to hunt for the ruins of the gods. Then we could eat and drink to our heart's content for a few days and I could properly walk you through all the Bronzebeard dwarven delicacies!"
 
 "As the culinary heart of Khaz Modan, it's been this way ever since the Dark Iron and Wildhammer clans still lived here! Someone once said that King Anvilmar's day went like this: wake up in Ironforge in the morning, eat his fill in Thelsamar by noon, drink his fill in Kharanos by evening, and get carried back to Ironforge in the middle of the night! Today you get to enjoy at least a quarter of the kingly life — not bad, eh?"
 
@@ -32,7 +32,7 @@ Jace was jolted by his gruff bark, thinking he'd done something wrong.
 
 But the dwarf looked at Jace and asked, "Coming from the north — run into any kobolds?"
 
-"No, sir." Jace said.
+"No, sir," Jace said.
 
 "Lucky you. Get into Thelsamar, human!" the dwarf said with a glare. "Move! Eat something good, get a good night's sleep!"
 
@@ -66,11 +66,11 @@ Jace said quickly, thinking — how is this guy already this drunk in the mornin
 
 The two of them took an empty stone table beside the bar. Jace squinted. "God, Grede, I'm so tired I could fall asleep right here. Aren't you tired?"
 
-"It's fine." Grede said. "I can't wait — I've got to let you try this Canisabella first."
+"It's fine," Grede said. "I can't wait — I've got to let you try this Canisabella first."
 
 Jace propped his chin on his hand. "It's not going to be some weird food that messes with my sleep, is it? All I want right now is a good night's sleep."
 
-"It definitely won't affect your sleep." Grede said. "I think it'll even help you sleep!"
+"It definitely won't affect your sleep," Grede said. "I think it'll even help you sleep!"
 
 Before long, the woman brought out a platter of bulging white organs. Jace looked at the rough surface, then gave it a sniff — a strong smell of mutton kidney.
 
@@ -90,7 +90,7 @@ Grede looked at the woman behind the bar after hearing Jace's answer. She nodded
 
 "You must be starving, huh?" she teased.
 
-"Of course not." Jace said. "I actually really like sheep brain…"
+"Of course not," Jace said. "I actually really like sheep brain…"
 
 Grede nodded. "Well, you never mentioned that, Jace."
 

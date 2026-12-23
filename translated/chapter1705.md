@@ -20,7 +20,7 @@ The Caverns of Time, where the bronze dragons lived, was indeed located deep in 
 
 Even in Dalaran, only the oldest and most senior Council members — or high-ranking archmages like Khadgar — connected the time guardians with the Bronze Dragonflight.
 
-"The chromatic dragonkin in Blackrock Spire cast bronze dragon magic that involved sand." Needleflame said smugly, like a detective who'd found the missing piece of evidence. "So it makes sense the bronze dragons live in the desert, doesn't it?"
+"The chromatic dragonkin in Blackrock Spire cast bronze dragon magic that involved sand," Needleflame said smugly, like a detective who'd found the missing piece of evidence. "So it makes sense the bronze dragons live in the desert, doesn't it?"
 
 You got lucky with that guess, Jace thought.
 
@@ -60,7 +60,7 @@ Needleflame stepped forward and grabbed the spinning gear, stalling the tiny mot
 
 Jace exchanged looks with Sola, Grede, and Vereesa. Apparently that mysterious storm hadn't reached Tanaris.
 
-"It's not that I don't believe you, mage." The goblin said. "I know the Kingdom of Stormwind. I know the new king, Varian Wrynn. But I don't recognize this ring..."
+"It's not that I don't believe you, mage," the goblin said. "I know the Kingdom of Stormwind. I know the new king, Varian Wrynn. But I don't recognize this ring..."
 
 "Mr. Noggenfogger of Gadgetzan knows us," Vereesa said. "Don't waste time, guardsman. Take us to him."
 
@@ -92,7 +92,7 @@ But Sola couldn't actually come up with anything. Jace knew she was good at putt
 
 "WHAT?!" Grede's eyes went wide. "Have you lost your mind, elf?!"
 
-"You can call me 'pointy ears' again, you boring lump of dirt." Vereesa said sweetly.
+"You can call me 'pointy ears' again, you boring lump of dirt," Vereesa said sweetly.
 
 "Agh! Bloody hell! Jace Sesso — did you put her up to this?"
 

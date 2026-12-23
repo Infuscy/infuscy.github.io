@@ -22,7 +22,7 @@ The snow pine shook, showering down a flurry of snow. The demonic shadow vanishe
 
 "I fucking saw nothing at all…" Grede started, then clutched his stomach and coughed violently a few times before vomiting.
 
-"It is indeed it, but it should have been a companion of the druids," Sola said guiltily. "I don't know what you call it. I only know what the green dragons call it."
+"It is that creature, but it should have been a companion of the druids," Sola said guiltily. "I don't know what you call it. I only know what the green dragons call it."
 
 Actually, Jace felt he'd more or less gotten a look at the creature.
 
@@ -106,7 +106,7 @@ Sola asked, "What does that mean to you?"
 
 "What? Vyletongue?" Jace asked in surprise. "You're sure it said that name?"
 
-Now that she mentioned it, he recalled the words he'd heard from the faerie dragon and realized it was probably because he'd heard this name that it had felt familiar.
+Now that he mentioned it, he recalled the words he'd heard from the faerie dragon and realized it was probably because he'd heard this name that it had felt familiar.
 
 Sola said, "I'm sure. Faerie dragons don't say much. Their specialty is calling out names, so this is almost certainly a name. But who is Vyletongue, Grede?"
 

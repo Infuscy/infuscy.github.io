@@ -36,7 +36,7 @@ But even getting rained on couldn't interfere with Grede admiring his new set of
 
 "Are there any in this forest?" Grede asked.
 
-Jace said, "Yes, roughly to the south. If we're going to Eldre'Thalas, we should need to keep heading east, following this highway to the deepest part of the forest, so it's not really on the way. We don't need to go out of our way to look for them. Let's go to Eldre'Thalas first. After all, I need to get some materials off the bugs to bring back. Carrying that much extra stuff into Eldre'Thalas would only slow down our investigation. And the silithid hive isn't going anywhere — it'll still be there waiting."
+Jace said, "Yes, roughly to the south. If we're going to Eldre'Thalas, we will need to keep heading east, following this highway to the deepest part of the forest, so it's not really on the way. We don't need to go out of our way to look for them. Let's go to Eldre'Thalas first. After all, I need to get some materials off the bugs to bring back. Carrying that much extra stuff into Eldre'Thalas would only slow down our investigation. And the silithid hive isn't going anywhere — it'll still be there waiting."
 
 "What about your demon servants?" Vereesa asked curiously. "They won't run into other sentinels, will they?"
 
@@ -54,7 +54,7 @@ The succubus narrowed her eyes and stared at the ranger for a while. "You're not
 
 "Why would I want you to die?" Vereesa said, pushing her golden short blade into the earth and lacing up her boots. "Never mind that you saved me once — even if we didn't know each other, you've never hurt me, and you've never threatened me."
 
-"I won't just not threaten you — I'll protect your safety. If you're always thinking about wanting me to die, that would break my heart." The succubus said softly, wearing a half-smile.
+"I won't just not threaten you — I'll protect your safety. If you're always thinking about wanting me to die, that would break my heart," the succubus said softly, wearing a half-smile.
 
 Vereesa said nothing and awkwardly lowered her head.
 

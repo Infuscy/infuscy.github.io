@@ -2,13 +2,13 @@
 
 "What do you mean?" Jace asked.
 
-"When the ritual starts and the void channel opens with the blood of these maddened beasts, we'll show the summoned observer lord a glimpse of the rare knowledge or bizarre spell we possess — enough to spark its curiosity and make it step into our world so we can catch it." Khadgar explained. "Then I'll cast that spell. Let it catch a glimpse through the ritual..."
+"When the ritual starts and the void channel opens with the blood of these maddened beasts, we'll show the summoned observer lord a glimpse of the rare knowledge or bizarre spell we possess — enough to spark its curiosity and make it step into our world so we can catch it," Khadgar explained. "Then I'll cast that spell. Let it catch a glimpse through the ritual..."
 
-"Wait." Jace said. "Who are you planning to cast it on?"
+"Wait," Jace said. "Who are you planning to cast it on?"
 
-"There are only two intelligent beings down here, Jace." Khadgar said. "Or were you planning to learn this spell on the spot and cast it on me? Not to toot my own horn, but even I took about two months to master it. You won't beat that."
+"There are only two intelligent beings down here, Jace," Khadgar said. "Or were you planning to learn this spell on the spot and cast it on me? Not to toot my own horn, but even I took about two months to master it. You won't beat that."
 
-"No, no." Jace said. "You're saying you want to make me spill all my secrets."
+"No, no," Jace said. "You're saying you want to make me spill all my secrets."
 
 "Just one secret." Khadgar held up a finger. "This spell is still just arcane magic. Efficient but targeted. It can't dig up everything from the depths of someone's mind, especially not someone like you."
 
@@ -16,17 +16,17 @@ Jace thought about it. The Chain of Will was still around his neck, so he wasn't
 
 "Do you have any magic items that resist mental control?" Khadgar asked, almost as if he could read minds. "Like the Flowing Ice Crystal, which can consume mana to resist mental interference. I know the Kirin Tor gave you that."
 
-"Vereesa has it." Jace said.
+"Vereesa has it," Jace said.
 
-"Anything else? You're covered in priceless magical items. Don't miss any." Khadgar said. "The point is, if this spell doesn't affect the target's mind at all — if it gets blocked by something like the Flowing Ice Crystal — it won't pique the observer's curiosity. To them, it'd just be a limited little trick."
+"Anything else? You're covered in priceless magical items. Don't miss any," Khadgar said. "The point is, if this spell doesn't affect the target's mind at all — if it gets blocked by something like the Flowing Ice Crystal — it won't pique the observer's curiosity. To them, it'd just be a limited little trick."
 
 "Damn." Jace cursed under his breath. "Can't you use a different spell?"
 
 "What dark secrets do you have that you can't tell me?" Khadgar asked in a joking tone.
 
-"Way too many." Jace said.
+"Way too many," Jace said.
 
-"Then randomly picking one won't make a difference. With that many, one more is a drop in the bucket." Khadgar said. "The real problem is I only spent a few years in Karazhan. I didn't have that many opportunities to learn bizarre spells. This is the most suitable one based on what you mentioned earlier. If you don't want to be the target, I don't have another option."
+"Then randomly picking one won't make a difference. With that many, one more is a drop in the bucket," Khadgar said. "The real problem is I only spent a few years in Karazhan. I didn't have that many opportunities to learn bizarre spells. This is the most suitable one based on what you mentioned earlier. If you don't want to be the target, I don't have another option."
 
 Jace sighed helplessly and paced a couple of steps around the half-dried beast blood circle.
 
@@ -48,7 +48,7 @@ Whether he was getting cocky or not... Jace felt he wasn't without a fighting ch
 
 Jace took off his cloak, robe, and the Chain of Will, setting them aside. He propped Ulthalesh in the corner, straightened his undershirt, and said: "Fine then. Let's do it."
 
-"Excellent." Khadgar said quietly.
+"Excellent," Khadgar said quietly.
 
 "Have you ever tested this spell on anyone before?" Jace asked.
 
@@ -56,11 +56,11 @@ Jace took off his cloak, robe, and the Chain of Will, setting them aside. He pro
 
 "Out of all the deep, dark secrets in Karazhan, why did you choose to spend two months learning this particular mental manipulation technique?" Jace asked.
 
-"Spells that can destroy a castle are everywhere in Karazhan. A spell that uses arcane power to manipulate minds is one of a kind." Khadgar said.
+"Spells that can destroy a castle are everywhere in Karazhan. A spell that uses arcane power to manipulate minds is one of a kind," Khadgar said.
 
-"Fair enough." Jace said. "Alright, I'll start the summoning ritual. You get ready."
+"Fair enough," Jace said. "Alright, I'll start the summoning ritual. You get ready."
 
-"You'd better get ready yourself." Khadgar said.
+"You'd better get ready yourself," Khadgar said.
 
 Jace glared at him, annoyed, nodded, and unrolled the scroll, beginning to chant.
 

@@ -22,11 +22,11 @@ The elf looked up at the dwarf with a vacant stare. "Cut off my head and mount i
 
 "The other one."
 
-The elf reluctantly handed over his long blade. The dwarf hefted it in his palm. "Could sell this for ten-silver-or-so."
+The elf reluctantly handed over his long blade. The dwarf hefted it in his palm. "Could sell this for ten silver or so."
 
 Jace picked up the travel bag the elf had dropped, not far off. He opened it and was a little surprised.
 
-The herbs inside weren't much in quantity, but they were valuable — some kingsblood, briarthorn, a small pouch of grave moss, and even a vine-like herb he'd completely never seen before. Might be earthroot; Jace couldn't say for sure. He'd have to check it against his own scroll.
+There weren't many herbs inside, but they were valuable — some kingsblood, briarthorn, a small pouch of grave moss, and even a vine-like herb he had never seen before. Might be earthroot; Jace couldn't say for sure. He'd have to check it against his own scroll.
 
 There were also four glass vials of potions in different colors. He took them out and was about to open one and sniff it, but figured with his alchemy knowledge he probably wouldn't be able to tell anything anyway. Better not to open them — there might be volatility issues.
 
@@ -40,15 +40,15 @@ He couldn't bring himself to finish it all at once. He picked up the pouch and w
 
 Grede shook the two swords in his hands. "These'll fetch something too."
 
-"So you were bandits all along? Humanity's retaken Stormwind — you could head north and find honest work." the elf said sideways.
+"So you were bandits all along? Humanity's retaken Stormwind — you could head north and find honest work." the elf said with a sidelong sneer.
 
 "This isn't banditry, this is self-defense. Don't forget you started it," Jace said. "Taking your stuff is to compensate us for our injuries. Taking your weapons is to make sure you don't come after us."
 
 With that, he glanced at the bow on the elf's back. "Grede, shouldn't we take that too?"
 
-"Can't believe I forgot." Grede said. "But if we take it, how's he going to deal with the wild wolves?"
+"Can't believe I forgot," Grede said. "But if we take it, how's he going to deal with the wild wolves?"
 
-"Leave him two arrows." Jace said. "Elven arrows are sturdy enough — should work as a makeshift dagger."
+"Leave him two arrows," Jace said. "Elven arrows are sturdy enough — should work as a makeshift dagger."
 
 Grede chuckled and pulled the bow off the elf.
 

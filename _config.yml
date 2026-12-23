@@ -40,7 +40,7 @@ address:
   - line: România
 
 # Credits content
-credits: 'Proiecte personale: rapoarte de date statice (Python, React), analiză juridică verificată din surse primare, ficțiune publicată static. <br>Datele Bacalaureatului provin de pe <a href="https://static.bacalaureat.edu.ro/">static.bacalaureat.edu.ro</a>.'
+credits: 'Proiecte personale: rapoarte de date statice (Python, React), analize civice verificate din surse primare, cărți publicate static. <br>Datele Bacalaureatului provin de pe <a href="https://static.bacalaureat.edu.ro/">static.bacalaureat.edu.ro</a>.'
 
 # Build settings
 markdown: kramdown

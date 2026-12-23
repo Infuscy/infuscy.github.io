@@ -2,7 +2,7 @@
 
 Back in Stormwind, the first thing Jace had to do was go take a look at that house he'd just bought from the Lescovar family.
 
-He cut straight through the Trade District to the canal up north, and by the time he arrived the afternoon was already wearing on. The walk had to make him admit that at least from the city gate through the market to here, the distance wasn't all that far — he probably wouldn't even need half an hour to get to the Cathedral. Location-wise, this was deeply satisfying. It was the house he'd hand-picked, after all.
+He cut straight through the Trade District to the canal up north, and by the time he arrived the afternoon was already wearing on. The walk made him admit that at least from the city gate through the market to here, the distance wasn't all that far — he probably wouldn't even need half an hour to get to the Cathedral. Location-wise, this was deeply satisfying. It was the house he'd hand-picked, after all.
 
 The Park district was frankly terrible — not particularly close to the Cathedral Square, even farther from the Trade District market, and never mind the city gate. The only thing it had going for it was being near the harbor…
 
@@ -72,7 +72,7 @@ Jace watched him working as he spoke, looking perfectly unruffled. He thought ab
 
 A voidwalker?
 
-These lot had actually summoned a voidwalker?
+This lot had actually summoned a voidwalker?
 
 Voidwalkers… could be described as masses of Shadow "elementals" — chaotic energies bound to the physical plane.
 

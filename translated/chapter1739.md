@@ -46,7 +46,7 @@ From this perspective, this cave was practically the Blackwing's "last fortress.
 
 "I take it you already have a solution in mind," Onyxia said.
 
-"Indeed." Jace said. "Since what matters to you is the safety of this palace, the well-being of your offspring and eggs, I assume you have little interest in the surrounding swamps or Tidefury Cove to the northeast."
+"Indeed," Jace said. "Since what matters to you is the safety of this palace, the well-being of your offspring and eggs, I assume you have little interest in the surrounding swamps or Tidefury Cove to the northeast."
 
 "None," the black dragon princess said, shaking her head slightly.
 
@@ -54,11 +54,11 @@ Jace continued: "As I see it, Marin Noggenfogger just wants to beat other tycoon
 
 "You want me to give a guarantee," Onyxia said. "To those goblins. Let them build a port on the coast."
 
-"Yes. You guarantee you won't destroy the port or passing goblin vessels, in exchange for them not setting foot in the southern swamps." Jace said. "If you agree, I'll relay this to Marin Noggenfogger to avert a war started by goblins misjudging the situation."
+"Yes. You guarantee you won't destroy the port or passing goblin vessels, in exchange for them not setting foot in the southern swamps," Jace said. "If you agree, I'll relay this to Marin Noggenfogger to avert a war started by goblins misjudging the situation."
 
 Onyxia let out a soft laugh. "You're even kinder than I imagined, Sesso."
 
-"This isn't really about kindness, Lady Onyxia." Jace said. "It's mainly that the goblins promised me a handsome reward for the exact coordinates of this palace. If I intend to protect your lair, I'll have to go back empty-handed, and that money goes down the drain."
+"This isn't really about kindness, Lady Onyxia," Jace said. "It's mainly that the goblins promised me a handsome reward for the exact coordinates of this palace. If I intend to protect your lair, I'll have to go back empty-handed, and that money goes down the drain."
 
 Jace wasn't lying this time. It really wasn't about kindness. What worried him was that if the goblins actually found a way to damage Onyxia's lair, destroy her eggs, this black dragon who was still reasonable enough to negotiate would instantly transform into a monster even crazier than her brothers and parents.
 
@@ -66,7 +66,7 @@ And then what the cruelest sorceress in Azeroth would do was anyone's guess.
 
 "And if those goblins refuse?" the black dragon asked. "What if they declare war on every obstacle in these swamps to claim the entire Bay of Storms, unwilling to compromise? Then what will you decide?"
 
-"We didn't come to Kalimdor to make money, Lady Onyxia." Jace said. "Extra gains would be nice, but if there aren't any, that's fine too. Gadgetzan asked us for help. If we could do it, we would. If not, oh well."
+"We didn't come to Kalimdor to make money, Lady Onyxia," Jace said. "Extra gains would be nice, but if there aren't any, that's fine too. Gadgetzan asked us for help. If we could do it, we would. If not, oh well."
 
 Grede shot Jace a sideways glance. The look was unmistakable: "We can't just let it go, we can't just casually let it go..."
 

@@ -60,7 +60,7 @@ As she spoke, her eyes suddenly flashed, and she looked around in a panic. "Damn
 
 "Gone?" Jace asked. "Someone shut down its power? Like that silencing technique you mentioned before?"
 
-"It doesn't feel like it was shut off." Aeridania said thoughtfully. "More like... it moved away."
+"It doesn't feel like it was shut off," Aeridania said thoughtfully. "More like... it moved away."
 
 Before the other two could react, she walked straight over to a weed-choked path by the roadside and looked around, but clearly found nothing.
 

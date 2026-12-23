@@ -50,7 +50,7 @@ Wait — he clenched his fist and pulled back.
 
 *Clink, clink, clink* — the lid of the kettle rattling snapped his wandering mind back to reality. He squeezed his eyes shut and didn't even dare touch the tea ware at first, terrified that more baleful energy would seep into it.
 
-Jace poured out the water, scrubbed the kettle half clean, put it back, and replaced it with a fresh one to boil again.
+Jace poured out the water, gave the kettle a hasty scrub, put it away, and set a fresh one on to boil.
 
 After brewing the tea, he sniffed it carefully. Confirming there was nothing off about the smell, he carried the pot out.
 
@@ -134,7 +134,7 @@ Grede wiped the foam from his beard. "Oh — doesn't this mean you can go public
 
 "Still less ridiculous than 'ogre thief,'" Jace muttered.
 
-"Let's not talk about that far off," Grede said. "When exactly is Vereesa coming back? Did she mention it?"
+"Let's not look that far ahead," Grede said. "When exactly is Vereesa coming back? Did she mention it?"
 
 "No," Jace said. "That day I walked her back to my room and she left without saying much — she was in a hurry to sleep, and I didn't want to bother her. But she said she was going to Duskwood to investigate. Think about how long it took us to make the round trip to Raven Hill that day — going to Duskwood from Redridge would be faster, but there's no way she could do it in a few days. And she still has to investigate the death knight. I'd guess at least a week or two. I'll go check again in a few days."
 

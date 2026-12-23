@@ -18,7 +18,7 @@ The goblin looked at Jace and shifted his lips. Grede added, "And we haven't cau
 
 "I don't deny that." The goblin stared at Grede. "But have you considered the risk? If you'd collapsed from illness out in the desert, the Water Company absolutely couldn't just watch you die of thirst. If we'd been ambushed by bandits or ogres, our kodos and the Steamwheedle Cartel's mercenaries would have dealt with them immediately. We can't just ignore you freeloaders. So in fact, you enjoyed our protection and care. In fact, you rode on our strength all the way to Gadgetzan safely! That kind of service in a place like Kalimdor is extraordinarily expensive. The Gadgetzan Water Company saved Gadgetzan, but that doesn't mean Mr. Noggenfogger is a philanthropist!"
 
-"No, sir." Vereesa said coldly, looking at the passersby. "By that logic, it's you who actually accepted our protection."
+"No, sir," Vereesa said coldly, looking at the passersby. "By that logic, it's you who actually accepted our protection."
 
 "I don't see any protective ability here!" The goblin looked around theatrically. "Where's the protection? Where? I don't believe a caravan guarded by two kodos and a dozen well-armed elite mercenaries needs any extra security measures!"
 
@@ -66,7 +66,7 @@ After all, the airship was Steamwheedle Cartel property. If they beat up someone
 
 Vereesa lowered her head and breathed out deeply, muttering a complaint in Thalassian under her breath.
 
-"I actually think we could go," Jace said to her quietly. "He's a high-up in the Steamwheedle Cartel. If he's well-informed enough about the other continent, he should have heard about us — he should at least know you and your family. If he has any emotional intelligence at all, he wouldn't pick a fight with us over a few gold. The problem is, he might take a personal dislike to me."
+"I actually think we could go," Jace said to her quietly. "Noggenfogger's a high-up in the Steamwheedle Cartel. If he's well-informed enough about the other continent, he should have heard about us — he should at least know you and your family. If he has any emotional intelligence at all, he wouldn't pick a fight with us over a few gold. The problem is, he might take a personal dislike to me."
 
 "A conflict?" Vereesa asked. "You know him?"
 

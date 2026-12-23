@@ -34,23 +34,23 @@ The green dragon pointed toward the dark mountain outline in the distance. "Look
 
 Jace looked back toward where Sola was looking. Now that she mentioned it, the barren, dead slopes and withered forests really did seem to be dotted with faint patches of budding green.
 
-"The mad fire elementals don't belong here. The black dragons and the orcs have no right to invade this land." The green dragon said softly. "Our struggle is restoring this land to what it should be."
+"The mad fire elementals don't belong here. The black dragons and the orcs have no right to invade this land," the green dragon said softly. "Our struggle is restoring this land to what it should be."
 
 "Yes," Jace replied.
 
 "Many of my kind think I should return to the Emerald Dream and accept the duty Queen Ysera has given me..." Sola gripped her reins tightly. "But by your side, I've proven time and again that even without being in the Dream, I can still fulfill the responsibility of a guardian of nature."
 
-"Don't act like I've been that much help to you, Sola." Jace said. "Without your magic, a lot of people here might be lying in mass graves. You looked like a goddess of the forest when you cast that spell."
+"Don't act like I've been that much help to you, Sola," Jace said. "Without your magic, a lot of people here might be lying in mass graves. You looked like a goddess of the forest when you cast that spell."
 
 "Thank you." Sola lowered her head. "But... that's not what I wanted to say, Jace."
 
-"Those hateful fiends -- old gods like Ragnaros the Firelord, or fallen wizards like Nefarian, even Medivh -- they always turn the places they inhabit into something terrible and hostile. They make their followers more ruthless and insane. In the end, they just wait for silent destruction, or a violent end."
+"Those hateful fiends -- elemental lords like Ragnaros the Firelord, or fallen wizards like Nefarian, even Medivh -- they always turn the places they inhabit into something terrible and hostile. They make their followers more ruthless and insane. In the end, they just wait for silent destruction, or a violent end."
 
 The green dragon's moonlit eyes fixed on the warlock beside her. "But you... even though you wield shadow and walk in darkness, everyone close to you, every place connected to you, is either saved... or healed. Like the Redridge Mountains. Like the Temple of Atal'Hakkar."
 
 "Because I'm not a cruel fiend or a fallen wizard," Jace said.
 
-"You're not." The green dragon said. "And I won't let any demon or jealous person twist you into one, Jace."
+"You're not," the green dragon said. "And I won't let any demon or jealous person twist you into one, Jace."
 
 *I'll never become one of those fiends you hate either, Sola.*
 

@@ -30,7 +30,7 @@ Before he'd fully recovered his speech, the goblin was already standing in front
 
 Jace opened his mouth. "What for?"
 
-"Ugh, these teeth — you really are a brat. Younger than I thought." The goblin pried his lips apart, glanced inside his mouth, and sighed. "Ah, well — everything went smoothly! Now tell me what trouble you've actually gotten yourself into. I've never heard of any time-limited lethal poison or curse-medicine."
+"Ugh, these teeth — you really are a brat. Younger than I thought." The goblin pried his lips apart, glanced inside his mouth, and sighed. "Ah, well — everything went smoothly! Now tell me what trouble you've actually gotten yourself into. I've never heard of any lethal poison or curse with a time limit."
 
 "Death knight," Jace said. "I was hit by a death knight's Shadow of Death curse. You heard of that?"
 

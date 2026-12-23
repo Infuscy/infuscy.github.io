@@ -98,7 +98,7 @@ The imp said, "The Imp King Yarozbal would love to join the Burning Legion, but 
 
 "Mm." Jace nodded, picked up the paper, and began to read: "Bimusiennuoxi..."
 
-"Wait!" the imp shrieked. "Stop, stop stop!"
+"Wait!" the imp shrieked. "Stop, stop, stop!"
 
 Jace crumpled the paper and mimicked its shrill tone: "You're hoping I die, so I'll just kill you first. Fair's fair!"
 
@@ -150,7 +150,7 @@ Every demon had a true name that could only be spoken in Demonic. Once someone l
 
 "Say both."
 
-"You can call me Sazeno!" the imp said this, planted its feet, and the flames in its eyes seemed to swell.
+"You can call me Sazeno!" the imp said. Then it planted its feet, and the flames in its eyes seemed to swell.
 
 "Next, I will speak my demonic true name, master — because you commanded it."
 

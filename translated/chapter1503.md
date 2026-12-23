@@ -58,13 +58,13 @@ Still, he took it out. "This is Archmage Antonidas's letter — about the demon 
 
 "Ah." Vargoth raised an eyebrow. "It really wasn't necessary, Mr. Sesso. You could have come straight to me."
 
-"Hold onto the letter, Master." Jace said.
+"Hold onto the letter, Master," Jace said.
 
 "Fine, if you insist." Vargoth carefully put the letter away. "So, what do you need the soul shards for?"
 
-"Definitely not for summoning demons or casting soul magic." Jace said immediately. "I'm going to use them to make a robe that resists demonic power."
+"Definitely not for summoning demons or casting soul magic," Jace said immediately. "I'm going to use them to make a robe that resists demonic power."
 
-"I'm glad to hear those demon souls are going somewhere more legitimate than the Twisting Nether." Vargoth said. "But I'm not trying to pry into your secrets, Mr. Sesso. I just want to know roughly how many soul shards you need."
+"I'm glad to hear those demon souls are going somewhere more legitimate than the Twisting Nether," Vargoth said. "But I'm not trying to pry into your secrets, Mr. Sesso. I just want to know roughly how many soul shards you need."
 
 "Seventy or so," Jace said.
 
@@ -76,7 +76,7 @@ Still, he took it out. "This is Archmage Antonidas's letter — about the demon 
 
 "Not at all. Twenty days is fine. Thank you."
 
-"It's me who should be thanking you." Vargoth said. "If you'd ever spent even a day in Farahlon after Draenor was destroyed, you'd understand... I believe every resident of Kirin'Var Village feels the same way."
+"It's me who should be thanking you," Vargoth said. "If you'd ever spent even a day in Farahlon after Draenor was destroyed, you'd understand... I believe every resident of Kirin'Var Village feels the same way."
 
 Hearing this, Jace almost regretted not setting foot in Farahlon himself to see that part of the world the game had never shown.
 
@@ -104,7 +104,7 @@ Vereesa wiped her eyes and hurried over. Jace pulled her into his arms and took 
 
 "I feel like I've been away from you for so long." The elf buried her head in Jace's neck, her voice soft. "Now I understand why Sola can never keep track of how old she is. In dreams, you lose track of time and space. In the beginning, in that forest, I just felt so helpless... especially without you there."
 
-"Believe me, Vereesa, I went through something similar." Jace whispered. "Take a guess where I've been these past few months."
+"Believe me, Vereesa, I went through something similar," Jace whispered. "Take a guess where I've been these past few months."
 
 "Where?"
 

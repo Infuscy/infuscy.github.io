@@ -22,7 +22,7 @@ Jace immediately grabbed him. "Where's my pouch? Where are my potions?"
 
 "Not much left, Master."
 
-The imp seemed considerably larger than before. He could barely lift the mouth of half a Mana Potion bottle with one hand. "Look — I saved you some."
+The imp seemed considerably larger than before. With one hand, he could barely lift a half-full Mana Potion bottle by its neck. "Look — I saved you some."
 
 "Where did the other Mana Potions go?"
 
@@ -116,13 +116,13 @@ This whole world was becoming unstable. Smoke and dust came rushing in from unse
 
 "I..."
 
-Jace grabbed his beard in agitation. "Didn't you read that elemental tongue book I gave you?! Damn it, just say 'earth, help us, don't let us die along with this world!'"
+Jace grabbed the dwarf's beard in agitation. "Didn't you read that elemental tongue book I gave you?! Damn it, just say 'earth, help us, don't let us die along with this world!'"
 
 "All right, all right, hold on, damn it, let me try." Grede nodded frantically, then gripped the necklace and began chanting in the elemental tongue.
 
 Jace secured Ulthalesh on his back, stuffed the imp into his coat, and prepared to face whatever unknown disaster came.
 
-Looking into the distance, Onyxia was already nowhere to be seen. Kallrez braced himself against the ground. The fight with Onyxia just now had clearly consumed most of his strength.
+In the distance, Onyxia was already nowhere to be seen. Kallrez braced himself against the ground. The fight with Onyxia just now had clearly consumed most of his strength.
 
 "If I survive, I'll try summoning you again, Kallrez," Jace said.
 

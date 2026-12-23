@@ -18,7 +18,7 @@ Jaina hummed in acknowledgment, then hesitated. "Actually, yesterday, before tha
 
 Amy's eyes flickered. "What?"
 
-"He looked terrible." Jaina said. "Like he'd been badly wounded -- hurt by demonic energy. And... I don't know how to describe it. I've never seen wounds like that. Lady Sola was with him. She was very worried too."
+"He looked terrible," Jaina said. "Like he'd been badly wounded -- hurt by demonic energy. And... I don't know how to describe it. I've never seen wounds like that. Lady Sola was with him. She was very worried too."
 
 Amy was silent for a moment, not answering her student's words. Then Jaina noticed an archmage in pale blue robes approaching and immediately lowered her head. "Master Malin."
 
@@ -66,9 +66,9 @@ The man carried a wooden staff and had a strangely shaped object wrapped tightly
 
 The black dragon shifted uncomfortably on his throne, leaning against the other armrest. "Tell me, then -- is there anything else between you and me that hasn't been settled?"
 
-"I came to tell you he's dead." Khadgar said.
+"I came to tell you he's dead," Khadgar said.
 
-"I know." Sabellian said.
+"I know," Sabellian said.
 
 "You know?" The mage frowned. "Who told you?"
 
@@ -76,15 +76,15 @@ The black dragon shifted uncomfortably on his throne, leaning against the other 
 
 "Still, I appreciate you coming all this way to confirm it for me, Khadgar. That counts as the first good news I've heard in years."
 
-"Then I've got some bad news for you too." Khadgar said.
+"Then I've got some bad news for you too," Khadgar said.
 
 "Oh?" The black dragon laughed coldly. "You planning to resurrect him or something?"
 
-"Yes." Khadgar said.
+"Yes," Khadgar said.
 
 Sabellian's smile froze on his face. He was silent for a long moment before speaking. "Impossible... Are you serious? A mortal can never be resurrected after death. Though calling that arrogant bastard a 'mortal' is a bit of a stretch, he still can't escape that rule."
 
-"I used to think so too." Khadgar said. "But now..."
+"I used to think so too," Khadgar said. "But now..."
 
 "Someone once told me that if I spent tens of thousands of years drifting through the Twisting Nether like he did, I'd understand one thing: nothing is impossible. I don't like admitting it, but he had a point."
 
@@ -112,7 +112,7 @@ The black dragon couldn't even form a proper question. Khadgar nodded. "I know i
 
 "Fine. You've got my interest." Sabellian composed himself. "Count me in. Let's see what tricks you have up your sleeve."
 
-"Thank you very much, Prince. We need to return to Dalaran as quickly as possible and use their resources to complete the ritual." Khadgar said. "I already have a plan."
+"Thank you very much, Prince. We need to return to Dalaran as quickly as possible and use their resources to complete the ritual," Khadgar said. "I already have a plan."
 
 Sabellian stepped down from the throne. "Then what are you waiting for? Why aren't you casting a teleportation spell?"
 

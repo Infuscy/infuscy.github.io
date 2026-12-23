@@ -90,7 +90,9 @@ He kissed lower and lower. Vereesa realized something was off and abruptly clamp
 
 "I like you, Vere." Jace raised his head and looked at the elf, whose upper body had curled up in shyness. "I had to say it."
 
-Vereesa flushed, let out a breath, and smiled. "Well then, I like you — you must have known that all along." Jace hesitated for a moment, then said quietly, "Actually, I was never quite sure."
+Vereesa flushed, let out a breath, and smiled. "Well then, I like you — you must have known that all along."
+
+Jace hesitated for a moment, then said quietly, "Actually, I was never quite sure."
 
 At that, the smile on Vereesa's face slowly faded. Her gaze grew more and more distant. She just looked at Jace like that, and tears suddenly welled up and spilled over.
 

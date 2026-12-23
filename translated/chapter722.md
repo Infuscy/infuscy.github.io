@@ -32,13 +32,15 @@ Wherever her eyes landed, the summoners or demons instinctively avoided her gaze
 
 Finally her gaze landed on Jace, and she immediately smiled. "Ah, my dear master, there you are." She handed the purple demon bag to Jace. "Here are the things you asked me to bring... and an imp."
 
-"What a powerful sayaad." The goblin named Gorsuch couldn't help but say. "How did you manage to summon such a demon minion, Mr. Sesso?"
+"What a powerful sayaad," the goblin named Gorsuch couldn't help saying. "How did you manage to summon such a demon minion, Mr. Sesso?"
 
 "It's my master's power that nourishes me." Morophil wrapped her arm around Jace's neck. "Isn't that right, master?"
 
 "You don't need to be that direct," Jace said.
 
-"I work just as hard as you do, so why isn't mine this strong?" a human warlock nearby said even more bluntly. "I bet it's your problem," a gnome beside him said.
+"I work just as hard as you do, so why isn't mine this strong?" a human warlock nearby said even more bluntly.
+
+"I bet it's your problem," a gnome beside him said.
 
 The human was about to blow his top, but his succubus immediately comforted him: "I'll grow stronger, worthy of my master's love..."
 

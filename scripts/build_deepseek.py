@@ -2,8 +2,7 @@
 """Build the web edition of HOW DEEPSEEK WORKS for infuscy.github.io.
 
 Source: the book's repository (C:/GIT/DeepSeekBook, private on GitHub), copied into
-deepseek/ on 23 December 2026, as 1c3b859 plus the corrections of 23 December, which
-weren't committed yet:
+deepseek/ on 23 December 2026, at commit 13bd06b:
 
     chapters/[0-9][0-9]-*.md, appendices/[A-F]-*.md, outline.md, sources/catalogue.md
     sources/references.bib           served as it is

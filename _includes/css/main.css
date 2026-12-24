@@ -556,6 +556,9 @@ section.band {
     justify-content: center;
     row-gap: 1.5rem;
 }
+#civic .portfolio-row {
+    row-gap: 1.5rem;
+}
 
 /* ---------- Cards ---------- */
 .portfolio-row {

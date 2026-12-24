@@ -1,0 +1,178 @@
+---
+layout: null
+title: "Legile României în Lean"
+description: "Ce iese când citești legile României cuvânt cu cuvânt: 52 de rezultate ciudate scrise ca teoreme și demonstrate în Lean, plus 464 de trimiteri la texte de lege care nu mai există, găsite în 3.472 de acte."
+img: legi-in-lean.png
+date_published: 2026-12-24
+date_modified: 2026-12-24
+feed_category: Analiză juridică
+---
+<!DOCTYPE html>
+<html lang="ro" data-l="ro">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1d5c9e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#123d6b" media="(prefers-color-scheme: dark)">
+<title>Legile României în Lean: 52 de rezultate ciudate, demonstrate</title>
+<meta name="description" content="{{ page.description | xml_escape }}">
+<meta name="author" content="{{ site.meta_author }}">
+<link rel="canonical" href="{{ site.url }}/legi-in-lean/">
+<link rel="icon" href="/img/profile.png">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title }} — RSS" href="{{ site.url }}/feed.xml">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:title" content="Legile României în Lean: 52 de rezultate ciudate, demonstrate">
+<meta property="og:description" content="{{ page.description | xml_escape }}">
+<meta property="og:url" content="{{ site.url }}/legi-in-lean/">
+<meta property="og:image" content="{{ site.url }}/img/portfolio/{{ page.img }}">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="540">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Legile României în Lean: 52 de rezultate ciudate, demonstrate">
+<meta name="twitter:description" content="{{ page.description | xml_escape }}">
+<meta name="twitter:image" content="{{ site.url }}/img/portfolio/{{ page.img }}">
+<link rel="stylesheet" href="/legi-in-lean/page.css">
+{% include structured_data.html %}
+</head>
+{% raw %}<body>
+
+<header class="band">
+<nav>
+<a href="/">← Febuse</a>
+<a href="#findings"><span data-t="ro">Rezultate</span><span data-t="en">Findings</span></a>
+<a href="#broken"><span data-t="ro">Trimiteri rupte</span><span data-t="en">Broken references</span></a>
+<a href="#laws"><span data-t="ro">Toate actele</span><span data-t="en">All acts</span></a>
+<a href="#method"><span data-t="ro">Metodă și limite</span><span data-t="en">Method and limits</span></a>
+<button id="lang" type="button"><span data-t="ro" lang="en">English</span><span data-t="en" lang="ro">Română</span></button>
+</nav>
+<div class="hero">
+<div>
+<h1><span data-t="ro">15 zile de concediu medical: legea nu spune cât primești</span><span data-t="en">15 days of sick leave: the law does not say what you get</span></h1>
+<p data-t="ro">Este unul dintre cele 52 de rezultate ciudate găsite în legile României. Fiecare este scris ca teoremă și demonstrat în Lean, un program care verifică demonstrații.</p>
+<p data-t="en">This is one of 52 strange results found in Romanian law. Each is written as a theorem and proved in Lean, a program that checks proofs.</p>
+<p class="nota-ai" data-t="ro"><strong>Transparență:</strong> textele, transcrierea legilor în Lean și verdictele sunt făcute de Claude, un sistem de inteligență artificială. Lean a verificat demonstrațiile, dar niciun jurist nu a revizuit rezultatele. Nu este consultanță juridică. Publicat de {% endraw %}{{ site.meta_author }}{% raw %} (<a href="/#contact">contact</a>).</p>
+<p class="nota-ai" data-t="en"><strong>Transparency:</strong> the texts, the transcription of the laws into Lean and the verdicts were made by Claude, an AI system. Lean checked the proofs, but no lawyer has reviewed the results. This is not legal advice. Published by {% endraw %}{{ site.meta_author }}{% raw %} (<a href="/#contact">contact</a>).</p>
+<noscript><p>Rezultatele și tabelele au nevoie de JavaScript. / The findings and tables need JavaScript.</p></noscript>
+</div>
+<figure>
+<div id="days"></div>
+<div class="axis" id="axis"></div>
+<figcaption><span data-t="ro">Indemnizația totală după durata concediului, în zile, la o bază de 200 lei pe zi și cu prima zi neplătită (regula din 2026–2027). OUG 158/2005, art. 17.</span><span data-t="en">Total sick pay by length of leave in days, with a base of 200 lei a day and one unpaid day (the 2026–2027 rule). Emergency Ordinance 158/2005, art. 17.</span></figcaption>
+</figure>
+</div>
+<div class="nums" id="nums"></div>
+</header>
+
+<main>
+<section class="band" id="findings">
+<h2><span data-t="ro">Ce iese când citești legea cuvânt cu cuvânt</span><span data-t="en">What comes out when you read the law word for word</span></h2>
+<p data-t="ro">Ciudat nu înseamnă greșit: unele reguli au motive bune, iar judecătorii nu citesc legea ca un calculator. De aceea fiecare rezultat vine cu obiecția pe care ar ridica-o un jurist.</p>
+<p data-t="en">Strange does not mean wrong: some rules have good reasons, and judges do not read the law like a computer. So each result comes with the objection a lawyer would raise.</p>
+<div class="tools" id="kinds"></div>
+<div class="tools"><input id="find" type="search" aria-label="Caută în rezultate / Search findings"></div>
+<div id="list"></div>
+</section>
+
+<section class="band" id="broken">
+<h2><span data-t="ro">Legi care trimit la texte ce nu mai există</span><span data-t="en">Laws that point to text that is gone</span></h2>
+<p data-t="ro">Lean a verificat 112.156 de trimiteri de la o prevedere la alta. 882 duc la un text abrogat, iar 370 la o prevedere care nu apare deloc în act.</p>
+<p data-t="en">Lean checked 112,156 references from one provision to another. 882 lead to repealed text, and 370 to a provision that does not appear in the act at all.</p>
+<div class="split" id="split" aria-hidden="true"></div>
+<p data-t="ro">Partea roșie este 1,1%. Fără repetări rămân 1.149 de trimiteri, iar Claude le-a citit pe toate, fiecare în fraza ei. 464 sunt erori reale: regula este încă în vigoare, dar textul la care trimite nu mai există.</p>
+<p data-t="en">The red part is 1.1%. Without repeats, 1,149 references remain, and Claude read every one in its sentence. 464 are real errors: the rule still stands, but the text it points to is gone.</p>
+<p data-t="ro">Alte 602 țin de reguli al căror timp a trecut. Pe 42 le-a mutat o lege ulterioară la textul nou, 12 au numărul scris greșit, iar 29 au rămas neclare. Noul cod al construcțiilor (Legea 169/2026) are deja 19 erori reale.</p>
+<p data-t="en">Another 602 belong to rules whose time has passed. A later law moved 42 to the new text, 12 have a misprinted number, and 29 remain unclear. The new construction code (Law 169/2026) already has 19 real errors.</p>
+<div class="three">
+<article>
+<h3><span data-t="ro">Tentativa la o infracțiune care nu mai există</span><span data-t="en">Attempting a crime that no longer exists</span></h3>
+<blockquote lang="ro">„Tentativa la infracțiunile prevăzute în art. 209-211, <mark>art. 213 alin. (2)</mark>, art. 216 și 216^1 se pedepsește.”<cite>Codul penal, art. 217</cite></blockquote>
+<p data-t="ro">Art. 213 alin. (2) este abrogat. A rămas pedepsită doar tentativa.</p>
+<p data-t="en">Art. 213(2) is repealed. Only the attempt is still punished.</p>
+</article>
+<article>
+<h3><span data-t="ro">Patru alineate sprijinite pe unul abrogat</span><span data-t="en">Four paragraphs resting on a repealed one</span></h3>
+<blockquote lang="ro">„Dacă munca prestată de persoanele prevăzute la alin. (2) sau la <mark>art. 264 alin. (4)</mark> este de natură să le pună în pericol viața…”<cite>Codul muncii, art. 265 alin. (3)</cite></blockquote>
+<p data-t="ro">Art. 264 alin. (4) este abrogat, dar art. 265 alin. (3), (4), (5) și (6) încă îl folosesc.</p>
+<p data-t="en">Art. 264(4) is repealed, yet art. 265(3), (4), (5) and (6) still use it.</p>
+</article>
+<article>
+<h3><span data-t="ro">O scutire printr‑o literă care nu există</span><span data-t="en">An exemption by a letter that does not exist</span></h3>
+<blockquote lang="ro">„…clădirilor clasate ca monumente istorice, de arhitectură sau arheologice, prevăzute la <mark>art. 456 alin. (2) lit. t)</mark>…”<cite>Codul fiscal, art. 464 alin. (2) lit. m)</cite></blockquote>
+<p data-t="ro">Lista de la art. 456 alin. (2) se termină la lit. ș). Clădirile monument sunt la lit. s).</p>
+<p data-t="en">The list in art. 456(2) ends at letter ș). Listed buildings are at letter s).</p>
+</article>
+</div>
+<div class="tools">
+<select id="bsel" aria-label="Lista / List"></select>
+<input id="bfind" type="search" aria-label="Caută în trimiteri / Search references">
+</div>
+<table class="stack" id="btab"></table>
+<div class="pager" id="bpage"></div>
+</section>
+
+<section class="band" id="laws">
+<h2><span data-t="ro">Actele verificate</span><span data-t="en">The acts checked</span></h2>
+<p data-t="ro">Constituția, coduri, legi, ordonanțe și ordonanțe de urgență, în forma consolidată din colecția folosită. Numele duce la textul oficial.</p>
+<p data-t="en">The Constitution, codes, laws, ordinances and emergency ordinances, as consolidated in the collection used. Each name links to the official text.</p>
+<div class="tools"><input id="afind" type="search" aria-label="Caută un act / Search acts"></div>
+<table class="stack" id="atab"></table>
+<div class="pager" id="apage"></div>
+</section>
+
+<section class="band" id="method">
+<h2><span data-t="ro">Ce garantează Lean și ce nu</span><span data-t="en">What Lean guarantees, and what it does not</span></h2>
+<div class="two">
+<div>
+<h3><span data-t="ro">Garantat</span><span data-t="en">Guaranteed</span></h3>
+<ul data-t="ro">
+<li>Dacă textul spune ce am transcris în Lean, concluzia urmează. Fiecare demonstrație a fost acceptată de nucleul Lean și verificată a doua oară.</li>
+<li>Fiecare citat a fost căutat automat în textul consolidat și se află acolo, literă cu literă.</li>
+<li>Fiecare trimitere numărată duce la o prevedere în vigoare sau este pe lista celor rupte.</li>
+</ul>
+<ul data-t="en">
+<li>If the text says what was transcribed into Lean, the conclusion follows. Every proof was accepted by Lean’s kernel and checked a second time.</li>
+<li>Every quote was looked up automatically in the consolidated text and stands there letter for letter.</li>
+<li>Every reference counted leads to a provision in force or is on the broken list.</li>
+</ul>
+</div>
+<div>
+<h3><span data-t="ro">Negarantat</span><span data-t="en">Not guaranteed</span></h3>
+<ul data-t="ro">
+<li>Traducerea din română în Lean este o lectură literală, făcută de Claude. Niciun jurist nu a revizuit-o și nu este consultanță juridică.</li>
+<li>Colecția nu cuprinde toate actele în vigoare și lipsesc hotărârile, normele și jurisprudența. A fost comparată cu sursa oficială pe 8 noiembrie 2026. Pentru legile citate am căutat și modificările ulterioare, după titlu.</li>
+<li>81.431 de trimiteri nu au fost numărate: anexe, acte din afara colecției, texte care modifică alte legi.</li>
+<li>Lean dovedește că o trimitere este ruptă. Dacă e o eroare reală sau o regulă expirată a hotărât Claude, citind textul. Din cele 1.149, 149 sunt confirmate ca rupte și de proiectul independent <a href="https://github.com/raduuuuu/lean-ro-law">lean-ro-law</a>.</li>
+<li>Unele acte din colecție au fost între timp abrogate. 141 de trimiteri rupte vin din astfel de acte și nu sunt socotite erori.</li>
+</ul>
+<ul data-t="en">
+<li>The translation from Romanian to Lean is a literal reading made by Claude. No lawyer has reviewed it, and it is not legal advice.</li>
+<li>The collection does not hold every act in force, and government decisions, implementing rules and case law are missing. It was compared with the official source on 8 November 2026. For the laws quoted, later amendments were also looked up, by title.</li>
+<li>81,431 references were not counted: annexes, acts outside the collection, text that amends other laws.</li>
+<li>Lean proves that a reference is broken. Whether it is a real error or an expired rule was decided by Claude, reading the text. Of the 1,149, 149 are also confirmed as broken by the independent project <a href="https://github.com/raduuuuu/lean-ro-law">lean-ro-law</a>.</li>
+<li>Some acts in the collection have since been repealed. 141 broken references come from such acts and are not counted as errors.</li>
+</ul>
+</div>
+</div>
+<details><summary><span data-t="ro">Definițiile Lean folosite de mai multe demonstrații</span><span data-t="en">Lean definitions shared by several proofs</span></summary><pre id="common"></pre></details>
+</section>
+</main>
+
+<footer class="band">
+<p data-t="ro">Făcut după modelul <a href="https://github.com/pinchen147/singapore-law-lean">singapore-law-lean</a> de Pin Chen Chong. Textele vin de pe <a href="https://legislatie.just.ro">Portalul Legislativ</a> al Ministerului Justiției, prin colecția <a href="https://github.com/lexifina/romania-law">lexifina/romania-law</a>.</p>
+<p data-t="en">Modelled on <a href="https://github.com/pinchen147/singapore-law-lean">singapore-law-lean</a> by Pin Chen Chong. The texts come from the Ministry of Justice’s <a href="https://legislatie.just.ro">legislative portal</a>, through the <a href="https://github.com/lexifina/romania-law">lexifina/romania-law</a> collection.</p>
+<p data-t="ro">Contează textul din Monitorul Oficial, nu cel de aici.</p>
+<p data-t="en">The text in the Official Gazette is the one that counts, not this one.</p>
+</footer>
+
+<script src="findings.js"></script>
+<script src="broken.js"></script>
+<script src="acts.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
+{% endraw %}
